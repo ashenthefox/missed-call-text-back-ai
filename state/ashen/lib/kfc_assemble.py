@@ -76,7 +76,7 @@ def post(im):
     f = a.astype(np.float32) / 255
     br = np.clip(f - 0.72, 0, 1) * 1.9; sm = cv2.GaussianBlur(cv2.resize(br, (180, 320)), (0, 0), 5); bloom = cv2.resize(sm, (f.shape[1], f.shape[0]))
     f = 1 - (1 - f) * (1 - bloom * .55)
-    f = np.clip((f - .5) * 1.07 + .5, 0, 1); g = f.mean(2, keepdims=True); f = np.clip(g + (f - g) * 1.10, 0, 1)
+    f = np.clip(f * float(os.environ.get('EXPO', .83)), 0, 1); f = np.clip((f - .5) * 1.10 + .5, 0, 1); g = f.mean(2, keepdims=True); f = np.clip(g + (f - g) * float(os.environ.get('SAT', 1.55)), 0, 1)
     return Image.fromarray((f * 255 + .5).astype(np.uint8))
 def opn(fn):
     pa = os.path.join(fr, fn)

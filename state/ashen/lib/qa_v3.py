@@ -23,8 +23,10 @@ while True:
     if prev is not None and np.abs(g - prev).mean() > 22: cuts.append(i / 30)
     prev = g
     if i == 0: first = fr.copy()
-    band = fr[int(.72 * 1920):int(.79 * 1920)]; wh = ((band > 245).all(2)).mean(); capfr += wh > .01
-    bot += ((fr[int(.88 * 1920):] > 245).all(2)).mean() > .02
+    def txt(reg):
+        m = (reg > 245).all(2).astype(np.uint8); k = (reg < 30).all(2).astype(np.uint8); return ((cv2.dilate(m, np.ones((5, 5), np.uint8)) & k).sum() > 400) and m.mean() > .004
+    capfr += txt(fr[int(.72 * 1920):int(.79 * 1920)])
+    bot += txt(fr[int(.88 * 1920):])
     if i % 15 == 0:
         h = cv2.cvtColor(fr, cv2.COLOR_BGR2HSV); sats.append(h[..., 1].mean() / 255); brs.append(h[..., 2].mean() / 255)
     i += 1
