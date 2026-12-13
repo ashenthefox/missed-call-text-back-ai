@@ -81,5 +81,22 @@
    "lufs": -14.0,
    "voice": "user_clone_chatterbox_clarity_v2"
   }
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "ice-caves-blue",
+  "title": "Why Real Ice Caves Glow Blue \ud83e\uddca",
+  "series": "hybrid_facts",
+  "trend": "Minecraft Deep Freeze ice caves",
+  "length_s": 35.4,
+  "file": "shorts/2026-12-13_ice-caves-blue.mp4",
+  "publish_at": "2026-12-15T23:30:00Z",
+  "video_id": "K6z4MlA56AM",
+  "gate": {
+   "fps": 30,
+   "res": "1080x1920",
+   "lufs": -13.9,
+   "voice": "user_clone_chatterbox_clarity_v2"
+  }
  }
 ]
