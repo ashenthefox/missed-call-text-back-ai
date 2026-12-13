@@ -39,5 +39,14 @@ F. Save trend_queue.json, update ledger, push to the host repo (aggregates only,
 - Mix: >= 4 of 7 trend-linked, never 2 identical structures in a row, never repeat a premise.
 - Evidence honesty: log what the data showed, never invent numbers. API cannot see impressions.
 
+## PIPELINE V4 OVERRIDE (Zach-derived, user order 2026-12-14; binding, supersedes older voice/music/caption/camera lines)
+Read PLAYBOOK_V2.md sections Q, R, S, T, U, V first. Template short = KFC Japan Christmas (state/ashen/lib/: kfc_script.py, kfc_world.txt, kfc_shots.py, kfc_labels.py, mkkfc.py, kfc_sfx.py, kfc_assemble.py, ann_lib.py). Copy them to work/mc/ under new names, edit, run `python3 mkNEW.py`.
+1. SCRIPT: write the sentence table (sentence -> hero state change -> camera -> highlight colour). 80-95 words at ~2.8-3.2 wps, hook sentence 11-18 words, 2nd sentence is the pivot (But/Now/Then/You see) landing 5-7 s, cause->effect body, payoff = one number + one familiar comparison, no CTA, no "In this town". Gate: `python3 script_gate.py <script_module>` must print RESULT: PASS before voicing.
+2. WORLD: floor-only dioramas on the sky gradient (no back wall), one set per sentence group, spaced 30 blocks apart on x; hero centred, 50-60% of frame; cameras always look toward +y (3D text is only readable from -y).
+3. LABELS: camera-relative T3 text (TCL helper) filling 55-80% of frame width (frame width = distance*36/focal), FRAME/ARROW only on the explained object, red/orange/purple emission strength lowered (.4-.5), shadow offset (.07,.11,-.08), extrude .05. Look at stills at 720x1280 before the long render (text quality only shows at full res).
+4. AUDIO: voice only, NO music bed. ~8 SFX hits on word onsets (kfc_sfx.py), -14 LUFS, silent tail >= 0.5 s.
+5. CAPTIONS: white heavy sans + outline, one 2-3 word chunk at y .75, no colour karaoke (kfc_assemble.py). Transitions in kfc_assemble.py: whip blur + flash at the pivot, punch zoom at reveals, flash bridge.
+6. GATES: script_gate.py before voicing; voice gate on voice-only audio (whisper worst-10% >= 0.65; if the transcript is word-perfect but digits/brand words score low, note it and continue); qa_v3.py on the final mp4 must print RESULT: PASS.
+
 ## STYLE V3 OVERRIDE (user order 2026-12-13)
 Follow PLAYBOOK_V2.md section Q: no wall signs; 3D pop-in text (Anton), glow FRAME/ARROW, one focus per shot, Milo fully in frame. Library: state/ashen/lib/ann_lib.py (copy to work/mc/). Test stills sheet before full render.

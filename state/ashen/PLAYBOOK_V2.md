@@ -212,3 +212,15 @@ Data (30 videos): avg 30.6 s, 85 words, 2.78 words/s (range 2.4-3.5), voice star
 
 ## U. SENTENCE-LEVEL TOOLKIT (from ZACH_SENTENCE_NOTES.md, 30 videos, ~120 sentences studied; binding)
 Plan every Ashen short as a sentence table: sentence -> hero object state change -> camera -> highlight colour. Use the 15-point MASTER TOOLKIT at the bottom of ZACH_SENTENCE_NOTES.md. Minimum per short: frame-1 action, belief pose -> world switch at 5-8 s, emissive highlight on the explained object, one 3D arrow or glyph made of the topic material, colour-coded cause/effect, a scale ladder or comparison, bookend ending, silence. Caption chunk every ~0.9 s at y 0.75.
+
+## V. KFC PROOF SHORT LESSONS (first short on the full Zach-derived pipeline; binding)
+1. Sky-gradient diorama beats walls: floor-only sets 30 blocks apart on x, no back wall, the day-sky gradient is the backdrop (reads like Zach's gradient stage). Walls looked flat teal.
+2. 3D text is readable only from the -y side: every camera must look toward +y. A camera looking back toward -y shows mirrored text (the "HUGE LINES" test).
+3. Frame width at distance d with focal f (sensor 36) is d*36/f. Place labels camera-relative (TCL helper in kfc_labels.py) with fill .55-.8 of that width; long words (8-9 letters) are short and wide, so stack words on separate lines.
+4. Text style: face extrude .05, shadow extrude .03 at offset (.07,.11,-.08). The old deep shadow (.32) smeared letters when seen from below. Red/orange/purple need emission .4-.5 (they wash to salmon at .85).
+5. Check text at full 720x1280 denoised stills: 405x720 noisy stills made good text look garbled.
+6. Animated pools (tower, gold stacks) use scale tuples; emission .55 keeps them solid red/gold.
+7. Queue = a column receding in y toward the door, not a row along x (the narrow portrait frame cuts rows).
+8. Voice gate: whisper-small worst-10% mean can sit near 0.57-0.63 on a word-perfect transcript (brand words, digits, "Kentucky", "chicken"). Check the transcript text too; log the number and continue if the transcript is exact. Whisper also hallucinates "thank you for watching" in the tail: trim raw_words per line to the script token count before build_words.
+9. align_words.py can crash in the reconcile step (invalid interval); raw_words.json is already written, so run build_words.py on it.
+10. Speed: ~10.5 s/frame at 720x1280 SPP4 DENOISE1 on this scene, 906 frames = 2.6 h. Plan the day around it; one render at a time.

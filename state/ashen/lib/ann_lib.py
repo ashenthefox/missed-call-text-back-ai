@@ -5,9 +5,9 @@ TEXTP = {}
 def text_pool(text, col='white', size=1.0, strength=0.85):
     key = (text, col)
     if key in TEXTP: return key
-    size = min(size, 4.4 / (0.58 * len(text)))
+    size = min(size, 14.0 / (0.58 * len(text)))
     face, shad = [], []
-    for nm, rgb, st, ext, off in (('f', COLS[col], strength, .16, 0), ('s', (.02, .02, .03), 1.0, .06, .12)):
+    for nm, rgb, st, ext, off in (('f', COLS[col], {'red': .4, 'orange': .5, 'purple': .5}.get(col, strength), .05, 0), ('s', (.02, .02, .03), 1.0, .03, .12)):
         cu = bpy.data.curves.new(f't{nm}_{text}', 'FONT'); cu.body = text; cu.font = FONTA; cu.size = size; cu.extrude = ext; cu.bevel_depth = .015; cu.align_x = 'CENTER'; cu.align_y = 'CENTER'
         ob = bpy.data.objects.new(f't{nm}_{text}', cu); sc.collection.objects.link(ob); ob['rx'] = math.radians(90)
         m = bpy.data.materials.new(f'm{nm}_{text}'); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear()
@@ -22,7 +22,7 @@ def T3(text, pos, ct, t0=0.0, dur=9.0, col='white', size=1.0):
     k = min(1.0, u / .09) * 1.25 if u < .09 else 1.25 - .25 * min(1.0, (u - .09) / .12)
     if u > dur - .12: k *= max(0.0, (dur - u) / .12)
     x, y, z = pos; bob = .05 * math.sin(u * 3.0)
-    return [(f'tf_{n}', 0, (x, y, z + bob), 1, k), (f'ts_{n}', 0, (x + .05, y + .32, z + bob - .06), 1, k)]
+    return [(f'tf_{n}', 0, (x, y, z + bob), 1, k), (f'ts_{n}', 0, (x + .07, y + .11, z + bob - .08), 1, k)]
 HB = prop_pool('fh', 2, [((0, -.04, -.04), (1, .04, .04))], (1.0, .85, .1), 3.0)
 VB = prop_pool('fv', 2, [((-.04, -.04, 0), (.04, .04, 1))], (1.0, .85, .1), 3.0)
 ARW = prop_pool('arw', 1, [((-.07, -.07, .45), (.07, .07, 1.1)), ((-.30, -.07, .25), (.30, .07, .45)), ((-.20, -.07, .10), (.20, .07, .25)), ((-.08, -.07, 0), (.08, .07, .10))], (1.0, .85, .1), 2.6)
