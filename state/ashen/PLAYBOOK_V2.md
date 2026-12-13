@@ -186,3 +186,12 @@ Code: `ann_lib.py` (+ `mkice3.py` shows how to splice it into a generated scene 
 6. Glow-topic scenes: use `NIGHT=1` env (darker blue sky) or a low sun; empty sky band = bad.
 7. Still to add when time allows (ShoeBilly extras): smash-zoom, shake and whip cuts in `ice_assemble.py` at the numbers; bloom. Always render a low-res `stills all` sheet of every label shot before the full render.
 8. Re-voice/re-render of ice caves in v3 style only if the user asks.
+
+## R. ZACH D. FILMS TOP-30 ALL-TIME TEARDOWN (user upload, analysed 2026-12-13; measured, binding)
+Data (30 videos): avg 30.6 s, 85 words, 2.78 words/s (range 2.4-3.5), voice starts at t=0.0, 0.7 s tail after last word, ~7 pauses >0.3 s (max ~0.6 s), all mastered -14 LUFS, loudness range only ~2 LU (flat, no big dynamics). Low-frequency impact/whoosh about 0.3/s (a hit every ~3 s) plus high-band tick/pop about 0.5/s. 1296x2304 or 1080x1920, 30 fps. Hard cuts are rare (avg ~3); it is continuous motion on ONE subject.
+1. HOOK: frame 1 is already the macro payoff close-up (wound, tooth, bee, spoon), voice starts instantly, first sentence is one conditional/question: "If you ...", "When a ...", "Have you ever wondered ..." (28/30). No title card, no intro, no logo.
+2. VISUAL: one huge subject filling the frame, bright flat saturated gradient background (sky blue, green, white), human/body close-ups; NO wall signs or scene text. Only text = bottom-third word-by-word captions, 2-3 words at a time, white bold with dark outline, current word only.
+3. STRUCTURE: setup (what normally happens) -> consequence/twist -> cause-and-effect explanation -> short wrap-up line, last words land with 0.7 s of room. Plain words, no jargon.
+4. PACE: ~2.8 wps average, a beat every sentence; Ashen target 2.8-3.2 wps (our 3.6 cap is too fast; prefer 3.0).
+5. SOUND: voice dominant and steady; music is a quiet bed ONLY (voice about 4-5 dB above anything in the gaps); one low whoosh/thump about every 3 s on camera moves or reveals, small high pops on word emphasis; no loud sting. Do not add wind/rumble ambience on top. Ashen: SFX only on pop-ins, zooms, reveals; music under the voice by >=14 dB at peaks.
+6. For Ashen: keep ONE subject per shot, captions bottom-third 2-3 words, pop-in 3D text only for a key number/word (max one per shot).
