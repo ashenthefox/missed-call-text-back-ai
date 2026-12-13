@@ -65,5 +65,21 @@
    "tp": -1.4,
    "voice": "user_clone_chatterbox"
   }
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "first-computer-bug",
+  "title": "THE FIRST COMPUTER BUG WAS A REAL BUG!!!",
+  "series": "hybrid_facts",
+  "length_s": 32.7,
+  "file": "shorts/2026-12-13_first-computer-bug.mp4",
+  "publish_at": "2026-12-14T23:30:00Z",
+  "video_id": null,
+  "gate": {
+   "fps": 30,
+   "res": "1080x1920",
+   "lufs": -14.0,
+   "voice": "user_clone_chatterbox_clarity_v2"
+  }
  }
 ]
