@@ -203,3 +203,9 @@ Data (30 videos): avg 30.6 s, 85 words, 2.78 words/s (range 2.4-3.5), voice star
 4. Camera: mostly continuous push-ins on ONE subject (1-5 s slow zoom), only ~3 hard cuts per 30 s; 1-3 punch zooms (x1.5-2 in 0.3 s) at reveals; pull-back wide at the end.
 5. Brand in the world (Ashen logo on shirt/props), not as an overlay. Captions bottom third, 2-3 words.
 6. Pop-in 3D text is OUR addition (Zach top-30 has none): use only for one key number/word per short.
+
+## T. FULL-DOSSIER OVERRIDES (ZACH_FULL_DOSSIER.md, binding; these beat earlier sound/music rules)
+1. SOUND: NO MUSIC BED (Zach top-30 are voice-only; silent tail). Voice at -14 LUFS, about 5 SFX per short on reveals/word emphasis only. Supersedes the TEMPOREX bed rule (also removes the Content ID risk).
+2. SCRIPT: 80-90 words at about 2.8 wps (~30 s); hook = ONE sentence of 11-18 words ("If you...", "When a...", "Have you ever wondered..."); a pivot ("But...", "You see,", "Well,") at 5-7 s; 3-5 cause->effect sentences, each a NEW image; one absurd number + one familiar comparison; last line = resolution, no CTA.
+3. SHOTS: 1-2 long continuous moves (5-9 s), one burst of 3-6 flash cuts (0.2-0.4 s) with motion blur, one punch zoom at the biggest reveal, a whip at 5-8.5 s, black/white flash bridge, end on pull-back/resolved picture.
+4. LOOK: gradient sky backdrop, hero centred, shallow depth of field (centre sharp, edge soft), glossy specular materials, no vignette, soft shadows.
