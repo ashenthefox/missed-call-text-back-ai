@@ -1,3 +1,6 @@
+# VOICE OVERRIDE (user order 2026-12-13, supersedes the VOICE step of the daily task prompt)
+Use the ShoeBilly default narrator for EVERY Ashen short: NO CB_REF (no cloned voice), NO pitch shift. Command: `CB_WPS=3.6 CB_MAXSTRETCH=1.4 CB_TRIES=3 CB_WORDS=0 venv_tts/bin/python scripts/cb_vo.py <dir> 0.35 0.5 0.7 7`, then align_words, build_words, `mc/voice_clarity_v2.sh v48.wav clear_voice.wav`, mix with SFX/music as before. Gate: whisper worst-10% >= 0.65 on the voice-only file.
+
 # TREND ROUTINE (permanent engine, created 2026-12-13)
 Goal: every week and month the channel rides the right trend for ages 16-25 with ORIGINAL true-fact Minecraft Shorts. Works unattended from the daily task. Files: state/ashen/trend_queue.json (live queue), state/ashen/trend_calendar.json (known recurring events), state/ashen/trend_ledger.json (what was tried and how it did), PLAYBOOK_V2.md O+++ (rules), this file (procedure).
 Host checkout /home/claude/host, branch channel-videos ONLY, public repo: push aggregates only. Copy the three state files from /home/claude/work/mc/state_ashen/ to host state/ashen/ after every change (or edit the host copy and mirror back).
