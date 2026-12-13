@@ -1,0 +1,53 @@
+{
+ "updated": "2026-12-13",
+ "note": "Seed queue from the 2026-12-13 scan. Facts NOT yet verified: the daily/weekly run must find 2 sources before scripting. Window = last day still worth shipping.",
+ "items": [
+  {
+   "id": "q1",
+   "trend": "Minecraft Deep Freeze update (ice caves)",
+   "trend_type": "real_story_behind_trend",
+   "window_end": "2026-12-22",
+   "angle": "a real ice-cave / glacier-cave fact told inside the new Minecraft ice cave",
+   "fact": null,
+   "status": "needs_fact",
+   "checklist_est": "6/8 (verify)"
+  },
+  {
+   "id": "q2",
+   "trend": "Christmas week",
+   "trend_type": "seasonal_fact",
+   "window_end": "2026-12-25",
+   "angle": "true origin story of a Christmas object or tradition (verified fact required)",
+   "fact": null,
+   "status": "needs_fact",
+   "checklist_est": "6/8 (verify)"
+  },
+  {
+   "id": "q3",
+   "trend": "Great Meme Reset / 2016 nostalgia",
+   "trend_type": "nostalgia_fact",
+   "window_end": "2027-01-10",
+   "angle": "the real story behind a 2016-era meme or object (verified fact required, no real-person embarrassment)",
+   "fact": null,
+   "status": "needs_fact",
+   "checklist_est": "6/8 (verify)"
+  },
+  {
+   "id": "q4",
+   "trend": "Roblox fastest-growing games (DONT SPLASH, etc.)",
+   "trend_type": "trend_but_real_history",
+   "window_end": "2026-12-20",
+   "angle": "WATCH ONLY: use only if a true history/science fact fits (e.g. real physics of splashes)",
+   "fact": null,
+   "status": "watch",
+   "checklist_est": "5/8"
+  }
+ ],
+ "evergreen_reserve": [
+  "wombat cube poop (Soft Matter 2021)",
+  "Great Stink 1858",
+  "jeans watch pocket",
+  "gas smell mercaptan",
+  "108 baseball stitches"
+ ]
+}
