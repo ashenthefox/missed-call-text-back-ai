@@ -175,3 +175,14 @@ Use the ShoeBilly default narrator for EVERY Ashen short: NO CB_REF (no cloned v
 6. Narrator consistency: one narrator across the channel (user ordered the ShoeBilly default voice 2026-12-13); do not mix clone/default.
 7. Hook: first line should be a curiosity gap or number, not a single word.
 8. Analytics: API lags 24-48 h; Shorts feed only 59 views in 7 days channel-wide, channel page 188, search 75 (Dec 6-13): feed distribution still dead; need Studio Shown in feed / Stayed to watch from the user.
+
+## Q. STYLE V3 (user order 2026-12-13): LESS CLUTTER, ShoeBilly-style annotations. BINDING for every new Ashen short
+Code: `ann_lib.py` (+ `mkice3.py` shows how to splice it into a generated scene before the "timings" marker; `ice3_labels.py` shows usage). Tested on stills 2026-12-13.
+1. NO wall/post signs. Hide them (`ob.hide_render=True` in `sign()`), never show a sign texture.
+2. Words and numbers are 3D pop-in text: `T3(text, (x,y,z), ct, t0, dur, col, size)` - Anton font, extruded, coloured emission strength 0.85 (higher blows out), dark shadow behind. Pops 0 -> 125% -> 100% on the spoken word (t0 = word time inside the camera). Max 1-3 words per label; auto-shrinks to fit 4.4 blocks wide.
+3. Highlight the subject: `FRAME(cx, y, z0, w, h, ct, t0)` glow rectangle; `ARROW(x,y,z,ct,t0)` bobbing arrow. Attach with `LABEL(shot_id, cam_index, [lambda ct: ...])`.
+4. ONE focus per camera: max one 3D label + one frame/arrow on screen; no extra props competing. Colour by meaning: red = danger/loss, cyan = ice/water, yellow = key number, white = neutral, purple = "all colours".
+5. Label height z about 3-4.5 so it stays inside 9:16; Milo fully in frame (cam dist >= 4.5).
+6. Glow-topic scenes: use `NIGHT=1` env (darker blue sky) or a low sun; empty sky band = bad.
+7. Still to add when time allows (ShoeBilly extras): smash-zoom, shake and whip cuts in `ice_assemble.py` at the numbers; bloom. Always render a low-res `stills all` sheet of every label shot before the full render.
+8. Re-voice/re-render of ice caves in v3 style only if the user asks.

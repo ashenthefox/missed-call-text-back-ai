@@ -38,3 +38,6 @@ F. Save trend_queue.json, update ledger, push to the host repo (aggregates only,
 - Trend types for the ledger: real_story_behind_trend, trend_but_real_history, relatable_minecraft_scenario, nostalgia_fact, seasonal_fact, evergreen_fact.
 - Mix: >= 4 of 7 trend-linked, never 2 identical structures in a row, never repeat a premise.
 - Evidence honesty: log what the data showed, never invent numbers. API cannot see impressions.
+
+## STYLE V3 OVERRIDE (user order 2026-12-13)
+Follow PLAYBOOK_V2.md section Q: no wall signs; 3D pop-in text (Anton), glow FRAME/ARROW, one focus per shot, Milo fully in frame. Library: state/ashen/lib/ann_lib.py (copy to work/mc/). Test stills sheet before full render.
