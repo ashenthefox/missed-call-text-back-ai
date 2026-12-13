@@ -193,5 +193,13 @@ Data (30 videos): avg 30.6 s, 85 words, 2.78 words/s (range 2.4-3.5), voice star
 2. VISUAL: one huge subject filling the frame, bright flat saturated gradient background (sky blue, green, white), human/body close-ups; NO wall signs or scene text. Only text = bottom-third word-by-word captions, 2-3 words at a time, white bold with dark outline, current word only.
 3. STRUCTURE: setup (what normally happens) -> consequence/twist -> cause-and-effect explanation -> short wrap-up line, last words land with 0.7 s of room. Plain words, no jargon.
 4. PACE: ~2.8 wps average, a beat every sentence; Ashen target 2.8-3.2 wps (our 3.6 cap is too fast; prefer 3.0).
-5. SOUND: voice dominant and steady; music is a quiet bed ONLY (voice about 4-5 dB above anything in the gaps); one low whoosh/thump about every 3 s on camera moves or reveals, small high pops on word emphasis; no loud sting. Do not add wind/rumble ambience on top. Ashen: SFX only on pop-ins, zooms, reveals; music under the voice by >=14 dB at peaks.
+5. SOUND (corrected after per-video study): voice dominant; anything else sits 4-5 dB under it. Impacts are RARE (about 2 per video) and land on punch zooms/reveals; small pops on emphasised words. No constant whooshes, no ambience beds.
 6. For Ashen: keep ONE subject per shot, captions bottom-third 2-3 words, pop-in 3D text only for a key number/word (max one per shot).
+
+## S. ART + CAMERA RULES FROM THE PER-VIDEO STUDY (full notes: ZACH_TOP30_STUDY.md; binding)
+1. Composition: hero dead centre (x 0.5, y 0.5), fills 55-70% of the frame, symmetric; keep the bottom third (y 70-80%) free for captions; nothing important at the edges.
+2. Palette: flat sky-blue/cyan gradient backdrop for most topics, warm subject on it; mean saturation ~0.45-0.65, brightness 0.6-0.8. Dark topics = deep navy with ONE bright accent (glow). Colour-code cause vs effect (red = harm, yellow = signal).
+3. Structure: macro opening of the payoff subject -> whip/blur transition between 5 and 8.5 s into the explanation -> cutaway/cross-section diagram -> scale or escalation gag (compare against a known object) -> return to the opening subject, resolved.
+4. Camera: mostly continuous push-ins on ONE subject (1-5 s slow zoom), only ~3 hard cuts per 30 s; 1-3 punch zooms (x1.5-2 in 0.3 s) at reveals; pull-back wide at the end.
+5. Brand in the world (Ashen logo on shirt/props), not as an overlay. Captions bottom third, 2-3 words.
+6. Pop-in 3D text is OUR addition (Zach top-30 has none): use only for one key number/word per short.
