@@ -10,6 +10,17 @@
    "hook": "payoff-first fact",
    "structure": "timeline",
    "metrics": null
+  },
+  {
+   "slug": "ice-caves-blue",
+   "video_id": null,
+   "publish": "2026-12-15",
+   "trend_type": "real_story_behind_trend",
+   "length_s": 35.4,
+   "hook": "payoff-first (Blue.)",
+   "structure": "myth-bust+cutaway",
+   "trend": "Minecraft Deep Freeze ice caves",
+   "metrics": null
   }
  ]
 }
