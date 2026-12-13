@@ -209,3 +209,6 @@ Data (30 videos): avg 30.6 s, 85 words, 2.78 words/s (range 2.4-3.5), voice star
 2. SCRIPT: 80-90 words at about 2.8 wps (~30 s); hook = ONE sentence of 11-18 words ("If you...", "When a...", "Have you ever wondered..."); a pivot ("But...", "You see,", "Well,") at 5-7 s; 3-5 cause->effect sentences, each a NEW image; one absurd number + one familiar comparison; last line = resolution, no CTA.
 3. SHOTS: 1-2 long continuous moves (5-9 s), one burst of 3-6 flash cuts (0.2-0.4 s) with motion blur, one punch zoom at the biggest reveal, a whip at 5-8.5 s, black/white flash bridge, end on pull-back/resolved picture.
 4. LOOK: gradient sky backdrop, hero centred, shallow depth of field (centre sharp, edge soft), glossy specular materials, no vignette, soft shadows.
+
+## U. SENTENCE-LEVEL TOOLKIT (from ZACH_SENTENCE_NOTES.md, 30 videos, ~120 sentences studied; binding)
+Plan every Ashen short as a sentence table: sentence -> hero object state change -> camera -> highlight colour. Use the 15-point MASTER TOOLKIT at the bottom of ZACH_SENTENCE_NOTES.md. Minimum per short: frame-1 action, belief pose -> world switch at 5-8 s, emissive highlight on the explained object, one 3D arrow or glyph made of the topic material, colour-coded cause/effect, a scale ladder or comparison, bookend ending, silence. Caption chunk every ~0.9 s at y 0.75.
