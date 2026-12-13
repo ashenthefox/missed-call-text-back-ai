@@ -2,7 +2,7 @@
  {
   "date": "2026-12-09",
   "slug": "too-sigma-for-gravity",
-  "title": "Too Sigma For Gravity \ud83d\uddff",
+  "title": "Too Sigma For Gravity 🗿",
   "series": "too_sigma",
   "length_s": 10.4,
   "file": "shorts/2026-12-09_too-sigma-for-gravity.mp4",
@@ -18,7 +18,7 @@
  {
   "date": "2026-12-11",
   "slug": "nobody-can-poop",
-  "title": "In This Town, Nobody Can Poop \ud83d\udc80",
+  "title": "In This Town, Nobody Can Poop 💀",
   "series": "in_this_town",
   "length_s": 63.2,
   "file": "shorts/2026-12-11_nobody-can-poop.mp4",
@@ -35,7 +35,7 @@
  {
   "date": "2026-12-11",
   "slug": "skibidi-only",
-  "title": "In This Town, Nobody Can Say Anything But Skibidi \ud83d\udc80",
+  "title": "In This Town, Nobody Can Say Anything But Skibidi 💀",
   "series": "in_this_town",
   "length_s": 64.8,
   "file": "shorts/2026-12-11_skibidi-only.mp4",
@@ -85,7 +85,7 @@
  {
   "date": "2026-12-13",
   "slug": "ice-caves-blue",
-  "title": "Why Real Ice Caves Glow Blue \ud83e\uddca",
+  "title": "Why Real Ice Caves Glow Blue 🧊",
   "series": "hybrid_facts",
   "trend": "Minecraft Deep Freeze ice caves",
   "length_s": 35.4,
@@ -103,7 +103,7 @@
  {
   "date": "2026-12-13",
   "slug": "ice-caves-blue-v2",
-  "title": "Why Real Ice Caves Glow Blue \ud83e\uddca",
+  "title": "Why Real Ice Caves Glow Blue 🧊",
   "series": "hybrid_facts",
   "trend": "Minecraft Deep Freeze ice caves",
   "length_s": 35.6,
@@ -115,6 +115,28 @@
    "res": "1080x1920",
    "lufs": -14.0,
    "voice": "shoebilly_default_chatterbox_clarity_v2"
+  }
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "kfc-japan-christmas",
+  "title": "Why Japan Eats KFC On Christmas 🍗",
+  "series": "hybrid_facts",
+  "trend": "KFC Japan Christmas (queue q2)",
+  "length_s": 30.2,
+  "file": "shorts/2026-12-13_kfc-japan-christmas.mp4",
+  "publish_at": "2026-12-16T23:30:00Z",
+  "video_id": "siXZ1boaN84",
+  "gate": {
+   "fps": 30,
+   "res": "1080x1920",
+   "lufs": -15.4,
+   "tp": -2.8,
+   "voice": "shoebilly_default_chatterbox_clarity_v2",
+   "pipeline": "v10_zach",
+   "qa_v3": "PASS",
+   "voice_gate_worst10": 0.566,
+   "note": "whisper transcript word-perfect; low gate score from Kentucky/chicken/60"
   }
  }
 ]
