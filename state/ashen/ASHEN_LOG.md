@@ -28,3 +28,6 @@ User ordered on 2026-12-11: full permission to schedule uploads and run the dail
 - 2026-12-13: O+++ trend system added to playbook (Spizee post-mortem, daily trend scan, 8-point validation, new title rule, 14-day dead-channel test). Daily task v7 uses it.
 - 2026-12-13: WEEKLY SCAN 1 + ICE-CAVES short uploaded K6z4MlA56AM (private, publish 2026-12-15 18:30 ET), trend Minecraft Deep Freeze. Queue: q2 KFC Japan (by Dec 24), q3 wombat cubes (not within 14d of poop short). User: compare performance against trend baselines, use today's date.
 - 2026-12-13: user ordered ShoeBilly default narrator back for all Ashen shorts. Ice caves re-voiced and re-uploaded as rY3ETS4_tqI (private, Dec 15 18:30 ET); old K6z4MlA56AM must be deleted by the user in Studio.
+
+## 2026-12-14 PIVOT: explainer format on both channels
+- Diagnosis: Dec 8-14 Ashen Shorts feed 113 views total vs ShoeBilly ~1.2k seed per short. Uploaded Christmas-lights explainer wNvk9xkCzVw (private, publish 2026-12-15 18:30 ET) as the format test. User unscheduled moth/ice caves v2/KFC. Procedure: state/ashen/SB3D_PROCEDURE.md.

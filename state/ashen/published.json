@@ -80,7 +80,8 @@
    "res": "1080x1920",
    "lufs": -14.0,
    "voice": "user_clone_chatterbox_clarity_v2"
-  }
+  },
+  "note": "user unscheduled to private 2026-12-14 (clean explainer test)"
  },
  {
   "date": "2026-12-13",
@@ -115,7 +116,8 @@
    "res": "1080x1920",
    "lufs": -14.0,
    "voice": "shoebilly_default_chatterbox_clarity_v2"
-  }
+  },
+  "note": "user unscheduled to private 2026-12-14 (clean explainer test)"
  },
  {
   "date": "2026-12-13",
@@ -137,6 +139,27 @@
    "qa_v3": "PASS",
    "voice_gate_worst10": 0.566,
    "note": "whisper transcript word-perfect; low gate score from Kentucky/chicken/60"
-  }
+  },
+  "note": "user unscheduled to private 2026-12-14 (clean explainer test)"
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "christmas-lights-shunt",
+  "title": "Why Christmas Lights Stay On When One Dies 🎄",
+  "series": "sb3d_explainer",
+  "trend": "Christmas lights (seasonal)",
+  "length_s": 29.2,
+  "file": "shorts/2026-12-14_christmas-lights-shunt.mp4",
+  "publish_at": "2026-12-15T23:30:00Z",
+  "video_id": "wNvk9xkCzVw",
+  "gate": {
+   "fps": 60,
+   "res": "540x960",
+   "lufs": -16.0,
+   "tp": -1.1,
+   "voice": "shoebilly_default_chatterbox",
+   "gate60": "PASS"
+  },
+  "note": "TEST: ShoeBilly-style explainer on Ashen; Ashen Shorts-feed baseline ~10 views/short; ShoeBilly seed ~1.2k. Read at 24h/72h."
  }
 ]
