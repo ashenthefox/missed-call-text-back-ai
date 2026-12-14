@@ -2,7 +2,7 @@
  {
   "date": "2026-12-09",
   "slug": "too-sigma-for-gravity",
-  "title": "Too Sigma For Gravity 🗿",
+  "title": "Too Sigma For Gravity \ud83d\uddff",
   "series": "too_sigma",
   "length_s": 10.4,
   "file": "shorts/2026-12-09_too-sigma-for-gravity.mp4",
@@ -18,7 +18,7 @@
  {
   "date": "2026-12-11",
   "slug": "nobody-can-poop",
-  "title": "In This Town, Nobody Can Poop 💀",
+  "title": "In This Town, Nobody Can Poop \ud83d\udc80",
   "series": "in_this_town",
   "length_s": 63.2,
   "file": "shorts/2026-12-11_nobody-can-poop.mp4",
@@ -35,7 +35,7 @@
  {
   "date": "2026-12-11",
   "slug": "skibidi-only",
-  "title": "In This Town, Nobody Can Say Anything But Skibidi 💀",
+  "title": "In This Town, Nobody Can Say Anything But Skibidi \ud83d\udc80",
   "series": "in_this_town",
   "length_s": 64.8,
   "file": "shorts/2026-12-11_skibidi-only.mp4",
@@ -86,7 +86,7 @@
  {
   "date": "2026-12-13",
   "slug": "ice-caves-blue",
-  "title": "Why Real Ice Caves Glow Blue 🧊",
+  "title": "Why Real Ice Caves Glow Blue \ud83e\uddca",
   "series": "hybrid_facts",
   "trend": "Minecraft Deep Freeze ice caves",
   "length_s": 35.4,
@@ -104,7 +104,7 @@
  {
   "date": "2026-12-13",
   "slug": "ice-caves-blue-v2",
-  "title": "Why Real Ice Caves Glow Blue 🧊",
+  "title": "Why Real Ice Caves Glow Blue \ud83e\uddca",
   "series": "hybrid_facts",
   "trend": "Minecraft Deep Freeze ice caves",
   "length_s": 35.6,
@@ -122,7 +122,7 @@
  {
   "date": "2026-12-13",
   "slug": "kfc-japan-christmas",
-  "title": "Why Japan Eats KFC On Christmas 🍗",
+  "title": "Why Japan Eats KFC On Christmas \ud83c\udf57",
   "series": "hybrid_facts",
   "trend": "KFC Japan Christmas (queue q2)",
   "length_s": 30.2,
@@ -145,7 +145,7 @@
  {
   "date": "2026-12-14",
   "slug": "christmas-lights-shunt",
-  "title": "Why Christmas Lights Stay On When One Dies 🎄",
+  "title": "Why Christmas Lights Stay On When One Dies \ud83c\udf84",
   "series": "sb3d_explainer",
   "trend": "Christmas lights (seasonal)",
   "length_s": 29.2,
@@ -161,5 +161,14 @@
    "gate60": "PASS"
   },
   "note": "TEST: ShoeBilly-style explainer on Ashen; Ashen Shorts-feed baseline ~10 views/short; ShoeBilly seed ~1.2k. Read at 24h/72h."
+ },
+ {
+  "video_id": "0Rr_bGHv_dk",
+  "title": "Why A Giant Ball Drops On New Year's Eve \ud83c\udf86",
+  "publish_at": "2026-12-16T23:30:00Z",
+  "series": "sb3d_explainer",
+  "slug": "new-years-ball-drop",
+  "gate": "PASS",
+  "note": "SB3D explainer #2 on Ashen"
  }
 ]

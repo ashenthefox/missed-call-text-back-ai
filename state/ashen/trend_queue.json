@@ -12,7 +12,7 @@
    "status": "used",
    "checklist_est": "6/8 (verify)",
    "slug": "ice-caves-blue",
-   "title": "Why Real Ice Caves Glow Blue 🧊",
+   "title": "Why Real Ice Caves Glow Blue \ud83e\uddca",
    "structure": "myth-bust+cutaway",
    "checklist": "7/8 (rising: game drop 5 days ago; 16-25 fit; supply gap unverified; fact: yes; format: yes; copyright clean; cold-understandable; loop)",
    "sources": [
@@ -35,7 +35,7 @@
    "status": "used",
    "checklist_est": "6/8 (verify)",
    "slug": "kfc-japan-christmas",
-   "title_idea": "Why Japan Eats KFC On Christmas 🍗",
+   "title_idea": "Why Japan Eats KFC On Christmas \ud83c\udf57",
    "checklist": "7/8 (seasonal rising to Dec 24; 16-25 fit; fact yes; format yes; clean; cold-understandable; loop; supply gap unverified)",
    "video_id": "siXZ1boaN84"
   },
@@ -49,7 +49,7 @@
    "status": "verified",
    "checklist_est": "6/8 (verify)",
    "slug": "wombat-cubes",
-   "title_idea": "Why Wombats Poop Cubes 🟫",
+   "title_idea": "Why Wombats Poop Cubes \ud83d\udfeb",
    "checklist": "6/8 (evergreen; poop-category repeat risk: do not follow the poop short within 14 days)"
   },
   {
@@ -62,6 +62,15 @@
    "status": "watch",
    "checklist_est": "5/8",
    "note": "ggrecon Nov 2 2026: DONT SPLASH ~10M visits/day in first 17 days; no verified fact angle yet"
+  },
+  {
+   "id": "q5",
+   "trend": "New Year's Eve ball drop",
+   "trend_type": "seasonal_fact",
+   "status": "used",
+   "slug": "new-years-ball-drop",
+   "video_id": "0Rr_bGHv_dk",
+   "used_on": "2026-12-14"
   }
  ],
  "evergreen_reserve": [

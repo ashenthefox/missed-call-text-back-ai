@@ -31,3 +31,6 @@ User ordered on 2026-12-11: full permission to schedule uploads and run the dail
 
 ## 2026-12-14 PIVOT: explainer format on both channels
 - Diagnosis: Dec 8-14 Ashen Shorts feed 113 views total vs ShoeBilly ~1.2k seed per short. Uploaded Christmas-lights explainer wNvk9xkCzVw (private, publish 2026-12-15 18:30 ET) as the format test. User unscheduled moth/ice caves v2/KFC. Procedure: state/ashen/SB3D_PROCEDURE.md.
+
+## 2026-12-14 run 2 (scheduled)
+Made NYE ball-drop explainer (script gate PASS, 29.5 s, gate60 PASS). Uploaded 0Rr_bGHv_dk private, publish 2026-12-16 18:30 ET (confirmed in response). Christmas-lights test wNvk9xkCzVw goes live 12-15; no performance data yet.
