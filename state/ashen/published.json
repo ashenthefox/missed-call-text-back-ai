@@ -73,7 +73,7 @@
   "series": "hybrid_facts",
   "length_s": 32.7,
   "file": "shorts/2026-12-13_first-computer-bug.mp4",
-  "publish_at": "2026-12-14T23:30:00Z",
+  "publish_at": "2026-12-21T23:30:00Z",
   "video_id": "fuYXOeDrsuI",
   "gate": {
    "fps": 30,
@@ -81,7 +81,7 @@
    "lufs": -14.0,
    "voice": "user_clone_chatterbox_clarity_v2"
   },
-  "note": "user unscheduled to private 2026-12-14 (clean explainer test)"
+  "note": "rescheduled 2026-12-16 via Windsor (was stuck private / slot collision)"
  },
  {
   "date": "2026-12-13",
@@ -109,7 +109,7 @@
   "trend": "Minecraft Deep Freeze ice caves",
   "length_s": 35.6,
   "file": "shorts/2026-12-13_ice-caves-blue-v2.mp4",
-  "publish_at": "2026-12-15T23:30:00Z",
+  "publish_at": "2026-12-22T23:30:00Z",
   "video_id": "rY3ETS4_tqI",
   "gate": {
    "fps": 30,
@@ -117,7 +117,7 @@
    "lufs": -14.0,
    "voice": "shoebilly_default_chatterbox_clarity_v2"
   },
-  "note": "user unscheduled to private 2026-12-14 (clean explainer test)"
+  "note": "rescheduled 2026-12-16 via Windsor (was stuck private / slot collision)"
  },
  {
   "date": "2026-12-13",
@@ -165,10 +165,40 @@
  {
   "video_id": "0Rr_bGHv_dk",
   "title": "Why A Giant Ball Drops On New Year's Eve \ud83c\udf86",
-  "publish_at": "2026-12-16T23:30:00Z",
+  "publish_at": "2026-12-20T23:30:00Z",
   "series": "sb3d_explainer",
   "slug": "new-years-ball-drop",
   "gate": "PASS",
-  "note": "SB3D explainer #2 on Ashen"
+  "note": "rescheduled 2026-12-16 via Windsor (was stuck private / slot collision)"
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "spray-can-rattle",
+  "title": "Why Spray Paint Cans Have A Ball Inside \ud83c\udfa8",
+  "publish_at": "2026-12-17T23:30:00Z",
+  "video_id": "PhBxTf_NWf4",
+  "gate": "gate60 GATE_V9 all PASS; 60fps 27.6s -16.5 LUFS peak -1.8",
+  "note": "",
+  "series": "sb3d_explainer"
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "baseball-stitches",
+  "title": "Why Baseballs Have 108 Red Stitches",
+  "publish_at": "2026-12-18T23:30:00Z",
+  "video_id": "9LMs18ZtFGc",
+  "gate": "GATE_V9 all PASS, black=0, -16.6 LUFS, peak -1.9",
+  "note": "",
+  "series": "sb3d_explainer"
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "propane-smell",
+  "title": "Why Propane Smells Like Rotten Eggs",
+  "publish_at": "2026-12-19T23:30:00Z",
+  "video_id": "Tdzc0vZgRfE",
+  "gate": "GATE_V9 all PASS, black=0, -16.6 LUFS, peak -2.0",
+  "note": "",
+  "series": "sb3d_explainer"
  }
 ]

@@ -1,0 +1,519 @@
+[
+ {
+  "date": "2026-11-26",
+  "slot_et": "12:30",
+  "topic": "hydrant cap colors NFPA 291",
+  "category": "everyday-objects",
+  "title": "The Secret Code On Fire Hydrants 🤔",
+  "video_id": "r78gmXtXu34",
+  "file": "shorts/2026-11-26_hydrant-color-codes_v2.mp4",
+  "note": "v2 (fixed numbers/glow), uploaded manually by user; old upload _BtYt38VLPg removed",
+  "lane": "object",
+  "test_group": null,
+  "look_id": "L1-dusk-lot",
+  "script_words": 71,
+  "hook_words": 11,
+  "baseline": {
+   "views": 2492,
+   "like_rate_pct": 0.96,
+   "avg_watch_s": 12.4,
+   "watch_share_pct": 49,
+   "note": "pre-v7; views/likes from Zernio synced 2026-12-04 21:29 UTC, watch time from Windsor Shorts feed"
+  },
+  "studio": {
+   "viewed_pct": null,
+   "swiped_pct": null
+  }
+ },
+ {
+  "date": "2026-11-27",
+  "slug": "oil-barrel-42-gallons",
+  "title": "Why Oil Barrels Hold 42 Gallons",
+  "topic": "oil barrel 42 gallons: Richard III wine tierce, 1866 Pennsylvania producers",
+  "category": "strange true history",
+  "video_id": null,
+  "slot": "2026-11-27 12:30 America/New_York",
+  "status": "published via Zernio at 2026-11-27 12:30 ET (post 6b09988490a0690d720347f0); user reports ~1k views",
+  "zernio_post_id": "6b09988490a0690d720347f0",
+  "lane": "object",
+  "test_group": null,
+  "look_id": "L1-dusk-lot",
+  "script_words": 92,
+  "hook_words": 10,
+  "baseline": {
+   "views": 1396,
+   "like_rate_pct": 1.29,
+   "avg_watch_s": 10.7,
+   "watch_share_pct": 31,
+   "note": "pre-v7; views/likes from Zernio synced 2026-12-04 21:29 UTC, watch time from Windsor Shorts feed"
+  },
+  "studio": {
+   "viewed_pct": null,
+   "swiped_pct": null
+  }
+ },
+ {
+  "date": "2026-11-28",
+  "slug": "manhole-covers-round",
+  "title": "Why Are Manhole Covers Round? 🕳️",
+  "topic": "manhole covers round: square falls through diagonal, circle constant width, 300 lb",
+  "category": "everyday-objects",
+  "video_id": null,
+  "slot": "2026-11-28 12:30 America/New_York",
+  "status": "scheduled via Zernio for 2026-11-28 12:30 ET",
+  "file": "shorts/2026-11-28_manhole-covers-round.mp4",
+  "zernio_post_id": "6b0a3d75d8514647db996a43",
+  "lane": "object",
+  "test_group": null,
+  "look_id": "L1-dusk-lot",
+  "script_words": 68,
+  "hook_words": 5,
+  "baseline": {
+   "views": 31720,
+   "like_rate_pct": 1.22,
+   "avg_watch_s": 12.3,
+   "watch_share_pct": 54,
+   "note": "pre-v7; views/likes from Zernio synced 2026-12-04 21:29 UTC, watch time from Windsor Shorts feed"
+  },
+  "studio": {
+   "viewed_pct": 74.9,
+   "swiped_pct": 25.1,
+   "avg_view_pct": 100.1,
+   "engaged_views": 15500,
+   "logged": "2026-12-09T07:15Z (user phone 14:15, UTC+7)",
+   "new_viewers_pct": 99.8
+  }
+ },
+ {
+  "date": "2026-11-29",
+  "slug": "airplane-window-hole",
+  "title": "Why Airplane Windows Have A Tiny Hole",
+  "topic": "airplane window breather hole: middle pane, outer pane bears pressure, vents moisture",
+  "category": "how-things-work",
+  "video_id": null,
+  "slot": "2026-11-29 12:30 America/New_York",
+  "status": "scheduled via Zernio for 2026-11-29 12:30 ET",
+  "file": "shorts/2026-11-29_airplane-window-hole.mp4",
+  "zernio_post_id": "6b0aa3b561a3d908c1622b02",
+  "lane": "object",
+  "test_group": null,
+  "look_id": "L1-dusk-lot",
+  "script_words": 70,
+  "hook_words": 8,
+  "baseline": {
+   "views": 1236,
+   "like_rate_pct": 1.46,
+   "avg_watch_s": 8.2,
+   "watch_share_pct": 37,
+   "note": "pre-v7; views/likes from Zernio synced 2026-12-04 21:29 UTC, watch time from Windsor Shorts feed"
+  },
+  "studio": {
+   "viewed_pct": null,
+   "swiped_pct": null
+  },
+  "look_id_note": "abandoned_parking HDRI confirmed in hydrant, barrel, manhole, bulb scene scripts; window scene script has no sky line, so L1 is assumed there"
+ },
+ {
+  "date": "2026-12-04",
+  "slug": "centennial-light-bulb",
+  "title": "The Lightbulb That Never Died",
+  "topic": "Centennial Light Livermore fire station burning since 1901 (Guinness), Phoebus cartel 1924 capped bulbs at 1,000 hours",
+  "category": "history-science",
+  "video_id": null,
+  "slot": "2026-12-04 12:30 America/New_York",
+  "status": "published (Zernio, 2026-12-04 12:30 ET)",
+  "file": "shorts/2026-12-04_centennial-light-bulb_v2.mp4",
+  "zernio_post_id": "6b12e6373a7fbbca4bb9b556",
+  "lane": "object",
+  "test_group": null,
+  "look_id": "L1-dusk-lot",
+  "script_words": 88,
+  "hook_words": 14,
+  "baseline": {
+   "views": 521,
+   "like_rate_pct": 1.34,
+   "avg_watch_s": null,
+   "watch_share_pct": null,
+   "note": "pre-v7; views/likes from Zernio synced 2026-12-04 21:29 UTC, watch time from Windsor Shorts feed; views are first-day only"
+  },
+  "studio": {
+   "viewed_pct": null,
+   "swiped_pct": null
+  }
+ },
+ {
+  "date": "2026-12-05",
+  "slug": "rubber-ducks-ocean-1992",
+  "title": "The Ducks That Crossed an Ocean",
+  "topic": "1992 Ever Laurel container spill, 28,800 bath toys (7,200 ducks), Alaska landfall ~10 months later, Ebbesmeyer/Ingraham ocean-current model, later Hawaii/Australia",
+  "category": "science-history",
+  "video_id": null,
+  "slot": "2026-12-05 12:30 America/New_York",
+  "status": "scheduled (Zernio, 2026-12-05 12:30 ET)",
+  "file": "shorts/2026-12-05_rubber-ducks-ocean.mp4",
+  "zernio_post_id": "6b1392743d77ff0d6eb75792",
+  "lane": "object",
+  "test_group": "A",
+  "test_n": 1,
+  "look_id": "L4-sunset-gold",
+  "hero": "rubber_duck_toy",
+  "answer_key": "bath toys",
+  "script_words": 75,
+  "hook_words": 6,
+  "demo_shot": {
+   "start_s": 6.83,
+   "seconds": 4.4
+  },
+  "gate": {
+   "duration_s": 26.63,
+   "lufs": -16.4,
+   "peak_dbfs": -1.3,
+   "dup_ratio": 0.0
+  },
+  "known_flaw": "AUSTRALIA label slides partly off-frame in the final ~0.4 s",
+  "studio": {
+   "viewed_pct": null,
+   "swiped_pct": null
+  },
+  "metrics_48h": {
+   "views": 1228,
+   "likes": 12,
+   "comments": 0,
+   "like_rate": 0.0098,
+   "measured": "2026-12-08",
+   "note": "measured about 3 days after publish (Zernio analytics, YouTube); avg view duration not pulled"
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "slug": "microwave-candy-bar-1945",
+  "title": "The Melted Candy Bar That Invented Microwaves 🍫",
+  "topic": "1945 Percy Spencer (Raytheon) notices candy melting near a radar magnetron, popcorn test, patent filed Oct 8 1945, refrigerator-sized first ovens, ~90% of US homes",
+  "category": "science-history",
+  "video_id": null,
+  "slot": "2026-12-06 12:30 America/New_York",
+  "status": "scheduled (Zernio, 2026-12-06 12:30 ET)",
+  "file": "shorts/2026-12-06_microwave-candy-bar-1945.mp4",
+  "zernio_post_id": "6b144e942c096ae224c79b0d",
+  "lane": "people",
+  "test_group": "B",
+  "test_n": 2,
+  "look_id": "L2-clear-sky",
+  "hero": "vintage_microwave",
+  "answer_key": "magnetron",
+  "script_words": 78,
+  "hook_words": 6,
+  "demo_shot": {
+   "start_s": 10.1,
+   "seconds": 4.0
+  },
+  "gate": {
+   "duration_s": 29.03,
+   "lufs": -16.5,
+   "peak_dbfs": -1.2,
+   "dup_ratio": 0.0
+  },
+  "known_flaw": "voice made with the v1 Chatterbox script: uneven pace between lines (2.4-3.7 words/s) and ~0.65 s sentence gaps; v2 voice script (take checks, even pacing) first used on the next short",
+  "studio": {
+   "viewed_pct": null,
+   "swiped_pct": null
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "tape-measure-hook",
+  "title": "Why Does a Tape Measure Hook Wobble? 🤔",
+  "topic": "The loose tape measure hook slides exactly its own thickness so inside and outside readings are both true; a bent hook or missing tab causes error",
+  "category": "how-things-work",
+  "video_id": null,
+  "slot": "2026-12-07 12:30 America/New_York",
+  "slot_n": 1,
+  "status": "scheduled (Zernio, 2026-12-07 12:30 ET)",
+  "file": "shorts/2026-12-07_tape-measure-hook.mp4",
+  "zernio_post_id": "6b1699fe4c133dec2f3299a6",
+  "lane": "object",
+  "test_group": "A",
+  "test_n": 4,
+  "look_id": "L3-studio-white",
+  "hero": "measuring_tape_01",
+  "answer_key": "thickness",
+  "script_words": 79,
+  "hook_words": 6,
+  "demo_shot": {
+   "start_s": 2.5,
+   "seconds": 3.6
+  },
+  "gate": {
+   "duration_s": 26.35,
+   "lufs": -15.9,
+   "peak_dbfs": -1.0,
+   "dup_ratio": 0.0
+  },
+  "known_flaw": "giant stylised hook (not to scale); no second-source video verification of the 1/16 inch figure beyond patents and tool sites"
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "apollo-13-mailbox",
+  "title": "Apollo 13 Was Saved By Duct Tape 😮",
+  "topic": "Apollo 13 CO2 filter adapter ('the mailbox'): square command-module filters vs round lander sockets, designed by Mission Control engineers and built by the crew from bags, cardboard and duct tape",
+  "category": "strange-true-history",
+  "video_id": null,
+  "slot": "2026-12-07 18:30 America/New_York",
+  "slot_n": 2,
+  "status": "scheduled (Zernio, 2026-12-07 18:30 ET)",
+  "file": "shorts/2026-12-07_apollo-13-mailbox.mp4",
+  "zernio_post_id": "6b16a15f02892e88c61bea80",
+  "lane": "people",
+  "test_group": "B",
+  "test_n": 3,
+  "look_id": "L6-night-neon",
+  "hero": "vintage_spacecraft_instrument",
+  "answer_key": "duct tape",
+  "script_words": 77,
+  "hook_words": 6,
+  "demo_shot": {
+   "start_s": 17.8,
+   "seconds": 5.5
+  },
+  "gate": {
+   "duration_s": 29.26,
+   "lufs": -16.0,
+   "peak_dbfs": -1.2,
+   "dup_ratio": 0.0
+  },
+  "known_flaw": "hook line has a faint ASR artifact after the last word (words aligned fine); astronauts and cabin are stylised blocks",
+  "verdict_26h": {
+   "checked": "2026-12-09T01:45Z",
+   "views": 43,
+   "likes": 1,
+   "status": "FAIL (below floor)",
+   "note": "43 views at 26 h vs ~1.2k floor of slot-1 shorts: evening 18:30 slot suspect, or this short was not tested; compare jerrycan (slot 2, 291 views at 2 h)"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "slug": "pringles-can-inventor",
+  "title": "The Pringles Inventor Is Buried in the Can 😮",
+  "topic": "Fredric Baur, P&G chemist, designed the Pringles tube (stacking idea 1966, patent 1970); at his request part of his ashes were buried in a Pringles can in 2008, bought by his children at a drugstore on the way to the funeral home",
+  "category": "wacky-but-true",
+  "video_id": null,
+  "slot": "2026-12-08 12:30 America/New_York",
+  "slot_n": 1,
+  "status": "scheduled (Zernio, 2026-12-08 12:30 ET)",
+  "file": "shorts/2026-12-08_pringles-can-inventor.mp4",
+  "zernio_post_id": "6b16c983d08fdf8f2999c5c8",
+  "lane": "people",
+  "test_group": "B",
+  "test_n": 5,
+  "look_id": "L7-dawn-peach",
+  "hero": "brass_vase_01",
+  "answer_key": "Pringles",
+  "script_words": 76,
+  "hook_words": 7,
+  "demo_shot": {
+   "start_s": 19.1,
+   "seconds": 2.9
+  },
+  "gate": {
+   "duration_s": 26.15,
+   "lufs": -16.8,
+   "peak_dbfs": -1.3,
+   "dup_ratio": 0.0
+  },
+  "known_flaw": "made one day ahead by user request on 2026-12-07; generic red tube with no logo or mascot; whip transitions show a brief black gap at one cut; audio trimmed 0.7 dB to pass peak gate",
+  "verdict_26h_early": {
+   "checked": "2026-12-09T01:45Z",
+   "views": 1064,
+   "likes": 24,
+   "status": "at 8 h, on the floor band; 26 h reading due 2026-12-09 ~19:30Z"
+  },
+  "studio": {
+   "viewed_pct": 37.5,
+   "swiped_pct": 62.4,
+   "engaged_views": 427,
+   "logged": "2026-12-09T07:18Z (user phone 14:17-14:18)"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "slug": "jerrycan-name-origin",
+  "title": "Why It's Called a Jerrycan Is Wild 🤯",
+  "topic": "Why a jerrycan is called that: Jerry = British slang for Germans; German Wehrmacht-Einheitskanister designed 1937 (Muller, Grunvogel), thousands stockpiled by 1939, British met it in Norway 1940, Allies copied it and kept the nickname",
+  "category": "hidden-meaning-of-everyday-objects",
+  "video_id": null,
+  "slot": "2026-12-08 18:30 America/New_York",
+  "slot_n": 2,
+  "status": "scheduled (Zernio, 2026-12-08 18:30 ET)",
+  "file": "shorts/2026-12-08_jerrycan-name-origin.mp4",
+  "zernio_post_id": "6b16f6eb8d2704e2bf7c25fb",
+  "lane": "object",
+  "test_group": "A",
+  "test_n": 6,
+  "look_id": "L1-dusk-lot",
+  "hero": "metal_jerrycan_green",
+  "answer_key": "Jerry",
+  "script_words": 71,
+  "hook_words": 6,
+  "demo_shot": {
+   "start_s": 15.0,
+   "seconds": 4.2
+  },
+  "gate": {
+   "duration_s": 31.27,
+   "lufs": -16.0,
+   "peak_dbfs": -1.2,
+   "dup_ratio": 0.001
+  },
+  "known_flaw": "made one day ahead by user request on 2026-12-07; sources are trade and history sites (Hagerty, Invention and Technology, We Are The Mighty, Core77), no museum source found; uses the Germany/Wehrmacht origin only as history",
+  "studio": {
+   "viewed_pct": 40.8,
+   "swiped_pct": 59.2,
+   "avg_view_pct": 52.1,
+   "engaged_views": 223,
+   "logged": "2026-12-09T07:15Z (user phone 14:15, UTC+7)"
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "streetlights-orange",
+  "title": "Why Streetlights Are Orange 🤯",
+  "topic": "Orange streetlights are sodium lamps; low-pressure sodium emits nearly one wavelength (~589 nm) so colours vanish under it; very efficient; astronomers filter the single line; Flagstaff ordinance specifies low-pressure sodium",
+  "category": "how-things-work-science",
+  "video_id": null,
+  "slot": "2026-12-09 12:30 America/New_York",
+  "slot_n": 1,
+  "status": "scheduled (Zernio, 2026-12-09 12:30 ET)",
+  "file": "shorts/2026-12-09_streetlights-orange.mp4",
+  "zernio_post_id": "6b170cccac431aa38e976f9a",
+  "lane": "object",
+  "test_group": "A",
+  "test_n": 7,
+  "look_id": "L6-night-neon",
+  "hero": "street_lamp_02",
+  "answer_key": "sodium",
+  "script_words": 69,
+  "hook_words": 5,
+  "demo_shot": {
+   "start_s": 10.47,
+   "seconds": 3.33
+  },
+  "gate": {
+   "duration_s": 31.3,
+   "lufs": -16.0,
+   "peak_dbfs": -1.2,
+   "dup_ratio": 0.0
+  },
+  "known_flaw": "made ahead by user request on 2026-12-07; lamp tube and bar emissives bloom to a cream tone; S7 lantern sits near the left frame edge; sources: RP Photonics, Frostburg State, Astronomy.com, KNAU, DarkSky"
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "curie-notebooks-radioactive",
+  "title": "Curie's Notebooks Are Still Radioactive 😮",
+  "topic": "Marie Curie's papers, furniture and cookbooks are still radioactive from radium-226 (half-life about 1,600 years); kept in lead-lined boxes at the Bibliotheque nationale de France; visitors sign a waiver; she carried radium bottles in her coat pocket",
+  "category": "strange-true-history",
+  "video_id": null,
+  "slot": "2026-12-09 18:30 America/New_York",
+  "slot_n": 2,
+  "status": "scheduled (Zernio, 2026-12-09 18:30 ET)",
+  "file": "shorts/2026-12-09_curie-notebooks-radioactive.mp4",
+  "zernio_post_id": "6b175a7d953ba803fbc9c579",
+  "lane": "people",
+  "test_group": "B",
+  "test_n": 8,
+  "look_id": "L5-overcast-cool",
+  "hero": "binder_notebook",
+  "answer_key": "radium",
+  "script_words": 74,
+  "hook_words": 6,
+  "demo_shot": {
+   "start_s": 6.9,
+   "seconds": 3.23
+  },
+  "gate": {
+   "duration_s": 31.0,
+   "lufs": -16.0,
+   "peak_dbfs": -1.4,
+   "dup_ratio": 0.0
+  },
+  "known_flaw": "made ahead by user request; radium glow is stylised (the notebooks do not visibly glow); 3D text small for a moment during pop on COAT POCKET; sources: Christian Science Monitor, Gizmodo, Business Insider, EPA via Ecoticias, My Modern Met"
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "marshall-drank-bacteria",
+  "title": "He Drank Bacteria To Prove A Point 🤯",
+  "topic": "Barry Marshall swallowed a broth of Helicobacter pylori to prove it causes gastritis/ulcers; putrid breath and vomiting; endoscopy showed gastritis; cured with antibiotics; no permission asked; shared 2005 Nobel Prize",
+  "category": "wacky-but-true",
+  "video_id": null,
+  "slot": "2026-12-10 12:30 America/New_York",
+  "slot_n": 1,
+  "status": "scheduled (Zernio, 2026-12-10 12:30 ET)",
+  "file": "shorts/2026-12-10_marshall-drank-bacteria.mp4",
+  "zernio_post_id": "6b17d22da121809f0752a537",
+  "lane": "people",
+  "test_group": "B",
+  "test_n": 9,
+  "look_id": "L2-clear-sky",
+  "hero": "chemistry_set",
+  "answer_key": "pylori",
+  "script_words": 74,
+  "hook_words": 5,
+  "demo_shot": {
+   "start_s": 2.93,
+   "seconds": 4.23
+  },
+  "gate": {
+   "duration_s": 32.87,
+   "lufs": -16.0,
+   "peak_dbfs": -1.2,
+   "dup_ratio": 0.0
+  },
+  "known_flaw": "stylised props (stomach is a plain ellipsoid, flat medal); sources: Lasker Foundation, Britannica, BMJ, Nobel Prize, UWA"
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "tires-black",
+  "title": "Why Are Tires Black? 🤔",
+  "topic": "Carbon black (soot) makes tires black and tough; natural rubber is off-white and early tires were white; pale tires lasted about five thousand miles; soot boosted wear resistance about tenfold; also pulls heat from the tread and blocks sunlight damage; up to thirty percent of a tire is carbon black; whitewalls keep a stripe with no soot",
+  "category": "hidden meaning of everyday objects",
+  "video_id": null,
+  "slot": "2026-12-10 18:30 America/New_York",
+  "slot_n": 2,
+  "status": "scheduled (Zernio, 2026-12-10 18:30 ET)",
+  "file": "shorts/2026-12-10_tires-black.mp4",
+  "zernio_post_id": "6b180c4b8aa94ef5836487f1",
+  "lane": "object",
+  "test_group": "A",
+  "test_n": 10,
+  "look_id": "L4-sunset-gold",
+  "hero": "old_tyre",
+  "answer_key": "carbon black",
+  "script_words": 76,
+  "hook_words": 4,
+  "demo_shot": {
+   "start_s": 13.67,
+   "seconds": 2.53
+  },
+  "gate": {
+   "duration_s": 28.7,
+   "lufs": -16.0,
+   "peak_dbfs": -1.3,
+   "dup_ratio": 0.0,
+   "cadence_v9": true,
+   "shots": 14
+  },
+  "playbook": "v9",
+  "verdict_check": "2026-12-11 20:45 ET (+26 h): PASS >=6k, NEAR 2.4-6k, FAIL <2.4k",
+  "known_flaw": "stylised props (tire is a smooth torus, heat blobs and UV rays are symbolic); transcript flagged low-confidence words five and thirty (script matched all 76 words); sources: Goodyear, Michelin Tire Digest, Mental Floss, Jalopnik, Capital One, Orion Engineered Carbons"
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "watch-1010",
+  "title": "Why Watches In Ads Always Show 10:10",
+  "topic": "watch ads 10:10",
+  "video_id": "zernio:6b21625fd0f92aac93daf6eb",
+  "slot": "2026-12-16 12:30 America/New_York",
+  "status": "scheduled",
+  "gate": "GATE_V9 all PASS, black=0, -16.6 LUFS, peak -2.0",
+  "note": "Zernio post 6b21625fd0f92aac93daf6eb, public scheduled"
+ }
+]
