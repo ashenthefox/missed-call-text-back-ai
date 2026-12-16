@@ -25,8 +25,9 @@ if (not LIN) or run([vp("venv"), "-m", "pip", "install", "-q", "-r", "requiremen
 if "--no-voice" not in sys.argv:
     if not os.path.exists(vp("venv_tts")): run([sys.executable, "-m", "venv", "venv_tts"])
     if (not LIN) or run([vp("venv_tts"), "-m", "pip", "install", "-q", "-r", "requirements/venv_tts.txt"], check=False):
-        if run([vp("venv_tts"), "-m", "pip", "install", "-q", "chatterbox-tts==0.1.7", "faster-whisper==1.2.1", "soundfile"], check=False):
+        if run([vp("venv_tts"), "-m", "pip", "install", "-q", "chatterbox-tts==0.1.7", "faster-whisper==1.2.1", "soundfile", "torch==2.6.0", "torchaudio==2.6.0"], check=False):
             notes.append("VOICE install FAILED (chatterbox-tts). Read the pip error; Windows fallback is WSL2 (see above). No other voice is allowed by the rules (default Chatterbox narrator), so do not swap voices without asking the owner.")
+if "--no-voice" not in sys.argv and LIN: run([vp("venv_tts"), "-m", "pip", "install", "-q", "setuptools<81"], check=False)  # chatterbox/perth needs pkg_resources
 (ROOT / "out").mkdir(exist_ok=True); (ROOT / "shorts_out").mkdir(exist_ok=True); (ROOT / "tokens").mkdir(exist_ok=True)
 run([sys.executable, "tools/doctor.py"], check=False)
 if WIN: notes.append("Windows tip: run `setx PYTHONUTF8 1` once and reopen the terminal so every python call reads/writes UTF-8 (tools/cycle.py sets it itself).")
