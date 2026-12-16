@@ -515,5 +515,27 @@
   "status": "scheduled",
   "gate": "GATE_V9 all PASS, black=0, -16.6 LUFS, peak -2.0",
   "note": "Zernio post 6b21625fd0f92aac93daf6eb, public scheduled"
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "pen-cap-hole",
+  "title": "Why Pen Caps Have A Tiny Hole 😮",
+  "topic": "pen cap vent hole: ISO 11540 min 8 L/min at 1.33 kPa, children up to 14; 3 sources",
+  "video_id": null,
+  "slot": "2026-12-16 18:30 America/New_York",
+  "status": "scheduled",
+  "gate": "PASS (GATE_V9=1; 23.8 s, -16.0 LUFS, -1.6 dBFS)",
+  "note": "slot 2, object lane, len_target 24 s; zernio_post_id 6b22d360cc5a829fc6be2770; look mustard wall/clear sky; known flaw: 3D text BLOCKED/8 L/MIN partly under captions",
+  "zernio_post_id": "6b22d360cc5a829fc6be2770",
+  "lane": "object",
+  "file": "shorts/2026-12-16_pen-cap-hole.mp4",
+  "script_words": 78,
+  "hook_words": 8,
+  "gate_detail": {
+   "duration_s": 23.81,
+   "lufs": -16.0,
+   "peak_dbfs": -1.6,
+   "dup_ratio": 0.0
+  }
  }
 ]
