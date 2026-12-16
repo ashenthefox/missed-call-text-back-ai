@@ -1,0 +1,605 @@
+{
+ "generated": "2026-12-09",
+ "source": "research report wf-911925e4 + own outlier scan + rules 30-33",
+ "note": "42 shorts Dec 11-31, one object + one people per day (rule 30; parity from check_script interim_lanes). Decisions need >= 2x engaged views or >= 5 pts viewed-vs-swiped; n is 2-4 per arm so only large effects count. Topic variance is large: read pairs, not single shorts.",
+ "replacement_rule": "If an idea fails verification or prop feasibility, replace it with the next candidate of the SAME lane and SAME format from idea_bank.json (highest topic_gate_total); keep the same test_variable and arm; log the swap in published.json as plan_swap.",
+ "arm_definitions": {
+  "build_format": {
+   "treatment": "60-65 s \"How a [raw thing] becomes a [structure]\" build, 12-14 shots, props only (procedural geometry is fine), little narration, payoff object in frame 0, last frame = first frame",
+   "control": "22 s object-mystery short, same quality bar"
+  },
+  "silent_open": {
+   "treatment": "first 1.5 s NO voice: payoff visual + SFX only, voice starts at 1.5 s",
+   "control": "voice asks the question at 0.0 s"
+  },
+  "title_shape": {
+   "treatment": "statement/claim title (\"This Hole In Your Pen Cap Saved Lives\")",
+   "control": "\"Why ...?\" question title"
+  },
+  "len20": {
+   "treatment": "18-24 s escalation ladder, 8-9 rungs of about 2 s",
+   "control": "60-65 s escalation, 12 rungs, fake ending at rung 10"
+  },
+  "guess_number": {
+   "treatment": "on-screen \"Guess: ___?\" in the first 3 s, number revealed late, same number in the pinned comment",
+   "control": "no guess prompt"
+  },
+  "object_pov": {
+   "treatment": "second-person object or pet POV, 15-22 s, warm last line, never insults the viewer",
+   "control": "none planned; compare with the object-lane median"
+  },
+  "loopback": {
+   "treatment": "last frame recomposes to the exact frame-0 composition (seamless loop)",
+   "control": "clean hard end on a different final composition"
+  },
+  "warm_end": {
+   "treatment": "warm relatable last line (e.g. \"blink back\")",
+   "control": "flat factual last line; never insulting"
+  },
+  "caption_style": {
+   "treatment": "2-4 word big word-cards, number or noun highlighted, clear of UI",
+   "control": "current standard captions"
+  },
+  "sfx_only": {
+   "treatment": "own SFX only, no bed",
+   "control": "original synthesized ambient bed at -18 dB under the voice (self-made, no claim risk)"
+  },
+  "debate_end": {
+   "treatment": "last 1.5 s on-screen two-option question that splits the audience (never a subscribe ask)",
+   "control": "baseline people-lane ending"
+  },
+  "comedy_derail": {
+   "treatment": "starts factual, last 3 s derails into absurd comedy; never mocks a real person",
+   "control": "none"
+  }
+ },
+ "experiments": [
+  {
+   "id": "E1",
+   "variable": "build_format",
+   "read": "engaged views and viewed-vs-swiped at 72 h; adopt if builds beat object mysteries at >= 2x engaged views"
+  },
+  {
+   "id": "E2",
+   "variable": "len20",
+   "read": "viewed-vs-swiped (>= 5 pts) and engaged views"
+  },
+  {
+   "id": "E3",
+   "variable": "silent_open",
+   "read": "viewed-vs-swiped >= 5 pts on both pairs"
+  },
+  {
+   "id": "E4",
+   "variable": "loopback",
+   "read": "APV > 100% without lower engaged views"
+  },
+  {
+   "id": "E5",
+   "variable": "warm_end",
+   "read": "engaged views ratio >= 2x"
+  },
+  {
+   "id": "E6",
+   "variable": "title_shape",
+   "read": "engaged views >= 1.5x"
+  },
+  {
+   "id": "E7",
+   "variable": "guess_number",
+   "read": "comments per 1k engaged views >= 2x"
+  },
+  {
+   "id": "E8",
+   "variable": "caption_style",
+   "read": "viewed-vs-swiped >= 5 pts"
+  },
+  {
+   "id": "E9",
+   "variable": "sfx_only",
+   "read": "viewed-vs-swiped and APV both higher"
+  },
+  {
+   "id": "E10",
+   "variable": "human_voice",
+   "status": "BLOCKED: needs the user's own recorded voice; ask at the 7-day readout",
+   "read": "likes+comments per 1k >= 1.5x"
+  },
+  {
+   "id": "E11",
+   "variable": "posting time",
+   "status": "COVERED by the slot 1 vs slot 2 comparison; no new arm; ignore unless gap >= 3x"
+  },
+  {
+   "id": "E12",
+   "variable": "sibling_of_winner",
+   "status": "CONDITIONAL: only after a short beats 5x median; sibling goes in the next free slot of the same lane (rule 13)",
+   "read": "sibling >= 2x a new-topic short"
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-12-11",
+   "slot1_1230": {
+    "lane": "object",
+    "idea_id": "A91",
+    "hook": "How a flat metal disc becomes a soda can",
+    "format": "build",
+    "len_mode_s": 60,
+    "test_variable": "build_format",
+    "arm": "treatment",
+    "queue": 1
+   },
+   "slot2_1830": {
+    "lane": "people",
+    "idea_id": "B32",
+    "hook": "The skyscraper that was secretly fixed at night (1978)",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "loopback",
+    "arm": "treatment",
+    "queue": 1
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "slot1_1230": {
+    "lane": "people",
+    "idea_id": "B25",
+    "hook": "The jet that ran out of fuel.",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "warm_end",
+    "arm": "treatment",
+    "queue": 2
+   },
+   "slot2_1830": {
+    "lane": "object",
+    "idea_id": "A112",
+    "hook": "Zoom into your phone screen until the picture disappears",
+    "format": "zoom",
+    "len_mode_s": 20,
+    "test_variable": "silent_open",
+    "arm": "treatment",
+    "queue": 2
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "slot1_1230": {
+    "lane": "object",
+    "idea_id": "A122",
+    "hook": "Why do your coins have ridges on the edge?",
+    "format": "object_mystery",
+    "len_mode_s": 22,
+    "test_variable": "title_shape",
+    "arm": "control",
+    "queue": 3
+   },
+   "slot2_1830": {
+    "lane": "people",
+    "idea_id": "B01",
+    "hook": "He ignored the missile alarm.",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "caption_style",
+    "arm": "treatment",
+    "queue": 3
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "slot1_1230": {
+    "lane": "people",
+    "idea_id": "B27",
+    "hook": "The bridge that danced itself apart.",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "sfx_only",
+    "arm": "treatment",
+    "queue": 4
+   },
+   "slot2_1830": {
+    "lane": "object",
+    "idea_id": "A103",
+    "hook": "When does a breeze become a hurricane?",
+    "format": "escalation",
+    "len_mode_s": 20,
+    "test_variable": "len20",
+    "arm": "treatment",
+    "queue": 4
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "slot1_1230": {
+    "lane": "object",
+    "idea_id": "A149",
+    "hook": "Why your controller stick drifts",
+    "format": "gamer_tech",
+    "len_mode_s": 22,
+    "test_variable": "guess_number",
+    "arm": "treatment",
+    "queue": 5
+   },
+   "slot2_1830": {
+    "lane": "people",
+    "idea_id": "B24",
+    "hook": "He sold the Eiffel Tower. Twice.",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "debate_end",
+    "arm": "treatment",
+    "queue": 5
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "slot1_1230": {
+    "lane": "people",
+    "idea_id": "B04",
+    "hook": "He sold insulin for one dollar.",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "loopback",
+    "arm": "control",
+    "queue": 6
+   },
+   "slot2_1830": {
+    "lane": "object",
+    "idea_id": "A92",
+    "hook": "How a hole in the ground holds up a skyscraper",
+    "format": "build",
+    "len_mode_s": 60,
+    "test_variable": "build_format",
+    "arm": "treatment",
+    "queue": 6
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "slot1_1230": {
+    "lane": "object",
+    "idea_id": "A76",
+    "hook": "Why can't you tickle yourself?",
+    "format": "body",
+    "len_mode_s": 22,
+    "test_variable": "silent_open",
+    "arm": "control",
+    "queue": 7
+   },
+   "slot2_1830": {
+    "lane": "people",
+    "idea_id": "B19",
+    "hook": "He broke ribs before breaking Mach one.",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "warm_end",
+    "arm": "control",
+    "queue": 7
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "slot1_1230": {
+    "lane": "people",
+    "idea_id": "B29",
+    "hook": "The $125 million feet-and-metres mistake.",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "caption_style",
+    "arm": "control",
+    "queue": 8
+   },
+   "slot2_1830": {
+    "lane": "object",
+    "idea_id": "A41",
+    "hook": "Why do pen caps have a hole?",
+    "format": "object_mystery",
+    "len_mode_s": 22,
+    "test_variable": "title_shape",
+    "arm": "treatment",
+    "queue": 8
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "slot1_1230": {
+    "lane": "object",
+    "idea_id": "A104",
+    "hook": "When does a space rock become a planet-killer?",
+    "format": "escalation",
+    "len_mode_s": 20,
+    "test_variable": "len20",
+    "arm": "control",
+    "queue": 9
+   },
+   "slot2_1830": {
+    "lane": "people",
+    "idea_id": "B22",
+    "hook": "Gun sights accidentally invented Super Glue.",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "sfx_only",
+    "arm": "control",
+    "queue": 9
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "slot1_1230": {
+    "lane": "people",
+    "idea_id": "B21",
+    "hook": "A dog walk invented Velcro.",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "debate_end",
+    "arm": "treatment",
+    "queue": 10
+   },
+   "slot2_1830": {
+    "lane": "object",
+    "idea_id": "A142",
+    "hook": "Why your fingers wrinkle in water (it isn't waterlogging)",
+    "format": "body",
+    "len_mode_s": 22,
+    "test_variable": "guess_number",
+    "arm": "control",
+    "queue": 10
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "slot1_1230": {
+    "lane": "object",
+    "idea_id": "A93",
+    "hook": "How sand becomes a glass bottle",
+    "format": "build",
+    "len_mode_s": 60,
+    "test_variable": "build_format",
+    "arm": "treatment",
+    "queue": 11
+   },
+   "slot2_1830": {
+    "lane": "people",
+    "idea_id": "B33",
+    "hook": "The bridge that wobbled on opening day (2000)",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "loopback",
+    "arm": "treatment",
+    "queue": 11
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "slot1_1230": {
+    "lane": "people",
+    "idea_id": "B16",
+    "hook": "The first computer bug was a moth.",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "warm_end",
+    "arm": "treatment",
+    "queue": 12
+   },
+   "slot2_1830": {
+    "lane": "object",
+    "idea_id": "A42",
+    "hook": "Why do train tracks sit on rocks?",
+    "format": "object_mystery",
+    "len_mode_s": 22,
+    "test_variable": "build_format",
+    "arm": "control",
+    "queue": 12
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "slot1_1230": {
+    "lane": "object",
+    "idea_id": "A113",
+    "hook": "A mosquito's needle is actually six tools",
+    "format": "zoom",
+    "len_mode_s": 20,
+    "test_variable": "silent_open",
+    "arm": "treatment",
+    "queue": 13
+   },
+   "slot2_1830": {
+    "lane": "people",
+    "idea_id": "B14",
+    "hook": "The first X-ray was his wife's hand.",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "caption_style",
+    "arm": "treatment",
+    "queue": 13
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "slot1_1230": {
+    "lane": "people",
+    "idea_id": "B31",
+    "hook": "Why sea otters hold hands.",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "sfx_only",
+    "arm": "treatment",
+    "queue": 14
+   },
+   "slot2_1830": {
+    "lane": "object",
+    "idea_id": "A136",
+    "hook": "Why your seatbelt locks when you yank it",
+    "format": "mechanism",
+    "len_mode_s": 22,
+    "test_variable": "title_shape",
+    "arm": "control",
+    "queue": 14
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "slot1_1230": {
+    "lane": "object",
+    "idea_id": "A150",
+    "hook": "Blowing into game cartridges never fixed them",
+    "format": "gamer_tech",
+    "len_mode_s": 22,
+    "test_variable": "guess_number",
+    "arm": "treatment",
+    "queue": 15
+   },
+   "slot2_1830": {
+    "lane": "people",
+    "idea_id": "B12",
+    "hook": "Two minutes to land on a river.",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "debate_end",
+    "arm": "treatment",
+    "queue": 15
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "slot1_1230": {
+    "lane": "people",
+    "idea_id": "B07",
+    "hook": "The pigeon who saved a battalion.",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "loopback",
+    "arm": "control",
+    "queue": 16
+   },
+   "slot2_1830": {
+    "lane": "object",
+    "idea_id": "A105",
+    "hook": "When does hail become dangerous?",
+    "format": "escalation",
+    "len_mode_s": 20,
+    "test_variable": "len20",
+    "arm": "treatment",
+    "queue": 16
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "slot1_1230": {
+    "lane": "object",
+    "idea_id": "A123",
+    "hook": "How road cats eyes clean themselves",
+    "format": "object_mystery",
+    "len_mode_s": 22,
+    "test_variable": "title_shape",
+    "arm": "treatment",
+    "queue": 17
+   },
+   "slot2_1830": {
+    "lane": "people",
+    "idea_id": "B08",
+    "hook": "The bear that joined the army.",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "warm_end",
+    "arm": "control",
+    "queue": 17
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "slot1_1230": {
+    "lane": "people",
+    "idea_id": "B15",
+    "hook": "They flipped a coin to fly first.",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "caption_style",
+    "arm": "control",
+    "queue": 18
+   },
+   "slot2_1830": {
+    "lane": "object",
+    "idea_id": "A162",
+    "hook": "When your cat slow-blinks at you, it's saying this",
+    "format": "pov",
+    "len_mode_s": 18,
+    "test_variable": "object_pov",
+    "arm": "treatment",
+    "queue": 18
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "slot1_1230": {
+    "lane": "object",
+    "idea_id": "A52",
+    "hook": "Why do woodpeckers never get concussions?",
+    "format": "animal",
+    "len_mode_s": 22,
+    "test_variable": "silent_open",
+    "arm": "control",
+    "queue": 19
+   },
+   "slot2_1830": {
+    "lane": "people",
+    "idea_id": "B18",
+    "hook": "One officer stopped a nuclear torpedo.",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "sfx_only",
+    "arm": "control",
+    "queue": 19
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "slot1_1230": {
+    "lane": "people",
+    "idea_id": "B13",
+    "hook": "He rode a rocket sled.",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "comedy_derail",
+    "arm": "treatment",
+    "queue": 20
+   },
+   "slot2_1830": {
+    "lane": "object",
+    "idea_id": "A108",
+    "hook": "When does an earthquake become destructive?",
+    "format": "escalation",
+    "len_mode_s": 20,
+    "test_variable": "len20",
+    "arm": "control",
+    "queue": 20
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "slot1_1230": {
+    "lane": "object",
+    "idea_id": "A163",
+    "hook": "What your dog smells when you walk in",
+    "format": "pov",
+    "len_mode_s": 18,
+    "test_variable": "object_pov",
+    "arm": "treatment",
+    "queue": 21
+   },
+   "slot2_1830": {
+    "lane": "people",
+    "idea_id": "B11",
+    "hook": "The dogs that ran the serum.",
+    "format": "story",
+    "len_mode_s": 34,
+    "test_variable": "comedy_derail",
+    "arm": "treatment",
+    "queue": 21
+   }
+  }
+ ]
+}

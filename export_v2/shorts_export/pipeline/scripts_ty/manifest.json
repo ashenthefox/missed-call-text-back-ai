@@ -1,0 +1,69 @@
+{
+ "lane": "object",
+ "test_group": "A",
+ "look_id": "L4-sunset-gold",
+ "hero": "old_tyre",
+ "answer_key": "carbon black",
+ "demo_shot": {
+  "desc": "S9: top-down split; pale tire wears down to 70% while the black tire holds, bars 1x vs 10x",
+  "start_s": 13.67,
+  "seconds": 2.53
+ },
+ "facts": [
+  {
+   "claim": "Natural rubber is off-white and early car tires were white/pale",
+   "sources": [
+    "https://www.mentalfloss.com/article/586576/reason-why-car-tires-are-black",
+    "https://thedrive.com/news/why-car-tires-are-black",
+    "https://jalopnik.com/heres-why-tires-are-black-1828925177"
+   ]
+  },
+  {
+   "claim": "Carbon black (soot) turns tires black",
+   "sources": [
+    "https://www.goodyear.com/en-US/learn/tire-basics/why-are-tires-black",
+    "https://ane.capitalone.com/cars/learn/finding-the-right-car/the-reason-why-tires-are-black/2775",
+    "https://jalopnik.com/heres-why-tires-are-black-1828925177"
+   ]
+  },
+  {
+   "claim": "A tire without carbon black would likely last about 5,000 miles or less",
+   "sources": [
+    "https://www.goodyear.com/en-US/learn/tire-basics/why-are-tires-black",
+    "https://www.mentalfloss.com/transportation/cars-trucks/reason-why-car-tires-are-black"
+   ]
+  },
+  {
+   "claim": "Michelin: carbon black produced a tenfold increase in wear resistance",
+   "sources": [
+    "https://thetiredigest.michelin.com/an-unknown-object-the-tire",
+    "https://jalopnik.com/heres-why-tires-are-black-1828925177",
+    "https://www.mentalfloss.com/article/586576/reason-why-car-tires-are-black"
+   ]
+  },
+  {
+   "claim": "Carbon black draws heat away from tread and belts and protects against UV",
+   "sources": [
+    "https://ane.capitalone.com/cars/learn/finding-the-right-car/the-reason-why-tires-are-black/2775",
+    "https://www.goodyear.com/en-US/learn/tire-basics/why-are-tires-black",
+    "https://www.mentalfloss.com/transportation/cars-trucks/reason-why-car-tires-are-black"
+   ]
+  },
+  {
+   "claim": "Carbon black is up to about thirty percent of a tire (Michelin 25-30% of the rubber composition; Orion 20-30% of a tire's mass)",
+   "sources": [
+    "https://thetiredigest.michelin.com/an-unknown-object-the-tire",
+    "https://orioncarbons.com/?p=804",
+    "https://www.tyrenews.co.uk/news/carbon-black-selection-gains-importance-in-sustainable-tyre-manufacturing"
+   ]
+  },
+  {
+   "claim": "The white stripe on whitewall tires uses a compound without carbon black",
+   "sources": [
+    "https://www.goodyear.com/en-US/learn/tire-basics/why-are-tires-black",
+    "https://jalopnik.com/1830469690"
+   ]
+  }
+ ],
+ "numbers_verified_twice": true
+}

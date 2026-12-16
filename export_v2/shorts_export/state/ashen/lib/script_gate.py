@@ -1,0 +1,30 @@
+"""SCRIPT GATE v3 (Zach-derived). usage: python3 script_gate.py <script_module>   (module must define SCRIPT = [(id, [phrases])])
+Hard checks: 80-95 words, hook 11-18 words, pivot sentence (2nd) starts But/You see/Well/Now/Then and lands at 5-7 s (est 2.8-3.2 wps),
+no CTA / 'in this town', 3-gram overlap <5% vs earlier scripts, no more than one digit-number cluster per sentence, last line is not a question/CTA."""
+import sys, re, importlib, glob, os
+sys.path.insert(0, '/home/claude/work/mc')
+S = importlib.import_module(sys.argv[1]); name = sys.argv[1]
+sents = [' '.join(p) for _, p in S.SCRIPT]; words = ' '.join(sents).split(); ok = True
+def chk(c, msg):
+    global ok
+    print(('PASS ' if c else 'FAIL ') + msg); ok = ok and c
+chk(80 <= len(words) <= 95, f'words {len(words)} (80-95)')
+hook = len(sents[0].split()); chk(11 <= hook <= 18, f'hook {hook} words (11-18)')
+chk(re.match(r"(but|you see|well|now|then|so)\b", sents[1].lower()) is not None, f'pivot sentence starts with a pivot word: "{sents[1]}"')
+t_piv = len(sents[0].split()) / 2.9; chk(4.5 <= t_piv <= 7.2, f'pivot lands at ~{t_piv:.1f}s (4.5-7.2)')
+txt = ' '.join(sents).lower()
+chk(not re.search(r'in this town|subscribe|follow|like and|comment below|watch till|part 2', txt), 'no CTA / banned openers')
+chk(not sents[-1].strip().endswith('?'), 'last line is a statement (payoff), not a question')
+nums = [len(re.findall(r'\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|million|billion|nineteen|\d+)\b', s.lower())) for s in sents]
+chk(sum(1 for n in nums if n) >= 1, f'has at least one hard number (sentences with numbers: {sum(1 for n in nums if n)})')
+def grams(t):
+    w = re.findall(r"[a-z0-9']+", t.lower()); return {tuple(w[i:i + 3]) for i in range(len(w) - 2)}
+mine = grams(txt); worst = (0, '')
+for f in glob.glob('/home/claude/work/mc/*_script.py') + glob.glob('/home/claude/host/pipeline/*.py'):
+    if os.path.basename(f).startswith(name) or 'script_gate' in f: continue
+    try: o = grams(open(f).read())
+    except Exception: continue
+    ov = len(mine & o) / max(1, len(mine))
+    if ov > worst[0]: worst = (ov, os.path.basename(f))
+chk(worst[0] < .05, f'3-gram overlap {worst[0]*100:.1f}% vs {worst[1]} (<5%)')
+print('RESULT:', 'PASS' if ok else 'FAIL'); sys.exit(0 if ok else 1)

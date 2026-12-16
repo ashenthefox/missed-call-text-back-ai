@@ -1,0 +1,26 @@
+{
+ "note": "One row per published Ashen short plus scan failures. Weekly scan fills metrics.",
+ "rows": [
+  {
+   "slug": "first-computer-bug",
+   "video_id": "fuYXOeDrsuI",
+   "publish": "2026-12-14",
+   "trend_type": "evergreen_fact",
+   "length_s": 32.7,
+   "hook": "payoff-first fact",
+   "structure": "timeline",
+   "metrics": null
+  },
+  {
+   "slug": "ice-caves-blue",
+   "video_id": "rY3ETS4_tqI (v2; old K6z4MlA56AM to be deleted by user)",
+   "publish": "2026-12-15",
+   "trend_type": "real_story_behind_trend",
+   "length_s": 35.4,
+   "hook": "payoff-first (Blue.)",
+   "structure": "myth-bust+cutaway",
+   "trend": "Minecraft Deep Freeze ice caves",
+   "metrics": null
+  }
+ ]
+}

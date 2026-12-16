@@ -1,0 +1,84 @@
+{
+ "updated": "2026-12-13",
+ "note": "Weekly scan 1 done 2026-12-13. q1 used (ice caves), q2 KFC Japan Dec 22-24, q3 wombat (not within 14 days of the poop short). Remaining slots filled by the daily mini-scan.",
+ "items": [
+  {
+   "id": "q1",
+   "trend": "Minecraft Deep Freeze update (ice caves)",
+   "trend_type": "real_story_behind_trend",
+   "window_end": "2026-12-22",
+   "angle": "a real ice-cave / glacier-cave fact told inside the new Minecraft ice cave",
+   "fact": "Glacier ice is blue because pressure squeezes out air bubbles and the dense ice absorbs red light (USGS, WHOI, Alaska Science Forum, NASA Earthdata). Snow is white from air bubbles scattering all colours (WHOI, UTMSI). Eisriesenwelt, Austria: largest ice cave, 42 km, only first ~1 km has ice (Wikipedia, salzburg.info, abtenau-info). Iceland glacier caves usually last a single winter (Petzl, bustravel.is).",
+   "status": "used",
+   "checklist_est": "6/8 (verify)",
+   "slug": "ice-caves-blue",
+   "title": "Why Real Ice Caves Glow Blue \ud83e\uddca",
+   "structure": "myth-bust+cutaway",
+   "checklist": "7/8 (rising: game drop 5 days ago; 16-25 fit; supply gap unverified; fact: yes; format: yes; copyright clean; cold-understandable; loop)",
+   "sources": [
+    "https://www.usgs.gov/faqs/why-glacier-ice-blue",
+    "https://www.whoi.edu/know-your-ocean/did-you-know/why-is-glacier-ice-blue",
+    "https://www.gi.alaska.edu/alaska-science-forum/blue-snow-and-ice",
+    "https://www.salzburg.info/en/sights/excursions/ice-caves-in-werfen",
+    "https://en.wikipedia.org/wiki/Eisriesenwelt",
+    "https://www.petzl.com/INT/en/Sport/News/2020-3-23/Exploring-a-glacier-cave-in-Iceland"
+   ],
+   "used_on": "2026-12-13"
+  },
+  {
+   "id": "q2",
+   "trend": "KFC Japan Christmas (seasonal)",
+   "trend_type": "seasonal_fact",
+   "window_end": "2026-12-24",
+   "angle": "true origin of Japan eating KFC at Christmas, told in a Minecraft town",
+   "fact": "KFC's first Japan outlet opened in Nagoya in 1970; the national 'Kurisumasu ni wa Kentakkii' (Kentucky for Christmas) campaign launched in 1974 with a bucket and wine combo; origin stories conflict (a customer who could not find turkey vs a manager's idea) so script only the 1970 / 1974 / campaign facts (Smithsonian, KFC global, AP/Fortune, CNN, Atlas Obscura).",
+   "status": "used",
+   "checklist_est": "6/8 (verify)",
+   "slug": "kfc-japan-christmas",
+   "title_idea": "Why Japan Eats KFC On Christmas \ud83c\udf57",
+   "checklist": "7/8 (seasonal rising to Dec 24; 16-25 fit; fact yes; format yes; clean; cold-understandable; loop; supply gap unverified)",
+   "video_id": "siXZ1boaN84"
+  },
+  {
+   "id": "q3",
+   "trend": "Evergreen science: wombat cube poop",
+   "trend_type": "evergreen_fact",
+   "window_end": "2027-12-31",
+   "angle": "how a round intestine makes cubes: 2 stiff and 2 soft sections, 40,000 contractions",
+   "fact": "Wombats are the only known animals that poop cubes; the anus is round, the cube forms in the intestine; intestine up to about 9 m; corners sharpen over about 40,000 contractions; up to about 100 per night; cubes stack on logs and rocks to mark territory (PBS Nova, Smithsonian, Science News, Slate, Guardian).",
+   "status": "verified",
+   "checklist_est": "6/8 (verify)",
+   "slug": "wombat-cubes",
+   "title_idea": "Why Wombats Poop Cubes \ud83d\udfeb",
+   "checklist": "6/8 (evergreen; poop-category repeat risk: do not follow the poop short within 14 days)"
+  },
+  {
+   "id": "q4",
+   "trend": "Roblox fastest-growing games (DONT SPLASH, etc.)",
+   "trend_type": "trend_but_real_history",
+   "window_end": "2026-12-20",
+   "angle": "WATCH ONLY: use only if a true history/science fact fits (e.g. real physics of splashes)",
+   "fact": null,
+   "status": "watch",
+   "checklist_est": "5/8",
+   "note": "ggrecon Nov 2 2026: DONT SPLASH ~10M visits/day in first 17 days; no verified fact angle yet"
+  },
+  {
+   "id": "q5",
+   "trend": "New Year's Eve ball drop",
+   "trend_type": "seasonal_fact",
+   "status": "used",
+   "slug": "new-years-ball-drop",
+   "video_id": "0Rr_bGHv_dk",
+   "used_on": "2026-12-14"
+  }
+ ],
+ "evergreen_reserve": [
+  "Great Stink 1858",
+  "jeans watch pocket",
+  "gas smell mercaptan",
+  "108 baseball stitches",
+  "Great Meme Reset nostalgia (needs fact)"
+ ],
+ "scan": "weekly-1 2026-12-13: search results for fresh 16-25 meme/Shorts trends were thin (mostly 2025 pages); Great Meme Reset confirmed as counter-brainrot trend; skibidi called no longer fresh; Roblox DONT SPLASH fastest-growing new game (Nov 2026); Minecraft Deep Freeze live Dec 8."
+}

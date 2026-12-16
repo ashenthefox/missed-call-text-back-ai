@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-09",
+ "source": "Windsor youtube get_data, last_30d",
+ "audience_pct_by_age_gender": {
+  "13-17": {
+   "f": 4.0,
+   "m": 14.6
+  },
+  "18-24": {
+   "f": 3.4,
+   "m": 11.3
+  },
+  "25-34": {
+   "f": 7.2,
+   "m": 19.3
+  },
+  "35-44": {
+   "f": 11.3,
+   "m": 13.3
+  },
+  "45-54": {
+   "f": 4.4,
+   "m": 6.9
+  },
+  "55-64": {
+   "f": 0.8,
+   "m": 1.4
+  },
+  "65+": {
+   "f": 0.7,
+   "m": 1.1
+  }
+ },
+ "derived": {
+  "age_13_24_pct": 33.6,
+  "age_13_17_pct": 18.8,
+  "male_pct": 67.9,
+  "female_pct": 31.8
+ },
+ "per_video_30d": [
+  [
+   "Secret Code On Fire Hydrants",
+   2495,
+   23.1,
+   86.0,
+   24,
+   0,
+   1,
+   2
+  ],
+  [
+   "Oil Barrels 42 Gallons",
+   1398,
+   20.2,
+   55.8,
+   18,
+   0,
+   1,
+   1
+  ],
+  [
+   "Manhole Covers Round",
+   31876,
+   25.1,
+   100.1,
+   389,
+   3,
+   4,
+   11
+  ],
+  [
+   "Airplane Windows Hole",
+   1237,
+   20.2,
+   82.5,
+   18,
+   0,
+   1,
+   0
+  ],
+  [
+   "Lightbulb Never Died",
+   1194,
+   20.9,
+   59.7,
+   16,
+   0,
+   0,
+   0
+  ],
+  [
+   "Ducks Crossed Ocean",
+   1234,
+   27.3,
+   90.7,
+   12,
+   0,
+   0,
+   1
+  ],
+  [
+   "Candy Bar Microwaves",
+   1123,
+   35.3,
+   79.2,
+   13,
+   0,
+   0,
+   0
+  ]
+ ],
+ "columns": [
+  "video",
+  "views",
+  "avg_view_s",
+  "avg_view_pct",
+  "likes",
+  "shares",
+  "comments",
+  "subs_gained"
+ ]
+}

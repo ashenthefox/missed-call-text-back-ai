@@ -1,0 +1,204 @@
+[
+ {
+  "date": "2026-12-09",
+  "slug": "too-sigma-for-gravity",
+  "title": "Too Sigma For Gravity \ud83d\uddff",
+  "series": "too_sigma",
+  "length_s": 10.4,
+  "file": "shorts/2026-12-09_too-sigma-for-gravity.mp4",
+  "publish_at": "2026-12-10T01:30:00Z",
+  "video_id": "El-IzIE7Nws",
+  "gate": {
+   "fps": 60,
+   "lufs": -14.8,
+   "tp": -1.5,
+   "loop_seam": "frame1~frame312 matched"
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "nobody-can-poop",
+  "title": "In This Town, Nobody Can Poop \ud83d\udc80",
+  "series": "in_this_town",
+  "length_s": 63.2,
+  "file": "shorts/2026-12-11_nobody-can-poop.mp4",
+  "publish_at": "2026-12-11T23:30:00Z",
+  "video_id": "bzHuWR3r0gg",
+  "gate": {
+   "fps": 30,
+   "res": "1080x1920",
+   "lufs": -14.0,
+   "tp": -1.3,
+   "voice_wps_overall": 3.65
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "skibidi-only",
+  "title": "In This Town, Nobody Can Say Anything But Skibidi \ud83d\udc80",
+  "series": "in_this_town",
+  "length_s": 64.8,
+  "file": "shorts/2026-12-11_skibidi-only.mp4",
+  "publish_at": "2026-12-12T23:30:00Z",
+  "video_id": "Pjhq20QZRyE",
+  "gate": {
+   "fps": 30,
+   "res": "1080x1920",
+   "lufs": -14.0,
+   "tp": -1.2,
+   "voice_wps_overall": 3.65
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "lies-shrink",
+  "title": "IN THIS TOWN, EVERY LIE MAKES YOU SMALLER!!!",
+  "series": "in_this_town",
+  "length_s": 67.4,
+  "file": "shorts/2026-12-11_lies-shrink.mp4",
+  "publish_at": "2026-12-13T23:30:00Z",
+  "video_id": "c9rSSQbogRk",
+  "gate": {
+   "fps": 30,
+   "res": "1080x1920",
+   "lufs": -14.0,
+   "tp": -1.4,
+   "voice": "user_clone_chatterbox"
+  }
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "first-computer-bug",
+  "title": "THE FIRST COMPUTER BUG WAS A REAL BUG!!!",
+  "series": "hybrid_facts",
+  "length_s": 32.7,
+  "file": "shorts/2026-12-13_first-computer-bug.mp4",
+  "publish_at": "2026-12-21T23:30:00Z",
+  "video_id": "fuYXOeDrsuI",
+  "gate": {
+   "fps": 30,
+   "res": "1080x1920",
+   "lufs": -14.0,
+   "voice": "user_clone_chatterbox_clarity_v2"
+  },
+  "note": "rescheduled 2026-12-16 via Windsor (was stuck private / slot collision)"
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "ice-caves-blue",
+  "title": "Why Real Ice Caves Glow Blue \ud83e\uddca",
+  "series": "hybrid_facts",
+  "trend": "Minecraft Deep Freeze ice caves",
+  "length_s": 35.4,
+  "file": "shorts/2026-12-13_ice-caves-blue.mp4",
+  "publish_at": "2026-12-15T23:30:00Z",
+  "video_id": "K6z4MlA56AM",
+  "gate": {
+   "fps": 30,
+   "res": "1080x1920",
+   "lufs": -13.9,
+   "voice": "user_clone_chatterbox_clarity_v2"
+  },
+  "note": "SUPERSEDED by rY3ETS4_tqI (ShoeBilly voice); user deletes this one in Studio"
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "ice-caves-blue-v2",
+  "title": "Why Real Ice Caves Glow Blue \ud83e\uddca",
+  "series": "hybrid_facts",
+  "trend": "Minecraft Deep Freeze ice caves",
+  "length_s": 35.6,
+  "file": "shorts/2026-12-13_ice-caves-blue-v2.mp4",
+  "publish_at": "2026-12-22T23:30:00Z",
+  "video_id": "rY3ETS4_tqI",
+  "gate": {
+   "fps": 30,
+   "res": "1080x1920",
+   "lufs": -14.0,
+   "voice": "shoebilly_default_chatterbox_clarity_v2"
+  },
+  "note": "rescheduled 2026-12-16 via Windsor (was stuck private / slot collision)"
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "kfc-japan-christmas",
+  "title": "Why Japan Eats KFC On Christmas \ud83c\udf57",
+  "series": "hybrid_facts",
+  "trend": "KFC Japan Christmas (queue q2)",
+  "length_s": 30.2,
+  "file": "shorts/2026-12-13_kfc-japan-christmas.mp4",
+  "publish_at": "2026-12-16T23:30:00Z",
+  "video_id": "siXZ1boaN84",
+  "gate": {
+   "fps": 30,
+   "res": "1080x1920",
+   "lufs": -15.4,
+   "tp": -2.8,
+   "voice": "shoebilly_default_chatterbox_clarity_v2",
+   "pipeline": "v10_zach",
+   "qa_v3": "PASS",
+   "voice_gate_worst10": 0.566,
+   "note": "whisper transcript word-perfect; low gate score from Kentucky/chicken/60"
+  },
+  "note": "user unscheduled to private 2026-12-14 (clean explainer test)"
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "christmas-lights-shunt",
+  "title": "Why Christmas Lights Stay On When One Dies \ud83c\udf84",
+  "series": "sb3d_explainer",
+  "trend": "Christmas lights (seasonal)",
+  "length_s": 29.2,
+  "file": "shorts/2026-12-14_christmas-lights-shunt.mp4",
+  "publish_at": "2026-12-15T23:30:00Z",
+  "video_id": "wNvk9xkCzVw",
+  "gate": {
+   "fps": 60,
+   "res": "540x960",
+   "lufs": -16.0,
+   "tp": -1.1,
+   "voice": "shoebilly_default_chatterbox",
+   "gate60": "PASS"
+  },
+  "note": "TEST: ShoeBilly-style explainer on Ashen; Ashen Shorts-feed baseline ~10 views/short; ShoeBilly seed ~1.2k. Read at 24h/72h."
+ },
+ {
+  "video_id": "0Rr_bGHv_dk",
+  "title": "Why A Giant Ball Drops On New Year's Eve \ud83c\udf86",
+  "publish_at": "2026-12-20T23:30:00Z",
+  "series": "sb3d_explainer",
+  "slug": "new-years-ball-drop",
+  "gate": "PASS",
+  "note": "rescheduled 2026-12-16 via Windsor (was stuck private / slot collision)"
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "spray-can-rattle",
+  "title": "Why Spray Paint Cans Have A Ball Inside \ud83c\udfa8",
+  "publish_at": "2026-12-17T23:30:00Z",
+  "video_id": "PhBxTf_NWf4",
+  "gate": "gate60 GATE_V9 all PASS; 60fps 27.6s -16.5 LUFS peak -1.8",
+  "note": "",
+  "series": "sb3d_explainer"
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "baseball-stitches",
+  "title": "Why Baseballs Have 108 Red Stitches",
+  "publish_at": "2026-12-18T23:30:00Z",
+  "video_id": "9LMs18ZtFGc",
+  "gate": "GATE_V9 all PASS, black=0, -16.6 LUFS, peak -1.9",
+  "note": "",
+  "series": "sb3d_explainer"
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "propane-smell",
+  "title": "Why Propane Smells Like Rotten Eggs",
+  "publish_at": "2026-12-19T23:30:00Z",
+  "video_id": "Tdzc0vZgRfE",
+  "gate": "GATE_V9 all PASS, black=0, -16.6 LUFS, peak -2.0",
+  "note": "",
+  "series": "sb3d_explainer"
+ }
+]

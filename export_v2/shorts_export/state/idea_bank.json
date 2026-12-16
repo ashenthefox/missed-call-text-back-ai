@@ -1,0 +1,6236 @@
+[
+ {
+  "id": "A01",
+  "lane": "object",
+  "hook": "Why do baseballs have stitches?",
+  "answer": "108 double-stitched red seams hold the cover on and give the ball its grip and spin",
+  "demo_shot": "a fastball's seams catch air and the ball curves",
+  "hero": "baseball_01",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 2,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 19,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "MLB",
+   "Rawlings"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "A02",
+  "lane": "object",
+  "hook": "Why do soccer balls have patches?",
+  "answer": "Twelve pentagons and twenty hexagons make a near-sphere out of flat panels",
+  "demo_shot": "flat panels fold up into the ball",
+  "hero": "football",
+  "model_ok": true,
+  "scores": {
+   "visual": 2,
+   "hook": 2,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 18,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "FIFA",
+   "Britannica"
+  ],
+  "risk": "confirm the football model is a soccer ball",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "A03",
+  "lane": "object",
+  "hook": "Why does a tape measure hook wobble?",
+  "answer": "It is loose by exactly the hook's thickness so inside and outside readings both come out right",
+  "demo_shot": "hook slides in for an outside edge, out for an inside edge",
+  "hero": "measuring_tape_01",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 2,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 20,
+  "famous_bonus": 1,
+  "sources_to_check": [
+   "Stanley",
+   "engineering explainer"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "used",
+  "pitched": "2026-12-05",
+  "used": "2026-12-07"
+ },
+ {
+  "id": "A04",
+  "lane": "object",
+  "hook": "Why do smoke alarms chirp at night?",
+  "answer": "Cold night air drops the battery voltage below the alarm's low-battery threshold",
+  "demo_shot": "battery voltage bar sags as the temperature falls",
+  "hero": "fire_alarm",
+  "model_ok": false,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 2,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 2
+  },
+  "total": 19,
+  "famous_bonus": 1,
+  "sources_to_check": [
+   "NFPA",
+   "alarm maker FAQ"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05",
+  "note": "hero fire_alarm is a wall pull station, not a smoke alarm; needs a different hero"
+ },
+ {
+  "id": "A05",
+  "lane": "object",
+  "hook": "Why are tires black?",
+  "answer": "Carbon black is mixed into the rubber to make it strong and heat-resistant",
+  "demo_shot": "a pale rubber ring turns black and survives a wear test",
+  "hero": "old_tyre",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 2,
+   "verifiable": 2,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 19,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "tire maker",
+   "ACS"
+  ],
+  "risk": "check the 1912 claim before using",
+  "verified": false,
+  "status": "used",
+  "pitched": "2026-12-05",
+  "used": "2026-12-10 slot 2"
+ },
+ {
+  "id": "A06",
+  "lane": "object",
+  "hook": "Why do highway barriers look like that?",
+  "answer": "The sloped base lifts a car's tires so it slides along the wall instead of smashing it",
+  "demo_shot": "a tire rides up the slope and the car turns parallel",
+  "hero": "concrete_road_barrier",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 2,
+   "verifiable": 2,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 18,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "FHWA",
+   "NJDOT"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "A07",
+  "lane": "object",
+  "hook": "Why do power lines have orange balls?",
+  "answer": "They make the wires visible to low-flying aircraft",
+  "demo_shot": "a plane's view: invisible wire, then bright balls appear",
+  "hero": "modular_electricity_poles",
+  "model_ok": true,
+  "scores": {
+   "visual": 2,
+   "hook": 2,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 18,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "FAA",
+   "utility"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "A08",
+  "lane": "object",
+  "hook": "Why are some streetlights orange?",
+  "answer": "Sodium lamps give a lot of light for little power and spare astronomers' skies",
+  "demo_shot": "orange vs white light spectrum over a street",
+  "hero": "street_lamp_02",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 2,
+   "verifiable": 2,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 19,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "Flagstaff dark-sky",
+   "IDA"
+  ],
+  "risk": "ok",
+  "verified": true,
+  "status": "used",
+  "pitched": "2026-12-05",
+  "used": "2026-12-09"
+ },
+ {
+  "id": "A09",
+  "lane": "object",
+  "hook": "Thousands of ducks crossed the ocean.",
+  "answer": "A 1992 container spill sent 28,800 bath toys drifting and mapped ocean currents",
+  "demo_shot": "ducks scatter across a map of the Pacific",
+  "hero": "rubber_duck_toy",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 2,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 20,
+  "famous_bonus": 1,
+  "sources_to_check": [
+   "NOAA",
+   "Ebbesmeyer interviews"
+  ],
+  "risk": "count and year need two sources",
+  "verified": false,
+  "status": "used",
+  "pitched": "2026-12-05",
+  "used": "2026-12-05",
+  "slug": "rubber-ducks-ocean-1992"
+ },
+ {
+  "id": "A10",
+  "lane": "object",
+  "hook": "Why does a spray can rattle?",
+  "answer": "A steel ball inside mixes the settled pigment back into the paint",
+  "demo_shot": "the ball shakes the paint from clear to uniform colour",
+  "hero": "spray_paint_bottles",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 2,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 19,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "can maker",
+   "chemistry reference"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "A11",
+  "lane": "object",
+  "hook": "Why are bananas curved?",
+  "answer": "They grow upward toward light, bending against gravity",
+  "demo_shot": "a banana hand grows and bends toward the sun",
+  "hero": "bananas",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 2,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 20,
+  "famous_bonus": 1,
+  "sources_to_check": [
+   "botany source",
+   "grower association"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "A12",
+  "lane": "object",
+  "hook": "Why do onions make you cry?",
+  "answer": "Cutting releases a gas that reacts with your eye's moisture",
+  "demo_shot": "sliced onion releases a cloud that reaches an eye",
+  "hero": "yellow_onion",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 2,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 2
+  },
+  "total": 18,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "ACS",
+   "Science 2002 study"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "A13",
+  "lane": "object",
+  "hook": "Why does cooking gas smell like eggs?",
+  "answer": "Gas is naturally odorless; companies add a smelly chemical so leaks are noticed",
+  "demo_shot": "clear gas cloud turns visible yellow when scent is added",
+  "hero": "propane_tank",
+  "model_ok": true,
+  "scores": {
+   "visual": 2,
+   "hook": 2,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 2
+  },
+  "total": 17,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "NPGA",
+   "PHMSA"
+  ],
+  "risk": "do not mention the 1937 disaster",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "A14",
+  "lane": "object",
+  "hook": "Why do ad clocks say ten ten?",
+  "answer": "The hands frame the logo and look like a smile",
+  "demo_shot": "hands sweep to ten ten around a logo",
+  "hero": "wall_clock",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 1,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 19,
+  "famous_bonus": 1,
+  "sources_to_check": [
+   "watchmaker statements",
+   "design history"
+  ],
+  "risk": "origin is contested: skip unless two firm sources",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "A15",
+  "lane": "object",
+  "hook": "The moon rock that was just wood.",
+  "answer": "A museum's prized moon rock was found to be petrified wood",
+  "demo_shot": "a rock cracks open to wood grain",
+  "hero": "moon_rock_01",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 1,
+   "oneimg": 3
+  },
+  "total": 19,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "Reuters",
+   "Rijksmuseum"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "A16",
+  "lane": "object",
+  "hook": "Why do screwdrivers slip out?",
+  "answer": "The cross was designed so the driver slips out before overtightening",
+  "demo_shot": "driver slips out at the torque limit",
+  "hero": "screwdriver",
+  "model_ok": true,
+  "scores": {
+   "visual": 2,
+   "hook": 2,
+   "verifiable": 2,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 2
+  },
+  "total": 16,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "Phillips history",
+   "engineering source"
+  ],
+  "risk": "screw is procedural, partial",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "A17",
+  "lane": "object",
+  "hook": "Why is snooze exactly nine minutes?",
+  "answer": "Early clock gears forced a near-ten-minute delay that stuck",
+  "demo_shot": "gear tooth count drives the delay",
+  "hero": "alarm_clock_01",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 1,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 2
+  },
+  "total": 17,
+  "famous_bonus": 1,
+  "sources_to_check": [
+   "clock history",
+   "clockmaker"
+  ],
+  "risk": "contested: skip unless two firm sources",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "A18",
+  "lane": "object",
+  "hook": "Why do jeans have a tiny pocket?",
+  "answer": "It was built to hold a pocket watch",
+  "demo_shot": "a pocket watch slides into the jeans pocket",
+  "hero": "vintage_pocket_watch",
+  "model_ok": true,
+  "scores": {
+   "visual": 2,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 20,
+  "famous_bonus": 1,
+  "sources_to_check": [
+   "Levi's archive",
+   "fashion history"
+  ],
+  "risk": "jeans are procedural, partial",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "A19",
+  "lane": "object",
+  "hook": "Red, right, returning: what is it?",
+  "answer": "Keep red marker buoys on your right when heading into harbor",
+  "demo_shot": "a boat passes red and green buoys",
+  "hero": "ocean_buoy",
+  "model_ok": true,
+  "scores": {
+   "visual": 2,
+   "hook": 2,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 1,
+   "oneimg": 2
+  },
+  "total": 15,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "US Coast Guard",
+   "NOAA"
+  ],
+  "risk": "low score on recognition",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "A20",
+  "lane": "object",
+  "hook": "Why are wrenches angled?",
+  "answer": "The fifteen-degree head lets you flip the wrench in a tight space",
+  "demo_shot": "wrench flips to take two bites on a bolt",
+  "hero": "combination_wrench",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 2,
+   "verifiable": 2,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 3
+  },
+  "total": 17,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "tool maker",
+   "engineering source"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "B01",
+  "lane": "people",
+  "hook": "He ignored the missile alarm.",
+  "answer": "Stanislav Petrov judged a 1983 launch warning a false alarm and did not report it",
+  "demo_shot": "console flashes red, he waits, nothing arrives",
+  "hero": "vintage_spacecraft_instrument",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 2
+  },
+  "total": 19,
+  "famous_bonus": 1,
+  "sources_to_check": [
+   "BBC",
+   "Arms Control Association"
+  ],
+  "risk": "no tragedy: stress the false alarm and the sunlight-on-clouds cause",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05",
+  "queue_rank": 3,
+  "plan_date": "2026-12-13",
+  "planned_test": {
+   "variable": "caption_style",
+   "arm": "treatment"
+  },
+  "format": "story",
+  "len_mode_s": 34
+ },
+ {
+  "id": "B02",
+  "lane": "people",
+  "hook": "A square peg, a round hole.",
+  "answer": "Apollo 13's crew built a CO2 filter adapter from bags, tape and cardboard",
+  "demo_shot": "square cartridge adapts to a round socket",
+  "hero": "vintage_spacecraft_instrument",
+  "model_ok": true,
+  "scores": {
+   "visual": 2,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 20,
+  "famous_bonus": 1,
+  "sources_to_check": [
+   "NASA",
+   "NASA oral history"
+  ],
+  "risk": "cartridge is procedural, partial",
+  "verified": false,
+  "status": "used",
+  "pitched": "2026-12-05",
+  "used": "2026-12-07"
+ },
+ {
+  "id": "B03",
+  "lane": "people",
+  "hook": "He drank bacteria on purpose.",
+  "answer": "Barry Marshall swallowed H. pylori to prove it causes ulcers and won a Nobel",
+  "demo_shot": "flask raised, drunk; microscope slide shows the bug",
+  "hero": "chemistry_set",
+  "model_ok": true,
+  "scores": {
+   "visual": 2,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 2
+  },
+  "total": 18,
+  "famous_bonus": 1,
+  "sources_to_check": [
+   "Nobel Prize org",
+   "NIH"
+  ],
+  "risk": "history only, no medical advice",
+  "verified": true,
+  "status": "used",
+  "pitched": "2026-12-05",
+  "used": "2026-12-10"
+ },
+ {
+  "id": "B04",
+  "lane": "people",
+  "hook": "He sold insulin for one dollar.",
+  "answer": "Banting, Best and Collip each sold the insulin patent for one dollar",
+  "demo_shot": "coin changes hands, vial lines up",
+  "hero": "vintage_microscope",
+  "model_ok": true,
+  "scores": {
+   "visual": 2,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 2
+  },
+  "total": 18,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "University of Toronto",
+   "Nobel Prize org"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05",
+  "queue_rank": 6,
+  "plan_date": "2026-12-16",
+  "planned_test": {
+   "variable": "loopback",
+   "arm": "control"
+  },
+  "format": "story",
+  "len_mode_s": 34
+ },
+ {
+  "id": "B05",
+  "lane": "people",
+  "hook": "Marie Curie's notebooks still glow.",
+  "answer": "Her notes remain radioactive and are kept in lead-lined boxes",
+  "demo_shot": "a notebook in a box reads on a counter",
+  "hero": "binder_notebook",
+  "model_ok": true,
+  "scores": {
+   "visual": 2,
+   "hook": 3,
+   "verifiable": 2,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 19,
+  "famous_bonus": 1,
+  "sources_to_check": [
+   "Science Museum",
+   "BNF France"
+  ],
+  "risk": "exact half-life wording needs two sources",
+  "verified": true,
+  "status": "used",
+  "pitched": "2026-12-05",
+  "used": "2026-12-09",
+  "note": "hook reworded to \"still radioactive\" (notebooks do not literally glow)"
+ },
+ {
+  "id": "B06",
+  "lane": "people",
+  "hook": "A melted candy bar invented microwaves.",
+  "answer": "Percy Spencer noticed a snack melting near radar equipment in 1945",
+  "demo_shot": "snack melts, then a box cooks food",
+  "hero": "vintage_microwave",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 2,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 20,
+  "famous_bonus": 1,
+  "sources_to_check": [
+   "Raytheon",
+   "Smithsonian"
+  ],
+  "risk": "candy type varies by source: use the common ground only",
+  "verified": true,
+  "status": "used",
+  "pitched": "2026-12-05",
+  "used": "2026-12-06"
+ },
+ {
+  "id": "B07",
+  "lane": "people",
+  "hook": "The pigeon who saved a battalion.",
+  "answer": "Cher Ami flew a message after being shot, helping save about 200 soldiers",
+  "demo_shot": "pigeon flies through smoke carrying a message",
+  "hero": null,
+  "model_ok": false,
+  "scores": {
+   "visual": 1,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 3
+  },
+  "total": 18,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "Smithsonian",
+   "US Army"
+  ],
+  "risk": "no pigeon model",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05",
+  "queue_rank": 16,
+  "plan_date": "2026-12-26",
+  "planned_test": {
+   "variable": "loopback",
+   "arm": "control"
+  },
+  "format": "story",
+  "len_mode_s": 34
+ },
+ {
+  "id": "B08",
+  "lane": "people",
+  "hook": "The bear that joined the army.",
+  "answer": "Wojtek carried artillery shells for Polish troops and was enlisted",
+  "demo_shot": "bear carries a crate",
+  "hero": null,
+  "model_ok": false,
+  "scores": {
+   "visual": 1,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 3
+  },
+  "total": 18,
+  "famous_bonus": 1,
+  "sources_to_check": [
+   "Polish Institute",
+   "BBC"
+  ],
+  "risk": "no bear model",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05",
+  "queue_rank": 17,
+  "plan_date": "2026-12-27",
+  "planned_test": {
+   "variable": "warm_end",
+   "arm": "control"
+  },
+  "format": "story",
+  "len_mode_s": 34
+ },
+ {
+  "id": "B09",
+  "lane": "people",
+  "hook": "The dog who waited nine years.",
+  "answer": "Hachiko kept returning to a station after his owner died",
+  "demo_shot": "dog sits at a station",
+  "hero": null,
+  "model_ok": false,
+  "scores": {
+   "visual": 1,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 2,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 17,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "Tokyo records",
+   "BBC"
+  ],
+  "risk": "emotional-bait risk: skip",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "B10",
+  "lane": "people",
+  "hook": "The horse that carried shells.",
+  "answer": "Sergeant Reckless made dozens of ammunition trips in one Korean War battle",
+  "demo_shot": "horse climbs a hill with boxes",
+  "hero": null,
+  "model_ok": false,
+  "scores": {
+   "visual": 1,
+   "hook": 2,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 1,
+   "oneimg": 2
+  },
+  "total": 15,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "US Marine Corps",
+   "Smithsonian"
+  ],
+  "risk": "no horse model",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "B11",
+  "lane": "people",
+  "hook": "The dogs that ran the serum.",
+  "answer": "Sled dog teams relayed diphtheria serum to Nome in 1925",
+  "demo_shot": "sled team crosses ice",
+  "hero": null,
+  "model_ok": false,
+  "scores": {
+   "visual": 1,
+   "hook": 3,
+   "verifiable": 2,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 2
+  },
+  "total": 16,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "National Park Service",
+   "Alaska archives"
+  ],
+  "risk": "Balto vs Togo credit contested",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05",
+  "queue_rank": 21,
+  "plan_date": "2026-12-31",
+  "planned_test": {
+   "variable": "comedy_derail",
+   "arm": "treatment"
+  },
+  "format": "story",
+  "len_mode_s": 34
+ },
+ {
+  "id": "B12",
+  "lane": "people",
+  "hook": "Two minutes to land on a river.",
+  "answer": "Captain Sullenberger landed on the Hudson in 2009 and everyone survived",
+  "demo_shot": "plane glides to the river",
+  "hero": null,
+  "model_ok": false,
+  "scores": {
+   "visual": 1,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 19,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "NTSB",
+   "FAA"
+  ],
+  "risk": "no plane model",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05",
+  "queue_rank": 15,
+  "plan_date": "2026-12-25",
+  "planned_test": {
+   "variable": "debate_end",
+   "arm": "treatment"
+  },
+  "format": "story",
+  "len_mode_s": 34
+ },
+ {
+  "id": "B13",
+  "lane": "people",
+  "hook": "He rode a rocket sled.",
+  "answer": "John Stapp survived a rocket sled stop and showed humans can take huge g forces",
+  "demo_shot": "sled stops hard",
+  "hero": null,
+  "model_ok": false,
+  "scores": {
+   "visual": 1,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 1,
+   "oneimg": 3
+  },
+  "total": 17,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "USAF",
+   "Smithsonian"
+  ],
+  "risk": "no sled model",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05",
+  "queue_rank": 20,
+  "plan_date": "2026-12-30",
+  "planned_test": {
+   "variable": "comedy_derail",
+   "arm": "treatment"
+  },
+  "format": "story",
+  "len_mode_s": 34
+ },
+ {
+  "id": "B14",
+  "lane": "people",
+  "hook": "The first X-ray was his wife's hand.",
+  "answer": "Wilhelm Roentgen imaged Bertha's hand, ring and bones, in 1895",
+  "demo_shot": "a hand lights up as bones",
+  "hero": null,
+  "model_ok": false,
+  "scores": {
+   "visual": 1,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 3
+  },
+  "total": 18,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "Nobel Prize org",
+   "NLM"
+  ],
+  "risk": "hand is procedural, partial",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05",
+  "queue_rank": 13,
+  "plan_date": "2026-12-23",
+  "planned_test": {
+   "variable": "caption_style",
+   "arm": "treatment"
+  },
+  "format": "story",
+  "len_mode_s": 34
+ },
+ {
+  "id": "B15",
+  "lane": "people",
+  "hook": "They flipped a coin to fly first.",
+  "answer": "The Wright brothers tossed a coin before the first powered flight in 1903",
+  "demo_shot": "coin spins then glider rolls",
+  "hero": null,
+  "model_ok": false,
+  "scores": {
+   "visual": 1,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 2,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 18,
+  "famous_bonus": 1,
+  "sources_to_check": [
+   "Library of Congress",
+   "Smithsonian"
+  ],
+  "risk": "no aircraft model",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05",
+  "queue_rank": 18,
+  "plan_date": "2026-12-28",
+  "planned_test": {
+   "variable": "caption_style",
+   "arm": "control"
+  },
+  "format": "story",
+  "len_mode_s": 34
+ },
+ {
+  "id": "B16",
+  "lane": "people",
+  "hook": "The first computer bug was a moth.",
+  "answer": "Grace Hopper's team taped a moth into a logbook in 1947",
+  "demo_shot": "tweezers lift a moth from a relay",
+  "hero": null,
+  "model_ok": false,
+  "scores": {
+   "visual": 1,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 3
+  },
+  "total": 18,
+  "famous_bonus": 1,
+  "sources_to_check": [
+   "Smithsonian",
+   "US Navy"
+  ],
+  "risk": "moth is procedural",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05",
+  "queue_rank": 12,
+  "plan_date": "2026-12-22",
+  "planned_test": {
+   "variable": "warm_end",
+   "arm": "treatment"
+  },
+  "format": "story",
+  "len_mode_s": 34
+ },
+ {
+  "id": "B17",
+  "lane": "people",
+  "hook": "Could you patent the sun?",
+  "answer": "Jonas Salk did not patent the polio vaccine",
+  "demo_shot": "vial in sunlight",
+  "hero": "vintage_microscope",
+  "model_ok": true,
+  "scores": {
+   "visual": 2,
+   "hook": 3,
+   "verifiable": 2,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 2
+  },
+  "total": 16,
+  "famous_bonus": 1,
+  "sources_to_check": [
+   "Murrow interview records",
+   "March of Dimes"
+  ],
+  "risk": "avoid value claims",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "B18",
+  "lane": "people",
+  "hook": "One officer stopped a nuclear torpedo.",
+  "answer": "Vasili Arkhipov withheld his consent to launch during the 1962 crisis",
+  "demo_shot": "three keys, one stays turned",
+  "hero": null,
+  "model_ok": false,
+  "scores": {
+   "visual": 1,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 1,
+   "oneimg": 2
+  },
+  "total": 16,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "National Security Archive",
+   "Bulletin of the Atomic Scientists"
+  ],
+  "risk": "no submarine model",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05",
+  "queue_rank": 19,
+  "plan_date": "2026-12-29",
+  "planned_test": {
+   "variable": "sfx_only",
+   "arm": "control"
+  },
+  "format": "story",
+  "len_mode_s": 34
+ },
+ {
+  "id": "B19",
+  "lane": "people",
+  "hook": "He broke ribs before breaking Mach one.",
+  "answer": "Chuck Yeager closed the hatch with a broom handle after a horse fall",
+  "demo_shot": "broom handle slides into the latch",
+  "hero": "wooden_broom",
+  "model_ok": true,
+  "scores": {
+   "visual": 2,
+   "hook": 3,
+   "verifiable": 2,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 3
+  },
+  "total": 18,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "Smithsonian",
+   "Yeager memoir"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05",
+  "queue_rank": 7,
+  "plan_date": "2026-12-17",
+  "planned_test": {
+   "variable": "warm_end",
+   "arm": "control"
+  },
+  "format": "story",
+  "len_mode_s": 34
+ },
+ {
+  "id": "B20",
+  "lane": "people",
+  "hook": "The dog who became a sergeant.",
+  "answer": "Stubby served in World War One and was promoted for his service",
+  "demo_shot": "dog salutes",
+  "hero": null,
+  "model_ok": false,
+  "scores": {
+   "visual": 1,
+   "hook": 2,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 1,
+   "oneimg": 2
+  },
+  "total": 15,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "Smithsonian",
+   "US Army"
+  ],
+  "risk": "no dog model",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "A21",
+  "lane": "object",
+  "hook": "Why does a compass point north?",
+  "answer": "Earth's liquid iron outer core makes a magnetic field; the needle lines up with it, and magnetic north drifts every year",
+  "demo_shot": "a compass needle swings and settles as field lines flow past",
+  "hero": "seadogs_compass",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 2,
+   "seen": 2,
+   "oneimg": 3
+  },
+  "total": 19,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "NOAA NCEI magnetic north",
+   "NASA"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "A22",
+  "lane": "object",
+  "hook": "Why is it called a jerrycan?",
+  "answer": "German 1930s fuel can copied by the Allies in WWII; 'Jerry' was Allied slang for Germans",
+  "demo_shot": "a cutaway jerrycan filling and pouring without a spill",
+  "hero": "metal_jerrycan_green",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 3
+  },
+  "total": 20,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "Imperial War Museums",
+   "Smithsonian"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "used",
+  "pitched": "2026-12-05",
+  "used": "2026-12-08"
+ },
+ {
+  "id": "A23",
+  "lane": "object",
+  "hook": "Why do clocks run clockwise?",
+  "answer": "Early clocks copied the shadow of a sundial in the northern hemisphere, which moves that way",
+  "demo_shot": "a sundial shadow sweeping then morphing into clock hands",
+  "hero": "mantel_clock_01",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 2,
+   "seen": 2,
+   "oneimg": 3
+  },
+  "total": 18,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "Royal Museums Greenwich",
+   "Britannica"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "B21",
+  "lane": "people",
+  "hook": "A dog walk invented Velcro.",
+  "answer": "George de Mestral picked burrs off his dog's fur in 1941 and copied their hooks",
+  "demo_shot": "burrs stick to fur, close-up shows hooks, two strips grip",
+  "hero": "burr or dog model",
+  "model_ok": null,
+  "scores": {
+   "visual": 2,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 2,
+   "seen": 2,
+   "oneimg": 2
+  },
+  "total": 16,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "Velcro history",
+   "Smithsonian",
+   "Britannica"
+  ],
+  "risk": "check 1941 date and 1955 patent from two non-Wikipedia sources; model_ok unchecked",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05",
+  "queue_rank": 10,
+  "plan_date": "2026-12-20",
+  "planned_test": {
+   "variable": "debate_end",
+   "arm": "treatment"
+  },
+  "format": "story",
+  "len_mode_s": 34
+ },
+ {
+  "id": "B22",
+  "lane": "people",
+  "hook": "Gun sights accidentally invented Super Glue.",
+  "answer": "Harry Coover found cyanoacrylate stuck to everything in 1942 and shelved it, then rediscovered it in 1951",
+  "demo_shot": "clear gunsight lens glued shut by a drop",
+  "hero": "super glue tube",
+  "model_ok": null,
+  "scores": {
+   "visual": 2,
+   "hook": 3,
+   "verifiable": 2,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 2
+  },
+  "total": 18,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "Eastman/Kodak history",
+   "Smithsonian",
+   "Science History Institute"
+  ],
+  "risk": "1942 versus 1951 details differ by source: use common ground only; model_ok unchecked",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05",
+  "queue_rank": 9,
+  "plan_date": "2026-12-19",
+  "planned_test": {
+   "variable": "sfx_only",
+   "arm": "control"
+  },
+  "format": "story",
+  "len_mode_s": 34
+ },
+ {
+  "id": "A24",
+  "lane": "object",
+  "hook": "Bubble wrap was meant as wallpaper.",
+  "answer": "Two inventors sealed shower curtains together in 1957 to make textured wallpaper",
+  "demo_shot": "bubbles pop across a wall roll",
+  "hero": "bubble wrap",
+  "model_ok": null,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 2,
+   "seen": 2,
+   "oneimg": 3
+  },
+  "total": 18,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "Sealed Air history",
+   "Smithsonian",
+   "Science History Institute"
+  ],
+  "risk": "model_ok unchecked, bubble wrap may need a procedural model",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "A25",
+  "lane": "object",
+  "hook": "A fallen ship spring became the Slinky.",
+  "answer": "Navy engineer Richard James watched a tension spring walk off a shelf in 1943",
+  "demo_shot": "spring steps down a staircase",
+  "hero": "slinky or coil spring",
+  "model_ok": null,
+  "scores": {
+   "visual": 3,
+   "hook": 2,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 19,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "Strong National Museum of Play",
+   "Smithsonian",
+   "Britannica"
+  ],
+  "risk": "model_ok unchecked, coil can be built procedurally",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-05"
+ },
+ {
+  "id": "A26",
+  "lane": "object",
+  "hook": "Why do zippers say YKK?",
+  "answer": "Yoshida Kogyo Kabushikigaisha, the Japanese company that makes about half of the world's zippers",
+  "demo_shot": "zipper teeth lock one by one under the slider",
+  "hero": "zipper or jacket",
+  "model_ok": null,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 3
+  },
+  "total": 19,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "YKK corporate history",
+   "Smithsonian",
+   "Britannica"
+  ],
+  "risk": "check market share claim from two non-company sources; model_ok unchecked",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-07"
+ },
+ {
+  "id": "B23",
+  "lane": "people",
+  "hook": "The inventor is buried in the can.",
+  "answer": "Pringles inventor Fredric Baur asked for some of his ashes to be buried in a Pringles can",
+  "demo_shot": "stacked chips slide into the tall can",
+  "hero": "chip can",
+  "model_ok": null,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 3
+  },
+  "total": 20,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "Smithsonian",
+   "NPR or Cincinnati Enquirer obituary",
+   "Mental Floss"
+  ],
+  "risk": "tone: handle gently; verify family account of the request from two sources; procedural can model",
+  "verified": false,
+  "status": "used",
+  "pitched": "2026-12-07",
+  "used": "2026-12-08"
+ },
+ {
+  "id": "A27",
+  "lane": "object",
+  "hook": "Why are pencils hexagonal?",
+  "answer": "Six sides grip comfortably, use less wood, and stop the pencil rolling off a desk as easily as a round one",
+  "demo_shot": "round pencil rolls off a slope while hexagonal one stays",
+  "hero": "pencil",
+  "model_ok": null,
+  "scores": {
+   "visual": 3,
+   "hook": 2,
+   "verifiable": 2,
+   "twist": 2,
+   "fresh": 2,
+   "seen": 2,
+   "oneimg": 3
+  },
+  "total": 16,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "Faber-Castell",
+   "Smithsonian",
+   "Britannica"
+  ],
+  "risk": "explanations differ by source: keep to claims two sources share; model_ok unchecked",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-07"
+ },
+ {
+  "id": "B24",
+  "lane": "people",
+  "hook": "He sold the Eiffel Tower. Twice.",
+  "answer": "Con man Victor Lustig posed as a government official and sold the Eiffel Tower for scrap in 1925, then tried again",
+  "demo_shot": "tower model shrinks into a scrap pile as a briefcase of cash opens",
+  "hero": "eiffel or tower prop",
+  "model_ok": null,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 2
+  },
+  "total": 19,
+  "famous_bonus": 1,
+  "sources_to_check": [
+   "Smithsonian Magazine",
+   "Britannica",
+   "History.com"
+  ],
+  "risk": "documented historical fraud, fine; no real-person mockery; check model",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08",
+  "queue_rank": 5,
+  "plan_date": "2026-12-15",
+  "planned_test": {
+   "variable": "debate_end",
+   "arm": "treatment"
+  },
+  "format": "story",
+  "len_mode_s": 34
+ },
+ {
+  "id": "A28",
+  "lane": "object",
+  "hook": "Why do wine bottles have a dent?",
+  "answer": "The punt strengthens the base and helps the bottle stack and stand steady; its original purpose is debated",
+  "demo_shot": "bottle base cutaway showing the dome",
+  "hero": "wine bottle",
+  "model_ok": null,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 2,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 3
+  },
+  "total": 18,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "Wine Spectator or Wine Folly",
+   "glassmaker source",
+   "Smithsonian"
+  ],
+  "risk": "explanations disputed: only claim what two sources agree on",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08"
+ },
+ {
+  "id": "A29",
+  "lane": "object",
+  "hook": "Why do keys have a hole?",
+  "answer": "The hole is for hanging and carrying, a design from the days of keys kept on rings and hooks",
+  "demo_shot": "key swings on a hook then slides onto a ring",
+  "hero": "key prop",
+  "model_ok": null,
+  "scores": {
+   "visual": 3,
+   "hook": 2,
+   "verifiable": 2,
+   "twist": 2,
+   "fresh": 2,
+   "seen": 2,
+   "oneimg": 3
+  },
+  "total": 16,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "locksmith association",
+   "hardware history"
+  ],
+  "risk": "weak twist: check for a better angle before using",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08"
+ },
+ {
+  "id": "A30",
+  "lane": "object",
+  "hook": "Why do pencils come in yellow?",
+  "answer": "Koh-I-Noor sold a yellow pencil in 1889 to signal top-quality Chinese graphite, and rivals copied the colour",
+  "demo_shot": "pencil gets painted yellow as graphite glows",
+  "hero": "pencil",
+  "model_ok": null,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 2,
+   "twist": 3,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 3
+  },
+  "total": 19,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "Smithsonian Magazine",
+   "Atlas Obscura",
+   "Staedtler or Dixon history"
+  ],
+  "risk": "check the exact year and the graphite claim with two sources",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08"
+ },
+ {
+  "id": "A31",
+  "lane": "object",
+  "hook": "Why do zippers say YKK?",
+  "answer": "YKK is the Japanese maker Yoshida Kogyo Kabushikikaisha, the world's biggest zipper producer",
+  "demo_shot": "zipper pull closes and letters glow",
+  "hero": "zipper",
+  "model_ok": null,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 3
+  },
+  "total": 19,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "Forbes or Bloomberg",
+   "company history page",
+   "Smithsonian"
+  ],
+  "risk": "company name only, no claims about quality",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08"
+ },
+ {
+  "id": "A32",
+  "lane": "object",
+  "hook": "Why do golf balls have dimples?",
+  "answer": "Dimples make the air flow cling longer, cutting drag so the ball flies much farther",
+  "demo_shot": "smooth ball and dimpled ball fly side by side",
+  "hero": "golf ball",
+  "model_ok": null,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 2,
+   "seen": 2,
+   "oneimg": 3
+  },
+  "total": 18,
+  "famous_bonus": 0,
+  "sources_to_check": [
+   "NASA Glenn",
+   "USGA",
+   "Smithsonian"
+  ],
+  "risk": "keep distance claims vague unless two sources give the same number",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08"
+ },
+ {
+  "id": "A33",
+  "lane": "object",
+  "hook": "Why do onions make you cry?",
+  "answer": "cutting releases a sulfur gas that turns eye moisture into a mild irritant",
+  "demo_shot": "onion is sliced, gas wisps drift up to the eye line",
+  "hero": "yellow_onion",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 20,
+  "famous_bonus": 1,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "American Chemical Society",
+   "Science Friends / Scientific American"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08",
+  "origin": "deep research report 2026-12-08"
+ },
+ {
+  "id": "A34",
+  "lane": "object",
+  "hook": "Why do clocks show IIII?",
+  "answer": "four I's balance the face against VIII and may date to royal preference; the true reason is debated",
+  "demo_shot": "clock face with IV vs IIII swapping, halves balance",
+  "hero": "wall_clock",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 2,
+   "oneimg": 3
+  },
+  "total": 19,
+  "famous_bonus": 1,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Britannica",
+   "Smithsonian / Horological sources"
+  ],
+  "risk": "medium",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08",
+  "origin": "deep research report 2026-12-08"
+ },
+ {
+  "id": "A35",
+  "lane": "object",
+  "hook": "Why don't birds get shocked on power lines?",
+  "answer": "current takes the easy wire path and there is no voltage difference across the bird",
+  "demo_shot": "bird sits on wire, current flows around it",
+  "hero": "modular_electricity_poles",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 20,
+  "famous_bonus": 1,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Scientific American",
+   "Physics World / utility explainers"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08",
+  "origin": "deep research report 2026-12-08"
+ },
+ {
+  "id": "A36",
+  "lane": "object",
+  "hook": "Why does snooze last nine minutes?",
+  "answer": "early alarm clock gears made nine minutes a mechanical convenience, and the habit stuck",
+  "demo_shot": "clock gear teeth tick and the snooze bar slides",
+  "hero": "alarm_clock_01",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 20,
+  "famous_bonus": 1,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Time / Mental Floss",
+   "Britannica or horology sources"
+  ],
+  "risk": "medium",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08",
+  "origin": "deep research report 2026-12-08"
+ },
+ {
+  "id": "A37",
+  "lane": "object",
+  "hook": "Why does propane smell like rotten eggs?",
+  "answer": "propane is odorless, so a sulfur chemical is added to make leaks noticeable",
+  "demo_shot": "tank valve leaks, scent cloud reaches a nose",
+  "hero": "propane_tank",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 20,
+  "famous_bonus": 0,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "U.S. Propane Gas Association",
+   "Consumer Product Safety / NFPA"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08",
+  "origin": "deep research report 2026-12-08"
+ },
+ {
+  "id": "A38",
+  "lane": "object",
+  "hook": "Why do spray paint cans rattle?",
+  "answer": "a steel ball inside mixes settled pigment and solvent",
+  "demo_shot": "can is shaken, ball swirls the paint inside",
+  "hero": "spray_paint_bottles",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 20,
+  "famous_bonus": 1,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Rust-Oleum / Krylon",
+   "Mental Floss / How Stuff Works"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08",
+  "origin": "deep research report 2026-12-08"
+ },
+ {
+  "id": "A39",
+  "lane": "object",
+  "hook": "Why do wine bottles have a dent?",
+  "answer": "the punt strengthens the base, helps stacking, and catches sediment",
+  "demo_shot": "bottle cut-away shows the punt trapping sediment",
+  "hero": "wine_bottles_01",
+  "model_ok": true,
+  "scores": {
+   "visual": 3,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 20,
+  "famous_bonus": 1,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Wine Spectator / Wine Folly",
+   "Britannica or Decanter"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08",
+  "origin": "deep research report 2026-12-08"
+ },
+ {
+  "id": "A40",
+  "lane": "object",
+  "hook": "Why is a football called a pigskin?",
+  "answer": "early balls used inflated pig bladders and the nickname stuck",
+  "demo_shot": "bladder inflates into the ball shape",
+  "hero": "football",
+  "model_ok": true,
+  "scores": {
+   "visual": 2,
+   "hook": 3,
+   "verifiable": 3,
+   "twist": 2,
+   "fresh": 3,
+   "seen": 3,
+   "oneimg": 3
+  },
+  "total": 19,
+  "famous_bonus": 1,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Smithsonian Magazine",
+   "NFL / Pro Football Hall of Fame"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08",
+  "origin": "deep research report 2026-12-08"
+ },
+ {
+  "id": "A41",
+  "lane": "object",
+  "hook": "Why do pen caps have a hole?",
+  "answer": "The hole lets air through so a swallowed cap does not fully block the windpipe",
+  "demo_shot": "a cap lodged in a pipe, air streams through the hole",
+  "hero": "pen_cap TBD",
+  "model_ok": null,
+  "family": "E1",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "ISO 11540 standard summary",
+   "a medical or safety body"
+  ],
+  "risk": "model needs check",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08",
+  "origin": "census report 2026-12-08 + research report idx 52",
+  "format": "object_mystery",
+  "len_mode_s": 22,
+  "comment_trigger": "safety, send to a friend",
+  "audience": "genz",
+  "queue_rank": 8,
+  "plan_date": "2026-12-18",
+  "planned_test": {
+   "variable": "title_shape",
+   "arm": "treatment"
+  }
+ },
+ {
+  "id": "A42",
+  "lane": "object",
+  "hook": "Why do train tracks sit on rocks?",
+  "answer": "Crushed stone spreads the load, drains water and stops the track from shifting sideways",
+  "demo_shot": "a train passes; rails bed into stone vs bare ground",
+  "hero": "gravel+rail TBD",
+  "model_ok": null,
+  "family": "E1",
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Network Rail or Federal Railroad Administration",
+   "engineering explainer"
+  ],
+  "risk": "model needs check",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08",
+  "origin": "census report 2026-12-08 + research report idx 53",
+  "format": "object_mystery",
+  "len_mode_s": 22,
+  "comment_trigger": "",
+  "audience": "genz",
+  "queue_rank": 12,
+  "plan_date": "2026-12-22",
+  "planned_test": {
+   "variable": "build_format",
+   "arm": "control"
+  }
+ },
+ {
+  "id": "A43",
+  "lane": "object",
+  "hook": "Why do bridges have toothed gaps?",
+  "answer": "Steel expands in heat, so the teeth let the deck grow without buckling",
+  "demo_shot": "a bridge deck expands and the teeth close up",
+  "hero": "bridge TBD",
+  "model_ok": null,
+  "family": "E1",
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "FHWA or a civil engineering source",
+   "engineering explainer"
+  ],
+  "risk": "model needs check",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08",
+  "origin": "census report 2026-12-08"
+ },
+ {
+  "id": "A44",
+  "lane": "object",
+  "hook": "Why do sinks curve under the drain?",
+  "answer": "The U-bend traps water that blocks sewer gas",
+  "demo_shot": "water fills the bend, a gas cloud stops at the water",
+  "hero": "sink_pipe TBD",
+  "model_ok": null,
+  "family": "E1",
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "plumbing code body",
+   "Britannica"
+  ],
+  "risk": "model needs check",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08",
+  "origin": "census report 2026-12-08"
+ },
+ {
+  "id": "A45",
+  "lane": "object",
+  "hook": "What catches a falling elevator?",
+  "answer": "Safety brakes grip the guide rails when the cable cannot hold",
+  "demo_shot": "cable snaps, wedges clamp the rails, car stops",
+  "hero": "elevator TBD",
+  "model_ok": null,
+  "family": "E1",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Otis history (1854)",
+   "ASME elevator standard"
+  ],
+  "risk": "model needs check",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08",
+  "origin": "census report 2026-12-08"
+ },
+ {
+  "id": "A46",
+  "lane": "object",
+  "hook": "Why do skyscrapers hide giant pendulums?",
+  "answer": "A tuned mass damper swings against the sway and cancels it",
+  "demo_shot": "tower sways in wind, the huge ball swings the other way",
+  "hero": "skyscraper+ball TBD",
+  "model_ok": null,
+  "family": "E6",
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Taipei 101 official",
+   "an engineering source"
+  ],
+  "risk": "model needs check; Taipei 101 damper weight needs two sources",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08",
+  "origin": "census report 2026-12-08"
+ },
+ {
+  "id": "A48",
+  "lane": "object",
+  "hook": "Why do plane windows have round corners?",
+  "answer": "Square corners concentrate stress and cracked early jet fuselages, so round corners spread it",
+  "demo_shot": "square corner crack vs round corner holds",
+  "hero": "plane_window TBD",
+  "model_ok": null,
+  "family": "E6",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "de Havilland Comet investigation",
+   "aviation history source"
+  ],
+  "risk": "model needs check; A47 premise (breather hole) was already published 2026-11-29, so this is the round-corner premise only",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08",
+  "origin": "census report 2026-12-08"
+ },
+ {
+  "id": "B25",
+  "lane": "people",
+  "hook": "The jet that ran out of fuel.",
+  "answer": "A units mix-up put pounds where kilograms were needed, and the pilot glided to a landing",
+  "demo_shot": "a jet glides and lands on a strip",
+  "hero": "jet_plane TBD",
+  "model_ok": null,
+  "family": "E5",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Canadian TSB or Transport Canada report",
+   "aviation history source"
+  ],
+  "risk": "Gimli Glider 1983; verify numbers twice",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08",
+  "origin": "census report 2026-12-08",
+  "queue_rank": 2,
+  "plan_date": "2026-12-12",
+  "planned_test": {
+   "variable": "warm_end",
+   "arm": "treatment"
+  },
+  "format": "story",
+  "len_mode_s": 34
+ },
+ {
+  "id": "B26",
+  "lane": "people",
+  "hook": "The walkway that fell in one night.",
+  "answer": "A swapped rod design doubled the load on a connection, and the skywalk collapsed",
+  "demo_shot": "hanging walkways sag and drop",
+  "hero": "walkway TBD",
+  "model_ok": null,
+  "family": "E5",
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "NIST report",
+   "ASCE case study"
+  ],
+  "risk": "skip: casualty subject (rule 33 exclusion); sensitive casualty subject: keep stylised, no graphic content, verify numbers",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08",
+  "origin": "census report 2026-12-08"
+ },
+ {
+  "id": "B27",
+  "lane": "people",
+  "hook": "The bridge that danced itself apart.",
+  "answer": "Wind set up a twisting flutter that grew until the deck broke",
+  "demo_shot": "a bridge twists in the wind then drops",
+  "hero": "bridge TBD",
+  "model_ok": null,
+  "family": "E5",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "University of Washington Tacoma Narrows archive",
+   "engineering explainer"
+  ],
+  "risk": "Tacoma Narrows 1940; verify; stylised",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-08",
+  "origin": "census report 2026-12-08",
+  "queue_rank": 4,
+  "plan_date": "2026-12-14",
+  "planned_test": {
+   "variable": "sfx_only",
+   "arm": "treatment"
+  },
+  "format": "story",
+  "len_mode_s": 34
+ },
+ {
+  "id": "A49",
+  "lane": "object",
+  "hook": "Never throw water on this fire.",
+  "answer": "Water sinks, flashes to steam and carries burning grease up as a fireball",
+  "demo_shot": "a cup of water hits a pan and the flame leaps",
+  "hero": "frying_pan TBD",
+  "model_ok": null,
+  "family": "E7",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "NFPA cooking safety",
+   "local fire department guidance"
+  ],
+  "risk": "simulation heavy: fake with stylised flame sprites; no cooking advice beyond known fire-safety",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "deeper research report 2026-12-09"
+ },
+ {
+  "id": "A50",
+  "lane": "object",
+  "hook": "Why does your microwave door have holes?",
+  "answer": "The holes are far smaller than the microwave wavelength, so light passes and the waves bounce back",
+  "demo_shot": "light streams through, wave pulses bounce off the mesh",
+  "hero": "microwave TBD (have vintage_microwave)",
+  "model_ok": null,
+  "family": "E1",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "FDA microwave oven radiation page",
+   "a physics source"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "deeper research report 2026-12-09"
+ },
+ {
+  "id": "A51",
+  "lane": "object",
+  "hook": "Are you really safe in a car in lightning?",
+  "answer": "The metal shell carries the current around you; the tires are not what protects you",
+  "demo_shot": "bolt hits a car roof and flows along the shell to the ground",
+  "hero": "car TBD",
+  "model_ok": null,
+  "family": "E7",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "NOAA National Weather Service",
+   "NIST or a physics source"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "deeper research report 2026-12-09"
+ },
+ {
+  "id": "A52",
+  "lane": "object",
+  "hook": "Why do woodpeckers never get concussions?",
+  "answer": "Recent work found the head acts like a stiff hammer, not a shock absorber",
+  "demo_shot": "bird head hits a trunk, animation of motion",
+  "hero": "bird rig TBD",
+  "model_ok": null,
+  "family": "E2",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Van Wassenbergh et al., Current Biology 2022",
+   "a news write-up of that study"
+  ],
+  "risk": "needs a bird model/rig",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "deeper research report 2026-12-09 + research report idx 66",
+  "format": "animal",
+  "len_mode_s": 22,
+  "comment_trigger": "myth flip",
+  "audience": "genz",
+  "queue_rank": 19,
+  "plan_date": "2026-12-29",
+  "planned_test": {
+   "variable": "silent_open",
+   "arm": "control"
+  }
+ },
+ {
+  "id": "A53",
+  "lane": "object",
+  "hook": "Why does a bridge wobble when you walk?",
+  "answer": "In 2000 a crowd's steps fell into sync with the sway and fed it",
+  "demo_shot": "figures on a bridge, steps sync, the deck swings",
+  "hero": "bridge TBD + instanced people",
+  "model_ok": null,
+  "family": "E5",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Arup reports on London Millennium Bridge",
+   "Royal Academy of Engineering"
+  ],
+  "risk": "needs crowd instancing",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "deeper research report 2026-12-09"
+ },
+ {
+  "id": "A54",
+  "lane": "object",
+  "hook": "Why is wombat poop a cube?",
+  "answer": "Uneven stiffness along the intestine wall shapes the cube",
+  "demo_shot": "a cutaway gut forms a cube",
+  "hero": "wombat TBD",
+  "model_ok": null,
+  "family": "E2",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Yang et al., Soft Matter 2021",
+   "Georgia Tech press release"
+  ],
+  "risk": "needs an animal model",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "deeper research report 2026-12-09"
+ },
+ {
+  "id": "A55",
+  "lane": "object",
+  "hook": "The skyscraper a student saved.",
+  "answer": "Wind from the corners threatened a 59-storey tower and bolted joints replaced welds",
+  "demo_shot": "tower sways under wind, braces bolt up",
+  "hero": "skyscraper TBD",
+  "model_ok": null,
+  "family": "E5",
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "The New Yorker, The Fifty-Nine-Story Crisis (1995)",
+   "Citicorp engineering accounts"
+  ],
+  "risk": "story details disputed in places: verify",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "deeper research report 2026-12-09"
+ },
+ {
+  "id": "A56",
+  "lane": "object",
+  "hook": "Why do airlines dim the lights before landing?",
+  "answer": "So your eyes are already adapted if an evacuation in the dark is needed",
+  "demo_shot": "cabin dims and eyes widen on an exit sign",
+  "hero": "airplane cabin TBD",
+  "model_ok": null,
+  "family": "E1",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "FAA statement",
+   "an airline or aviation source"
+  ],
+  "risk": "keep as mechanism not advice",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "deeper research report 2026-12-09"
+ },
+ {
+  "id": "A57",
+  "lane": "object",
+  "hook": "The ship that sank 1,300 metres into its voyage.",
+  "answer": "Vasa sank in 1628 because it was top-heavy and built with mismatched rulers",
+  "demo_shot": "a tall ship heels over in a gust and goes under",
+  "hero": "ship TBD",
+  "model_ok": null,
+  "family": "E5",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Vasa Museum",
+   "a naval history source"
+  ],
+  "risk": "check distance and ruler claim with two sources",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "deeper research report 2026-12-09"
+ },
+ {
+  "id": "A58",
+  "lane": "object",
+  "hook": "Why do grapes make plasma in a microwave?",
+  "answer": "Two grape halves focus the microwaves at the touching point",
+  "demo_shot": "grape pair sparks",
+  "hero": "grapes TBD",
+  "model_ok": null,
+  "family": "E8",
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Khattak et al., PNAS 2019",
+   "a physics news piece"
+  ],
+  "risk": "safety: do not encourage trying it",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "deeper research report 2026-12-09"
+ },
+ {
+  "id": "A59",
+  "lane": "object",
+  "hook": "Why do escalators have brushes on the sides?",
+  "answer": "They keep feet and laces away from the gap",
+  "demo_shot": "a lace drifts toward the gap and the brush pushes it back",
+  "hero": "escalator TBD",
+  "model_ok": null,
+  "family": "E1",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "ASME A17.1 skirt deflector description",
+   "an escalator maker"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "deeper research report 2026-12-09"
+ },
+ {
+  "id": "A60",
+  "lane": "object",
+  "hook": "Why do pigeons bob their heads?",
+  "answer": "The head holds still against the world while the body moves, like a camera",
+  "demo_shot": "pigeon walks, background frozen",
+  "hero": "pigeon TBD",
+  "model_ok": null,
+  "family": "E2",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Frost, Journal of Experimental Biology 1978",
+   "a university ornithology source"
+  ],
+  "risk": "needs a bird model",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "deeper research report 2026-12-09"
+ },
+ {
+  "id": "B29",
+  "lane": "people",
+  "hook": "The $125 million feet-and-metres mistake.",
+  "answer": "One team used pounds-force and the other newtons, so Mars Climate Orbiter dipped too low",
+  "demo_shot": "a probe skims the atmosphere and burns",
+  "hero": "spacecraft TBD",
+  "model_ok": null,
+  "family": "E5",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "NASA mishap investigation board report (1999)",
+   "JPL statement"
+  ],
+  "risk": "verify numbers twice | CORRECTION 2026-12-09: real cause is pound-force seconds vs newton seconds in thruster data (NASA MCO Mishap Report), not inches vs centimetres.",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "deeper research report 2026-12-09",
+  "queue_rank": 8,
+  "plan_date": "2026-12-18",
+  "planned_test": {
+   "variable": "caption_style",
+   "arm": "control"
+  },
+  "format": "story",
+  "len_mode_s": 34
+ },
+ {
+  "id": "B30",
+  "lane": "people",
+  "hook": "The bridge with one cracked link.",
+  "answer": "The Silver Bridge fell in 1967 because one eyebar had no backup",
+  "demo_shot": "a chain link snaps and the deck drops",
+  "hero": "bridge TBD",
+  "model_ok": null,
+  "family": "E5",
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 11,
+  "sources_to_check": [
+   "NTSB report",
+   "a civil engineering history source"
+  ],
+  "risk": "skip: casualty subject (rule 33 exclusion); sensitive casualty subject: stylised, no graphic content",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "deeper research report 2026-12-09"
+ },
+ {
+  "id": "B31",
+  "lane": "people",
+  "hook": "Why sea otters hold hands.",
+  "answer": "They sleep holding paws so the group does not drift apart",
+  "demo_shot": "otters float together",
+  "hero": "otter TBD",
+  "model_ok": null,
+  "family": "E4",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Monterey Bay Aquarium",
+   "a marine biology source"
+  ],
+  "risk": "needs an animal model; E4 family is the top performer in Zack's data",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "deeper research report 2026-12-09",
+  "queue_rank": 14,
+  "plan_date": "2026-12-24",
+  "planned_test": {
+   "variable": "sfx_only",
+   "arm": "treatment"
+  },
+  "format": "story",
+  "len_mode_s": 34
+ },
+ {
+  "id": "A61",
+  "lane": "object",
+  "hook": "Why does your keyboard have bumps on F and J?",
+  "answer": "They let your fingers find home row without looking",
+  "demo_shot": "two fingers find the bumps",
+  "hero": "keyboard TBD",
+  "model_ok": null,
+  "family": "E1",
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 11,
+  "sources_to_check": [
+   "Britannica or a typing history source",
+   "an ergonomics source"
+  ],
+  "risk": "low surprise: keep it short (about 18 s)",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "deeper research report 2026-12-09"
+ },
+ {
+  "id": "A62",
+  "lane": "object",
+  "hook": "Why is red always on top?",
+  "answer": "Colour-blind drivers read position; red is on top by standard",
+  "demo_shot": "a traffic light shown to a colour-blind view",
+  "hero": "traffic light TBD",
+  "model_ok": null,
+  "family": "E1",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "MUTCD",
+   "a colour-vision source"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "deeper research report 2026-12-09"
+ },
+ {
+  "id": "A63",
+  "lane": "object",
+  "hook": "Why do jeans have tiny metal rivets?",
+  "answer": "Miners kept tearing pockets, so a tailor added rivets in an 1873 patent",
+  "demo_shot": "a pocket tears and a rivet holds",
+  "hero": "jeans TBD",
+  "model_ok": null,
+  "family": "E6",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Levi Strauss & Co. archives",
+   "US patent record"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "deeper research report 2026-12-09"
+ },
+ {
+  "id": "A64",
+  "lane": "object",
+  "hook": "Why do magnets scare doctors?",
+  "answer": "Two small magnets can pinch gut walls together through tissue",
+  "demo_shot": "two magnets close on a wall of tissue",
+  "hero": "magnets TBD",
+  "model_ok": null,
+  "family": "E7",
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 2,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 10,
+  "sources_to_check": [
+   "CPSC warnings",
+   "a paediatric surgery journal"
+  ],
+  "risk": "borderline medical: mechanism only, no advice; weak, keep low priority",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "deeper research report 2026-12-09"
+ },
+ {
+  "id": "A65",
+  "lane": "object",
+  "hook": "Why is your voice different on recordings?",
+  "answer": "On a recording you hear air-carried sound only; in your head bone conduction adds low tones",
+  "demo_shot": "a head with sound paths: air to ear vs bone to ear",
+  "hero": "head TBD",
+  "model_ok": null,
+  "family": "E2",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 15,
+  "sources_to_check": [
+   "a hearing science source (e.g. Scientific American)",
+   "a university audiology page"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "Gen Z mode 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A66",
+  "lane": "object",
+  "hook": "Why do your earbuds always tangle?",
+  "answer": "A 2007 PNAS study found strings tumbled in a box knot within seconds, more often the longer they are",
+  "demo_shot": "a cable tumbles in a box and knots",
+  "hero": "earbuds or cable TBD",
+  "model_ok": null,
+  "family": "E11",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Raymer and Smith, PNAS 2007",
+   "a science news write-up"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "Gen Z mode 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A67",
+  "lane": "object",
+  "hook": "Why does your phone get hot?",
+  "answer": "Chips turn power into heat; fast charging and heavy apps add more, and the case traps it",
+  "demo_shot": "heat glows from the chip through the back",
+  "hero": "smartphone TBD",
+  "model_ok": null,
+  "family": "E11",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "a chip or battery engineering source",
+   "manufacturer support page"
+  ],
+  "risk": "no brand names",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "Gen Z mode 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A68",
+  "lane": "object",
+  "hook": "Why do your controller sticks drift?",
+  "answer": "Wear and dirt change the sensors under the stick so it reports movement you did not make",
+  "demo_shot": "cross-section of a stick, worn track, cursor creeps",
+  "hero": "game controller TBD (generic)",
+  "model_ok": null,
+  "family": "E11",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 15,
+  "sources_to_check": [
+   "iFixit teardown explanation",
+   "an engineering source"
+  ],
+  "risk": "generic controller, no brand",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "Gen Z mode 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A69",
+  "lane": "object",
+  "hook": "Why does lag happen in games?",
+  "answer": "Data packets queue, get delayed or lost on the way to the server",
+  "demo_shot": "packets race along a path, one gets stuck",
+  "hero": "router/server TBD",
+  "model_ok": null,
+  "family": "E11",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 15,
+  "sources_to_check": [
+   "Cloudflare learning centre on latency",
+   "a networking source"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "Gen Z mode 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A70",
+  "lane": "object",
+  "hook": "Why do QR codes have three big squares?",
+  "answer": "They let a camera find the code's position and rotation from any angle",
+  "demo_shot": "a code spins, three squares lock the view",
+  "hero": "qr code TBD",
+  "model_ok": null,
+  "family": "E11",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Denso Wave (inventor) page",
+   "ISO/IEC 18004 summary"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "Gen Z mode 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A71",
+  "lane": "object",
+  "hook": "What your alarm thinks when you hit snooze.",
+  "answer": "POV comedy: the alarm's view of your morning; ends on a reversal; mechanism fact about the nine-minute snooze",
+  "demo_shot": "alarm clock reacts to a hand slamming it",
+  "hero": "alarm_clock_01",
+  "model_ok": null,
+  "family": "E10",
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Smithsonian or a clock history source for the nine-minute origin",
+   "a sleep science source"
+  ],
+  "risk": "object POV humour; vary structure vs cat templates",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "Gen Z mode 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A72",
+  "lane": "object",
+  "hook": "What your phone thinks at one percent.",
+  "answer": "POV comedy: the phone begs for a charger; fact about battery percent being an estimate",
+  "demo_shot": "phone dims and shakes, a cable arrives",
+  "hero": "smartphone TBD",
+  "model_ok": null,
+  "family": "E10",
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "an engineering source on battery gauges",
+   "manufacturer support page"
+  ],
+  "risk": "object POV humour",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "Gen Z mode 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A73",
+  "lane": "object",
+  "hook": "Why do you hear your name in a crowd?",
+  "answer": "The cocktail party effect: your brain keeps scanning unattended speech for personally important words",
+  "demo_shot": "a noisy crowd fades except one name lighting up",
+  "hero": "head or crowd TBD",
+  "model_ok": null,
+  "family": "E2",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 15,
+  "sources_to_check": [
+   "Cherry 1953 study via a review",
+   "Moray 1959 or a modern review"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "Gen Z mode 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A74",
+  "lane": "object",
+  "hook": "Why do you jerk awake when falling asleep?",
+  "answer": "A hypnic jerk happens as muscles relax and the brain misreads the drop in tone as a fall",
+  "demo_shot": "a body twitches on a bed",
+  "hero": "body or bed TBD",
+  "model_ok": null,
+  "family": "E2",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 15,
+  "sources_to_check": [
+   "Sleep Foundation",
+   "a sleep journal or NIH page"
+  ],
+  "risk": "explain only, no medical advice",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "Gen Z mode 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A75",
+  "lane": "object",
+  "hook": "Why do you get brain freeze?",
+  "answer": "Cold touching the palate makes blood vessels narrow then widen quickly and the nerves report it as head pain",
+  "demo_shot": "an icy drink hits the palate, vessel widens",
+  "hero": "head cutaway TBD",
+  "model_ok": null,
+  "family": "E2",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 15,
+  "sources_to_check": [
+   "Cleveland Clinic or Mayo Clinic",
+   "a peer-reviewed headache study"
+  ],
+  "risk": "explain only, no medical advice",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "Gen Z mode 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A76",
+  "lane": "object",
+  "hook": "Why can't you tickle yourself?",
+  "answer": "The brain predicts the touch of your own movement and tones the sensation down",
+  "demo_shot": "two hands, one predicted signal fades",
+  "hero": "hands TBD",
+  "model_ok": null,
+  "family": "E2",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Blakemore et al., Nature Neuroscience 1998",
+   "a science news piece"
+  ],
+  "risk": "ok",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "Gen Z mode 2026-12-09 + research report idx 96",
+  "audience": "genz",
+  "format": "body",
+  "len_mode_s": 22,
+  "comment_trigger": "try it now",
+  "queue_rank": 7,
+  "plan_date": "2026-12-17",
+  "planned_test": {
+   "variable": "silent_open",
+   "arm": "control"
+  }
+ },
+ {
+  "id": "A77",
+  "lane": "object",
+  "hook": "Why do you see stars when you stand up?",
+  "answer": "Standing drops blood pressure briefly, so the retina and brain get less blood for a second",
+  "demo_shot": "a body stands, the view tunnels and sparkles",
+  "hero": "body TBD",
+  "model_ok": null,
+  "family": "E2",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Mayo Clinic",
+   "NHS"
+  ],
+  "risk": "explain only, no medical advice",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "Gen Z mode 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A78",
+  "lane": "object",
+  "hook": "Can you survive jumping before an elevator hits?",
+  "answer": "No: the speed barely changes in the time you can jump, so the jump does not help",
+  "demo_shot": "elevator drops, a figure jumps, same speed",
+  "hero": "elevator TBD",
+  "model_ok": null,
+  "family": "E7",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 15,
+  "sources_to_check": [
+   "a physics explainer (e.g. MythBusters episode or a university page)",
+   "engineering sources"
+  ],
+  "risk": "stylised, no gore",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "Gen Z mode 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A79",
+  "lane": "object",
+  "hook": "What if you fell into a black hole?",
+  "answer": "You would be stretched thin by tidal forces long before the centre (spaghettification)",
+  "demo_shot": "a figure stretches toward a dark sphere",
+  "hero": "figure + sphere",
+  "model_ok": null,
+  "family": "E7",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 15,
+  "sources_to_check": [
+   "NASA black hole page",
+   "a physics source"
+  ],
+  "risk": "simple stylised effect",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "Gen Z mode 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A80",
+  "lane": "object",
+  "hook": "Why do energy drinks wake you up?",
+  "answer": "Caffeine blocks adenosine receptors, so the tired signal does not land",
+  "demo_shot": "caffeine molecules block receptor slots",
+  "hero": "can TBD (no brand)",
+  "model_ok": null,
+  "family": "E11",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 15,
+  "sources_to_check": [
+   "a pharmacology or Harvard Health source",
+   "NIH"
+  ],
+  "risk": "explain only, no health advice, no brand",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "Gen Z mode 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A81",
+  "lane": "object",
+  "hook": "Why do you yawn when others yawn?",
+  "answer": "Contagious yawning is linked to social and empathy circuits; the exact reason is still debated",
+  "demo_shot": "a row of figures yawning one after another",
+  "hero": "figures TBD",
+  "model_ok": null,
+  "family": "E2",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 15,
+  "sources_to_check": [
+   "a peer-reviewed review",
+   "a science news source"
+  ],
+  "risk": "state debate honestly",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "Gen Z mode 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A82",
+  "lane": "object",
+  "hook": "Why do clouds not fall?",
+  "answer": "Droplets are tiny and updrafts hold them; a cloud weighs hundreds of tonnes",
+  "demo_shot": "a cloud with a weigh-scale gag",
+  "hero": "cloud TBD",
+  "model_ok": null,
+  "family": "E2",
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "NOAA or a Met Office source",
+   "USGS"
+  ],
+  "risk": "verify the tonnes figure twice",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "Gen Z mode 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A83",
+  "lane": "object",
+  "hook": "How a hole in the ground becomes a bunker.",
+  "answer": "Satisfying step-by-step 3D build: dig, brace, line, roof, furnish",
+  "demo_shot": "dig, build and fill a hidden shelter in props",
+  "hero": "terrain+props TBD",
+  "model_ok": null,
+  "family": "E12",
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "engineering/construction explainer for the real steps (shoring, drainage, ventilation)",
+   "building code summary"
+  ],
+  "risk": "build_format 45-65 s; props only; no real-world danger instructions",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "outlier scan 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A84",
+  "lane": "object",
+  "hook": "How a shipping container becomes a house.",
+  "answer": "Cut, frame, insulate, wire, furnish: real conversion steps",
+  "demo_shot": "a steel box turns into a home in 8 steps",
+  "hero": "shipping container TBD",
+  "model_ok": null,
+  "family": "E12",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 15,
+  "sources_to_check": [
+   "a container-home builder guide",
+   "building code source"
+  ],
+  "risk": "build_format",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "outlier scan 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A85",
+  "lane": "object",
+  "hook": "How a tree becomes a treehouse.",
+  "answer": "Pick the tree, build the platform on bolts that allow growth, add walls and roof",
+  "demo_shot": "a platform rises on a tree",
+  "hero": "tree TBD",
+  "model_ok": null,
+  "family": "E12",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 15,
+  "sources_to_check": [
+   "a tree-house builder or arborist guidelines",
+   "engineering explainer"
+  ],
+  "risk": "build_format; do not copy a competitor's exact build",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "outlier scan 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A86",
+  "lane": "object",
+  "hook": "Your fingers never actually touch anything.",
+  "answer": "Electron clouds repel, so surfaces never truly make contact: zoom from finger to atoms",
+  "demo_shot": "camera zooms from a fingertip to atoms",
+  "hero": "hand+atoms TBD",
+  "model_ok": null,
+  "family": "E13",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 15,
+  "sources_to_check": [
+   "a physics source (e.g. Caltech/Fermilab explainer)",
+   "a university page"
+  ],
+  "risk": "scale_zoom 45-65 s; do not copy another channel's zoom",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "outlier scan 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A87",
+  "lane": "object",
+  "hook": "Zoom into a coin until it is atoms.",
+  "answer": "A coin's metal is a lattice of atoms mostly empty space",
+  "demo_shot": "a coin zooms down to lattice",
+  "hero": "coin TBD",
+  "model_ok": null,
+  "family": "E13",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "NIST or a physics explainer",
+   "Britannica"
+  ],
+  "risk": "scale_zoom",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "outlier scan 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A88",
+  "lane": "object",
+  "hook": "When does a ball become a planet?",
+  "answer": "Escalating size comparison with a punchline end",
+  "demo_shot": "the ball grows past larger and larger objects",
+  "hero": "ball + scale objects",
+  "model_ok": null,
+  "family": "E14",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 15,
+  "sources_to_check": [
+   "NASA planet scale data",
+   "an astronomy source"
+  ],
+  "risk": "escalation_format 18-24 s; verify sizes twice",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "outlier scan 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A89",
+  "lane": "object",
+  "hook": "How does a mechanical watch tick?",
+  "answer": "A spring, gear train and escapement release energy in equal ticks",
+  "demo_shot": "gears and escapement move in close-up",
+  "hero": "pocket watch (vintage_pocket_watch)",
+  "model_ok": null,
+  "family": "E12",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Hodinkee or a watchmaking source",
+   "an engineering source"
+  ],
+  "risk": "how-it-works process; 28-45 s or build format",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "outlier scan 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A90",
+  "lane": "object",
+  "hook": "How do bulletproof vests stop a bullet?",
+  "answer": "Layers of woven fibre catch and spread the impact over a wider area",
+  "demo_shot": "fibre layers stretch and catch a round",
+  "hero": "vest/fibre TBD",
+  "model_ok": null,
+  "family": "E12",
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "NIJ standard description",
+   "a materials science source"
+  ],
+  "risk": "mechanism only; stylised, no gore; competitor covered it, make it ours",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "outlier scan 2026-12-09",
+  "audience": "genz"
+ },
+ {
+  "id": "A91",
+  "lane": "object",
+  "hook": "How a flat metal disc becomes a soda can",
+  "answer": "Punched into a cup, then ironed until the wall is thinner than paper; the drink pressure makes the can strong",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E12",
+  "format": "build",
+  "len_mode_s": 60,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Can Manufacturers Institute",
+   "Britannica",
+   "technical paper on AlMn can alloy"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "guess the wall thickness",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 1)",
+  "audience": "genz",
+  "report_idx": 1,
+  "queue_rank": 1,
+  "plan_date": "2026-12-11",
+  "planned_test": {
+   "variable": "build_format",
+   "arm": "treatment"
+  }
+ },
+ {
+  "id": "A92",
+  "lane": "object",
+  "hook": "How a hole in the ground holds up a skyscraper",
+  "answer": "Drilled piles reach rock or hold by friction; concrete is poured underwater with a tremie pipe",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E12",
+  "format": "build",
+  "len_mode_s": 60,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "FHWA drilled-shaft manual",
+   "ASCE"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "you walk over this",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 2)",
+  "audience": "genz",
+  "report_idx": 2,
+  "queue_rank": 6,
+  "plan_date": "2026-12-16",
+  "planned_test": {
+   "variable": "build_format",
+   "arm": "treatment"
+  }
+ },
+ {
+  "id": "A93",
+  "lane": "object",
+  "hook": "How sand becomes a glass bottle",
+  "answer": "Melt at about 1540 C, drop a gob, blow it into a mould; recycled glass lowers the melt",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E12",
+  "format": "build",
+  "len_mode_s": 60,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Glass Packaging Institute",
+   "Britannica"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 3)",
+  "audience": "genz",
+  "report_idx": 3,
+  "queue_rank": 11,
+  "plan_date": "2026-12-21",
+  "planned_test": {
+   "variable": "build_format",
+   "arm": "treatment"
+  }
+ },
+ {
+  "id": "A94",
+  "lane": "object",
+  "hook": "How a machine eats a mountain and builds the tunnel behind it",
+  "answer": "Disc cutters crush rock while concrete rings are placed behind the cutterhead",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E12",
+  "format": "build",
+  "len_mode_s": 60,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "FHWA tunnel manual",
+   "Britannica"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 4)",
+  "audience": "genz",
+  "report_idx": 4
+ },
+ {
+  "id": "A95",
+  "lane": "object",
+  "hook": "How a river is moved so a dam can be built",
+  "answer": "The river is diverted around the site so the bed is dry while the dam rises",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E12",
+  "format": "build",
+  "len_mode_s": 60,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "US Bureau of Reclamation",
+   "USACE"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 5)",
+  "audience": "genz",
+  "report_idx": 5
+ },
+ {
+  "id": "A96",
+  "lane": "object",
+  "hook": "How a log becomes plywood",
+  "answer": "The log spins and is peeled like paper towel; layers are crossed and pressed",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E12",
+  "format": "build",
+  "len_mode_s": 60,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "USDA Forest Products Lab",
+   "APA"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 6)",
+  "audience": "genz",
+  "report_idx": 6
+ },
+ {
+  "id": "A97",
+  "lane": "object",
+  "hook": "How a field becomes a highway",
+  "answer": "Layers of soil, stone and asphalt stack up; each layer has a job",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E12",
+  "format": "build",
+  "len_mode_s": 60,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "FHWA",
+   "AASHTO"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 7)",
+  "audience": "genz",
+  "report_idx": 7
+ },
+ {
+  "id": "A98",
+  "lane": "object",
+  "hook": "How a skyscraper is built downward at the same time as upward",
+  "answer": "Top-down construction pours the floors while diggers work below",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E12",
+  "format": "build",
+  "len_mode_s": 60,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Institution of Civil Engineers",
+   "FHWA"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 8)",
+  "audience": "genz",
+  "report_idx": 8
+ },
+ {
+  "id": "A99",
+  "lane": "object",
+  "hook": "How a bridge grows from both banks and meets in the middle",
+  "answer": "Two cantilever arms reach out and the closure gap is locked",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E12",
+  "format": "build",
+  "len_mode_s": 60,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "FHWA",
+   "Britannica"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 10)",
+  "audience": "genz",
+  "report_idx": 10
+ },
+ {
+  "id": "A100",
+  "lane": "object",
+  "hook": "How butter and dough become hundreds of layers",
+  "answer": "Fold butter into dough again and again; steam lifts each layer",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E12",
+  "format": "build",
+  "len_mode_s": 60,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "King Arthur Baking",
+   "McGee On Food and Cooking"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 12)",
+  "audience": "genz",
+  "report_idx": 12
+ },
+ {
+  "id": "A101",
+  "lane": "object",
+  "hook": "How a crane builds itself taller",
+  "answer": "A tower crane lifts its own new section and climbs",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E12",
+  "format": "build",
+  "len_mode_s": 60,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Liebherr",
+   "OSHA"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 17)",
+  "audience": "genz",
+  "report_idx": 17
+ },
+ {
+  "id": "A102",
+  "lane": "object",
+  "hook": "How sand becomes a computer chip",
+  "answer": "Silicon ingot, wafer, then layers of patterns",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E12",
+  "format": "build",
+  "len_mode_s": 60,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Intel",
+   "Britannica"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 18)",
+  "audience": "genz",
+  "report_idx": 18
+ },
+ {
+  "id": "A103",
+  "lane": "object",
+  "hook": "When does a breeze become a hurricane?",
+  "answer": "Beaufort scale 0 to 12; hurricane force starts at 64 knots (74 mph)",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E14",
+  "format": "escalation",
+  "len_mode_s": 20,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "NOAA NHC",
+   "Met Office Beaufort scale"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "what force hit your town",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 21)",
+  "audience": "genz",
+  "report_idx": 21,
+  "queue_rank": 4,
+  "plan_date": "2026-12-14",
+  "planned_test": {
+   "variable": "len20",
+   "arm": "treatment"
+  }
+ },
+ {
+  "id": "A104",
+  "lane": "object",
+  "hook": "When does a space rock become a planet-killer?",
+  "answer": "From pebble to 10 km impactor; Chelyabinsk was about 19 m and about 500 kt as an airburst",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E14",
+  "format": "escalation",
+  "len_mode_s": 20,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "NASA Planetary Defense",
+   "Brown et al 2013 Nature"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 22)",
+  "audience": "genz",
+  "report_idx": 22,
+  "queue_rank": 9,
+  "plan_date": "2026-12-19",
+  "planned_test": {
+   "variable": "len20",
+   "arm": "control"
+  }
+ },
+ {
+  "id": "A105",
+  "lane": "object",
+  "hook": "When does hail become dangerous?",
+  "answer": "Pea to softball; severe from 1 inch; record 8.0 in at Vivian SD 2010",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E14",
+  "format": "escalation",
+  "len_mode_s": 20,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "NWS hail-size chart",
+   "NOAA NCEI"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 23)",
+  "audience": "genz",
+  "report_idx": 23,
+  "queue_rank": 16,
+  "plan_date": "2026-12-26",
+  "planned_test": {
+   "variable": "len20",
+   "arm": "treatment"
+  }
+ },
+ {
+  "id": "A106",
+  "lane": "object",
+  "hook": "When does a pebble officially become a boulder?",
+  "answer": "Wentworth scale: boulder above 256 mm",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E14",
+  "format": "escalation",
+  "len_mode_s": 20,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Wentworth 1922 J Geology",
+   "USGS"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 24)",
+  "audience": "genz",
+  "report_idx": 24
+ },
+ {
+  "id": "A107",
+  "lane": "object",
+  "hook": "How loud is too loud?",
+  "answer": "Whisper to jet engine; 85 dB is the damage line over hours",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E14",
+  "format": "escalation",
+  "len_mode_s": 20,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "CDC NIOSH",
+   "WHO"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 25)",
+  "audience": "genz",
+  "report_idx": 25
+ },
+ {
+  "id": "A108",
+  "lane": "object",
+  "hook": "When does an earthquake become destructive?",
+  "answer": "Each magnitude step is about 32 times the energy",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E14",
+  "format": "escalation",
+  "len_mode_s": 20,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "USGS",
+   "Britannica"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 26)",
+  "audience": "genz",
+  "report_idx": 26,
+  "queue_rank": 20,
+  "plan_date": "2026-12-30",
+  "planned_test": {
+   "variable": "len20",
+   "arm": "control"
+  }
+ },
+ {
+  "id": "A109",
+  "lane": "object",
+  "hook": "When does cold become dangerous?",
+  "answer": "Wind chill to frostbite countdown",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E14",
+  "format": "escalation",
+  "len_mode_s": 20,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "NWS wind-chill chart",
+   "CDC"
+  ],
+  "risk": "general info, no medical advice",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 27)",
+  "audience": "genz",
+  "report_idx": 27
+ },
+ {
+  "id": "A110",
+  "lane": "object",
+  "hook": "When does a boat become a ship?",
+  "answer": "No single rule; size and purpose, argue in the comments",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E14",
+  "format": "escalation",
+  "len_mode_s": 20,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "US Naval Institute",
+   "Britannica"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 29)",
+  "audience": "genz",
+  "report_idx": 29
+ },
+ {
+  "id": "A111",
+  "lane": "object",
+  "hook": "When does a hill become a mountain?",
+  "answer": "No universal definition; molehill to Everest",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E14",
+  "format": "escalation",
+  "len_mode_s": 20,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "USGS",
+   "National Geographic"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 31)",
+  "audience": "genz",
+  "report_idx": 31
+ },
+ {
+  "id": "A112",
+  "lane": "object",
+  "hook": "Zoom into your phone screen until the picture disappears",
+  "answer": "There is no white on screen: red, green and blue subpixels",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E13",
+  "format": "zoom",
+  "len_mode_s": 20,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Britannica OLED",
+   "IEEE Spectrum"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "can't unsee",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 36)",
+  "audience": "genz",
+  "report_idx": 36,
+  "queue_rank": 2,
+  "plan_date": "2026-12-12",
+  "planned_test": {
+   "variable": "silent_open",
+   "arm": "treatment"
+  }
+ },
+ {
+  "id": "A113",
+  "lane": "object",
+  "hook": "A mosquito's needle is actually six tools",
+  "answer": "Six stylets: two saw, two hold, one drinks, one carries saliva",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E13",
+  "format": "zoom",
+  "len_mode_s": 20,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Smithsonian",
+   "CDC"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 37)",
+  "audience": "genz",
+  "report_idx": 37,
+  "queue_rank": 13,
+  "plan_date": "2026-12-23",
+  "planned_test": {
+   "variable": "silent_open",
+   "arm": "treatment"
+  }
+ },
+ {
+  "id": "A114",
+  "lane": "object",
+  "hook": "Zoom into a vinyl record: the groove is the sound",
+  "answer": "The groove wiggles in the shape of the sound wave",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E13",
+  "format": "zoom",
+  "len_mode_s": 20,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Library of Congress",
+   "Britannica"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 38)",
+  "audience": "genz",
+  "report_idx": 38
+ },
+ {
+  "id": "A115",
+  "lane": "object",
+  "hook": "Your hair is covered in tiny scales",
+  "answer": "Cuticle scales overlap like roof shingles",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E13",
+  "format": "zoom",
+  "len_mode_s": 20,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Britannica",
+   "FBI forensic hair guide"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 39)",
+  "audience": "genz",
+  "report_idx": 39
+ },
+ {
+  "id": "A116",
+  "lane": "object",
+  "hook": "Zoom into table salt: perfect cubes",
+  "answer": "Salt crystals are cubes",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E13",
+  "format": "zoom",
+  "len_mode_s": 20,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "USGS",
+   "Britannica"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 40)",
+  "audience": "genz",
+  "report_idx": 40
+ },
+ {
+  "id": "A117",
+  "lane": "object",
+  "hook": "Zoom into Velcro: hooks and loops",
+  "answer": "Tiny hooks catch loops; inspired by burrs",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E13",
+  "format": "zoom",
+  "len_mode_s": 20,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Velcro Companies history",
+   "Britannica"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 41)",
+  "audience": "genz",
+  "report_idx": 41
+ },
+ {
+  "id": "A118",
+  "lane": "object",
+  "hook": "Zoom into a gecko's foot",
+  "answer": "Millions of hairs grip by molecular forces",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E13",
+  "format": "zoom",
+  "len_mode_s": 20,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Autumn et al 2000 Nature",
+   "Britannica"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 42)",
+  "audience": "genz",
+  "report_idx": 42
+ },
+ {
+  "id": "A119",
+  "lane": "object",
+  "hook": "Zoom into a snowflake: why always six sides",
+  "answer": "Water molecules lock into a hexagonal lattice",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E13",
+  "format": "zoom",
+  "len_mode_s": 20,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Libbrecht Caltech",
+   "NOAA"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 44)",
+  "audience": "genz",
+  "report_idx": 44
+ },
+ {
+  "id": "A120",
+  "lane": "object",
+  "hook": "Zoom into a computer chip: billions of switches",
+  "answer": "Transistor fins at nanometre scale",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E13",
+  "format": "zoom",
+  "len_mode_s": 20,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Intel",
+   "IEEE Spectrum"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 46)",
+  "audience": "genz",
+  "report_idx": 46
+ },
+ {
+  "id": "A121",
+  "lane": "object",
+  "hook": "Taste buds aren't the bumps on your tongue",
+  "answer": "The bumps are papillae; buds sit inside them",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E13",
+  "format": "zoom",
+  "len_mode_s": 20,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "NIH NIDCD",
+   "Britannica"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 47)",
+  "audience": "genz",
+  "report_idx": 47
+ },
+ {
+  "id": "A122",
+  "lane": "object",
+  "hook": "Why do your coins have ridges on the edge?",
+  "answer": "Ridges stopped people shaving silver; today they help tell coins apart by touch",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E1",
+  "format": "object_mystery",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "US Mint",
+   "Royal Mint Museum"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "check your pocket",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 51)",
+  "audience": "genz",
+  "report_idx": 51,
+  "queue_rank": 3,
+  "plan_date": "2026-12-13",
+  "planned_test": {
+   "variable": "title_shape",
+   "arm": "control"
+  }
+ },
+ {
+  "id": "A123",
+  "lane": "object",
+  "hook": "How road cats eyes clean themselves",
+  "answer": "The wheel presses the dome down and rain wipes the lens",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E1",
+  "format": "object_mystery",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Science Museum Group",
+   "Percy Shaw 1934 patent"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 54)",
+  "audience": "genz",
+  "report_idx": 54,
+  "queue_rank": 17,
+  "plan_date": "2026-12-27",
+  "planned_test": {
+   "variable": "title_shape",
+   "arm": "treatment"
+  }
+ },
+ {
+  "id": "A124",
+  "lane": "object",
+  "hook": "Why do bricks have holes?",
+  "answer": "Holes help firing and mortar grip",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E1",
+  "format": "object_mystery",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Brick Industry Association",
+   "Britannica"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 55)",
+  "audience": "genz",
+  "report_idx": 55
+ },
+ {
+  "id": "A125",
+  "lane": "object",
+  "hook": "Why do bridges have metal teeth?",
+  "answer": "Expansion joints let the deck grow in summer",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E1",
+  "format": "object_mystery",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "FHWA",
+   "Britannica"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 56)",
+  "audience": "genz",
+  "report_idx": 56
+ },
+ {
+  "id": "A126",
+  "lane": "object",
+  "hook": "Why are US highway signs green?",
+  "answer": "MUTCD colour code",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E1",
+  "format": "object_mystery",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "FHWA MUTCD",
+   "FHWA history"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 59)",
+  "audience": "genz",
+  "report_idx": 59
+ },
+ {
+  "id": "A127",
+  "lane": "object",
+  "hook": "Why don't airplane tyres explode on landing?",
+  "answer": "High pressure rated tyres filled with nitrogen",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E1",
+  "format": "object_mystery",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "FAA",
+   "Michelin aircraft"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 61)",
+  "audience": "genz",
+  "report_idx": 61
+ },
+ {
+  "id": "A128",
+  "lane": "object",
+  "hook": "Why are beer bottles brown or green?",
+  "answer": "Colour blocks UV that skunks beer",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E1",
+  "format": "object_mystery",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "American Chemical Society",
+   "Burns et al 2001"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 62)",
+  "audience": "genz",
+  "report_idx": 62
+ },
+ {
+  "id": "A129",
+  "lane": "object",
+  "hook": "Why does the 5 key have a raised dot?",
+  "answer": "Orientation for touch dialing",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E1",
+  "format": "object_mystery",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "ITU-T E.161",
+   "RNIB"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 63)",
+  "audience": "genz",
+  "report_idx": 63
+ },
+ {
+  "id": "A130",
+  "lane": "object",
+  "hook": "Why wombat poop comes out as cubes",
+  "answer": "Uneven intestine stretch shapes cubes that stack as markers",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E2",
+  "format": "animal",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Yang et al 2021 Soft Matter",
+   "Ig Nobel 2019"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 67)",
+  "audience": "genz",
+  "report_idx": 67
+ },
+ {
+  "id": "A131",
+  "lane": "object",
+  "hook": "The shrimp that punches hard enough to make light",
+  "answer": "Cavitation flash from a punch",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E2",
+  "format": "animal",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Patek et al 2004 Nature",
+   "Smithsonian"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 68)",
+  "audience": "genz",
+  "report_idx": 68
+ },
+ {
+  "id": "A132",
+  "lane": "object",
+  "hook": "Why flamingos stand on one leg",
+  "answer": "Joints lock passively",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E2",
+  "format": "animal",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Chang and Ting 2017 Biology Letters",
+   "Smithsonian"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 69)",
+  "audience": "genz",
+  "report_idx": 69
+ },
+ {
+  "id": "A133",
+  "lane": "object",
+  "hook": "How owls turn their heads without fainting",
+  "answer": "Blood reservoirs and vessel design",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E2",
+  "format": "animal",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "de Kok-Mercado 2013 Science",
+   "Britannica"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 70)",
+  "audience": "genz",
+  "report_idx": 70
+ },
+ {
+  "id": "A134",
+  "lane": "object",
+  "hook": "How an octopus fits through a coin-sized hole",
+  "answer": "Only the beak is hard",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E2",
+  "format": "animal",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Monterey Bay Aquarium",
+   "Smithsonian"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 75)",
+  "audience": "genz",
+  "report_idx": 75
+ },
+ {
+  "id": "A135",
+  "lane": "object",
+  "hook": "How bulletproof glass stops a bullet",
+  "answer": "A stack of glass and polycarbonate spreads the energy",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E12",
+  "format": "mechanism",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "NIJ",
+   "Britannica"
+  ],
+  "risk": "mechanism only, stylised, no gore",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 81)",
+  "audience": "genz",
+  "report_idx": 81
+ },
+ {
+  "id": "A136",
+  "lane": "object",
+  "hook": "Why your seatbelt locks when you yank it",
+  "answer": "Inertia reel: pull slowly it gives, yank and it locks",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E12",
+  "format": "mechanism",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "NHTSA",
+   "IIHS"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "try it now",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 82)",
+  "audience": "genz",
+  "report_idx": 82,
+  "queue_rank": 14,
+  "plan_date": "2026-12-24",
+  "planned_test": {
+   "variable": "title_shape",
+   "arm": "control"
+  }
+ },
+ {
+  "id": "A137",
+  "lane": "object",
+  "hook": "How an elevator stops if the cable snaps",
+  "answer": "Safety wedges bite the rail (Otis 1854)",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E12",
+  "format": "mechanism",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Otis history",
+   "ASME A17.1"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 83)",
+  "audience": "genz",
+  "report_idx": 83
+ },
+ {
+  "id": "A138",
+  "lane": "object",
+  "hook": "How a zipper works",
+  "answer": "A Y-wedge meshes the teeth",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E12",
+  "format": "mechanism",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Britannica",
+   "Smithsonian"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 87)",
+  "audience": "genz",
+  "report_idx": 87
+ },
+ {
+  "id": "A139",
+  "lane": "object",
+  "hook": "How a smoke alarm smells smoke",
+  "answer": "Smoke scatters a light beam",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E12",
+  "format": "mechanism",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "NFPA",
+   "US Fire Administration"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 88)",
+  "audience": "genz",
+  "report_idx": 88
+ },
+ {
+  "id": "A140",
+  "lane": "object",
+  "hook": "How a toilet flushes (it is a siphon)",
+  "answer": "A siphon gulps the water",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E12",
+  "format": "mechanism",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Britannica",
+   "EPA WaterSense"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 89)",
+  "audience": "genz",
+  "report_idx": 89
+ },
+ {
+  "id": "A141",
+  "lane": "object",
+  "hook": "How a parachute opens",
+  "answer": "A pilot chute drags out the main",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E12",
+  "format": "mechanism",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "FAA Parachute Rigger Handbook",
+   "USPA"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 95)",
+  "audience": "genz",
+  "report_idx": 95
+ },
+ {
+  "id": "A142",
+  "lane": "object",
+  "hook": "Why your fingers wrinkle in water (it isn't waterlogging)",
+  "answer": "Nerves shrink blood vessels; the grip benefit is debated",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E2",
+  "format": "body",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Kareklas et al 2013 Biology Letters",
+   "NIH"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 97)",
+  "audience": "genz",
+  "report_idx": 97,
+  "queue_rank": 10,
+  "plan_date": "2026-12-20",
+  "planned_test": {
+   "variable": "guess_number",
+   "arm": "control"
+  }
+ },
+ {
+  "id": "A143",
+  "lane": "object",
+  "hook": "What actually cracks when you crack your knuckles",
+  "answer": "A gas cavity forms in joint fluid (MRI 2015)",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E2",
+  "format": "body",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Kawchuk et al 2015 PLOS ONE",
+   "Unger 1998 letter"
+  ],
+  "risk": "general info only, no advice",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 98)",
+  "audience": "genz",
+  "report_idx": 98
+ },
+ {
+  "id": "A144",
+  "lane": "object",
+  "hook": "Why ice cream gives you brain freeze",
+  "answer": "Cold on the palate triggers a vessel response",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E2",
+  "format": "body",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Kaczorowski 2002 BMJ",
+   "Cleveland Clinic"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 100)",
+  "audience": "genz",
+  "report_idx": 100
+ },
+ {
+  "id": "A145",
+  "lane": "object",
+  "hook": "Why your voice sounds weird on recordings",
+  "answer": "Bone conduction adds low tones you never hear outside",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E2",
+  "format": "body",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Acoustical Society of America",
+   "Britannica"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 102)",
+  "audience": "genz",
+  "report_idx": 102
+ },
+ {
+  "id": "A146",
+  "lane": "object",
+  "hook": "Why yawns are contagious",
+  "answer": "Mirror response; debated",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E2",
+  "format": "body",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Provine 2005 American Scientist",
+   "NIH"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 103)",
+  "audience": "genz",
+  "report_idx": 103
+ },
+ {
+  "id": "A147",
+  "lane": "object",
+  "hook": "Why you forget why you walked into a room",
+  "answer": "Event boundary at the doorway",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E2",
+  "format": "body",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Radvansky et al 2011 QJEP",
+   "APA"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 105)",
+  "audience": "genz",
+  "report_idx": 105
+ },
+ {
+  "id": "A148",
+  "lane": "object",
+  "hook": "How far a sneeze really travels",
+  "answer": "Cloud reaches metres",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E2",
+  "format": "body",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 3,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 14,
+  "sources_to_check": [
+   "Bourouiba 2020 JAMA",
+   "MIT News"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 109)",
+  "audience": "genz",
+  "report_idx": 109
+ },
+ {
+  "id": "A149",
+  "lane": "object",
+  "hook": "Why your controller stick drifts",
+  "answer": "Worn contact track; Hall-effect sticks use magnets",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E11",
+  "format": "gamer_tech",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "iFixit",
+   "Texas Instruments Hall-effect note"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "rage-share to your squad",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 116)",
+  "audience": "genz",
+  "report_idx": 116,
+  "queue_rank": 5,
+  "plan_date": "2026-12-15",
+  "planned_test": {
+   "variable": "guess_number",
+   "arm": "treatment"
+  }
+ },
+ {
+  "id": "A150",
+  "lane": "object",
+  "hook": "Blowing into game cartridges never fixed them",
+  "answer": "Reseating fixed them; moisture corrodes pins",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E11",
+  "format": "gamer_tech",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Nintendo support",
+   "Smithsonian Magazine"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "myth fight in comments",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 117)",
+  "audience": "genz",
+  "report_idx": 117,
+  "queue_rank": 15,
+  "plan_date": "2026-12-25",
+  "planned_test": {
+   "variable": "guess_number",
+   "arm": "treatment"
+  }
+ },
+ {
+  "id": "A151",
+  "lane": "object",
+  "hook": "Your mouse is a camera taking thousands of photos a second",
+  "answer": "Optical sensor tracks texture",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E11",
+  "format": "gamer_tech",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "PixArt datasheet",
+   "Britannica"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 118)",
+  "audience": "genz",
+  "report_idx": 118
+ },
+ {
+  "id": "A152",
+  "lane": "object",
+  "hook": "What ping really is: a race against light",
+  "answer": "Signal crosses the ocean at a finite speed",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E11",
+  "format": "gamer_tech",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Cloudflare Learning",
+   "FCC"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 119)",
+  "audience": "genz",
+  "report_idx": 119
+ },
+ {
+  "id": "A153",
+  "lane": "object",
+  "hook": "Why your controller rumbles",
+  "answer": "A lopsided spinning weight",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E11",
+  "format": "gamer_tech",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Precision Microdrives",
+   "Britannica"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 120)",
+  "audience": "genz",
+  "report_idx": 120
+ },
+ {
+  "id": "A154",
+  "lane": "object",
+  "hook": "Why touchscreens ignore gloves",
+  "answer": "Capacitive field needs skin",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E11",
+  "format": "gamer_tech",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Britannica",
+   "3M touch white paper"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 121)",
+  "audience": "genz",
+  "report_idx": 121
+ },
+ {
+  "id": "A155",
+  "lane": "object",
+  "hook": "Why phones charge to 80 percent fast then slow down",
+  "answer": "Constant current then constant voltage",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E11",
+  "format": "gamer_tech",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Battery University",
+   "Apple support"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 122)",
+  "audience": "genz",
+  "report_idx": 122
+ },
+ {
+  "id": "A156",
+  "lane": "object",
+  "hook": "How noise-cancelling headphones erase sound",
+  "answer": "Wave plus flipped wave equals silence",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E11",
+  "format": "gamer_tech",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Britannica",
+   "Bose"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 123)",
+  "audience": "genz",
+  "report_idx": 123
+ },
+ {
+  "id": "A157",
+  "lane": "object",
+  "hook": "What really happens when you delete a file",
+  "answer": "The data is still there until overwritten",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E11",
+  "format": "gamer_tech",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "NIST SP 800-88",
+   "CISA"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 124)",
+  "audience": "genz",
+  "report_idx": 124
+ },
+ {
+  "id": "A158",
+  "lane": "object",
+  "hook": "How a torn QR code still scans",
+  "answer": "Error correction",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E11",
+  "format": "gamer_tech",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Denso Wave",
+   "ISO IEC 18004"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 125)",
+  "audience": "genz",
+  "report_idx": 125
+ },
+ {
+  "id": "A159",
+  "lane": "object",
+  "hook": "How a mechanical key switch clicks",
+  "answer": "Spring and leaf",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E11",
+  "format": "gamer_tech",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Cherry",
+   "Britannica"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 126)",
+  "audience": "genz",
+  "report_idx": 126
+ },
+ {
+  "id": "A160",
+  "lane": "object",
+  "hook": "Why phone screens crack from the corners",
+  "answer": "Corner stress concentration",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E11",
+  "format": "gamer_tech",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "Corning",
+   "Britannica"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 129)",
+  "audience": "genz",
+  "report_idx": 129
+ },
+ {
+  "id": "A161",
+  "lane": "object",
+  "hook": "Why one room always has dead Wi-Fi",
+  "answer": "Water and metal absorb or reflect",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E11",
+  "format": "gamer_tech",
+  "len_mode_s": 22,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "FCC",
+   "Cisco"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 131)",
+  "audience": "genz",
+  "report_idx": 131
+ },
+ {
+  "id": "A162",
+  "lane": "object",
+  "hook": "When your cat slow-blinks at you, it's saying this",
+  "answer": "A trust signal; 2020 study showed cats approach slow-blinking humans",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E10",
+  "format": "pov",
+  "len_mode_s": 18,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Humphrey et al 2020 Scientific Reports",
+   "RSPCA"
+  ],
+  "risk": "warm end; cat model hero needed",
+  "comment_trigger": "tag your cat person",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 136)",
+  "audience": "genz",
+  "report_idx": 136,
+  "queue_rank": 18,
+  "plan_date": "2026-12-28",
+  "planned_test": {
+   "variable": "object_pov",
+   "arm": "treatment"
+  }
+ },
+ {
+  "id": "A163",
+  "lane": "object",
+  "hook": "What your dog smells when you walk in",
+  "answer": "The story of your day",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E10",
+  "format": "pov",
+  "len_mode_s": 18,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Horowitz Barnard",
+   "AKC"
+  ],
+  "risk": "dog model needed",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 137)",
+  "audience": "genz",
+  "report_idx": 137,
+  "queue_rank": 21,
+  "plan_date": "2026-12-31",
+  "planned_test": {
+   "variable": "object_pov",
+   "arm": "treatment"
+  }
+ },
+ {
+  "id": "A164",
+  "lane": "object",
+  "hook": "Your dog's puppy eyes evolved for you",
+  "answer": "A brow muscle dogs gained in domestication",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E10",
+  "format": "pov",
+  "len_mode_s": 18,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Kaminski et al 2019 PNAS",
+   "Smithsonian"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 138)",
+  "audience": "genz",
+  "report_idx": 138
+ },
+ {
+  "id": "A165",
+  "lane": "object",
+  "hook": "Why your cat must sit in that box",
+  "answer": "Boxes reduce stress",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E10",
+  "format": "pov",
+  "len_mode_s": 18,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Vinke et al 2014 Applied Animal Behaviour Science",
+   "ASPCA"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 139)",
+  "audience": "genz",
+  "report_idx": 139
+ },
+ {
+  "id": "A166",
+  "lane": "object",
+  "hook": "What your cat hears that you can't",
+  "answer": "Ultrasonic mouse squeaks",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E10",
+  "format": "pov",
+  "len_mode_s": 18,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "Heffner and Heffner 1985 Hearing Research",
+   "ASPCA"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 141)",
+  "audience": "genz",
+  "report_idx": 141
+ },
+ {
+  "id": "A167",
+  "lane": "object",
+  "hook": "Why your dog circles before lying down",
+  "answer": "Instinct from the wild",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E10",
+  "format": "pov",
+  "len_mode_s": 18,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 3,
+   "visual_payoff": 2,
+   "debate": 3,
+   "demand_proof": 3
+  },
+  "topic_gate_total": 13,
+  "sources_to_check": [
+   "AKC",
+   "ASPCA"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 142)",
+  "audience": "genz",
+  "report_idx": 142
+ },
+ {
+  "id": "B32",
+  "lane": "people",
+  "hook": "The skyscraper that was secretly fixed at night (1978)",
+  "answer": "Citicorp Center: a design flaw found after completion; welders worked at night; public learned in 1995",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E5",
+  "format": "disaster",
+  "len_mode_s": 34,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 3,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 12,
+  "sources_to_check": [
+   "ASCE",
+   "Morgenstern 1995 The New Yorker"
+  ],
+  "risk": "no fatalities; confirm details",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 146)",
+  "audience": "all",
+  "report_idx": 146,
+  "queue_rank": 1,
+  "plan_date": "2026-12-11",
+  "planned_test": {
+   "variable": "loopback",
+   "arm": "treatment"
+  }
+ },
+ {
+  "id": "B33",
+  "lane": "people",
+  "hook": "The bridge that wobbled on opening day (2000)",
+  "answer": "Millennium Bridge: walkers fell into step and the deck swayed; closed after two days",
+  "demo_shot": "hero physically shows the answer (see report beat sheet)",
+  "hero": "TBD (Poly Haven check or procedural:<name>)",
+  "model_ok": null,
+  "family": "E5",
+  "format": "disaster",
+  "len_mode_s": 34,
+  "topic_gate": {
+   "riddle_fame": 2,
+   "ubiquity": 2,
+   "visual_payoff": 3,
+   "debate": 2,
+   "demand_proof": 2
+  },
+  "topic_gate_total": 11,
+  "sources_to_check": [
+   "Strogatz et al 2005 Nature",
+   "Arup"
+  ],
+  "risk": "verify every number twice; estimates scored 2026-12-09",
+  "comment_trigger": "",
+  "verified": false,
+  "status": "candidate",
+  "pitched": "2026-12-09",
+  "origin": "research report wf-911925e4 (idx 147)",
+  "audience": "all",
+  "report_idx": 147,
+  "queue_rank": 11,
+  "plan_date": "2026-12-21",
+  "planned_test": {
+   "variable": "loopback",
+   "arm": "treatment"
+  }
+ }
+]

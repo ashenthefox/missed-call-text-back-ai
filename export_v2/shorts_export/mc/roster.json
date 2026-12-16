@@ -1,0 +1,345 @@
+[
+ {
+  "id": 0,
+  "name": "Milo",
+  "file": "00_milo.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 1,
+  "name": "Nora",
+  "file": "01_nora.png",
+  "slim": true,
+  "source": "generated"
+ },
+ {
+  "id": 2,
+  "name": "Mayor Pea",
+  "file": "02_mayor_pea.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 3,
+  "name": "Ms. Chalk",
+  "file": "03_ms_chalk.png",
+  "slim": true,
+  "source": "generated"
+ },
+ {
+  "id": 4,
+  "name": "Dash",
+  "file": "04_dash.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 5,
+  "name": "Piper",
+  "file": "05_piper.png",
+  "slim": true,
+  "source": "generated"
+ },
+ {
+  "id": 6,
+  "name": "Gus",
+  "file": "06_gus.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 7,
+  "name": "Juno",
+  "file": "07_juno.png",
+  "slim": true,
+  "source": "generated"
+ },
+ {
+  "id": 8,
+  "name": "Biff",
+  "file": "08_biff.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 9,
+  "name": "Wren",
+  "file": "09_wren.png",
+  "slim": true,
+  "source": "generated"
+ },
+ {
+  "id": 10,
+  "name": "Otis",
+  "file": "10_otis.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 11,
+  "name": "Ziggy",
+  "file": "11_ziggy.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 12,
+  "name": "Hank",
+  "file": "12_hank.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 13,
+  "name": "Lila",
+  "file": "13_lila.png",
+  "slim": true,
+  "source": "generated"
+ },
+ {
+  "id": 14,
+  "name": "Rocco",
+  "file": "14_rocco.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 15,
+  "name": "Sage",
+  "file": "15_sage.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 16,
+  "name": "Tilly",
+  "file": "16_tilly.png",
+  "slim": true,
+  "source": "generated"
+ },
+ {
+  "id": 17,
+  "name": "Bram",
+  "file": "17_bram.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 18,
+  "name": "Cleo",
+  "file": "18_cleo.png",
+  "slim": true,
+  "source": "generated"
+ },
+ {
+  "id": 19,
+  "name": "Finn",
+  "file": "19_finn.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 20,
+  "name": "Marge",
+  "file": "20_marge.png",
+  "slim": true,
+  "source": "generated"
+ },
+ {
+  "id": 21,
+  "name": "Kofi",
+  "file": "21_kofi.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 22,
+  "name": "Ivy",
+  "file": "22_ivy.png",
+  "slim": true,
+  "source": "generated"
+ },
+ {
+  "id": 23,
+  "name": "Pablo",
+  "file": "23_pablo.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 24,
+  "name": "Rhea",
+  "file": "24_rhea.png",
+  "slim": true,
+  "source": "generated"
+ },
+ {
+  "id": 25,
+  "name": "Dex",
+  "file": "25_dex.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 26,
+  "name": "Mabel",
+  "file": "26_mabel.png",
+  "slim": true,
+  "source": "generated"
+ },
+ {
+  "id": 27,
+  "name": "Theo",
+  "file": "27_theo.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 28,
+  "name": "Skye",
+  "file": "28_skye.png",
+  "slim": true,
+  "source": "generated"
+ },
+ {
+  "id": 29,
+  "name": "Moose",
+  "file": "29_moose.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 30,
+  "name": "Pip",
+  "file": "30_pip.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 31,
+  "name": "Vera",
+  "file": "31_vera.png",
+  "slim": true,
+  "source": "generated"
+ },
+ {
+  "id": 32,
+  "name": "Ned",
+  "file": "32_ned.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 33,
+  "name": "Dot",
+  "file": "33_dot.png",
+  "slim": true,
+  "source": "generated"
+ },
+ {
+  "id": 34,
+  "name": "Bo",
+  "file": "34_bo.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 35,
+  "name": "Grandpa Wick",
+  "file": "35_grandpa_wick.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 36,
+  "name": "Steve",
+  "file": "off_steve.png",
+  "slim": false,
+  "source": "mojang-default"
+ },
+ {
+  "id": 37,
+  "name": "Alex",
+  "file": "off_alex.png",
+  "slim": true,
+  "source": "mojang-default"
+ },
+ {
+  "id": 38,
+  "name": "Zuri",
+  "file": "off_zuri.png",
+  "slim": false,
+  "source": "mojang-default"
+ },
+ {
+  "id": 39,
+  "name": "Sunny",
+  "file": "off_sunny.png",
+  "slim": false,
+  "source": "mojang-default"
+ },
+ {
+  "id": 40,
+  "name": "Noor",
+  "file": "off_noor.png",
+  "slim": false,
+  "source": "mojang-default"
+ },
+ {
+  "id": 41,
+  "name": "Makena",
+  "file": "off_makena.png",
+  "slim": false,
+  "source": "mojang-default"
+ },
+ {
+  "id": 42,
+  "name": "Kai",
+  "file": "off_kai.png",
+  "slim": false,
+  "source": "mojang-default"
+ },
+ {
+  "id": 43,
+  "name": "Efe",
+  "file": "off_efe.png",
+  "slim": false,
+  "source": "mojang-default"
+ },
+ {
+  "id": 44,
+  "name": "Ari",
+  "file": "off_ari.png",
+  "slim": false,
+  "source": "mojang-default"
+ },
+ {
+  "id": 45,
+  "name": "Skeleton",
+  "file": "off_skeleton.png",
+  "slim": false,
+  "source": "mojang-mob"
+ },
+ {
+  "id": 46,
+  "name": "Zombie",
+  "file": "off_zombie.png",
+  "slim": false,
+  "source": "mojang-mob"
+ },
+ {
+  "id": 47,
+  "name": "Iron Golem",
+  "file": "off_irongolem.png",
+  "slim": false,
+  "source": "generated"
+ },
+ {
+  "id": 48,
+  "name": "Ashen",
+  "file": "ashen_user.png",
+  "slim": false,
+  "source": "user"
+ }
+]

@@ -1,0 +1,84 @@
+{
+ "note": "Known recurring/dated events. VERIFY dates at scan time; items marked verified came from searches on 2026-12-13.",
+ "minecraft_drops_2026": [
+  {
+   "name": "Tiny Takeover 26.1",
+   "date": "2026-03-24",
+   "verified": true
+  },
+  {
+   "name": "Chaos Cubed 26.2",
+   "date": "2026-06-16",
+   "verified": true
+  },
+  {
+   "name": "Wilderness Bound 26.3",
+   "date": "2026-09-15",
+   "verified": true
+  },
+  {
+   "name": "Deep Freeze 26.4 (ice caves, frostbite zombie)",
+   "date": "2026-12-08",
+   "verified": true
+  }
+ ],
+ "minecraft_next": "Next game drop expected ~March 2027 (quarterly cadence, unconfirmed). 'The Sift' dimension reported for 2027. Minecraft Live is usually in September.",
+ "annual_fixed": [
+  {
+   "name": "Halloween",
+   "date": "10-31"
+  },
+  {
+   "name": "Thanksgiving (US)",
+   "date": "4th Thu Nov"
+  },
+  {
+   "name": "Black Friday",
+   "date": "day after Thanksgiving"
+  },
+  {
+   "name": "Christmas Eve/Day",
+   "date": "12-24/25"
+  },
+  {
+   "name": "New Year's Eve/Day (Great Meme Reset angle)",
+   "date": "12-31/01-01"
+  },
+  {
+   "name": "Valentine's Day",
+   "date": "02-14"
+  },
+  {
+   "name": "Pi Day",
+   "date": "03-14"
+  },
+  {
+   "name": "April Fools",
+   "date": "04-01"
+  },
+  {
+   "name": "Earth Day",
+   "date": "04-22"
+  },
+  {
+   "name": "Summer break starts (US schools)",
+   "date": "late May-June"
+  },
+  {
+   "name": "Back to school",
+   "date": "Aug-Sep"
+  },
+  {
+   "name": "Heather Day sweater trend (TikTok)",
+   "date": "12-03"
+  }
+ ],
+ "to_check_each_month": [
+  "FIFA World Cup 2026 aftermath/updates",
+  "big game launches (GTA VI was scheduled 2026-11-19, check status)",
+  "Roblox viral games",
+  "Oscars/Grammys/Super Bowl dates",
+  "major science news (space launches, eclipses)",
+  "anime/film releases"
+ ]
+}

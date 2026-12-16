@@ -1,0 +1,42 @@
+[
+ {
+  "id": "hook",
+  "text": "Why are tires black?",
+  "gap": 0.3
+ },
+ {
+  "id": "answer",
+  "text": "Carbon black, basically soot, makes tires black and tough.",
+  "gap": 0.35
+ },
+ {
+  "id": "pale",
+  "text": "Natural rubber is off-white, so early tires were white too.",
+  "gap": 0.35
+ },
+ {
+  "id": "miles",
+  "text": "But pale tires lasted about five thousand miles.",
+  "gap": 0.35
+ },
+ {
+  "id": "mix",
+  "text": "Mixing in soot boosted wear resistance about tenfold.",
+  "gap": 0.35
+ },
+ {
+  "id": "heat",
+  "text": "It also pulls heat from the tread and blocks sunlight damage.",
+  "gap": 0.35
+ },
+ {
+  "id": "share",
+  "text": "Today up to thirty percent of a tire is carbon black.",
+  "gap": 0.35
+ },
+ {
+  "id": "twist",
+  "text": "Whitewalls keep a white stripe with no soot in it. Would you drive on white?",
+  "gap": 0
+ }
+]
