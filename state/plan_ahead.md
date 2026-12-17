@@ -14,3 +14,8 @@ User is away from 2026-12-17 night; I run everything. Read ALL chats each run. N
 Variants first (Stop Signs done, Power-line orange balls, Storm drain grates, then railroad gravel), then famous riddles with 2 opened sources each (coins ridges, pencils hexagonal, pizza boxes, school buses yellow, traffic cones, bowling pin, no 13th floor), then topic_queue week-1/2 winter list. Keep Street Object Secrets #N numbering.
 ## Standing rules
 Never upload mayor-farts or creeper shorts without explicit go; never upload ChatGPT's videos; never delete without asking; sparse-checkout only; no Minecraft/music; default Chatterbox; report honestly; never claim unmeasured growth.
+## Added 2026-12-17 from the 50-transcript upload (see reports/2026-12-17_transcripts_analysis.md)
+- Gate: Studio viewed >= 75% and average viewed ~100% (loop) is what the Manhole breakout had; under 60% viewed do not expect a push.
+- Money: Shorts pay about 3-7 cents per 1,000 views (creator claim); judge Shorts by subs and audience, not revenue. After a confirmed 5x breakout and 1k+ subs, test ONE 3-5 min long-form on the winning object class.
+- Topic check: before queueing a riddle topic, open 1-2 small channels' Popular tab for the same question shape (views far above subs = demand).
+- Reject: clip compilations, mass re-uploads, multi-channel warm-up tricks, stock-clip filler. Transcripts live in reference/yt_ai_income_transcripts/.
