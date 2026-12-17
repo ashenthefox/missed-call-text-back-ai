@@ -1,12 +1,34 @@
 # decisions.md (rewritten daily 08:00Z by the decision job; make jobs read it first)
-Seeded 2026-12-17 from deep research + compare report. Evidence: outliers predict outliers (a channel with 1 prior 3x outlier repeats within 10 videos 63%, with 2+ 77%; OverseerOS). Judge Shorts only at 72 h+.
+Updated 2026-12-17 09:03Z. Full numbers: reports/2026-12-17_decisions.md. Judge Shorts only at 72 h+. Multiples use lifetime views (Windsor video_view_count); true 72 h views are UNKNOWN.
+QUEUE ALERT: Zernio shows 0 scheduled YouTube posts for ShoeBilly and state has 0 future slots. Fill 17:30Z and 23:30Z slots first.
+
 ## ShoeBilly OUTLIER VARIANTS (make next, different object, same shape)
-Outlier: "Why Are Manhole Covers Round?" (about 31.9k views, ~25x median) = street/utility hardware, a design-shape question with a surprising safety answer.
-Variants to make first: why storm-drain grates have slots in that direction? / why fire-hydrant caps are so large? / why traffic cones have a wide base? / why parking meters... (pick objects with a surprising safety/engineering reason; verify 2 sources).
-Series name: "Street Object Secrets" (put at end of title, number on screen: #1, #2...).
-## Ashen
-No outlier yet. Run the 3-lane test (kitchen/household, winter/holiday/safety, street/transport/hardware); decision job compares lane medians at 7 days.
+Channel median (trailing 14 eligible Shorts) = 1,215.5 views. OUTLIER >= 3x = 3,646; BREAKOUT >= 5x = 6,078.
+BREAKOUT jBEwyvSkuEc "Why Are Manhole Covers Round?" 31,899 views = 26.2x. Class: street/utility hardware, design-shape question with a safety/engineering answer. Hook 5 words, 23 s, lane object, series label not on title. (It is outside the trailing 14; still the only breakout.)
+Variants to make next (all must obey the topic_queue.md measured findings: new visual at 3-5 s, loop, series number + next tease in last line). Sources below came from web search and were NOT opened; make job must open and confirm 2 before scripting. Search demand for each phrasing is UNKNOWN (no autocomplete tool in this job): check it, prefer the higher-demand phrasing.
+1. "Why Are Stop Signs Octagons? | Street Object Secrets #1" - sources: https://mutcd.fhwa.dot.gov/kno-history.htm ; https://99percentinvisible.org/article/red-white-sometimes-blue-how-safety-shaped-the-octagonal-stop-sign/ (spare: Mental Floss "why do stop signs have eight sides").
+2. "Why Do Power Lines Have Orange Balls? | Street Object Secrets #2" - sources: https://www.snopes.com/articles/388945/red-balls-power-lines/ ; https://www.popsci.com/technology/what-are-those-orange-balls-on-some-power-lines/ (spare: Mental Floss colored-balls article).
+3. "Why Do Storm Drain Grates Look Like That? | Street Object Secrets #3" (bike-safe grate vanes) - sources: https://rosap.ntl.bts.gov/view/dot/75194 (Bicycle-Safe Grate Inlets Study) ; https://www.txdot.gov/manuals/des/rdw/chapter-18-bicycle-facilities-/18-3-elements-of-design/18-3-9-drainage-considerations.html . The exact spoken fact is unverified; only script it if both sources state it.
+Reserve (transport class): railroad track gravel (Mental Floss "why train tracks are built on rocks"; Gizmodo). Traffic-cone base search found only vendor blogs and patents: no usable source yet.
+OUTLIER uF2w6J52pPc "They Forgot Who FlameFrags Was" 4,353 views = 3.58x, 16 s, 99.5% avg viewed. No state entry or make report: series/lane UNKNOWN. Its description credits third-party footage and music, so it is not a pipeline object Short. Variants: 4 same-format Shorts already sit private (5gEqNEZlWoU, KtdLd1XSOCk, 1gFJDMyiJUs, 5rbj_W5t2s4; 0-2 views). Publishing them is the owner's call; the decision job cannot.
+Series: "Street Object Secrets" (end of title, number on screen). Episodes carrying the name so far: 0. The next one is #1. Keep the name exact.
+
+## Ashen lanes
+Channel median (trailing 14 eligible Shorts) = 111 views. Eligible Shorts per lane: kitchen/household 0, winter/holiday/safety 0, street/transport/hardware 0. Public explainers are too young: wNvk9xkCzVw Christmas lights (72 h at 12-18 23:30Z) and siXZ1boaN84 KFC (72 h at 12-19 09:03Z). Lane winner: NOT YET (needs 3+ eligible per lane and a 1.5x gap).
+Make jobs: add a "lane" field (kitchen | winter | street) to every new state/ashen/published.json entry; none has one today (lane UNKNOWN for all 6 explainers).
+OUTLIER veI6uO9OXIg "@spizee TAKE POOP" 485 views = 4.37x, 11 s, 81% avg viewed, legacy Spizee format (no make report; series/lane UNKNOWN). Low absolute number. Shape variants, NOT queued (the Ashen make job runs the explainer lanes; owner decides if a make slot goes here): "@spizee TAKE CANDY", "@spizee TAKE LEGO", "@spizee TAKE MANGO". Sources: none needed (own format).
+Near misses: JhgH-KLoSR0 2.98x, YkHieFpsfvs 2.97x (not outliers).
+
 ## Cadence note
-Zernio data: on days ShoeBilly posted 2-3 Shorts, per-Short views fell to ~740-1,150. Decision job must compare 1-upload vs 2-upload days and write the cadence recommendation here.
+ShoeBilly per-Short median views (ET upload day, 72 h+ Shorts): 1-upload days 1,237 (n=7, days 11-26..29, 12-04..06); 2+-upload days 1,206.5 (n=10, days 12-07..10). Ratio 1.03x. Without the manhole outlier and the FlameFrags outlier: 1,236.5 vs 1,204 (1.03x). Recommendation: KEEP 2/day. Per-Short views do not fall on 2+ days, so daily total roughly doubles. Caveat: n is small and the eras differ (pre/post v9 look). The earlier note that 2-3 post days fell to 740-1,150 per Short is not reproduced. Re-test at n >= 10 per group; switch to 1/day only if the 2+ median is under 0.8x the 1-upload median.
+
 ## Retire rules
-Retire a concept after 3 attempts under 0.7x channel median at 72 h+.
+Retire a concept or object class after 3 attempts under 0.7x channel median at 72 h+ (ShoeBilly under 851 views; Ashen under 77.7).
+RETIRE NOW: none. Closest: ShoeBilly "story/people" Apollo 13 = 1 attempt (93 views, 0.08x). Ashen "@spizee too-sigma/KFC" = 2 attempts (34, 60); one more under 78 retires it.
+
+## Targets and measured values (2026-12-17)
+- Subs per 1,000 views, trailing 14 Shorts: ShoeBilly 0.46 (9 subs / 19,400 views; manhole alone 0.34); Ashen 0.00 (0 / 2,252). Targets 0.8 (30 days) and 1.5 (180 days): both channels below 0.8.
+- Avg view % (target 85-90+ for Shorts under 35 s): ShoeBilly trailing-14 median 68.1%, 4 of 14 at 85+; Ashen median 100.0%, 10 of 14 at 85+ (loops push it over 100, tiny views).
+- Chose-to-view (target 70%+): UNKNOWN. Windsor youtube has no shown-in-feed or viewed-vs-swiped field (checked get_fields); Zernio returns impressions, reelsSkipRate, completionRate = 0 for YouTube. Last manual Studio values (2026-12-09): manhole 74.9%, pringles 37.5%, jerrycan 40.8%.
+- 72 h views vs median (3x / 5x): UNKNOWN as a 72 h figure; lifetime multiples used. Watches (1,150 at 15.6 h) and Pen Caps (1,111 at 9.6 h) are TOO YOUNG: read them at 12-19 17:30Z and 23:30Z.
+- Series count: Street Object Secrets 0 episodes; Ashen state series: sb3d_explainer 6, hybrid_facts 4 (1 superseded), in_this_town 3 (private), too_sigma 1.
