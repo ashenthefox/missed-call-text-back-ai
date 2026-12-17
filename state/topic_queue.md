@@ -1,3 +1,6 @@
+# QUALITY FIXES (from make_sb1 2026-12-17 known flaws; apply to the next Shorts)
+15. 3D words that sit in the sky must have a dark outline/backing or move to a dark area: they were pale against the dusk sky. Small count labels under hero signs must be at least 1.5x larger. Give vehicles drivers/detail only if they are in focus; otherwise blur them with DOF.
+16. Keep first caption chunk at 0.0 s (captions60.py fix is now on the branch).
 # MEASURED FINDINGS PART 3 (2026-12-17 compile): STUDIO PROOF
 13. Studio 'viewed vs swiped away' (manual read 12-09): Manhole 74.9% viewed (31.9k views); Pringles 37.5% (1.2k); Jerrycan 40.8% (1.3k). The breakout lost 25% of feed impressions in the first seconds, flat Shorts lost about 60%. THE FIRST 1-3 SECONDS ARE THE WHOLE GAME: frame 0 must already show the surprising motion plus the question; no slow build.
 14. Watches 10:10 (1,150 at 16 h) and Pen Caps (1,111 at 11 h) were made before these rules and are already at the 1.1k seed ceiling: the next Shorts are the real test of the new rules.
