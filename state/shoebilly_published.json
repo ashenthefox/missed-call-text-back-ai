@@ -560,5 +560,28 @@
    "peak_dbfs": -1.9,
    "dup_ratio": 0.0
   }
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "power-line-balls",
+  "title": "Why Do Power Lines Have Balls On Them? | Street Object Secrets #2 🟠",
+  "topic": "Aviation marker balls on power lines: thin wires invisible to low-flying pilots; balls at least 36 in over canyons/rivers/lakes; aviation orange/white/yellow; often fitted from helicopters; 3 sources Snopes, Mental Floss, Popular Science",
+  "video_id": "zernio:6b24279301e8a16da7a0daa5",
+  "slot": "2026-12-17 18:30 America/New_York",
+  "status": "scheduled",
+  "gate": "PASS (GATE_V9=1; 23.27 s, -16.1 LUFS, -1.9 dBFS)",
+  "note": "slot 2, object lane, outlier variant of Manhole Covers; series Street Object Secrets #2; daytime canyon look; zernio_post_id 6b24279301e8a16da7a0daa5; stray empty draft 6b242785671df1c097507f9c left (accidental probe, not scheduled)",
+  "zernio_post_id": "6b24279301e8a16da7a0daa5",
+  "lane": "object",
+  "file": "shorts/2026-12-17_power-line-balls.mp4",
+  "series": "Street Object Secrets #2",
+  "script_words": 65,
+  "hook_words": 8,
+  "gate_detail": {
+   "duration_s": 23.27,
+   "lufs": -16.1,
+   "peak_dbfs": -1.9,
+   "dup_ratio": 0.0
+  }
  }
 ]
