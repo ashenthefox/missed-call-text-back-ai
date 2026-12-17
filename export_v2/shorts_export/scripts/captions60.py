@@ -59,7 +59,7 @@ if __name__ == "__main__":
     vo, out, W, H, D = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4]), float(sys.argv[5]); os.makedirs(out, exist_ok=True)
     sw, lines = word_times(vo); ch = chunks(sw, W); n = int(D * FPS) + FPS; blank = Image.new("RGBA", (W, H), (0, 0, 0, 0)); cache = {}
     for i, c in enumerate(ch):                                  # chunk window: first word start -> (hold to next chunk if close)
-        c0 = c[0]["s"]; c1 = c[-1]["e"] + 0.18
+        c0 = c[0]["s"] if i else 0.0; c1 = c[-1]["e"] + 0.18   # first chunk visible from frame 0 (question caption at frame 0)
         if i + 1 < len(ch) and ch[i + 1][0]["s"] - c[-1]["e"] < 1.2: c1 = ch[i + 1][0]["s"] - 0.01      # hold through short pauses: never a blank gap
         for x in c: x["_w"] = (c0, c1)
         c.append({"_chunk": (c0, c1)}) if False else None
