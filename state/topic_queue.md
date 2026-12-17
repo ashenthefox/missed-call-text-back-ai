@@ -37,3 +37,4 @@ Later: 6 mittens beat gloves; 10 rear window lines (heating elements); 11 windsh
 WARN: 13 wine bottle dent; 20 tinsel once silver (tradition only); 22 snow-globe snow slow (glycerin); 29 hot-water bottle ribs
 USED: watch 10:10 (SB 12-16), pen cap hole (SB 12-16), snowflake six sides (Ashen 12-16), christmas lights shunt (Ashen), KFC Japan (Ashen)
 USED (2026-12-17): stop sign octagon (SB 12-17, slot 1, Street Object Secrets #1, decisions.md outlier variant 1)
+USED (2026-12-17): power lines orange balls (SB 12-17, slot 2, Street Object Secrets #2, decisions.md outlier variant 2)
