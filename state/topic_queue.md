@@ -22,3 +22,4 @@ Week 2: 8 hand warmers (iron rust); 7 thermos two walls (Dewar 1892); 19 glass o
 Later: 6 mittens beat gloves; 10 rear window lines (heating elements); 11 windshield black dots (frit); 14 radiator bleed valve; 16 puffer jacket stripes (baffles); 18 wool warm when damp; 21 safety matches only light on the box; 23 washer fluid doesn't freeze; 24 touchscreen glove fingertips; 25 firework colors (metal salts); 27 space heater tip-over switch; 30 foil shiny vs dull side (common, lowest)
 WARN: 13 wine bottle dent; 20 tinsel once silver (tradition only); 22 snow-globe snow slow (glycerin); 29 hot-water bottle ribs
 USED: watch 10:10 (SB 12-16), pen cap hole (SB 12-16), snowflake six sides (Ashen 12-16), christmas lights shunt (Ashen), KFC Japan (Ashen)
+USED (2026-12-17): stop sign octagon (SB 12-17, slot 1, Street Object Secrets #1, decisions.md outlier variant 1)

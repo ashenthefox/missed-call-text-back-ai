@@ -537,5 +537,28 @@
    "peak_dbfs": -1.6,
    "dup_ratio": 0.0
   }
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "stop-sign-octagon",
+  "title": "Why Are Stop Signs Octagons? | Street Object Secrets #1 🛑",
+  "topic": "Stop sign octagon: 1923 more-sides=more-danger rule (circle railroad, octagon intersections, diamond lesser, rectangle info); 3 sources: 99% Invisible, FHWA MUTCD history, Mental Floss",
+  "video_id": "zernio:6b23ccc6fea576b22cd85cad",
+  "slot": "2026-12-17 12:30 America/New_York",
+  "status": "scheduled",
+  "gate": "PASS (GATE_V9=1; 23.8 s, -15.9 LUFS, -1.9 dBFS)",
+  "note": "slot 1, object lane, outlier variant of Manhole Covers; series Street Object Secrets #1; dusk violet look; zernio_post_id 6b23ccc6fea576b22cd85cad",
+  "zernio_post_id": "6b23ccc6fea576b22cd85cad",
+  "lane": "object",
+  "file": "shorts/2026-12-17_stop-sign-octagon.mp4",
+  "series": "Street Object Secrets #1",
+  "script_words": 63,
+  "hook_words": 5,
+  "gate_detail": {
+   "duration_s": 23.77,
+   "lufs": -15.9,
+   "peak_dbfs": -1.9,
+   "dup_ratio": 0.0
+  }
  }
 ]
