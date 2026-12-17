@@ -1,0 +1,16 @@
+# PLAN AHEAD (coordinator, written 2026-12-17; the AM/PM compiles in the chat execute and extend this)
+User is away from 2026-12-17 night; I run everything. Read ALL chats each run. Nothing left 'not verified'.
+## Daily machine (cloud, all auto)
+04:03 ET decision job -> state/decisions.md | 05:23 ET ShoeBilly slot 1 | 08:03 ET Ashen | 11:41 ET ShoeBilly slot 2 | 19:17 ET stats report | 20:47 ET competitor compare | 07:30 and 21:30 ET compile in the chat (buffer check, verify, improve, message user).
+## Milestones and decision rules
+- 12-18 13:30 ET: Stop Signs (SB #1, 12-17 12:30 ET) 26 h read: relative retention first 20% vs 0.73-0.78 (Manhole) / 0.50-0.63 (flat); views vs 1.2k median; subs per 1k. Studio viewed % from user screenshot if sent.
+- 12-19/20: 72 h verdicts for Watches 10:10, Pen Caps (pre-rule) vs Stop Signs, Power Lines, Storm Drains (post-rule). Rule proven if post-rule median >= 1.5x pre-rule median; killed if equal.
+- 12-20: Ashen verdict: median under 50 views at 72 h -> switch to BRIDGE lane (ASHEN PLAN A2 in topic_queue.md) for 5 Shorts; ask user once for Ashen Reach screenshot.
+- Breakout (5x median = 6k views): immediately queue 3 variants with 2 opened sources each, make the next slot a variant; consider cloning the format to Ashen with different objects.
+- 3 flat attempts (<0.7x median) of an object class: retire it.
+- Cadence: keep 2/day ShoeBilly unless 2+ day median < 0.8x 1-upload median (n>=10 per group).
+- Buffer: ShoeBilly always 1+ scheduled slot ahead; Ashen 3+ private slots.
+## Topic pipeline
+Variants first (Stop Signs done, Power-line orange balls, Storm drain grates, then railroad gravel), then famous riddles with 2 opened sources each (coins ridges, pencils hexagonal, pizza boxes, school buses yellow, traffic cones, bowling pin, no 13th floor), then topic_queue week-1/2 winter list. Keep Street Object Secrets #N numbering.
+## Standing rules
+Never upload mayor-farts or creeper shorts without explicit go; never upload ChatGPT's videos; never delete without asking; sparse-checkout only; no Minecraft/music; default Chatterbox; report honestly; never claim unmeasured growth.
