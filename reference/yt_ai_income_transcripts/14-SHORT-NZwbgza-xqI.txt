@@ -1,0 +1,11 @@
+how to earn on youtube #automation #aiautomation #youtubechannel #ai #picsartflow
+Source: https://www.youtube.com/shorts/NZwbgza-xqI
+Type: YouTube Short
+Transcript segments: 6
+
+[0:00] Watch this.
+[0:17] That video got over 10 million views.
+[0:19] And that's just an insane amount of money for a video that someone generated in less than 5 minutes. Let me explain.
+[0:24] Okay, first go to Claude and ask it to make a prompt for a kids cartoon YouTube short. And then just copy what Claude gave you. Then you're going to go to PixArt and head down to Flow. Create a
+[0:33] new workflow. Open Copilot and paste through the prompt Claude gave you. And I'm not kidding you guys, generating a video like this took like less than 5
+[0:41] minutes. If you want the full guide, comment flow and I'll send it to

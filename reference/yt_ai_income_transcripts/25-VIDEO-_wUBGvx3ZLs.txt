@@ -1,0 +1,120 @@
+I Told Claude to Make $1,000 and It Accidentally Made $218K
+Source: https://www.youtube.com/watch?v=_wUBGvx3ZLs
+Type: YouTube video
+Transcript segments: 115
+
+[0:00] I told Claude, "Make me $1,000." It went way too far. Look at this. This is the Stripe account for my digital product
+[0:08] store. $218,974 in sales. I asked for a,000. What the
+[0:17] hell? Now, if I'd only shown you that number, how many of you would have guessed I was selling this? It's an
+[0:23] Excel spreadsheet. Someone puts in what they owe and what they can pay each month and it tells them when they'll have it all paid off. Claude built that
+[0:32] for me and it built the store, too. But I could have asked it to build 100 different things. So, why this one? And
+[0:40] how do you get someone to look at a spreadsheet, get their card out, and actually pay for it? That's what I'm going to show you step by step so you
+[0:49] can make your first $1,000 a month. How to find a product people are already buying. how to check other people are making money with it, who you're selling it to, and how Claude builds it for you.
+[1:01] If this video hits 250 likes, I'll put the prompts, the files, and all the guides in the description. So, drop a
+[1:08] like, and if you haven't subscribed yet, subscribe. Right, let's get into it.
+[1:12] Step one is to open Claude for what I'm about to show you, you'll need a paid plan. You can start with a $20 plan, and
+[1:19] if you need more, the next one up is around $100. Before I give you the prompt though, let me show you where most beginners go wrong. They'll type
+[1:28] five or six words, barely explain what they want, and expect Claude to get it right the first time. Think about it
+[1:35] like this. If you asked someone to build you a spreadsheet and gave them five words to go on, they'd probably have a few questions. What's the spreadsheet
+[1:44] for? What do you want to track? Claude needs those details, too. Then when the result comes back and it's nowhere near
+[1:51] what they wanted, people go, "See, this is all fake. AI doesn't work. They're just trying to sell courses." So, the
+[1:59] first thing I want you to get good at is explaining what you want Claude to do.
+[2:04] That's why the prompts I'm giving you are long. Every line tells Claude what to look for and what to give back. Now, a couple of settings before we start.
+[2:14] Make sure you're using co-work because that's Claude's agent. It can actually go and do tasks for you, not just chat.
+[2:22] Set the model to Opus because this is complex work. [music] And turn on skip all approvals so it doesn't stop and ask
+[2:29] you every 2 minutes. Before Claude builds anything, [music] we need to know what people are already paying for. If a product doesn't sell, you haven't lost
+[2:38] money. You've lost time. So, we're not guessing. We're going to look at what's already selling. And the reason I sell
+[2:45] digital products is simple. There's no stock and no shipping. You build it once and every time someone buys it, they
+[2:53] just get a copy. The biggest place for digital products is Etsy. It does the most sales of any platform. The problem
+[3:00] is Etsy doesn't show you how much each listing is making. That's where a tool called Everbe comes in. It pulls the
+[3:08] sales and revenue for Etsy listings so you can see what's actually making money. I'm not sponsored by Everbe, by
+[3:14] the way. I just use it. Now, here's why we connect it to Claude. Claude is an agent, so it can do the research for
+[3:21] you. But if it can't get to the data, it's like a builder without materials.
+[3:26] He can know exactly how to build a house, but with no bricks, he can't build anything. So, in Everbe, go to
+[3:32] options next to menu, and you'll see AI connectors. Click the Claude connector, add the link, and [music] connect it.
+[3:40] Back in Claude, you'll see Everbe under your connector. Now, paste in the research prompt. If it tells you to log into Everbe, delete that line because
+[3:49] Claude's already connected. When it asks which category you want to check, just say all. You'll know it's working because the Everbe logo shows up while it researches.
+[3:59] When it's finished, it gives you a report. [music] At the top, it shows the top 10 digital listings on Etsy by
+[4:06] monthly revenue. Number one is a custom [music] spell, a magic ritual doing around $73,000 a month. Now, I didn't pick that one.
+[4:16] What would I actually deliver to the person who bought it? I want something I can open, test, and [music] know it works. Further down are the keywords
+[4:25] people are searching for on Etsy, [music] and digital planners are one of them. So, I copied those keywords back into [music] Claude and asked it to find
+[4:32] the bestselling products in each of those niches. While it does that, here are the rules a product has to pass before it goes on your list and [music]
+[4:41] why each one is there. One, the listing makes $2,000 a month or more on Etsy, so
+[4:48] it's worth your time. Two, the price is $20 or more. Cheap products need far too
+[4:54] many sales to make anything. Three, it has lots of reviews. People only leave a review after they've bought something.
+[5:02] So, reviews are proof of buyers. Four, it fixes a boring everyday problem, not a trend. Trends die. People still have to sort out their money next month.
+[5:13] Five, you could build a better version of it in a day. And six, someone's been running ads for it for 60 days or more.
+[5:21] We'll check that one in the next step.
+[5:24] I've built something called Scopic. It finds you a winning digital product. It builds the digital product for you and it builds the whole store on Shopify.
+[5:33] Every product in there has been researched by my team. We've gone through over a,000 of them, so you're not guessing. It costs you $1 a month
+[5:42] for your first 3 months, which is what you'd pay Shopify anyway. So, how is it free? You don't pay me. Shopify pays me
+[5:50] as long as you come through my Scopic link. So, you get all of that for nothing. You put your name and email in, claim your store, unlock it for $1, then
+[5:59] pick your product. I'm picking a debt payoff planner. Same idea as the spreadsheet in this video. Pick how you want it to look, pick a name, and Scopic builds it. Check this out.
+[6:16] [music]
+[6:22] [music]
+[6:24] That's a real Shopify store in your name. And the product's done, too. The actual files your customers download.
+[6:31] You never have to find another product, build one, or build a store again. The links at the top of the description.
+[6:37] This step is the proof that people are already doing this. Here's why it matters. Somebody on Etsy has typed budget spreadsheet into the search bar.
+[6:47] they already want one, but we're selling on our own website to people scrolling Facebook who haven't asked for anything.
+[6:55] So, we need to see whether businesses are paying to advertise this product and whether they've kept paying. Ads that
+[7:02] lose money get switched off fast. So, if an ad has been running for 60 days or more, someone is making it work. So, I
+[7:10] asked Claude to check every product on the list for Facebook ads. [music] I use a tool called Winning Hunter for this because it shows me more detail,
+[7:18] but if you don't have it, you can use Meta's ad library, which is free. You'll just need the Claude Chrome extension
+[7:24] [music]
+[7:25] so Claude can search it for you. Most of the list fell away straight away. Some products had ads that used to run but
+[7:32] don't now. Some had barely anything, and a lot had zero. Those are the ones I avoid. Budget spreadsheets kept [music]
+[7:40] coming up. Claude found 27 real businesses advertising budget spreadsheets and seven of them were
+[7:48] still running ads. And these are real people. Abby Lawson sells hers for around $25 and her ads say over 50,000
+[7:57] people have bought it. One seller, Spreadsheet Mastery, spent nearly $14,000 on ads for a $65 spreadsheet. Then I
+[8:07] checked one myself. Claude gave me a brand called Focus Daily. I typed it into Winning Hunter and sorted the ads
+[8:14] by spend so the ones doing the best came to the top. I clicked view details, then learn more. The page was in another
+[8:22] language, so I translated it and there it was a monthly and annual budget tracker. Now, why did I check it myself?
+[8:30] Whenever an AI gives you data like this, always cross reference it. Does it actually exist? Any one tool can be
+[8:37] fooled on its own. But if a product shows up on Etsy, shows up in the ads, and you've seen it with your own eyes,
+[8:44] that's very hard to fake. So, we know people buy budget spreadsheets on Etsy, and we know other businesses keep paying to advertise them. That's our product.
+[8:54] Now, this is the step most people skip, and in my opinion, it's the most important one. If you just copy the same budget spreadsheet and sell it to the
+[9:02] same people, why would anyone pick yours? you're just adding to a market that's already crowded. So before we
+[9:09] build anything, we need to know exactly who we're selling to and what they're not getting from the products already out there. Let me give you an example. A
+[9:18] budget spreadsheet can be sold to loads of different people. Uni students, couples, people going through a divorce,
+[9:26] pensioners. Each of those is a different buyer, and each one needs a different reason to buy. Take a pensioner. Maybe
+[9:34] what's on their mind is what they'll leave behind for their kids and grandkids. So, the reason you give them to buy is making sure there's something
+[9:41] left to pass on. That's a gap. Same product, but a reason to buy that nobody else is talking about. Now, you don't
+[9:49] make these up, you find them. So, I asked Claude to put all the research into one brief. And I took that brief
+[9:55] into chat GPT. I'm using chat GPT for this step because I find it better at this kind of research. Switch it to work
+[10:03] mode. Pick the most advanced model and put the effort on extra high. Then paste in the avatar [music] prompt. Here's what that prompt makes it do. It reads
+[10:12] the low star reviews on other sellers spreadsheets because that's where people tell you exactly what went wrong. Then it goes on Reddit to find the people who
+[10:21] haven't bought anything yet. It went through 24 debt payoff listings on Etsy and 21 Reddit threads. And here's who it
+[10:30] found. Five real types of buyer, all backed by real reviews and posts. A well-paid young professional who earns
+[10:38] good money but gets overwhelmed by the numbers. A single mom going through a divorce who's suddenly responsible for
+[10:45] every bill on her own. Someone with ADHD who's tried every budgeting app going and never stuck with one. A guy in the
+[10:54] UK with a few debts he could pay off who keeps blaming himself for getting there.
+[10:58] and an Etsy buyer who paid for a debt calculator then found it wouldn't let them decide how much went to each debt.
+[11:05] It just stuck to its own formula. That last one matters because that complaint tells you what to build. People wanted to decide where their extra money goes.
+[11:14] They wanted to put in the actual payment they made on the actual day they made it. And they wanted it to work in Excel
+[11:21] and in Google Sheets. Those complaints are our features. Pick one of these people to launch with. That's who your
+[11:29] product, your store, and your ads all speak to. Now, we build it. Go back to the same Claude chat you've used so far.
+[11:36] Paste in the buyer research and then paste in the build prompt. That gives Claude everything it needs to know about who it's building for, plus my framework for how to build a digital product.
+[11:47] Before you send it, read the prompt.
+[11:50] Mine is written for a finance spreadsheet. If you're building something else, change it to match whatever you've done. done the research on. And here's what Claude built, a
+[11:58] complete debt payoff planner. It asks you when you started, which debt you want to clear first, and if you've got anything extra each month. It can do the
+[12:08] snowball method, where you clear the smallest debt first, or the avalanche, where you clear the one with the highest interest first. There's a payments tab,
+[12:16] where you log what you actually paid, a progress bar, a month-by-month plan, and a sheet that checks the maths. Now, imagine someone trying to build that
+[12:25] themselves. They wouldn't know where to start. This took around 20 minutes, but don't just trust it. Test anything AI
+[12:33] builds for you. Put in real numbers, add a payment, change the extra amount, and check that everything updates. I tested
+[12:40] this. It works, and now I'm confident selling it. Next, you need somewhere to sell it. I'm not going to go through this step by step today because I've made a full video on building the store.
+[12:51] I'll leave it on the screen at the end, but this is what you'll end up with. A landing page for the debt payoff planner, preview images made with AI,
+[13:00] and a walkthrough video showing how it works. And it looks just as good on mobile. Last step, the ad. Remember,
+[13:07] we're selling to people scrolling Facebook. So, we need a video ad. And the best place to start is the ads you already know are working, the ones from the competitors we found in step three.
+[13:18] I make my ads with Claude and Higsfield.
+[13:20] Higsfield is a tool that makes videos and images with AI. I'm not sponsored by them either. Go to Higsfield, find MCP,
+[13:29] copy the link, and connect it to Claude the same way we connected Everbe.
+[13:33] Claude's the agent and Higsfield makes the video. Then in Winning Hunter or the ad library, download your competitor's
+[13:41] best ads and their transcripts and upload them to the Claude chat. Use the ad skill I've given you, and Claude will write you a script for Sea Dance 2.5.
+[13:51] That's the model that makes the video with the same character and voice the whole way through. When you're happy with the script, tell Claude to make the video. Here's the one it made.
+[14:01] One spreadsheet. That's the entire debt plan. Most people never track their debt. It's tedious and the numbers sit everywhere. Then a month gets tight.
+[14:10] This is the debt payoff planner. You type your debts in once. It builds the payoff order, snowball or avalashe and tracks every payment. No app, no subscription, no strict budgeting rules.
+[14:21] It's just an Excel file. If you want your payoff date on one sheet, it's on the site.
+[14:26] So that's the whole thing. Claude finds what's already selling. You check that other businesses are making money with it. You find who you're selling to. Then
+[14:35] Claude builds the product and you make the ad. That's how this store got to $218,974.
+[14:44] Remember, if this video hits $250 likes, the prompts, the files, and all the guides go in the description. So, drop a
+[14:52] like if you want them. Subscribe if you haven't already. And if you want to see how I built the store, that video is on the screen now. I'll catch you in the next one.

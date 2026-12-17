@@ -1,0 +1,75 @@
+How My Faceless Channel Made $300/day in 2 Weeks (Claude Only)
+Source: https://www.youtube.com/watch?v=v_poyKo4prk
+Type: YouTube video
+Transcript segments: 70
+
+[0:00] 4 weeks ago, I set myself the challenge to start and grow a faceless channel using nothing but Claude code. Now, my goal was to grow this channel to $100 a
+[0:08] day. But actually, something unexpected happened. So, let me just show you the channel analytics. I didn't just get it to $100 a day. I actually got to
+[0:15] monetize on just my second upload and started making over $300 a day. So, these are the analytics in the last 28 days. And you can see here is when I
+[0:23] posted my first video. My second video here is the one that went viral and got this channel monetized. This is all long form content, by the way. So, if we
+[0:30] change this from the last 28 days to the last 90 days, I made $30 here once monetization kicked in and $300 for the
+[0:39] next few days after that. And this all happened 2 weeks after my first upload.
+[0:43] If we go to my videos here, you can see that my second upload went viral and hit over a million views and has now made me a little over $2,000 in just 2 weeks. If
+[0:52] we go back to the overall channel analytics here and put this back at 90 days, the channel itself overall has made $2,700 since the first upload. So,
+[1:01] as of right now, I don't want to reveal the channel just yet because I do want to see if I can grow the channel to $10,000 a month in 3 months and then make a video on that revealing
+[1:09] everything. Insane. Now, though, in this video, I'm going to show you exactly how you can make the same videos as the ones I've uploaded to this channel. And this is without writing any of the scripts or doing any of the video editing yourself.
+[1:19] And I won't be leaving anything out because this stuff is so easy that anyone with a keyboard and mouse should be able to attempt to replicate these results as long as you follow the next steps closely. So, let's get started.
+[1:30] First, let's understand exactly what we're making. The inspiration for my channel came from this channel here.
+[1:36] They make long- form videos around 2 to 3 minutes long, and everything is done using Claude code. The good news is that because the videos are quite short, we
+[1:43] won't be using as many credits. And that's a big reason as to why I'm making this video, because I want to show you that you can create videos like this without knowing how to video edit, and
+[1:52] without spending too much money. So, if we have a quick watch of one of these videos, we can see exactly what they look like.
+[1:59] Short, simple animations, a bit of text, some storytelling, and a couple of [music] sound effects. To set Claude up so that it's ready to make these videos,
+[2:06] we need just two things. A Claude Pro plan, which will cost about $20 a month.
+[2:11] Claude will be the brain of our operation. and a free tool called Remotion, which you can simply ask Claude code itself to install and set
+[2:18] itself up with. Step one. So, let's just start with Claude. I'm going to assume you already have the Claude desktop app.
+[2:24] Come up to the top left of Claude here and make sure you've clicked on this code icon. That's Claude code and it's where we'll be doing everything. Now, make a new folder on your desktop and
+[2:32] call it films. Back in Claude, click on the folder option just under the message box and select films. That's it. Claude
+[2:40] can now work inside this folder. Right next to it, you'll see where it says manual. Click on that and change it to auto. That way, Claude doesn't have to stop and ask you for permission every
+[2:49] time it does something. Step two, install Remotion. Next up is Remotion, which is what turns Claude's code into an actual video. We don't need to
+[2:57] install it ourselves. We just ask Claude to do it. So, copy this prompt, paste it in, and hit enter. And don't worry about typing any of these out. I'll leave
+[3:06] every prompt from this video down in the description. If Claude ever stops and asks you for permission, just click allow. Once it's done, it gives you a
+[3:13] link. Open that up, and this is Remotion Studio. It's empty for now, but this is where we'll preview everything before we export it. Step three, giving Claude its
+[3:22] rules. Now, before we ask for a video, we need to show Claude what we're going for. So, let's go back to that channel from earlier and click on popular. Now, take a screenshot of these thumbnails.
+[3:31] On a Mac, that's commandshift 4, and on Windows, it's Windows shifts. Then drag or paste that screenshot into the
+[3:38] message box. Copy the next prompt, paste it in, and hit enter. This is basically the rule book for our channel. It tells Claude what the videos look like, how
+[3:47] the character is drawn, and how everything should move. Claude saves all of this into a file called claude.md.
+[3:53] So, it follows the same rules for every video we make from now on. Step four, testing if everything works. At this point, all we need to do is ask Claude
+[4:01] for a 10-second video to test if everything works. So, simply ask it to make a 10-second video with sound effects included. After about 10
+[4:09] minutes, you'll have a little something that looks like this.
+[4:15] And so far, this is pretty good. You can see that Claude has now taught itself how to replicate this style of animation, as well as add sound effects that sync up perfectly with everything
+[4:24] that's happening within the video. Now, if you were to just ask Claude to extend this video to 3 minutes long and upload it to YouTube, you're not going to get
+[4:31] any results. And that's why the next step is crucial to get right. Step five.
+[4:36] Now, this is arguably the most important step. We need to teach Claude what our style of video is going to be. You can't just copy another channel's branding one
+[4:44] for one and expect results. Otherwise, you'll just be here in a graveyard of copycat channels without any views. You need to come up with your own topics as
+[4:51] well as your own animation format. Find a way to stand out. That's how this channel here was able to produce similar results even though they also started
+[4:58] only 3 weeks ago. Compare the two channels. Even though the animations are quite similar, the thumbnails are different and the topics are different.
+[5:05] They also each have their own distinct characters. If you come into this thinking that you can just copy any channel one for one, you're simply never going to go viral. So, to make your
+[5:13] channel stand out amongst all the competition out there, you simply need two things. Your own style of animation and unique topics for your videos. For
+[5:21] the style, all we need to do is ask Claude to remake the same 10-second video, but with five entirely different styles of animation. Just for a reference, make one of them pixel art.
+[5:31] You choose the other four. And as we can see, after about 15 minutes, it recreates the same video, but in completely different styles. We have
+[5:39] pixel art, paper cutout, [music] ink wash, 1930s old school, and 3D clay animation. You can ask it to make as many as you want. I prefer to choose
+[5:48] animations that none of the competition has done yet. I'm going to leave a list of animations that Claude is capable of to help you get the ball rolling. Once you've picked your favorite, copy this
+[5:56] next prompt and put the name of your style in. I'm going with paper cutout, so Claude now rewrites its rules around that style for every video from here on.
+[6:04] Next, you need to decide on what topics to create your videos around. Motivation and discipline is out of the picture, as this channel here has already covered
+[6:12] and mastered that. This channel creates videos on horror stories and creepy pasta. That's how they stood out. So, your job is to find channels that are
+[6:19] getting way more views than they have subscribers because that tells you that the topic for that video is in high demand. Take this channel here for
+[6:26] example. It only has 3,000 subscribers, but this video here has over a million views. And if we click on popular, you
+[6:33] can see that all of their best videos are about people stranded on islands.
+[6:36] [music] None of it is animated. So, that's a topic people already want to watch, and you could be the one to turn it into animated films. Now, search any
+[6:44] topic you're interested in and find a channel like this one. Click on popular, take a screenshot, and drag it into Claude. Then copy this next prompt,
+[6:51] paste it in, and hit enter. After about 10 minutes, you've got 10 video ideas on a topic that's already getting views.
+[6:58] Pick ones that you'd actually want to watch yourself. Step six. Now we've got everything we need. Come back up to the top left and click on new. This time,
+[7:05] select the my film folder, which is inside films. That's where Claude saved your rules, so it'll find them automatically. Copy this prompt, put
+[7:12] your idea in, and hit enter. First, Claude writes out the whole story scene by scene. Read through it and if you want anything changed, just tell it.
+[7:20] Once you're happy, tell it to go and it starts animating. This is the part that might take a while depending on your computer. Mine took about 50 minutes, so go and make yourself a cup of coffee.
+[7:29] And if you are on the pro plan and you hit your usage limit, don't worry. It tells you when it resets and then you just come back and type continue. When it's done, open up Remotion Studio and
+[7:38] hit play. Now, it won't be perfect on the first go. So, whenever something looks off, pause it and just tell Claude what's wrong in plain English. For
+[7:45] example, I told mine at 2 minutes 40, the text on the title card is too small.
+[7:50] Make it bigger. Keep doing that until you're happy with it. And then ask Claude to export it. That saves the final video as an MP4 ready to upload.
+[7:57] The last thing you need is a thumbnail and a title. So, paste in this final prompt, and Claude makes you three thumbnails and five titles to choose
+[8:04] from. And nobody had to write a single script or edit a single video. Claude did all of this for us. And because your rules are already saved, every video
+[8:12] after this one is just the last step again. By the way, if you made it to the end and you want my help personally on how to do this, check out my school community. It's where me and a few
+[8:21] others are working on faceless channels like these together to build an additional income with YouTube. So far, these are some of the members results.
+[8:27] Carter's channel started making $1,000 a day. Yan got monetized after three videos and hit $15,000 a month using
+[8:35] nothing but AI. and Vivien here reached $10,000 a month with her Faceless channel. So, if this is something you're interested in and you want direct access
+[8:42] to me to ask me any questions you like, check out the link in the description or the pin comment. Otherwise, I will see you in the next

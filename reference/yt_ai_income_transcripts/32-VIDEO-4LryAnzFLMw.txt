@@ -1,0 +1,220 @@
+How to Create AI Animated Stories That Make Money on YouTube in 2026 (Beginner Tutorial)
+Source: https://www.youtube.com/watch?v=4LryAnzFLMw
+Type: YouTube video
+Transcript segments: 215
+
+[0:00] So, the other day I walked into the living room and my kids were watching this animated video on the TV. But what's crazy is that the closer I looked
+[0:09] at that video, I immediately recognized that this was an AI animated video. And they were completely glued to the TV watching it. And this is when it hit me.
+[0:19] People are actually making money by creating these AI animated stories for kids and then posting them to YouTube.
+[0:27] And so in this video, I'm going to walk you through exactly how to create AI animated story videos for YouTube. The
+[0:34] kind of content that's super popular on kids channels right now using only AI.
+[0:40] This is going to be a complete beginners tutorial. We'll walk through the entire process from planning out your story to actually generating the animated
+[0:49] characters and scenes with AI all the way to uploading it and setting yourself up to actually make money from it. We'll
+[0:57] also talk about how to add that kind of like human touch to the video so that they don't come off as repetitive AI content, which is honestly one of the
+[1:05] biggest reasons channels like this end up getting flagged by YouTube and deleted. And just like I always do, I'm going to be creating one of these videos
+[1:13] myself throughout this tutorial so that you can see exactly for yourself how it comes together from start to finish. And toward the end, we'll also get into the
+[1:22] different ways that people are actually making money with this style of content on YouTube. My promise to you is that by the end of this video, you'll have
+[1:31] everything you need, the knowledge, the tools, and the confidence to go and make your first AI animated story video on
+[1:38] YouTube and finally start your Faceless channel this year. Now, this video is going to be broken down into a few steps. And the first step I want to
+[1:46] cover is why this space is actually working right now. Like why this niche is working so well. Now, kids content
+[1:55] isn't necessarily the most lucrative niche on YouTube. But what can make it so lucrative is volume, right? Kids
+[2:04] re-watch the same video 10, [music] 20, 50 times in a row. And that kind of
+[2:10] repeat watch time can add up to serious numbers even at lower uh rates per view.
+[2:17] Now, up until recently, the barrier to making this kind of content was actually pretty high. Like, you needed to have
+[2:24] some real animation skills or you needed to pay somebody who had them. And that's what's changed because AI has made it
+[2:33] possible for anyone to generate fully animated characters and scenes without knowing the first thing about animation.
+[2:41] But here's the catch, okay? Because the barrier has dropped so fast, the space got flooded almost overnight with
+[2:49] channels pumping out the same exact templated content over and over. And YouTube has noticed this. And so they've
+[2:59] actually been cracking down really hard on channels that look like mass- prodduced or repetitive content, right?
+[3:06] And I'm going to show you a real example of exactly what this looks like in a minute so that you know precisely what to avoid. But the opportunity is still
+[3:15] very much there. You just can't do it the lazy way. Which is exactly why I want to show you the approach that's actually working right now in this
+[3:23] video. And also I'm going to show you the approach that you should avoid completely. So let's look at a couple of channel examples. So the first channel
+[3:31] is a prime example of what not to do. If you check out the channel, it's right here. You'll notice something pretty
+[3:38] quickly, okay? Every single video follows the exact same template. And you can just tell that these videos are mass- prodduced. I mean, look at how
+[3:46] often they're posting these videos. It's not like they're just posting one video per day. Like, it's they're posting several videos per day. That's not
+[3:54] something that a person who is sitting down and crafting an actual story can do consistently, right? This is a perfect
+[4:01] sign of an AI factory where, you know, somebody's basically running a single prompt through a pipeline over and over
+[4:08] and just mass uploading whatever comes out. It's 100% AI slop garbage. And you want to avoid doing this at all costs.
+[4:16] And look, listen, I get it, okay? When you first discover that you can make a highquality animation video in like 10 to 15 minutes, it's tempting to just,
+[4:25] you know, crank out as many videos as possible. But this is exactly the kind of content that YouTube has been cracking down on hard, right? It's what they call inauthentic content.
+[4:37] Basically, channels that look mass-produced or formulaic or like, you know, channels that have no real human
+[4:45] direction behind them. And channels like this one, I would be completely shocked if this channel was still around a year from now. Like YouTube is probably going
+[4:54] to end up deleting this channel. But, you know, with that being said, let's look at a couple of good examples. The first good example is this channel right
+[5:01] here. So, the videos they make are fully AI animated, but the difference is that this channel's videos tend to follow an
+[5:10] actual structured story in each video that clearly isn't just like rushed AI slop. Okay, this doesn't feel like a
+[5:18] template getting cranked out 50 times a day. It feels like somebody actually sat down and made a video and they just used
+[5:26] AI as a tool to help them tell the story. And I will show you exactly how to make this type of AI animated video, including how to build the stories. But
+[5:34] I want to show you another good example that I think you'll really like. This channel right here is another really good example of content that is good.
+[5:42] And I don't think that YouTube is going to consider this to be like mass- prodduced AI slop. So, this channel
+[5:48] right here mixes real footage uh in with AI generated scenes. And so, if you click on this video right here and just
+[5:56] kind of watch what happens, you'll see that you got this AI generated shot of a police car. You can clearly tell that it's AI, you know, generated. But then
+[6:05] it cuts to real footage of a real police car, right? Then it does the same thing with a school bus. You get the AI shot
+[6:13] of a school bus and then it cuts to a real shot of a real like actual school bus. Okay, the real footage is the human
+[6:22] fingerprint. Okay, it's the proof that somebody was actually taking their time curating this thing, this video, and not
+[6:29] just generating a batch of, you know, rushed AI clips and slapping them together, which is what typically gets
+[6:36] AI channels deleted from YouTube. So, here is the plan. Okay, I'm going to show you how to build both styles uh of
+[6:44] videos today. The fully AI animated approach and I'm also going to show you how to build the hybrid approach. Okay?
+[6:51] And I will say the hybrid approach tends to be a bit safer because it's less likely to get kind of like lumped in with the mass- prodduced uh stuff that
+[7:00] YouTube ends up removing. I'm not saying that, you know, the AI animated videos are bad. They're not. And you can definitely still make them and you know
+[7:08] uh be safe if you do it the right way which I will show you how to do.
+[7:12] Anyways, the next step that we'll talk about is actually building this thing out. And there are basically four things that you need to bring these uh videos
+[7:21] to life. The story, the AI animations, potentially a voice over depending on your style of video, and then the final
+[7:30] assembly. So let's start first with the story. So, this step is usually what separates a video that feels intentional
+[7:37] from ones that feel like generic AI slap that end up getting deleted from YouTube. And here's a simple framework
+[7:44] that you can use for your videos. Your story just needs to have three parts. A relatable problem, a turning point, and a resolution that feels earned. Okay?
+[7:57] So, you'll start with the problem first.
+[7:59] And so for my example that I'm going to use, the problem is simple. My fox character is afraid of the dark. Okay,
+[8:07] kids get that immediately because a lot of them deal with the same exact fear of being afraid of the dark. Uh, next is
+[8:15] the turning point. Something actually happens that challenges that fear. Maybe the fox gets lost outside after dark. Or
+[8:24] maybe the thing that he was scared of turns out to be friendly, like a bunch of fireflies or a nighttime animal that
+[8:32] just wants to play, like an owl or something, right? And this is the part where something actually occurs. You don't want your character just talking
+[8:39] about being scared. You want a real moment that forces him to face his fear.
+[8:45] And then the final part of the story is the resolution. he comes out on the other side having learned something. And so in my story, he realizes that the dark actually isn't that scary, right?
+[8:55] It's actually kind of like magical. And so that's really all a story needs. And honestly, the simpler the story is, the
+[9:02] easier it'll be to not only build the story, like using the tools, but also it'll be easier for kids to follow along with, which tend to make better videos.
+[9:13] Once you've got those three beats clear in your head, you don't even need a full script written out because you can just describe it in plain language and Open
+[9:21] Arts Director will build out the actual story for you, which I'll show you right now. Anyways, once we've got the story
+[9:28] figured out, the next step is the actual AI animations. And so now, let's head into Open Art, which is the tool that we'll use to build out these stories.
+[9:38] So, I'll leave a link down below to Open Art. Click that link and you'll land right here and go ahead and create your free account. Now, really quick on the
+[9:46] pricing, okay, Open Art does have a free tier uh just to kind of like mess around with the platform, but if you actually want to use this for real and like take
+[9:55] this serious, um the plan that I would point you toward is the Wonder Plan uh paid annually. It's their top plan, but
+[10:03] it's genuinely the best value per credit if you're serious about making these videos regularly. With this plan, you get way more generations for what you're actually paying uh per video. All right.
+[10:14] So, once you're in, you'll land right here on the home screen, and it's going to ask you, what would you like to create today? And over here on the left
+[10:22] under the create section, there's a tool called character. And that's where we're going to start. And I'm going to walk you through exactly how to do it as I
+[10:30] build my own fox story from start to finish. I'll click into that. And I've got the option to create a character.
+[10:38] And this is what's going to help us to design our fox once or whatever your character is and then keep that exact
+[10:45] same character consistent across every single scene. This is really, really impressive stuff. So, I'll just describe
+[10:52] what I want. A small, friendly looking orange fox, cartoon style, uh, big
+[10:59] expressive eyes, and generate a few options. And it does a really good job.
+[11:06] I really like this one right here. So, I'm gonna save this as my character.
+[11:11] Now, with our character saved, let's head over to director. And this is where things actually get really interesting.
+[11:18] When you click in, it says vibe direct your next video. Create videos by chatting with AI. And there's a simple
+[11:26] chat box waiting for you to describe what you want. Now, here's the thing that actually surprised me the most about this tool. You don't need to
+[11:33] generate a bunch of separate, you know, 30-se secondond clips and then stitch them together yourself afterwards. You just describe the whole story in the
+[11:42] chat, attach your character, and director builds out the entire thing.
+[11:47] The visuals, the narration, the music, all sync together in a single generation up to 5 minutes long if you need it. So,
+[11:55] I'm just going to type out our uh three story beats. And so the problem, the turning point, and the resolution right
+[12:03] into that chat box and attach the fox character that we already built earlier.
+[12:08] And I'll type something like, uh, Ember the fox is afraid of the dark. One night, strange sounds outside his den
+[12:15] turn out to just be a meadow full of glowing fireflies, and a friendly owl helps him realize the dark isn't so
+[12:24] scary after all. I want warm, gentle narration, like a children's bedtime story. And then I'll hit enter.
+[12:33] Once beneath an old oak tree, there lived a little fox named Ember.
+[12:44] Ember [music] loved the forest in the daytime, chasing leaves, napping in [music] suns, splashing in the creek.
+[12:54] But when the sun went [music] down, Ember's whole world changed.
+[13:14] That night, a strange [music] sound came drifting through the dark.
+[13:20] A hush, a hum, almost like [music] the meadow itself was whispering.
+[13:35] And so, look at that. Full scenes. We've got, you know, uh, the narration, the music all already synced together in
+[13:42] just one generation. Now, the big advantage of this tool being able to generate such long clips up to 5 minutes long is that everything stays
+[13:51] consistent, right? Because the whole video comes out as one continuous generation instead of a bunch of, you know, separate clips stitched together.
+[14:00] The fox looks the same, the world looks the same, and the story flows together from beginning to end way better than it
+[14:08] would if you were trying to stitch it all together from a bunch of random clips that you generated separately.
+[14:13] Now, if there's any specific shot that you do want to tweak, Director has a timeline based editing where you can
+[14:20] just go in and adjust individual scenes with more precision. But for a simple story like this that you just saw, um,
+[14:28] one generation got us basically the entire video. Okay. So, next, let's look at how to actually create the hybrid
+[14:34] version of these videos, which is when you mix the AI animation with actual real footage. We looked at an example um
+[14:43] earlier of channels making these types of videos about cars and just different stuff like that. For my video, I'm going to make a quick animal facts video
+[14:52] instead. Now, since this style mixes in real stock footage, we can't just let director generate the entire thing in
+[15:00] one shot like how we did with the fox story, we need to build this one piece by piece so that we can slot the real clips in in between. Now, for this one,
+[15:08] I already know the animals that I want to feature in my video, and I did a bit of research beforehand before recording
+[15:15] this video so that I've got one solid, accurate fact for each animal, right?
+[15:20] Nothing complicated, just something that's genuinely interesting that I think a kid would find cool. So, I'm going to head into open art to begin
+[15:28] developing the AI scenes. Now, this time I don't need characters or director since I'm not building a continuous
+[15:36] story. I just need one animal shot per animal. So, first I'll go to image and
+[15:42] I'll type something like a cute and colorful cartoon style and then whatever
+[15:49] the animal is sitting by a tree kids animated style and then I'll generate it. Okay. And I think that this looks
+[15:58] really really good. Now, once I've got an image that I like, I personally like this one right here. Um, I don't want
+[16:06] the image just like sitting there as a picture. I want something that's actually like animated and moving around. And so I'm going to head over to
+[16:15] video over here. And I'm just going to use the image to video option to bring this exact image to life. And I'll do
+[16:23] that. And then click on generate. And now instead of this static image, we've got an actual short animated clip of our
+[16:30] animal, which is what we need for this to feel like a real animation and not just some generic slideshow. Now, here's
+[16:38] the important part. Okay, right after that AI shot that we just generated, we cut to real footage of that actual
+[16:46] animal, right? And the good news is that you don't need to film any of this yourself. There's actually plenty of free stock footage sites out there. Now,
+[16:54] my go-tos are Pixels and Pixabay. Both have massive libraries, and you can use the footage or most of the footage
+[17:03] commercially without needing to credit anyone. But if you want something a little bit more curated and polished, uh, Mix Kits is a great option, too. And
+[17:12] if you're specifically doing animal or nature content, like my example, there's a site called Dareful that focuses on
+[17:20] nature and wildlife footage, which is honestly perfect for this exact kind of video. Regardless, I'm going to leave a
+[17:27] link to um all of the different free resources available that you can use for free stock footage. I'll leave a link to that down below in the description for
+[17:35] you to download and get access to. So, I'll head to one of these free stock uh websites, search for the animal that I
+[17:42] want, and I'm going to grab a clip that looks good. I think this one right here looks good. So, I'll click on it and then download it. And I'm just going to
+[17:50] change the name of this file on my computer to that animal so that when I'm assembling the video, I can easily find it. And I'm just going to repeat this
+[17:59] exact process for every single animal on my list. um generate the AI shot, animate it, and then pair it with the
+[18:07] matching real life footage clip. Once everything's downloaded and generated, it's time for the final assembly. So,
+[18:14] I'll open up the editing software, something like iMovie or Da Vinci Resolve or Cap Cut. All work great and
+[18:21] all of them are free. And all I'm doing is just dragging in each animal's pairs of clips. And so the AI shot and then
+[18:28] the real footage one after another in the exact order that I want them to appear. Now for the voice over, since
+[18:35] this is a fact video, the narration is basically just reading out the facts for each animal as it appears on the screen.
+[18:44] So I'll just type each fact straight into create voice over within Open Art Animal by animal. Generate the narration
+[18:52] and then drag that audio track into the timeline. right below our clip. And obviously, you'll want to make sure that the narration actually lines up with the
+[19:01] uh visuals that are being shown on the screen. You want to make sure that everything is synced. But once that's all lined up, that right there is a complete video. You got the AI
+[19:10] animation, the real footage, the narration, all pulled together in one continuous video. And here is the actual video.
+[19:18] Hi friends. Today we're going on an adventure to meet some amazing animals.
+[19:23] Each one has a super cool fact. Let's go. The lion. Did you know a lion's roar is so loud you can hear it from five
+[19:32] miles away? That's like [music] yelling from your house all the way to the next town.
+[19:39] The octopus. An octopus has three hearts and [music] blue blood. Yep. Three hearts beating at once.
+[19:48] So, I think that turned out really amazing. Now, again, I'll leave that same Open Art link uh down in the description below this video. Click that
+[19:55] link to set up and get started with making your own animated videos. All right, so at this point, we've got both of our videos fully built. You've seen the process for building both of them.
+[20:07] Now, before we actually upload anything, let's really quickly set up the actual channel in case you don't already have one. Now that it's time to actually set
+[20:14] up the channel, I already spent a few minutes brainstorming some channel name ideas myself. And I landed on this one
+[20:22] right here. And so now that we've gotten the name, the next step is actually creating the channel. Now I'm going to head over to youtube.com and I'm just
+[20:29] going to create a new account and set this up under a brand new Google account separate from my personal account. I
+[20:37] personally like doing it this way because it keeps everything clean. Okay, the channel, the email, any future brand deals or like affiliate accounts can all
+[20:46] live under one dedicated Google account instead of getting mixed in with all of your personal and Gmail stuff. Okay. So,
+[20:54] once that's done, I'll head over to YouTube, click on create a new channel.
+[20:58] Now, once the channel's created, we need to create a profile picture and a banner. You can't just leave these blank. Now, I don't want you to
+[21:07] overthink this part, okay? A lot of people will spend weeks trying to perfect their branding before they ever
+[21:13] post a single video. And honestly, the content matters way more than the banner or the branding itself. Okay? You just
+[21:21] want something that's clean enough to make the channel look legitimate. So, I'll head into the channel's customization settings where we can update the profile picture, the banner,
+[21:30] the description, and the handle. For the profile picture, I'll head back into Open Arts image tool and type something like create a simple uh friendly logo
+[21:39] for a YouTube for an animated YouTube channel for kids. And so I'm going to download this and I'm going to head back to YouTube and upload this as our
+[21:48] profile picture. Next is the banner. And we're just going to use the same tool. I think that this looks great. And so we'll just say uh this looks great.
+[21:56] Talking about the logo, the avatar. can you now give me a channel banner that complements this logo? And hit enter and
+[22:05] wait for it to come up with the banner for us. Okay, so this banner looks really good. I'll be honest with you, this was not the first image that it
+[22:13] generated. I had to kind of like tell it to do a few things to kind of modify the banner. But after the third attempt, it
+[22:20] looks really good. And so I'm going to head back to YouTube and I'm going to set this right here as the banner image.
+[22:26] And just like that, the channel is fully set up and ready for our first upload.
+[22:31] Now, before we actually upload a video, okay, you need to make sure that your video checks these two very important
+[22:39] boxes. First, you want to make sure that there's something in the video that's actually yours, right? We talked about
+[22:46] this earlier. For the hybrid video, the human footprint, the human touch of the video is the real footage, right? that
+[22:54] is your human fingerprint. And so if you're making those types of hybrid videos, then it's already built into the video. But even if you decide to make
+[23:03] the fully AI animated version of these videos, little things do help. And so things like your own narration wording
+[23:11] instead of just relying completely on the AI or even like adding your own voice as the voice over or like a
+[23:19] specific detail in the story that came from you and not just a template prompt.
+[23:24] Okay. Um and then the second box that your video should check is that you always have to be sure to use the AI
+[23:31] disclosure setting when you upload your video. And so within the YouTube studio under attributes there's an AI altered
+[23:39] and synthetic content checkbox. You have to make sure that you check that box since these are AI generated videos or
+[23:47] partially generated in some cases. You want to mark that box honestly. Okay?
+[23:52] It's not going to hurt your monetization or your reach. YouTube's not going to shadowban your video just because you use AI, but you have to check that box
+[24:00] to make sure that you are in good standing. Okay? And so next, let's talk about how to actually make money with
+[24:08] this style of content because I know that's a big reason why a lot of you are watching this video. Now, the most obvious way to make money with this type
+[24:16] of content is going to be YouTube AdSense. Once your channel hits the partner program requirements, YouTube
+[24:23] starts placing ads on your videos and paying you based on views and watch time. Now, like I mentioned earlier,
+[24:32] kids content specifically does have lower ad rates compared to pretty much any other niche because personalized ads
+[24:40] have to get turned off on any content that is marked as made for kids. But because these videos get rewatched over
+[24:49] and over and over again, I've got three kids. They watch the same exact videos all the time. and the sheer volume
+[24:56] usually makes up for the lower ad rates per view. Okay, but the good news is that AdSense is really just the starting
+[25:05] point. Once you've got a character and a story that people actually like, there's a lot more that you can do with that.
+[25:12] One option is turning your character into a kids book using AI. And so if your fox story, for example, does really
+[25:21] well, you could take that fox story, that same exact character and the same exact story, and you can use AI to put
+[25:29] together an illustrated children's book and then list that book for sale on Amazon. And I've actually got a video
+[25:37] coming out very soon showing you exactly how to do that. And so, make sure that you are subscribed to the channel if you aren't already, and you don't want to
+[25:45] miss that video. But with this idea, you're not just starting from scratch, right? You're already building from the character and the story uh from your
+[25:53] video. And so turning it into a book, like turning that video into a book is basically just you repurposing what
+[26:00] you've already made with AI. Another option though, and this one is definitely a much more long-term play, is eventually building your own platform
+[26:09] outside of YouTube. And this is exactly what a channel called Super Simple did.
+[26:15] They started out as a YouTube channel and they just made, you know, kids animated videos. And once they built up a big enough library of videos, they
+[26:25] launched their own subscription app where parents can pay a monthly fee to access all of their content adree. Plus,
+[26:33] they get like exclusive stuff that you can't find on YouTube, like exclusive content and stuff. and they've also
+[26:40] licensed their content out to platforms like Amazon Prime Video, which is just another revenue stream layered right on
+[26:48] top of that. Now, obviously, this is a much longer term goal. You're not launching your own app from day one, and
+[26:55] so don't let that overwhelm you, but it does show you where this can actually go if you build up a real library of
+[27:02] content and an audience that trust your channel. Okay, so to sum all of this up, you've got your AdSense as your
+[27:11] baseline, how to earn money with this, and then books or merchandise built from your existing characters on your channel. And then eventually, if your
+[27:20] channel really starts to take off, you can start building your own subscription platform or even licensing deals. Okay, so there's multiple ways to actually
+[27:28] build something real out of this beyond just relying on YouTube ad revenue alone. Okay, so hopefully this video
+[27:36] gave you a real realistic picture of how to actually build these AI animated story channels from scratch. And look,
+[27:44] okay, is this going to make you rich overnight? No, of course not, right? But if you actually put in the work, build
+[27:52] up a library of videos, and do it the right way instead of the lazy way, there is a real path here to build something
+[28:01] that actually makes money. I'll leave my open art link right at the top of the description below along with my full animal facts list. Click that first link
+[28:09] to get started since that's how you'll set up everything that we used today. If this video helps you out, do me a huge favor and hit that like button and subscribe if you're not already because
+[28:18] I've got a ton more videos coming out just like this one, including that kids book one that I mentioned earlier. Thank you so much for watching and as always, I will see you again in the next video.
+[28:29] Take care.

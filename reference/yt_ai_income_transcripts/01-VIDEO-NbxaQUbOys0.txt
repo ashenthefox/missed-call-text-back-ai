@@ -1,0 +1,141 @@
+How to Make Money with YouTube Automation in 2026 (Full Guide)
+Source: https://www.youtube.com/watch?v=NbxaQUbOys0
+Type: YouTube video
+Transcript segments: 136
+
+[0:00] Over the last few years, I've made thousands of dollars every month from YouTube. I've monetized numerous different channels, both long form and
+[0:07] short form, both with my face and completely faceless. So, in this video, I'm going to be walking you through step by step how to make money with faceless
+[0:15] YouTube automation. But firstly, what is YouTube automation? Well, it is operating a faceless YouTube channel without personally completing every
+[0:22] production task on your own. This used to mean outsourcing to a team of several different freelancers, but nowadays many of these roles can actually be handled
+[0:31] with the help of AI. And I think now is really the best time to get into this because not only are AI tools making this process easier than ever, but
+[0:38] YouTube is literally replacing television. 1 billion hours of YouTube content are watched on TVs every single day, and ad revenue is going up fast. In
+[0:48] quarter 2 of 2026, the platform generated over 11 billion in advertising revenue. Viewer attention is going up
+[0:56] and ad spend is going up. And this means you only need a super small, minuscule fraction of this enormous pie to make
+[1:03] life-changing money. So once you're monetized, your earnings come down to RPM, which is how much you get paid per thousand views. And long- form content
+[1:11] can produce way higher RPMs than short form content. For example, this video of mine, which is just under 10 minutes long, generated over $3,000 from
+[1:20] $461,000 views because it had an RPM of $729.
+[1:26] And this one video is getting me views every single month, essentially bringing me in passive income. But RPMs can range anywhere from a couple dollars to over
+[1:34] $20 per thousand views. To be on the higher end of that range, you want to focus on two things: length. The longer the video, the more ads can play, and
+[1:43] audience. If you're able to hit older viewers from tier one countries, then advertisers will spend more to get in front of that audience. So, if you choose the right niche and make the
+[1:51] right type of content, you can make thousands of dollars a month without needing to get millions of views a month. Very, very achievable. So, step one is choosing that profitable niche.
+[2:00] Your niche is really the most important choice that you're going to make because it's basically going to determine your likelihood of success. Choose the wrong niche and you could do every other step
+[2:09] right, but still struggle to get results. So proper niche selection is absolutely crucial. Now the criteria that I look for when searching for
+[2:16] niches are proven demand, high RPM potential, endless video ideas, easy to produce or outsource, and obviously they
+[2:24] should be safe to monetize. You know, needs to be transformative and original, and follow YouTube's guidelines, right?
+[2:29] Finding a niche that checks all of these boxes used to take ages, but now there are AI tools that can make finding these niches wicked easy. So I use this niche
+[2:37] finder tool. It's the first link down below, but this is basically going to give us access to real-time YouTube data. But we want to come over here to long- form channels. And now we can see all these different long form channels.
+[2:48] This is continuously being updated and added to with brand new channels. But you don't want to just scroll through here mindlessly. We're going to use filters to actually search for a channel
+[2:56] that matches the criteria that I just went over. So for category here, let's do, you know, multiple of these would work, but let's do documentary. Let's
+[3:04] say we want to start a faceless documentary channel. And then let's come to advanced filters. So for subscriber count, I want to find relatively new
+[3:12] channels. So let's max this out at 50,000 subscribers. Nothing too too big yet. When it comes to videos uploaded, let's find channels that have uploaded
+[3:20] 10 videos, but not too many. Let's make the max 50 videos. For channel age, let's max it out at 6 months. So I'm
+[3:28] trying to look for new channels that are doing very well. That is an indication of growing demand. Let's make the average views at least 50,000 views a
+[3:37] video. We could also say how many views we want in the last 24 or 48 hours, but I'm going to leave that blank. And then video length. Like I said, higher length
+[3:45] can lead to higher RPM. So, I'm going to make the minimum video length an average of 20 minutes. And then, obviously, we want to make sure that is in English
+[3:53] since that will give us a very large audience and it will help us target tier one countries where advertisers will spend the most. So, let's click show
+[4:00] matching channels. We got this channel right here. It's doing pretty well. This one right here is solely focused on ancient Egyptians, so you can really
+[4:08] niche down. But there are so many good examples throughout here. This looks like it might be documentary or educational style content about Roblox
+[4:15] and Minecraft, but I'm trying to target an older American audience here, so I'm not going to choose that. And I just found this channel right here. I think this is a great niche to enter. I guess
+[4:24] we could call this Hidden America, but it checks off all the boxes. Proven demand, 20 videos posted to get over 2.8
+[4:31] million views. It has high RPM potential. These videos average over 30 to 40 minutes long, so more ads can play. It directly targets an older
+[4:39] American audience as well, which is probably the best audience possible for RPM potential. Endless video ideas, because this channel is basically taking
+[4:47] an ordinary place in America that seems totally ordinary, and showing you what's actually underneath it. And there's 50 states, right? So many ideas. You've got
+[4:55] the geology, the water, the ghost towns, the disasters, the government sites. And that's before you even get to stuff that
+[5:03] cross state lines, the mountain ranges, the rivers, the coastlines. This niche is huge. Next, it is easy to outsource.
+[5:10] This content uses existing footage combined with simple map animations. An editor can do this for you, or AI can even assist you. And lastly, it's safe
+[5:18] to monetize. The content is transformative and educational. The earning potential for this niche is huge. So, if they had an RPM that was
+[5:26] like the example for my video I shared earlier, that could be somewhere around $20,000 in 3 months. Now, that is obviously an estimate. It could be lower
+[5:34] or it could be higher, but higher is very plausible here because their videos are anywhere from 3 to five times longer than mine. So, way more ads can play.
+[5:42] And then they're also targeting an older American audience way better than I am.
+[5:45] So, a higher RPM would make complete sense. So, for the sake of example, we're going to enter this niche. Step two is idea generation. This will
+[5:54] actually consist of not just creating video ideas, but also creating our first video's title and thumbnail. This is where we want to be unique and original.
+[6:02] We can take inspiration from what already exists, but we want to generate new original ideas that are proven, and you'll see exactly what I mean. We're
+[6:10] going to keep using that nicheinder tool. We can actually connect it to Claude as an MCP, which will allow us to give Claude some pretty incredible features that it doesn't normally have.
+[6:18] So, come up here to connect to Claude/Chat GPT. Then in Claude settings, go down to connectors, add custom connectors, and copy and paste
+[6:26] everything in here properly and click add. Now Claude has access to real-time YouTube data. And what it can do now is actually pretty amazing. And you can
+[6:33] also do this for chat GPT if you prefer that over Claude. So this is the first prompt I'm going to use. You can do something similar to this. And I'm just
+[6:41] going to come down here and send that message to Claude. And now what it's doing is is researching that specific channel, but then also similar channels as well. So, this prompt is allowing
+[6:50] Claude to generate our first video ideas based off of actual data based off of what is actually proven to work. But these ideas are actually going to be
+[6:57] completely original that haven't been done before. We're looking for content gaps, the things that haven't exactly been done, but they're still based off of what is proven to work. Therefore,
+[7:05] they likely have high demand. And it took a few minutes cuz it actually conducted deep research. But now it's giving us the response. It's running us
+[7:13] through what is saturated versus what is an actual good opportunity for us to enter. And now here are some topics with proven demand, but they are completely
+[7:21] open. And here are the ideas that we asked for. Northern Maine is hiding something nobody talks about. That's very interesting to me. But yeah, so
+[7:29] many good ideas. And this is based off of actual research. So if you use claude or chat GPT connected with real-time data, you know, that combined with all
+[7:37] the information that exists online, you can use this to conduct such amazing research that would take a human hours or days. And it was all done in a few minutes. This is the second prompt.
+[7:47] We're going to allow it to choose the one it thinks is best and then write 10 title variations. But you can also make the decision and choose the one that you like best as well. I just want to see
+[7:56] what this is actually capable of. So, I'm going to send the prompt right here and it's given us the strongest potential topic, the Chesapeake. Hopefully, I'm pronouncing that right.
+[8:04] But it's telling us why it wins on multiple things and then some good counter arguments as well. But then here are 10 potential title variations. It's
+[8:12] explaining why the first one wins. But if I disagreed with that, I could choose something else. Hiding something nobody talks about. But what about hiding something deeply disturbing? You know,
+[8:20] that sounds a little bit more interesting to me. So, make sure that you're not just letting AI make all the decisions for you. Have some creativity and judgment here. So, before we even
+[8:28] turn our topic into a script, we want our packaging taken care of so that way we can judge if the script is even worth making or not. With YouTube, packaging
+[8:36] comes first. You want to figure out your title and thumbnail first because that's what people are actually deciding on.
+[8:41] Nobody sees your script. they see a title and a thumbnail. So, if you can't package it in a way that you'd click on yourself, well, then that idea isn't worth making. So, we can actually use the same tool for thumbnail generation.
+[8:51] We can do it on the main site or inside Claude, but let's go back to the site.
+[8:55] So, here under creation tools, you're going to see thumbnail studio. And here we want to paste in our video title. So, we can copy the title that we're going to stick with and paste it into here.
+[9:04] Click next. And now, we want to pick a style reference. So, we can search for certain topics in the outlier database, base it off of videos that are already
+[9:12] doing well. We could do a specific channel style or upload a custom URL.
+[9:17] But, I'm going to upload two images of my own. And now I have two reference images right here. I basically just took a screenshot of the location on the map
+[9:24] and found a successful thumbnail in the niche as an example. On the next step here, we can add a face if we want. And then we can come to the final step in which we can add custom instructions.
+[9:33] So, I'm just giving us some extra directions to make sure that we get a perfect result. And then we can come down here and generate. If we do fast mode, we'll get the thumbnail quicker, but it might use some extra credits.
+[9:43] They have different models. GPT image 2, nano banana, crad. Let's just use GPT image 2 for the sake of example. Click
+[9:50] generate thumbnail. And now we can play this as we wait for it to generate. And this is the result that it gave me. You can obviously regenerate a few times
+[9:58] until you get the perfect result that you're looking for. And now that our packaging is taken care of, we're on to writing our first script. And back here in Claude, we're going to use this
+[10:06] prompt. It will analyze what types of scripts work inside of this niche. So that way we can take inspiration from what actually is working. So let's send
+[10:14] this prompt. And now here it's giving us the analysis of the script writing style. We just want Claw to deeply understand this so that way it can help
+[10:22] us write our first script. And then now I'm going to send the next prompt with our title. So, what you're going to notice with this prompt is we are taking inspiration from what works with the
+[10:31] structure, but we are not completely copying. Along with that, every fact has to be real and sourced. So, I'm asking it to site our sources, and I'm
+[10:39] targeting 30 to 35 minutes. So, that way we have a bit of a longer video. And boom, just like that, it has written our script about 32 minutes long, over 5,000
+[10:48] words. This did take a few minutes cuz it deeply researched everything and then wrote it. But this is a completely original script right here, but it is
+[10:55] factual. It has sourced every single one of its claims. So, we can double check to make sure it's accurate if we would like. But yeah, this is super in-depth,
+[11:02] it seems. And after this is written, make sure you go through it and make any changes that you feel are necessary. We don't want the wording to sound too AI
+[11:10] if you know what I mean. The next step is voice over. So, we have a few options. We can do the voiceovers ourselves, hire someone, or just use AI.
+[11:17] Most of you watching are probably going to use AI, right? So, the best option by far is 11 Labs, but at the time of recording this right now, this tool I've
+[11:25] been showing you actually gives you access to unlimited 11 Labs credits built right into the software. So, you can use either one, up to you. Both are
+[11:32] linked down below. So, right here under thumbnail studio, you're going to see voice generation beta. We can paste in our script. I'm only going to do the beginning for now, but we can come over
+[11:41] here to voice, and there are so many different options, and these are all 11 Labs voices. So for language, let's do English. American accent. Obviously,
+[11:49] we're making content about the US, trying to target an older American audience. So no other accent would make sense. For use case, we could either do
+[11:57] informative and educational or narrative and story. Let's do informative and educational. Male and middle-aged, middle-aged or old would make sense for
+[12:05] me. And we can play a few and see how they sound.
+[12:10] Be sure that your audience hears a voice. All right, let's do this one cuz it's a little bit older. I think it matches the audience that we're trying to attract with this. So, let's use this voice. We can do any 11 Labs model.
+[12:20] Let's just do multilingual V2. We can adjust the speed, stability, similarity.
+[12:24] The only reason why I've only put a little bit into this is because I want to test it and figure out which settings actually work best for the voice. So, let's just click generate speech and see
+[12:32] what it gives us. But yeah, you're going to notice right here that there's unlimited credits remaining. But, we do have a character limit for how much we can do in this. And once it's done, come here to history and we can play it.
+[12:41] A hole in the ground under the mouth of the Chesapeake Bay. It is 53 m across.
+[12:46] It was punched into the earth. That sounds pretty good to me. We can use it.
+[12:50] So we could now go and generate our full voice over whether it's in here or 11 Labs. Next step is editing, which you can do yourself, but this is YouTube
+[12:58] automation. So the first of two options regarding editing is to hire an editor.
+[13:03] This is the site I use online jobs, but you can come up here and search for video editor. And there's over 21,000 job seekers for video editing. And it's
+[13:11] oftentimes quite affordable as well. But the main reason why I like to use this site is because whenever I make a job posting, I get lots and lots of
+[13:19] applicants. If I use any other platform, I don't get this type of response. So the link to this site is down below as well. Along with this, you can
+[13:27] communicate with them offsite and pay them off-site. Many other hiring sites don't allow you to do that. So that's a major advantage with this one. This is the one I swear by. But if you don't
+[13:35] want to hire an editor, the other method is using AI to assist you. There are AI editing tools that exist. When it comes to posting and analytics, you firstly
+[13:43] want to upload consistently. Base this off of your niche and competitor channels. Post at a similar frequency to them, maybe a little bit more. And if
+[13:51] your content begins to perform well and you grow and get monetized, then you can reinvest those earnings into producing at a higher volume. As you start to
+[13:58] post, pay attention firstly to if people are clicking on your content. This is your CTR or click-through rate. the percentage of people who actually click on the video after it is shown to them.
+[14:08] A normal rate can be anywhere from 2 to 10%. But this is heavily dependent on where your impressions are coming from and how large of an audience YouTube is
+[14:15] showing your video to. As YouTube pushes your video to more people, it is normal for the CTR to go down. What matters is how each video CTR compares to past
+[14:23] videos you've posted. You want to keep improving. The most viewed long- form video that I've ever worked on has a CTR of 5.1%. But my most viewed video on
+[14:31] this channel has a CTR of over 11%. So it can be quite a range. If your CTR is very low and people are not clicking, you have a problem with your topic idea,
+[14:40] title, or thumbnail. This is back to step two. Thankfully, YouTube does have a thumbnail testing feature, so you can test which thumbnails of yours actually
+[14:48] perform better. But getting people to click is only half of it because if people click and then immediately click off, then your video is going to struggle to get pushed out. You see,
+[14:55] YouTube wants people to spend lots of time watching content on their platform, obviously. So, your video should help YouTube achieve that goal. It should
+[15:02] have high retention and average view duration. If lots of people are clicking off, look at exactly where they're leaving. The shape of your retention graph can reveal whether the problem is
+[15:11] your hook, script, pacing, voice over, or editing. And as you keep posting content, double down on what works.
+[15:18] You'll have videos that perform good and you'll have videos that perform bad.
+[15:20] Simply make more similar content to the ones that perform good and eventually you will reach the final step of monetization. The current monetization
+[15:28] requirements are 1,000 subscribers and 4,000 hours of watch time, but starting on February 1st, 2027, it will double to
+[15:36] 8,000 hours of watch time. This means the best time to start is right now, so that way you have a chance at getting monetized before the new requirement
+[15:43] comes. But even if you don't get monetized before then, maybe you're watching this video much later on after the update has come out. Don't worry,
+[15:50] because twice the requirement does not mean twice the difficulty. My very first video on this channel hit both of those requirements. All I did was make the
+[15:59] video once. The second 4,000 hours was not harder than the first 4,000 hours. Produce good videos and keep improving.
+[16:06] Remain consistent and eventually the watch hours should come to you. As you're making content, I do have to say obviously follow YouTube's policies so
+[16:14] that way you can get approved. And then once you are approved, well, there you go. That is how to make money with YouTube automation. But don't let the
+[16:21] automation part fool you. I hope this video demonstrated to you that while parts of the process can be outsourced, you aren't going to fully automate the
+[16:28] process with no human effort. This does require work. I don't even necessarily like the term automation. It's just the popular term. And another thing I do
+[16:37] want to say is it's probably not the best idea to just blindly enter the niche I showed you in this video. That was just an example so I could show you
+[16:44] this process. So find a niche that suits you and adapt the process that I showed you to your own original channel with your own original strategy. And by the
+[16:53] way, I've linked all the tools that I showed you in this video down below. The niche finder, 11 Labs, and the platform I use to hire freelancers. These are the
+[17:01] tools that I use across all of my channels, including this one. My Faceless channels, my shorts channels. I use these tools every day and I trust them. They're affiliate links, which
+[17:09] means that if you use them, it helps support my channel, which allows me to continue investing into free valuable videos just like this one. So, I hope
+[17:17] you enjoyed this video. If you did, make sure to like and subscribe. If you want to learn how to succeed with YouTube, I'm your guy. I'm going to be posting a lot more content just like this. My goal
+[17:25] is to help as many people succeed with YouTube as possible. So, thank you so much for watching and I'll see you

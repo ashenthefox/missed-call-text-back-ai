@@ -1,0 +1,83 @@
+The SIMPLEST Way To Make Money Online With Claude AI In 2027
+Source: https://www.youtube.com/watch?v=iJgOVZ9QBYE
+Type: YouTube video
+Transcript segments: 78
+
+[0:00] If you want the simplest way to make money online with Claude, this video is going to show you exactly how I do it step by step so you can copy it. Now, as
+[0:08] you can see, so far today, my digital product has made $600 in sales. And I'm going to show you a marketing strategy that you can run [music] for completely free, even starting with zero followers.
+[0:18] So, do not skip around. Don't fast forward because in just the next few minutes, I'm going to give you the exact step-by-step prompt that gets Claude to build the whole digital product for you,
+[0:27] word for word. And if you [music] skip forward through different parts, you're not going to understand how to use it.
+[0:31] So, let me go to my dashboard and just refresh this so you can see. Last week, last seven days, $6,100. Full month of
+[0:38] September, 45,600 [music] bucks. And by the way, that's just one digital product. I have multiple. Now, to be clear, this is not magic. There's obviously real hard work in it. And I'm going to show you all of it right now.
+[0:48] So, here's a business. You sell a digital product. It could be a guide, a template, a short course. It's something that people pay for and they get
+[0:55] instantly sent to their email. Most people think the hard part is actually building it. And for years it was.
+[1:01] That's why most people they never started in the first place. Now Claude does almost every [music] hard part.
+[1:07] Finding the idea, the product, the page, the marketing. The hard part is now knowing what to ask it. And I've worked with over 3,000 students in teaching
+[1:15] them exactly how to do this. And the ones who win are not the most talented.
+[1:19] They just simply picked a real problem and they put it in front of the right people. So there's four steps here. One, find the idea. Then you build the product, build the page, and get people
+[1:27] to buy. And if you're just here to watch, that's fine. But if you're actually going to go do this, open up Claude right now in another tab and make sure that you follow along. So step one
+[1:35] is the idea. If the idea is wrong, then nothing after this is going to save it.
+[1:40] Not the product, not the page, definitely not the marketing. And most people pick the idea backwards. They pick something that they like, they build it, and then they go looking for
+[1:47] buyers. Flip it. Find a problem that people are already trying to solve, and then build the fix. I'll use puppy training as an example because everybody
+[1:55] gets it. You find your own topic right now in Cloud. Turn on web search that lets it go and read the internet for you. And then paste this in. Search Reddits in public forums for problems
+[2:04] that new puppy owners are asking about most right now. List the top [music] 15.
+[2:08] For each one, tell me how often it comes up how frustrated people sound and whether anyone mentions paying for help. And then score each one from 1 to 10.
+[2:16] You see, Reddit is millions of people asking strangers for help in their own words. Nobody's selling anything there.
+[2:22] They're just saying what's wrong. Look at what comes back. Real problems, real people's words, a score next to everyone. And look at that last column.
+[2:29] Whether anyone mentions paying for help, that's people telling you out loud that they'd pay. And you could do this by hand scrolling Reddit for just a weekend. It's slow and you're mostly
+[2:38] just guessing. This just took a couple of minutes. Now, my rule here is simple.
+[2:41] Anything that scores eight or higher, I save all of them because you're not going to guess which one sells. You're going to test them. Now, before anyone
+[2:49] says it, who actually buys a guide about this? Watch. There's a marketplace search for this exact problem. And every one of those reviews is a person who already [music] paid for an answer.
+[2:59] You're not creating demand. You're simply just tapping into what is already there. And remember that free marketing strategy I was telling you about? It's coming. Stay with me because that's the
+[3:06] part that actually makes the money. So, step two is the product. Take your highest scoring problem, same conversation, one line. Give me 10 title
+[3:14] and subtitles options for a guide that solves this. Keep them short. The title should name the results. Pick the one you'd click on. Now, the prompt, I
+[3:22] promise you, word for word, it's on the screen, so make sure you screenshot this. Create a complete guide with this title and subtitle. Write it for a brand new owner who's tired and overwhelmed.
+[3:31] Make each problem from my list its own chapter. And in every chapter, include the problem in its owner's words, why it happens, a step-by-step fix, and the
+[3:40] most common mistake. Keep it simple, short paragraphs, and every chapter with a one-page checklist. And then turn it into a designed downloadable PDF with a
+[3:49] cover page. And look at that. A cover, chapters, a checklist at the end of each one. How crazy is that? It's a brand new finished product, and I did not have to write a single line of it. Now, here's why that prompt works when most don't.
+[4:00] It tells Claude three things that people leave out. Who it's for, what every chapter has to contain, and what the finished thing should look like. Leave those out and you get something generic.
+[4:09] you put them in and you get something that people will actually pay for. Now, AI makes things up. Yes, sometimes it does. So, you never ship the first draft. Same conversation, one more line.
+[4:19] List every factual claim in this [music] guide and flag anything that I should double check. Check those against a source that you trust and then add two
+[4:26] or three things you know that Claude doesn't, something you've actually seen work. And that's what makes it yours and that's what makes it worth paying for.
+[4:34] That's an afternoon, not a month. Now, there's one decision in step four that most people get completely wrong, and it's where you ask for the sale inside
+[4:41] your post. Almost everyone puts it in the worst possible spots. I'll show you where it goes, but first, you need somewhere to send people. So, step three
+[4:49] is the page. That's two pieces here. A sales page and a storefront. A sales page is one page that says, "Here's your problem. Here's what fixes it. Here's
+[4:58] what's inside. Here's the price." Same conversation. Write a sales page for this guide. Open up with the problem in [music] the buyer's own words, then the
+[5:06] results that they'll get, then what's inside chapter by chapter, then who it's for and who it's not for, and then the price in one clear button. Now, notice
+[5:14] here who it's not for. That line does more than people think. You see, when you tell someone who should not buy, the right person trusts you even more. A storefront is the site that takes the
+[5:23] payments and delivers the file. And every sale gets instantly delivered automatically. That means you never email anyone a PDF. You see, there are plenty of them. Pick one that handles the payment and the delivery for you.
+[5:33] Upload the guide, paste in the page that Claude just wrote. Set the price and you are done. That means there's no developer, there's no code, and if you want to see how the product, the page,
+[5:42] [music] and the conversations that close the sale all fit together as a system.
+[5:46] I've recorded a free master class, I'll put it as the first link in the description. Grab it after this video, though, because step four is next, and it's the part that makes the most money.
+[5:55] So, you've got a product and you got a page, and right now, nobody on [music] earth even knows that it exists. And that's the moment that most people give up because they think they need an
+[6:03] audience of millions of followers. You don't. Step four is the marketing, the one I promised. And by the way, the best news is it costs you nothing. Because
+[6:11] platforms like Instagram don't only show your post to people who follow you. They show it to people, random strangers online, who might be interested, and
+[6:19] then they decide if it deserves more virality and views afterwards. So, a brand new Instagram account that you're starting from scratch is not a problem
+[6:27] you think it is. I've seen students make their first sales with less than 50 followers. What matters is the format, meaning the kind of content you put out.
+[6:35] And the one that I'd start out with first is a numbers list post. On Instagram, it's what they call a carousel. It's one of those photo swipes that you can swipe all the way through
+[6:43] one photo at a time. You've probably seen them. Slide one is the title. Signs your puppy is actually learning, even when it doesn't feel [music] like it.
+[6:50] Slide two, number one, they look at you before you do something. And the number two on the slide, and the number three, and so on and so forth. one point per slide, never all of them on one, so it's
+[6:58] not too overwhelming per slide. Now, here's why this works. The second someone sees number one, their brain knows that there's a number two, and they want it, so they swipe, and then they want three, so they keep swiping.
+[7:06] And every swipe is someone choosing to stay. And that's exactly the kind of attention a platform looks for before it shows your post to more people. Now,
+[7:14] where you ask for the sale, most people put it at the very end, but by the end, a lot of people have already swiped away. You're asking an empty room. So, put it in the middle around slide five.
+[7:24] Write when they're most curious about the rest. One all 12 plus the fix for each one. Just comment the word puppy and I'll send you the guide. Now, notice
+[7:31] what that says. Comment the word, not click the link. [music] A link asks a stranger for money. A comment is just simply beginning a conversation. So,
+[7:39] someone comments below your post and then you set up an automation that can actually automatically send out a message to every single person that comments. There's so many tools that can
+[7:46] do this. Many chat, Stansore, Allen Sour, basically every software out there now has this feature and the AI will automatically send something to them like this. Hey name, thanks for
+[7:54] commenting. Quick question, what's going on with your puppy right now? And then you listen. And when you send the guide, it's not a pitch, by the way. [music] It's the answer to the thing that they
+[8:02] just told you. And that's where most sales will happen, by the way, in the DM conversation privately, not in the post.
+[8:08] So reply fast within the hour if you can because interest cools away quickly. So remember, the AI will send the first initial message. Let's say that half the
+[8:17] people respond or heck even 20 or 30% of people respond. As soon as they respond to your initial message, then you take over and you have a human to human conversation with them. And by the way,
+[8:25] this is just in the DMs. You don't have to do any phone calls. And you can take the same post idea and you can turn this into a video. You can use B-roll of puppies or you can use an AI avatar that
+[8:33] talks about puppies and you never show your face. Like look at this video.
+[8:36] Miami Dog Daddy on Instagram is verified to have made well well over 10 G's a month in profit. And this is 100% AI.
+[8:44] Okay, so now you're thinking, "This is fine. One post is good, but you want me to post every day? That's a full-time job." Watch this. Find a list post in your niche that's clearly working, way
+[8:53] more views than an account normally gets. Screenshot it. Drop it into the cloud. Here's a post that's working. Do not copy it. Just tell me why it's working. The hook, the order, the moment
+[9:01] it makes me want the next one. Then write me 50 new numbered list posts for my gues buyer using that same structure.
+[9:08] Build each one around a different problem from my list. Input a comment for the guide line in the middle of each one. 50 posts. That's almost two months of posting from literally one prompt.
+[9:18] Model the structure. Never the words.
+[9:20] The words are yours. So, look at what just happened. Claude found the idea.
+[9:22] Claude built the product. Claude wrote the page. Claude wrote 50 posts for you.
+[9:27] That's 70 to 80% of the heavy lifting all done for you. What's left is the part that cannot be handed off. Picking the problem, checking the work, and
+[9:34] talking to the people who comment. It isn't [music] passive. Stop posting and obviously stops. But that's the whole business. And the conversation is the
+[9:43] part that decides whether any of this turns into money. So if you want to see exactly what to say after someone's comments, then go ahead and watch this master class right here. Tap right there and I'll see you on the other side.
