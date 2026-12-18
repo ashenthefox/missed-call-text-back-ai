@@ -31,3 +31,10 @@ Never upload mayor-farts or creeper shorts without explicit go; never upload Cha
 
 ## TRANSCRIPT DEEP REVIEW (user order 2026-12-18: 'each txt is a whole video', the first pass was too broad)
 The first pass over batch 2 was keyword-level. Every compile (AM and PM) must now read the next unread transcripts IN FULL and add per-video notes: open state/transcript_review_queue.csv, take the first 12 rows with status UNREAD or PARTIAL (queue is ordered by priority: Shorts growth, breakout, revive, then the rest), read each from reference/yt_transcripts_batch2/*/captions/ (NOT keyword scans), append notes to reports/transcripts_batch2_notes/<set>.md in the same format (id | title | words | FULL | what the creator claims with numbers | what to use | what to reject), flip the CSV status to FULL, push. After each 40 videos, fold anything new into MEASURED FINDINGS PART 4 in topic_queue.md as a numbered rule with a test and a stop/keep rule. Mark claims 'creator claim' until our own Windsor data confirms them. Reject policy-risky tactics (rage bait, fake real people, warm-up, copying topics).
+
+
+## UPDATE 2026-12-18 AM compile
+- Transcript deep review: 22 of 341 FULL (this compile read 9: Pat Flynn, YouTube's Rene Ritchie, Think Media swipe video, 6 more). Next reads, in this order: the 3 long courses EwVfILFo1wQ (32k words), Bbjv9-00tv0 (19k), tjqx4tuB86Y (13k) in 3 chunks of about 10k words each (status PARTIAL until the last chunk), then the next 8 small UNREAD rows in CSV order. Do not skip them; do not keyword-scan.
+- Milestones: 12-19 13:30 ET Stop Signs 26 h read (T8); 12-19 19:30 ET Storm Drain 26 h; 12-20 72 h verdicts Stop Signs (17:30Z), Power Lines (23:30Z); 12-20 Ashen verdict; 12-21 first read of T1 post-package median after 5 Shorts (#1-#5 incl. the 12-19 and 12-20 Shorts); 2027-01-05 long-form pilot gate (rule 34).
+- Watch-outs: Ashen has 3 pre-regen videos still scheduled 12-18..20 (baseball, propane, NYE ball). They are the user's queue, not to be deleted or rescheduled without asking; T3 starts at Ashen Secrets #1.
+- Usage-limit rule unchanged: a failed cloud run is re-fired once, never looped.
