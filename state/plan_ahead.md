@@ -38,3 +38,6 @@ The first pass over batch 2 was keyword-level. Every compile (AM and PM) must no
 - Milestones: 12-19 13:30 ET Stop Signs 26 h read (T8); 12-19 19:30 ET Storm Drain 26 h; 12-20 72 h verdicts Stop Signs (17:30Z), Power Lines (23:30Z); 12-20 Ashen verdict; 12-21 first read of T1 post-package median after 5 Shorts (#1-#5 incl. the 12-19 and 12-20 Shorts); 2027-01-05 long-form pilot gate (rule 34).
 - Watch-outs: Ashen has 3 pre-regen videos still scheduled 12-18..20 (baseball, propane, NYE ball). They are the user's queue, not to be deleted or rescheduled without asking; T3 starts at Ashen Secrets #1.
 - Usage-limit rule unchanged: a failed cloud run is re-fired once, never looped.
+
+## UPDATE 2026-12-18 (user order: make it funny)
+Rules 36-37 added at the top of state/topic_queue.md (deadpan one-gag humor, T9 test). Every make report gets a 'gag:' line. All earlier rules still apply (answer last, first frame, 2 sources, no music, no real people, no deleting, no uploads of held shorts).
