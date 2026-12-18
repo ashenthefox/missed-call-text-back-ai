@@ -104,3 +104,17 @@ Data/claims worth keeping:
 - iwzH1H6DwEA: AI faceless channel after two weeks: 4 documentaries + 13 Shorts = 2,211 views, 7 subs; 'machine never missed a day'. A base rate for AI explainer channels with no hooks: about 130 views per Short. Our ShoeBilly band (1.2k) is about 9x that; Ashen at 5 views is far below it.
 - UZZA2_aoddU + L7rTh9W4aQY (two sources): turn OFF 'publish to subscriptions feed' on new-format Shorts so a subscriber base that does not click does not drag early retention; also fill remix permission and 'show more' options; related-video link on the Short. UNKNOWN whether Zernio/Windsor/Zapier can set the subscription-feed flag. TEST T12: check the Zernio YouTube post options (docs_search 'subscriptions feed') in the next compile; if settable, flip it for 5 ShoeBilly Shorts vs the last-5 median.
 - RKNvKhl8wX4: ranking/tier-list Shorts with a controversial item for comments. REJECT: engagement bait.
+
+## 2026-12-19 batch D: 30 Shorts-size transcripts (91-750 chars of text each), all read in full
+Evidence-bearing:
+- w7BhFeTauC4 (YouTube purge, 35M subs): survivors follow 3 rules: no templated content, no off-putting content, no AI personas of real people; human-made faceless creators were hit too; AI help is allowed, mass-produced templates are not; what survives = original research and narrow niches. Confirms rules 31, 38.
+- HAXMx1rPdPo (AI ran 2 channels): horror page 24 subs / 6.6k views vs 'Cozy Pages' 108 subs / 34.3k views. A base rate: untouched AI channels get tens of subs; one cozy-niche channel 5x the other.
+- 8ZGilGVSXy0 and O9JvgqYdxo4 and P36xCmyWNE0: demonetized = stock-footage voiceovers, reused content, same template every video, AI content with no value, other people's content with an AI voice.
+- UE3yKmie7m8: 'style bible' of 40-60 words appended to every image prompt, plus a fixed seed/style reference = one channel look (we already keep look_id and fixed seed 7).
+- j9u-Z7xogAE: something on screen should move every 4-6 s (our cuts are about every 1-2 s; no change).
+- PY43i_n10D0: 'skip days and you will not go viral' (claim, ranking channel); we post daily already.
+- Yma2jYgv4QU: no universal best time; read Studio audience tab; experiment with times. Our slot is fixed 12:30 ET; a T-time test is not worth it at 1 Short/day.
+- d0-Wj3ZwBVM, 3apMNqk0MGU: no 'hi guys' intro, loop the ending, start with the problem/result in the first 2 s (confirms 17-19).
+- XPy6CiEuATM: ElevenLabs free tier has NO commercial license; Opus clip free watermarks; check license and watermark of every tool. Our stack (Chatterbox, Blender, Pillow) is CC0/own: keep a one-line license list in the repo README when a compile has room.
+- Pwu-TppZTEo: 'ranking niche' channel, 2.7M and 8.7M-view videos. REJECT as a format (templated, comments-bait); only note: a repeatable ranking format is what the purge calls templated.
+Zero-value (ads, vague teasers, tool promos, money talk, kids AI trash complaint, MMA bet): LZfpO5er5_g, h9_3jT4KbI4, S1tWeMIR5Yw, x5lj1SmTojc, yV3dTHxRULE, 2um3oGl3QwI, U-ZRZ4IvyYs, EqAZ3MLa6UA, IQ1jumy1s2Y, -xOr9KxhsPc, gdZv6GcQAJw, TohP0gp_rPs, dim2rlmlK1A, CMF5V1XEoE8, 7fp5X3MpDjE, Xe5L56c_6os, _jGugDCpjOw.
