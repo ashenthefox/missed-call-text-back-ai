@@ -38,3 +38,4 @@ WARN: 13 wine bottle dent; 20 tinsel once silver (tradition only); 22 snow-globe
 USED: watch 10:10 (SB 12-16), pen cap hole (SB 12-16), snowflake six sides (Ashen 12-16), christmas lights shunt (Ashen), KFC Japan (Ashen)
 USED (2026-12-17): stop sign octagon (SB 12-17, slot 1, Street Object Secrets #1, decisions.md outlier variant 1)
 USED (2026-12-17): power lines orange balls (SB 12-17, slot 2, Street Object Secrets #2, decisions.md outlier variant 2)
+USED (2026-12-18): zippers say YKK (Ashen 12-18, lane: hardware/gadget per ASHEN REGEN override; day-of-year mod 3 = 1 would be winter, skipped because regen forbids winter/kitchen mixing; Ashen Secrets #1)
