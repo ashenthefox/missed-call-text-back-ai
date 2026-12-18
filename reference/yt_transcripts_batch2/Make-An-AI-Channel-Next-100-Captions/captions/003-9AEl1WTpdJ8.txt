@@ -1,0 +1,112 @@
+Hey Claude, Build Me a $400/Day Faceless Channel
+Source: https://www.youtube.com/watch?v=9AEl1WTpdJ8
+Batch position: 3
+Original rank: 53
+Status: collected
+
+[0:00] A few months ago, I challenged myself to grow two Faceless channels entirely with Claude. This one got monetized after 3 weeks and started making me a whopping
+[0:08] $5 a day. But after some testing and tinkering, it's now sitting at a very stable $400 a day. If we change this to the last 28 days, you can see that in
+[0:17] the last month alone, this channel's made me over $8,000. 5 months ago, this channel didn't even exist. Here's the second channel. This one got monetized
+[0:26] on its second upload and now makes me around $100 a day. If I change this to the last 90 days, you can see I made my first upload here just 5 weeks ago. And
+[0:34] in this video, I'm going to show you my entire step-by-step process so that you can do the same from starting your channel all the way up until making your
+[0:42] very first dollar. By the end of this video, you're going to know exactly how to create videos that look just like this, made entirely using Claude, without editing a single video yourself.
+[0:52] Because as of this very moment, and thanks to AI, there's never been an easier time to start and grow a channel.
+[0:58] So, let's dive in. Just a few months ago, AI was very good at writing scripts and generating very good thumbnails, but
+[1:05] that's it. It was no good at creating or editing videos itself. And that's what was holding 99% of people back from running their channels. But now, with
+[1:13] Claude, high retention edits can be done within hours. That's why I'm seeing new channels just like these pop up every day. In fact, every second of this video
+[1:21] you're watching right now has been edited with Claude. From the visual effects all the way to the sound effects. And you only need three things to make this work. A mouse, a keyboard,
+[1:30] and Claude. That's it. All right. So, let me just show you exactly how I get Claude to produce all the videos for my channels. First, let's look at exactly
+[1:38] what we're going to be making, which are videos just like the ones on these three channels. All three channels started posting videos around 1 month ago. This
+[1:46] one here is called Monk Mode Films. They made their first upload here. Its biggest video, Lusters versus Love, has 2.8 million views. Vid IQ estimates this
+[1:55] channel made around $8,000 in the last 30 days. To make these videos, Claude animates the whole story and adds the sound effects, and there's no voice over to record. This next one is Brad Kinnan.
+[2:05] Its first video in this format went up 5 weeks ago, too. Every video is a set of survival rules for when something normal starts acting strange. That dog video
+[2:13] alone has 3.3 million views. And Vid IQ estimates this channel made over $10,000 in the last 30 days. And this last one
+[2:20] is IFER. They also posted their first video a month ago. That very first video now has 4.7 million views. And Vid IQ
+[2:28] estimates it made around $5,000 in the last 30 days. A little over a month ago, these channels didn't even exist. And all three channels follow the same
+[2:36] recipe. A simple animation style, one big idea per video, and the same format every upload. That's what makes them perfect for Claude. To do all of this,
+[2:45] we need three tools. Claude, which is the brain of the whole operation. You'll need at least the pro plan, which is about $20 a month. Vid IQ, which gives
+[2:52] Claude real YouTube data so it can find video ideas that are already proven to get views. You can connect it for free, and 11 Labs for the voice over. The free
+[3:01] plan should be enough to make your first test video. On top of that, we'll have Claude do the hard work and install two free tools for us. Remotion, which turns
+[3:08] Claude's code into an actual video, and Whisper X, which listens to your voice over and writes down the exact time every word is said. That's how Claude
+[3:16] makes every visual land on the exact word it belongs to. Step one, start your channel. Before anything else, you need a Google account for your channel. And if you can, use an aged Gmail account.
+[3:27] So, one that's been around for a while, not one you made 5 minutes ago. YouTube is a lot more careful with brand new accounts. So, an older account with some
+[3:34] normal history behind it usually gets a much smoother start. It also matters later on because applying for monetization is what YouTube calls an advanced feature and YouTube unlocks
+[3:43] those based on your channel's history or by verifying your ID. So, if you have an old Gmail you're not using, this is the perfect use for it. If you don't, a new
+[3:51] one still works. It might just take a little longer for everything to unlock.
+[3:54] Once you're signed in, go to YouTube, click your profile picture at the top right, and click create a channel. Give it a name that suits the kind of videos you're going to make. You can always
+[4:03] change it later. Then, go to YouTube Studio and click settings at the bottom left. then channel, then feature eligibility. Under intermediate
+[4:10] features, verify your phone number. That unlocks custom thumbnails, which you'll need for every video. Step two, set up Claude. Now, open the Claude desktop
+[4:18] app. If you don't have it yet, make sure you download it. You'll need the desktop app to create these videos. You can't just run Claude in your browser. By the way, I'll be leaving all links and
+[4:26] prompts you need for this tutorial down in the description. Once that's downloaded, come up to the top left and make sure you've clicked on code. That's Claude code, and it's where we'll be
+[4:34] doing everything. Now make a new folder on your desktop and call it channel.
+[4:38] Back in Claude, click on the folder option just under the message box and select channel. Right next to it, change manual to auto so Claude doesn't have to
+[4:46] stop and ask for permission every time it does something. Next, we're going to connect Vid IQ and 11 Labs to Claude.
+[4:52] Click on customize, then connectors, then the plus button, and add custom connector. Name it Vid IQ. Paste in this link and click add. Then click connect
+[5:01] and sign in with your Vid IQ account. If you don't have one, you can make one for free. Now, do the exact same thing for 11 Labs with this link and sign in with
+[5:09] your 11 Labs account. I'll leave both links in the description. Claude can now pull real data from YouTube and make voiceovers for you. Last thing, copy
+[5:16] this first prompt, paste it in, and hit enter. And don't worry about typing any of these out. I'll leave every prompt from this video down in the description.
+[5:24] This installs Remotion and Whisper X for you and tests that they both work. It takes around 5 to 10 minutes because Whisper X downloads over a gigabyte, so
+[5:33] just let it run. If Claude ever stops and asks you for permission, just click allow. When it's done, it gives you a link to Remotion Studio, which is where
+[5:40] you'll watch your videos before you export them. And by the way, if you want to skip the trial and error, that's exactly what we do inside my community.
+[5:47] You get the full AI video editor I've personally put hours into, so it edits the best videos straight away. You also get my entire playbook, plus a full list
+[5:55] of channels that started just months ago in the best niches to start in right now. And you can see some of the recent wins our members are getting right here.
+[6:02] So, if you want to start your own channel with Claude, the link's in the pinned comment below. Now, back to the video. Step three, pick your format and make it your own. Now, you need to
+[6:10] decide what kind of video you're going to make. You can go with one of these three formats or any other format you see blowing up right now. But whatever you pick, don't copy a channel one for
+[6:19] one. Monk Mode Films is the perfect example of why. Remember Day One Films from my last video? MonkMode Films makes the same kind of films in a very similar
+[6:27] style. Their videos on topics Day One Films had already covered, like discipline and motivation, got between 20 and 50,000 views each. But their
+[6:35] first videos about lust and love, got hundreds of thousands of views. And one of them got 2.8 million. Same channel, same [music] style. The only thing that
+[6:44] changed was the topic. So to stand out, you need two things. Your own topics and your own style of animation. These two things alone will put you ahead of 99%
+[6:53] of other channels that just try and copy everyone else. We're going to find the topics with Vid IQ in the next step, and we'll sort out your style when we get to
+[7:00] the edit. Step four, find your video ideas with Vid IQ. This is where Vid IQ comes in. The trick is to look for
+[7:07] outliers. An outlier is a video that gets way more views than that channel normally gets, like Lust versus Love.
+[7:13] Monk Mode Films videos normally get around 60,000 views, and this one got 2.8 million. That tells you people wanted the topic, not the channel. So,
+[7:21] copy this next prompt, put in the format you picked, and hit enter. Claude now uses Vid IQ to find the outlier videos in your format, works out what they have
+[7:30] in common, and checks how many people are searching for each topic. After a few minutes, you've got 10 video ideas, and each one comes with the outlier it's
+[7:37] based on and how many views that video got. So, every idea is backed by real data, not a guess. Pick the one you'd actually want to watch yourself. Step
+[7:45] five, write your script with Claude and Vid IQ. Next up is the script. This is where most AI channels go wrong. They
+[7:53] just ask for a script and get something generic. So, instead, we're going to have Claude study the videos that are already working first. Copy this next
+[8:00] prompt, put in the link to the channel you're modeling, and hit enter. Claude uses Vid IQ to pull the transcripts of that channel's most viewed videos, and
+[8:07] breaks down exactly how they're written, how they hook you in the first few seconds, how long each part is, where the twist goes, and how they end. For
+[8:15] example, Braden's biggest videos all start by saying the title out loud, then give you two more rules straight away.
+[8:21] Claude saves all of this into a file called script rules.mmd. So every script it writes for you follows the same rules. Then copy the next prompt. Put in
+[8:29] your video idea and how long you want it to be and hit enter. Around 8 minutes is a good place to start as that's about where Bradkinan and I versus videos sit.
+[8:37] A few minutes later you've got a full script. Now read through it and if anything sounds off just tell Claude in plain English. For example, make the
+[8:44] hook shorter or the ending is too predictable. And if you're making wordless films like monk mode films, use the wordless versions of these prompts in the description. Vid IQ watches the
+[8:53] videos instead of reading the transcripts and Claude writes you a scene list instead of a script. Then you can skip the next step. Step six, get
+[9:01] your voice over with 11 Labs. Now we turn that script into a voice over.
+[9:05] Because 11 Labs is connected, Claude can do this part for you, too. Copy this next prompt, paste it in, and hit enter.
+[9:12] First, Claude shows you a few voices that suit your kind of video and tells you how many credits the voiceover will cost. Pick the one you like and tell it
+[9:19] to go. It uses the 11v4 model, which is what I use for all of my channels. After a minute or two, your voice over is saved straight into your folder.
+[9:27] Whatever voice you pick, stick with it for every video because your viewers will start to recognize it. And if you'd rather do this part yourself, just paste
+[9:34] your script into 11 Labs texttospech page, download the MP3, and drag it into your folder. It works exactly the same.
+[9:41] Step seven, edit your video with Claude.
+[9:44] This is where Claude does the heavy lifting. First, it needs to know what your videos should look like. So, go to the channel you're modeling, click on popular, and take a screenshot of the
+[9:52] thumbnails. On a Mac, that's commandshift 4, and on Windows, it's Windows shifts. Drag the screenshot into Claude, copy this next prompt, and hit
+[10:01] enter. Claude makes three short test clips from the start of your voiceover.
+[10:05] Each one in a completely different style of animation. None of them copy the channel you're modeling. It's the same kind of video, but in a style that's your own. Pick the one you like best.
+[10:13] Copy this next prompt and put the name of your style in. Claude saves that style into a file called claude.md, which is basically the rule book for
+[10:21] your channel. So, every video you make from now on looks the same, and your channel has its own look. Now, copy this next prompt and hit enter. First,
+[10:29] Whisper X listens to your voice over and writes down the exact time every single word is said. Then Claude plans the whole video scene by scene with a new
+[10:38] visual for every sentence. Read through the plan and if you want anything changed, just tell it. Once you're happy, tell it to go and it starts building. Every image, every bit of
+[10:46] text, and every sound effect is timed to the exact word it belongs to. This is the part that takes the longest, so go and make yourself a coffee. And if
+[10:54] you're on the pro plan and you hit your usage limit, don't worry. It tells you when it resets, and then you just come back and type continue. When it's done, open up Remotion Studio and hit play.
+[11:03] Now, it won't be perfect on the first go. So, whenever something looks off, pause it and tell Claude what's wrong in plain English along with the time. For
+[11:10] example, at 1 minute 20, the text is covering the character's face. Move it up. Keep doing that until you're happy with it. And if you want background music, grab a free track from the
+[11:19] YouTube audio library. Drop it into your folder and ask Claude to put it quietly under your voice over. Then, ask Claude to export it. That saves your finished
+[11:27] video as an MP4, ready to upload. Step eight, title, thumbnail, and upload. The last thing you need is a title and a
+[11:35] thumbnail. So, copy this final prompt and hit enter. Claude uses Vid IQ to look at the titles and thumbnails of the outliers it found earlier, then writes
+[11:43] you five titles and a description, and makes you three thumbnails in your channel's style. Now, go to YouTube Studio, click create at the top right,
+[11:50] then upload videos, and drag your video in. Add your title, your description, and your thumbnail. When it asks if your video is made for kids, choose no as
+[11:58] long as it isn't aimed at children. And when it asks about altered content, you can choose no because that's only for content that looks real. Animated videos
+[12:05] like ours don't need it. Then hit publish. And because your rules are already saved, every video after this one is just steps 4 to 8 again, and you
+[12:13] can skip the style test. That matters because these channels upload almost every day. Bradkinan posted 23 full videos in its first 5 weeks. And if one
+[12:22] of your videos takes off, do what MonkMode Films did and make a part two.
+[12:25] To get monetized, you need 1,000 subscribers and 4,000 watch hours in the last 12 months. Once you hit that, go to the earn tab in YouTube Studio, apply,
+[12:34] and link an AdSense account so you can get paid. But from February 1st, 2027, YouTube is doubling the watch hours new channels need to 8,000. So the sooner
+[12:42] you start, the easier this gets. So let's have a look at the final result.
+[12:46] Then something skids across the floor. I didn't write the script, record the voice, or edit a single frame. Claude did all of it. By the way, if you made
+[12:54] it to the end and you want my help personally on how to do this, check out my school community. It's where me and a few others are working on faceless channels like these together to build an
+[13:03] additional income with YouTube. Inside, you'll also find my list of over 250 new faceless channels, so you can find formats like these in minutes. So far, these are some of the members results.
+[13:13] Carter's channel started making $1,000 a day. Yan got monetized after three videos and hit $15,000 a month using
+[13:20] nothing but AI. And Vivian here reached $10,000 a month with her faceless channel. So, if this is something you're interested in where you want direct
+[13:28] access to me to ask me any questions you like, check out the link in the description or the pinned comment.

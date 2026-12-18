@@ -1,0 +1,79 @@
+How To Start an AI Music YouTube Channel with Monetization
+Source: https://www.youtube.com/watch?v=rDboMGNvnWg
+Batch position: 75
+Original rank: 125
+Status: collected
+
+[0:00] There are people right now making money on YouTube and they've never filmed themselves once. No camera, no mic setup, no editing [music] skills, just
+[0:07] AI generated music and a simple workflow. And YouTube is paying them for it. But here's what nobody's telling you. Most people doing this are doing it
+[0:15] wrong and they're one copyright strike away from losing everything. And in this video, I'm going to show you the exact system to build an AI music YouTube
+[0:23] channel the right way. Legally monetized from scratch using tools that cost less than a Netflix subscription. My name is Mike Garvey Jr. and let's get into it.
+[0:31] Let me show you something real quick.
+[0:34] See these channels right here? 100% AI generated content. Music, visuals,
+[0:39] [music]
+[0:40] everything. Some of these videos have over a 100,000 views. Some even have hundreds of thousands. And YouTube is
+[0:47] monetizing all of it. The windows open right now, but it won't stay this wide forever. So, let's get into exactly how
+[0:56] this works. First thing you need to understand is you cannot use chat GBT for this. [music] Chat GPT doesn't make
+[1:03] music. You need a dedicated AI music tool. So the one I use and recommend is called [music] Music GPT. You can do
+[1:12] full songs, instrumentals, sound effects, even vocals just by describing what it is [music] you want in plain English. No music knowledge is required.
+[1:22] And for the visuals, I use Gemini to generate the video that plays over the music. And then for editing, Canva.
+[1:31] That's it. Three tools. That's your entire stack. Here's how simple this is.
+[1:36] Inside of music GPT, you just type what you want. So, we're going to type something like [music] relaxing lowfi
+[1:43] beats with soft piano and gentle drums, chill and peaceful. Then we're going to hit submit and it's going to generate
+[1:51] two [music] versions. And you pick the one you like and you're done. Now, here's a pro tip. If you take a look at
+[1:58] this setting, don't set the prompt intensity to 100. Leave it around [music] 85. You want to give the AI a
+[2:06] little creative room because that's where the magic happens. Now, if you want vocals, [music] you can either type in your own lyrics or hit generate
+[2:15] lyrics and it'll do it for you. [music] And if you want instrumentals only, it's just one click. And once you have a version you like, you [music] can extend
+[2:23] it, remix it, replace the sections, add vocals to existing instrumental. You have full control. Now, this is the part
+[2:31] most people skip, and it's the part that'll get your channel killed if you ignore it. A few months ago, a rumor spread that YouTube was going to
+[2:39] demonetize all AI content. That was never true. But here's what YouTube actually said.
+[2:47] So, rule number one, no spam, no repetitive loweffort content. Don't mass upload the same thing with minor
+[2:54] changes. YouTube will flag your channel as inauthentic and pull your monetization. Rule number two, no AI
+[3:02] covers of copyrighted songs. [music] If you're recreating someone else's song, even with AI, the money goes straight to
+[3:09] them. and mimicking a famous artist's voice, YouTube can remove your video entirely. So, just don't do it. And rule
+[3:19] number three, label your AI generated content. YouTube requires transparency,
+[3:25] so disclose it. And in all honesty, it doesn't even hurt your performance, so
+[3:30] [music]
+[3:31] just do it. And rule number four, you must own or have a commercial license for everything you upload. This is why I
+[3:39] use Music GPT's paid plan. Paid users get full commercial rights to everything they create. No Content ID issues,
+[3:47] [music] no copyright strikes. You own it outright. All right. So, what we're going to go ahead and do now is create the video for this actual song. And
+[3:57] we're going to come back over here to Music GPT. And we're going to go ahead and use the description of this song.
+[4:03] Now, since it has no lyrics, we're just going to use this description right here. And so, we're going to take that and we're going to come over to Gemini.
+[4:12] [music]
+[4:13] And inside here, you're going to type in create a video for this lowfi beat song.
+[4:18] And we're going to go ahead and paste in that description since we don't have any actual lyrics. And then we're going to go ahead and submit that. And we're
+[4:26] going to see what it comes up with for us. All right. So, the video's complete now. So, let's have a quick look at it.
+[4:33] [music]
+[4:42] All right. [music] So, first thing I noticed that I tried to correct already before because it's the second time generating this video is that [music]
+[4:51] I wanted it to just be one continuous scene. I didn't want it to switch to the cat or the notetaking and [music]
+[4:58] it didn't listen to me at all. It made the scene of her writing a little bit longer and it brought it back, but it
+[5:06] didn't completely remove those other scenes. So, I have to be very explicit about that or intentional about that the
+[5:15] next time I prompt to get this video exactly how I want it. But to save time, I want to go ahead and just show you the
+[5:22] process itself. And so what you really want is one continuous scene of this, but we'll rectify that in the [music]
+[5:30] actual editing aspect and make it work for us. And so [music] now we're going to go ahead and move over to Canva. All right. So here we are
+[5:40] in Canva. I went ahead and completed the job, but I'm going to go ahead and walk you through what I did. And so let's go
+[5:47] over back to Gemini. What I did was I went ahead and downloaded this video [music] and then I went to music GPT and
+[5:55] I went ahead and downloaded the song as [music] well. And then I came over here into Canva and I uploaded both of those
+[6:03] into [music] Canva. And so here we are with this timeline right here. And if you don't know how to get to this, all
+[6:10] you really have to do is is if we come back over to our home, you just click on video and then you can select YouTube
+[6:18] video from here. And then you're going to come up with this right here. It's just going to take you to a blank [music] canvas. And so since we've already done that, we're already right here on this canvas right here.
+[6:30] And so what I did was since we're having issues [music] with that video, I just clipped out the portions of the video that I did not want to imitate a
+[6:39] consistent shot or a continuous shot. [music] And so the first thing I did was I went ahead and I applied the audio or the
+[6:47] song to the timeline. [music] This is a a twominut and some change video or excuse me song. And then I went
+[6:55] ahead and I added the video uh to it as well. and I spliced out the pieces of the video that I did not want. And so,
+[7:03] as you can see, [music] what I did was is I highlighted these two little clips right here, which represent the full
+[7:10] video or the portion of the video that I want. And all I did was copy [music] and paste it throughout the entire duration
+[7:18] of the song and so that it lasts [music] throughout the entire song itself.
+[7:24] And that was all I did. And then after that, once you are satisfied with what you have, all you have to do is go to
+[7:32] share and then you go to download and then you just download this entire thing. And I'm going to go ahead and let
+[7:41] you have a listen to what it is that we have.
+[7:52] Now, let's talk about the money. YouTube monetization requires 1,000 subscribers
+[7:58] and 4,000 watch hours or 500 subscribers and 3 million short views. Now, lowfi
+[8:06] music channels are great for watch hours because people put these on in the background for hours [music] at a time.
+[8:14] And while you're building towards that threshold, drop in affiliate links in your description. [music] Promote the tools you're using. That's a second
+[8:23] income stream running in parallel before you even hit monetization.
+[8:28] So, here's the bottom line. AI music isn't a loophole. It's a legitimate content strategy. [music] And YouTube is
+[8:35] actively encouraging it. You just have to do it right. You've got the tool stack. You've got the workflow. You've
+[8:42] got the rules. The only thing left is to actually start. If you want the full list of AI tools I use to run my entire business solo, grab my free resource,
+[8:51] the solo AI stack. [music] Link is in the description. Drop a comment and tell me, are you starting a lowfi channel or are you going a different direction with
+[8:59] this? [music] I read every single comment. Subscribe for more. I'm Mike and I'll see you in the next one.

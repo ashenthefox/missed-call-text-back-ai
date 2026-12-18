@@ -1,0 +1,126 @@
+How To Make a Killer YouTube Video (And Blow Up Your Channel)
+Source: https://www.youtube.com/watch?v=PRRt6p2T6zg
+Rank: 73
+Status: collected
+
+[0:00] Do you think there's anyone better than you on the planet for it?
+[0:02] No, there's not a chance. We're running well over a 100 YouTube channels. Some of those channels are the top in their space like Gary Vee, Ali Abdal, Jeremy
+[0:11] Haynes. Gary Vee, one of our clients, like it was getting like 10 to 20,000 views [music] on average when we were starting with him. The first video that we made for him got over 300,000 views.
+[0:19] We doubled down and then got [music] over 700,000 views in counting and it's on its way to a million long form views, which has happened within like a month or two, within a few videos. This is the
+[0:28] video you posted which has got [music] 700,000 views. You said now it's added up into like what 200k in recurring revenue.
+[0:33] That video is like collecting over a mill lifetime.
+[0:36] Why? How? What? Like the way I see YouTube is your ability to make good decisions is
+[0:45] highly dependent on the information that you have. Most people make videos completely flying blind where they'll
+[0:53] base their title or they'll base their topic. Yeah. Most people are completely flying blind where they'll base their topic over what they logically think
+[1:00] their target market wants and then they'll package that title either based on intuition AI or maybe a title that
+[1:09] they happened to see work on their YouTube feed when they were consuming YouTube and they thought, "Oh, that's a nice title. Let me take that. That video worked well."
+[1:17] And that's as far as their visibility goes. But that's very very nar but that's very narrowsighted where if you're able to see like if we contrast
+[1:26] that with being able to see over the entirety of YouTube from a bird's eye view you're YouTube omniscient you literally see everything all the titles
+[1:35] that are working all the thumbnail styles all the trending topics in the AI niche trending figures so on and so forth if you see everything and you walk
+[1:42] into your niche and see which topics have demand but also you'll be able to see the gaps in the market way easier
+[1:51] because you're seeing what's working everywhere else and by comparison you'll be like what what the happening in this niche? Like why is nothing going
+[1:58] on in this niche, right? Why in my niche is everybody using these basic boring titles or using the same formats that everybody else has done, but they're not seeing all these formats and all these
+[2:06] different ways of packaging things that's working right now that I can apply. And that's how you find the gaps in the market. So the way
+[2:14] the reason why I place so much emphasis on research is because that is what gives you the understanding over what
+[2:21] are the right moves to make and the best decisions to make in every single stage of the process. Right? What are the what
+[2:29] are the best topics to make videos around? What are the most in demand topics in your niche that you can make videos around? What are the best ways to package it? What's the right way to structure the video in order to get
+[2:37] highest viewer satisfaction? What are the different execution formats that are working really well right now?
+[2:42] You tell me, "Okay, Jake, go research." And I'm sitting here and you're next to me and you tell me exactly what to do. What am I doing on my computer?
+[2:50] Yeah. So, first you need to research your market to understand where demand is. So, that's the first step.
+[2:58] Okay.
+[2:58] And this and then the second thing you will need to do after that is research other market to do YouTube research effectively. There's a step-by-step
+[3:06] algorithm you can follow to be able to explore the entirety of a niche. And you do this whether it's in your niche to find where demand is distributed in
+[3:14] terms of which topics are worth making videos around that can see success in the first place. And then in other niches to understand what's working across YouTube so you might know how to
+[3:22] package videos in your niche and stand out. And I use an algorithm which I actually learned in school funny enough
+[3:30] because I'm from a computer science background and that's where my education stems from which is called a depth first
+[3:36] search algorithm which is an actual algorithm that's used in applications such as web crawlers for example to
+[3:45] explore the entirety of a data set. So like scraping the web and finding all the information and not missing anything. It's an algorithm that's used
+[3:53] to explore the entirety of a data set and not miss a single thing. And so the way this algorithm works is you have your root node which is the starting
+[4:02] point and then you have pathways of other nodes. So it basically branches out where you've got the root node and
+[4:10] then you've got a node here and a node here and then you've got like all these different nodes. It's a tree. It's called a binary tree and it's like a basically a tree of different data
+[4:18] points applied to YouTube. What this allows you to do is if you follow the depth first search algorithm correctly,
+[4:25] you're able to effectively explore the entirety of a niche and not miss anything. So if you went through this entire process, then you would know
+[4:33] where all the demand is and you would know everything that's working in a given niche. And then if you multiply that across multiple niches, you see
+[4:40] everything, right? And this is in theory. The way that works applied to YouTube is the root node that you are
+[4:48] starting with is the niche that you're exploring. So you pick a niche and this would either be your niche if it's your own niche research or adjacent niche if
+[4:56] you're trying to find formats that are working.
+[4:58] The first layer of nodes are the core seed search terms for that niche that
+[5:06] would allow you to get search results of all the different types of videos that are being made in your niche. You can very easily generate this with AI. You
+[5:15] just have to say to AI, this is my niche. Generate a core seed list of keywords that would allow me to explore the entirety of the niche. So, for
+[5:23] example, if your niche was YouTube growth, it would give you terms like how to grow your YouTube channel, how to make good YouTube thumbnails, YouTube
+[5:31] growth, growing on YouTube, all the different variations. So, you get this exhaustive list.
+[5:37] Now, once you have that list, this is where we start to get into the depth first search approach because you
+[5:43] basically go through every single search term. You basically explore the entirety of one search term first and you go as
+[5:51] deep as possible until there is nothing left to find where you retrace back one step and then you repeat the process and
+[5:59] you keep going through that process of researching as far as you can go until there's nothing left to find and then retracing back one step. So what this
+[6:07] looks like in practice is once you have your search terms, you go to that first search term and you search the search term on YouTube. Then you're returned with a list of videos that if they're
+[6:15] ranking highly in YouTube search, a lot of them are going to be high performing videos. You see which videos are performing outstandingly well. And you
+[6:23] can see that by seeing the view count relative to the subscriber count at first glance on the YouTube search. But if you go to the channel, you can also
+[6:30] see is this video performing better than the average videos on this channel. Now the sweet thing here is if somebody is
+[6:37] getting an outlier that's really good and you would define it as a successful video, chances are they probably have other successful videos. So this is where we get into the next layer of the
+[6:46] depth first search and that extra layer of nodes where we go to the channel. So we open up in a new tab the channel of the video that we, you know, the channel
+[6:55] of the owner of the video that we want to explore. And now we're hosted. Now we see a bunch of other videos that have also performed outstandingly well. And
+[7:03] so we start collecting all this information on what videos have performed well, how were they packaged, what was the topic of those videos, did they do anything interesting in the
+[7:11] thumbnail, and if we study further as well, did they do anything interesting in the execution of the video that might have drove it to that result. So we're pulling the data and we're also
+[7:20] interpreting the data as to why do we think this video succeeded? And you can log all of this in a simple database like Google Sheet visibly. I use SQL
+[7:28] light because that's like an actual database programming. So you can query it quick, but you you collect all this data on the channel. Now you're left
+[7:36] with a ton of interesting outliers of videos that have performed well. And the key thing is the interpretation. You understand why those videos have
+[7:44] actually done well or at least you're making a hypothesis so that you know you're you're studying the game. Once the channel is done with and there's
+[7:52] nothing left to explore on the channel, close the tab of the channel and now you're left back at the search term where you left off at and you go to the next video. Is that something that's
+[8:00] worth considering? Was this a successful video? If it wasn't, skip past it. Go to the next video. We don't want to consider any videos that haven't performed well and it looks like it's
+[8:08] done bad. Otherwise, the channel's not going to be worth exploring.
+[8:11] And you just continue through this process of going to the next channel, exploring everything in there.
+[8:16] And you just keep going down the search term until there's nothing interesting left to look at on that search term.
+[8:22] Because if you scroll down far enough, there's you start to get less relevant videos. And then you retrace back one step. You go to the next search term and
+[8:31] you repeat the entire process for that search term that I described. You go to the next one and you basically explore the entirety of the data set one pathway
+[8:40] at a time until everything's been explored.
+[8:43] What are you sending out to the team or thumbnail designer to get the result you want to get?
+[8:46] The concept. So you shouldn't rely on a thumbnail designer to be conceptualizing the actual thumbnail. You have you like sketch it out? Do you sketch it
+[8:55] out or you give it reference? You give the references of the thumbnails you're taking inspiration from and describe the differences and you just cast the vision
+[9:03] very clearly as to what you want. But I think the greater point is how do you actually design the right
+[9:12] thumbnail concept? Um, and so I think there's again it comes down to first principles where often times the best
+[9:20] thing to do to be able to make an effective thumbnail is just visually representing the desired outcome
+[9:27] associated with the video in the most clear simple way. Because think about the job of a thumbnail if we break
+[9:34] YouTube down as a process and that part of the process where it's the video lands on the feed. This is where the thumbnail comes into things. The job of
+[9:43] a thumbnail is to one capture the attention of the target market
+[9:50] before any of the other videos do. It's first to grab attention first so that they consider your video first before they click on another video. The second
+[9:58] part of the job of a thumbnail is once it's captured that attention, it's actually driving enough curiosity, driving enough interest to get them to
+[10:06] click or at least get them to read the title to which then sells them on the video. That's the job of a thumbnail.
+[10:12] And so if you break down how do I do that? How do I capture the attention of the target market before they look at any of the other videos? This is where
+[10:21] thumbnail tactics like three element rule and blah blah blah, they all come into things because the reason why three element rule generally speaking is a
+[10:29] good tactic is because you are having enough elements to where you can generate clarity but not too many
+[10:35] elements to where it's confusion. So if you're using the right three elements, you're able to, you know, effectively capture the attention. So this is why I
+[10:44] always come back to like the tactics exist like adjacent niche ideation and three ele element rule and all these things and they're not necessarily
+[10:51] wrong. It's just you're going to misapply them. And also there's plenty of the tactics that you're not aware of that nobody talks about that you can
+[10:59] figure out through first principles. And one of those that I don't hear a lot of people talk about is just visually visually representing the desired
+[11:07] outcome associated with the video, which is going to be the thing that captures the target market most effectively.
+[11:12] Because if this is the thing they always dream about and picture in their mind, if you are accurately visually representing that in a very simplistic way, what else is going to capture their
+[11:20] attention before any of the other videos? Cuz it's literally the thing that they want that makes them feel emotional inside. And if you do that
+[11:29] that you've got their attention and then you have an element of curiosity that makes them think wait what like this looks interesting like for example
+[11:37] visually representing the transformation from fat to dream shape with the word insulin above it. What? Let me see what
+[11:46] this video is about. If you don't understand insulin, you don't understand fat loss. You don't understand insulin.
+[11:51] So then they click or Dr. to Sean's example similar where it's like we have the fat to dream shape and then we have
+[12:00] before after and behind that we have the red highlight block with the white text that is taken from channels like Diary
+[12:08] CEO but why does that work because it's bright red on a dark background and it grabs your attention so visually you see
+[12:15] the red box and you see underneath it then dream shape like you got to think through what the viewer is going to see and then they see Dr. Sha and medical
+[12:23] scrubs which in a given instance they're like this guy's a doctor and an authority on this topic and so they can already put together generally what the
+[12:31] video is about but then they read the title how to lose visceral fat so fast it feels like cheating. So the thumbnail and title work together but the thumbnail is what catches that initial
+[12:40] attention. So all this to say is like the biggest thing that they have to carry through everything is
+[12:48] understanding the first principles and really going deep on like understanding the decisions that the viewers making at
+[12:55] every single stage of spending their attention from the moment they land on YouTube all the way through to the very end of watching a video.
+[13:02] Okay. So like once you you have the hook, you kind of have the post hook like onboarding to the video. How do you keep them fulfilled throughout the whole
+[13:11] like video even though most of the work is done there?
+[13:14] Yeah, I think it's as I say people over complicate these YouTube tactics in the
+[13:19] execution such as open loops, payoffs, storytelling structures, so on and so
+[13:27] forth. Realistically, the only thing that matters is understanding the expectation that you've set with the viewer and the promise that you've made
+[13:34] that's got them to click in the first place. Under that overarching expectation, what are the micro
+[13:41] expectations of all the different things that they could be coming into this video wanting? Right? So, different viewers at different stages of valuing
+[13:50] different things. And you've got to be aware of the whole map of the different things that you need to cover in order to satisfy everybody's expectations or
+[13:58] at least tend to that as much to 100% as possible. If you understand that and you just fulfill on that to a way in which
+[14:06] is you know communicated very well and clearly you are using editing as a tool to educate the viewer better not to
+[14:16] retain the viewer and you're just making the decisions within the video that ultimately lead to you meeting and
+[14:23] exceeding that expectation that was set as much as possible in every single aspect of the video. Like that's all you need. Like if you like my video, the
+[14:31] most valuable YouTube training you'll ever watch, it worked well cuz it was the most valuable YouTube training you'll ever watch. And in every aspect of what I covered, it was like nothing
+[14:40] anybody had ever heard of, right? And so, but that video, as I said, 11% retention, no editing, but it was super
+[14:48] clear the value that I was giving. And this this goes across many many many videos. Course videos, 4% retention, 5% retention. But the it just there's no
+[14:57] way it doesn't meet the expectation of the viewer if they click and they watch that video.

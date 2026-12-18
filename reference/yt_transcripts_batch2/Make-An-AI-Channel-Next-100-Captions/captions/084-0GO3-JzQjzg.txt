@@ -1,0 +1,100 @@
+How to Start Making AI Videos In 2026 (Beginner to Advanced)
+Source: https://www.youtube.com/watch?v=0GO3-JzQjzg
+Batch position: 84
+Original rank: 134
+Status: collected
+
+[0:00] I've been making AI videos for a while now, and the biggest thing I've learned is that to make a cinematic output, most people focus on the wrong thing. They
+[0:08] think it's about writing the perfect prompt or finding the best model. But that's barely where the difference comes from. So, in this video, I'll walk you
+[0:15] through the complete [music] process for making a simple video all the way to a cinematic shot so you can finally master AI video making. We're starting at the
+[0:24] entry level, which is what most [music] people do to show you exactly how much control you hand over to the AI without even realizing it. For this whole video,
+[0:32] I'll be working inside Higsfield, which is an all-in-one platform that keeps every tool we need in one place. So, if you want to follow along, I've left a
+[0:39] link for it in [music] the description below. Once you log in, you'll notice everything's organized at the top navigation bar. And to make a video, you
+[0:47] just click on video, which takes you straight into the video generation workspace. From the model selector, I'll pick Cedance 2.0 because right now it's
+[0:55] one of the best video models out there when it comes to cinematic outputs. So, the difference in quality will come down to how I control the tools and not to
+[1:03] the model. The whole idea at this stage is that you don't do anything technical.
+[1:07] You just type out what you want in plain words. So, I'll set the duration to 10 seconds, the resolution to 1080p, and the aspect ratio to 16x9. Then, write
+[1:16] one simple prompt for a motorcycle rider racing across a desert canyon road.
+[1:21] That's the idea I'll use for all four stages. So, we can really test the difference in output based on the workflow we'll use. The settings, the
+[1:28] model, and the core idea will all stay the same.
+[1:40] And for how simple this was, it looks good. And technically, it's doing exactly what I asked for. The bike is racing across the canyon with the dust
+[1:48] kicking up exactly [music] like I described. And it even added its own engine sound and some camera movement.
+[1:54] If you want to experiment with an idea or need a result fast, this will get your job done. But every choice in that video, including the camera, the sound,
+[2:01] [music] and how it looks in general, all came down to the model. None of it could capture my exact idea because I didn't give seedance enough context to cover
+[2:09] everything at this stage. That's completely fine. You can run a couple of these simple prompts, pick the strongest one, and you've got a real video in almost no time, which is exactly what
+[2:18] you want when you're just testing an idea. But the moment you want something specific instead of whatever the model gives you, writing a simple prompt isn't
+[2:26] enough. You need something much stronger. But trying to write a detailed prompt yourself can be very difficult, and it's easy to leave out important
+[2:33] details. That's why you can just get an AR chatbot to do it for you in just a few minutes. So, I'll open up Claude and get it to write the prompt for me. I'll
+[2:41] ask for a more detailed, polished video prompt for that same motorcycle rider racing across the desert canyon this time on a timed rally stage. And what it
+[2:50] hands back is on a whole different level from my one line. It's a way more AI friendly prompt with a full threeshot sequence. Seedance 2 is built for
+[2:58] multi-shot generation from a single prompt. So, this works great. It includes a drone shot high above the canyon, the camera following the rider
+[3:05] from the side, and even a bit of dialogue. It works so much better because a prompt like this gives seed dance actual directions to follow and
+[3:13] real camera movements, so there's way less for it to guess at on its own. Then I'll head back to the video generation workspace with the same settings as
+[3:20] before and paste in the prompt from Claude. [music]
+[3:32] Right away, it's a completely different video. The shots cut the way Claude laid them out and the camera moves actually feel deliberate. So, the whole thing
+[3:40] already looks a lot closer to a real scene from a film. And that jump has nothing to do with the model. It's the exact same seedance 2.0 on the exact
+[3:48] same settings. The only thing I changed was giving it a stronger prompt to work from. But it's still not perfect. The dialogue line I asked for never got
+[3:56] generated, but it's far closer to what I had in mind compared to the first video.
+[4:00] So, from now on, a detailed prompt is a necessary step. You can do it using any chatbot you prefer on the free plan and in just a few minutes you will get a far
+[4:08] better result than you would by writing it on your own. But a prompt can only ever describe what you want. It cannot actually show the model any visuals. So
+[4:15] without any references, this is as far as you can get. But there's actually a way to plan out your entire video before animating a single frame. To do this, we
+[4:23] need to make a storyboard, which is basically a single image that maps out every shot of the video in one go. So the model can see the whole thing laid out instead of relying on just a prompt.
+[4:33] To make it, click on image and pick GPT image 2 as the model. For a storyboard, we basically want multiple images in one while they all maintain maximum realism.
+[4:43] And GPT image 2 is currently the best model for holding all of that together.
+[4:48] So I'll prompt for a three panel storyboard of the entire scene. A drone shot high above the canyon, a close-up of the rider leaning over the bars, and
+[4:55] a rear shot with the dust kicking up behind him. and the panels come back looking great. Consistency across all three panels holds up and the lighting
+[5:03] is realistic. But there is one thing I don't like. Currently, the road came out as smooth paved asphalt with lane markings which doesn't really match the
+[5:10] whole scenery. So instead of regenerating the whole storyboard [music] and leaving it up to chance again, I'll just edit that specific thing. So I'll switch over to Cinema
+[5:18] Studio from the top navigation bar. Once you're in, make sure you're on image mode. Drop the storyboard in as a reference and tell it to fix only panels
+[5:26] one and three. turning the road into an unpaved dirt one and keeping everything else exactly as it is. This time, the dirt road matches the scene while
+[5:35] maintaining everything else exactly the same. This is the story [music] board we're going to use for our video. Now, to animated, I'll ask Claude for a video
+[5:42] prompt, but this time I'll also upload the storyboard, so it has the exact context of how the scene is supposed to look like. I'll also point out the
+[5:50] duration of the video I want to make so we can plan everything accordingly. And again, it comes back with a detailed prompt that goes through three different
+[5:57] shots that match our storyboard. Then, still inside Cinema Studio, I'll switch over to video mode. And the first time you use an image in here, it makes you
+[6:05] run a quick eligibility check. So, go to image generation and check the storyboard, which is just Higsfield confirming the image is allowed before
+[6:12] you animate it. From there, I'll set the storyboard as my reference, the genre to action, the duration to 15 seconds, the resolution to 1080p, and the aspect
+[6:20] ratio to 16x9 and turn the audio on. As you can see, Cinema Studio gives us a lot more to work with compared to plain video generation. And that control is
+[6:29] what takes the final result from a cool video to something that feels directed.
+[6:33] So, I'll paste in the prompt from Claude and generate
+[6:51] The video follows the storyboard almost exactly, every shot in the order I planned it with all the elements staying consistent all the whole way through.
+[6:59] And the reason this matters so much is to avoid burning through your credits on bad results. Editing an existing image is a lot cheaper than redoing an entire
+[7:07] video after you've animated it. So, not only do you ensure that your output will be exactly like you imagined, but you end up saving money and time. So, by
+[7:16] planning everything ahead, the video comes out right on the very first generation. Everything we've done up till now are these stages that take you
+[7:23] from beginner to pro. But to actually master AI video making, you need to learn to control every single element in your video just like a real director.
+[7:31] So, this last stage is where you stop letting the model pick anything on its own and take control of everything. The plan here is to make a full 30-se
+[7:39] secondond cinematic split into two 15-second shots. And to keep it all consistent, I'll build my own reusable character and location. I'll start back in Cinema Studio 3.5 inside image mode.
+[7:50] Set the model to auto. And this time, instead of a random writer, I'll make a character sheet of myself using a collage of my own pictures. A collage
+[7:58] like this works way better than a single image because the model will be able to understand what I look like from every single angle and keep my facial identity
+[8:07] intact. So, I'll prompt for a character sheet of myself with a full shot of me next to the bike and a close-up of my face all on a neutral background so
+[8:15] there's nothing to confuse the model later. We get back this image and my face looks exactly the same. It changed my outfit to match the scene we're
+[8:22] making. And with this step, I even get to control how the bike looks like. If you want to make any changes, you can edit it the same way we fixed the storyboard, but I'm happy with this one.
+[8:31] And from now on, I can drop that exact version of me into any shot and stay completely consistent. Then I'll switch the model over to cinematic locations,
+[8:40] which is Higsfield's model built specifically for realistic environments, and prom the desert canyon with the dirt road. This is our environment, and it
+[8:47] looks pretty good. The previous stages generated the canyon from scratch, but this time we know exactly how it's going to look. And though it might seem like a
+[8:55] small step, when you combine it with everything else, this process starts to feel a lot more like directing a video than just generating one. Now, I've got
+[9:03] both a character and a setting. So, I'll head back to the image generation workspace with GPT Image 2 and build a six panel storyboard this time. Because
+[9:11] I'm planning a full 30 seconds as two separate shots with three panels each.
+[9:15] And because both shots pull from that same saved character location and storyboard, they'll stay consistent with each other without me having to chain
+[9:23] one off the other. This is our storyboard. All our elements have remained consistent. So with the whole thing mapped out, I'll animate it one shot at a time. For the first shot, I'll
+[9:32] ask Claude for a video prompt based on the top three panels, and it gives me the tense opening, the drone shot, the swerve around the loose rocks, and the
+[9:40] jump over the gap. Then in Cinema Studio, I'll switch to video mode and run the same eligibility check for my assets. And instead of just pasting in
+[9:48] the prompt, I'll use the settings Cinema Studio provides. There's no other tool right now that lets you control a video this much. And every single setting
+[9:55] affects your final output. I'll keep the genre on action 15 seconds 1080p 16x9 with the audio on. This time I'll also
+[10:03] click on the smile mark and set the emotion to vigilance so my face matches the tension of the scene. Then I'll paste in the cloud prompt and generate.
+[10:25] This looks exactly like the [music] storyboard with my face holding the whole way through and that tense vigilant emotion has carried through to
+[10:32] the final video. For the second shot, I'll go back to Claude and ask for a prompt for the bottom row. And then back in Cinema Studio, I'll keep most of the
+[10:39] settings the same, but I'll switch the emotion to serenity since the scene is coming to an end. And generate,
+[10:59] copy, stage clear.
+[11:00] And again, each scene comes out exactly as planned. every single element, the bike, the location, and even myself from behind look consistent and the dialogue
+[11:09] came through this time. Then I'll take both finished shots into a video editor.
+[11:13] I'm using Cap Cut for this, but you can use any editor you prefer. I'll just arrange my videos in order, and they should feel as one continuous shot
+[11:20] because they've been precisely built with the same elements. Let's look at our final result.
+[11:52] Copy. Stage clear.
+[11:54] Compare this to the first video we made and the difference should be clear. And the whole reason for all this control isn't just quality, it's efficiency.
+[12:02] Because saving your character and location and planning every shot is what lets you get exactly what you pictured in your own style without burning
+[12:10] through credits to get there. It's also worth mentioning that Higsfield is about to release seeds 2.5, which is set to be the best model on the platform yet. So
+[12:19] everything you just saw will only get better from here. So, the same idea that started as one plain sentence is now a full cinematic scene with the same
+[12:26] character in every shot. And that's the whole path from your first AI video to actually directing them like you're on a real production set. Once you master
+[12:34] each one of these stages, you'll be left with the most efficient workflow that produces highquality videos without you needing to burn through all your
+[12:41] credits. So, if you want to get started and make your own cinematic AI videos today, use the link in the description to sign up to Hicksfield. Thanks for
+[12:49] watching and I'll see you in the next

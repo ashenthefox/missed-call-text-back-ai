@@ -1,0 +1,140 @@
+AI YouTube Automation: How to Start a YouTube Channel With AI
+Source: https://www.youtube.com/watch?v=Z299IGHaBAc
+Status: collected
+
+[0:00] Every tutorial on making YouTube videos with AI cuts off at the same moment, right before you actually hit publish.
+[0:05] The next 17 minutes are the full workflow. We start with a blank browser tab and we end with a live video on a real channel. Every stage happens on camera and nothing gets skipped. Here is how I actually start. I open chat GPT.
+[0:17] It gives me a wide spread of angles fast and that is the only job I am giving it here. I am not pulling this from a
+[0:24] pre-made template. The structure of the prompt matters more than the exact wording. I tell Chad GBT the niche and the audience and I ask for trending
+[0:33] angles that people are actively searching for. That second ask is the important one because most people just type video ideas and get generic
+[0:41] listicles back. Now I can see the full list. I am scanning for three things and I want to find all of them in the same angle. Does it match a real search
+[0:50] intent on YouTube? Is there a knowledge gap I can fill with my experience? Would I actually want to make this video myself? Because if I am bored on day
+[0:58] one, the channel is dead by month two. I am sending one followup to Chad GBT before I commit. I wanted to rank the
+[1:06] top five angles by search potential and flag which competitor channels already own each one. That single follow-up
+[1:13] keeps me from choosing an angle that looks strong in isolation, but is already saturated. Now I have a short list with context. I am reading the
+[1:22] competitor notes and looking for one specific signal. I want a topic where the top results are all and the practitioner angle is missing. That is
+[1:31] the gap I am looking for. That is where a new channel has a real shot. That angle is the one I want. The existing results are weak and I have enough
+[1:40] hands-on experience to make something honest. But before I take this to Claude, I want to run one data check. I am opening Vid IQ in a new tab. This is
+[1:49] the data layer that Chad GPT cannot give me. Vid IQ shows me the actual search volume behind this angle. It also shows
+[1:56] whether any recent videos on this topic have outperformed their channel average.
+[2:01] That second metric is the one I care most about. It tells me the algorithm is already pushing this content to new audiences. There is the data on screen.
+[2:09] Search volume is real and there are two recent outliers in this niche. Low competition with proven outliers. That is the combination I was looking for.
+[2:18] There is one more research signal worth checking before I commit. YouTube has its own AI assistant built into YouTube
+[2:24] studio. It is called Ask Studio. You can ask it what is working in your niche right now. Ask which topics the algorithm is currently pushing. Ask what
+[2:33] your target audience has been watching this week. There is the answer on screen. Ask Studio is pulling from real YouTube data, not from third party
+[2:41] estimates. This is YouTube telling you directly what it sees on its own platform. That is a different signal than anything Chad GBT or Vid IQ can
+[2:50] give you. Now I am copying the angle into a notes tab and we are moving to Claude. Let me be clear about one thing.
+[2:57] I am not running a full keyword research suite here and not validating this idea with three more tools. The brief in the next stage will sharpen whatever I
+[3:05] picked. If the angle is wrong, I will find out fast and pivot. Speed beats perfection at the idea step. So before
+[3:14] we get into the main thing I want to show you today. Quick story from literally yesterday. I'm finishing a task tracker for a client. One thing
+[3:21] left. Make it so team members can only edit their own tasks.
+[3:26] Are you kidding me? One feature away from done. $47 in a bunch of prompts later. Still can't get permissions to
+[3:34] work right. And the client needs it today. So I rebuilt the whole thing in software in 20 minutes. Imported the task list. set up two user types,
+[3:43] managers and team members, and just defined who sees what. Managers see everything. Team members only see their own tasks. Done. And if I need to change
+[3:52] something, it takes 10 seconds, not 10 prompts. I still use AI to get started. Ideas, sample data, that kind of stuff.
+[4:01] But for actual client work, especially with permissions, yeah, I'd rather not fight the tools. Client was happy, budget intact. I've been moving more of
+[4:09] my projects to softer since then. If you want to try it, grab it through my link below. You'll get 200 AI credits. All right, back to Claude. Now, I switch to
+[4:18] Claude and open a project I set up called YouTube Client Briefing. I am clicking into the system prompt right
+[4:25] now so you can see what is inside. This prompt turns Claude into a channel strategist. It produces an 11 section brief that covers name options, host
+[4:34] persona, target audience, and the core production details. That brief becomes the reference file for every stage that follows. I will drop the link to this
+[4:42] prompt in the description so you can copy it into your own project. I am pasting the idea from chat GPT and two lines of context. That is all Claude
+[4:51] needs to get started. There is the full channel profile. I am jumping to the name options first because Claude returned a few with a short rationale for each. I am picking one right here.
+[5:02] Now I scroll to host persona and target audience. These two sections drive everything downstream. And if Claude got
+[5:10] something wrong here, I want to fix it now. If I fix it later, it will have already poisoned the script. That correction took about 30 seconds. It
+[5:18] will save an hour of re-shoots down the line. Now I want to show this part.
+[5:23] Claude also packages the channel idea into a list of specific video topics. 12 readytouse ideas each with an angle and
+[5:31] a hook direction. I am downloading this list right now. You can use it as a content plan for your first month on the channel without doing any extra
+[5:39] research. That is a working content calendar from one prompt. The brief is set and we have a working channel on paper. It's important to use a project
+[5:47] here instead of a regular chat. The project halts this brief as shared context for every conversation I open inside it. When I go to write the script
+[5:56] in a minute, I will not repaste anything. Claude already knows the channel strategy and the target audience from this brief. That continuity keeps
+[6:03] the output consistent from stage to stage and it is the most underrated part of this whole workflow. I'll put this system in the description. You can
+[6:12] download it straight away. Now I write the script and I am staying inside [music] the same cloud project. The brief is already in context, so I do not
+[6:20] repaste anything. That is the whole reason I use the project in the first place. My request to Claude is specific.
+[6:26] I give [music] it the target length in minutes. Then I name the four sections it needs to hit. Those sections are hook, stakes, body, and call to action.
+[6:35] The more constrained the ask, the cleaner the first draft comes back. The full draft is on screen now. I am doing a fast read on camera top to bottom. I
+[6:44] am not going to paste whatever Claude gave me straight into a teleprompter.
+[6:49] That is where AI scripts fall apart during the read through that nobody did.
+[6:53] The first pass is always the hook. The hook either lands in the first 10 seconds or the rest of the script does not matter. I am reading it out loud
+[7:01] quietly. If I stumble on a word, I rewrite it. If the promise is vague, I sharpen it. That version lands a lot
+[7:08] better. Now I run a structure pass. I am scrolling through the body and asking whether each section earns its place.
+[7:15] This section here is running too long, so I am cutting it in half right now.
+[7:19] The third pass is about rhythm. Some lines read fine on the page, but fall apart when you say them out loud. This transition is one of them, so I am
+[7:27] rewriting it with a more conversational opener. The last pass is the CTA. I want one clear ask at the end, not two
+[7:35] competing ones. I am telling Claude to consolidate the ending into a single line that points to the next video on the channel. Claude gets you most of the
+[7:44] way there. You close the last stretch yourself. The model does not know your delivery rhythm and it cannot feel where the energy drops. The script is reviewed
+[7:53] and we are moving to the next stage. I want to make a quick aside here.
+[7:57] Everything we're going to build across all these tools today, idea generation, the channel brief, the script, the thumbnail, the voice over, the avatar,
+[8:04] the B-roll, etc. That whole workflow already runs inside one platform. This is AI master and it is the pipeline my
+[8:13] team uses to produce our own channels every single day. We built it for ourselves first and we are opening it up to anyone who wants the same setup. The
+[8:22] onboarding agent asks about my project and my audience. 2 minutes of conversation and the system holds everything it needs. The same context I just spent 40 minutes building manually.
+[8:32] Then the producer agent takes over. It routes work to the script writer and to the designer for the thumbnail concept.
+[8:38] The script writer is the dedicated YouTube content assistant built into the platform. [music] I am not pitching another tool here. I am showing you the
+[8:46] workflow I actually run every day. Sign up at aimaster.me if you want to skip the manual setup. Now let's get back to
+[8:54] the build. Next up we are doing the thumbnail. I am in GPT image and the prompt I'm pasting was built directly from the brief. The host persona and the
+[9:03] target audience are both baked into the prompt structure. That is why the brief mattered. Everything we built in stage two feeds the assets downward. There is
+[9:12] the first output on screen. The composition is off, but the energy is close. I am going to tighten the prompt and regenerate. That second version is
+[9:21] the one. We got there in two prompts and about 1 minute. Now, let me show you how I actually build a thumbnail prompt because the prompt is doing most of the
+[9:29] work here. The trick with GPT image 2 is that it accepts a stack of references and each reference plays one specific role. You are not dumping 10 competitor
+[9:39] thumbnails on it and hoping for the best. You are giving the model one image per element you want to control. Here is how I structure it. One competitor
+[9:47] thumbnail I genuinely like becomes my composition reference. And in the prompt, I say I want to borrow the
+[9:54] layout from that one. A clean portrait of myself with the exact facial expression I want becomes the character reference. And I tell the model to swap
+[10:02] the person in the composition for me. A photo of the studio background I want to appear in becomes the environment reference. And one more image, usually a
+[10:11] screenshot of a font I like becomes the typography reference for the text overlay. Then in the prompt itself, I write the text overlay word for word. I
+[10:19] name the font from that reference and I describe the color and placement. That is the full recipe. One composition reference, one face reference, one
+[10:28] background reference, one font reference, and the exact text spelled out. Next up is the voice clone. I am in
+[10:34] 11 laps and I am cloning my own voice right now. I just recorded a clean sample into the mic. Good mic and a quiet room. That is the whole setup.
+[10:44] Sample quality is the variable that determines how good the clone sounds. I am uploading the sample now. There is the clone voice playing back. That is
+[10:52] the clone reading a line from the script. we just wrote. Once the clone exists, you paste your script in and you have a voice over in under 30 seconds.
+[11:00] You do not need a mic session after that. Most people watching this aren't running benchmark suites. They're writing documents, summarizing reports,
+[11:09] doing research. Now, I want to say something directly about demonetization.
+[11:13] YouTube does not demonetize AI voiceovers. The platform explicitly says they are allowed. What YouTube does
+[11:20] panelize is inauthentic content. That means high volume templated videos that look mass-produced with no original perspective. If you are making
+[11:29] educational content with a real point of view, the risk is low. If you are grinding out 50 identical AI videos a
+[11:36] week with no original angle, that is where the policy bites. The distinction is the content, not the voice tool. Now I am building the avatar in Hey Genen.
+[11:45] The plan for this stage is simple. I upload a short clip of myself and Hey Jen builds a digital version of me. Then I can generate clips of that avatar
+[11:54] reading any script. The clips use the 11 Labs voice as the audio track. The sample is uploaded and it is processing.
+[12:01] The clip I used is about 2 to 3 minutes long. I looked straight at the camera with a neutral background and decent lighting. Hey Jen needs that baseline to
+[12:09] build the face model and lock the lip sync. While it builds, I want to be honest about what the avatar can and cannot do. It is not a replacement for
+[12:18] sitting in front of a camera when I need real emotion or spontaneous energy. The current generation of avatars still cannot fake that and I am not going to
+[12:26] pretend it can. What the avatar handles well is scripted repeatable delivery.
+[12:31] Any segment where I am narrating over a screen demo also works well. If you want to scale into other languages, you can
+[12:39] generate multil- language versions without recording yourself again. You record yourself once and you build the clone once. After that, the same digital
+[12:47] version of you can produce hundreds of clips without you sitting in a chair.
+[12:51] There is the result on screen. The avatar is delivering a line from our script with the cloned voice. Before I open the editor, I need B-roll cutaways
+[13:00] and some motion graphics. The script calls for specific visual beats, a few cutaway clips, and a couple of graphic
+[13:07] inserts. I am going with Cance 2.0 for the cutaway clips. It renders fast and it does not watermark the output. The
+[13:14] motion quality holds up well. The clip came back and it looks clean. Quality is solid and there is no watermark to strip. That one goes straight into the
+[13:23] edit folder. I am queuing two more cutaway prompts and a graphics insert for the agenda card. They render in parallel while I keep working on the
+[13:32] next stage. This process used to mean an afternoon of stock footage hunting. Now it runs in the background in about 10 minutes total. Let me say something
+[13:40] about alternatives here. You do not have to use my AI studio for this step. If you pay for Google AI pro, you can
+[13:47] generate the same cutaways with VO 3.1 directly in Gemini. CDN 2.0 is also available as a standalone tool. I run it
+[13:56] on my platform only because all the models live in one place and I am not managing three separate subscriptions.
+[14:03] Everything is rendered and ready to download. The voice files are all done.
+[14:07] The avatar clips rendered while we worked. The B-roll is in the folder.
+[14:11] Let's open the editor and put it all together. For the edit, I am using the script. The reason for this choice is simple. The script edits video off the
+[14:18] transcript, which is the fastest path I have found for assembling a talking head plus B-roll cut. I just deleted a sentence in the transcript and the video
+[14:27] cut itself. There is no timeline to scrub and there are no clip handles to drag. Change the transcript and you change the video. Now I am dropping the
+[14:35] seeds clips into the gaps the script calls for. The avatar clips go where the script needs a talking head. The graphics insert goes on the agenda beat.
+[14:43] I am turning captions on now. The script transcribes the audio and places the captions automatically. That task used to take the better part of an afternoon.
+[14:53] I am doing one final pass as a viewer.
+[14:55] AI voice can mispronounce a word. The avatar can blink at the wrong moment. A cut can land completely flat. All of
+[15:02] those are fast to fix right now and painful to fix after the video is live.
+[15:06] I am hitting the export button now. If you do not use the script, you can run the same workflow in Cap Cut or in Premiere. The transcript first approach
+[15:15] is the fastest path I know, but the tool you already know is usually the right starting point. The export is done and the file is sitting on the desktop. The
+[15:24] last step is the upload. I am in YouTube Studio with the channel we built from the brief. I am clicking upload right
+[15:31] now. While it processes, I am pulling the title and description from the clawed output in stage two. The tags come from the same file. These were
+[15:39] written to match the audience and the niche. So I am pasting them in without editing. The thumbnail, the GPT image version from stage 5 goes in right here.
+[15:49] Now this is where I make good on what I said during the 11 lab section. Under the video details, there is a section called contains AI content. I am
+[15:57] toggling it on right now. This is the mandatory label for AI generated or AI altered content and it has been required
+[16:04] by YouTube since July 2025. It takes 5 seconds to set and you should never skip it. The visibility is set to public.
+[16:12] Everything checks out and I am hitting publish on camera no cut. That is a real YouTube channel with a live video on it.
+[16:20] We started with a blank browser tab and we ended right here. Most tutorials end at the upload. This one does not end there. I am an opus clip and I am importing the video we just published.
+[16:31] Opus clip analyzes the video and scores the best moments for short form retention. It cuts them into shorts automatically. I do not pick the
+[16:40] timestamps myself. The model does that for me. There are the clips each one with a virality score. I am sorting by
+[16:47] score and taking the top four to publish a shorts. Each short links back to the full video in the description. One long form production now has five touch points on the platform instead of one.
+[16:58] The refframe is clean and the captions are already on. I am queuing all four for export. This step cost me about 5 minutes of actual work. The payoff is
+[17:07] four more shots at Discovery from a video I already made. Here is the full stack we ran today. The tools will look different in 6 months. Some of them will
+[17:16] get replaced and new ones will show up that nobody can predict right now. AI master ran the agent-driven version of that same workflow and we will change it
+[17:25] with an actual tools. If you internalize that structure, you can swap any tool in and out without losing the workflow.
+[17:31] What does not change is the chain idea to brief to script to packaging to production. If you want the agent-driven version, the one my team runs every day.
+[17:40] The link in the description. Subscribe if you want to see the next build. I always show the full build, not just the highlights. Thank you for watching and I'll see you in the next one.

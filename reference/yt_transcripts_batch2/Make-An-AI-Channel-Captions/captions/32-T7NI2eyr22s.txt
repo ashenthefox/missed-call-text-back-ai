@@ -1,0 +1,209 @@
+$400,784.99 from 1 faceless channel w/ Claude AI (just copy me)
+Source: https://www.youtube.com/watch?v=T7NI2eyr22s
+Status: collected
+
+[0:00] All right. So, last year I made about $400,000 US from Google AdSense on this one faceless YouTube channel, mainly using
+[0:08] Clo AI. And in this step-by-step tutorial, I'm going to show you exactly how I did it. Wait, I actually just forgot most important part. One sec. All
+[0:15] right, I know there's going to be skeptics out there, rightfully so. I just want to show you that these are US dollars. We're going to go to the settings, currency. You can see it is US
+[0:24] dollar. I know there are bad players out there that switch the currency to like new Taiwan dollar, so it shows 10 times more, but these are 400,000 in US
+[0:32] dollars. And the reason I think that this video is going to be different from anything you've seen before, is because most people when they share their
+[0:39] results, it's most likely just one channel that they got lucky with and now they're teaching it on YouTube. But I've
+[0:47] actually been doing this exact same thing since 2011. It's only that now we have Clo AI and other AI tools that are
+[0:54] making this much faster, easier, and cheaper. And I'm going to show you how I'm doing it. And the other thing I just want to say is that this is not the
+[1:02] dream. This is actually really hard and it can take a lot of time. And you might actually go crazy doing it. And I
+[1:09] honestly think that Faceless might even be harder than a personal brand channel.
+[1:14] You know how with like a personal brand channel, you can see a PewDiePie just make a make a vlog with his kid and get millions of views and you see people
+[1:22] just getting millions of views because of their personality regardless of their packaging. Well, with Faceless, you have to be a freaking scientist. You have to
+[1:30] dissect psychology of humans to understand how to create curiosity gaps between titles and thumbnails and optimize your scripts and hooks and
+[1:38] everything because that's the only way that you are actually going to beat competition and get views. And then you have to do it not just once, you have to
+[1:45] do it over and over again for every single video. Because these people with a personal brand, they can just grow their subscriber base. And the more
+[1:52] people know them, the less they have effort to put in their new videos because more people know them. They will just click. But with a faceless channel,
+[2:00] you're starting all over again with every single upload regardless of how many subscribers you have. Secondly, with a faceless channel, you can't
+[2:08] really sell any high ticket digital products or offers, which by the way, there are channels, personal brand channels that have like 2,000
+[2:16] subscribers, making 200 grand a month because they sell an offer that is like 10K, 20K, but you're never going to do that with a facial channel. It's almost
+[2:24] impossible. I've never seen anyone do that. Every video is just judged purely on packaging and the value that it provides. And so, we are in the business
+[2:33] of niches. And I'm going to show you exactly what that means and how we're going to use Claude to do this or how I've used Claude and then you can feel free to do whatever you want with that
+[2:41] information. But faceless YouTube is technically right like real or choosing the niche is like choosing your property location. By the way, I had no idea that
+[2:50] a one-bedroom apartment in New York City is almost a million dollars. That's freaking crazy. But in Baltimore, it's $150,000 because of a different niche, because of
+[2:59] a different location. And that's the same thing with my faceless or with any YouTube channel. If you have a video that gets 100,000 views in a particular
+[3:08] niche that is like entertainment, you're making cat compilations, you might only make a few hundred bucks like I did here, $343. Well, in the other side, if
+[3:15] you talk about some big brain stuff and you attract smarter people that have actually body to spend it and not just sitting on their toilet scrolling cat reels, you might actually make two grand
+[3:24] for the same amount of views. So, choosing your niche is really important.
+[3:28] That's why I really think that you should not choose the niche based on what you like. I know people get into this and they're like, Dave, I really
+[3:36] like to play golf with my friends. So, I might start a golfing channel, but if that doesn't make money, do not start it. If you're in this to make money, of
+[3:44] course. So, I'm going to show you a better alternative. There is this strategy that I've named Quesish Quilting in February of 2025. People are
+[3:53] borrowing it and renaming it, but essentially just means market plus format. And a lot of people are doing that. Like there are people taking a bird's faces channel and just literally
+[4:02] extracting their title skeletons, stealing like an artist and applying it to insects and then applying it to fish.
+[4:08] And you can do this with pretty much any channel in any niche. You literally just take out their most popular videos. You take out the title skeleton. You just replace one or two words for your niche
+[4:17] and you're ready to go. Like you literally just taking something that is proven to work. So you never have to invent an idea. That's why one of the dumbest things that people do, especially when they're just starting
+[4:25] out, they go to Tread GPT or they go to Vid IQ and they just ask AI to give them ideas based on nothing. AI hallucinates.
+[4:34] AI doesn't have access or at least most of these AI tools like JPT and Claude, they don't actually have access to YouTube. So, they don't know what gets
+[4:41] views. So, when you ask Claude without the things that I'm going to show you for ideas, you're just going to get generic slope that uh is most likely not
+[4:49] going to work. Now, number three, this is really, really important before we get into the technical stuff, the step-by-step stuff like copy pasting promps. I know you you that's what
+[4:57] you're here for, and that's fine. But the holy trinity of high-profit niches and what actually makes tons of money on YouTube are these three. Number one, videos that are over 25 minutes long.
+[5:07] First of all, YouTube is going to promote you more. They want people longer on the platform. Number two, you can put more ads so you can make more
+[5:14] money per 1,000 views. Number two, you want to attract a western audience, whether that's Australia or America,
+[5:22] just not the UK. Mainly because the UK government is now censoring YouTube for Brits. So, if you are targeting British
+[5:30] people, they're most likely not going to see your videos because their government doesn't allow them to do that. There's a big controversy and fight with YouTube
+[5:37] and the UK government now. So, we're going to stick to Australians and Americans. And number three, you want to attract an audience that has at least 40
+[5:44] years or more. So older audience technically is smarter, usually smarter and has more money to spend. If you
+[5:51] attract teenagers, they are less likely to give tons of money to advertisers. So they don't spend much money, but also you can't sell anything to them for the
+[6:00] most part. Now, some of the examples of that are these sort of videos that don't need lots of views to make lots of money. For example, the one that got
+[6:07] 400,000 views in the middle, I would assume they made at least four or five grand from this one single video. they attract an audience that is older from
+[6:16] America and the audience also watches a 27 minute video. So they're going to see multiple ads. So first of all, let's go
+[6:23] over the format that's blowing up right now. And by the way, this might change.
+[6:27] That's why I keep posting these sort of videos because the format that works right now in 6 months may not work.
+[6:32] Maybe there's going to be something completely different. But in my heart, I believe this format is going to prevail because of the psychology behind why it
+[6:40] works. And these are the simple AI animation educational videos. The reason I think this is always going to stay here is because of the plain reason why
+[6:49] it even works in the first place and that's the simplicity. Like I've seen these sort of videos 15 years ago.
+[6:54] People were making like very simple style of animation and they were blowing up because it's really easy for a human brain to understand and digest what's
+[7:02] going on. It's easy. It's simple to follow. And now most people are just making these sort of videos about animals or about prehistoric humans. And
+[7:11] for some reason, everyone is coping each other in the same niche. And for some people, it does work. But for most of them, it doesn't. Most people that get into these niches, they don't get
+[7:19] results. But the format, the psychology behind the format is very smart. So, we're going to apply that format, but to different niches. And I'm going to show you exactly how we're going to do that.
+[7:30] And just one more thing I want to say before we get into the step-by-step tutorial on how to use cloth and I give them my promise so you can copy and paste them. Do not post YouTube shorts
+[7:38] ever. Shorts are a waste of time. Shorts only pay a few cents per 1,000 views compared to long form where you can sometimes make 20 bucks per 1,000 views.
+[7:47] And secondly, you cannot sell anything on shorts because you cannot put anything in description. There's no links on shorts. And also the quality of that audience is very low. I mean those
+[7:56] are people sitting on their toilet scrolling shorts to just pass their time. So, you're not really going to build anything sustainable. I'm going to really get pissed when I see something
+[8:03] like this. I saw this guy on YouTube shorts. So, he says he's going to delete this in 24 hours. This was literally posted 3 days ago. Still not deleted. And then at the end, he shows his proof.
+[8:12] If you know anything about YouTube, you know that's not how YouTube looks. Those are not the colors they use. He probably just asked JPD to generate an image of
+[8:21] YouTube dashboard and it's really poor quality. He got millions of views on this. So, please don't listen to most of this advice and especially do not post
+[8:30] YouTube shorts. All right, now let's start with step number one. We're going to head over to Claude. And this is one of the prompts that I use. We're essentially asking Claude to give us
+[8:38] topics that would attract an audience that would watch longer videos that would attract an audience that is from US, not the UK, Canada, Australia, or
+[8:47] similar. And the core audience is aged 40 or older. Now, I'm going to tell you in a second where to get these prompts for free. I'm just going to let Claude
+[8:55] do the work for now. Most of these prompts are inside of my free community.
+[8:59] Just go to the classroom and you're going to go to AI systems. You're going to find a bunch of free resources that I left there. Here we're going to add this
+[9:07] pron holy trinity pron. So you're going to find it right over here. Going to put it up for you. And now is going to give us some ideas and we can choose
+[9:16] something. I really like the vintage watch collecting. Like obviously anything vintage is going to attract an older audience than watch collecting. I
+[9:24] don't think a teenager is going to do that or have money for something like that. So, this is a really good one.
+[9:29] There are some other options. I would stay away from World War II history videos and channels cuz they are really saturated and it will probably not work.
+[9:39] Forgotten American manufacturing and industrial history might work, but I think it's like half saturated. I'm not quite sure about this one. But for this
+[9:47] example, I'm just going to go with vintage watch collecting. And by the way, if you didn't get any ideas from this, either use your own brain and come up with something or just keep asking
+[9:56] Claude for more, like more, more. Give me more. It can be something that an audience from Florida, like a 60-year-old dude from Florida would be interested in. What are hobbies that
+[10:04] people in rich states uh would have, and then you can just take that as a subject. We're not just looking for a rough subject. We're not looking for an
+[10:12] entire niche. Number two, now just find any big YouTube channel to take inspiration from. literally just go to YouTube and find a channel that is already getting tons of views. I mean,
+[10:20] if you're in my community, I have over a thousand channels here making between five and $50,000 a month, and I could
+[10:28] just grab something from here. For example, this channel that started two months ago, I can just copy their YouTube channel link. Now, the tool I
+[10:36] use for this is Solo AI, but I'm also going to show you an alternative if you don't want to use it. Inside of solo, there is this video title remix where I
+[10:43] can just paste the link to the YouTube channel, explain my niche. This is copy pasteed from code and just click generate. And then it just gives me the
+[10:50] best title idea that I can go with and then some other similar title variations based on what has worked for them. So it extracts these title skeletons and then
+[10:59] it tells me what I could make videos about. Now, the alternative to that is to just go to go to Claude, take a screenshot of their YouTube channel and
+[11:06] then ask it to extract title skeletons from the most popular videos and then just apply them to your niche uh and then just only change one or three words
+[11:15] and keep the same title framework. So, it pretty much does a very similar job and then you can just pick one of these ideas. For inspiration, solo also allows
+[11:23] me to see how much money other channels are making. So like I can just paste this channel's link and like estimate revenue and then it's going to show me how much they make from ads based on
+[11:32] their RPM and views. All right, for the next step we are going to need to do some research with clothes. So we're not sharing generic stuff that no one wants to hear and that YouTube algorithm will
+[11:40] not promote. So if you're bringing nothing new to the table, the YouTube algorithm has no reason to promote your videos to a wider audience. And so what you can simply do is you can use this
+[11:48] prompt and you can paste it in the cloud alongside with the title that you chose.
+[11:55] So, we're essentially asking Claude for lesserk known facts and obscure details and surprising insights. So, something
+[12:02] new that our audience is going to learn from this video because that's one of the main reasons why we will get views in the first place. All right, for the
+[12:10] next step, we need to make the video feel new. We need to share something that's obscure, that's new, that's interesting to give the reason to the YouTube algorithm to even promote our
+[12:18] videos in the first place. And we're going to use this prompt. uh you can just head over to Claude, paste that prompt alongside with the title that you
+[12:26] chose earlier, and now you're letting Claude do the research for you. Because if you're not bringing anything new to the table, the YouTube YouTube algorithm
+[12:34] has no incentive to push your videos to the front if you're just sharing the same stuff as everyone else. So, we're now going to let CL do the research so we can share something that's not
+[12:42] generic because 99% of people just think they can just go to some magic AI tool, press one button, and it's going to speed out some cool thing that people
+[12:49] are going to watch. They're not they're not going to do that. So, we actually have to do a little bit of manual work here with AI, which is much faster than
+[12:58] it used to in the past. Like in the past, me and my team used to do this manually, research things that we can bake into our scripts to share something
+[13:05] that's new. But now, we're just letting CL do it. All right, for the next step, we need to write the YouTube script. And there are three different ways to do
+[13:12] this. The first one is to use collo. And you will really need to understand curiosity gaps and open loops and how to
+[13:20] make sure that people do not get every question answered until the end of the video because that's going to
+[13:27] incentivize them to comment and come back and think about a video etc. There are so many nitty-gritty details like hooks and all the other stuff that you
+[13:34] have to know about in order to write a really high quality script. But if you do have some strong prompts uh you can do that with Claude for the most part.
+[13:43] Now, there is also the other option, and that is to just pay someone that is a professional YouTube script writer to do that for you. A 1,000word script, which
+[13:52] is only 5 minutes, so it's not really useful. It's going to be 175 bucks. But an actual 10 to 15 minute long script is
+[14:00] going to be 250 bucks per YouTube video, which is honestly very expensive. So, what I personally do is I do use Solo
+[14:07] Script Writer because it has these frameworks integrated. You can just select which ones you want into your script, integrated into the script. And
+[14:15] it also has a database of hooks that work across niches right now and you can just add that with one press of a button to your script. So you literally just
+[14:24] have to describe what your video is about. Then paste your title in this box and it asks you for details. This is where you can either add some PDF guides
+[14:32] or YouTube videos that already speak about this subject and perhaps multiple YouTube videos so it pulls data from other things. I'm just going to copy these 10 obscure facts and I'm going to
+[14:40] add them as a text note. But again, if I press here, I can just add YouTube links or PDF guides. And the more unique info that I give it, the more unique my
+[14:48] script is going to be because you're pulling sources from different places.
+[14:52] And when it asks me for style of writing, I can leave this blank. Or if I want to model someone else's style of writing that is already proven to get
+[14:59] results. I can just go to their YouTube channel, I can copy the link to that YouTube video and then I can just paste it here and it will model that style of
+[15:07] writing for the most popular video on the channel. Now, if you are selling something, you can select that. If you're selling some PDF guides, uh it's going to optimize your script to promote
+[15:15] that. If you're just focusing on ad revenue, then select ad revenue, maximizing my watch time. And then for these, I'm just going to leave it as it
+[15:22] is by default. You can also maximize your intro by adding a thumbnail so it knows how to match the intro and the hook to your thumbnail. But I'm just
+[15:31] going to leave it like this because I don't have the packaging yet. And then we can bump up the length of this to about 12 minutes for now. And I will just click on generate script. And I
+[15:39] will let Solo do it. Next really optional step is to create a PDF guide or a digital product that you can sell on your faces channel. This is what
+[15:47] we're seeing more and more of. It's a really good way to maximize your revenue. Most of these channels actually make three to five times more money from
+[15:55] PDF guides and digital products they're selling than from ad revenue. If they make 10k from ads, they might be making 30k a month from digital products. And
+[16:04] people are doing that in different niches. This is an AI avatar. This is not a real person. He's not from Japan.
+[16:10] He is selling this for $26. Here's another person right here selling a digital product in their bio. Let's see for how much we go down. 20 bucks.
+[16:19] Here's another person also. This is not an amish person. This is an AI avatar and he's selling tons of digital
+[16:27] products, not even just one. 47 bucks for this PDF guide. And inside Solo, there's this digital product builder
+[16:34] where you can either manually describe your niche and select the buyer type and then just insert how much you want to charge for the PDF guide and it kind of
+[16:42] builds it for you. Or you can also select auto, which is even easier, where you can just describe your niche. If you have your YouTube channel, you will paste the link here and it will analyze
+[16:51] your comments, your content, and your niche. And based on that, we'll build a perfect digital product you can sell directly to that audience right away for
+[16:59] maximum conversion. Now, since I don't have the channel yet, I will literally just search for my niche and I will find the best possible channels that make the
+[17:08] sort of content that I want to get into, paste their channel link, and just click build it for me. And then again, Solo
+[17:15] will analyze their comments and their videos. And based on their stuff, we'll build a product that I can sell on my channel. Here, I built a bunch of
+[17:23] different things, including PDF guides for GTA 6, which is a big trend that's coming up November 19. So, I'm really
+[17:30] preparing for this one. I a lot of different stuff that I've been building with this digital product builder. But yeah, quite frankly, that is an optional
+[17:38] step. If you want to simplify the process, then you just follow our revenue route and that's it. you are going to miss out on probably 3xing your
+[17:46] revenue. But if you just want to keep it simple, you don't have to build any PDF guides. Next thing that we need are visuals that are going to show up in the
+[17:54] video. And the simplicity of this format that's blowing up right now is exactly what we're going to take advantage of.
+[18:00] These very simple AI animation slideshow videos in different styles of animation.
+[18:04] It doesn't have to be just this flat handdrawn style, but you see there is no movement. It's actually just images stacked one by another. Uh, and then there's a voice over in the background.
+[18:15] It's really easy and engaging for a viewer and it's simple for the eye to follow what's going on. That's why these sort of videos get millions of views.
+[18:22] Like it got 7 million views on a brand new channel. It just started 2 months ago and is blowing up right now. And I mean, a lot of other people are using
+[18:30] that exact same style as well. So, what we're going to do is we're just going to copy this script. There's two different ways to do it. If you are inside of
+[18:39] Solo, the fastest and cheapest option is to just go into the scene generator right here and you just have to paste
+[18:46] your script in this box on the right side, select how many scenes you want and just select which style you want. If you're making GTA 6 videos, by the way,
+[18:53] you can just select that style. If you're if you want the handdrawn sketch like the other one, do that. Or if you want the stickman style, there's a simple one here. Personally, I do really
+[19:02] like the cinematic 2D animation, but in this for this example, I'm just going to go with the stickman style. And then we just click generate bulk scenes. And
+[19:11] then you just get all these scenes generated for you. This is in the cinematic 2D animation style. I wanted to have some a couple of them to show
+[19:18] you as an example. And you can then just download them with one press of a button. And then in the hand drone sketch style, this is this is what I
+[19:27] got. So, I can just download this. And I actually prefer this style. It's a lot more simple and I think it's really easy
+[19:34] to follow through. The coolest thing about this is that when you download these images, they're marked as scene 1 2 3 4 5. They're marked in order. So,
+[19:42] all you have to do is drag and drop them into your video editing software and you don't have to find out which one goes where. Next up, we're going to need a
+[19:50] voice over. And this part I actually do recommend you use your own voice. Not because you cannot monetize AI voices.
+[19:57] You absolutely can. All my channels use AI voices. But if you use your own voice, if you have the time to do that, hey, number one, it's free. But number
+[20:04] two, you're really going to stand out in the sea of these studio professional AI voices and everyone using high quality
+[20:13] voices. You are now just recording it perhaps on your laptop's microphone and maybe you have an accent or you're not a native English speaker. That's awesome.
+[20:22] That's really cool because again it's going to stand out and trust me it will work a lot better than generic AI voices. There's also the free online voice recorder where you can do that.
+[20:31] Just press here and just read your script and that's it. And now if you don't want to record your own voice, there is also the AI voice studio inside
+[20:39] of Solo. You can just click on the voice over and there's going to be nine and a half thousand different voices to choose from. First of all, you can choose it in
+[20:47] any language you want and then just choose whichever one you prefer. You can also mark if there is something that you really like like a voice that you are
+[20:55] passionate about. Just press favorite and it's saved and now you can just use it. All you got to do is paste your script and generate the voice over. You
+[21:03] can then put everything together inside of Cap Cut, which is a free video editing software. To be fair, I do think that right now I pay about five bucks
+[21:10] for it. So $5 a month, but I'm pretty sure you can use it for free for a very long time. Just upload your scenes. Then
+[21:17] just upload your voice over and then listen to the voice over and just match the scenes. Like literally just make them shorter or longer depending on the
+[21:25] voice. And then when you're done putting it all together, just click share and export. There's also the thumbnail maker
+[21:32] inside of Solo. For example, I made this thumbnail with it. I really like it. I mean, you can literally just paste a link from YouTube of any thumbnail that
+[21:40] you like and just tell it to what you want changed and it will change it for you. For example, I just grabbed this YouTube thumbnail link and then I just
+[21:49] asked Solo to replace this crocodile. It was a crocodile with a vintage watch and then it just did that and it also changed the text for me. Now, if you're
+[21:57] not getting views and you've been posting, you can now go to the YouTube performance analyzer where you can just paste a link to your YouTube video,
+[22:06] click collect. And then right here, you can either manually enter metrics or obviously what's far easier, just take a
+[22:12] screenshot of your metrics overview, then also the reach so it knows the clickthrough rate, engagement, and the retention graph at the bottom. So, you
+[22:20] need four different screenshots. And when you upload them right here, you click extract metrics and you generate a diagnosis. It's going to tell you exactly why you didn't get the views.
+[22:30] So, it's going to tell you exactly what's going on. It's also going to recommend new titles based on that new thumbnail fixes based on your click-through rate. It's going to tell
+[22:39] you how much potential revenue you've missed by not making these changes. And at the bottom, it's going to tell you exactly what to do next. It's literally going to give you a checklist that you
+[22:47] go through, you take the boxes, and then once you finish all four, now you're maximizing your views. And then you can start a new analysis for the next video
+[22:54] as well. Now, why on earth am I sharing this? Because I run a venture capital that invests in YouTube channels that
+[23:01] make at least $5,000 a month. So, if you are making $5,000 a month right now from your faceless channel, go to eyeball.vc
+[23:09] and you can apply for funding. So, we're going to invest or buy your YouTube channel. If you are not making $5,000 a
+[23:16] month yet, then that's why I made this free tutorial. You're also going to find a bunch of other free resources in my
+[23:23] free community that has a 100,000 members. Just go to the classroom. I have a bunch of free courses, free stuff right there until you get to 5K a month
+[23:31] and then go to ipol.vc and apply for funding or sell that channel to me. Now, some advanced strategies, something that I found out to work incredibly well on
+[23:40] my channels is adding chapters. So, if you just go to your description and you add chapters or timestamps, it really helps with the retention. So, a lot of
+[23:49] people, especially if it's a longer video like 20 minutes plus, they might leave. And if you don't have chapters, it's going to be really hard for them to get back into where they even were. And
+[23:58] when you have chapters, it's much easier. Secondly, you're going to rank sometimes, specifically for chapters, like if if there's a chapter name that is like how to make a YouTube thumbnail,
+[24:06] and that's only the last two minutes of my video. I might actually start ranking on YouTube or on Google for that specific chapter only. And when they
+[24:14] click on the Google search, they will just be taken to that chapter. And that's really cool. you're just going to get more traffic and all you have to do when you upload is just go to your
+[24:21] description and just time stamp where things are just in this order like this and that's pretty much it. Number two, I found that listicical work very well.
+[24:30] So, when you have a specific number in your title or thumbnail, it feels like people are going to get something tangible and this applies across niches.
+[24:38] I mean, the most popular videos on this channel are all listical 25 something, 25, 30 something, 30ome, etc. So, it feels like I'm going to get something
+[24:46] really tangible out of this. And number three, probably the best tip, go to channels in your niche or channels that make similar content to what you want to
+[24:55] make and go to the most popular videos, go to the comments, copy all of them, put them into CL, and just ask it questions about this audience. What do
+[25:03] they like? What do they don't like? What would they like to see? What would they like to be included or not included next time? And then just apply that advice to
+[25:10] your videos. This is really, really cool. You can do this with your competitors now because it's so easy.
+[25:16] You just copy the comments and you do it again. If you are making $5,000 a month, you can sell me your channel at iworld.c. If you are not making 5K, yes,
+[25:23] go to my free community and try and get there as fast as you can because it's never been easier to do YouTube, but it's still not going to be easy, especially if you're just starting out.
+[25:32] This is not a get-richqu scheme. I know people call this YouTube automation, but as you saw, nothing is really fully automated. Do not fall for N8N
+[25:40] automations or like, hey, I'm gonna use clo code to just pump out slope. That's never going to work. You are gonna get banned or shadow banned or demonetize or
+[25:49] you're just not going to get views. So, just do not fall for it. Use AI as your friend, as a tool that speeds up the process and allows you to create higher
+[25:57] quality content. But do not use it to fully replace everything and you just press a button and it just pumps out content. It's not going to work like that ever. Don't fall for the tools.
+[26:05] They promise you can just enter a prompt and it's going to create everything for you and you're just going to magically post it and it's magically going to get millions of views and you're going to
+[26:13] get rich doing nothing. That's not how this works. This is a business like any other. But hell, this is the best business as you don't necessarily have
+[26:20] to sell any products. There are no clients. There is a potential to build a real asset that provides passive income because videos will continue getting
+[26:29] views if you do it do it correctly for a long long time. and the more videos that you post, essentially the more properties, the more digital real estate
+[26:37] you own. Every single video is a piece of digital real estate that just keeps compounding over months, over years. So, go out there, start start building yours. Uh, and I will see you next time.
+[26:48] Peace.

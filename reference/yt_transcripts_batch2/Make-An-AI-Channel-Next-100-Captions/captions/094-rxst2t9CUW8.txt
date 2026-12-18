@@ -1,0 +1,14 @@
+Claude Writes This YouTube Channel. Here's What It Can't Do
+Source: https://www.youtube.com/shorts/rxst2t9CUW8
+Batch position: 94
+Original rank: 144
+Status: collected
+
+[0:00] Claude writes this YouTube [music] channel, but here's what it can't do.
+[0:03] The script you're hearing was written by an AI. [music] The voice is an AI, too.
+[0:08] And the graphics are drawn by code. So, why doesn't everybody have a big [music] channel? Because a tool doesn't know if a fact is wrong, if a joke is old, or if
+[0:17] nobody [music] cares. So, we make it doubt itself. List every claim in the script that [music] needs a source. Mark anything that sounds like a promise.
+[0:26] Tell me where a viewer would leave.
+[0:28] Here's a real rule we use. Every line gets checked. [music] Examples are labeled as examples. And big promises get deleted. Use AI for the draft.
+[0:37] [music] Keep the judgment for yourself. The full prompt is in the description.
+[0:42] Now, be honest. Would you watch a channel made by AI or have you been watching one all along?

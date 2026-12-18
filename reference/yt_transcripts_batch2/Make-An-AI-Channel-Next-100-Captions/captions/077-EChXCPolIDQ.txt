@@ -1,0 +1,125 @@
+Build ANY Faceless YouTube Channel with Claude (Full Automation)
+Source: https://www.youtube.com/watch?v=EChXCPolIDQ
+Batch position: 77
+Original rank: 127
+Status: collected
+
+[0:00] So, look at the four videos running on screen right now. Four completely different niches, four completely different styles. Not a single frame of
+[0:07] any of that was filmed, edited, or even touched by a human being. And all of it was made with clawed code [music] and
+[0:16] one good plump. Now, everyone is trying to build videos, but the reason most AI channels still look like AI slop channels is that nobody spends extra
+[0:25] time to actually plump. Well, that's the part that I'm going to be teaching you today. So, in today's video, I'll show you how to build fantastic YouTube
+[0:33] videos inside Claude Code, how to find a topic that's already proven, and the exact prompt structure. We're going to
+[0:41] be doing four different video styles. We are going to be doing it start to finish. And every prompt that I'm going to be using in today's video is inside
+[0:48] our free school community. The link to that is in the description below. But right now, let's get started.
+[0:58] Now first things first we need to connect Higsfield to claude code. So claude code can actually research plan.
+[1:03] It can write files and it can run commands on the machine that we are using. Now what it can't do is it can't generate visuals. It needs somewhere to
+[1:12] send the actual generation job. Now that is where Higsfield comes in. And the reason why that's perfect for clawed code is because one connection build
+[1:20] your videos, your images and your voice over. Now the link to that is down in the description below. So, just click over there and then you can sign up. And
+[1:27] now once you are signed up, just head over to Claude's desktop app and then you're going to copy the Higsfield MCP URL. And it's also in the description below just to make life so much easier.
+[1:38] And then over here, you're going to go to customize. You're going to hit add custom connector. And then you're going to paste the MCP URL right here. And
+[1:47] then you are going to sign in with your Hickfield account. And done. Okay. So from me on out basically when claude
+[1:54] code is halfway through a build and it needs an image a video or a voice stack then what it's going to do is it's going to reach into Higsfield mid task and
+[2:02] then it's going to get exactly what we need. So basically it isn't a tool that you have to switch to. Now Higsfield isn't just a pile of models sitting
+[2:10] behind this connector. It has its own faceless video tool that's actually built in and that is called Faceless
+[2:17] Studio. And that tool has its own flow of how a faceless video gets assembled together in the best way possible. So
+[2:26] things like the scene breakdown, the images, the narration, how long each beat holds before it moves. So when Claude Code asks for a faceless video,
+[2:35] it isn't inventing that process from scratch. It's simply calling Higsfield's tool and then Higsfield is going to build it through its own flow. Now,
+[2:44] before we generate anything, there's one quick step that basically decides whether what we make was even worth making.
+[2:55] Now, I'm going to be pointing claw code at the channel in the niche that I want to be in. And that's basically going to be the whole prompt. So, here's the
+[3:03] link. And now, let's analyze to make sure everything's good. Okay, everything looks [music] fine. And then it goes, it gets data itself. And then it fetches
+[3:11] the pages. It goes through them. and if it hits a wall, maybe because YouTube changed their format or something, and then it's going to rewrite, it's going
+[3:18] to rework, and then it's going to run it again. Immediately found that 14 videos were pulled directly for us. And that's
+[3:25] 64,000 subscribers, 467,000 views on an average video. And lit found the title pattern that eight of their
+[3:33] videos share, and what that pattern is actually worth. It even caught a growth number that looks incredible. And then
+[3:40] it handed me the subjects that nobody in this niche has ever touched. Now that's my topic Q. And I didn't have to touch a
+[3:47] single line of it. Now that we got all of that, let's build.
+[3:54] Now, here's the thing. This is where most people are going to start. Okay? Now, they're going to put in one line.
+[3:59] They're going to say something like, "Make a faceless video about the history of coffee." Now, that's basically it. There's no style, no direction, nothing.
+[4:06] And now, just watch what it does with that. Okay, it writes the script. It breaks it into scenes. And then it's state over into Higsfield. It's then
+[4:14] generating the images, one for every single beat. Then it's turning each of those images into a moving clip, then a
+[4:20] narration on top of it. And I didn't have to ask for a single one of those steps. Now that's Higsfield running flow end to end. I gave it the sentence and
+[4:30] then it gave me a finished video. Your morning coffee began with dancing goats.
+[4:36] High on an Ethiopian hillside, a herder saw his flock gobble red berries and skip sleep.
+[4:43] Legend calls the herder Caldi. Some 1200 years ago, his goats grew so restless after the cherries they danced until dawn.
+[4:53] Curious, a local monk boiled those wild berries into a bitter brew, then prayed right through the entire night, never once knotting off.
+[5:03] The beans sailed across the wide Red Sea to Yemen, where farmers first grew them and earned a fresh name, Kahwa, meaning wine.
+[5:12] Sufi mystics sipped it to stay alert through midnight prayers. By 1414, it reached Mecca and buzzing coffee houses spread across Cairo.
+[5:23] From one Ethiopian hillside, coffee conquered the whole planet. And today, the world drinks over 2 billion cups a day thanks to goats.
+[5:32] And I mean, look, it's great. It's a good video, but it's more important to build a specific channel identity,
+[5:39] style, and a branding because otherwise, if you don't do that, then your videos is just going to look like everyone else's. It's there's going to be nothing
+[5:48] that's going to differentiate your channel from your competitors. [music] So, this is a prompting problem, but I'm going to show you how to fix it.
+[6:01] So the first thing you're going to do is you're going to add in the visual style.
+[6:04] Okay? So claw code cannot read your mind. It literally can't guess what your taste is. So if you leave the look unspecified, then what it's going to do
+[6:12] is it's going to default to the generic because generic is always the safest guess for it to make. So I want you to watch this. [music] I'm asking for one
+[6:21] frame with the specific style that I want. [music] Now take a look at what it comes back with. It's very colorful. And also more importantly, it's memorable.
+[6:34] Now the next thing is lock it on one frame before you spend. Now just notice this. Okay? Notice what I just did. I
+[6:42] didn't generate a video to find out whether the style was right. I generated one image. Now, that is important because it's easier to lock in your
+[6:51] style than correct it when generating an image rather than generating an entire video only to realize that you made a mistake.
+[7:02] Now, the next thing is set the tone of voice. The look is now locked in. Okay, we got that. It's still doesn't sound
+[7:11] like me, though. So, I'm just going to prompt it with my specific tone of voice that I want to keep. And then I have a prompt template for that down in the
+[7:19] free school community. So you can simply just go over there, copy it, and then we can keep following along. And now that basically fills in the tone of your voice.
+[7:32] Now for the full prompt. Okay, so now all four pieces on one run on the topic that the research picked for us, the
+[7:40] proven title format, the style is now locked on a frame, the brand file for voice, and one more instruction that's in there. And it's basically just to
+[7:47] show me the direction before you generate anything. It now comes back with a real proposal this time. A specific look, a specific pacing
+[7:56] decision, and Higsfield does all the rest. And I mean, just let's take a look at the result. them.
+[8:02] Goats found coffee first. 12 centuries ago, an Ethiopian herder named Caldi watched his flock chew small red berries off a wild bush.
+[8:13] They stopped sleeping. The goats danced until dawn. So, Caldi ate a berry himself and spent the entire night wide awake.
+[8:23] A local monk boiled the cherries into a bitter dark drink, stayed awake through prayer, and accidentally
+[8:30] That is what you want. Memorable content that keeps people coming back. A vague prompt gets you a video. But if you just
+[8:38] specify what you want, then you are going to get a channel.
+[8:46] So now let's take a look at a way of enhancing our video because sometimes something can look off or a scene
+[8:53] doesn't quite fit your style, but the rest of the video is exactly how you like it. So just take a screenshot of the frame that you don't like and then
+[9:01] you're going to pump the change that you want. So here I'm going to say regenerate this scene. Keep everything else exactly as it is. And that's
+[9:10] basically all it touches. One clip swapped out, the rest of the video untouched. The voice over still lined up. Perfect.
+[9:20] Let's prove that this actually works across anything. Okay, so four videos, four completely different styles. Moving fast here because you already know the
+[9:28] process. So, [music] first one is a science channel. Okay, I want something that's realistic, cinematic look, natural lighting, slow pushins, cuz that's always so important.
+[9:37] Muted greens and blues. Okay, I ran it and [music] there's the video. Okay, between dead, it just doesn't know it
+[9:44] yet. And something inside is quietly rewriting every instruction its body follows.
+[9:51] We have an even descent by the single spore, lands on its back, dissolves through the shell and spreads fine threads between its muscle fibers.
+[10:02] The fungus takes over the muscles, but never the brain. And within days, the infected ant leaves its colony and
+[10:09] wanders off alone. Now, there's even a thumbnail to match it. Now, the second one, a business explainer, and we're
+[10:16] going to need something that's clean, corporate, that has some sharp cuts, a lot of white space, confident blue and white palette. Okay, now generated it.
+[10:25] Now, completely different feel from the last one. Okay, but still just as impressive. The price was set in 1985.
+[10:33] Inflation would put it near 450 today, but Costco built its own sausage plant.
+[10:38] Now, the third one is a mythology channel, and this one goes fully illustrated. So, it's going to have a paper cutout look. It's going to have
+[10:46] visible layered edges. It's going to have a muted terra cotta and deep indigo and everything moving in slow pads like
+[10:53] a pop-up book. Okay, now we're going to run it. And there we go. It even has a nice, beautiful thumbnail to match.
+[11:01] Six seeds were all she ate, and for that the world above answered with a frost that has returned every single year since.
+[11:11] Pesphanany [music] was gathering flowers when the ground opened, and Hades took her down into a kingdom no living thing had ever left.
+[11:21] [music] Her mother, Deita, searched the whole of the earth. And while she looked, the fields went gray and every harvest failed.
+[11:30] Okay. And for the fourth one here, I went as far from realistic as I could get. So, fun facts channel with doodles.
+[11:38] I have the big month things nobody can explain. A stranger yawns and yours follows moments later, entirely unexplained.
+[11:48] I have a much for me. Deja vu hits about 2/3 of people and it strikes without any warning. So laboratories can barely study the real thing.
+[11:58] There is a the vicups have no known purpose and the leading guess is a leftover reflex inherited from ancient ancestors that breathed through gills.
+[12:07] [music]
+[12:07] So now there you can see it. We have four completely different looks in one session. And I never picked a model
+[12:14] once. That's Higsfield underneath doing the routing. Claude code describes the shot. Higsfield decides what renders it
+[12:23] and then all of that. The link is in the description below if you want the same setup. And if you want 10 instead of four, then all you have to do is just
+[12:31] hand it a list of 10 topics that you can walk away. You can come back to a folder with 10 finished videos. It's the same
+[12:38] pipeline, but it's just running without you sitting there.
+[12:45] But now, there's one more thing that I want to show you. Okay, so remember earlier on in the video when I said Claude code was calling Higsfield's own
+[12:53] tool. Now that tool is a faceless studio and you can just use it directly. There's no connector, no palm structure.
+[13:02] So faceless studio is for people who want to work on the web. Okay, so the first thing that it wants is a category.
+[13:09] Okay, so education, history, kids, um or even storytelling. Now, for this one, I'm going to be picking storytelling and then one line about what the channel is.
+[13:18] Okay? So, not about a video topic, what the channel is, and there's an upload script button if you've already written
+[13:25] something. And reference if you want it matching a look that you've already got.
+[13:30] Okay, now we got that. Now, let's move on. Okay, so now watch this because this is honestly something that I didn't
+[13:36] really expect. It's asking for the topic of the first episode and it's already written five of them for me, but I
+[13:45] didn't have to give it any of these. It took the channel idea and it came back with five episode titles that fit. And if none of them land, then there's also
+[13:53] a generate new button and it just simply goes again. Now, down here is the aspect ratio, the length, okay, 16x9 for long
+[14:00] form and 9x6 if you want to make these shorts. So, the next step is choosing your style. Okay. So, it has a bunch like editorial, motion graphics,
+[14:07] stickman, cartoon, fairy tale, myth, and a bunch of others. So, every one of those is an entire channel's look. So,
+[14:16] you can basically kind of get the idea right now. Now, step three is just picking the narrator that you want. So, you can preview different voices and
+[14:23] then all you have to do is just hit generate. Now, episode one is generating right there. And when I want episode two, then all I do is I just hit create
+[14:31] new episode and it's already in the same style, the same voice, the same category, and I don't have to specify anything.
+[14:39] They erased her name from every page.
+[14:42] Yet in a forgotten tower, a discarded queen counted black sand toward midnight.
+[14:49] Years before, a blind sear had whispered a promise. When the last grain fell, [music] a stolen crown would return to its rightful head.
+[14:58] So, here's how I'd actually pick between the two. Okay, so Faceless Studio is when you want a channel that looks like a channel, okay? Like fast. And if it is in one of those styles and it's close
+[15:07] enough to what you have in mind, then it's perfect. Now, Claude Code is when you want a look that nobody else has.
+[15:14] your own voice out of your own brand file, real research behind the topic, files on your machine that you could simply just point at, and the ability to
+[15:23] fix scenes without rebuilding the entire video. Now, everything that I used today, the exact prompts, the brand file
+[15:31] template, the research prompt, the pipeline setup, all of it is inside our free school community. The link to that is down in the description below. So, go
+[15:38] and grab it so that you can get started today. And also, if you want to build this yourself, Higsfield is what powered
+[15:46] every single generation that you just watched us do in today's video. And now, if this video helped you, then give this video a like, subscribe to channel, turn
+[15:53] those bell notifications, and as always, I'll catch you on the next

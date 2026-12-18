@@ -1,0 +1,177 @@
+The Best AI Side Hustle Ideas NO ONE Is Talking About
+Source: https://www.youtube.com/watch?v=ccs0g0Dz0XE
+Status: collected
+
+[0:00] Can I show you five crazy AI businesses that no one is talking about even though they are making their owners rich?
+[0:08] Seriously, people are so obsessed right now with the trendiest AI tools like Claude Code that these opportunities are just being completely ignored. Like take
+[0:16] AI music channels. I think this is an insanely underrated opportunity right now for two reasons. The first reason is that these are super trendy and going
+[0:24] massively viral. These are faceless YouTube channels that pick a niche or genre of music, then create background videos that contain a collection of
+[0:32] songs they make with AI. And it's crazy how popular these are. Like seriously, I've been tracking this AI music channel now since late last year. And every
+[0:40] month, it's pulling in millions of views. And it's just 9 months old. And according to view stats, it's already had over 58 million long- form views
+[0:49] with over 24 million of them within the past 90 days alone. And check out the estimated ad revenue for it. Wow. And if
+[0:57] you do the math, that comes out to a really nice daily or combined monthly payout check. Like, no joke. It's
+[1:05] seriously blowing my mind how much money these channels are making. But there's a second reason I think that this is such an underrated opportunity. It's because
+[1:13] every day I see new creators in it growing fast. Take this channel. It's just two months old and yet it's already
+[1:20] getting 50 to 70,000 views per day. And yes, before anyone asks, this channel is
+[1:26] monetized and I can prove it. So, check this out. If we come to their video options, you'll see that there is a thanks button that we can click to
+[1:34] donate to the creator. Well, this is an optional feature only available to monetize channels in YouTube's partner program. To turn it on, you must be
+[1:43] monetized. And this will surprise some people since there is a common myth that YouTube is demonetizing all AI videos,
+[1:50] but it isn't true. YouTube has clarified that all videos that abide by the monetization rules, including AI videos, can be monetized. So, to check if a
+[1:59] niche like AI music is eligible for monetization, you can open up a bunch of channels in it to find out if they have this feature turned on. Not all creators
+[2:07] like to ask viewers for money, so a lot of channels don't turn it on. But usually, if a niche like this is eligible for monetization, you'll still
+[2:15] find some that choose to do so. And so then, let's now go ahead and make our own AI music video utilizing the simple AI workflow here. And first up in our
+[2:24] workflow is Suno, the most popular AI music creator. You just sign in and then tell it what sort of song you want it to make. So for me, I want it to create a
+[2:33] tropical, relaxing, chill out song that you might expect to hear if you were at a tropical resort. And it will create two songs for you. And out of these two
+[2:41] songs, this one was my favorite. Here's a quick snippet.
+[2:53] [music]
+[2:59] [music]
+[3:05] [music]
+[3:06] Pretty cool, right? And I chose this niche because in my personal opinion, one of the easiest ways to have success on YouTube as a new channel is to see
+[3:14] what is working for other new creators and to then hop onto those trends yourself fast. And I couldn't help but
+[3:21] notice while browsing on YouTube that Tropical Chill Out Music was doing well for several new channels like this one here and for this one here, which is
+[3:30] just 1 month old. And as you can see, it has this cool animated background, which I think is probably a big part of why
+[3:37] it's been so popular for them. And so, next up in our workflow, we'll be making our own animated scene of a tropical house like this. And to do that, we'll
+[3:46] need to first generate the starting image scene. And honestly, most AI image generators these days can do this perfectly fine. But for me, my favorite
+[3:54] AI image generator right now is Google's Nano Banana. And my favorite tool for accessing it currently is Google Flow, which is Google's dedicated media
+[4:02] generator app, which you can access for free inside of Google Labs tools. So using this, I generated our starting frame image of a photo realalistic
+[4:11] tropical beach house, which I then downloaded. Then next up, I needed to animate it. And right now, the most affordable frame frame video animator
+[4:19] is, in my personal opinion, the latest cling video model, especially if you access it through the all-in-one AI
+[4:26] video production tool, Higsfield, which has the cheapest cling credits on the market. So, I'll be using Higsfield for this tutorial. And so, what I did was
+[4:35] simple. Inside of Higsfield, I just opened up the latest cling video model.
+[4:38] And I then uploaded our picture of the starting frame. And then, crucially, I uploaded it as the final video frame.
+[4:45] And then I prompted that and generated my video. And I set it to be a 15-second animation. And I also saved credits by
+[4:52] switching it to be in 720p since, as you'll see later, I will be upscaling it with AI tools. And so, check it out. It
+[5:00] has now turned our image into an animation. And importantly, the first and final frames are exactly the same,
+[5:07] which means that it forms a perfect loop. So, in theory, you can just copy and paste this animation throughout your
+[5:14] entire video to have it be a seamless animation. Or alternatively, you can also do what I did, which was to mix it
+[5:22] up. I went ahead and clicked the rerun prompt button to create two new clips using this exact same prompt with this image as the start and end frame for
+[5:31] each of them. Creating more than one clip is optional, but by generating multiple clips, it lets you mix and match them throughout your video to keep the visuals changing and interesting.
+[5:41] And because they all form perfect loops, you can randomly swap them around in any order that you like. But yes, either
+[5:49] way, once you have your clips and songs, we just need to put it all together. And to do that, I use the AI powered video editor Cap Cut, which has a fully
+[5:57] featured 30-day trial if you want to access it for free. And making the video was super simple. I just put all of my songs I generated with Sunno onto the
+[6:05] timeline. The cheapest $10 So plan, which I have, lets you generate 500 songs a month. So getting enough songs to create a 1-hour playlist was easy.
+[6:14] Then next, I added in my clips. And when I first added in each clip, I came to the video settings for it and clicked to enhance the clip visually, which is
+[6:22] basically Cap Cut's own built-in AI upscaler. And then I just copied and pasted these animated clips randomly throughout the video to vary up the
+[6:30] visuals and the order. And then that was it. I created my own tropical chill out AI music video complete with its own
+[6:37] animated background. Nice. Oh, and by the way, unfortunately for this video, I don't have time to go super in-depth into technical details like how to edit
+[6:47] these videos together. [music] But if there are any business ideas that I showcase in this video that you would like a full step-by-step tutorial for,
+[6:55] please just let me know in the comments because if there is enough demand, then I can go ahead and create a full step-by-step tutorial which includes all
+[7:03] of those boring details. But yes, let's now move on to the next underrated AI business opportunity right now, which is
+[7:11] this can coolers. Seriously, it's kind of crazy. If you come to Etsy, you'll see that a super popular trending product right now is can coolers,
+[7:19] especially personalized can coolers. For example, you take this one here. As you can see, 66 people have bought this can
+[7:27] cooler today in the past 24 hours. Now, you think about it, right? This is the sort of thing that you buy for events
+[7:35] like parties or weddings or group vacations. So, the people buying this can cooler, chances are they didn't just
+[7:43] buy one. Nope. They might have bought 10 of them or a hundred of them or even 50 of them. And even though each can cooler
+[7:50] itself is selling for just $6, the profit margins on each of them are actually really good. And I know this because this is actually an item you can
+[7:59] sell print on demand from Printify, which is the biggest print on demand app in the world. And it has a direct integration with Etsy. Printify has a
+[8:07] huge list of blank products that you can customize and sell on demand, including, as I said, can coolers. And right now,
+[8:14] with my Printify premium account, I can buy each can cooler for just $3.28.
+[8:19] Using an Etsy profit calculator, I worked out that the profit margin after shipping and fees came to about 25 to 30% for these, which is pretty cool. So,
+[8:29] let me show you how I used AI to make this can cooler. So, first up, I needed to generate my image for it. As I said
+[8:36] earlier, my favorite AI image generator right now is Google's Nano Banana. And my favorite way to access that right now is through Google's all-in-one media
+[8:44] generator, Flow. So, I came to Flow and made a new project with the agent mode turned off. And I set to make four
+[8:51] different square images using the Nano Banana Pro model. And I prompted it telling it to create for me a black and white motif of a camping trip. And out
+[9:00] of the images that it made for me, this one was my favorite. So, I downloaded it. Then next, I came to my favorite AI powered graphics editing app, Canva,
+[9:08] which by the way, if you didn't know, has a free 14-day pro trial, which gets you unlimited access to their AI tools.
+[9:15] So, I will include my affiliate link to this in the description below. And I just opened it up and created a new large square project. And I uploaded the
+[9:23] image that Nano Banana made for me. And I then clicked the image edit options and selected canvas AI upscaler to upscale it into even higher resolution.
+[9:32] And then I used the AI background remover to make the background transparent. And I then click share download and saved it as a PNG with the
+[9:40] background set to stay transparent. Then I came back to Printify and I selected to make my own can cooler to sell. And I chose a fun background color for it. And
+[9:48] then I went and uploaded the image that I had created and I placed it on the front of the cooler. And then on the text options, I selected one of
+[9:56] Printify's pre-made text layers, and I put the curve layer on top of the picture with the bottom layer below it.
+[10:03] Then I went in and edited each line of text to be updated to match with my design. And then, well, that was pretty much it. My camping themed can cooler
+[10:12] was ready to list and sell. And turning on personalizations for the lines of text is actually pretty easy because Printify has a feature you can turn on
+[10:21] when uploading it to Etsy that will add a personalization box for each layer of text. Customers can then enter in
+[10:28] whatever they want to personalize it with and Printify's personalization feature will personalize it automatically for them. So then onto the
+[10:36] next business idea. But first we just have a quick word from today's video sponsor, me. Yes, as my subscribers know, due to so many shady sponsors, I'm picky with who I let sponsor my videos.
+[10:48] And if I fail to find a sponsor I trust, then I just choose to sponsor it myself.
+[10:52] So, I'm sponsoring my video today to let you know that if you're unaware, I actually have my own successful AI print on demand business. Basically, I combine
+[11:00] AI tools like Claude, Ner, Banana, and Canva together to create cool clothing designs which I sell on Etsy for a profit. And if you'd like to learn more
+[11:09] about how I do this, I have a free ebook which shares my six steps that I use to find high demand, low competition niches
+[11:16] and how I use AI tools to design clothing designs for them and then how I also use AI tools like Claude to
+[11:23] optimize them to get free search engine traffic. So, if you would like to download a copy of my free ebook, I will include a link to it in the video
+[11:31] description below. Plus, I also have a program called the Ecom Clubhouse where I share in-depth tutorial videos along with my exact AI prompts and workflows
+[11:39] that I am using in my business. And as a bonus, if anyone signs up for my free ebook today, as a special thank you, I
+[11:47] will give all new readers an optional one-time coupon that lets you join the Ecom Clubhouse for 7 days for just $1.
+[11:54] But yes, sponsorship over. Now, back to the video and onto the next underrated AA opportunity. Journal supplies. Yes,
+[12:02] printable journaling supplies have become one of the most popular digital products on Etsy because journaling itself as a hobby is currently super
+[12:10] trendy. So much so that in their latest trend report, Etsy actually noted themselves that it is one of the fastest growing product niches on the
+[12:18] marketplace. And trust me when I say I have seen so many new accounts pop up in the past year, having lots of success on Etsy by just focusing on creating
+[12:27] printable journaling products. For example, this store was started just 3 months ago and it's already had over 1,700 sales. And this store, it was
+[12:36] started just 6 months ago and it's already had over 3,500 sales. And this store here, it was started just 11 months ago and it's already had over
+[12:45] 53,000 sales. Wow. And you might have noticed something. These stores are specializing in creating digital products around a particular type of
+[12:54] journaling, junk journals. Junk journaling is about combining lots of pages and materials together that have a vintage recycled aesthetic. And right
+[13:03] now, in particular, vintage style pages and printable materials that have a sort of whimsical vibe like these here are super popular, which as I'll show you
+[13:12] are pretty simple to create using an advanced AI image generator. So, of course, I will be again using my current favorite generator, Nino Banana Pro,
+[13:20] which I will be accessing through Google's free all-in-one media app, Flow. So, I just logged in and created a new project. And with the agent mode
+[13:29] turned off, I selected what size image I wanted with four variations, and I chose the latest pro model. Then, I came to Night Cafe's explore library. This
+[13:38] contains a public directory of all of the latest, highest upvoted pieces generated by users. It is free to access
+[13:45] this library of images. You don't need a paid account. So, what I did was I scrolled through and I found an image that is in the style and aesthetic that
+[13:53] I wanted and I took a screenshot of it and I uploaded the screenshot into Google Flow and asked it to use the same aesthetic and style to create an image
+[14:01] in a new theme for me. And as you can see, it was able to create this for me no problem. And speaking of Etsy, this
+[14:09] actually brings me on to the next underrated opportunity, which is starting an AI research agency. So, here
+[14:16] is an example of a successful research agency on Fiverr. They offer services where they will do SEO, a competitor
+[14:23] research on Etsy for up to 15 product listings. And look, they have five orders in the queue. And here is another research agency offering a very similar
+[14:32] service. And as you can see, it's also popular with five orders in the queue, too. And if you don't know what SEO is, it's search engine optimization. Search
+[14:40] engine optimization is when you tweak things like your product title or tags to rank higher in the Etsy search results for specific keywords to make it easier for people to find your products.
+[14:51] For example, if you check out this top rated listing here for personalized can callers, you can see that in the title
+[14:57] it has related keywords. And all of the AI LLM such as Claude or Google's AI Gemini or Chat GPT can research things
+[15:06] like this for you. All you need to do is turn on the research mode and tell it what you want to research and that's it.
+[15:12] It'll do it for you. It's good to experiment with multiple different AIs to find the one that you like the best.
+[15:19] Right now, I personally find that chat GBT is my favorite for research like this because it creates simple to read yet detailed reports and it has much
+[15:27] bigger usage limits than what Claude gives you. But either way, once the AI you chose prepared its detailed research
+[15:35] report for you, you can then ask your AI to actually turn it into a minimalist report that is simple and easy for a client to read. And you can then copy
+[15:43] and paste this into a Google doc making any tweaks that you like and then send it over to your client. Plus, as a bonus, you can even create a PowerPoint
+[15:52] presentation. Inside of PowerPoint, Microsoft has their own AI called co-pilot. You can select this and upload the document that your research AI
+[16:01] prepared for you and get co-pilot to turn it into a cool looking PowerPoint presentation that you can send to the client, too. So yeah, whatever you
+[16:09] choose to research, whether it's SEO research, product research, whatever it is, you can use an AI to not just complete the research report, but to
+[16:18] turn it into deliverable reports and presentations, too. Although, speaking of SEO, this brings me on to my next underrated AI opportunity right now.
+[16:27] Local microlead sites. So, let me show you something. If we do a search on Google for pool service in Anaheim, California, this website is sitting at
+[16:37] the top of the search results. It is a simple basic website designed to get people to enter in their contact information to get contacted back for
+[16:45] help with their polls. And the way that they get traffic isn't from paid advertising. It's literally from getting free traffic from Google search engine
+[16:54] results. And the reason for this is because again they have optimized the site for keywords like this by doing something called SEO otherwise known as
+[17:02] search engine optimization which is when you tweak things like your site title, URL, description and copy to add keywords that match or are related to
+[17:10] search phrases you want to rank for within Google. And as you can see that is exactly what this site has done. And here's something else that's important.
+[17:19] this micro lead site here, it isn't actually owned by a pool service company. If you look closely at the website copy, they literally explain
+[17:28] that actually what they do is they take your information and then they connect you with a company to help you with whatever service you need for your pool.
+[17:37] Basically, the creator is collecting contact details of potential customers and then selling them to local pool companies. And a common price is to sell
+[17:46] each lead for about $30 to $80. And I'll tell you something, I actually have my own local lead sites here in New
+[17:54] Zealand, which I sold off some years ago. So I know through personal experience that this can work in many countries around the world, not just
+[18:01] America. But yes, either way, let me show you how we can make our own lead generation site using AI. And the first
+[18:09] thing that we're going to do is we're going to use AI to help us do keyword research to identify low competition search engine keywords. And pretty much
+[18:17] all of the major AI LLMs can do this job just fine, including Gemini, JGBT, and Claude. So just pick one that you like.
+[18:25] Then ask it to find cities or metro areas in whatever country you're building a micro lead site in that has a moderate population size. Like say for
+[18:33] example 100,000 to 300,000 people. And the reason why we'll do this is because, as you can imagine, the biggest cities
+[18:41] that everyone recognizes like Los Angeles and Chicago, those all have lots of people trying to build sites in them.
+[18:48] So, if you try to build one in those high competition niches, too, it'll be tough to stand out in the crowd.
+[18:55] Instead, it's much easier to build a site around a service that no one else has yet. And so, as you can imagine, it's these smaller cities that most
+[19:03] people don't know about that get ignored. For example, you take the city of Chandler. I bet most people watching this have never heard of the city
+[19:12] before, yet over 275,000 people live there. That will all need a bunch of services. Then, next up, we
+[19:19] will need to come to a keyword difficulty checker. [music] My personal favorite one is the SEM Rush keyword magic tool. And to use this, you do need
+[19:28] a pro account, which isn't free. So, I did ask if they could give viewers of this channel a promo, and they offered viewers a 14-day free trial. So, if you
+[19:36] want to use it 14 days for free, I'll link to this affiliate link in the description. But either way, here's how I use it. I just come and enter in the
+[19:44] keyword that I'm interested in targeting and read over the difficulty report it gives me. And look, if we search for Chandler landscaping service related
+[19:52] keywords, not only are they combined getting over a thousand searches a month, but it estimates that several of them have little to no competition,
+[20:01] which means then that even websites that are brand new that are built to target these keywords have a high chance of ranking for them in Google for free
+[20:09] traffic. So then now that I had my keywords to target, I needed to go in and actually build my micro site. And if
+[20:17] you have development skills, you could use a coding AI like Claude Code and combine it with an image generator like Nano Banana to manually make your own
+[20:25] site. Or alternatively, if like me, you don't have those skills, then I find it easier to just use an all-in-one vibe
+[20:33] coding tool that combines them together for me, like Bass 44. And this is what I personally use to build sites. So again,
+[20:40] I'll include an affiliate link to it in the description below if you want to check it out for yourself and try it using their free account. But basically, I just came to it and asked it to make
+[20:49] for me a targeted lead generation website specifically for landscaping services in Chandler, similar to the pool website. I went through the
+[20:58] planning process with it, confirming what it would actually build for me, and then it went to work both coding together my website and generating the
+[21:06] design and images for it. And check it out. It created my micro site for me. No problem. So now that I had my site, I
+[21:14] needed to add my SEO tweaks to optimize it for my low competition keywords. And here's how I did that. First, I click to
+[21:21] publish my website and make it publicly available on a temporary URL. Then I came back to an ALM to run an SEO audit.
+[21:28] Again, you can use Gemini, Chat, GBT, Claude, whichever you prefer. All of them can do this just fine. So just pick whichever one you like using the most.
+[21:37] and I gave it the URL to my website and I asked it to do a full SEO audit and to provide me with the exact website copy changes that it recommended and the
+[21:46] exact SEO tweaks I should do to optimize my site for my related keywords so that Google would rank my website for free
+[21:54] traffic. Then once it had finished analyzing my website and preparing my report, I downloaded a copy of it. And then I came back to B 44 and I just
+[22:02] tweaked my website to match with the SEO recommendations by just asking B 44 to make each of the recommended changes,
+[22:10] which was a simple process. And then after I'd gone base 44 to make all of these SEO tweaks to my website and copy to optimize it to rank highly in Google
+[22:19] search results for keywords related to landscaping services and Chandler, I just needed to make it public and send it live. And since I'm on the builder
+[22:27] plan, which includes web hosting for all of my micro sites, that meant that all I had to do was go in and purchase an SEO
+[22:34] optimized domain name like this one using exact keywords related to the search phrases I'm targeting, which right now costs just about a dollar. So,
+[22:43] I did that and within minutes, my domain name was live, connected, and ready to start collecting leads to sell. Yay. And
+[22:50] don't forget, if there is a business idea on this list that you would like a full tutorial video on, please just let me know in the comments. And if you'd like to learn about even more ways that
+[22:58] people are using AI to start oneperson businesses online, be sure to check out my next video here on screen. And I will see you in the next one.

@@ -1,0 +1,11 @@
+How the YouTube Shorts Algorithm Actually Works in 2026
+Source: https://www.youtube.com/shorts/zASQ6mQuEE0
+Rank: 6
+Status: collected
+
+[0:00] Here's how the YouTube Shorts algorithm actually works. When you post a short, YouTube doesn't push it to everyone straight away. It starts [music] by
+[0:07] showing it to a small seed audience to test it. If that group engages well, it gets pushed to a [music] bigger one. If they don't, it stops right there. But
+[0:15] what exactly are they measuring to know if it does well? Well, it's called viewed versus swiped away, and it's tracking how many people chose to watch
+[0:23] your short instead of scrolling [music] past it. Which is why the first 3 seconds decide almost everything. as data shows that 50 to 60% of viewers who drop off do so in the first 3 seconds.
+[0:35] So, your opening frame needs to stop the scroll visually, and your first words need to immediately promise something worth [music] staying for. But you
+[0:43] should know that shorts and long- form videos run on completely separate recommendation systems, [music] which means posting shorts won't hurt your long form performance.

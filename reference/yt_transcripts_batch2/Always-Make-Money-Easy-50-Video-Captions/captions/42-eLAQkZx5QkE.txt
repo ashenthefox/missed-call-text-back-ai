@@ -1,0 +1,181 @@
+10 Simple AI Digital Products Making People RICH
+Source: https://www.youtube.com/watch?v=eLAQkZx5QkE
+Status: collected
+
+[0:00] Can I show you 10 AI digital products that are surprisingly simple and easy to make that are paying people more than a full-time job? And can I show you the
+[0:08] exact AI tools and workflows that I used to create these so that you can make them, too? Well, that is the challenge I have set myself today. And obviously, we
+[0:17] have a lot to get through. So, thank you to dostore for sponsoring today's video.
+[0:22] And now, let's just jump straight into it. And we'll start out with the first product, printable activities. These are very popular and sell well on Etsy. For
+[0:29] example, take this store. As you can see, they have a big variety of different printable activities for sale.
+[0:35] Some are for kids, some are for adults, and they have had over 239,000 sales in just 3 years. Because you see,
+[0:42] while the sales for each item are small, combined, they add up. For example, six people have bought this baby shower game today. And two people have bought this
+[0:51] pack of coloring pages today. And three people have bought this find someone bingo game today. And four people have bought this pack of coloring pages. But
+[0:59] that's not all because in addition to selling them individually, you can pop them into a bundle and then sell them with a discount. Which is exactly what you can see that this store here is
+[1:07] doing. They have created this pack of preschooler activities. And look, 29 people have purchased this today. So of
+[1:14] course, the next question is this. Okay, Sarah, I get it. People like these, but how can I make these myself using AI so that I can sell them? And it's a good
+[1:23] question. And honestly, these days, almost any AI chatbot can create printable activities for you, as long as they have access to an AI image
+[1:30] generator. And so, you take Google's AI Gemini. This is access to Google's advanced image generator, Nano Banana. I asked it to create for me a minimalist
+[1:39] A4 page size kids coloring page featuring a train riding through the countryside, and it made it for me, no problem. And then next up, I decided to
+[1:48] put ChatGPT to the test because ChatGpt also has its own in-built AI image generator, GPT image. So I asked it to create for me a find someone bingo game.
+[1:58] And I explained how the game works and told it to not only make the bingo page for me, but to come up with the bingo questions, too. And take a look. It made
+[2:07] it for me no problem. Although I thought it was a little dull, so I decided to ask it to make it a bit more fun while still remaining professional, you know.
+[2:16] And check it out. GPT Image redrew it for me, making it much more visually interesting. So then, let's move on to the next AI digital product on our list.
+[2:25] Themed PDF planners. And when I say themed, I mean that they're planners, but they're themed around some sort of specific niche, hobby, or time of year.
+[2:32] For example, this is a PDF planner that is themed around midyear specifically.
+[2:36] And look, 14 people have bought it today. And check out this PDF planner themed around college students. This is popular right now because summer break
+[2:44] is ending. And look, 13 people have bought this today. And check out this PDF planner themed around people with ADHD. 28 people have bought this today.
+[2:55] Wow. However, there is a catch, and that is that these PDFs aren't really designed to be printed out. Instead, the
+[3:02] most popular PDF planners on Etsy, like this one, are designed to be used inside of a computer tablet and uploaded into
+[3:09] an app like GoodNotes, which lets you turn a PDF into an editable document.
+[3:13] It's a bit more advanced to optimize your planners for this type of layout.
+[3:17] So, to make this, I didn't just want to use an AI chatbot. I wanted to use an AI agent, which I do understand can be
+[3:25] genuinely confusing to a lot of people since they aren't quite sure what is the difference between an AI chatbot and an
+[3:31] AI agent. It's a good question and it's kind of confusing, right? So, if that is you and you don't know the difference, an AI chatbot is your standard chat GPT
+[3:40] or Gemini or Claude. These are the chat bots that you can access through the internet. You can talk to it, ask it to complete a specific task, and it'll do it. But an AI agent, that is different.
+[3:50] An AI agent is an advanced bot that has access to a chatbot like chat GPT, Gemini or Claude. But it can also use
+[3:58] your computer and complete multiple tasks by itself autonomously. And each of the major AI chatbots has their own agent you can install. Jet GPTs is
+[4:07] called Codeex and Gemini is called Jules and Claude is called Claude Code. This is the most popular of the AI agents
+[4:14] that you've likely seen other creators, myself included, talking about because it is very powerful. It can do a lot
+[4:21] more than just code. To use it, you need a paid Claude plan. And to download it and install it on your computer, but check out how powerful it is. I started
+[4:30] a new project within Claude Code, and I explained to it that I wanted to make me a themed PDF planner themed around people who run a dog walking business,
+[4:38] and I wanted it to design it to be optimized for good notes. And that was pretty much it. Claude Code then analyzed my request and asked me a few
+[4:46] follow-up questions to clarify exactly what I wanted. And then it went to work.
+[4:50] I literally just stepped away from my computer to eat some lunch and it created its plan and used multiple tools on its own to build me out an optimized
+[4:59] PDF file in less than 8 minutes. And check it out. Here it is. And if I want to change or tweak anything, I can just ask Claude Code to make the changes for
+[5:07] me, too. So, yes, for complex tasks like this when creating digital products, I reckon an AI agent works best. Okay, on
+[5:15] to the next AI digital product, guides and ebooks. So, check this out. This is a PDF ebook which teaches how to put together great outfits and the entire
+[5:23] process from start to finish of them creating and advertising this ebook. I'm pretty certain it's all been done with AI. For example, you take their
+[5:30] marketing strategy. The main way they advertise your ebook is they link to it on their Instagram account, which is gaining views and subscribers by posting
+[5:38] these videos featuring AI fashion models giving styling tips. And making an AI video like this with your own fashion models and characters is actually pretty
+[5:47] easy. All you need to do is use an AI image generator to generate a photo realalistic image of your models wearing
+[5:54] whatever clothes you want. And then once you have this, you can pop it into an AI video generator that has frametovideo option and set it to be the starting
+[6:02] frame such as Google's latest video generator model that you can access through a video generator like Flow or Higsfield which I'm using here. It's
+[6:11] very cool. As you can see, this video that it generated for me looks incredibly realistic. Plus, you can of course use AI to help you write your
+[6:19] books too. And for this, you can just use whichever AI chatbot such as Chat GBT, Gemini, or Claude, whichever you personally prefer and like using the
+[6:27] most since it doesn't require any fancy layout optimizing like a GoodNotes PDF planner does. But yeah, as you can see,
+[6:34] Claude did an amazing job for me at creating my first draft of this ebook that I can now come and edit and expand on. It's even included some graphics,
+[6:42] too, explaining color theory when it comes to clothes. It is very cool and professional looking. And I'm sure for some of you, you'll want to set up your
+[6:51] own online store to sell your ebooks in, too. Which actually brings me on to today's video sponsor, dotstore domain names. Because, as my longtime
+[6:59] subscribers know, I am very picky about only taking on video sponsors that I personally trust. And I am a big personal fan of dots store domain names.
+[7:08] And here is why. So, check this out. If you go to the biggest online stores and Shopify stores getting the highest conversions right now like Cristiana
+[7:15] Ronaldo's, Mr. Beasts, Rihanna's, and even Emirates, you'll see that they've chosen to use a dosstore domain, not a
+[7:22] domain because you can sell more with a dotstore. And that's because unlike a dot domain extension, a store domain
+[7:30] clearly [music] shows that it's an online store. A.com can be for anything, but a dostore is specifically for selling things online. And you can sell
+[7:38] more with a dot store because research has shown that websites that use a dotstore domain get two times more clicks than one using a.com. Because
+[7:46] when a customer is looking for products to buy and they see a website using a dostore domain, they are much more likely to click on it since they
+[7:53] instinctively know that it's what they're actually looking for. And so because you can sell more with a dosstore domain, I'm choosing to use it
+[8:01] for all of my new Shopify stores instead of a.com. Because the more that people click on your store, the more traffic that you get, which means more sales,
+[8:09] which means more money. And as we all know, I like to make money. And so if you would like to see how you can sell more of a store domain, you can get one
+[8:17] for just 99 cents for your first year by clicking on the link in my video description [music] and using my coupon code Sarah. But yes, back to the video
+[8:25] and onto the next AI digital product, Clip Art. So, a lot of people are actually really, really surprised when I tell them this, but Clip Art is crushing
+[8:33] it. Absolutely crushing it on Etsy with new stores. Like seriously, I am seeing so many new stores just pop up and go
+[8:40] from zero to thousands of dollars in sales all by just focusing in on clip art. And the thing about it that I find fascinating is that this is truly an
+[8:49] incredibly simple product. It's literally just pictures. So, for example, you take this store here, which mostly focuses on clip art. It's just 3
+[8:56] months old and it's already had over a thousand sales. It sells trendy style niche clip art like this one here, featuring all of these cute dumpling pictures. And check out this store here.
+[9:06] This store exclusively focuses on selling clip art. It doesn't sell anything else. And it's been very successful. In just 9 months, it's
+[9:13] already gained over 12,000 sales. And it too has had success by focusing on trendy designs like these birthday cupcakes. And again, making pictures
+[9:21] like this is simple. Literally, all you need is an AI art generator. That's it.
+[9:27] So, as an example, I asked Gemini to use its built-in image generator, Nano Banana, to make a trendy chibi inspired picture of a golden retriever, which it
+[9:36] did. No problem. So, then I followed up and asked, "Hey, can you make me a new picture in the same style, but with a
+[9:43] German Shepherd?" And guess what? It did it perfectly. So I could go through and do this for the other dogs and create my own clip art pack. Or alternatively, if
+[9:52] you have an AI agent, then you can get that to automate the process for you. So you take Claude Code for example, which of course is my favorite AI agent right
+[10:01] now. So with Claude Code, it doesn't have its own in-built AI art generator, unfortunately. But that is okay because
+[10:09] earlier I showed off this website here, Higsfield. Higsfield is an all-in-one media generator. It can generate images and videos in one single tool using all
+[10:18] the top video models and image models such as Net Banana and GPT images. Plus, it crucially has a great Claude code
+[10:26] integration. You can copy this prompt and then paste it into Claude Code and it will install Higsfield for you. So, I'll include my affiliate link to this
+[10:34] integration if you want to check it out in the video description, but basically it's like supercharging Claude Code because it gives it access to every top
+[10:42] video and image model. So, first up, I explained my clip art project and I asked Claude code to make it for me by
+[10:49] using the Higsfield integration and then it made a plan and as part of its plan and asked me to work with it to come up with a perfect reference image. So, we
+[10:58] went back and forth with Claude creating images, me providing feedback, tweaking its image based on my feedback and so on until we created a great reference
+[11:07] image. This process took eight minutes, but it was perfect because since we had made the perfect image, I felt confident to let Claude Code go ahead and just
+[11:15] make all 100 images for me while I left the computer alone and started making dinner. The whole process took Claude
+[11:22] Code just over 30 minutes and it did such a good job. Here are all of the images it made using Nano Banana inside of my Higsfield account. And it even
+[11:31] downloaded these images to my computer and made the backgrounds transparent, too. Super convenient. And actually this brings me on to the next AI digital
+[11:39] product, printable wall art. And this is very similar to selling clip art.
+[11:44] Because like clip art, this product is actually very simple. It is literally just selling a picture file that people can then go and download. And again, this is a very popular product on Etsy.
+[11:54] For example, you take the store selling art that I am 99% certain is AI generated. They've been open for just one year. And as you can see, they've
+[12:02] already had over 22,000 sales. Wow. And actually, and there is one clear advantage to selling wall art over clip
+[12:10] art, and that is that with clip art, you have to pretty much sell it in a bundle.
+[12:14] But with printable wall art, while you can choose to sell it in a bundle if you want to, customers are also fine with just buying each individual piece by
+[12:23] itself. For example, you take this printable picture. It's had two sales passively today. It is literally just one single picture. That's it. And this
+[12:32] is actually kind of a big deal because if you think about it right, it's a lot easier to just create and sell one image rather than having to create 50 or 100
+[12:41] or 200 and then put them all together in a bundle. Because even if you are using an AI agent like Claude Code to generate
+[12:48] the images for you like I showed, it still takes more time for it to generate a 100 images compared to just one. Plus,
+[12:55] it also uses up more usage tokens, right? like it takes less tokens to make one image compared to making 50 or 100
+[13:03] or 200. So to sell clip art compared to wall art, you will need to have access to more usage tokens. And of course, any
+[13:11] decent AI art generator such as Google's nano banana or chat GPT's GPT image can make a single picture like this in any
+[13:18] style that you want to sell. However, there is one catch and that is that unlike with clip art, your image
+[13:25] resolution needs to be huge. like huge because when you think about it, when your customer buys your digital picture file and prints it out to put up on
+[13:33] their wall, they want it to be in high resolution so that it prints out crisp, clear, and sharp. And AI image generators by default do not generate
+[13:42] images big enough in high enough resolution for this. And so, probably my personal favorite upscaler tool right now is A1D. It is a very niche tool.
+[13:53] Very few people even know about it, but it is incredible. You can upscale images as high as x 16 resolution size,
+[14:00] although honestly x 8 is probably fine for most printing needs. You can just pop your image in, select your size, and
+[14:08] then click to upscale it. And once it's finished, download it. Simple. Okay, on to the next digital product. But first,
+[14:15] can I just ask for a quick favor? If you are enjoying this video, can you please consider giving it a like? Because recently there's been a bit of what I've
+[14:22] started to call the AI witch hunt where people are clicking and watching my videos just to leave nasty comments like this, which is why it does mean a lot to
+[14:31] me anytime someone leaves a comment like these or clicks like on my videos. So, thank you so much for supporting my channel and my tutorials. But yes, on to
+[14:40] the next AI digital product, customizable Canva business resources.
+[14:44] Yep, this one is pretty simple. People are creating Etsy stores themed specifically around providing digital products aimed at business owners in
+[14:52] specific industries, such as a store here that provides resources for real estate agents, which in just 1 and 1/2 years has already had over 7,800 sales.
+[15:02] And take a look at this store here. This one has resources for people who are running counseling and therapy services.
+[15:07] And look, in the past 7 months, this store has had over 1,400 sales. And take a look at this store here with resources for people who offer beauty services
+[15:16] such as hairdressers or nail salons which in just one and a half years has already had over 23,000 sales. Wow. So
+[15:25] yeah, these are popular and usually you'll find that they have designed their customizable resources like this Instagram template bundle using Canva,
+[15:34] which I'm sure my regular viewers will recognize since it is admittedly my personal favorite AI powered graphics design app. And creating digital
+[15:42] resources in it is very simple. When you create a new project within Canva, you'll see that there are already a lot of different size presets for different
+[15:49] types of resources and products to pick from. Plus, they also have a range of different pre-built templates included that you can use to help you create your
+[15:57] own ones to sell. And if we take a look at these, you'll see why Canva is very popular for customizable resources. It's
+[16:04] because of this, the unique frames feature, which lets customers drop their own photo into a frame to quickly customize it. This is probably the
+[16:12] number one reason why Canva templates are usually the top choice, the customizable digital Etsy products that involve pictures. And Canva also has
+[16:21] their own in-built AI too that can make changes that you want using Canvas included graphics, elements, and fonts, which is very helpful since Canva
+[16:29] literally has millions of elements, which can be overwhelming to pick from yourself, you know. And this actually brings me on to the next AI digital
+[16:37] product, education resources. Yep, not a lot of people know this, but there is a website dedicated just to education resources called Teachers Pay Teachers.
+[16:46] Although you don't actually have to be a teacher to sell resources on here, and it's kind of crazy, but in total, their marketplace has paid out over $2 billion
+[16:55] to creators on here. Wow. And you can see just how popular a lot of these products are from their reviews. For example, you take this pack of
+[17:03] worksheets up for sale, right? You can see that it's had 200 views in the past day and over 8,800 reviews from
+[17:10] customers. And generally speaking, right, online, you can usually expect somewhere between 5% to 20% of customers to leave you a review. And so if we use
+[17:19] that metric, it means then that we can estimate that these worksheets have likely on average sold anywhere from 44,000 copies to over 176,000 copies,
+[17:29] which I think is pretty incredible. And obviously AI can be extremely useful in creating great resources for teachers, especially one with access to an image
+[17:38] generator. For example, I came to Gemini and asked it to make a black and white page for grade schoolers with letter tracing activities included. And check
+[17:46] it out, it was able to make this for me utilizing its in-built image generator, Nano Banana, easily. And I also put Chat GPT to the test, too, and gave it this
+[17:55] exact same task. And using its own in-built image generator, GPT image, it too was able to create a great work page
+[18:02] as well. But yes, let's now take a look at the next AI digital product on my list. PowerPoint games. Yep, this is just a quick one. But really,
+[18:10] interestingly enough, PowerPoint games are actually really popular and quite trendy right now with customers on Etsy, such as this one here, which is themed around that TV game show, Family Feud.
+[18:21] People can buy this and then put their own questions into it, as PowerPoints are customizable files, and then they can display on the TV to play. And it is
+[18:29] popular. You can see that 10 people have bought it within the past 24 hours. And a lot of people don't know this, but Canva, the AI powered graphics design
+[18:38] app that is actually really great at creating PowerPoint presentations. And it's built in AI chatbot can massively speed up the process. So, let's say I
+[18:45] had decided to make and sell my own 1950s PowerPoint trivia game. I could ask it to create a base PowerPoint presentation for me. And check it out,
+[18:54] it was able to do this for me, no problem. And then to animate it, I just had to open up the animation settings and click the magic animate button and
+[19:01] then pick from the different animation styles built into it. And well, check it out. Here is my new 1950s trivia game.
+[19:09] Nice. I can now make any changes to it that I like and download it as an editable PowerPoint that I can sell on Etsy. So, if you have any ideas for
+[19:17] games, like themed trivia games that could be played on a TV, then this is probably the simplest and fastest way to get AI to help you create them to sell.
+[19:26] So, then onto the next AI digital product that is currently very popular and very trendy. But first, a quick question. If you are enjoying this video
+[19:34] and there are any AI digital products on this list that you are interested in that you would like a full tutorial for, please just let me know in the comments
+[19:42] because if I get enough requests for any specific product, then I can probably justify going ahead and making a full tutorial on how to make and sell it. But
+[19:51] I only want to make it if people want to watch it, you know. So, if you do want one, please let me know. But either way, here's another AI digital product that
+[19:59] I'll just quickly cover, too. Custom niche videos. Yep, this is just another quick one, but if you head on over to Fiverr, you will see that a really
+[20:07] popular gig right now is creating custom niche videos for clients using AI. Like, take AI music videos. This is very
+[20:15] popular right now with relatively new accounts doing very well offering services. For example, this gig here is
+[20:22] charging $360 for a 2minute video and it has four orders in the queue. And check out this gig. The average price for their music videos is $560.
+[20:32] And look, they have 14 orders in the queue. Wow. And of course, if you do the math, $560 times 14 orders comes out to
+[20:42] thousands of dollars, even accounting for any Fiverr processing fees or any AI video generation fees. So yeah, when I
+[20:50] said that this was very popular, I was not kidding. Now, of course, in saying all of this, out of all of the digital products on this list, this is probably the least simple for just anybody to do.
+[21:00] For some people watching this, creating and selling custom videos might sound hard. But on the flip side, for some people watching, I know this could sound
+[21:08] easy. I know a lot of my viewers, such as myself, have interest and experience in working with advanced AI video generators like Cedance 2.5 through apps
+[21:18] like Higsfield to create some very cool videos. So, if that's you, then this might be something to look into because
+[21:24] the demand is huge. But either way, let's move on to the next AI digital product, apps. And this one, I think, is
+[21:33] really interesting because it's a pretty new digital product that is just starting to take off on Etsy. And I think it has huge potential. For example, you take the store that
+[21:41] specializes in selling apps. It's been open for a year, and it's already had over 5,000 sales. And the reason why I do find this so interesting is because
+[21:50] one of the most popular digital products on Etsy, period, is budgeting spreadsheets. And these can make surprising amounts of money. Like take
+[21:58] this one here. Using the Etsy research app, Allora, we can estimate the spreadsheet has made over $100,000.
+[22:04] Wow. So, as you can imagine, right, because this is such a popular product, it's really crowded. There are lots of people trying to compete for this, which
+[22:12] is why I think the store has been so successful. They have taken a super popular product, budget spreadsheets, and then made their own app out of it.
+[22:19] And if you'd like to create and sell your own apps, too, I reckon the simple way to make these, if you're not into coding or hosting, is to just use an
+[22:26] all-in-one vibe coding platform like my personal favorite, Bass 44, that handles all of it for you. I'll include my affiliate link to it in the description
+[22:34] below if you want to try out the free version, but basically, you just tell it what you want it to build, and not only will it build it, but it will host it
+[22:41] for you, too, on a builder plan. So to get started, I first used Claude to help me plan and build my base 44 prompt. And
+[22:48] then I came back to base 44 and I gave it my prompt. And then I sat back and let it build my budget app aimed specifically at contractors like
+[22:56] plumbers and electricians. Vibe coding tools like B 44 are also connected into image generators. And so they're able to use these tools to do both any design
+[23:04] work and to also do any graphic design work too, which is convenient. And check it out. Here is the app. It is pretty
+[23:11] cool, right? I can now tweak this, including making any design or graphical changes if I want. So then, if this video helped [music] you, please
+[23:19] subscribe. And if you'd like to learn about even more ways that people are using AI tools to start online businesses, be sure to watch my next video here on screen. And I will see you in the next video.

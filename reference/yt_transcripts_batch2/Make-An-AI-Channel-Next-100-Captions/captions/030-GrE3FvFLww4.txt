@@ -1,0 +1,102 @@
+How to Create an AI Music YouTube Channel from Scratch in 2024 (Complete Step-by-Step Guide)
+Source: https://www.youtube.com/watch?v=GrE3FvFLww4
+Batch position: 30
+Original rank: 80
+Status: collected
+
+[0:00] This is an AI Music channel. Everything you see was created with AI tools. From the music to the logo and even the description.
+[0:08] I'll show 7 steps to creating your very own AI Music YouTube channel just like this. That channel was created specifically for this tutorial.
+[0:17] So there are no subscribers or anything like that. However, the 7 steps are simple. 1. How to create your AI Music YouTube channel.
+[0:25] Complete step by step guide using AI. 2. How to create the AI Music. 3. How to master your AI Music for better sound quality.
+[0:33] 4. How to add a smooth ending to your AI Music. 5. How to prepare your channel logo for your music video.
+[0:41] 6. How to create an audio reactor visualizer music video. 7. How to upload it to YouTube.
+[0:48] This is a full beginner friendly guide on getting your very own AI Music YouTube channel. Let's get started.
+[0:55] Step 1. Creating the YouTube channel. In this step, I will focus on YouTube channel creation.
+[1:01] However, if you're following along, it would be wise to register your social media accounts as well. On Instagram, TikTok, etc. Ready?
+[1:09] First, we need an artist name. Hopefully you have one. If not, use chat GPT to give you a list of artist names. I'll use this prompt.
+[1:18] Now go through the list of names.
+[1:20] Since 100 billion people are creating YouTube channels, we will need to check if the usernames are available.
+[1:26] This step ensures we don't get our heart set on a name only to find out we were the 50 millionth user to try this. So let's go to.
+[1:37] Here we can check YouTube channel names in bulk. We can do 10 at a time. So let's check which names are available. Chances are almost every name in the world is taken.
+[1:47] So we may need to ask chat GPT for more names. To do this, simply tell chat GPT to give you more names.
+[1:53] This process took a long time, so I ended up going with the name Rap Metal Beats. Let's now create our channel.
+[1:59] We can do this by going to studio.youtube.com and logging in. From here, click on settings. Next, click on channel.
+[2:07] Click on advanced settings. Scroll down. Select manage YouTube accounts. Next, click on add or manage YouTube channels.
+[2:15] Now click on the plus create a channel button. Give your channel a name and click on create. Now you might end up with an error that says the channel does not exist.
+[2:24] Ignore that and click on your profile pic on the upper right hand corner and select switch account. You'll now see your new channel. Click on your new channel.
+[2:33] Perfect. We now have our YouTube channel. Next, we need to make it look professional. Let's click on customize channel. From here, click on branding.
+[2:41] We now need to work on our profile picture logo and our YouTube channel banner. Let's get ourselves a logo. For this, I'll use ideogram.
+[2:50] Enter a prompt to get a logo. I used this prompt. Keep going until you find something you like.
+[2:58] We get 25 free generations per day with ideogram. You can also use leonardo.ai or any of your favorite AI image generators.
+[3:07] I generated lots of cool logos which can make it hard to decide. So I recommend saving your top five then choosing a final from there.
+[3:14] I'll go with this logo. Now, let's create a channel banner. For this, I will use Canva. It's free and it will get you started.
+[3:23] The banner doesn't need to be perfect. Simple is better. In Canva, click on create a design. Search YouTube and click on YouTube banner.
+[3:31] Find the YouTube channel banner template and modify it. Once that is completed, let's upload our logo and banner.
+[3:39] After uploading your banner and logo, click on basic info. Here, we will adjust our name to have spaces and we will claim our at handle.
+[3:49] We also need a description. For the description, we can also use chat GPT for this. I'll use this prompt.
+[3:57] We can now preview what our channel looks like by clicking on view channel. Nice.
+[4:02] Now, to make things easier on us in the future, when we upload new videos, we can also set up our default upload section as well as our channel tags.
+[4:11] To do this, click on settings. Under channel, set your country and channel keywords. Under advanced settings, select no.
+[4:20] This channel is not made for kids. Next, go to upload defaults. If you want to set default video settings, go ahead and do so.
+[4:27] I personally don't. However, click on advanced settings tab. Set your category. Now, click save.
+[4:34] We should now be done setting up and configuring our YouTube channel. Now, we need AI music. Step two, creating the AI music.
+[4:42] Let's generate some AI music. For this, I like to use audio.com or suno.com. I personally feel these two are the best out as of now.
+[4:50] I pay for suno pro plan, which allows me to use what I generate for commercial use. Audio.com as of now is free and is beta.
+[4:58] However, it is limited to 33 second tracks.
+[5:02] Audio.com does allow commercial use, but for this tutorial, I will be using my credits on my suno account. If you want a suno prompting guide, be sure to watch this video here.
+[5:11] For this example, I will enter the most basic prompt. I'll be using rap metal, and I will check instrumental.
+[5:19] I'll send a bunch into queue and then sort them out once they're all generated. This takes time, so I'll preview all the tracks I like while it's still setting in.
+[5:28] I'll go ahead and thumbs up the tracks that I do like. You'll know when it's fully completed when the extend button appears next to the track.
+[5:36] Feel free to extend your track if you're not happy with the length, or go ahead and download them. For me, I found the track I liked and extended it three times.
+[5:45] Then download the full track by clicking on the three dots next to the last extended track, and select get whole song.
+[5:52] Now rinse and repeat this process for every track you want.
+[5:55] Once you got your full track, I like to master the track using a one-click solution, which brings us to step three, mastering the AI music.
+[6:03] This part is simple. Take your full downloaded AI music track and go to this website.
+[6:10] It's completely free to use. Now upload your track here, and when it's complete, you'll be able to hear the difference. Select universal, fire, clarity, or tape.
+[6:20] For me, universal usually works best, but you can toggle through which settings you like, then click download. This will give you a wave format.
+[6:27] Step four, adding a reverb tail ending. This next step is to ensure we get a nice smooth ending, where the music doesn't just cut off at the ending.
+[6:37] In my prompting video, you'll be able to try different methods to achieve this through prompting. For me, I prefer to do it this way.
+[6:44] It keeps things consistent, and I don't have to mess around too much with prompting. To keep things free, for this, we will use Audacity.
+[6:51] Download and install Audacity, and launch it. Now let's drag and drop our mastered track into Audacity.
+[6:58] Click at the ending of your track and insert some silence by clicking on generate, then select silence. The default settings is more than enough.
+[7:06] Click on generate, then slide the bottom slider to the right to reveal the ending of the track. Grab the silence track and push it towards the main track.
+[7:16] Now select parts of the main track ending and the silence, then click on effects. Delay and reverb, and choose reverb.
+[7:25] Click on presets and settings, and go to factory presets, and choose large room.
+[7:30] Now set the room size to 100% and click apply. Delete the excess silence.
+[7:37] Next, go to file, export audio, save your file. I like to save it as both mp3 and wave format.
+[7:45] Congratulations, your first track is now complete. On to step 5. Step 5, preparing our logo for step 6.
+[7:53] The next step requires us to prepare our logo for step 6. For this, we will use photopia.com.
+[8:00] It's a free web-based version of Photoshop, but don't worry, I'll make things easy as possible.
+[8:05] Here, drag and drop your logo, now on the toolbar towards the left-hand side, click and hold down your mouse button on this square dotted line icon.
+[8:14] This will give us access to the ellipse selection tool. Let's use that.
+[8:20] Now, when we click and drag to create a circle, it won't scale in a perfect circle.
+[8:25] To create a perfect circle, hold down the shift key and now click and drag to create a circle. Adjust your circle to fit your logo like this.
+[8:34] Now go to select and choose inverse. Now click delete on your keyboard. This will leave you with a circle logo and a transparent background.
+[8:43] Export your logo as a PNG file to preserve the transparent background by going to file, export as PNG. Perfect.
+[8:51] We're now ready for step 6. Step 6, audio reactor music video. I prefer this route because it makes our YouTube channel look better.
+[9:00] Some people will just upload a stock photo and attach their song and export it as a video.
+[9:05] This method works, but let's differentiate ourselves by creating an audio reacting music video. For this, go to...
+[9:14] If you head over to my description and click on my link tree link and select my personal prompts and settings, from there you can download my personal VZ template.
+[9:24] Also in this video, I take you step by step and break down the template. So if you want a more customized look, be sure to check that video out.
+[9:32] For this tutorial, I'll just use this template. Now let's upload our music by clicking choose audio.
+[9:38] Next, let's change out the logo by clicking on 2D spectrum, then click on the preset and click on general.
+[9:45] Now let's replace the logo by clicking on this red X button and upload our logo we prepared inside of Photopia.
+[9:52] We should now have something like this. Feel free to mess around and create your own.
+[9:58] For this, I'll keep this and now we need to export our video. Click on file, then select export. This process can take some time.
+[10:08] Ah, now that we are done, on to step 7, the lucky number. Step 7, uploading to YouTube. We are practically done.
+[10:16] Now we just need to upload the VZ music video to our YouTube channel. This process is pretty self-explanatory, but this is a beginner's guide, so I'll take you through this process.
+[10:25] You can use chat GPT if you want to create your title and description.
+[10:29] As a tip, I like to create a subfolder on my hard drive with the track title name and move all the MP3, MP4 and WAV files into each folder to stay organized.
+[10:39] Go to your YouTube channel and click on create. Click on upload video. Drag and drop your music video here and set your title and description.
+[10:47] Set your video tags and your category should already be set since we did this in step 1. Now the rest of the settings will be fine as default.
+[10:56] Click next and since it is our first video, we don't need to add cards or end screens, but as you continue to upload more videos, you'll want to add cards and end screens.
+[11:06] The rest of the settings should be fine, so continue on. Once everything is done, you should have something like this.
+[11:14] And there we have it. You now have an AI Music YouTube channel ready to go. There are multiple ways you can go about monetizing this.
+[11:21] You could just go with YouTube monetization and run ads. This will require you to get 1,000 subscribers and 4,000 watch hours.
+[11:29] Or you could attempt to sell your beats. For me, I'd keep the music free for users and try to monetize through YouTube ads.
+[11:36] I'd collect a bunch of songs, upload them individually and when you have about an hour or two worth of videos, compile them into one large, one hour long mix.
+[11:47] A lot of people listen to music through YouTube and like to find one hour long edits. This allows them to set it and forget it.
+[11:53] Whether they want to work out or listen at work, whatever the case may be. As for this channel, it was simply made to showcase this tutorial.
+[12:01] However, feel free to subscribe as I might continue uploading and building this channel. Another thing you could do is upload your tracks to Spotify.
+[12:09] Check out this video here where I show you step by step on how to get your AI music uploaded to Spotify, iTunes, etc.
+[12:16] If you found value, don't forget to subscribe and your comments, likes and sharing of my videos definitely helps me grow and is highly appreciated. I'll catch you on the next video.

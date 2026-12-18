@@ -1,0 +1,246 @@
+I BLEW UP a YouTube Channel in 7 Days with AI
+Source: https://www.youtube.com/watch?v=1r0eyM7suUg
+Status: collected
+
+[0:00] This is my AI YouTube channel that went viral in just seven days and I want you to start doing the same. So in this video I'm opening a brand new channel
+[0:08] and I will go viral in 7 days using AI so you can replicate the entire process and start getting results for yourself.
+[0:16] But for this to happen we need to start today selecting the [music] niche. From doing research to see what is currently
+[0:23] trending I found this channel here. They have gained over 200 million views all within less than 20 uploads. To give you some perspective in terms of the
+[0:31] financials behind a channel like this, they would be earning approximately 15,000 USD per month. So, as you can imagine, we want that. Before seeing
+[0:39] this channel though, I had no idea about this type of content. Essentially, the channel is making animated stories surrounding a game which is called Grow
+[0:47] a Garden. And from doing a Google search about this game, I found that last week it broke the record for the most concurrently played game of all time.
+[0:55] And as you can see visually here on Google Trends, you can see how much this game has blown up in popularity over the last month. While this research gets me
+[1:03] very excited and this channel is very inspiring, we do not want to copy them because on YouTube when a channel is established, it's very difficult to get
+[1:11] traction by just making the same content. What I have noticed though is that these videos follow a very linear approach to storytelling. For example,
+[1:19] this short here that has over 45 million views introduces some idea such as this character is being used as a sprinkler, which is the hook of the video. And as
+[1:28] the video progresses, that single idea is just executed, which is the rising action. And the video ends with the character being celebrated, which is the
+[1:36] payoff. And we can visually represent these story components on a graph that looks like this. And this is a typical story structure of the example channel.
+[1:44] Now, typically within developed niches on YouTube, to have increased engagement, we apply a story structure that looks like this, which is called a
+[1:52] conflict arc. It has a hook, a rising action, but then a conflict, a comeback, another rising action, and a payoff. In
+[2:00] this structure, the added conflict and comeback makes the story less predictable, which in turn increases [music] our engagement and the amount of views we get. So what I think we can do
+[2:08] here is take the existing niche of the trending channel and then apply it to our improved storytelling process. Now despite this looking great on paper, we
+[2:16] are faced with one major issue. How the hell am I meant to create animations at this level? I do have some experience operating an animation channel because
+[2:25] in my last video I documented the entire process of running one for 30 days. That channel went on to get monetized and I
+[2:32] was awarded these cool awards from YouTube. But I was on the animator. I outsource them to a professional because animating is a time-consuming and
+[2:40] complicated process. To overcome this challenge, I could learn how to animate myself. But we only have seven days here. So, what I think we can do is use
+[2:48] the latest advancements in artificial intelligence to create these animations for us. And all of this put together should allow us to go viral in just 7
+[2:56] days. Yeah, it's quite ambitious, but we are going to make this work. Channel setup.
+[3:02] I have this channel here that we are going to rebrand. This channel is a few years old and it's one that I like to call that is aged. If you want to start
+[3:10] creating content that gets results, you must be uploading from an account that is at least 7 days old and has a watch history. If you don't do this, YouTube
+[3:17] will think your account is spam and you'll have no chance at getting views.
+[3:21] Now, coming into our channel customization, you will see that we need to give our channel some updates. I'm going to come to Chachi PT because I don't really know where to start with
+[3:29] this. I will start off by giving Chacha PT a simple description of the channel that we are taking inspiration from. So you will see in my prompt there I have
+[3:37] made sure that Chachi PT understands that the channel is themed surrounding a character and I have provided a screenshot as reference. I do recommend
+[3:45] every creator out there to have a brand behind whatever content they are making whether it's some type of recognizable character or even yourself as a person
+[3:53] because when it comes time to monetize your channel outside of YouTube ads it will be much more achievable if you have a brand. Okay. But coming back into
+[4:01] chachi it seems it has given us some results here. Some of these are okay, but what sticks out to me is this
+[4:08] concept here of broke blocks. I am thinking that this concept of broke blocks with a farmer would allow us to naturally integrate some type of rags to
+[4:17] rich's story line. All right, so let's give broke blocks a try as our channel handle. And for your channel handle, you can never have spaces. So let's remove that. And as you'd expect, it is not
+[4:25] available. What I like to do if it's not available is just add a real at the end.
+[4:29] And it is available. So let's make sure our broke blocks goes into our channel name. Okay, so that is looking good.
+[4:35] Let's do our channel banner and our profile picture. I first started off by using ChachiPT's image generator to generate the profile picture which
+[4:43] looked like this. And then using the same process, I generated the channel banner which looked like this. ChachiPT does struggle to generate the correct
+[4:50] resolution of images. So I had to do some changes in Photoshop. I then exported the images outside of Photoshop. Then I uploaded them both to
+[4:58] the channel customization tab. And then the channel was set up in just over 10 minutes. So our channel broke blocks is now set up ready for our first upload.
+[5:09] We have run into one issue so far which is the consistency with AI image generating. And let me show you. So you can see our profile picture has a happy
+[5:18] face and then our channel Benner has a sad face. I am a perfectionist. So these two things do annoy me quite a lot. But
+[5:25] I am having to remind myself that these things don't actually affect how many views you get and it's not going to affect how fast we go viral. So let's continue with what actually matters.
+[5:36] Video ideation.
+[5:38] Whenever we create a high performing YouTube video, we go through a phase called ideation. Because regardless of how much we validate a niche, it's not
+[5:46] the vehicle that gets us the views, it's what videos we upload. That is why I'm about to go deep into researching all about Grow a Garden to create a video
+[5:53] topic that is not only relevant but also unique. I began by reviewing the channel that started this whole challenge to find any commonalities among their most
+[6:02] popular videos. What stood out immediately to me was the hooks. There was always some sudden movement within the first frame and it usually looked
+[6:09] like this where the character was running towards the camera. I took note of this and decided that a hook was going to use this method because it was
+[6:16] working so well. Now, to speed up this process, and what I typically do when reviewing high-erforming content is to type out exactly what happens in each
+[6:24] scene and note down other details, such as the duration of each scene, a screenshot of the scene, the title of the video, and the performance in terms
+[6:31] of views. I did this for three popular shorts on the channel. And on the third short, I got an idea of how this grower garden game works. And it's pretty
+[6:40] simple. The user just plants a seed, then waits for it to grow, then harvests the seed, and then sells it to a vendor to make game currency. Quite a simple
+[6:47] concept for one of the most popular games of all time. But anyway, let's continue. After that research, I fed each of the outlines into ChachiPT for it to help analyze any common patterns.
+[6:57] And as we already knew, the story lines were very linear, but it also provided some more ideas that I took on board.
+[7:03] From this point onwards, I changed my research strategy because, as I mentioned to you, you do not want to be another clone of an existing channel.
+[7:11] So, I went further down into the rabbit hole and I found some very interesting insights. So, I have found two key pieces of information that we're going to leverage for our first video.
+[7:22] Firstly, this short here. What do you think caught my attention? And no, it's nothing to do with the video itself. So, just ignore that.
+[7:32] Have a look.
+[7:34] Okay, so it did get over 30 million views, which is great, but that's not what we're looking for. What caught my eye was the amount of comments. 16,000.
+[7:44] Now, on a 30 million viewed short, I would probably expect, you know, 6,000.
+[7:49] So, this is a complete outlier in terms of engagement. All of the comments are referring to of a certain game mechanic of having a dog, which has allowed them
+[7:57] to get what seems a very desirable game item of a beanto seed. And some of the comments here have over 30,000 up votes.
+[8:04] So, I have noted this down and I think we can integrate this proven idea into perhaps the comeback of our short where the dog would dig up a beanto seed for
+[8:13] our farmer to go ahead and make a comeback. Now, for my second insight, I did use a tool that members in my private coaching get access to, which is
+[8:22] my private niche finding tool. And you can see this channel here caught my attention. If I click and open this channel, just within their first four
+[8:29] uploads, they achieved over 100 million views. And since then they are baselining at around 1 million views per upload. Their entire channel is based
+[8:38] around this concept of hackers or admins abusing their power in the game which is obviously resonating very well with our
+[8:45] target audience. So what I think we can do is integrate this proven hacker idea into perhaps the conflict of our short.
+[8:52] Now at this point the overall story flow was still missing a few key components.
+[8:56] I was struggling to integrate any idea into the rising action before having some type of hacker conflict. So I did go ahead and restructure the story line
+[9:05] for it to make sense to me. And this left us with something called a looped arc where now we would have two conflicts. From this point I decided to
+[9:13] make the first rising action a core game mechanic which would be our character interacting with the vendor. And then the conflict would be the vendor
+[9:20] rejecting our item for sale. Both of these ideas were taken straight from the example short that taught us the game mechanics earlier. Then for the second
+[9:27] comeback, I decided that we' just use a call to action to spark the final rising action, which I decided that it would just be our character hustling and planting heaps [music] of seeds.
+[9:36] Finally, the payoff was going to be simple. It was just going to be our character getting revenge on the hacker.
+[9:41] Obviously, at this point, our story outline is still at a high level, and there are gaps that need to be filled,
+[9:46] [music]
+[9:47] but Rome was not built in a day. These gaps will be filled naturally when we are creating our video. And all of that research and ideation took me just over
+[9:56] 20 minutes to complete. So that was longer than I wanted to spend on that, but I did my best to show you my logic
+[10:04] because I really want you to understand that original ideas don't win on YouTube. [music] Better execution does.
+[10:11] Most people when they create content, they waste years trying to invent something new or just strictly follow what a popular channel is doing. Before
+[10:19] I started to go viral on literally every single channel I start, I didn't realize that many viral videos aren't created from scratch. They're improved. Find
+[10:27] what's already working and then make it your own so you'll have no competition and then you'll win big.
+[10:36] It's time to bring the story line that we just created to life using AI and we aren't going to mess around. I got straight into typing out the story
+[10:43] structure that we came up with into chat GPT and I asked it to generate image prompts for each of the scenes. And after we got back the image prompts, I
+[10:51] wanted to make a point to you. Okay,
+[10:53] [music]
+[10:53] so so far what I've done is just copy out our first image prompt, which was our hook. And I've just paste it at the bottom here. And I just want to show you
+[11:01] the first image that we get back from Chhattip. Here we go. Okay, so after waiting for around 30 seconds, our image is now complete. And as you can see, you
+[11:08] can make your own judgment on it, but it is terrible. This is not the quality we want to achieve. And I have shown you this because I want to make the point here which is that you should not rely
+[11:17] solely on ChachiPT or any AI to do the work completely for you. You need to be involved in the process to get good results at the end. So what I'm going to
+[11:25] do now is use this exact same prompt and slightly edit it and then also add in some reference images which I've referenced in the image prompt. [music]
+[11:33] And let's have a look now at what it looks like. Okay, so the image generation is done and [music] as you can see the quality difference is substantial. With that out the way, it was on to creating the first animation.
+[11:43] And to do this, I used an AI video generator. All I did was input the image that we generated from ChachiPT and instructed the generator to have the
+[11:51] character running towards the camera and have the ground moving. After that was typed out, I generated the video using the generate button. And after waiting 1
+[11:59] minute, you can see from my reaction how impressed I was with the quality. So, I just got back the first video prompt and yeah, each time I use AI in this way and
+[12:08] I'm actually like hands-on with it in terms of my prompts, the [music] quality is insane. Like, I just want to point out to you that his hat is even
+[12:16] interacting with the sun as he moves up and down. Very excited to see how this video is going to perform and and turn out. AI just blows my mind away. And
+[12:24] this shows you that AI as a tool has come so far. And now, what is holding you back with animation content especially is just your ideation. It's
+[12:32] no longer a technical challenge because in the past you had to use you know as I mentioned complex softwares and it was a very timeconuming process but now you
+[12:40] can literally sit down in any topic and start creating high-erforming animation content. So let's continue and finish this off. Now all I did was repeat that
+[12:49] exact process generating all the images and then generating each of the videos using the AI video generator. Finally, after all the generations were
+[12:57] completed, I dragged them into my timeline and cut them up into 1 to 3 seconds clips to keep the pacing fast. I then got into sound design, which was
+[13:05] sound effects like [music] running, character noises, and any other sound effects to make the scenes come alive. I finally finished off the video with a
+[13:13] music track, and then the video was complete. So, that was just over 1 hour to complete, [music] and I'm happy how
+[13:21] it turned out. But one thing I want to show you is how we were able to integrate those existing viral ideas into the real thing. Let's have a look.
+[13:28] So I'll just press play so you can get an idea. And here we go. Firstly, the hook, which was running towards the camera, interacting with the vendor,
+[13:37] which is the first rising action, rejection from the vendor being the first conflict, and then going to our first comeback, which was digging up the
+[13:45] seed, the beanstalk seed. And yeah, the short just continues just as planned.
+[13:50] And I just want to bring something to your attention about what we just created here. Within 2 hours, you saw me go from someone with zero experience in
+[13:58] this subject. But by applying myself and applying the right research strategies, we were able to create an extremely high-erforming piece of content. As you
+[14:06] probably figured, I did not select this content because it's something I'm interested in or I already know a lot about. I am creating content around this subject because it's lucrative.
+[14:16] Upload time.
+[14:19] It is now time to put everything we've just done to the test and upload our video. For titles, I just like to name it something relevant to the video. So,
+[14:26] I want to call this broke farmer versus hacker. What I usually like to do as well is just grab two emojis. There we go. Now, because this is our first
+[14:35] upload on our channel, we're going to try and help out the YouTube algorithm by just adding grow a garden. Now, for descriptions, I just like to rename the title. And because this is a YouTube
+[14:43] short, I'm also going to add a hashtagshorts. And there we go. So title and description is sorted. Now coming down into the other settings, we want to select that this content is not made for kids so we don't end up on YouTube kids.
+[14:54] For all of these other settings, we're just going to ignore them. Everything [music] set to default is fine. But for tags, we want to add some. So I'm just going to add some now. And there we go.
+[15:02] You do not need to go overboard with your tags. Just a couple is fine. Coming up. Everything looks good. And one thing I always do is just watch my short back
+[15:10] in case there's any issues. And yeah, no issues. So let's go ahead and now upload our first video. Okay, our video is now live. Let's hope that this time
+[15:19] tomorrow, this zero views is slightly higher.
+[15:23] Day two and let's check out how the shot performed overnight. It's been around 24 hours. I think it's been just slightly under. So, let's have a look at the
+[15:32] performance for the first time together right now.
+[15:35] 27,000 views. That is better than I thought we would do, especially, you know, it's only been just over 20 hours.
+[15:41] So, let's have a look at the chart. We were pretty flat for the first like 8 hours and then we got this big push here up to around 25,000 and [music] it has
+[15:49] slowed down, but most importantly, we haven't flatlined. We're still getting around 1,000 views per hour, which is great. And hopefully for the remaining 4
+[15:57] hours of this 24 hours, we get another push beyond just the view count. We did get almost a quarter of a,000 subscribers from this one video alone so
+[16:05] far. and I bring up a th000 subscribers because if I come up here and then come down to the earn tab, you will see that that is one of the first criterias to
+[16:13] start earning from YouTube ads. Now, obviously this channel won't be hitting that for the next 48 hours, but is a goal that we are keeping in our mind.
+[16:20] Let's come back to the content and go slightly deeper than just views and subscribers. If I come down to these metrics here, you can see that our swipe
+[16:27] rate is 61% which is not ideal. We usually want this number to be at around 80%. Because what this means is that each time our video is served to the
+[16:36] shorts feed, 60% of people stay to watch our video. Although considering that this is our first upload on a brand new channel, a rate like this is to be
+[16:45] expected. For this reason, it's extremely difficult to go viral on your first upload, no matter what niche you're uploading in. It is the only time
+[16:52] on YouTube where luck does come into the equation of getting results. And yes, there is luck involved on YouTube. But onwards from your second upload, there
+[17:00] are no excuses. I've got many examples of mine that I can show you of this exact discovery phase at play. For example, this channel here, which I did
+[17:08] run at around 1 and 1/2 years ago at this point. If I come into my shorts and I scroll all the way down, you can see on my first upload, I did achieve just
+[17:16] over 70,000 views. But on my second upload, after YouTube went through that initial discovery phase to find my audience, you can see that I did achieve
+[17:24] over 10 million views. So, if for whatever reason I was discouraged by this 70,000 views, I would have never seen 10 million views on my second
+[17:31] upload and then subsequently millions of views on every single upload after that.
+[17:36] So, don't be discouraged if your first upload doesn't have the best stats. But coming back over to the shorts performance now, even though our swipe rate wasn't ideal, when YouTube did find
+[17:45] our correct audience, we had an extremely high retention of 46 seconds as shown by this metric here of average view duration. Overall, very happy with
+[17:54] how we performed here. I'm just going to sit back now and I'll update you when I make the next key decision. Jack Craig Coaching. If you have been wanting to
+[18:02] start your own YouTube channel that generates you an income, you can get access to my one-to-one private coaching. Inside my coaching, I guide
+[18:10] you through the same process that you see in my videos for either long- form or short form content. I help you develop your own niche that is built for
+[18:18] growth and guide you through the ideation and execution of every single video you upload. Because this program is highly personalized and hands-on, I
+[18:26] can only work with a few people per month. Using my website linked below, you can learn more about my coaching and apply. And as you would expect with me,
+[18:35] I have verifiable results that my coaching actually works across both video and written testimonials. [music]
+[18:43] Day four, the views have started to slow down as we are now sitting at 30,000. As I mentioned though, seeing our video
+[18:50] struggling to perform is to be expected because this is our first video on a new channel. My plan now is to start creating our second short that should
+[18:58] allow our channel to go viral. I did more research on YouTube to find more high-erforming content that resonates well with our target audience. And
+[19:06] something kept coming up that I could not ignore. So, I've been researching about Grow a Garden because that is our focus currently. [music] But this new
+[19:13] game here keeps coming up and the growth on these videos has been insane. I am hesitant to pivot our niche this early into our channel, but I have noticed
+[19:22] something interesting on the channel that we've been using for inspiration. They've uploaded 22 videos in total.
+[19:27] Across those uploads, they have switched between three different games, and they were still able to maintain a strong baseline in views. I usually don't
+[19:35] recommend creators pivot their niche within their first five uploads because you don't want to have to go through that initial discovery phase again. But for our case, from what I've seen from
+[19:44] this channel here and my YouTube search, it seems that our target audience is interested in all games popular on Roblox, not just Grow a Garden. And the
+[19:53] best part is from my research, it seems that this new game follows a very similar premise to Grow a Garden that we are going to take advantage of. So I
+[20:00] ended up just taking our original story line and I was able to convert it back to the original structure of a conflict arc because a certain game mechanic of the new game made it possible.
+[20:10] Everything else stayed the same because we had already tested them and they had given us an extremely high retention. So I thought to myself, why change
+[20:18] something that is already working? With that story line down, I fed the general outline to ChachiPT and got it to produce the image prompts. Just like
+[20:26] previously, I adjusted each of these prompts and used assets to assist. This time around, I ended up generating all the images and videos simultaneously
+[20:35] while editing the video because last time there was quite a lot of downtime just waiting on generations. After all of that, I finished the short off with a
+[20:44] music track and exported it to my desktop. And from ideiation to completion, that video took me just over 1 hour to complete.
+[20:54] Day six. It's been two days since we finished the second video, and you're probably wondering why we have not uploaded it yet. As a rule, when
+[21:02] starting a new channel, within your first five uploads, you need to be waiting at least 48 hours in between each upload. After that time has passed
+[21:09] for each upload, check your real-time view candles on the right hand side. If you are still seeing consistent candles above 100 views per hour, hold off
+[21:18] uploading. But once those candles dip below 100 views per hour for more than 12 hours straight, that's your signal from the algorithm to post your next
+[21:25] video. And I'm not making this up either. I've tested it myself and I know what happens if you don't respect the algorithm. For example, on one of my
+[21:33] recent channels, things started to take off by my third upload. That video alone pushed past half a million views and gained over 7,000 subscribers.
+[21:41] Naturally, I was excited and I thought the momentum would carry over. So, I rushed to upload my fourth upload, but
+[21:49] instead of riding that wave, it completely flopped under 1,000 views. I even tried re-uploading it a few days later, but it still didn't move.
+[21:58] Meanwhile, that third short kept climbing and broke past 1 million views.
+[22:02] So, I went back to my original principle of giving your previous videos time to cool off before uploading again. And by doing that, when I finally published it
+[22:11] for the third time, it went viral. And it did not stop at 1 million views or 5 million views. It went on to achieve
+[22:18] over 13 million views. That is why it is so important to let your videos breathe instead of flooding the algorithm. Now,
+[22:26] I won't lie to you. We could have uploaded on the fourth day because by that time, our video had already dropped below 100 views per hour. But I really
+[22:34] wanted to make sure that you understood this principle. So, I've been dragging this out to get the point across to you.
+[22:40] So what I have done is prepared our second video that we created ready to upload. All the relevant fields have been populated just like I showed you on
+[22:47] the first day and we are now going to press publish together. And the video is now uploaded with an amazing zero views.
+[22:56] But of course that's because it's only been a few minutes since we uploaded. I am obviously hoping that our second video here can outperform our first
+[23:04] video in terms of views because as we were mentioning a few days ago, the only reason why we think this short did terribly was because it was our first
+[23:13] short on the channel. So, in my eyes right now, the sky is the limit with our second upload.
+[23:21] Day seven, our second video has been pushed to over 11,000 views and has gained us 100 subscribers. To date, this
+[23:28] short is outperforming our first video in terms of views because if I roll over the chart, you will see that within 8 hours and 25 minutes, we have gained
+[23:36] just over 11,000 views. And remember this number because when I come back to our channel, you will see that our first video in the same amount of time only
+[23:44] reached 6,000 views. So, our latest video is almost doubling our first video's performance so far. Now for the finer details, you will notice that our
+[23:53] retention and swipe rate is not available yet in this overview tab. But if I change it to our engagement tab, you will see some very positive metrics.
+[24:01] Firstly, as we expected, our swipethrough rate is finally above 80%.
+[24:05] Once again, we could not achieve a rate like this on our first video because our channel was in that initial discovery phase. On the flip side, for retention,
+[24:13] our average view duration is 38 seconds, which is fantastic because our video length is equal to 43 seconds. We were
+[24:20] able to achieve two comments and at face value they aren't the most positive. But if I come back to our content tab and I come across to our like to dislike
+[24:28] ratio, it is still at a very healthy amount. I do expect that coming into the next half of the first 24 hours and into the next few days that this video does
+[24:37] push beyond this flat line because in my experience when your video metrics start to look like this, it's only a matter of time before things start to go crazy.
+[24:46] Day nine. I know that we are beyond the first seven days, but all of the work was completed in the first seven, so the show is continuing. For a quick
+[24:54] check-in, the video hasn't really moved since the last update that I gave you, as we have only gained around 500 views.
+[25:01] I still don't believe, not even for a minute, that YouTube is done pushing this video just because the metrics remain so high. And while it is getting
+[25:08] me down that we haven't seen even one major push since the first 8 hours, I am reminding myself to remain positive [music] because on YouTube things can
+[25:16] take a turn for the positive almost instantly. Day 10.
+[25:27] I know you see that growth. That's exactly what we've been waiting to see.
+[25:31] What is interesting about this growth is that the swipe rate has risen by 2%.
+[25:36] This shows that as YouTube continues to push our video to more viewers, it's actually performing even better, which is a strong signal to the algorithm to
+[25:44] keep pushing the video. And it has been a consistent push so far for the last 14 hours. We have been hitting around 400
+[25:51] to 600 views per hour. And for a quick update regarding our first video, it's still a flatline just like [music] we left it. And for a wider update now on
+[26:00] our channel, we are now at just over 350 [music] subscribers. Let's hope that this growth continues as our second video continues [music] to perform. Day 12.
+[26:16] It's not as cool now when I do it, is it? We have now flatlined. In the past, I have had shorts go ahead and get millions of views from this point. So,
+[26:24] it is not the end of the world yet. What has happened [music] though is that YouTube has tested our short not once, but also twice. and it has taken data
+[26:32] from those first two pushes to assess whether our video is good enough to get pushed again. Now, as I've been telling you based on my intuition, these metrics
+[26:40] are high enough for YouTube to continue pushing our video. So, once again, I do believe that it's just a matter of time now.
+[26:48] Day 16.
+[26:50] It is a Sunday afternoon. I've been doing no work today, but I have seen something that has shocked me. Let me show you.
+[27:02] So you can see our channel has reached 600 subscribers but more importantly our second video which was struggling to
+[27:09] perform has reached just under 50,000 views. Now obviously this is not many views yet but if I come into our
+[27:17] real-time chart you will see how things have progressed very quickly. [music] The channel did peak in the evening at just under 8,000 views and since then
+[27:25] the views have started to slow down. But coming into the evening, I do expect these candles to pick up once again to around the 8,000 views per hour mark.
+[27:34] Looking at the view chart though of our second video, you can see those first two pushes, which was YouTube testing our video. And finally, around 8 hours
+[27:42] ago, we finally got pushed into the algorithm. And as you can see by that little gradient increase up there, we are still getting views. and this video
+[27:49] has not yet flatlined. If this has taught you anything so far, it's that you are rewarded if you have a clear strategy and you are creating
+[27:56] highquality content. So many people get YouTube wrong when they think that it's not fair or that YouTube will not reward them. You need to know that the
+[28:04] algorithm wants to reward your content and for it to go viral. Every day on YouTube, there are over 200 billion views on YouTube shorts. And if you
+[28:12] understand the basics of supply and demand, YouTube needs a constant supply of new content. So, if you just do a few small things right, you will start to
+[28:20] see results like this where you break away from the normality and start earning money from YouTube. It has been 48 hours since we last checked in and the video has now reached 80,000 views.
+[28:32] If I come into the video analytics, you can see the pattern of our video's performance so far where each day it's like another leg up where we have been
+[28:41] pushed consistently each day into the algorithm. For our swipe through rate and average view duration, they have both continued to remain strong despite
+[28:50] our video almost doubling in views. So once again, I don't think this video is going to slow down anytime soon.
+[28:58] Ideally, from this point, we would start creating our third video for this channel, but for the sake of this challenge, I'm going to let this channel
+[29:06] just ride it out. Final update. It's been a few days since we last checked in, and the video is now at 150,000
+[29:14] views, and we have gained 1,000 subscribers. Among the comments, I have had some people complain that the video was AI. I don't usually receive these
+[29:24] types of comments on my other AI channels and I've been running many for the last year. For example, I ran this channel here for 7 days as a private
+[29:32] experiment. It was an AI image story channel of football players and all of the comments were very positive and no
+[29:39] one really cared about the content being AI. And considering that that video did gain over 400,000 views, it wasn't like
+[29:46] it was a small sample size. And as another example, take my long- form channel that is completely AI generated.
+[29:53] It is monetized and all of the comments on this channel are probably the most positive I have ever had. This particular channel is one of my private
+[30:01] ones, but in a future upload on this channel, you will learn more about it.
+[30:05] After reviewing the negative comments, though, I do feel like the hacker conflict within the videos was too exaggerated. So, if you are going to
+[30:13] create AI content, try to keep the themes with what is realistic. If you don't, you run the risk of turning people away. And at that point, you are
+[30:22] probably creating something called noveltybased content, which loses its appeal very quickly. And I am sure recently you have seen these gimmicky AI
+[30:30] niches pop up and disappear as quickly as they became popular. Not to mention, it's practically impossible to build a
+[30:38] brand associated with these types of channels. So, you are honestly just wasting your time. Moving forward from here though, the channel is at a great
+[30:46] baseline to build from and with some adjustments to the hacker conflict, 500,000 views and beyond would be very realistic here going into our third
+[30:54] upload. And if you do want to leverage my experience to start your own YouTube channel and get it to the point where it does earn you an income, you can learn
+[31:02] more about my coaching using the link below.

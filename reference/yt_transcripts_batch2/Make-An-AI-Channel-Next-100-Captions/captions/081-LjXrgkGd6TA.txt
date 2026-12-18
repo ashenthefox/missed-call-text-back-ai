@@ -1,0 +1,456 @@
+The NEW Way to Do YouTube Automation With Claude (Full Course)
+Source: https://www.youtube.com/watch?v=LjXrgkGd6TA
+Batch position: 81
+Original rank: 131
+Status: collected
+
+[0:00] In one afternoon in January of this year, YouTube deleted 16 channels. Not demonetized, deleted, gone. Those 16
+[0:07] channels had 35 million subscribers between them. 4.7 billion lifetime views. The press estimated that they were pulling in about $10 million a year
+[0:16] in ad revenue. And every single one of them was a faceless automation channel. Now, here's the part nobody talks about.
+[0:22] In that same month, faceless channels, channels with no face, no camera, no studio, [music] they were still getting monetized. They were still getting sponsorships, still hitting a 100,000
+[0:31] views on videos made in a bedroom, including one of mine. I'll show you the analytics later in this video. So, the question isn't, does YouTube automation
+[0:39] still work? The question is, what did the channels that survived do differently from the channels that got deleted? And I can answer that in one
+[0:46] sentence. The dead channels used AI to remove the human. The channels that one used AI to multiply the human. That's
+[0:54] the entire difference. And this video is going to teach you the multiply version step by step using Claude from a blank Google account all the way to a
+[1:02] published monetized video niche ideas, channel setup, scripting, voice over, editing, including how to hire an editor
+[1:09] on Fiverr for the price of a pizza or edited yourself in an afternoon with a method that didn't exist 2 years ago.
+[1:16] Thumbnails, publishing, and by the end of the video, I'm going to show you something I have genuinely never seen another YouTuber teach. How to make
+[1:24] money from your channel on day one before monetization, before thousand subscribers, before any of that using Claude and a strategy that I've been
+[1:32] quietly using myself. I'll walk you through it click by click. Here's my promise. If you watch this whole thing, you will not need another YouTube
+[1:40] automation video ever. I built this to be the only one. No course to buy at the end. No DM me for the secret. Everything is in this video. And there is a catch.
+[1:49] But the catch is on you, not me. you have to actually do it. We'll talk about that at the end. One more thing before we start. Somewhere in this video in the
+[1:58] channel setup section, I'm going to show you a single checkbox. One checkbox that separates channels that get flagged from channels that don't. Most beginners have
+[2:06] never seen it. I'm not going to tell you where it is. You'll know it when we get there. Let's go.
+[2:16] Okay. Before I give you the steps, I need to give you the why. Because if you don't understand why this works, you'll quit the first time a video gets 40
+[2:24] views and it will. Everybody's first video gets 40 views. Mine got 11 and four of those were just me checking if the upload worked. So, let's talk about
+[2:32] [music] what happened to YouTube automation. Honestly, in 2023 and 2024, YouTube automation became a gold rush.
+[2:38] Somebody would find a script generator, a text to speech voice, a stock footage site, and a scheduleuler, and they'd upload three videos a day. same voice.
+[2:47] Same structure, same stock clip of a guy in a suit looking thoughtfully at a laptop. You've seen the guy. He's in every video. I'm pretty sure that man
+[2:56] has a bigger filmography than Tom Hanks at this point. And for a while, it worked because YouTube systems weren't looking for it. Then in July 2025,
+[3:04] YouTube quietly renamed a policy. The old rule was called repetitious content.
+[3:08] The new rule is called inauthentic content. Same rule, wider net. It now explicitly targets mass-produced templated [music] videos, the kind where
+[3:17] you could swap the topic and nothing else changes. And in January 2026, they proved they meant it. The 16 channels from the intro, 35 million subscribers
+[3:26] gone. Now, most creators looked at that and panicked. AI content is dead.
+[3:30] Faceless is banned. Wrong. Completely wrong. And I'm not saying that as an opinion. I'm saying it because YouTube said it. Faceless is a format, not a violation. Using AI is not a violation.
+[3:41] Plenty of monetized channels have never shown a human face. Kirkskazart has never shown a face. The Infographic Show
+[3:48] has never shown a face. Magnets Media, Astramm, Let me know, millions of subscribers, no face. What got the 16
+[3:55] channels deleted was mass-produced, not Faceless, not AI. So, here's what the crackdown actually did. Think about it like this. Imagine a farmers market. For
+[4:04] 2 years, 90% of the stalls were selling the exact same tomato. Same tomato, same price, same sign. Then one day the
+[4:11] market manager walks through and shuts down every stall that's just reselling the same tomato. Is that bad news for tomato sellers? For the copypaste ones,
+[4:20] yes. But if you're the one growing a slightly different, better tomato, congratulations. You just went from 90 competitors to nine. Your stall is
+[4:28] suddenly the most visible thing in the market. Same customers, same foot traffic, a fraction of the competition. That's YouTube automation right now.
+[4:36] YouTube cleared the shelf. The demand didn't go anywhere. The who's the guy in the suit videos went away and the audience that used to watch them is
+[4:44] still there, still hungry, still opening the app. And that's exactly where Claude comes in, but not the way you think. If you go to any AI and type, "Write
+[4:52] [music] me a YouTube script about the stock market, you're the guy reselling tomatoes." That is the templated content YouTube is hunting. But if you use
+[5:00] Claude the way I'm about to show you [music] as a research partner, a story editor, a script doctor, a shot generator, a hiring manager, an
+[5:07] affiliate strategist, all built around your taste and your decisions. You're the person growing the better tomato faster than you could alone. That's
+[5:15] multiply the human. That's what survives. Quick reality check because I promised you [music] the truth. Nobody can guarantee that you'll make money.
+[5:23] Anybody who guarantees it is selling you something. What I can tell you is that the requirements to get paid on YouTube are public [music] and they're lower
+[5:30] than they used to be. In 2026, YouTube partner program had two tiers. Tier one, 500 subscribers, [music] three public
+[5:37] uploads in the last 90 days and either 3,000 watch hours in the last year or 3 million shorts views in the last 90
+[5:44] days. That unlocks channel membership, super thanks, and YouTube shopping. Tier 2 is 1,000 subscribers and either 4,000 watch hours or 10 million shorts views.
+[5:55] That's when ad revenue turns on. Write those numbers down. They're the finish line. And I'm going to give you a way to make money before you reach either of them. That's the bonus at the end. But
+[6:04] you need to know where the finish line is. All right, enough why. Let's build.
+[6:13] Okay, this section is short, but it changes everything downstream, so don't skip it. Most people use Claude like a vending machine. Type a request, get a
+[6:20] result, close the tab, come back tomorrow, start from zero, and that's why their output is generic. Claude doesn't know their channel, their voice,
+[6:28] their audience, or what they've already made. We're going to fix that with something called a project. Step one, open Claude, go to projects, create a
+[6:37] new one, name it after your channel, or if you don't have a channel name yet, just call it my YouTube channel. We'll name it properly in chapter 4. Step two,
+[6:46] every project has a place for instructions. Think of it as a standing memo that Claude reads before every single conversation inside that project.
+[6:54] We're going to put your channel brain in there. Here's exactly what I type. Pause and copy this if you want. You are the
+[7:01] headwriter and producer for my YouTube channel. Everything we make must be original, researchbacked, and written in a natural spoken voice for narration.
+[7:09] Never produce generic or contemplated [music] content. Always ask me for my opinion or personal angle when a topic could use one. Prefer specific numbers,
+[7:17] real examples, and stories over vague claims. Assume the viewer is small but busy. That's it for now. We'll add the niche and audience later once we choose
+[7:26] them. Step three, and this is the one most people miss. Projects let you upload files and Claude uses them as reference in every chat. As you go
+[7:34] through this course, you're [music] going to drop things in here. your niche research, your channel description, your best performing scripts, your voice
+[7:41] notes. By video 10, Claude will know your channel better than your best friend does. And your best friend doesn't even watch your videos. Let's be honest, he liked one short in March and
+[7:50] that was it. Now, why does this matter for the inauthentic content thing?
+[7:54] Because a channel with a memory has a voice, and a voice is the single most obvious sign of a human behind the channel. When every script comes out of
+[8:02] the same brain with the same standing instructions, the same recurring jokes, the same opinions, that's a creator.
+[8:09] When every script comes out of a fresh chat with write me a video about X, that's a template. YouTube can tell, viewers can definitely tell. One tip,
+[8:18] inside [music] your project, create a chat called don't do this. And every time you notice something Claude does that you don't like, a phrase that you
+[8:25] hate, a cheesy sentence structure, an opener you're tired of, you tell it. And then you add that rule to the project instructions. Mine has a line that says
+[8:34] never start a sentence with in today's fast-paced world. Because if I hear in today's fast-paced world one more time, I'm going to walk into the ocean.
+[8:43] Everybody's world is fast-paced. It's not an observation, it's a symptom. And that's the setup. 5 minutes and every
+[8:50] prompt you run from here on out is smarter than 95% of the automation channels that got wiped. Now for the decision that matters more than all the others combined.
+[9:03] If you get this section wrong, nothing after it matters. You can have a Hollywood editor and a voice like Morgan Freeman's cousin, and you will still
+[9:12] make videos that nobody wants. And I need to introduce you to someone. His name is Kevin. Kevin's from Ohio. Kevin is going to show up throughout this
+[9:20] video. And every time he shows up, he's going to do the thing you should not do.
+[9:25] Kevin is not a real person. Kevin is well every one of us. In our first month, I've been Kevin. You will be tempted to be Kevin. Kevin watched one
+[9:34] video about faceless channels. He got really excited and started a channel about motivation. Just motivation. All
+[9:41] of it. Kevin's first video was 10 habits of successful people. It got 23 views.
+[9:47] 19 were Kevin. Here's why Kevin failed, though. Motivation is not a niche. It's a mood. Nobody wakes up thinking, "I need a channel about motivation." They
+[9:56] wake up thinking, "I'm 34. I hate my job. I don't know how to switch careers without going broke." That's a niche.
+[10:03] You notice the difference? One is a category. The other is a person with a problem. So, here's the method. Three gates. A niche has to pass through all
+[10:12] three of it or it's out. Gate number one is demand. Is there proof people already watch this? Not do I think people will
+[10:20] watch this. Proof. Here's how we get proof in about 10 minutes. Open YouTube in an incognito window so your own history doesn't pollute the results.
+[10:29] Search the topic, then filter by this month. Now, look for what I call outlers. Videos from small channels that
+[10:36] got big views. A channel with 4,000 subscribers and a video with 300,000 views is a flashing neon sign that says
+[10:44] the audience is hungry and the topic is underserved. Why small channel specifically? Because if a channel with 10 million subscribers gets a million views, [music] that tells you nothing.
+[10:54] Their subscribers did that. But if a nobody gets 300K, the algorithm did that. It found an audience and fed it.
+[11:01] That's the signal that you want. Now, here's the quad part. Take screenshots of five to 10 of those outlier videos.
+[11:08] The title, the channel, the view count, upload date, and drop them into your project with this prompt. Here are outlier videos in a niche I'm
+[11:15] considering. For each one, tell me what specific desire [music] or fear the title is targeting, who the likely viewer is, their age, their situation,
+[11:23] and their problem, and what the video is promising. Then tell me what these videos have in common that a beginner channel could replicate with a fresh
+[11:30] angle. What comes back is a map of the nich's psychology. You'll see that personal finance isn't one audience.
+[11:36] It's 20omes drowning in credit [music] card debt and 50year-olds panicking about retirement, and people who just got a raise and don't know what to do
+[11:45] with it. Three totally different channels hiding inside one word. Gate number two, money. Do advertisers and
+[11:52] products exist here? Two channels can get the same views and make 10 times different money. That's not a myth. That's RPM. Revenue per thousand views.
+[12:00] And it's driven by who's watching and what advertisers pay to reach them.
+[12:04] Finance, business, software, insurance, real estate, health. Advertisers pay a lot to reach those viewers. Prank
+[12:11] compilations, meme edits, kids content, they pay very little. And kids content has its own restrictions that will hurt you. But here's the gate most people
+[12:19] forget. Products. Are there things your viewer would buy that you could recommend that pay you a commission?
+[12:26] This becomes critical in the bonus section at the end because it's literally how you get paid from day one.
+[12:31] So we check it. Now the prompt for Claude for a channel aimed at the specific viewer from gate one list.
+[12:38] Number one, the categories of products or services this viewer actively buys.
+[12:42] Number two, whether those categories have affiliate programs, and number three, the typical price range. Rank the niche's monetization potential from 1 to
+[12:51] 10, and then explain why. If a niche comes back with, people don't spend money here and advertisers don't care, it doesn't matter how much you love it,
+[12:59] save it for a hobby. Kate number three, you can you make 50 videos here without hating your life. Here's the honest
+[13:07] truth about YouTube. Video one is exciting. Video 7 is where people quit.
+[13:11] Video 20 is where channels take off. So the question isn't can I make one video about this? The question is can I make
+[13:18] 50? And can means two things. One, do you have enough interest that you'll keep researching this on a Tuesday night when nobody's watching yet? Number two, can you bring an actual opinion to it?
+[13:29] Because opinion is originality. Opinion is what YouTube's inauthentic content policy can't flag because a template can't have one. You don't have to be an
+[13:38] expert. You have to be interested and honest. A channel about I'm learning to invest and here's what I'm figuring out beats a channel pretending to be a Wall
+[13:46] Street veteran every time. Viewers can smell a fake expert from across the internet. Kevin, by the way, chose luxury watches for his second channel
+[13:55] because he saw the RPM was high. Kevin has never owned a watch. Kevin checks the time on his microwave. Kevin quit at
+[14:02] video 4. Putting the gates together with Claude. Here's the full prompt that runs all three gates at once. Copy [music] this. I'm choosing a niche for a
+[14:10] faceless narration style YouTube channel. Here are five topics I'm interested in. Then you start to list them. For each, evaluate the demand,
+[14:18] what specific viewer with what specific problem watches this, and what evidence I should look for. Money, the advertiser
+[14:25] value, and product affiliate potential, scored 1 to 10, and sustainability. Can a beginner produce 50 original videos here? And what unique angles are available? Then recommend the top two.
+[14:36] And for each define the niche as a single sentence in the format, specific viewer who wants specific outcome but struggles with specific obstacles. That
+[14:45] last format is the whole game. Look at the difference. Fitness, that's Kevin.
+[14:50] Guys over 40 who want to lose the gut without wrecking their knees. That's a channel. Finance, Kevin. Nurses working night shifts who want to invest but have
+[14:59] no time to research. Channel. Next is tech. Kevin. Small business owners who want to use AI but don't want to learn
+[15:06] to code channel. That's a really good one actually. Somebody go take that.
+[15:11] Real channel examples so you can see the pattern. Let me show you this in the wild because you learn faster from real examples. Magnets media faceless
+[15:19] business documentary style. Not business specifically, but more of the rise and fall stories of famous companies told
+[15:27] like a thriller. That specificity is why it works. Astramm Faceless Space Channel. It's not just space
+[15:34] specifically. It's what would it actually be like to stand on each planet? One angle with hundreds of videos. Then practical wisdom. Another faceless finance channel, but not money.
+[15:45] Specifically, plain English personal finance for regular people with a calm, no hype voice. In fitness, you've got Yellow Dude, a huge channel built on a
+[15:54] very tight, recognizable angle and a consistent visual style. If you're in fitness, that's the kind of clarity you're aiming for. And later in the idea
+[16:02] section, I'll show you a trick where you can literally feed a channel like that into a tool and get better. Scored ideas out the other side. Hold that thought.
+[16:11] Notice what every one of these has in common. You can describe the channel in one sentence, and that sentence contains a specific viewer and a specific
+[16:18] promise, not a category. Homework for this chapter. Before you move on, one niche sentence written in the format above. Paste it into your project
+[16:27] instructions under a line that says our niche is. That's it. Just one sentence.
+[16:32] It'll take you 30 minutes with the prompts I gave you and it'll save you 6 months. Now, let's get you an idea that people actually click on. Here's a law.
+[16:41] I learned it the expensive way. I'll say it once now and I'll come back to it at the end because it turns out to be the most important thing [music] in this entire course.
+[16:53] A great idea with okay execution is a hit. A bad idea with perfect execution is a flaw every time. The idea does the
+[17:02] selling before the viewer has watched a single second. Patty Galloway, the strategist behind some of the biggest channels on the platform, has [music]
+[17:10] said in different ways that small creators spend 95% of their time on filming and editing when the real leverage is in the [music] idea and the
+[17:18] packaging. And he's right. A video is a title and a thumbnail that made a promise and then 15 minutes of keeping it. So here's the system. It's four parts. Part one, the outlier bank.
+[17:29] Remember those outlier videos from gate one? We're going to make that a habit.
+[17:33] Every week spend 15 minutes in incognito. Find five videos in or near your niche that massively outperform
+[17:40] their channel and screenshot them into a folder. That's your outlier bank. Over a month, you'll have 20 proven ideas.
+[17:47] Proven because the market already voted [music] with its views. Part two, the formal steel from outside your niche.
+[17:54] Let me tell you a story. There's a chef, this is a real pattern, I'm [music] just dressing it up, who couldn't get anyone to watch his cooking videos. How to make
+[18:02] lasagna. 200 views. Then he saw a video on a completely unrelated channel titled I ate at the worstrated restaurant in my
+[18:09] city. Millions of views. He borrowed the format. I cooked the worst rated recipe on the internet. The same lasagna, different frame. It did 400,000 views.
+[18:20] That's the format steel. You take a proven structure from another niche, cheap versus expensive, I tried X for 30 days, the rise and fall of or ranking
+[18:29] every, what nobody tells you about beginner versus pro, and you apply it to yours. Patty Galloway talks about this
+[18:36] exact move. A golf creator borrowing a comparison format from a totally different corner of YouTube and suddenly standing out. The prompt for Claude.
+[18:45] Here are 10 video formats that work [music] across YouTube. Paste the list above. My niche is then write the niche sentence. For each format, generate two
+[18:53] specific video ideas that use it in my niche. Make the titles concrete [music] with a number, a comparison, or a specific outcome. Skip anything generic.
+[19:02] Part three is the click test. Now you have a pile of ideas. Most are fine. A few are great. How do you tell? Well, here's the test. Would this title make
+[19:11] you click if it showed up next to a video from a channel you already love?
+[19:15] Because that's the reality. Your video doesn't compete in a vacuum. It competes on a homepage next to Mr. Beast and the news and a cat falling off the table. It
+[19:24] needs to win that fight. So, the prompt, here are 20 ideas. For each one, score it 1 to 10 on curiosity. Does the title create a gap the viewer needs closed?
+[19:35] Specificity. Is there a number, a name, a clear outcome, and stakes? Does the viewer feel they'll miss something if they don't watch? Rewrite the top five
+[19:43] titles in three variations each. One curiosity, one benefitled, one contrarian. Look at how the titles
+[19:50] change. How to budget becomes the budget that made me stop checking my bank account in fear. Same video, but one is a lecture, one is a story that you need
+[19:59] to hear. Part four, the title formulas that keep working. Steal these. Well, they're not mine. their YouTubes. I tried a thing for a specific time.
+[20:09] Here's what happened. Then add numbers and things I wish I knew before a situation. Why? Then a surprising thing
+[20:16] is actually the opposite of the expected. The add an adjective. The truth about a topic that nobody is talking about. A cheap thing versus an
+[20:24] expensive thing. Which is actually worth it. How a person or a company went from a low to high in time. Every one of
+[20:32] those has a built-in curiosity gap and a built-in promise. Feed them to Claude with your niche and you will not run out of ideas for a year. Kevin, meanwhile,
+[20:40] titled his fourth video vlog 4. Kevin does not have a vlog. Kevin has a screen recording of a stock chart. Vlog 4 got
+[20:48] nine views. Kevin's mom left a comment that said, "So proud." The honest limitation of this method, and why I'm flagging it now, here's what this manual
+[20:56] method can't do. It can't tell you with a number which of your 20 ideas is most likely to blow up. It can rank them by logic, but logic isn't the same as this
+[21:05] is trending right now in your niche with this exact framing. You'll still be guessing a little, I guess, for years.
+[21:12] I'll show you how I stopped guessing at the very end of this video because it changed my channel [music] more than any editing trick ever did. But you need the
+[21:19] fundamentals first or the shortcut won't help you. So, keep going. Homework for this chapter. 10 ideas scored, top three
+[21:27] picked, titles in three variations each, saved as a file called idea bank in your project. You now have your first three
+[21:34] videos planned before you even made the channel. Speaking of which, let's make the channel. And let's find that check box.
+[21:46] This chapter is the boring one that everybody skips and then regrets. I'll make it fast and I'll make it complete.
+[21:52] Step one, the name. Your channel name has three jobs. Say what the channel is.
+[21:57] Be easy to spell after hearing it once and not be taken. Give Claude your niche sentence and this prompt. Generate 30 channel names for this niche. Rules two
+[22:06] to three works [music] well. Easy to spell, no numbers, no underscores, hints at the topic or the viewer's outcome.
+[22:13] Works as a YouTube handle. Group them.
+[22:15] Five descriptive, five brandable or abstract. Five playful, five authority sounding, 10 wild cards. For each, write the one-s sentence tagline that would
+[22:24] sit under the name. Pick five that you like. Then go check the handle on YouTube. YouTube.com/youname and check [music] if the.com is
+[22:32] available. Even if you don't buy it yet, you'll want it later when the affiliate strategy kicks in. One warning, don't name your channel something so narrow it
+[22:40] traps you. Keto Recipes for Truckers is a great video. It's a claustrophobic channel name. Name the channel for the viewer, not the first video. Step two,
+[22:49] the account setup. Create a fresh Google account for the channel, not your personal one. You'll thank me when you hire an editor and need to give them
+[22:57] access. Go to YouTube, click the profile, create a channel, choose a custom name. This creates what's called a brand account, and it's what lets you
+[23:06] add other people as managers later without giving them your password. Turn on two-step verification immediately.
+[23:11] It's required for the partner program anyway. and a hacked channel with 800 subscribers is a very specific kind of heartbreak. Step number three, branding,
+[23:20] banner, profile picture, and the about section. You need three things: a profile picture, a banner, and a description. The profile picture is a
+[23:28] simple icon or a bold two-letter mark on a solid color readable at the size of a thumbtack. That's the whole spec. The
+[23:36] banner 2560x440 with the important stuff in the center. 1546x423.
+[23:43] safe zone because that's all that shows on mobile. Text on the banner should be your one-s sentence promise, not a slogan, a promise. New videos every Tuesday on what you do for the viewer.
+[23:54] You can make both in Canva in 20 minutes. If you can't design, just ask Claude. Write a design brief for a YouTube banner for my channel. Include
+[24:02] the exact text to display, the mood and color palette, three layout options described in words, and what to avoid.
+[24:08] Make it something a Canva beginner can execute in 20 minutes. the about description. Claude writes this in 10 seconds, but give it the right prompt.
+[24:17] Okay? Write my channel description.
+[24:19] First line, who this channel is for and what they'll get in under 15 words. Then two to three sentences on what makes it different. Then the upload schedule.
+[24:28] Then a line inviting them to subscribe.
+[24:30] Plain, confident, no hype words like ultimate or gamechanging. Step four, the settings that matter. Okay, here we go.
+[24:38] Settings. Channel. Basic info. Set your country and add 10 to 15 keywords describing the channel. Claude will give you those. The settings, the channel,
+[24:47] the advanced settings. Do you want to see this channel as made for kids?
+[24:50] Select no unless you are genuinely making content for children. Marking your channel made for kids kills the comments, kills personalization, and
+[24:58] blocks YouTube shopping. You get this wrong and you your own monetization.
+[25:03] Settings. Upload defaults. Put your standard description template in tags here once so every upload starts prefilled. It's a timesaver. Step five,
+[25:12] the checkbox. Here it is. This is the one from the intro. When you upload a video, in the details step, scroll down
+[25:19] to a section called altered content. It asks whether your video contains content that's synthetic or altered in a way that seems real. Realistic AI generated
+[25:27] voices, realistic looking generated scenes, that kind of thing. If you're using an AI voice that sounds like a real person narrating, and [music] in
+[25:35] this course you probably will be, you check yes. It adds a small label to your video and that's it. Now, why does this
+[25:42] matter so much? Because the channels getting hit in 2026 weren't just mass-produced. A lot of them were also hiding it. Disclosure isn't a penalty.
+[25:51] Disclosure is a shield. It's you telling YouTube in the language YouTube asked for, [music] "I'm using AI tools, honestly, in service of original
+[25:59] content. Every serious coverage of the crackdown says the same thing. AI assisted videos with disclosure and genuine human input stay monetizable.
+[26:07] The label costs you nothing. Skipping it can cost you the channel. Check the box every time. Move on. Step six, before
+[26:15] your first upload. One last thing, upload a channel trailer or the first video. Sure, but also write your first
+[26:22] three video titles and thumbnails into a coming soon playlist description. And set a realistic schedule. One video a week, not three a day. Three a day is
+[26:30] how you become one of the 16. Kevin uploaded 14 videos in his first week, all with the same stock footage, all with the same voice. All titled
+[26:39] motivation part and the number. Kevin got an email from YouTube. Kevin did not like the email. Channel's built. Now the part you're all here for, the script.
+[26:53] I want to be very direct about this chapter because it's the one where people cheat and cheating here is what gets channels deleted. The workflow is
+[27:01] not type the title into claude and copypaste the result. That produces the same script every other person typing that title gets. YouTube sees a 100
+[27:10] videos with the same bones and the same phrasing and it knows. The workflow is step six. It takes about 90 minutes for a 10-minute video and by video five, you'll do it in an hour. Here it is.
+[27:21] Step one, research first, script second.
+[27:25] Start with a research chat, not a writing chat. The prompt. We're making a video titled Then the title. Before writing anything, build me a research
+[27:33] brief. The five to seven most important facts, numbers, or events a viewer must learn. The two or three most surprising
+[27:40] or counterintuitive things about this topic. Not real examples or stories.
+[27:44] Real people, real companies, real events, no invented ones. The common misconception and what an expert would say the beginner gets wrong. Tell me
+[27:52] where you're confident and where I should verify. The last line matters. Claude will flag where it's unsure.
+[27:58] Those are the things you verify with a two-minute search. That's the human step. Do it. A wrong number in a finance video is how you lose the trust of the
+[28:06] exact viewer who'd have subscribed. Step two, add your angle. Now, before Claude writes a word, you add the thing no
+[28:13] template can produce. Your take. Type it in plainly. I think most people get this wrong because they're scared of X.
+[28:20] [music] Or here's what happened when I tried this. Or the thing that annoys me about every other video on this topic is why. One or two sentences and that's
+[28:29] enough. That opinion becomes the spine of the script [music] and it's what makes the video yours. If you don't have an opinion, go find one. Ask Claude.
+[28:38] Give me five contrarian or underexplored angles on this topic [music] that a smart viewer would find genuinely interesting. For each, tell me who
+[28:46] disagree and why. Pick one you actually believe. Don't fake it. Step three, the outline with retention built in. Now, we
+[28:53] built the skeleton, and we built retention into the skeleton, not as an afterthought. Using the research brief and my angle, outline [music] a
+[29:00] 10-minute narrated video, structure, hook, first 30 seconds. Open with the most surprising fact or a specific story moment. State the promise, and open one
+[29:09] loop that only closes at the end. Then, four to five sections, [music] each with a mini payoff, so the viewer gets value every 90 seconds. Mark where a pattern
+[29:18] interrupt should go. A story, a joke, a visual shift, or a question. End with the loop closing and a single clear call to action. Show me the outline before
+[29:27] writing. You review the outline. You move things. You cut the boring section.
+[29:32] This is the second human step and it takes 5 minutes. Step four, write it in a spoken voice. Write the full script
+[29:39] from this outline. The rules. Write for the ear, not the eye. short sentences, contractions, questions, natural rhythm.
+[29:47] Use you constantly. No headers in the narration, no phrases like, "In this video, we will explore or even without
+[29:54] further ado." Every 60 to 90 seconds, include a concrete example, a number, or a story beat. Include the visual notes
+[30:02] suggested, what should be on screen, and the target is 1500 [music] words. For a 10-minute video, that's roughly 14
+[30:08] to,600 words at a natural pace. Adjust up or down. Step five, the read aloud test. This step is where the real
+[30:17] quality comes from, and almost nobody does it. Read the script out loud.
+[30:21] Actually, out loud. Your neighbors will think you've lost it. Let them. Every time you stumble, that sentence is wrong. Every time you get bored, that
+[30:29] section is too long. Every time you think, "Wait, why is this here?" Cut it.
+[30:33] Mark those spots. [music] Then go back to Claude. Here are the lines I stumbled on or found boring. Paste them. Rewrite each one to be shorter, more spoken, and
+[30:42] more specific [music] where I marked boring. Either cut it or add a concrete example. Two passes of this and the script sounds like a person, which again
+[30:50] is the entire point. Step six, [music] the humor pass. Optional, but it's why people subscribe. You don't need to be a comedian. You need to be a person who occasionally notices something absurd.
+[31:02] Claude is surprisingly good at this if you give it a lane. Do a light humor pass on the script. Add three to five moments of dry observational humor that
+[31:09] a smart American audience would find funny. Relatable comparisons, self-aware aides, a recurring bit if one fits. No
+[31:18] puns, no dad jokes, nothing that slows the video down. Show me only the changes. If a joke makes you cringe, delete it. If it makes you exhale
+[31:26] through your nose, keep it. That's the whole editorial standard. The 1-hour version for when you're busy. Research the brief, your angle in two sentences,
+[31:35] the outline, the full script read out loud, fix and done. Save the final script into the project as video one final. Now, Claude has your voice as a
+[31:44] reference for video two. By video five, you'll notice the first drafts already sound like you. That's the compounding nobody tells you about. Kevin's
+[31:53] scripting process for reference was write a video about motivation. Enter, copy, paste. Kevin's script opened with,
+[32:00] "In today's fast-paced world, I need to lie down." A real example of the difference. Let me show you the same
+[32:07] topic two ways so you feel it. Template version: investing in index funds is one of the best ways to build long-term wealth. In this video, we will explore
+[32:15] the top five reasons why index funds are a smart choice for beginners. Now, the human version. In 2007, a guy named
+[32:23] Warren Buffett bet a million dollars that a boring index fund would beat a team of hedge fund managers over 10 years. He didn't just win. It wasn't
+[32:32] close. And the reason it wasn't close is the reason you're probably losing money right now without knowing it. Same information, one's a brochure, one's a
+[32:41] story with a hook and a loop. The second one came out of Claude, too, but only because the research brief had the real story in it. And I told it to open with
+[32:48] the most surprising thing. Same tool, different driver. Scripts are done. Now, let's give it a voice.
+[32:59] Two paths. I'll give you both. And then I'll tell you which I'd pick. Path A, your own voice. You do not need a studio. You need a quiet room, a closet
+[33:08] full of clothes if you can get one. The clothes eat the echo, and a USB microphone. Any well-reed USB mic in the $60 to $100 range is more than enough.
+[33:19] Record in a free program like Audacity or even the voice memo app on your phone in a pitch. Three rules. One, record standing up. You'll sound more awake.
+[33:29] Two, leave 3 seconds of silence at the start so you can grab a noise profile and clean the background hum. Three, if
+[33:36] you flub a line, don't stop. Clap once, say the line again, [music] and keep going. The clap makes a spike in the waveform that you can find while editing. Why bother with your own voice?
+[33:47] because your voice is the most unfable proof of a human that exists. It's the ultimate not inauthentic signal and
+[33:55] viewers bond with it. Path B is AI voice done properly. If you're not comfortable on a mic, and a lot of people aren't,
+[34:02] that's fine. AI voices in 2026 are excellent. The tool I'd start with is 11 Labs because it's the one that most creators use and it has a free tier to
+[34:11] test with. There are others worth trying. Hume's Octave and Fish Audio do interesting things with emotion, [music] but start with one and get good at it.
+[34:19] Here's the process that makes an AI voice sound like a narrator instead of a GPS. Step one, pick one voice and never change it. Consistency is identity. Step
+[34:28] two, go back to Claude and have it format the script for the voice engine.
+[34:32] Format the script for texttospech narration. Break it into short paragraphs of two to four sentences.
+[34:37] [music]
+[34:38] Add natural pauses with punctuation, eclipses, or hesitation. M dashes for emphasis, periods instead of long
+[34:45] commas. Spell out numbers the way a narrator would say them. 2007, not 20007.
+[34:53] Flag any words that a TTS engine might mispronounce and give me a phonetic version. Step three, generate in chunks,
+[35:00] not in one giant block, a paragraph at a time. If one sounds off, regenerate just that one. Adjust the stability and style
+[35:07] settings until it sounds like a person telling a story rather than reading a will. Step four, listen to the whole thing once at speed while doing
+[35:15] something else. If any line pulls your attention for the wrong reason, redo it.
+[35:19] And then [music] you already know, check the altered content box when you upload. Shield not penalty. Which path?
+[35:27] Honestly, if you can stand the sound of your own voice, use it. Cuz even if it's not professional, it's human. imperfect and human beats polished and synthetic
+[35:36] for building an audience that trusts you. I use my own voice all the time, which you're listening to right now. If you can't use AI and put the human
+[35:44] everywhere else, the research, the angle, the opinion, the jokes, the editing choices. Plenty of channels do exactly that, and they do it well. Kevin
+[35:53] uses a robust voice with the enthusiasm of a hostage video and then complained that his audience didn't connect with them. Kevin, buddy, there was no him.
+[36:04] All right, the voice is done. Let's put pictures on it.
+[36:12] This is the chapter that stops most people. So, listen carefully. You do not need to become an editor. You need to make one decision. Hire it out or do it
+[36:21] yourself the easy way and then follow a checklist. I'm giving you both checklists. Option one, hire an editor on Fiverr. Here's the exact process.
+[36:29] Here's the honest cost. For a 10-minute narration video with stock footage, motion text, and basic sound design, you can expect to pay somewhere in the range
+[36:37] of $30 to $100 for a good newer editor, more from an established one. Prices move, so check. Okay, but that's the
+[36:46] ballpark. And for most beginners, it's the best money they'll spend because it buys back 8 hours. Step one, search the
+[36:53] right thing. Don't search for video editor. Search faceless YouTube video editing or documentary style YouTube editing. You want people who already do
+[37:01] this exact style. Step two, look at three things in their gigs. One, do their samples look like the channels that you admire. Number two, reviews.
+[37:10] Read the three star ones, not the five-star ones. The three stars tell you what actually goes wrong. Three, response time and revisions included.
+[37:18] Step three, don't order yet. Message three sellers. Send them your script, your voice over, and ask two questions.
+[37:25] What's your turnaround for this? And can you show me one sample in this exact style? How they answer that message tells you more than their portfolio.
+[37:34] Step four, the brief. This is where Claude earns its keep. A great editor with a bad brief makes a bad video. The
+[37:41] prompt, write an editing brief for a freelance video editor for this channel.
+[37:45] Include the overall style. Name two reference channels that you have. Pacing rules, cut every 3 to 6 seconds. No clip longer than 8 seconds. Text on screen
+[37:55] rules, key numbers and names only. One font, B-roll guidance per section with specific search terms for stock footage.
+[38:02] Music mood by section, sound design notes, and a list of do not do items.
+[38:06] Make it a one-page document and editor can follow without asking questions.
+[38:11] Send that with the order. [music] Your first video with a new editor will need two rounds of notes, and that's normal.
+[38:17] By the third video, they know your channel. Give them the Fiverr order, the script with visual notes, the voiceover file, and the brief. That's the whole
+[38:25] handoff. Step five is the trial. Order one video first, never a bundle. If the first one's great, then negotiate a
+[38:33] monthly rate for four videos. Most editors will give a discount for steady work. Where do they get footage? Ask. Good ones have stock subscriptions.
+[38:42] Story Blocks, Invado, Art Grid, and free sources like Pixels and Pixabay. If they don't have one, that's a red flag.
+[38:49] Option two, edit it yourself the new way. An afternoon, not a semester. Now, the DIY route. Two years ago, this meant
+[38:58] learning a real editing program. Not anymore. Here's the new way, and I'll go step by step. The tool Cap Cut Desktop.
+[39:05] It's free, it's fast, and it has the features that used to require paid software. Auto captions, text templates, and a huge built-in stock library. There
+[39:14] are alternatives, but Cap Cut is where I'd start because a beginner can get a clean, watchable video out of it on day one. Step one, get your shot list from
+[39:23] Claude. This is the trick. Editing is slow when you don't know what should be on screen. So, we make Claude decide before you open the editor. Break the
+[39:31] script into a shot list. For every 1 to three sentences, give me the exact stock footage search term [music] I should type specific aerial city traffic night,
+[39:40] not city. the on-screen text if any max six words and whether this beat means a zoom a cut or a hold format as a table I
+[39:48] can work down from top to bottom now you're not editing you're following a recipe step number two import the voice
+[39:56] over then add captions drop the audio in use the auto captions feature pick one caption style and never change it that's
+[40:03] brand captions alone raise retention because a lot of people watch on mute on a bus pretending to work step three Lay
+[40:11] [music] in the footage from the shot list. Work down the table for each row.
+[40:15] Search the stock library inside Cap Cut or from Pixels and Pixabay, [music] which are free. Grab a clip, drop it over that section of audio, trim it. The rule, a new clip every 3 to 6 seconds.
+[40:26] Nothing on screen longer than 8 seconds.
+[40:29] That single rule is the difference between professional and PowerPoint.
+[40:33] Step four, add the text from the shot list. Big numbers, names, keywords, exactly what the table says, no more.
+[40:40] One font, one color, appear, hold, disappear. Step five, music and sound.
+[40:46] One background track, quiet. Think 15 to 20% volume under the voice. A whoosh on the biggest cuts. And that's it. The
+[40:53] first time you add a whoo, you'll feel like a real editor. Enjoy that. It fades. Step six, export [music] at 1080p, 30 frames per second. Done. Your
+[41:03] first one takes an afternoon. Your fifth one [music] takes 2 hours. the hybrid that most successful automation channels actually use. Here's what I actually
+[41:11] recommend and what most channels quietly do. Edit your first three videos yourself with the shot list method, not because it's the best output, because
+[41:19] you'll learn what you like, what pacing works, and what to ask for. Then hire the Fiverr editor. Hand them your three
+[41:26] videos as references, and your brief will be 10 times better. Editors love clients who know what they want. Editors quietly despise Kevin. Kevin
+[41:35] incidentally ordered a five video bundle from the first editor he found. Sent them no brief and got five videos of the man in the suit nodding at the laptop.
+[41:44] Kevin left a one-star review. The editor left Kevin a onestar review. It was the most drama Kevin had experienced since
+[41:50] the HOA meeting about the mailbox. Your thumbnail and your title are 90% of whether anyone clicks. So don't do them
+[41:58] last at midnight tired. Do them with the same care as the script. The thumbnail
+[42:08] The rules for a faceless channel thumbnail. One clear subject, three words, maximum of text, high contrast, and a face if you can get one. Even a
+[42:16] stock face, even an illustrated one, because humans look at faces. If your niche doesn't allow a face, use one big
+[42:23] object with an emotional cue, an arrow, a red circle, a before and after. Prompt for Claude. Give me five thumbnail
+[42:31] concepts for this video. for each the single visual subject, the one to three words of text, the emotion it should trigger, and why a scroller would stop.
+[42:40] Then rank them and tell me which one to make first. Then build it in Canva. 20 minutes, test it at tiny size. If you
+[42:47] can't read it at the size of a postage stamp, then redo it. The title, you already did this in the ideation chapter. Take your top variation. Put
+[42:55] the most important words first [music] because YouTube turnates long titles on mobile. The upload description, Claude writes it. First two lines are the hook.
+[43:04] Those are the only ones visible before show more. Then chapters with timestamps, then the links, then a short paragraph with the words written like a
+[43:13] human wrote it. Write the YouTube description line 1 to two, a hook sentence that makes them want to watch.
+[43:19] Then a time-stamped chapter list based on the script. Then a links section placeholder. Then one natural paragraph.
+[43:26] 60 to 80 words that mentions the topic's key phrases without keyword stuffing.
+[43:30] [music] Tags 10 to 15. Claw generates them. Chapters. Paste the timestamps.
+[43:36] Playlist add it to one. End screen. Link your next video and subscribe button.
+[43:41] And say it with me, the altered content box. The first hour move. When you publish, do two things immediately. Pin
+[43:49] a comment. We'll talk about what goes in it in the bonus section because it becomes a money machine. And reply to every single comment for the first two
+[43:56] days. YouTube reads engagement in the first hours as a signal about the video.
+[44:01] And viewers who get a reply from the creator come back. That's not a trick.
+[44:05] That's just being a decent host. Kevin scheduled his upload for 3:00 a.m. went to sleep and checked it 11 days later.
+[44:12] Kevin then asked a forum why the algorithm hates him. The algorithm does not have feelings, Kevin. The algorithm has never thought about you once. All
+[44:20] right, that's the full pipeline. The niche, the ideas, the channel, the script, the voice, the edit, and publish. If you stopped here, you'd know
+[44:28] more than most people who've been doing YouTube for a year. But you didn't come here to know. You came here to get paid.
+[44:40] Okay, this is the part I teased at the start and I want to set it up honestly because it only works if you understand why it works. Here's the [music] problem
+[44:48] with YouTube automation as everyone teaches it. You do all the work, the niche, the scripts, the edits, [music] and then you wait months for a,000
+[44:56] subscribers and 4,000 hours. During those months, you earn $0, and $0 is a very effective motivation killer. Most
+[45:04] people quit in the 0 zone, not because the plan was wrong, because nothing paid them to keep going. So, what if you could earn from video one? Not a lot.
+[45:13] Enough to prove it's real. Enough to keep going. You can. And here's how. The idea in one sentence. Every video you
+[45:22] make solves a problem. The people watching it are at that exact moment the most likely people on Earth to buy something that solves that problem.
+[45:30] Affiliate [music] marketing is when you recommend that thing and get a commission when they buy it. And YouTube lets you put links in your description and pinned comment from the very first
+[45:38] upload. No subscriber requirement, no partner program, day one. Now, most people who try affiliate marketing on
+[45:45] YouTube do it badly. They say links in the description and nobody clicks because [music] links in the description is not a reason to click anything. The
+[45:53] companion method fixes that and Claude does almost all of the work. The companion method. For every video, you create a companion, a free, genuinely
+[46:02] useful resource that goes with the video, a checklist, a template, a comparison table, a calculator, a step-by-step dock, something the viewer
+[46:10] would actually want to keep. And inside that companion naturally, [music] are your affiliate links to the tools the companion uses. Why does this work when links in the description doesn't?
+[46:21] Because you're not asking them to buy something. You're giving them something.
+[46:24] and the thing you're giving them happens to point to the tools that make it work.
+[46:28] It's the difference between a waiter saying, "Buy our wine." and a waiter handing you the recipe for tonight's dish that says, "Made [music] with this
+[46:36] wine." Let me make it concrete with an example, and I'll pick the fitness niche because it's [music] relatable. Say your video is the 20inut workout for guys
+[46:44] over 40 with bad knees. The companion is the bad knees workout card, exact exercises, sets, reps, and the three
+[46:52] pieces of equipment that make it joint friendly. That card is genuinely useful.
+[46:56] Someone would print it and stick it on the fridge. And the three pieces of equipment, resistance bands, a specific knee sleeve, and adjustable dumbbells,
+[47:05] affiliate links, everyone. The viewer gets a real thing. You get a commission when they buy the band. Nobody was
+[47:13] tricked. Everybody won. Step by step, the full tutorial. Step one, find your affiliate programs. Claude does the hunting. My niche is enter your niche.
+[47:24] List 15 products or tools that a viewer in this niche actually needs across price ranges. For each, tell me the most likely affiliate program. Amazon
+[47:32] associates for physical [music] goods, software programs through networks like Impact, Partner Stack, or Share a Sale, or digital product marketplaces like
+[47:40] ClickBank. Note typical commission ranges and [music] which programs are beginner friendly to join. Then you go apply. A few honest notes. Amazon
+[47:49] Associates is easy to join but requires you to make a few qualifying sales within your first 180 days to stay in.
+[47:57] So promote things people actually buy.
+[47:59] Software companies often approve small creators quickly because they want the traffic. Read each program's rules before you use links. Some have specific
+[48:07] disclosure requirements and you should follow all of them.
+[48:11] Step two, build the companion. 10 minutes Claude does it. Create a companion resource for the video title and the title. It should be a one-page
+[48:20] checklist [music] template comparison table, step-by-step guide that a viewer would genuinely want to save. Include the specific tools or products
+[48:28] mentioned, each with a placeholder for a link. Make it clean, scannable, and immediately useful. Add one line at the top explaining what it is and one line
+[48:37] at the bottom inviting them to watch the next video. Claude drafts it. You paste in your affiliate links where the placeholders are and done. Step [music]
+[48:45] three, host it somewhere free that also collects emails. This is the upgrade nobody does. Don't just link a Google doc. Host the companion as a free
+[48:53] download on a platform like Gumroad where you can set the price to zero and it collects the viewer's email in exchange. Now every download builds a
+[49:01] list [music] and a list is a channel that you own. YouTube can take it. An algorithm change can't touch it. Set it up once, 10 minutes. Every video after
+[49:10] that just gets a new free product. Step four, write the bridge into the script.
+[49:15] The part that makes people [music] click. This is the craft. Don't say link in the description. Say it the way you'd say it to a friend. At the moment in the
+[49:24] video where it's most [music] useful. In this script, find the two moments where a viewer would most want the companion resource. Write a natural one to two
+[49:33] sentence bridge for each. No salesy language that mentions the resource by name, says exactly what is in it, and says it's free in the description and
+[49:42] the pinned comment. Example bridge from the workout video. I put all of this on one page, the exercises, the reps, and
+[49:49] the three things I use so my knees don't hate me. It's free. It's in the description and the pinned comment.
+[49:54] Print it and stick it on the fridge. See how that's not an ad? That's a favor.
+[49:59] Step five, the pinned comment. Remember the pinned comment from the publishing chapter? This is what goes in it. First line, the companion named with the link.
+[50:09] Second line, your affiliate disclosure.
+[50:11] Something like, "Some links are affiliate links. I earn a small commission at no extra cost to you." This disclosure isn't optional. The FTC
+[50:18] requires clear disclosure, and being upfront builds more trust than hiding it ever could. The third line, a question to spark replies, "What's the exercise
+[50:27] you can't do anymore? I'll cover it next." Step six, the follow-up. This is where the money compounds. Those emails from Gumroad. Claude writes a short
+[50:36] sentence. Write a three email welcome sequence for someone who downloaded the companion name. Email one, deliver the resource. One tip they can use today.
+[50:45] Email two, 2 days later. The most common mistake in this topic and the tool that fixes it with a link. Email three, 4 days later. Recommend my next video and
+[50:54] ask one question to reply to. Warm, short, no hype. Plug those into any free email tool. And now every viewer who
+[51:02] downloads a companion gets three helpful emails, sees your recommended tools twice more, and comes back for the next video. That's a system. It runs while
+[51:10] you sleep. It runs while Kevin sleeps, which is most of the time. Why this works on day one specifically. Think about the math. A brand new video gets
+[51:19] 200 views. 200, that's not a lot. But if 5% download the companion, that's 10 people, 10 emails. If one of them buys a
+[51:28] $40 product at a 10% commission, that's $4. $4. I know, don't laugh. $4 from video one is infinitely more than $0.
+[51:38] And it's proof. It's the first time the thing you built sends money back.
+[51:42] Everyone who's ever built anything knows what that first $4 feels like. Now do it for $20. Now the videos are getting
+[51:50] 2,000 views instead of 200 because you followed the ideation chapter. Now the list has hundreds of people on it who've told you exactly what they struggle
+[51:58] with. You're not waiting for YouTube to pay you anymore. You're already paid.
+[52:03] YouTube's ad revenue when it comes is a bonus on top of a business that already works. Here are the rules so you don't blow it. Three rules non-negotiable.
+[52:12] One, only recommend things you tell a friend to buy. The moment you recommend junk for a commission, you've traded your audience for a few dollars and you
+[52:19] will never get them back. Number two is disclosure every time. description and the pinned comment. Number three, the companion has to be genuinely useful,
+[52:28] even if they never click a link. If it's just a page of links with the title, it's spam, and people know. Follow those three and you'll have something most
+[52:36] YouTube automation channels never get. A reason to keep going in month two. And I'm going to say the quiet part out loud. This is the method I use on my own channels. It's not theory.
+[52:52] Okay, you now have the entire execution machine. The niche, the channel, the script, the voice, edit, publish, and a way to get paid before YouTube pays you.
+[53:00] That's more than I had for my first 3 years. But I told you in the ideation chapter that I'd come back to the law.
+[53:06] So, here it is one more time because it's the thing that decides whether all of this works. Bad idea, perfect execution, flop every time. Great idea, okay execution, it's a hit every time.
+[53:18] The idea does the selling before the viewer has watched a single second. And I learned that the expensive [music] way. Years and a graveyard of videos
+[53:26] nobody wanted. Which is exactly why I have to show you this. This is my Think First AI channel. This video, how to make passive income with Claude. 100,000
+[53:34] views in 10 days. It's still climbing. I didn't find that idea scrolling Twitter at 3:00 a.m. Viruscope AI found it. It analyzed what's trending in my niche.
+[53:43] Scored every idea by virality potential.
+[53:46] And that one came back at a 100 out of 100. A perfect score. I saw the number and I made the video that night. Here's how it works. And it's free forever.
+[53:55] [music] The link is in the description and the first comment. You open it, you see a list of popular niches, or you type your own custom one. You pick and
+[54:02] it generates ideas and titles with a virality score. 90 and up are the good ones. And here's the newest feature, the one I told you to hold a thought about.
+[54:11] Take a screenshot of any channel's most viral videos. Remember yellow dudes and fitness? Upload it and viruscope studies what made those videos work. Then
+[54:20] generates ideas and titles that are even better. Scored 90 and above. Any niche, fitness, finance, cooking, or something only you'd think of. And it's not just
+[54:29] me. One of my subscribers, Alia, messaged me last week. First, I want to say, "Wow, your methods work wonders. I went live on the video about 30 hours
+[54:38] ago, and my shorts reached over 30,000 views. I was getting 1 to 3,000 before.
+[54:44] 30 hours from 1K to 30K. Come on, that's not an improvement. That's a different life. Hundreds of creators are using it
+[54:51] right now, filtering for scores of 95 and above. And their videos are blowing up because it's the same law. The right idea in front of the right audience at
+[54:59] the right time. It does the heavy lifting for you. You've got the execution half from this video. Virus scope is the idea half, the half that decides everything. It's free to try.
+[55:09] It's in the description. the pinned comment. Plug in your niche, filter for the high scores, and just look at what comes up. I dare you not to immediately start creating.
+[55:22] Let me give you the plan so there's no what do I do now? Week one, chapter 2 and three, set up your project, run the [music] three gates, write your one
+[55:31] niche sentence, set up the channel, and that's it. Don't script anything yet.
+[55:36] Kevin scripted first. We know how that went. Week two, chapter four and six.
+[55:41] Build your idea bank. Pick three. Script the first one with the six-step workflow. Read it out loud. Fix it.
+[55:48] Record or generate the voice. Week three, chapter 8 and nine. Edit it yourself with the shot list or brief of Fiverr editor. Thumbnail description.
+[55:57] Companion resource build. Publish. Pin the comment. Reply to everything. Week four, video two and video three. Faster
+[56:05] this time. You'll be shocked at just how fast you are. And at the end of 30 days, you'll have three published videos, an idea bank, a small email list, and maybe
+[56:14] your first $4, which again is infinite percent more than most people ever get.
+[56:20] Now, here's the truth about videos like this one. Most people who watch this will feel great for about maybe 20 minutes. [music] They'll feel like they
+[56:27] learned something, and they did. And then they'll click the next video and the next, and in 3 weeks, they'll be watching a completely different person again explain a completely different
+[56:36] method. and they'll feel great again for give or take 20 minutes. That's Kevin.
+[56:41] Kevin has watched 400 hours of YouTube tutorials. Kevin has published six [music] videos. Kevin knows everything and has done nothing. And Kevin is
+[56:49] extremely frustrated that knowing everything hasn't paid him yet. So, don't be Kevin. I love Kevin. Kevin is
+[56:57] me in 2021. But don't be Kevin. Here's what I'm asking you to do instead. And I'm asking, not pressuring, because it
+[57:04] only works if you choose it. Watch this video again. Not right now, tomorrow or this weekend. But this time, don't just
+[57:11] watch it. Do it. Open Claude in one tab and this video in the other. Pause at chapter 2 and make the project. Pause at chapter 3 and run the gates. Pause at
+[57:20] every prompt and actually type it. By the time you hit the end of this video for the second time, you'll have a channel, a niche, and a script instead
+[57:28] of a good feeling. That's a reason I put chapters on it. There's a reason every prompt is on screen. This video was built to be a checklist, not a show. It only is a show if you treat it like one.
+[57:40] Taking action is the whole thing. The information in this video is worth exactly nothing until someone does it.
+[57:46] And the people who do it are not smarter than you. They're not more talented. I promise you they're not. I've met them.
+[57:51] They just got to the end of a video like this [music] one. And instead of clicking next, they opened a new tab. So that's the deal. Virus scopes in the
+[58:00] description and the first comment. Go grab your ideas. Then come back here, hit play from the start, and build the thing while I talk you through it. I'll see you at the end of the second video.
+[58:10] That's where everything starts.

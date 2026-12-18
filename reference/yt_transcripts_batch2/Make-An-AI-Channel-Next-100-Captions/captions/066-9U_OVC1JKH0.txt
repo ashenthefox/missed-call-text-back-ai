@@ -1,0 +1,12 @@
+He Built This A.I. YouTube Channel in One Weekend
+Source: https://www.youtube.com/shorts/9U_OVC1JKH0
+Batch position: 66
+Original rank: 116
+Status: collected
+
+[0:00] His YouTube channel made $5,200 last month. Nobody filmed it. He grew up in a house where his family counted every dollar. Now the whole channel runs on AI
+[0:09] tools from idea to upload. So how does a Faceless channel pull that off? It started with one AI image tool, then
+[0:17] Claude, an AI chatbot. He feeds it a niche, and it hands back ideas people already search for. From those, Claude writes the whole script, the hook, even
+[0:25] the pacing. Then an AI voice reads it out in a clean, natural tone, and plain text prompts make the visuals and the
+[0:33] thumbnails, so the whole channel uploads on a schedule while he sleeps. Hiring a studio to build that system, $2,400 in 6
+[0:40] weeks. He set his first version up in one weekend, then let it run. Would you spend a weekend building this or pay a studio $2,400?

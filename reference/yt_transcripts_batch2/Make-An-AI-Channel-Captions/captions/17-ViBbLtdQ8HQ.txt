@@ -1,0 +1,16 @@
+How to make $8k/month youtube channel with Claude
+Source: https://www.youtube.com/shorts/ViBbLtdQ8HQ
+Status: collected
+
+[0:00] Most people don't realize that you can build a faceless YouTube channel that makes 8K a month with Claude and 11 Labs. One person ran this content system for only four months and just hit 8K a
+[0:07] month and he only spends three hours a week on it. A lot of people make this mistake when starting out. Don't pick a niche that you like. Pick one that pays.
+[0:13] A faceless finance channel with 500,000 views a month at $20 RPM nets you about 10K a month from just AdSense alone.
+[0:19] Whereas an entertainment channel only gets $3 to $8 per,000 views. This is the exact prompt that you should put into Claude in order to get a datadriven recommendation for which niche to choose instead of choosing random ones. It's
+[0:27] based on content repeatability, audience size, and monetization options beyond AdSense. Set up the content script system. You can automate script writing with Cloud, but the script system has to
+[0:35] be built correctly because Cloud can give a lot of bad scripts. This is the prompt that I use in order to generate the script system for every single video, and you can find it in my guide.
+[0:41] It tells Claude to write a hook that creates a pattern interrupt in the first 30 seconds. Use open loops to tease the payoff early. Write in spoken English and not essay English. Include pause
+[0:49] markers and visual tags for every scene, and ends with a soft CTA. This replaces a $200 script writer and also gives you thumbnail options and title options to use which you can put in Nano Banana
+[0:57] Pro. This is the exact pipeline that I use. Claude [music] writes the scripts 11 Labs for the sound and voiceover.
+[1:01] Caput and Cam assembles the video with stock footage from pixels. Claude then writes the title, description, tags, and chapter markers with this prompt. Use TubeBuddy or VidQ for keyword check.
+[1:09] Post one to two videos for the first week and then three to four videos after warping up the count. By month four, you should be adding in affiliates and sponsorships. One [music] faceless channel at 600,000 of views a month at
+[1:18] $18 RPM. pulls $10,800 a month from just AdSense alone. I made a step-by-step guide with the exact prompts in order to build this out. Just comment video and I'll send it to you.

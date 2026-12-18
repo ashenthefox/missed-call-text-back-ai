@@ -1,0 +1,72 @@
+How To Beat YouTube’s NEW AI Rules in 2027 (For Faceless Channels)
+Source: https://www.youtube.com/watch?v=m_KLkOb2bSQ
+Rank: 87
+Status: collected
+
+[0:00] For the last 6 months, YouTube has been using a secret system called S-CTS to hunt down faceless AI slop YouTube
+[0:09] channels, which, you know, that sounds like good news. But the problem is that there was too much collateral, meaning a lot of YouTube channels that didn't deserve it ended up getting hit as well.
+[0:17] In late November of 2026, Google released the papers showing the results, the numbers, and essentially how this system works. Now, here's how it works.
+[0:25] Google said that the system gathers about 16,000 YouTube channels every single week. The first thing it does is that it checks your scripts, then your
+[0:32] video's audio, then your titles, and your video's description. Oh, and it also checks how often you upload.
+[0:38] Anyways, it uses all of this information to then write a small paragraph, a little summary about the meaning of your channel. So again, if you're using the
+[0:46] same script prompt that has the same story and emotion behind it, you're going to get heads because that summary is going to pile you with 50 other
+[0:55] YouTube channels that are doing the same thing. Now, here's the crazy part.
+[0:58] Google also revealed what this paragraph consists of, like what it contains. So, a summary of your channel is going to include things like what you're actually
+[1:06] saying in your videos, the words that stand out in your titles and your descriptions, how often you upload, and even how fast a brand new YouTube
+[1:14] channel starts posting videos. They call it nonhuman highfrequency publishing.
+[1:20] But that's not all. It gets crazier because once it batches the 16,000 channels and it has summaries for them, it moves on to phase number two, which
+[1:27] is deciding if you get demonetized [music] or not. Now, I know what you're probably thinking. Okay, well this takes you to the human reviewer. No, they said
+[1:35] that a tuned Gemini 2.0 flash model is what reads and decides what to do with your channel. [music] Now, here's the craziest part. According to Google's own
+[1:44] numbers, this system has been running for about 6 months [music] now. And about 74% of the YouTube channels that
+[1:52] Gemini reviewed and rated in that phase 2, they were handled [music] automatically, meaning that not a single human reviewed it. I mean, there was
+[2:00] literally a box in their flowchart that said, "Skip human review plus apply AI slop label." And then they proceeded to
+[2:06] brag that this new system saves over,00 hours of human review every [music] single week. So, if Gemini/ the machine
+[2:14] isn't sure if it should demonetize your channel, well, there's a 26% chance that a human's going to review it for you, which I don't know how you guys gamble, but I don't like those odds. Now, the
+[2:23] easiest solution to this is stop using the same prompt. Make sure that every single script that you create makes sense depending on the emotion and and
+[2:30] and what your video is about. The easiest thing that you can do is just tell AI to interview you about the topic that you're writing about. That's how you're going to give your own personal
+[2:39] perspective. Or of course, just [ __ ] write the script yourself. Break the cycle, right? Instead of instructing it to write a script, instruct it to help
+[2:46] you write the script. That's what your prompt should be. Now, hearing this for the first time, you're probably thinking, "Okay, well, this is a good idea. This is for sure going to limit
+[2:54] the amount of AI slop on the platform, which yes, it's true, but at the same time, it's also going to risk a lot of people's channels. And that's because 90% of people that have started a
+[3:02] Faceless channel within the last year or in the future are in danger of being demonetized or not getting monetized.
+[3:09] And that's because of all of these AI gurus. Listen, I've been doing YouTube since 2018. I never dropped a course or a community or publicly showed my face
+[3:16] until late 2024. I knew almost everybody in the Faceless game at that time. Like actual people that did Faceless channels. And of course, you had your
+[3:24] gurus here and there. Personally, I never spoke to any of them or knew them.
+[3:27] But nowadays, there's thousands of gurus, people I've never even heard of.
+[3:31] It's people repeating information that they hear. These are people that have never started a YouTube channel in their life. But for example, there's a pretty big YouTube guru who literally just
+[3:40] repeats my videos word for word, just in Spanish. There's people on platforms like Instagram, Tik Tok, and Twitter or X that wait for me to post and then
+[3:48] literally remake it themselves, but with their face. And the majority of these gurus are teaching people to find the most popular competitor or a competitor
+[3:56] that is getting millions of views a month, reverse engineer their video scripts with Claude, and just use that forever for your scripts. Well, when
+[4:03] this new system S-CTS writes little summaries for entire niches of people just copying each other, and Gemini sees that, it's going to cause massive demonetization waves.
+[4:15] This is not going to stop. And here's the danger of this. This new system is not nearly perfect because it's it's still demonetizing a lot of people that
+[4:23] do not deserve it and that are clearly different. It doesn't know how to differentiate between someone who started it and people that are copying
+[4:30] it. So, the more competition you have, the worse it is for you as of right now.
+[4:34] I do believe that they're going to fix this in the future. Either they're going to make a lot of changes to it, or they're just going to lower the possibility of it detecting a lot of
+[4:42] channels at scale. I've been telling you guys to start YouTube channels on literally anything. This is not hard.
+[4:46] This is not a complicated business model. You do not have to copy someone else's script. And people are like, "Okay, well, I can't think of a niche.
+[4:52] How do I come up with a niche?" It's like, dude, you can do anything. I saw a faceless channel that was getting millions of views a month posting about AC units like air conditioning and it's
+[5:01] like who the [ __ ] is watching that? I I don't know but it had millions of views.
+[5:04] And again, Google Gemini, they want information gain. So here's the rule.
+[5:09] Target niches that no matter how boring or how irrelevant you think it is, if it does not exist in video format, aka there's nobody else on YouTube posting
+[5:18] about it, that information is fresh to Google, to YouTube. That is called information gain. Anything that is not in video format, that is what you want
+[5:25] to target. The next thing you want to do is be a brand. You want to have off-platform presence, meaning Twitter, Instagram, have your own website, like
+[5:33] everything has to be branded. Like if you are a media company, stop moving like a YouTuber, especially if you're doing faceless. The only thing you have is off-platform presence and your brand.
+[5:42] And the main thing is that you all need to slow down. The number one question that I've always gotten is, why am I teaching this and why didn't I just start a million YouTube channels? And
+[5:50] here's the answer. Before ChatGPT, before 11 Labs, I had to hire a script writer, a voice commentator, a video editor. It would cost anywhere between
+[5:59] $70 to $80 per video. Sometimes I would get them for $60 if I was giving bulk orders. So, it was very expensive and way more riskier than it is today to
+[6:07] start multiple channels. But when AI came out, you know, it was just like the competition, so many people copying you, and it was so easy to do that it just
+[6:14] kind of became this thing that you would procrastinate on. You know, sometimes I go through phases where I'm like, "Okay, I'm starting three YouTube channels this month, you know, kind of testing myself
+[6:22] or I'm doing a case study for my school community." And I do it, but I think seeing so many little operations and little teams start, you know, 50 YouTube
+[6:30] channels and they're spamming one video every single day knowing that they have like some open- source or their own local model that's helping them create videos. I just kind of saw that and I
+[6:39] was like, "Yeah, [ __ ] that." You know, I'm just going to stay with the YouTube channels I already have instead of trying to, you know, compete. Because for example, my YouTube channel about
+[6:46] sculptures, and I've showed it on this channel before, I was the first YouTube channel to post faceless content about [music] sculptures. The closest thing there was at that time was like the
+[6:55] history channel and they had like 2-hour documentaries. Well, when I started posting videos on it, my second video blew up and it got like 1.8 million
+[7:02] views or 1.6, something like that. A few days later, a bunch of competitors came out of nowhere and were literally ripping off my thumbnails, my [music]
+[7:09] ideas. There was a few that were just reorganizing the paragraphs of my scripts. And it's like, guys, this isn't going to work. And of course, there's
+[7:16] lowquality people in every business model, but listen to me and slow down.
+[7:20] Yes, you can make money in this business model, and you can make money very fast.
+[7:25] But the old way of doing it, where you rewarded people's video scripts and just posted it on yours and got millions of views, that's dead. That doesn't work
+[7:32] anymore. It's too risky. I'm aware that it might not seem like the most attractive thing ever where when I speak about net information gain, creating
+[7:40] your own niches, everything I teach in my school community, but I promise you that that is the closest, safest thing that you're going to find out there. At
+[7:47] least nowadays, dude. Everyone's laring off of AI. People are trying to figure out how to do the simplest task with AI just so they could post a YouTube video
+[7:55] on it and sell you something. Yeah. I guess the shortest version of this video was I told you so.
+[8:01] I told you so. Over a year ago, I told you guys that this was going to happen.

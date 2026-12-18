@@ -1,0 +1,15 @@
+How to Create FACELESS YOUTUBE VIDEOS With AI for FREE (2027)
+Source: https://www.youtube.com/shorts/RgsZ7aFDxkg
+Batch position: 15
+Original rank: 65
+Status: collected
+
+[0:00] This is how to create a faceless YouTube channel in under 60 seconds. So, you're going to want to find a niche. For this
+[0:07] example, I'm going to select the uh finance niche. This is a super popular one. So, you're going to want to grab a screenshot of your desired video style.
+[0:16] Go to chat GPT. Give it the screenshot.
+[0:19] Tell it to create multiple storyboards of landscape illustrations and create the video. Give the video subtle zoom
+[0:26] and lateral motion to give the static images life. Also apply a transition.
+[0:32] Once it creates a video, ask it to generate the timed captions and narrations in SRT format. Open the video
+[0:40] and captions into Cap Cut. Do the texttospech function on the captions.
+[0:46] You now have a completely unique video generated for free with AI. You can make as many amendments as you want to make
+[0:53] it polished. Make sure you like and subscribe to my channel for more awesome tips. See you in the next one.

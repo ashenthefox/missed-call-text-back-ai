@@ -21,3 +21,10 @@ Never upload mayor-farts or creeper shorts without explicit go; never upload Cha
 - Reject: clip compilations, mass re-uploads, multi-channel warm-up tricks, stock-clip filler. Transcripts live in reference/yt_ai_income_transcripts/.
 
 ## UPDATE 2026-12-18 (user decisions): ShoeBilly slot 2 job DELETED (one short/day, slot 1 only); cloud backup compiles DELETED; daily decision job DISABLED (trig_01AxXV3xBGm3VT7e2ik61k2o) because the in-chat AM/PM compile now does the full decision analysis. Cadence rule: ONE ShoeBilly Short/day; add a second slot back only after a confirmed 5x breakout and usage headroom. Cloud jobs left: slot 1 (05:23 ET), Ashen make (08:03 ET), stats 19:17 ET, compare 20:47 ET. Two cloud runs failed on 12-17 with USAGE_LIMIT_REACHED (backup compile, Ashen make): do not loop retries.
+
+## UPDATE 2026-12-18 (batch 2 transcripts, 341 videos; reports/2026-12-18_transcripts_batch2_analysis.md)
+- Added MEASURED FINDINGS PART 4 (rules 17-26) at the top of state/topic_queue.md. Package B (rules 17-22: first-frame gate, length-tier gate, story spine with a doubt beat, one opinion line, novelty check, metadata alignment) starts with the next Short on 12-19. Prove or kill with the same machinery: post-package median of 5 Shorts at 72 h at least 1.5x the Stop Signs/Power Lines/Storm Drains group, or Studio viewed 70%+.
+- VERIFIED: YPP changes on 2027-02-01 (8,000 watch hours or 20M Shorts views for new entry; 10M Shorts views per 90 days to earn from Shorts). Shorts revenue is not the goal. Goal = 1,000 subs plus a long-form route; plan the 3-5 min long-form test right after the first confirmed 5x breakout.
+- Test T2: one 38-45 s story-spine Short on ShoeBilly after the 72 h verdicts. Keep 40 s if average viewed 80%+.
+- Rotate script shapes (riddle, myth-bust, who-made-this, what-if). Check novelty (rule 21) in every make report.
+- Transcripts stored in reference/yt_transcripts_batch2/ (MASTER_INDEX.csv). Not adopted: warm-up, buying channels, multi-channel tests, friends-for-views.

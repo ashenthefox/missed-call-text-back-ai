@@ -1,0 +1,164 @@
+Lazy AI Videos Making People RICH
+Source: https://www.youtube.com/watch?v=qcPYkXt9cyg
+Batch position: 52
+Original rank: 102
+Status: collected
+
+[0:00] Can I show you the surprisingly lazy way that people are creating monetized videos for YouTube that are made 100%
+[0:06] with AI that you can create using just one prompt? And can I show you this exact prompt that I've created so that you can copy and paste it and use it,
+[0:14] too? Well, that's the challenge I've set myself today. But just a quick warning, what I'm about to show you is so crazy that I actually think it's going to be a
+[0:23] bit controversial because frankly, not everyone likes the idea that you can create a monetized viral video fully automated with AI. So, if this sort of thing offends you, you've been warned.
+[0:33] Okay, so then let me show you what the videos that we're going to be creating with one prompt are. It's these niche background music videos. These types of
+[0:42] videos have been super popular with AI creators for a few years now, and it's for three reasons. First, as I'll show you, these are eligible for monetization
+[0:49] despite being fully made with AI. And secondly, because there is so much demand for these from viewers, brand new channels making these types of videos
+[0:57] are able to get monetized crazy fast within weeks. And thirdly, they're just insanely popular. Videos in this niche
+[1:04] can go from zero to over a million views fast. For example, check out this AI channel here. It's very new, just 1 and 1/2 months old as of me filming this
+[1:12] video. You can see it's in the study lowfi background music niche. And take a look, if we pop it into SocialBlade, you'll see that in the past two weeks,
+[1:20] the videos have begun going viral, estimated to now be earning up to $3,000 per week. And check out this AI music channel here. It's in a similar but
+[1:28] different niche. It's what you would call the lockin niche, as in it's for people who want to listen to music to increase their productivity. And well, this channel is also pretty new. It's
+[1:37] just 2 and 1/2 months old as of me filming this video. And check it out. It too is also estimated to be earning up to $35,000
+[1:45] per week. But if you want to see something really crazy, take a look at this channel here. With Christmas just around the corner, this channel was
+[1:53] recently created featuring AI jazz music. It's also about 2 and 1/2 months old as of me filming this video. And as you can see, in the past 2 weeks, it's
+[2:02] gone massively viral and is currently estimated to be earning up to $15,000 per week. Wow. As I said, it's kind of
+[2:10] crazy, but truthfully, I'm not that surprised that these channels are doing so well because I love these channels. I pop these videos on my TV all the time
+[2:18] because they let me change the room vibe to whatever mood or season I want. It's awesome. However, whenever I discuss the fact that AI music videos like these are
+[2:26] earning money on YouTube, I'll get a bunch of people say, "But wait, I thought AI videos can't be monetized." Because ever since last year, people
+[2:34] started spreading fake rumors on places like Reddit saying that YouTube is demonetizing videos made with AI. But this rumor is and was false. And
+[2:43] actually, I can prove that AI music channels can be monetized. And it's because of a little trick I call the fan funding trick. Because you see, once
+[2:51] your channel becomes eligible for the YouTube monetization partner program and you join it, you don't just get access to earning money through ads. You also
+[2:59] get access to earning money through optional fan funding features such as adding a thanks button where viewers can tip you to say thank you or adding a
+[3:06] join button that lets you add a paid channel membership program or adding in tags to products that people can go buy online with referral links such as adding Amazon associate links.
+[3:16] Basically, what this means is that if you see a channel using any of these fan funding features on any of their videos, then you know they have to be in the
+[3:24] YouTube partner program and be monetized. otherwise they wouldn't have access to these features. And as you can see, all three of the new channels I showed you earlier at the start of this
+[3:32] video have a video that features at least one fan funding feature. One is using YouTube shopping tags and the other two have turned on the thanks
+[3:40] button, which means we know all three of these channels are in the partner program and are monetized. Nice.
+[3:45] However, do keep in mind using fan funding features is optional. So, not all channels choose to turn it on. And in fact, most creators I know don't
+[3:54] because understandably most viewers don't want to give their hardearned money to YouTubers, which is absolutely
+[4:02] fair enough. However, this is still a pretty useful trick to know if you want to check to see if a niche can actually be monetized. Because usually, even if
+[4:10] most channels don't use these features, if a niche can be monetized, at least some creators will. So before you enter into a video niche if you want to check
+[4:18] that it's eligible for monetization, you can open up a bunch of channels within it and see if any of them are using features like the join button, thanks button, or YouTube shopping features.
+[4:27] However, I totally get why people are confused about whether AI music videos can be monetized or not. After all, as I said last year, false rumors started
+[4:35] spreading on places like Reddit stating that YouTube was going to demonetize all AI videos. And it became so widespread that YouTube even had to make an FAQ
+[4:44] post stating it wasn't true and that videos that meet their policies, AI or not, can be monetized. Basically, it doesn't matter whether it's a human or
+[4:52] it's an AI that makes a video. If it meets their policies, it can be monetized. And the flip side is also true. Whether it's a human that makes a
+[4:59] video against YouTube's monetization policies or it's an AI, the outcome is the same. That channel will be demonetized. However, as I'm sure you
+[5:07] can imagine, a lot of slop and spam channels use AI since it's fast and cheap. So, a higher proportion of AI channels get demonetized. But that's not
+[5:15] because AI was used to make it. It's the content they chose to create with the AI that got them demonetized. YouTube also
+[5:22] confused people even more recently by announcing that AI music was no longer eligible to earn from premium and subscription royalties in their music
+[5:30] app. They said they plan to set this money aside to reward human-made music.
+[5:35] And honestly, for better or for worse, this is actually kind of irrelevant because most people don't listen to AI music through the YouTube Music app.
+[5:42] They put these videos on their TV using YouTube's main app as background ambience. And the way YouTube videos on TVs are monetized is of course through
+[5:51] ads, which have not been impacted by this change. Like, I checked it out and in the past year, just 2.3% of my earnings on YouTube came from subscriptions. Over 97% came from ads.
+[6:03] But anyway, I digress. Let's go ahead and make our own AI music video. And to do that, I have spent my tokens creating
+[6:11] what I think is the perfect prompt. And well, here it is. You can pause the video and take a screenshot of this prompt and get an AI to turn it into
+[6:18] text for you. And as you can see, the AI will do multiple things with it. Firstly, it'll generate your songs.
+[6:23] Then, it'll create a 10-second animation that is a seamless, perfect loop to use throughout the entire video. And then finally, it will edit the video
+[6:31] together, even adding in crossfades between the songs. And it will provide you with the final video file ready for you to upload. And so, as you can see, this is actually quite a complex prompt.
+[6:42] Your AI is going to need to be able to do multiple tasks autonomously to do this. So, I recommend giving this prompt to an AA agent to get the best results.
+[6:51] So, if you prefer Chat GPT's agent codeex or you prefer Gemini's agent, Spark, you can try them if you like. But I'll be honest, I get the best results
+[6:59] these days with Claude. So, I'll be using Claude's webbased beginnerfriendly AA agent, which is called Co-work. This is available on all paid plans,
+[7:08] including the cheapest. You just open up a Claude account that is on the pro plan or higher, and you ask it to switch into its CoWork AI agent mode. Then you just
+[7:15] copy and paste this prompt, modifying it to your video niche, which I'll show you how to research and choose later on in this video. And then you can just sit
+[7:22] back and let it work its magic. Not only will Claude generate the songs and your looping background for you, but it will edit them together into a full video
+[7:30] from start to finish. As you can see, it took just 28 minutes for it to create a 62inute music video for me. I asked it
+[7:38] to theme it around a trendy niche that I've seen a lot on YouTube lately, which is modern Japanese architecture combined with jazz music. And as you can see, it
+[7:47] did an amazing job. So, we'll give it a quick watch and a quick listen so that you can see it for yourself.
+[7:56] [music]
+[8:05] [music]
+[8:09] [music]
+[8:18] [music]
+[8:23] Like seriously, isn't that just stunning? I mean, check out that looping video. Not only is the cherry blossom tree gently moving, but the reflection of it in the water is moving, too. Wow.
+[8:34] It's a really niche, subtle animation, which I think is perfect for having on in the background of your house. And the music is fantastic, too. And it also
+[8:42] features something that's actually quite complex, which is crossfades. A crossfade is when during video editing, you or an AA agent lower the volume of
+[8:50] one song while increasing the volume of the other song to blend them together.
+[8:54] For example, here's how two of the songs that Claude made for me sound without a crossfade.
+[9:03] [music]
+[9:07] See, you just kind of have this weird silence between the two different songs.
+[9:11] Whereas, here's how it sounds in my video with Claude's crossfade editing.
+[9:23] [music]
+[9:25] So, yeah, this prompt works insanely well. I have spent a lot of time playing around with it, spending tokens and credits to get it right. So, I hope that
+[9:33] it will help you make your own videos too. And before anyone points this out, no, this isn't the cheapest way to make
+[9:40] AI music videos. The cheapest way would absolutely be if you yourself made them by hand, not Claude. However, this
+[9:48] video's topic isn't what is the cheapest way to make AI music videos. The topic is the easiest and the laziest way. And frankly, I do not think it gets any faster or simpler than this personally.
+[10:00] However, as you can see, this prompt does require that you give your AI agent access to two tools for it to work. It uses 11 Labs, which is an AI sound
+[10:08] generator to generate the music. And in previous videos on this tutorial, I had actually recommended a different AI tool called Suno, but they recently upped
+[10:16] their prices. And so, these days, I recommend 11 Labs because it's now the cheapest. Plus, as you've probably also noticed, my prompt uses Higsfield, which
+[10:24] is an AI media generator. And full disclosure, as you've probably noticed in the video description, Higsfield are indeed sponsoring the channel today. But
+[10:31] sponsorship or not, I'd need to use them regardless for two reasons. First, I've tried all of the video models. And out of all of them, the Cling AI video model
+[10:39] creates the best looping animations, and I've priced it out, and Higsfield is the cheapest way that I know of currently to access the Cling AI video model. But
+[10:47] secondly, very few people seem to know about this, but it also has what's called an FFmpeg online video workspace included in it,
+[10:56] which basically means a video editor that you interact with using command line text, not through buttons. Now, for humans, this would be very hard to use.
+[11:05] But for AI agents, it is very fast and very easy, which is why Claude was able to make me a 62minute video in just 28
+[11:12] minutes. So then, let's go ahead and install these tools. Now, let me show you how to add these tools in. And the first tool we will be installing is 11
+[11:20] Labs. And as I said before, 11 Labs is an AI tool that specializes in generating sounds. Now, most people who know this think of it as a tool
+[11:28] specifically for generating voices, but it can actually generate a lot more than that, including music. See, if you log into 11 Labs, you'll see that you can
+[11:36] indeed select to generate music here, too. And generating a song is easy. You just describe what you want your song to sound like or what vibe it should have
+[11:44] into the prompt box. You can then choose how many songs you want it to generate using this prompt. And you could choose how long you want the song to be. And you could choose whether the song will
+[11:52] have lyrics. If so, you can click custom and then add lyrics in. Or alternatively, you can just select for it to be instrumental only with no
+[11:59] lyrics, which most background music videos are. And then you just generate it. And now it'll generate your song for you. And so check it out. This is the
+[12:07] song 11 Labs made for me. We'll give it a quick listen. [music]
+[12:14] [music]
+[12:20] [music]
+[12:26] [music]
+[12:30] [music]
+[12:35] [music]
+[12:36] See? Very cool. And installing it is super easy to do, too. All you do is come to the AI agent installation page, which I'll include my affiliate link to
+[12:44] in the video description if you'd like to use it to support the channel. Then, with MCP selected, choose your AI agent.
+[12:50] So, for me, I chose Claude. And then, I just click to add it. Then, next on the pop-up box, I click to continue. And then, I scroll down and click to add it
+[12:58] in. And then, finally, I confirmed that yes, I wanted to connect it. And that's it. 11 Labs is now installed. You can generate any sort of sound you want with
+[13:06] it, including songs, by just asking your AI agent to do this for you. Easy. So, next up, we're now going to install the other tool that we need, which is
+[13:14] Higfield. And as I said before, this is crucial for two reasons. Firstly, as I said, it has an FFMPG video editing
+[13:21] working space, which is essentially a video editor that has been streamlined for AI agents so that they can edit videos using lines of text code instead
+[13:29] of pushing buttons. But secondly, since Hicksfield is an all-in-one AI media generator, it has all of the top AI image models and the top AI video models
+[13:38] included in it. And one of those video models is called Clling. And I've tested all the video models on the market, and Clling makes the best looping animations
+[13:46] consistently. However, to do that, you need to know a secret cling hack, which is called the frametoframe trick. Here is how it works. So, first up, you
+[13:55] generate a background image. Then you open up the latest Cling video model, which as of me filming this tutorial is Clling 4.0, and you upload a copy of
+[14:03] your background image into Cling, setting it to be the starting frame. And then you upload a second copy of your image, but this time you set it to be
+[14:11] the final frame. Then you just prompt Cling and you tell it what you want your video to include in between the frames, and you choose how long you want the
+[14:18] video to be, and then you generate it, and that's it. So for me, I generated a 10-second background animation as an example for this video. And as you'll
+[14:26] see, because the starting frame and the ending frame are exactly the same, it means that I can now just copy and paste this one clip throughout the entire music video, and it will look seamless.
+[14:37] So yeah, that's how you do the frametoframe trick. Now, obviously, it's not us that we want to be making these.
+[14:43] Instead, it's our AI agent that we are going to get to make these for us, which means we need to install Higsfield into it. And installing it is simple. Just
+[14:51] open up the MCP connection in the menu and then choose whichever agent you're using. So of course for me I chose Claude and then on the MCP installation
+[15:00] page I just clicked to connect it. This opened up Claude. So I confirmed that I wanted to connect to Higsfield. Then I just clicked the add button and then
+[15:08] next I came and clicked the connect button and then I confirmed by clicking continue. And that's it. We've now installed both tools that we need for
+[15:15] our prompt to work. But as you can see we need to do one more thing before we can use it. We need to choose what type of music we'll create. And then we need
+[15:23] to choose a niche for our video background. So, let me now show you how to find a background niche and a music style that is trending. Because in my
+[15:30] experience, the easiest way to get traffic as a new creator on YouTube is to hop on trending topics that are super popular with viewers. In fact, this is
+[15:38] how all of these new channels that I showed you earlier went from zero views to being monetized within just weeks.
+[15:44] They picked music styles and background niches that are trending. And the easiest way to spot trends is to look for video outliers. And the blueprint
+[15:51] for doing this is simple. You find a channel, often a small channel, that has uploaded a video, that is getting way more views than you'd expect from a
+[15:59] channel of its size. Because this is a strong indication that they're likely piggybacking off of a trend to create an easy viral video. And actually, there's
+[16:07] a pretty simple way to look for AI background music outliers. Just come to YouTube and do a search for a broad topical niche. So you can see I did a search for gentle music as an example.
+[16:17] Then come to the search filters and filter the results to show videos over 20 minutes long. Then come back to filters and filter it to show videos
+[16:24] uploaded in either the past week or the past month. And then come back to filters and filter it to list videos based on popularity. And that's it. You
+[16:33] can then scroll through the videos and what you want to look for is patterns.
+[16:36] You want to see what sorts of backgrounds are going viral and what sorts of music they are playing alongside those backgrounds. And as you're looking for those patterns,
+[16:44] you'll also want to open up each of the channels to go and check them out to see if they're a big channel or if they're a small channel because the goal is to try and find small channels that are having
+[16:52] a lot of success following one of these patterns. For example, if we open up this channel here and sort by oldest videos, you'll see that they've been uploading videos for less than 2 months.
+[17:02] Yet, they've already had multiple videos gain tens of thousands to hundreds of thousands of views. And their combination is quite simple. They pair
+[17:09] moody seasonal wooded scenes with gentle piano music. It's a combination I've noticed doing well with lots of channels, not just this one. So, now
+[17:16] that we have our niche background and music style, let's go ahead and add this to our prompt now. But first, before we do that, if you've been thinking, hm,
+[17:25] gee, how does Sarah know so much about creating things with Claude? And well, it's because I actually use it myself to create things which I then sell online
+[17:33] to make money. Because I'll tell you something, there's a bit of a myth out there that I only make money as a YouTuber. But I don't. I actually have
+[17:40] an AI business where I get Claude to make viral print on demand products that I sell for a profit. And if you'd like to learn how I do this step by step, I
+[17:48] actually have a free ebook, my one person AI business unlocked. If you'd like to get a copy of it, I'll include a link to download my free ebook in the video description below. Plus, I also
+[17:57] have a step-by-step course, the Ecom Clubhouse, that shared my workflows and the prompts I use. And as a bonus, if you download a copy of my ebook today, I
+[18:05] will give all new readers today a special optional coupon that lets them join my course for 7 days for just $1.
+[18:11] But yes, either way, now that we've set up our AI agent, let's go ahead and create our background music video. And this is really simple. Basically, what
+[18:19] we're going to do is we're going to take this prompt and just switch in our own trending background and music into it.
+[18:24] So again, you can just take a screenshot of this prompt and then upload that screenshot into an AI and get it to turn it into a text prompt for you. Then just
+[18:33] open up your AI of choice. So again, for me, that's Claude. I told it that to make my video, it will need to switch into its AI agent, co-work. Then I
+[18:41] pasted in the prompt, and I then came to the section where it says to add in your style of music. And I told it to make gentle, cozy piano music that makes you
+[18:49] feel like you're living a slow life in the woods. And then I came to the part in the prompt where we input what we want the background niche to be and to
+[18:56] look like. And I told Claude to create a moody scene with a cottage in the woods with Nordic inspired architecture. I asked for there to be a light sprinkling
+[19:04] of snow and for the trees to move gently in a breeze. And then that was it. I just submitted it. Then I sat back and I let it work its magic. It switched
+[19:11] itself from its standard AI chatbot mode into its AI Asian co-work mode. and it made a step-by-step plan which it followed autonomously by itself with no
+[19:20] input from me. The whole process took about 24 minutes and then that was it.
+[19:25] It was done. In total, it took about 53K 11 Lab credits and 136 Higsfields credits. So, you can get started and try
+[19:33] this out with just the 11 Labs creator plan and the cheapest Higsfield plan to see if this workflow is right for you and check it out. Here's what it made
+[19:41] for me. Now, don't worry, I won't make you watch the entire 62minute video, but we will just give it a quick preview so that you can see how the music sounds.
+[19:50] And also check out the really nice subtle looping background animation too with the trees.
+[20:14] See? Isn't that super cool? So, if you did find this video useful, please consider giving it a like to support the channel and to help me to be able to
+[20:22] make more tutorial videos like this. And if you'd like to learn more about my oneperson AI business and how I use Claude to create things that I sell
+[20:29] online, be sure to check out my next video here on screen. And I will see you in the next video.

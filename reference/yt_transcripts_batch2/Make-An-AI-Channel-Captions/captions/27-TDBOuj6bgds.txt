@@ -1,0 +1,103 @@
+CLAUDE AI BLEW UP a YouTube Channel in 3 Days – Copy My System
+Source: https://www.youtube.com/watch?v=TDBOuj6bgds
+Status: collected
+
+[0:00] This is my AI YouTube channel that went viral in 7 days using Claude AI and I want you to start doing the same. So today I'm handing over the exact system
+[0:08] I use to you. If you follow it carefully, you'd have all you need to start your own YouTube automation channel like this. But before anything
+[0:15] else, let me quickly show you I actually use this system myself. So, if I go to my content page and scroll all the way
+[0:22] down, you'll realize my first video on this channel was posted on October 12th, and it get only 213 views. But the next
+[0:31] two videos went viral. So, from 12th to 14th, which is 3 days, I hit the 4,000 watch hours and the 1,000 subscribers.
+[0:38] But the channel wasn't monetized that same day. Although, I had the numbers required for the monetization, but I still needed to wait for an extra 2 days
+[0:46] for those numbers to show on my earning page. Like this channel for instance, I started it just 4 days ago and it has more than 3,000 watch hours, but it's
+[0:54] only showing 1,370, meaning I need to wait for it to be updated. So, in all, this channel took me close to 7 days to start earning
+[1:02] money. It wasn't up to 7 days. I think it was 6 days, 9 hours or so. But the monetization requirements took me only 3 days. You might think I got lucky, but
+[1:10] what about this? I created this channel a few moments before recording this video. And the first video I posted has 282 views. That might not be huge to
+[1:19] some people, but for me, I can see some positives. The channel is getting good impressions on my first day of posting.
+[1:25] Meaning, the channel is properly set up, and that's because there are rules that I follow whenever I create a new channel. We'll get to that, but just check the average view duration. 5
+[1:33] minutes average view duration for a 12-minute video is amazing. If it's not the click-through rate, I'd have gone viral on my first upload because most of
+[1:40] the views were coming from the YouTube homepage. See, what I'm trying to tell you is that this system is working for me. And you still have a chance if you
+[1:48] can put in the effort. I don't mean the system is going to give you money in 3 days. Even though the system is working for me, the result will depend on you.
+[1:56] And if you're serious about this, then I won't be surprised even if you hit monetization in a week. But for everything to work, we need to avoid the
+[2:04] one mistake most beginners make. We'll get to that also. And that's when the video idea comes in. You need to understand what your audience loves.
+[2:10] Then you give them exactly that. Nothing complicated, just a simple strategy and it's getting me views like I'm pushing my videos with ads. But there's a way of
+[2:19] doing it. And to make this method more effective, you need to find out videos from smaller channels, then recreate them. But you see, you can't just go to YouTube and search for viral topics.
+[2:29] That's a big mistake. The right way to do this is simple. First, you need to have a keyword researching tool.
+[2:35] something like Vid IQ or Tube Buddy or one of 10. These are all good, but if you ask me to pick one, I'll go with Vid IQ because it's more advanced. I've even
+[2:43] partnered with them so that anyone who wants to try, you can just use all the features for just a dollar. If you don't have a dollar, you can still use it for free, just that you'll have limited
+[2:52] access. The link is in the video description. Now, let me show you how I find my ideas. First, you're going to click on research.
+[2:59] Then, enter a keyword of your niche.
+[3:01] What we're doing is about true crime and dark history. So, I'll enter true crime and hit enter to search. Now, since we
+[3:09] want outlier videos from smaller channels, we need to click on video.
+[3:14] Here, I don't randomly pick topics. I set views to 500,000 and above because I want content that went extremely viral.
+[3:22] But you notice these viral videos here are from big channels with millions of subscribers. I don't choose such topics because those channel have the audience
+[3:30] waiting for their content. Meaning their subscribers always give them a big push.
+[3:34] So here's what I do instead. I set the subscriber count to under 10,000 because with that I can tell their idea is doing the job and not the subscribers. All
+[3:43] right, you can see the videos here has good views and they're all coming from smaller channels like this video for instance. The channel has around 4,000
+[3:51] subscribers, but the video has over 700,000 views. And this is only a month old, which is a good topic. This one too has only 2,000 subscribers, but the
+[4:00] video has generated close to 600,000 views in one month. And this one, too.
+[4:05] Like almost all the topics here are good. Now, the scripting. This is where you keep the viewer. Remember, the aim is to make at least 40 to 50% of the
+[4:13] people who will click to watch our video stay to the end. And for this to happen, we need to make every second count. The viewers need to feel they would lose
+[4:21] something important if they skip through. But if I start talking about how I structured my script to get these results, the video would be longer than 10 hours. So, I've made this prompt for
+[4:30] you, and it's free to use. All I ask for is a little bit of appreciation. Just a like and subscribe is enough to tell me you appreciate what I'm doing. Simple.
+[4:37] The link is in the video description.
+[4:39] Make sure it's this exact prompt before clicking on it. Now once you get it, click here to copy.
+[4:46] Then open Claude AI. Don't worry, you don't need a pro version. All right, paste the prompt into the text box. Now
+[4:53] we need to add our own topic. So let's click on the pencil icon.
+[4:58] Now if we scroll up, you'll see these texts asking us to insert our topic. I'll do that, then click send.
+[5:05] All right, the script is ready. But you can see there are lots going on here. It has subtitles and timestamps. So, here's a trick I use. I asked Claude to give me
+[5:14] a narration script for the voice over without any subtitles. And just like that, you just have to click here to copy
+[5:22] and head to Google AI Studio. Click on this model and select Gemini 3.8TS.
+[5:29] Now, click on create new dialogue. Paste the script into the text box. Then, click here to pick a voice.
+[5:37] All right. Hit on run. then click here to download.
+[5:43] But for now, let me quickly show you how I create content with AI that hose viral so that you don't have to be stressing yourself editing for hours. You see, we
+[5:51] want an average view duration that looks like this. Because with this number, hitting 4,000 watch hours would be easy.
+[5:58] Just 50,000 views and you already hit 4,000 watch hours. But to get numbers like that, there's a secret. The thing is, YouTube isn't just a platform where
+[6:06] people share videos. It's a very big marketplace. if you don't know. Meaning, if you know what to sell, there's no way you won't get buyers. At first, you
+[6:14] could just upload videos with any title and even without a thumbnail and you'll still get clicks because there was no competition at all. But now, things have
+[6:23] changed. Almost every niche has a competition. So, if you want your video to sell on YouTube, you need a good packaging. But you can't just pick
+[6:31] anything and package it for your audience to enjoy. You may have some clicks, but you'll never get these numbers. You see, consistency is key,
+[6:38] especially for beginners, because the more you upload, the more people discover you. So, you have three options. Gather your own footage and edit the videos yourself or hire an
+[6:47] editor or just use AI. The choice is yours. But for me, hiring editors costs a lot because even if you pay 50 bucks
+[6:53] for a 15-minute video, that's 500 bucks for just 10 videos. Meanwhile, you can get an AI tool which will do the job for a cheaper price, but same quality. The
+[7:02] tool I use is cutly.io, io and I'll leave the link in the video description if you want to try it. And it's simple.
+[7:08] You just have to give it your idea or voice over and that's all. It'll find the footage and edit the entire video with transitions, zooms, key frames, and
+[7:17] everything just like a professional video editor. If you want to go with the idea, you simply have to paste your idea in the text box. No complicated prompt,
+[7:26] just the idea or the topic of your video. Then you pick the duration. For this, I use the last option because my channel is monetized and I can pay for
+[7:34] more credit. But for you, maybe your budget isn't enough. So, I recommend you go with either the second option or the third one. Even if you get 15 minutes,
+[7:42] you can manage around 4 to 5 minutes average view duration if the idea is solid. And with such numbers, you need around 60,000 views to hit 4,000 watch
+[7:51] hours. Once that is set, you need to pick a voice by clicking here, then pick a template. I've tried each one of them and I can say this particular one works
+[8:00] well. Next, you can pick a background music from the music library or upload your own. Here you can choose whether you want to add subtitles or not. For a
+[8:08] thumbnail, this is the one I use, but you need to find what work for you. Once you're done with the settings, you just have to click send. But you see, I don't
+[8:15] normally use this option. And it's not like this option is bad. In fact, this video, this one, and this video right here were generated using that method.
+[8:24] So, it's not like that option is bad, but I just want full control over my script in voice over. That's why I showed you how I generated my scripts
+[8:32] and voice over. Now, you just have to click here, then upload the voice over.
+[8:38] This time, you're not going to choose the video duration because it's using the exact length of your voice over. So, all you need to do now is to pick the
+[8:45] editing style and the background sound if you like. Now, pick your thumbnail.
+[8:55] Choose whether you want captions or not. Then hit send.
+[9:03] Now, there's a secret way I upload my videos, but before I show you, let's see the result. Reporters carried their words around the world. Ikeman was convicted, and in 1962, he was hanged.
+[9:14] People were listening. In 1964, by his own account, the Nazi hunter Simon Weisenthal was in a Tel Aviv cafe when
+[9:21] he was called to the telephone. The announcement caught the attention of survivors from the Maideneck camp. They wanted to talk about a guard named Hermina Brownsteiner. Amazing, right?
+[9:31] Like everything looks like you've hired a professional editor. Now, uploading is simple, but most people make mistakes and their videos get stuck at two or
+[9:39] three views. The thing is when uploading the video, there are a few rules you need to follow like leaving your video unlisted for instance. That's the fifth
+[9:46] rule. But for the first rule, you need to rename your video file with a good keyword before uploading it. For the second rule, you have to add highly searched keywords in your description.
+[9:56] You know, I only share what I've tried and tested. So, when I'm here, I know exactly what I'm doing. Let me show you something. See, this video got over
+[10:03] 400,000 impressions. And out of these 400 impressions, more than 17% comes from YouTube search. You can see the
+[10:10] search terms here. This shows adding those keywords in your video description can boost your reach. And it's simple.
+[10:16] First, go to the prompts and copy prompt two.
+[10:20] Now, go back to Claude AI and paste it into the text box. Next, you'll see a place where we have to enter our keywords and paste our video script.
+[10:29] Here we have the script, but to get the keywords, you need a keyword researching tool. So, go back to Vid IQ. Now, the simplest way to do this is to search for
+[10:37] the video topic. Just click on research, then paste the topic into the chat box, then hit enter. Now, you're going to see
+[10:46] the topic here. Just click on it, and you'll see lots of keywords. You just have to select the ones with good numbers, click here to copy them, then paste it here.
+[10:58] You can now hit on send, and your video description will be ready. Just grab that and paste it into the description section. For rule three, you need to
+[11:06] choose the right category. A documentary style video can be education and entertainment. So, you can choose any.
+[11:13] Rule five is tags. And lots of people leave it empty because they hear people saying tags are not important, but that's a complete lie because this video
+[11:21] has about 400,000 views. And if you check here, you can see that hashtags alone have over 6,000 views. And it's
+[11:29] simple. Just paste the same keywords you use for the description here. Now, the last rule is unlisting your video instead of public. This is weird, but
+[11:36] let me show you something. If you check carefully, you can see that I'm getting extra views from different countries.
+[11:42] And these are the people who don't understand my video language, but because of one setting, they're able to watch the video in their own language.
+[11:50] Let me show you. If we click on languages from here, then click on the video we just unlisted, you can see that all these languages are processing. But
+[11:58] if you release the video to the public, you may lose the views from these countries because the video may not have time to be processed. So what I do is
+[12:06] that I wait for it to be processed before releasing the video to the public. This takes like 2 minutes to do, but it can boost your reach and views.
+[12:13] Now, before all these could be possible, you need to properly set up your channel the right way. If you follow me for a long time, I know by now you know how to
+[12:21] do that. But if this is your first time here or you still don't know how to set up your YouTube channel, then you need to watch the video next because you need
+[12:29] to know how to create and optimize your channel so that YouTube doesn't treat you as a bot. See you in the next one.

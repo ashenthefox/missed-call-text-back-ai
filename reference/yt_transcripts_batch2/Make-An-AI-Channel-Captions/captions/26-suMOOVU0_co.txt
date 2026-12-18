@@ -1,0 +1,75 @@
+BEST Way To Start AI Animation YouTube Channel (STEP BY STEP)
+Source: https://www.youtube.com/watch?v=suMOOVU0_co
+Status: collected
+
+[0:00] This animation got 5.2 million views in two weeks. And the channel is now probably making $15,000 a month. And they're not the only ones. This channel
+[0:08] also gets millions of views. This one made $30,000 in the first month. And a bunch of other Faceless animated channels are exploding right now. And I
+[0:16] found the easiest workflow to make them in any niche you want. In fact, just one of the channels I run did over 30 grand in a single month. My name is Dave Nick.
+[0:24] I've been doing YouTube for 15 years and I invest in YouTube creators with my venture capital. I know you don't give a So, let's start. All right. Now, there are two types of AI animation
+[0:33] channels that work right now. The first style are these slideshow animation channels where you just have a bunch of images stacked together with a voice
+[0:40] over in the background. And the second style is what I call clo animation where you have motion graphics and actual movement, but the entire thing is,
+[0:48] believe it or not, made just using cloud code. And in this video, I'm going to show you how to do both of these so you can choose whichever one you prefer for
+[0:56] your own faceless channel. First, let's start with only slideshow channels.
+[1:00] You've probably seen a bunch of these faceless history channels posting animation, usually illustrated images stacked together. Like this channel
+[1:08] literally started posting just 1 months ago. Or like this channel right here also started posting recently and they get millions of views. Or like a famous
+[1:15] example of this video got 8 million views. And remember, it's just illustrated images stacked together.
+[1:22] There's literally no movement. There's no animation. It's just images. just one single video did pretty well. And the thing is, you can also do it in different languages. You don't have to
+[1:31] just do it in English. There are people getting millions of views in Spanish, French, Italian, German, and so on. So, first you're going to choose your niche.
+[1:39] I'm going to go with sea life and oceans because I saw that this channel that just started posting 13 days ago is getting millions of views. Like, their
+[1:46] second upload got 6.3 million views. And like off of six videos that they posted, they made a lot of money. And then here's another channel that's been doing
+[1:54] the same thing for over a year. and their videos used to get millions of views as well. So, I'm going to do the same thing, but in the Stickman animation style. Next up, we got to find
+[2:02] video ideas. To find video ideas, I'm just going to go to the most popular channel in my niche, and I will simply take a screenshot of some of their
+[2:09] videos, open chat GPT, drop that image, and then I'm going to paste in this prompt right here. So, you're going to copy it from the document, and submit it
+[2:17] into chat. All the prompts I'm sharing are free and inside of my free community. You can just go to the classroom right here, and then you can open up the notion document. It's
+[2:24] underneath prompts from my videos as like prompts for slideshow animation and you just open it up and it looks something like this. You can copy the prompts or another way to find video
+[2:33] ideas is to go to the YouTube search bar, search for some of the keywords related to your niche and then you can scroll through these videos. You can install this free Chrome extension. It's
+[2:42] called solo data and that allows you to then click on the filter and then you can remove YouTube shorts and live streams. And let's say we're looking for
+[2:48] videos that got at least 500,000 views from channels that have less than 50,000 subscribers. And just like that,
+[2:56] I found a bunch of viral videos in this niche. And I can either create something on an adjacent topic or just take out that title framework and just apply to a
+[3:05] slightly different subject in this niche. Like literally millions of views from very small channels. Next step is to find unique info. YouTube doesn't like spam, so you don't want to share
+[3:13] the same things as everyone else. So you're going to use this prompt. You're going to grab one of the ideas that you got earlier and you're going to paste that title here. And then you're just
+[3:20] asking Trejupi to research 10 unique points that I could cover in your video that people haven't heard about before.
+[3:26] Then next up, you just write your script with whatever tool you want to use. I'm going to use solo where I can just paste my YouTube video title. Since this video
+[3:33] got 6 million views in 11 days, they probably did something right with their script. So, I will just copy that link.
+[3:39] I'll paste it in the style box so it models their style of writing. And then all that research that Chip did to find those 10 unique points I would just add here as a text node just copy pasteed.
+[3:48] Then we just select whichever of these frameworks we want baked into the script and we generate it. Then we're also going to need a voiceover. So just go to the voice studio paste your script here
+[3:56] select whichever voice you want and then simply download a voiceover from the right-hand side. All right. Now it's time to actually create animation. So
+[4:03] you can use the third prompt from the document and you can copy everything from here. Simply open up a chat GPV
+[4:10] paste in that prompt and alongside the prompt you'll just need to give it your script. So you copy and paste that script alongside it. Then what JGPT does
+[4:18] is it analyzes every single sentence and then it creates an image prompt that you can copy and paste. So here are all the scenes. You can see scene 1 2 3 4 5 etc.
+[4:29] And then you can copy each prompt and then paste it into Google Gemini. So you open up Gemini, you paste it, submit it and then do the same thing for each
+[4:37] prompt. And then it animates it very very fast. And here are all the images created. And all I had to do was click copy paste again and again. Now there is
+[4:46] a faster alternative and that is to go to solo visuals and then select scene generator and then just on the right hand side select whichever style you
+[4:54] prefer and simply paste your script, click generate bulk scenes and then solo just creates the entire animation. So all of the scenes in whatever style you
+[5:02] have selected. It also works in 2D animatic cinematic animation style, but it's obviously a lot more expensive than
+[5:08] going to Google Gemini and pasting your prompts manually. The convenience of this is that you can just paste the script and let it do all the work. Now, if you also want to animate your images
+[5:17] to make them move around like this, sometimes you can go to the video section on the left side of Solo and select AI video creator. Select
+[5:24] whichever model you want to use. Grab one of the images, upload it right here, type in whatever movement you want, and then Solo will just animate that part of
+[5:32] the video for you, and it's going to have some movement, and you can download it. Now, a really cool thing is that you can also open up Cap Cut on your computer, start a new project, click
+[5:40] import, import your voice over, and then just import all of the scenes you've generated, change the project name to something you will remember. Let's I'm going to call it Claude Edit one. And
+[5:49] then you just close it down. And then you can just open cloud code on your computer and you can tell it to go into kept cut and edit that project file. So
+[5:56] you just enter the same project file name that you just gave and say like perfectly sync visuals in the voice over, add subtle zooms in and out using key frames to each of the images. And
+[6:04] then next up you open up kept cut, you'll see that it edited the entire thing for you. So it put every scene together where it needs to be and it
+[6:11] also added different animation and text and sound effects and even music in the background. Here's, for example, a video
+[6:18] that Claude edited for me about the history of Porsche. So, it just stacked all these images together for me. Now, let's talk about the second visual
+[6:26] style, which is Claude animation. This is a new thing that's blowing up right now. Like, for example, this channel, the first upload got 6 million views.
+[6:34] And this entire animation was made inside of Cloud. Believe it or not, even this video right here fully created with
+[6:43] Clo animates this entire thing. like you literally just give it a voice over or a script and then it makes it from code.
+[6:51] So you don't even need to pay for any external tools which is really cool. I built a completely free skill. You can find it in my free community. Just go to
+[6:59] the classroom, go to AI systems right here and then go to free viral stickman animation and then if you want to make videos like that. Here's an example. So
+[7:06] you can literally just give it any story line and any script and it makes everything. The way you use it is you just come here, you download the
+[7:14] stickman explainer skill, you open cloud code on your computer. It's very important that you switch from chat to code and then you click on the plus icon
+[7:21] right here. Then you attach that skill and you just say set this up for me.
+[7:26] Once you do, anytime you come back, you can just tell it to animate any video you want. There's also this free skill on GitHub with a bunch of different
+[7:34] visual styles that you can download for free. I'll tell you where in a second.
+[7:38] You can also animate 3D videos. So you literally just install this skill once and then you tell it to make like in plain English like make this video about
+[7:47] that and you can give it a script and a voice over because it's not really good at giving you voiceovers. That's not what it was made for and it's not really
+[7:55] good at writing scripts but it's really good at making animation from code. For example, this is another really cool style. So any explainer video that you
+[8:04] want to animate, there's another really cool style. I can see how this would work for animation channels. And like even this visual style is pretty
+[8:12] interesting or like if you're teaching something more complex, you can use this chalkboard style and I'm going to add that as well inside of my free community
+[8:20] here. Like here, I tested one of the styles. So I literally just gave it a voice over and told it to animate everything. And here's what it came up with.
+[8:28] A nuclear explosion doesn't necessarily end when the mushroom cloud disappears.
+[8:32] If the weapon detonates at or near the surface, it can pull radioactive material. As you can see, it adds sound effects and music and captions fully
+[8:41] creates the video in whatever style I choose. All right, creating animation now is easy because of AI. But knowing how to start the right faceless channel,
+[8:49] the right way is how you actually position yourself to build a business on YouTube if that's your goal. So, I made a free step-by-step tutorial here on
+[8:57] YouTube explaining exactly how to actually find the right ideas, find the right niche, and how to make the right videos that actually get views. You can watch that by clicking here. It's free.

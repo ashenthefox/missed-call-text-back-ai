@@ -1,0 +1,90 @@
+How to start a faceless Youtube channel with AI [2026 FULL COURSE]
+Source: https://www.youtube.com/watch?v=EyXNKb2HsfM
+Batch position: 38
+Original rank: 88
+Status: collected
+
+[0:00] I used AI to make this eight minute faceless YouTube video, and it ended up getting over 3.8 million views, making me almost $10,000. While that might
+[0:08] sound insane, I didn't get there by luck. It happened because I followed a very studied step-by-step strategy I figured out after countless failures.
+[0:16] I've been able to repeat it over and over with other videos that now print me money while AI does most of the work for me. That's why in today's video, I'm
+[0:23] going to break it all down and show you exactly how it works. Because with the right information and the right tools, literally anyone can do this. Not only
+[0:31] that, but I'm also going to do what no other guru has been willing to do by revealing the exact secrets I use every time to get insanely high RPM on all my
+[0:38] Faceless videos. And trust me, it's not the stuff they've been telling you this whole time. Now, before we get into the actual tutorial, I just want to mention
+[0:45] that we'll be using lots of different AI tools and long prompts that you'll need for the strategy to work. So, that's why I put together a free Google doc with
+[0:53] all the assets you'll need for this tutorial. It has links to all the AI tools and all the prompts that you can copy paste and you can get it below for completely free. Anyways, to get
+[1:02] started, let me first show you how to find a winning niche. When I first started YouTube automation, I was posting videos in random niches and for some reason, I was barely getting any
+[1:10] views. But once I learned this one thing about finding a winning niche, everything changed. Here's how it worked. When you're picking a niche, you want to find one where new channels are
+[1:18] getting tons of views, even if they barely have any subscribers. That means the niche isn't oversaturated and there's still a lot of demand for it.
+[1:25] Look at this channel for example. They just started five months ago and already pulled in almost 5.5 million views. One of his videos got more than 900,000
+[1:34] views this month, which is insane for a new channel and a clear sign that this niche is worth getting into. But how do you even find a niche to begin with? Let
+[1:41] me show you a method I call the incognito method. This is a simple way to find hidden niches that most people never come across. All you really need is a fresh incognito tab. So, first open
+[1:51] up an incognito window and head to YouTube. The homepage is going to look empty like this. To fill it up, just search for any faceless niche you already know, which gets YouTube to
+[1:59] start suggesting more faceless channels to you, as you'll see in a second. After you do that, simply watch a few videos for a couple of minutes. Then, refresh
+[2:06] the homepage. As you can see now, it's filled with faceless videos and new niches that you can check out one by one. After scrolling for a bit and
+[2:13] digging into these channels, I found one that's getting a good amount of views, and they only started a few months ago.
+[2:19] They are working in the ranking niche specifically for movies, but we will not exactly copy them. We will use this viral ranking format, but use it in the
+[2:27] finance niche so we can get 10 times higher RPM and make more money than him.
+[2:31] This is a perfect niche to work with as an example for this video. And I'm going to show you all the steps for content creation that basically works for any
+[2:38] niche you pick. But before I move on, I just want to mention that if you want to make this whole niche finding process way faster and easier, you can use this
+[2:46] tool called Next Love Niche. I've literally used it to find a niche that ended up making me over $15,000 and $8,000 with a single video. I thought
+[2:54] I'd mention it here since I literally use it every day to find interesting niches. Anyways, by now you should already have a niche locked in, which means that you're ready for the next
+[3:02] step, and that's setting up your YouTube account the right way. For this step, I'm not going to waste your time showing you how to make a logo or a banner on Canva, because look, I made both in like
+[3:11] 2 minutes. Instead, I'm going to show you something that was one of the main reasons my videos pulled millions of views and tens of millions of
+[3:19] impressions. And funny enough, I've never seen any guru bring this up. What I'm talking about here is using something called an aged account for
+[3:26] your YouTube channel. Basically, it's just a YouTube account that's been around for a while, anywhere from 2 to 15 years, and hasn't gotten into any trouble with YouTube. The reason this
+[3:35] matters is simply because YouTube trusts these accounts way more than brand new ones. They've been active for years, which tells the system that you're not some random bot. And because of that,
+[3:44] when you upload a video, you'll get results like this. Now, I get asked all the time by people, how do you actually find these aged accounts? Well, I spent
+[3:51] a while digging around trying to find a legit and trusted place to get them. I eventually came across this site. Just to be clear, I'm not sponsored or
+[3:58] anything by them. So, I'll drop the link below just in case you're curious and want to check it out. If you don't have the budget to spend on an account, however, you can still make this work.
+[4:07] It just takes a little bit more time for YouTube to see that you're not a bot.
+[4:11] Anyway, now that we've gotten that out of the way, let's move on to how to actually make a video for your niche.
+[4:16] And it all starts with one thing, your topic. This step is the most important one of your entire video. Yet, most people don't even know how to actually
+[4:23] do it. Because, believe it or not, if I picked the wrong topic for that same 8-minute video, I probably would have made like $400 instead of what I
+[4:31] actually made. Basically, the topic decides whether you make $1,000 or $10,000 from the exact same video. And it all comes down to one thing, your
+[4:39] RPM. Now, if you don't know what that is, RPM just means how much money you make per 1,000 views. And because of this topic I picked for the video, I
+[4:47] ended up getting a higher RPM than usual, even though the video was only 8 minutes. So, now the question is, how do you get a high RPM just from the topic
+[4:55] of your video? Well, it all comes down to choosing topics that attract people from high-paying countries like the US, UK, and Canada because those are the
+[5:03] viewers advertisers love the most, and they pay more to reach them. You can literally see in the stats here. This video was mostly watched by people from
+[5:11] those countries, and that's exactly why the revenue exploded. And it doesn't stop there. You also want most of your viewers to be around 40 to 60 years old
+[5:19] because the older the viewer, the more money they usually have and advertisers are willing to pay more just to put their ads in front of those people. Now,
+[5:26] to make this easy and avoid the headache of manually researching all day, we're going to let ChatGpt do the work for us and find high RPM topics for our niche.
+[5:34] All you need to do is copy this prompt I dropped in the document, paste it into ChatGpt, and fill in your niche, plus the three most viral videos, just like I
+[5:42] did right here. Once you do that, chat GPT will generate a list of banger video topics that are fully optimized for high RPM. From there, just pick the one you
+[5:51] want to start with, and you'll be ready to move on to the next step in the video creation process, which is generating a script for that topic. Now, for this
+[5:59] part, you can either write the script yourself or let ChatGpt do it for you.
+[6:03] And obviously, we're going to go with the easier option and let AI handle it.
+[6:07] Thankfully, AI is not unionized. So, go ahead and copy the next prompt from the document and paste it into a new chat.
+[6:13] Then, just plug in your topic and drop in a script from one of your competitor's videos. This is super easy if you're using the Next Love extension because I just copied this video's
+[6:21] entire script with this one click the extension gives you and pasted it straight into ChatGpt. Once you do that, ChatGpt will generate a full script that
+[6:30] sounds just like the top performing channels in your niche. I think you're starting to see how easy it is when you get AI involved in the content creation
+[6:37] process. voice over. Anyways, with the script written, you're now ready to give it a cool voice over. We're going to use this website called 11 Labs because the
+[6:45] voices there are just sexy and ultra realistic. Even my grandma could not tell if it's AI. So, once you create an account, the homepage is going to look
+[6:53] like this. And the first thing you're going to want to do is click on the voices tab in the top left corner.
+[6:57] That's when you'll find a whole list of voices you can play around with and click on anyone to hear how they sound.
+[7:02] And to save time though, I just use the filters tool instead. Set it to American accent, young, and male. And most importantly, make sure the high quality
+[7:10] voices option is turned on. These are voices that actually sound human. Once your filters are set, scroll through the results until you find the voice you.
+[7:17] When you do, just click on use voice.
+[7:20] Now, all that's left is to paste your script into the box, hit generate, and then download the final voice over. And just like that, you've got your voice
+[7:27] over ready, which means now it's time to move on to making and editing the actual video. Now, for this step, you can either save time and hire someone to
+[7:35] edit the video for you, or just do it yourself if you're broke. What I did was I hired a guy I found on Discord to edit the video for me, and it worked out
+[7:42] great. But if you don't have the money and you've got time instead, here is how to do it. Open Google and go to this site called Tier Maker. Then, click on
+[7:49] make template. Name it. Click on the single-use template. And then this ranking niche table will appear. This is the same site your favorite YouTubers
+[7:56] with millions of subscribers use. All you have to do is upload your images. It depends on what video topic you are making video on. You can make those
+[8:04] images in Canva or make it with any free image generator. From here you can change the name, color, position of each row. Now open your screen recorder and
+[8:12] rank the images according to your script. Then for the editing part, open Cap Cut and drag your voice over and screen recording. Match the screen recordings with the voice over and you
+[8:20] are done. And here 80% of your work is done. Now to make the video better and engaging, go to this site called Gy.
+[8:27] Here you can download every GIF of every single thought, topic, or emotions, which you can use in your editing to make it a masterpiece. Now, I'm not
+[8:34] going to go too deep to show you how to edit the entire thing right now, but if you do want a full tutorial on how to edit videos for a niche like this, then
+[8:41] let me know in the comments. Now, let's move on to the last step, and probably one that almost nobody gets right, the packaging of your video. By that, I just
+[8:49] mean the title and thumbnail of your video. They're the first two things that people see. So, if they're trash, you're not going to get views no matter how good your video is. The good news is you
+[8:57] don't need to be some design genius to make good packaging. In the video I showed earlier, I literally just copied what the top channels in my niche were
+[9:04] already doing. I kept the same layout, switched up the font and colors to match my brand, and that one video ended up getting over 3.8 million views with
+[9:12] that. For the thumbnail, all you have to do is go back to Tier Maker and screenshot the page where you ranked the stuff. Now, head over to Canva and
+[9:20] create an account if you don't have one already. Then search for YouTube thumbnail in the search bar so you get the right format from the start. Place your screenshot and zoom it a bit so
+[9:28] everything is clearly visible. Make sure you don't add any useless shiny stuff.
+[9:32] To make this thumbnail viral, we need to make it very simple and clean. Now on the left side, you can add an arrow or your character's avatar. Both look good.
+[9:39] Just make sure it looks clean. So just like that, your video is now fully packaged and ready to be uploaded. Sadly though, this method isn't going to work
+[9:47] overnight. I'm not going to lie to you and say that by tomorrow you'll start making money. But if you put in the hours, work day and night, and followed everything I showed you in this video, finding success becomes a no-brainer.
+[9:58] Now, along the way, you're going to run into problems and obstacles, and that's totally normal, which is exactly why I made a completely free Discord community
+[10:05] so I can help you out whenever you get stuck with YouTube automation. There's a lot I didn't cover in this video because it would have gotten way too long. So,
+[10:13] if you are serious about this, join the Discord using the link below. And also make sure to subscribe.

@@ -1,0 +1,140 @@
+The Secret YouTube Strategy Dominating in 2027
+Source: https://www.youtube.com/watch?v=YP8D2_j3_Hc
+Rank: 68
+Status: collected
+
+[0:00] These channels make over $10,000 a month posting faceless Shorts and long-form videos, and a few months ago, they didn't even exist.
+[0:06] But there's no secret formula behind it, just some winning topics and good thumbnails you can recreate. But the worst part is, you've only got two months left.
+[0:13] Hi, I'm Adil. In this video, I'll cover everything, from picking a topic, to making the whole video and the thumbnails, with no team, and without showing a face.
+[0:22] And I'll be using the smartest model right now, which makes all of this so much easier, Claude Fable 5.2. But first,
+[0:28] let's look at why right now is the best time to start a faceless channel, and whether YouTube is actually demonetizing them.
+[0:35] I've watched dozens of videos on this, and there are a couple of huge details nobody mentions.
+[0:39] First of all, faceless content comes in a huge range of styles Historical POVs,
+[0:47] animated explainers, mini documentaries, AI avatars, gaming, ASMR And they've been consistently getting views and bringing in subscribers for the past 10 years That's a good sign the niche is always in demand, right?
+[1:00] And where there's attention, there's money.
+[1:02] I mean, you can see it. These are the stats for just 28 days from a channel that's been posting only one video a week since July.
+[1:09] That's more than the average monthly salary in the US. But this channel earns that much because of the niche it chose.
+[1:15] That's Education and Science Documentaries, one of the highest paying niches on YouTube.
+[1:19] Advertisers pay different rates to reach different audiences so the same number of views can earn you more in one niche than another.
+[1:25] To compare that, we'll look at how much a channel earns per 1,000 views.
+[1:29] That's called RPM. This channel's RPM is $4.50 per 1,000 views, when the usual is $1.50 to $2.00.
+[1:38] That means this single video with 1.6 million views pulled in roughly $7,000. From just one video. Looks like we've picked our niche.
+[1:47] But before we generate anything, let's talk visuals. There are plenty of styles to choose from, remember? But we need one that grabs attention. For that, I go to Higgsfield Content Factory.
+[1:56] It's a new tool built specifically for creating faceless content. Here you can see which styles and topics get the most views and likes.
+[2:03] That's your signal for what visually grabs people.
+[2:06] And as you can see, "What if…" videos and explainers get more views and likes than other formats. That's what we need because it means high retention.
+[2:13] And the longer people watch your video, the more the algorithm pushes it in recommendations and the more views it gets. But retention also comes down to the visuals and script.
+[2:22] In Content Factory, you can just recreate any visual style without building it from scratch, or you can just upload your own reference. For this video, I'm going with realism.
+[2:31] If you want a different style, feel free to experiment.
+[2:33] This channel uses simple stick figure animations and makes about $36,000 a month, more than the realistic one from the beginning. And notice the on-screen text and motion graphics here.
+[2:42] Most explainers and faceless videos don't have any, even though they're a huge part of what hooks viewers and keeps them watching.
+[2:48] Okay, so we've got the niche, the format, and the style. The next question is, which format is better for monetization? Long form or Shorts?
+[2:58] Well, actually, you can monetize both.
+[3:00] Just keep in mind that Shorts are a little trickier to make money from, but they're a great starting point to test whether people actually want to watch your content.
+[3:08] But if we want to earn more, we need longer videos.
+[3:10] The longer the video, the more ads YouTube can show and the more YouTube earns and the more it pays us. So I recommend aiming for at least 10 minutes.
+[3:18] But to get started, we'll make five-minute long-form videos and 30-second Shorts.
+[3:22] Creators were already making money from both Shorts and long-form videos before the AI content boom.
+[3:27] Then AI made these channels much easier to produce, and people started pumping out videos in bulk. And that's why YouTube did cut off monetization for some of those channels.
+[3:36] But that doesn't mean every channel using AI lost the ability to earn. What matters is the content they're posting.
+[3:42] Here are the kinds of content that get you demonetized: mass-produced content that offers zero educational value, emotional bait made for clicks, and AI
+[3:51] versions of real people giving advice on health, money, or legal issues. And people who actually read the rules realized YouTube just removed the bad competition, leaving the niche wide open. And that's the main reason I started this experiment.
+[4:03] YouTube officially allows AI content. The AI label doesn't hurt your reach or your ad revenue.
+[4:08] So now that we know what YouTube allows, let's move to the next stage.
+[4:14] Step 3 is picking the what-if topic, writing the script, and generating a video that keeps your attention high.
+[4:20] For that, I asked Claude to research which topics hit over a million views for different creators again and again over the last 5 years, and explore Content Factory to find 3 most viewed and liked topics.
+[4:31] I also wanted to check what's getting attention on other social media platforms, especially what's going viral right now, and give me the 3 best topics.
+[4:39] And this is where you can see how much smarter Fable 5.2 is. I like this one. Let's go with it. And by the way, here's a pro tip for picking a topic.
+[4:47] If a video gets over a thousand times as many views as a channel has subscribers, that's a sign there's demand for it. Look at this channel.
+[4:54] 3,000 subscribers, but its video got 5.1 million views in just 12 days.
+[4:59] That's what I'm talking about. Now to write an interesting script you don't have to be a script writer or study the topic inside out.
+[5:05] Every week I dig through YouTube retention graphs and I know the exact second viewers leave. I've tested different styles and scripts myself and put all of it into one skill for faceless video scripts.
+[5:15] So I'm giving Claude the skill and asking him to write a script on our topic.
+[5:19] I'll leave the skill and all the prompts in the description so you can recreate it too.
+[5:23] In the prompt I ask for a 5 minute video script where the shots change every 5 to 10 seconds in the first minute so it feels dynamic.
+[5:30] After that, it switches to 30 second shots.
+[5:33] Fable takes what it finds and writes the script using my structure hook, intro, body, recap, and outro.
+[5:40] For this format, the hook usually starts with what if.
+[5:43] And the skill analyzes what actually works in your niche, breaks down the viral patterns behind the top performing videos, and scans comments under popular faceless videos to find out what people actually care about. Only then does it start writing.
+[5:55] Please don't repeat my mistakes. I once asked Claude to write me a script without giving it much detail and ended up wasting thousands of credits generating a video I
+[6:04] wasn't even happy with. So it's better to use prompts that are proven to work and be specific about what you need.
+[6:09] Now, when the script is done, always give it a quick read and fix anything you don't like. I'm actually okay with what the skill gave us,
+[6:16] so I'll just keep this version. Now, to turn this script into a faceless video, I go back to Higgsfield Content Factory. Now I'm connecting Higgsfield MCP and dropping in the second skill.
+[6:26] So this one writes prompts that handle the camera moves, the lighting, and the storyboard so you get far more usable generations instead of generic slop.
+[6:34] So I'm asking Claude to turn our script into a 5-minute video in a realistic style, add motion graphics and captions that match what's being explained, generate music and sound effects, and edit everything together.
+[6:45] And Higgsfield here can handle the voiceover too.
+[6:48] You know how most videos like this use that typical AI sound that turns people off right away, and that can cost you the monetization.
+[6:54] Here we can choose a more natural sounding voice through ElevenLabs or Seed Audio in Higgsfield MCP and give it a specific direction which makes your content more unique.
+[7:02] You can change the tone and the mood. And the instruction can get much more specific.
+[7:07] How fast the narrator speaks, where they pause, which words they emphasize, and how the narration lines up with the visuals.
+[7:13] In fact, we measured what winning narration sounds like.
+[7:16] Our team broke down 10,000 Shorts and 1,000 faceless videos, tracking narration down to 20 milliseconds, and built that pacing into the skill. Just listen to the difference.
+[7:26] What if Apophis hit Earth on April 13th, 2029? A hundred kilometers away, the light arrives first.
+[7:36] What if Apophis hit Earth on April 13th, 2029? A hundred kilometers away, the light arrives first.
+[7:44] And to make your content even more unique, you can create your own recognizable character.
+[7:48] It's a proven move. This account, for example, started posting videos with a gorilla. But I would say that generating the video is only 40 % of the job.
+[7:56] Without a good title and thumbnail, it'll get maybe a thousand views if you're lucky. So a bit later, I'll show you how to make those and give you the guides you can use.
+[8:05] Now that the video is done, let's watch it. About 56 kilometers up, the rock starts to crack apart. But it's too big and too fast to break up in time.
+[8:13] From the first glow to the ground: about 10 seconds. On impact, rock vaporizes.
+[8:18] A fireball several kilometers wide rises over the plains in under a minute.
+[8:23] A crater opens, about four and a half kilometers across, nearly half a kilometer deep. Debris rains down across the region. From orbit, it's a single point of light and a plume of dust that keeps growing.
+[8:36] I actually keep watching this. I'm not gonna play the entire five minutes, but you can watch the full video through the link in the description. But look right here. See this shot?
+[8:44] It came out as a bit of slop. It's not a big deal, though. Let me show you how to handle it. Most people think you have to re-render the entire five minutes when this happens.
+[8:54] Just tell Claude which shot needs fixing and what you want changed, then ask it to replace that shot in the edit and export the updated video. And because Fable keeps the whole project in its head, I don't have to explain anything twice.
+[9:05] It already knows which prompts made that shot and where it sits in the edit. That's what I did, and it saved me a ton of money.
+[9:17] And that's also why the skill matters: better prompts mean fewer shots to redo.
+[9:21] And the model matters too. In my tests, Seedance 2.5 gives way less slop, but you can use other models as well.
+[9:27] Okay, we've got our first video. That's a good start, but we need more if we want to build a channel and make money from it. So now let's turn this into a content machine with one simple prompt.
+[9:36] I'm just gonna write: make two more five-minute videos on the other two topics from your research.
+[9:41] And since Claude does deep research for each topic individually, every video gets a unique script and visuals. That's the real upgrade you need to know about in the new Fable.
+[9:49] Then we'll turn this into three Shorts and I'll show you how to use those on Instagram as well. But while it generates, let's package our first video. I'm starting with thumbnails. YouTube has a built-in A/B test feature.
+[9:59] You upload three different thumbnails, and YouTube tests them on real viewers to find the winner. Look at these three thumbnails. Which one would you actually click on?
+[10:07] This one grabs your attention, right? But that first impression doesn't tell us which one will win. The winning thumbnail is the one people click and actually stay to watch.
+[10:14] So to create strong options for that test, I follow these three simple rules. First, the thumbnail has to look like a movement frozen in action.
+[10:22] Second, keep the text to 4 or 5 words max. You have less than a second to grab someone's attention.
+[10:28] And third, it has to match what the video is actually about, but still have that curiosity gap that makes people want to click on the thumbnail.
+[10:35] I've put these rules into a thumbnail guide, give it to Claude, then pasted in this prompt to create 3 thumbnails and title options for our video.
+[10:41] So Higgsfield MCP starts generating them, the title options, descriptions, tags, everything you need. All that's left is to upload the video,
+[10:53] And congrats, your first video is done.
+[10:55] Now, to start making money from your account, you need a total of 1,000 subscribers and 4,000 hours of watch time.
+[11:01] Even if just one 5-minute video gets 100,000 views and people only watch half of it, you've already hit your 4,000 hours.
+[11:08] And this entire AI documentary took me just 10 minutes to generate. We didn't do a single thing by hand. AI handled every step. And that's exactly how it should be used.
+[11:16] All I gave it was four prompts.
+[11:18] One to find the topic, one to write the script, one to generate the full video, and one to direct the voice. It's crazy, right? And remember the two videos we started earlier?
+[11:27] They're ready too. What if the oceans vanished, leaving ships and sea life stranded?
+[11:32] This impossible thought experiment removes seawater and its salts, without evaporation.
+[11:39] The ship loses buoyancy. Gravity remains.
+[11:44] Here the bottom lies close. Freshwater, land ice and the air above us remain. At first…
+[11:52] Now, let's make Shorts. They're cheaper to produce, and just one that takes off can bring a whole new audience to your channel.
+[11:58] I'll show you two ways to make them. The first way, ask the MCP to cut three Shorts from our video, 9 by 16, 15 to 30 seconds, each with a strong hook.
+[12:07] Our city, a hundred kilometers away. The flash is blinding, but too distant to burn. 20 seconds later, the ground shakes.
+[12:15] And almost four minutes after the flash, the air blast arrives. Across the city, glass shatters. Closer in, within about 20 kilometers, almost nothing is left standing.
+[12:26] The second way, generate brand new ones inside the MCP. And if something feels off, give Claude exact feedback. Don't say, make this more interesting.
+[12:35] That doesn't mean anything. Say something like, the opening sentence needs more context, start with the asteroid question, cut straight to the impact, and keep the explanation and the ending.
+[12:43] With Shorts, you need to post videos with different hooks and topics to see what the algorithm actually picks up, which means you need topic research.
+[12:51] And yeah, sometimes research looks like scrolling Reels.
+[12:55] Okay, back to testing. Remember Content Factory, where we looked at different visual styles?
+[12:59] It also creates what-if videos from scratch, and we can use it through Higgsfield MCP. So here's the next prompt, let's take a look at what Higgsfield made.
+[13:11] What if Earth had rings? From space, a giant halo. From the equator, almost a line.
+[13:19] Why? A thin band of rock lies around the equator, and you're looking along its edge.
+[13:25] Move to 35 degrees north. Now… The same ring opens across the southern sky.
+[13:36] The ring never changed shape. You changed where you stood. Perfect. And here's the part I love.
+[13:43] Remember I said Fable is much smarter? That means you can give it tasks that sound impossible, like generating 100 Shorts at once and it will handle it.
+[13:51] Then you can take those exact same Shorts and post them to Instagram.
+[13:54] Now, how do we monetize them? For Shorts ad revenue, the bar is 1,000 subscribers and 10 million valid Shorts views in 90 days.
+[14:02] On Instagram, monetization works a bit differently.
+[14:05] Instead of waiting for YouTube ad revenue, brands just pay you directly.
+[14:09] Once your views start climbing, companies will literally slide into your DMs and ask you to feature their product in your style. I've done this myself and it works.
+[14:16] When you find a format that consistently hits, just paste the winning Short's link back into Content Factory, and it analyzes the pacing and replicates the format for your next video.
+[14:25] Just remember the golden rule. No fake AI doctors, lawyers, or financial advisors giving advice. And no AI replicas of real people.
+[14:32] Keep it creative, keep it educational, and play the long game. And by the way, the channel I showed you at the beginning, not all of the videos go viral.
+[14:39] You can check it yourself. Almost half of the videos got under 100,000 views, and only 4 crossed a million. But the biggest one alone made about $22,000.
+[14:49] So one hit pays for all the misses 20 times over.
+[14:53] So judge your channel by 10 videos, not 1. And don't give up if your first video doesn't take off.
+[14:58] That's normal. Even one of those unsuccessful videos with 100,000 views brings the channel about $450. Post one video a week,
+[15:05] and even if each gets 100,000 views, that's almost $2,000 a month. Still pretty profitable, right? That's exactly why faceless is so popular.
+[15:13] Faceless Instagram accounts and YouTube channels. And there are no limits here.
+[15:17] You can experiment, get creative, and build a real side hustle out of this.
+[15:21] And now you know how to get started. The challenge is complete, now I'm passing it over to you.
+[15:25] Pick a topic you want to build a YouTube channel around, create an account, and upload your first video made with the new Fable and Higgsfield combo.
+[15:31] I'm going to leave the MCP link along with all the skills and prompts and guides we used in the description. And as always, if you found this video helpful, hit that like button, subscribe, and I'll see you guys in the next one.

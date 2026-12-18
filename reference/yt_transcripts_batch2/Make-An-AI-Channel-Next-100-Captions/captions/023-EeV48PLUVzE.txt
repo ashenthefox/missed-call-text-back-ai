@@ -1,0 +1,160 @@
+How I Created a $34,988.22/month Faceless YouTube Channel Using AI Tools (Full Course In 19 Minutes)
+Source: https://www.youtube.com/watch?v=EeV48PLUVzE
+Batch position: 23
+Original rank: 73
+Status: collected
+
+[0:00] My Secret Finance channel has made more than 300 grand with only 35 uploads, all done with AI, and I'm not even consistent. But I've still managed to
+[0:08] hit over 27 million views and over 300,000 subscribers. So imagine if I upload at least two videos a week. You
+[0:16] see, if you're struggling to get results on YouTube, then there's something you really need to understand before you even think about starting a faceless YouTube channel. We'll get to that
+[0:24] later, but before that, let me show something. You can see the RPM of this niche. This is because most of the audience are in the United States and
+[0:31] the United Kingdom. So today I'm going to hand over the exact system I use to achieve this success for free. But know that this is not going to give automatic success. The result will depend on you.
+[0:42] The thing is before you even think about starting a faceless channel, you first need to avoid these mistakes. Because in most cases, the problem isn't the video
+[0:51] you're sharing, but rather doing something that you're not even aware of.
+[0:54] See, when starting a new channel, the first thing that should come to your mind is the niche. And that's where most people make their first mistake without
+[1:02] even realizing it. They see two or three channels in a particular niche performing so well, and they just jump on it. No research, nothing. They just
+[1:10] create a channel without even researching it, then start creating and uploading videos, hoping to go viral, too. And in the end, their videos get like 21 views or even less. That's gambling. So, you need to have a plan.
+[1:21] You need to check if the niche has the numbers. And also check the competition.
+[1:25] It doesn't necessarily need to have low competition, but what matters most is the audience. If the niche has a very wide audience, the competition shouldn't
+[1:33] be a problem at all. At one point, the finance niche was trending. So that's what I wanted to do because I saw a channel called Nick Invest, which was doing so well. And that was not the only
+[1:42] one. There were lots of finance channels blowing up. So I saw it as an opportunity and created a similar channel. But that's where I realized my
+[1:49] first mistake. The videos were barely getting views. Initially, I thought it was the content, but it wasn't. And that's the thing. Most of the time, it's
+[1:56] not the content. So, I started doing research. Let me show you how. I used Vid IQ. And believe it or not, if you're serious about YouTube automation, then
+[2:04] you need to have a keyword research tool like Vid IQ because you can't just wake up and start uploading videos. You need to understand the niche first. You'll
+[2:12] find the link in the video description, by the way. And you can use it for free, but just know that the features are limited. So, if you're serious about
+[2:20] YouTube automation, then I partner with them. So, you unlock all the features for just a dollar for the first 30 days
+[2:27] if you're a new user. Now, here's what I did. I listed a few popular keywords which were finance, education, and story. I went to Vid IQ and clicked on research.
+[2:38] I searched for investment and I realized the competition was high. Even now, you can see that it's still high. At that time, videos in this niche were getting
+[2:46] like 500,000 to 1 million views per hour. But now it's around 2 to three million views per hour, meaning more people are watching finance content now.
+[2:56] So if you're watching this video, you still have a chance. And if we search for finance, you can see it has a very huge audience. But when I searched for
+[3:04] the next niche, which was story, it was a completely different story. The search volume was high and back then the competition was low. Even now, you can
+[3:13] see the numbers yourself. The competition is only medium and it's averaging 130 million views per hour, which is insane. So, here's what I did.
+[3:22] Instead of building separate channels for each keyword, I chose to join them.
+[3:27] Meaning, I created videos about finance, but in a story format. That way, I got the huge audience of finance with the lower competition of story. And that was
+[3:35] the cleverest decision of my life. You can see every video here is getting crazy views because it combines those who love story and the people who love
+[3:44] finance education videos. And this is not about having a huge subscribers because the analytic says only 2% of the viewers are regular viewers. That's why I'm here recommending this hybrid niche.
+[3:55] But there are secrets you need to understand if you want your videos to go viral like these. You see, I keep talking about using aged accounts to
+[4:02] start your channel. And that's not a fluke. YouTube hasn't said this anywhere, but I've tested it myself, so I know what I'm talking about. I don't know the exact reason yet, but I think
+[4:10] if you start a channel on a new Gmail account and start uploading videos right away, the algorithm sees you as a bot.
+[4:17] So, it limits your reach, but there's a fix. And I'm not talking about warming up your account. So, if you don't have an aged account, here's what I do.
+[4:24] Whenever I create a new channel with a new Gmail, I follow four simple rules.
+[4:28] The first one is turning on two-step verification. In fact, this is very important to YouTube. And to do that, simply go to myac account.google.com.
+[4:37] Now, click on security and signin. And you'll see two-step verification.
+[4:41] You can see it's off. We need to turn it on. So, just click on it. And you'll be asked to confirm your login. You just need to enter your password to sign in
+[4:49] again. Once you're done with that, you can add your phone number or choose any of these other options. Next, go back.
+[4:56] Then, click on this button here. Click on done.
+[5:01] Now, if we go back, you'll see that two-step verification is on. You also need to add a recovery phone number and a recovery email address. This is
+[5:10] important because that's what you'll use to reset your password in case you forget it. But this is only the first rule. The second one is where things get
+[5:17] serious or we need to set up our channel the right way. It's like registering our channel with the YouTube algorithm. So, pay attention here. First, we need to create the channel. Go to youtube.com.
+[5:27] Then, click on your profile icon. You'll see create a channel just below your email address, but don't click that.
+[5:33] Instead, click on switch account. Then click on view all channels. Now you can click on create a channel from here.
+[5:41] Then enter your channel name and handle.
+[5:43] I'll say stick capital. Then click on create channel.
+[5:47] Now the channel is created and we need to brand it. So for the logo, I love to use human faces. You see the human brain
+[5:54] is obsessed with faces. That's why we often see faces in random objects. So, if you use a human face, people recognize your channel faster. And it's
+[6:02] simple. Just head to Pinterest and search for a stick figure or stickman.
+[6:07] Now, all you need to do is grab the one you like, go to chat GPT, and ask it to recreate it for you. It's very important to recreate it instead of copying and
+[6:15] pasting it because you can't just use someone else's artwork. Now, simply click on it, then download it to your device. For the banner, open Canva.
+[6:23] We're only using the free plan, so don't worry. Once you're here, search for a YouTube channel banner, then choose the one you like. Click on customize
+[6:31] template. You don't need to complicate things here. Just some text saying subscribe is enough, but always make sure it's in the middle of the canvas so
+[6:39] that it shows on all devices. Now, click on share, hit download, then download again. Next, go to your channel, then
+[6:46] click on customize channel. Go ahead and upload the channel banner and the logo.
+[6:52] Once that's done, we need to move to the description. For that we can say something like just finance. This is a simple description. But let me show you
+[7:00] something. If we go to Vid IQ and search for finance, you can see it has a very wide audience. So the description might be simple, but it has a very good
+[7:09] keyword in it. Now you can enter your business email here. For the video watermark, I go to Google, search for a subscribe button with a transparent
+[7:16] background like this one, save it, then upload it here. I always choose entire video. We can now hit on publish.
+[7:23] All right, you've successfully created your channel, but don't get excited yet because for the third rule, we need to check if our channel is verified. So, go to youtube.com/verify.
+[7:34] You can see that this is a new channel and it's not verified. So, here's what I do. I make sure the first option is selected, then enter my personal phone number here. Once that's done, I just
+[7:42] click the next button. That's all. Now, if we check again, you can see the channel has been verified. But there's one thing you still need to fix after
+[7:50] creating the channel, and that's the fourth rule. You know, this takes less than two minutes to fix, but it can hurt your channel without you even noticing.
+[7:58] Go back to YouTube Studio, click on settings, then go to channel. You can see a section asking for keywords. Most
+[8:05] beginners leave it empty. But that's a very big mistake. You see, before you ignore it, just ace yourself why that section is there. The thing is, when a
+[8:13] channel's new, it has no watch history, no subscribers, and no engagement data.
+[8:18] Meaning, YouTube has very little data to work with. So, it doesn't know if your channel is about food or story or something else. And that's where channel
+[8:26] keywords come in. They act as a starting point that helps YouTube understand your niche right away while it gathers data on viewer behavior. So, here's the
+[8:33] strategy I use. I went to Vid IQ, clicked on research, then search for finance. Then, I picked
+[8:41] about 10 related keywords with good numbers. I mean, the ones with good search volume and medium or low competition, like this one here. It has
+[8:48] more than 700,000 searches with medium competition. This one also has over 170,000 searches and low competition.
+[8:56] So, I grabbed about 10 keywords by clicking here, went back to YouTube Studio, then pasted them into the keyword section. Simple.
+[9:06] Now, instead of hitting the save button, I clicked on advanced settings.
+[9:11] Here, I chose the middle option. I'll tell you the reason later. Next, I scrolled down and turned on on the autodubbing feature. Don't worry, you'll
+[9:18] understand the reason for all these settings later. But before you hit save, click on unload defaults. Then click on on visibility. Choose unlisted. All of this will make sense later. Just relax.
+[9:29] Now we can hit save.
+[9:32] All right, the channel is 100% ready and we can now start uploading content. But the channel is not going to get you the views. The videos will. So, even though
+[9:41] we've set up the channel properly, it only helps you avoid zero impressions because without impressions, no one will even see your videos, let alone click on
+[9:50] them. At first, I was working with an editor from India. I wrote the scripts myself, did the voice over, sent it to him, and he edited the video for me. I
+[9:58] won't lie, everything was going smoothly. But then I had an issue with him. You see, he saw my channel's numbers. So, he decided to start his own
+[10:05] channel. He thought he'd blow up, too, if he uploaded my videos there. So every script I sent him, he edited and uploaded on his own channel before he
+[10:13] even sent it to me. And he was still charging me for his work. One day I found out and I decided to stop working with him. So I stopped uploading for a
+[10:20] while. You can see the publishing dates yourself. But now I've discovered a new way to create these videos with just one zip file. I could easily sell it on
+[10:28] Gumroad for 50 bucks and buy myself a new car because it doesn't make the kind of AI slot videos that YouTube won't monetize. You'll see everything for
+[10:36] yourself. So there's no need for me to brag about it. See, I want everyone to start something. So, I'm giving it away for free. All I ask is that you show a
+[10:45] little appreciation. Even liking the video and subscribing to the channel tells me you truly appreciate what I'm doing and want more. All right, just click the link in the video description
+[10:54] and it'll take you to this page. Simply scroll down and find this product. Click on it. Now, enter any amount you want here, then click on I want this. If you
+[11:03] want it for free, simply enter zero and click the same button. Now, all you need to do is put your email here, then hit
+[11:10] get. Simple. Just click download to save the zip file to your device. It's just a skill file that teaches the AI what kind
+[11:18] of characters to use, the camera movements, the transitions, and the sound effects. It also has some useful documents to guide the AI. Nothing
+[11:26] harmful. But for this to work, you need a tool that can do the job. Claude can do it, but it costs around 17 bucks. So, I'm recommending Abacus AI. It costs
+[11:34] around seven bucks for the first 30 days. After that, you'll only pay 10 bucks. Plus, it gives you all of Claude's latest models, and you get
+[11:41] other tools like Chat GPT. You can see it has Chat GPT's latest models, which are GPT 6.2 Astra and GPT 6.2 Salt. And
+[11:51] that's not all. It has Gemini, Grock, Nano Banana, and a lot more. I think that's a good deal. Listen, I'm not an affiliate, so I won't earn anything even if you use the link in the description.
+[12:02] It's a tool I personally use, and the link is in the video description if you want to try it out. All right, let me show you how I create my viral videos.
+[12:11] First, I click on this tab, then change it from auto to agent. Now, let's click on the plus icon, then upload the zip
+[12:20] file. Just leave everything as it is, then click send. All right, it's asking us to proceed.
+[12:26] Let's click the blue button. Now, it's asking where it should start from. If you already have a script, just generate the voice over, give it to the AI, and
+[12:34] it'll take care of the rest. But since we're starting from scratch, we need ideas first. So, I'll say start with the ideas, then hit send. Now, it's going to
+[12:42] give me 10 ideas. I know you might be asking if these are proven ideas. You see, I reverse engineered everything, including how I come up with my viral
+[12:50] ideas. So, don't worry. Once you give the file to the AI, it already knows what to do. All right, just check out these ideas. You can see they're topics
+[12:58] with viral potential, like this one for instance. Let's use that. So, I'll type something like use idea number four, then hit send. Now, it's going to find
+[13:07] information from credible sources and write an engaging script for you. That's what the zip file tells it to do. It'll also fact check everything to make sure
+[13:14] we're not putting out AI slop. All right, you can see the script here and it's asking us for a voice over. At first, I was using my own voice. That's
+[13:22] why it says your voice. It's not that it can't generate the voice over. I just wanted full control. We can still use AI for the voice, but I want you to have
+[13:30] full control, too. So, you're going to generate the voice over yourself.
+[13:34] Because if you ask it to create the voice today, it'll give you a different voice tomorrow. But if you generate the voice yourself, you can stick to one
+[13:42] voice and use it every time. But we can't generate the voice over with this script the way it is. So, let's copy everything from here.
+[13:50] It has subtitles and we need to remove them. Go to docs.google.com.
+[13:54] Then click the plus button to create a blank document. Now paste the script here and remove all the subtitles. I also recommend going through the script and making changes. Spend time on it.
+[14:05] YouTube isn't going anywhere, so take your time. All right. Copy the entire script from here. Then go to aistudio.google.com/generate-che.
+[14:16] Now click on create new dialogue.
+[14:19] Then paste your script into the text box. Next, click here to pick a voice.
+[14:26] Then hit run.
+[14:29] Makes your phone, your TV, your fridge, your washing machine. Since the script is a bit long, you'll have to wait about 1 or 2 minutes. Once it's done, just
+[14:38] click download and the voice over will save to your device. Now, the trick we're going to use to get the video is simple. Let's go back to Abacus AI so I
+[14:46] can show you. In the same chat, click the plus button here.
+[14:50] Then click here to upload the file. I always type this is the voice over. Now, let's hit send. This is going to take
+[14:58] some time because the video we're creating is about 15 minutes long. All right. You can see it's asking us to reply render. Let's do that. I need to
+[15:06] be honest with you. Rendering the video takes a lot of time. So, you can leave it running, go do something else, and check back later. Mine took about 30
+[15:14] minutes. Now, before I show you the trick I use to upload videos that go viral, let me show you the result. The company makes your phone, your TV, your
+[15:22] fridge, your washing machine, your laptop, and the microchip inside your [music] car. It has hospitals with its name above the entrance. It has apartment towers. It has a theme park.
+[15:34] It has its own city. [music] And it accounts for roughly 20% of an entire country's economy by itself. One
+[15:41] company, 20%. The company is called Samsung [music] and it started as a noodle shop in a market in a mid-sized
+[15:49] Korean city called Deu in 1938. That is not a metaphor. That is what actually happened. And the wilder part, nobody
+[15:57] [music] planned for it to become what it is. The question is, how do you get from star noodles to the most sophisticated semiconductor factories on the planet?
+[16:06] Simply amazing. You'll see a download icon here. Just click on it to save the video to your device. Next is posting.
+[16:13] You see, this is simple, but there's one set and no one will teach you. Maybe they're not aware of it. A lot of people think it's all about uploading the
+[16:20] video, writing a description, and throwing in some tags and a thumbnail.
+[16:24] That's a trap for low views because there's a way to boost your reach when posting a video. And I'm going to show you in a moment. But first, we need a
+[16:32] few things. We need the thumbnail, the description, and some tags. You see, lots of people think tags are not important. I used to think that, too.
+[16:41] But think about it. If tags don't matter, why the tag section? What's it for? You see, it won't affect your videos anyway, but it helps your video.
+[16:48] And now YouTube is changing things. And even in my previous video, I showed you how tags were giving me views. Well, we'll get to that. But first, let's ask
+[16:57] Abacus AI to create the thumbnail. Check this out. Just download it, then ask it to write a well optimized YouTube video
+[17:04] description for you. All right, everything is [clears throat] ready.
+[17:08] Now, let's go back to the channel. Click on create. Then click on upload videos.
+[17:14] Before you select your video, make sure you change the file name to the actual title. Now click here. Then select the video you generated on Abacus AI. All right, let's copy the title.
+[17:26] Then replace this text with it. Now let's grab the entire description from here
+[17:35] and paste it into the description section. We can now upload the thumbnail. Next, scroll down and click on show more.
+[17:43] We used AI, so select yes. It won't have any impact on your reach, so don't worry. For the tags, go back to Vid IQ,
+[17:52] then search for either investment or finance. Then copy about 10 related searches with good numbers. Paste them here.
+[18:01] For the category, select education. Now, hit next. Then next again.
+[18:10] Click next one more time. And if you followed the video, you'll see that unlisted is already selected. Just click on save.
+[18:19] Now, why are we choosing unlisted instead of public? Let me show you something. If we go to the analytics of one of my videos and click on advanced
+[18:26] mode, then click on this section, scroll down, and choose audio track, you'll see I'm getting extra views from just one setting I turn on. This setting takes
+[18:35] less than a minute, but it can get you good views. Let me show you how. First, go to content.
+[18:41] Hover your mouse over the video you just uploaded and click on this tiny icon. Click on languages.
+[18:48] Then, click here to select your language. Click on confirm.
+[18:56] Now, wait a moment and you'll see all these languages. If yours is still processing, wait until you see published. Once you see published
+[19:03] everywhere like this, just click on details.
+[19:08] Then change the visibility from unlisted to public. Click on done.
+[19:17] Then hit save and your video will be live. You know, I think I found something crazy and it helped me get monetized within a few days, but I'm
+[19:24] still working on making it simple for you. I'll release a video on it soon.
+[19:28] So, don't forget to subscribe. See you in the next one.

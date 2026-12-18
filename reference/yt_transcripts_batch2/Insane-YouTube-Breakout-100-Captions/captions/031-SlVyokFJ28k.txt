@@ -1,0 +1,20 @@
+Accelerate Development & Testing With AI-Powered Synthetic Data Generation | Explainer
+Source: https://www.youtube.com/watch?v=SlVyokFJ28k
+Rank: 31
+Status: collected
+
+[0:00] [music]
+[0:03] To release software faster, developers and AI agents need instant access to safe, realistic data. But when teams
+[0:11] build new applications and features, the data they need doesn't exist yet.
+[0:15] Traditional synthetic data tools rely on manual rules and complex configuration, making it difficult and slow to create
+[0:22] purpose fit data that is consistent within and across systems. Delix [music] changes that.
+[0:29] With AI at its core, Delix automatically [music] discovers schemas and data, understands relationships and data shape
+[0:37] and [music] distribution, configures and generates realistic synthetic data.
+[0:42] Teams can generate millions of rows, hundreds of tables, and dozens of schemas in minutes. [music] Agents and
+[0:50] developers can easily customize, preview, and fine-tune data.
+[0:56] Deltics [music] preserves data relationships within and across systems to ensure referential integrity.
+[1:03] Use synthetic data on its own or alongside masking. Generate a synthetic data set to test a new application.
+[1:11] Augment mass data with synthetic data to test new [music] features, negative cases, and edge cases. Or create
+[1:18] referentially intact synthetic data across applications to augment mass data for [music] integrated testing. In fact,
+[1:26] Delix is the only platform that combines data masking, synthetic data, data delivery, [music] and data governance
+[1:35] and control. With Delphix, teams generate trusted data faster, test more thoroughly, [music] and innovate at agentic speed.

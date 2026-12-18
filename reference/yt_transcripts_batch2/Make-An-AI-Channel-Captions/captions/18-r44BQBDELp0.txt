@@ -1,0 +1,169 @@
+AI YouTube Automation: How to Start a YouTube Channel With AI (From A to Z)
+Source: https://www.youtube.com/watch?v=r44BQBDELp0
+Status: collected
+
+[0:00] Last month, we published 30 videos and every one of them ran over 20 minutes.
+[0:05] AdSense paid $10,000. Our own product brought in another 10. And brands paid us over 50,000 to feature their tools.
+[0:13] Those numbers are on screen right now. I filmed myself once, 15 seconds on my phone, and everything after that came out of that one clip. You've seen AI
+[0:22] channels before, and you knew within about 10 seconds. A flat voice reads a script nobody wrote with an opinion over
+[0:29] stock skylines nobody chose. It's slob and the algorithm smells it faster than we do. Every video out of this system
+[0:36] still has a real face and a real opinion behind it. Mine on this channel, one of our clients on theirs. A person decides
+[0:43] what the video argues. The machine carries that decision through the 20 minutes of production I used to sit through myself. The AI companies whose
+[0:52] tools sit inside this pipeline are the ones sponsoring this channel now. Hicksfield, Kimmy, Hey Jen, 11 Labs.
+[0:59] They watched what we made with their own software and asked to be in the next one. The other signal is duller and matters more. Real people come back the
+[1:08] next day and correct me when I got something wrong. We're not making AI content. We're making content with AI.
+[1:15] And that distinction is the entire channel. The system that does it is called variable. and it's mine build to run this channel first and opened up
+[1:24] after. Now, the part most people selling you an AI system will never say out loud because saying it costs them a sale.
+[1:31] This does not work if you're not an expert in something. Watching a few videos on it last week doesn't count. I
+[1:38] mean, you know your thing well enough to have opinions that would start an argument in a comment section. That bar matters for one reason. AI writes
+[1:47] structure well. usually better than a person manages on a first draft. It cannot give you a take. It can't tell a viewer which tool wasted a week of your
+[1:56] life last month or name the feature everybody is hyping that quietly doesn't work. That part only exists if you lift it. So, if you're picking a niche
+[2:05] because it's trending, [music] stop here and keep your money. If you could record 15 minutes of real opinions about your
+[2:12] subject right now with no notes, keep watching. We don't make money by locking you into anything. Everything I'm about
+[2:19] to walk through step by step, you can rebuild by hand in Claude, Chad GPT, and some video tools for free. Same logic, same order, just slower and more manual.
+[2:29] I'll point out exactly where that split happens as we go. Variable is my platform, so take the next part with that on the table. What it sells you is
+[2:38] speed. The agents stay connected to each other, so your channel's voice, your compliance rules, and your product carry from one agent to the next without you
+[2:47] reexplaining any of it. You're not maintaining five separate conversations and pasting the same brief into each one. The models inside it are the same ones you can already use anywhere else.
+[2:58] All you're buying is less friction between having a real idea and having a finished video that's live. Our margin
+[3:05] on this is thin on purpose. Step one is the niche, and it has to be narrower than feels comfortable. AI is not a
+[3:12] niche. Tech isn't one either, and neither is business. You want it specific enough that you could list five things a viewer would type into a search
+[3:21] bad that nobody in your space is answering properly right now. Mine is AI tools and automation for creators. Yours
+[3:29] is whatever you already spend unpaid hours obsessing over, the thing you talk about even if the camera was off. and one guard rail while we're here.
+[3:37] Whatever you claim to be on camera, you have to actually be. We don't generate doctors. If the niche requires credentials you don't have, no pipeline
+[3:46] fixes that. Step two is where you tell the system who's actually talking, and it isn't a form. The producer agent asks
+[3:54] you what the channel is about, who it's for, and how you talk. Then it asks what you sell and what you're not allowed to say if your niche carries compliance
+[4:03] rules. Up in the corner, there's a counter called channel DNA. It starts at six out of eight and fills in as you answer. At eight out of eight, it has
+[4:11] enough context to write in your voice instead of a generic one. Then it does something I didn't expect the first time through. It pulls up the channels
+[4:19] already winning in your niche with their subscriber counts and what they publish and asks you straight out, what makes you different from them. That answer
+[4:28] becomes the positioning for every video after it. Next, it proposes five content pillars, the recurring buckets everything you publish falls into, and you edit those right there in the chat.
+[4:38] One click on create channel, and the profile assembles in about a minute. If you are doing this in quad instead, same
+[4:46] job written by hand as one long system prompt at the top of a dedicated project, you'd research those competitors yourself and pick your own
+[4:54] pillars, which is closer to an hour than 5 minutes. The real difference is maintenance. There you repaste that context every time a thread gets long or
+[5:03] you open a new chat. Here it stays attached to every agent automatically.
+[5:07] Be specific in the voice section. More specific than feels natural.
+[5:11] Professional but approachable means nothing to a model because that phrase sits in every brand guideline on earth.
+[5:17] Give it rules it can actually check itself against. Never say unlock the power of and always write in first
+[5:24] person. Keep the sentences short and cut rhetorical questions out of the first 30 seconds. If your channel sells something, describe that here, too. And
+[5:32] the scripts will fault product mentions in without sounding like a commercial.
+[5:36] Same goes for compliance. Whatever disclaimers your niche requires get written down once, and they land in every script after that. Step three is
+[5:45] agents, and there are four of them in the drop down, each with exactly one job. Producer is the strategic brain.
+[5:52] So, it owns topics, briefs, and the publishing card that goes out with the video. Script writer takes your channel
+[5:59] context plus a brief and turns it into a full script with the timing built in. It also folds product mentions and sponsor
+[6:07] reads into the flow instead of bolting them on. Video editor handles generation and assembly from raw clips through to
+[6:14] the finished cut. Designer builds the thumbnail and the images once the script exists. The cover then matches what's in the video instead of promising something
+[6:22] else. All four read the same channel profile, so nobody needs rebriefing. In Claw, you play all four of those roles
+[6:30] yourself, one prompt at a time in the same conversation or a fresh one for each. It works. You're just doing the coordination the agents would otherwise
+[6:38] do, reexplaining your channel to the model every time you switch heads. The producer is the one worth understanding here because it's the agent that decides
+[6:46] what gets made next. This is the step almost nobody sets up, and it's the single biggest reason most AI scripts
+[6:54] still sound like AI wrote them. You write one document listing everything the model is not allowed to do, and
+[7:01] every script gets filtered through it before you ever read it. A few rules catch most of the damage. Keep your sentences somewhere between 6 and 22
+[7:10] words because text to speech clips the short ones and loses the end of the long ones. Then hold each sentence to two logical pieces. Stack a third piece on
+[7:18] top and the line stops being sayable out loud. A line that says cursor wins and chat GBT loses reads fine. Next, bend a
+[7:27] list of three. Fast, cheap, and reliable is the pattern every model reaches for by default, and real people almost never
+[7:34] talk that way. Keep the two strongest words and move on to the next thought.
+[7:38] Kill the zombie nouns while you're at it. The optimization of the prompt is essential turns into you have to optimize the prompt. So every sanction
+[7:48] and every meant goes back to being a verb. You write this document once carefully and it pays you back on every script after it. If you're doing this by
+[7:56] hand, keep that document as its own note and paste it in next to your channel context every single time you generate inside variable. It lives in the channel
+[8:04] profile so it applies itself and you stop thinking about it. Either way, the document has to sit in the same window as the model while it writes. You never
+[8:13] start from a blank page here. You give the system your reference channels, the ones already working in your niche, and it pulls topic ideas from what's genuinely getting views there right now.
+[8:23] Instead of brainstorming into the void, doing it manually costs you 20 minutes instead of one click. Open your two or
+[8:31] three closest competitors, sort their uploads by most viewed, and pull the topics that keep repeating near the top.
+[8:38] Don't invent a topic nobody is searching for. Take what's already proven, then add the opinion only you have. We
+[8:44] publish 20inut videos instead of 8-minute ones, and money is the reason.
+[8:49] Longer videos carry more ad breaks and hold the kind of viewer to actually buy something. Short videos are cheaper to make and worth less per view, which is a
+[8:58] bad trait once production stops being the bottleneck. And this is the part expert channels keep underestimating.
+[9:04] Expert content is the cheapest content in the world to produce because you already know it and the research is already done. It's also the most
+[9:12] expensive content to monetize because that audience is the one brands pay real money to reach before a single line of
+[9:19] script exists. There's a brief and this is the step people skip because it looks like paperwork. Four fields carry the whole thing. the problem your viewer
+[9:28] actually has, the promise of what they'll be able to do after watching, who exactly they are, and the references worth pointing the model at. Fill those
+[9:37] for honestly, and the script comes back about something. Leave them vague, and you get a competent video about nothing
+[9:44] in particular. That's the most common way an AI script dies on arrival, and the brief itself takes about 5 minutes.
+[9:51] Pick a topic, open script writer, and talk into your phone. Not a script, not bullet points, just you rambling for 10
+[9:59] or 15 minutes about what you genuinely think. Tell it about the moment a tool surprised you. Say what every other video on this topic gets wrong and why everybody keeps repeating it anyway.
+[10:09] Give it the number you remember because you're the one who measured it. 10 messy minutes of that beat any research a model could do on your behalf. That
+[10:18] recording gets transcribed and dropped in as reference material. The system writes a full 20inut script built on
+[10:25] what you actually said in the order you actually reason through it. It sounds like you on a good day because the reasoning in it is yours. Without the
+[10:33] voice note, you get a top 10 list that reads like every other article on the subject. With it, you get the thing only you could have said packaged into
+[10:42] something watchable. In Claude, the move is identical, just manual. Record the note, transcribe it anywhere, paste the
+[10:49] transcript in as reference, then ask for the script. I record most of those notes on the move in the car here in Dubai or walking back from the gym with my phone
+[10:58] in my hand. That's the real change this made to my week. And it's more boring than the pitch you normally hear. I'm not blocking out a day in front of a
+[11:06] camera to get one video. I live a normal week. I talk about what I actually think about and production happens around that. Before anything gets generated,
+[11:14] you mark the script by delivery type and the colors carry real meaning. Green means I record that part in my own voice
+[11:22] and blue hands it to the voice clone built on fish audio. Purple sends it to the avatar on hey genen and yellow
+[11:29] routes it through seed dance for the moments that need a real face carrying real emotion. The color decides which engine renders which sentence. The
+[11:38] proportions matter more than the colors do. My real voice and seedance carry the hook and the close. That's around 10 to 15% of the runtime and it's where a
+[11:47] viewer decides whether to trust you. The voice clone does the heavy lifting after that. The explanations and the walkthroughs and the stepbystep parts
+[11:56] somewhere near half the script. The avatar fills the rest with transitions and section intros. One rule holds no matter what. Never open on the avatar.
+[12:05] The first 30 seconds need real energy.
+[12:08] What comes out of this is a first draft and it still needs your ear on it. I read everyone out loud because a sentence that sounds odd in my kitchen
+[12:17] sounds worse under a voice over. But don't open it and start rewriting lines one at a time. Prompt it the way you direct an editor. Too long, cut 2
+[12:26] minutes. This line claims something I never tested. Soften it or cut it. A full revision pass takes about 10 minutes that way because you're staying
+[12:34] inside the loop the system was built for. switch to manual line editing every time something feels slightly off and the same pass eats an hour. You end up fighting the tool instead of using it.
+[12:46] Without the platform, that same pass costs you window switching. You paste the script into a Google doc or any text
+[12:53] editor and mark it up there by hand. You track which paragraphs you read yourself and which ones go to the clone. Then the fixes happen back in an AI chat window.
+[13:02] Same work. It's just spread across two windows instead of one. This part used to need a camera, lights, a decent lens, and a day blocked off on your calendar.
+[13:12] Now it takes 15 seconds. Film yourself on your phone near a window talking normally about anything at all. That is the only footage of yourself you will
+[13:20] ever shoot for this channel. Cedence takes that clip and generates the face and the expressions for whatever the script needs. And it's fish audio
+[13:29] underneath that supplies the voice driving it cloned from a few minutes of you talking. two separate layers doing two separate jobs and neither works
+[13:38] without the other. Every video after that pulls from the same short clip. And if you don't want your own face on screen at all, you don't have to use it.
+[13:46] You can generate a character instead and keep that character consistent across every video, which is the option most people in sensitive niches take. The
+[13:54] voice and the script underneath are still yours. One ratio decides your token bill on a 20inute video. About 5
+[14:02] minutes of it runs through sedans, so your face carries the hook and the direct to camera opinions. The other 15 minutes is voice over sitting under
+[14:10] screen recordings and B-roll. You're not generating a talking head for the full runtime, and you genuinely shouldn't try. It renders slower and it costs
+[14:18] more. Wall-to-wall talking head is also the exact thing that reads as slop. One click on generate all sends the whole
+[14:26] script through at once, every segment with the voice routing already marked.
+[14:31] you come back to a finished draft instead of 20 loose clips you now have to identify and stitch in the right order. That single button is also the
+[14:39] honest answer to why not just use the other services. Most of them cap you around five videos before things get
+[14:46] manual again at 30 videos a month. That manual work eats a full day of your week. When something comes out wrong, a
+[14:53] mispronounced name, a weird pause in the wrong place, you don't regenerate the segment and burn tokens over one word,
+[15:00] you isolate that line in fish audio and fix just that line. Full regeneration for a single word problem is the most
+[15:08] common way people waste their budget in the first week. If you're rebuilding this without variable, this is the one step you can't fully replicate for free.
+[15:16] Cedence and Fish Audio or 11 Labs are paid tools no matter which platform you run them through. Everything before this point you could assemble by hand at zero
+[15:25] cost. And this is where the platform actually earns what you pay for it.
+[15:31] You don't start on a timeline. You ask the editing agent in plain chat to assemble the video and it drops the
+[15:38] voice over, the seed segments and the screen recordings into script order for you. What lands is an assembled rough
+[15:45] cut. The timeline is just already built when you get there. From there, it behaves like a normal editor because that's exactly what it is. Your
+[15:53] channel's own B-roll folder and its music library sit in the sidebar.
+[15:58] [music] So, you're pulling from footage that already belongs to this channel.
+[16:02] Instead of digging through a downloads folder, you snap clips to the grid and split them where you need to. You can trim either end or ripple insert a shot
+[16:10] without knocking the rest of the cut out of sync. The format drop-down gives you 16x9 for YouTube, 9x6 for reals and
+[16:18] shorts, and the square and 4x5 crops in between. So, the same assembled cut turns into vertical clips without a
+[16:26] second edit. And if you want more control than any of this gives you, you export the XML. That's a real project file you open in Da Vinci or Premiere
+[16:35] and finish to your own standard. Nothing here locks your cut inside the platform.
+[16:40] Without any of this, editing works two ways. You learn Da Vinci or Premiere yourself, which is weeks of practice before your fast, not an afternoon. Or
+[16:49] you pay an editor every month, which works fine at four videos and falls apart at 30. Neither one is free. That's also part of why the XML export is
+[16:57] there. If you already work with an editor, you hand over the assembled cut as a project file. They polish it instead of building the whole sequence
+[17:05] from scratch. Quality control still sits entirely with you. And that part never got automated. The agent assembles the cut faster than I ever could by hand.
+[17:15] You're still the one deciding whether it's good enough to put your name on.
+[17:18] And some days the answer is no. Most of the AI video pitches you've seen go quiet right here. Step 10. Thumbnails.
+[17:24] Thumbnails used to take forever. Now 5 minutes. We use GPT image built in the designer agent with Canvas. Here's the technique that makes AI generated
+[17:33] thumbnails actually work. And you can use this with any image generator. Step one, I grab three to four thumbnails
+[17:40] from top performing videos in the same niche, videos with 500K plus views on similar topics. These are my visual
+[17:47] references. Step two, I upload any specific assets that need to appear.
+[17:52] Logos, faces, [music] product screenshots. This is crucial. Step three, the prompt. Here's a universal formula that works well. The key is
+[18:00] being specific about composition and mood, not micromanaging every pixel. Tell the AI what structure you want.
+[18:07] Give it visual references and let it generate options. Pick the best one.
+[18:12] Maybe tweak the overlay in Canva or Photoshop and done. Nothing in this pipeline removes the person who has to
+[18:19] watch the whole thing. And I watch every video end to end before it goes out.
+[18:23] Title, description, and tags generate off the finished script built around what people actually search for instead
+[18:30] of stuffed with keywords and hope. The publishing card does that job for you.
+[18:34] The video is cut. The thumbnail is ready. The card is already filled in.
+[18:38] And one button pushes the whole thing to YouTube with no separate upload step.
+[18:43] One thing to set correctly while you're there. YouTube asks you to disclose synthetic or altered content on upload.
+[18:50] So, you tick that box and move on.
+[18:52] Disclosed AI assisted content still monetizes normally. And what decides the rest is the same filter I gave you at the start of this video. By hand, it's
+[19:01] the same list just typed by you. You write the title, the description, and the tags yourself. First, you dig the keywords out of something like Vid IQ
+[19:10] because guessing what people search for is how good videos die unwatched. Then, you upload the file yourself and fill the fields in YouTube Studio. It's about
+[19:18] 15 minutes a video. That's one video start to finish. The system doesn't care whether you do this once a week or once
+[19:26] a day. Same 11 steps, next topic, next voice note. The channel never runs out of ideas. It runs as fast as you feed it
+[19:34] your own opinions. And for an actual expert that has never been the bottleneck, Longevifi started with nothing. No subscribers, no upload
+[19:42] history, no audience to borrow from. It was built from a blank page on this exact 11step system. Nothing different
+[19:49] and nothing extra. Eight videos in, it has 200 subscribers. And that channel page is what you're looking at right now. Florian Hal, a former hedge fund
+[19:59] manager running a finance channel, built a sevenf figureure business on the same pipeline. Move Ivy, a software company, runs their own channel through it, and
+[20:07] their own before and after is on screen here. Production costs down roughly three times and videos going out about five times faster than their old
+[20:16] in-house process. The result is a real business asset, a YouTube channel that generates views, builds authority, and
+[20:23] creates multiple revenue streams. And don't just take my word for it. Good appetite. German cooking channel. 0 to 1,000 subscribers in 6 months. Now doing
+[20:32] 15,000 in sponsorships. My honest read after running this daily. Generation itself never impressed me because
+[20:40] Generation has been good enough for a while. What changed my month is that the context stopped getting lost between steps. What still annoys me is the token
+[20:49] bill. when I get lazy and run a talking head across a whole video. Sign up, record 10 minutes about something you know cold, and run your first
+[20:57] generation. Links below. I'm Arthur and I'll see you in the next one.

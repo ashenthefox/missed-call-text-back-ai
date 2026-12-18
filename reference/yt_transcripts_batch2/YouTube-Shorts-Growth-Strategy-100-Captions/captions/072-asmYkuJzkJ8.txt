@@ -1,0 +1,207 @@
+How I Make VIRAL Horror Shorts Using FREE AI Tools In 2026 (FULL COURSE)
+Source: https://www.youtube.com/watch?v=asmYkuJzkJ8
+Rank: 72
+Status: collected
+
+[0:00] The horror niche is one of the biggest niches on YouTube right now, and you have probably seen some of these creators before, but here's the part most people are completely missing. This
+[0:08] niche is exploding. Almost every single short is pulling millions of views with new viral videos dropping every single day. And it's not just YouTube because
+[0:17] the same videos are taking over Tik Tok as well. This creator right here went from nothing to building an entire course teaching people [music] how to make these horror shorts. People are
+[0:25] paying for this information. But today, I'm exposing the entire system completely for free. Now, I already made a video on this exact topic before, and
+[0:34] it's still gaining views every single day, months later, and I get messages about it constantly. So, I decided to create a brand new updated version
+[0:41] that's even easier to follow using tools that are better than what I showed last time. That's why in this video, I'm going to show you the exact secret
+[0:49] behind these horror shorts. How to brand your channel so it [music] looks completely legit from day one and how to create videos with hooks and storytelling that are genuinely creepy
+[0:57] and engaging. Now, just to keep things simple, I'm going to split this video into two [music] parts. In the first part, I'll show you how to create these
+[1:04] viral shorts in just under 5 minutes with most of the process being automated. And in the second part, I'll show you how to do everything manually
+[1:11] by using free AI tools. So, you won't have to spend any money upfront to get started. Now, before we start with any of the parts, the first thing that we
+[1:19] need to do is create a properly branded channel. And since this is the foundation of the entire process, let me show you how it's done. To start off,
+[1:26] open the video resources, which you can find inside my free Telegram channel linked below. With that out of the way, start by copying the entire channel creation master from start to finish.
+[1:36] Next, open a new session in Claude and paste the master into the prompt section below. Now that everything is set, run the master. And just like that, Claude
+[1:45] will provide you with a list of five channel name ideas that are specifically made for the niche and are fully original. Now, what you need to do next is choose the name that you like the
+[1:53] most and then enter the number of that name into the prompt section. Next, click on the generate button. And just like that, Claude will provide you with
+[2:00] a full channel description and a list of optimized channel tags. It will also give you logo and banner prompts that you can use to generate the branding
+[2:08] elements for your channel. And as you can see, the entire process is very simple. Now that everything is set, start by copying the logo prompt from
+[2:16] here. Then open a new project in Flow and paste the prompt into the prompt section below. [music] Next, open the settings and make sure to set the aspect
+[2:24] ratio to one by one. And then simply copy all of the settings that I'm using right here. With that done, click on the generate button. And just like that,
+[2:32] Flow will provide you with a set of creepy channel logos that you can use for your channel. So, now that you have generated a set of channel logos, head
+[2:40] back into Claude, but this time, copy the prompt for the channel banner.
+[2:43] [music] Next, head back into Flow and paste the prompt into the prompt section. With that done, open the settings again, but this time, make sure
+[2:50] to set the aspect ratio to 16 by9. Now that everything is set, click on the generate button. And just like that, Flow will provide you with a set of
+[2:59] channel banners that you can use for your channel. Now with that out of the way, open the YouTube studio and create a channel using everything that you have
+[3:06] generated so far. And in my opinion, most of you already know how to do this, so I won't really explain much here.
+[3:12] Now, the only thing that is important is that you open the settings on the left side, then navigate to the channel settings here. Make sure to import all
+[3:19] of the channel keywords that you created previously. This step is very important, so I recommend that you don't skip it.
+[3:25] So, now that you have created a channel, let's start with the first part of the video where I'll show you how to create horror shorts by using an advanced workflow. And the best part is that even
+[3:34] if you're a complete beginner, you'll be able to follow along easily and create highquality videos from start to finish.
+[3:41] Now, to start off, open the video resources and then copy the entire video creation master from start to finish.
+[3:47] With that done, open a new session in Claude and paste the prompt into the prompt section below. Next, [music] click on the generate button. And just
+[3:55] like that, Claude will provide you with a list of 10 video ideas that are specifically made for this niche and are based on concepts that have performed
+[4:02] well. Now, what you need to do here is choose the idea that you like the most.
+[4:06] It can be any idea since I created the master to provide a strong selection of ideas for this niche. With that done, enter the number of the idea that you
+[4:14] have chosen, which in my case is idea number six, and then run the prompt. And just like that, it will provide you with a full video script that is written in a
+[4:22] natural and engaging way. It is also formatted to be around 1 minute long when used as an AI voice over, which is exactly what we need. Now, to create the
+[4:31] actual video, we will use a tool called Corp AI, which is a tool that many creators are currently using. You can also find the link in the video
+[4:38] description below. So, go ahead and open it. Now, once you are in, navigate into the menu on the left side and then click on the AI texttory feature, which is the
+[4:47] one that we will be using. As you can see, this is basically a full video builder with everything integrated. And the first thing that you need to do is enter the script. Now head back into Claude and copy the script from there.
+[4:57] Then head back into Corpy and paste the script into the script section right here. With that out of the way, scroll down where you will find a variety of
+[5:04] art styles that you can use. With these styles, you can create videos across many different niches, but the one that we will be using is the new creepy
+[5:12] cartoon style, which is this one right here. With that done, click on the button below, which will redirect you into the scene creation menu. Here you
+[5:19] will find a few different models that you can use, including models that are free to use. I really recommend selecting the Nano Banana free model since it doesn't require any credits and
+[5:28] can provide highquality results. So, now that everything is set, click on the generate scenes button below, which will initiate the image creation process,
+[5:35] which won't take long. And once it's done, as you can see, we have created all of the images needed for our video.
+[5:41] And all we had to do was wait for the process to finish. Now, in case you want to regenerate some of your scenes, you can click on the regenerate button on a
+[5:48] specific scene, which will open the image creator. This is super easy. So, all you have to do is click on the generate button below. And just like that, a new scene will be created
+[5:57] automatically. Now, the next thing that you need to do is click on the animation button and then open the model section right here where you will find a variety of animation models that you can use.
+[6:06] This is totally up to you, but I recommend using the Sora 2 model since it's free to use and that way you won't need to spend any credits. With that out
+[6:13] of the way, scroll down and make sure to enable the mute audio feature since we don't need our videos to include audio and this is very important. So now that
+[6:21] everything is set, click on the animation button below which will initiate the scene animation process.
+[6:26] And once that process finishes, you can see that we have animated all of the scenes in our video. And to be honest with you, while looking at the animations, I can tell you that they
+[6:35] came out really well since the videos look highquality and the animations are clean and smooth. So, now that all of the animations are set, head back into
+[6:43] the script menu and then open the font settings where you can adjust every aspect of your text. Basically, the main thing that you can adjust here is the
+[6:50] font where you will find tons of different options that you can use.
+[6:54] Next, you can also change the size of your text by using the size slider. You can even adjust things like shadow, color, blur, and much more. But, in my
+[7:02] opinion, everything already looks super clean, so I won't be changing anything.
+[7:05] Now, with that out of the way, open the effects menu where you can adjust the transitions and effects. Basically, here you first have a list of transition
+[7:13] styles that you can use. This is very simple. So, all you have to do is test how the transitions look and then select the one that you like the most, but I
+[7:20] recommend using the zoom transition since it looks very clean. Next, below that, you can also add a video overlay where you will find a few different
+[7:28] options. Now, the overlay isn't really needed in our case, but this is completely optional. So, if you want to use an overlay, feel free [music] to do
+[7:35] it. Now, with that done, open the audio menu where you will need to add a background music. Basically, your video will already have a background track
+[7:43] included, but you can change it by using any of the tracks from this list. Or, if you want more control over the music selection, you can upload your own track
+[7:50] and use it in your video, which is what I recommend doing. Now, with that out of the way, scroll down and open the voice section, where you will find a list of
+[7:58] voices that you can use for your voice over. Here you have many options to choose from and all of the voices sound good, but I recommend using the Liam
+[8:05] voice since it really fits the vibe of the niche. Now, with the voice selected, you can also adjust the voice speed and pitch. Here, I recommend setting both
+[8:13] values to one since we want the voice over to sound clean and natural. Next, above that, you can also adjust the volume of the background music. For this
+[8:21] one, you should set the volume to around 15% so that the track doesn't overpower the voice over. Now, if all of your scenes look good and everything is
+[8:29] adjusted properly, click on the generate button below, which will open the export settings. Here you will find two different modes that you can use. You
+[8:36] can use the advanced mode, which offers more customization options, but I recommend using the quick mode since it's faster. Now, with that done, click
+[8:43] on the generate button below, which will initiate the video creation process. And once it's done, as you can see, our video is now complete and ready to go.
+[8:52] Now, the last thing that you need to do is download the video from here. And that's pretty [music] much it. So, now that the video is ready, let's finally see how it turned out.
+[9:00] Did you know in Tennessee there's a farmhouse where you're never allowed to say the name Belle after dark? Locals call the spirit Kate, after [music] Kate Bats, the woman the family wronged
+[9:09] generations ago. Sarah inherited the old Bell farmhouse from her great aunt. The lawyer handed her the keys and said one thing. Never speak the family name
+[9:18] inside after sunset. Sarah laughed it off. First night, she's unpacking boxes, scrolling her phone. Her sister calls.
+[9:26] Sarah picks up laughing. Says, "Hey, it's Sarah Bell." right into the receiver. The lights flicker once. Then the temperature drops so fast her breath
+[9:34] turns [music] visible. Something starts scratching inside the walls, dragging from room to room, getting closer. She runs to the bedroom [music] and locks
+[9:42] the door. Under the door, a shadow stops. Then a voice, raspy, almost [music] gentle, whispers her own last
+[9:50] name back to her three times. Sarah moved out by morning. The house still stands empty. Nobody who's stayed past dark has said the name twice.
+[9:59] So, now that you know how to create horror shorts by using the first method, let's start with the second part of the video where I will show you how to create shorts that look even better, but this time by using only free AI tools.
+[10:10] Now, to start off, open the video resources and then copy the same video creation master that you used before.
+[10:15] Next, open a new session in Claude and paste it into the prompt section below.
+[10:20] With that out of the way, run the master. And just like that, Claude will provide you with a list of 10 video ideas in the same way as it did previously. But as you can see, all of
+[10:29] the ideas are brand new and unique. Now, what you need to do next is simply choose the idea that you like the most.
+[10:35] Then enter the number of that idea into the prompt section and run the command.
+[10:39] And just like that, Claude will provide you with a full script that is specifically based on the idea that you selected. And the entire process is
+[10:46] actually the same as we did before. So now that you have created the script, start by copying the entire script from here and then head over into 11 Labs
+[10:54] which we will use to create the voice over for our video. Now once you are in, paste the script into the script section right here and make sure that there is
+[11:01] no additional text included. With that done, open the voices section on the right side where you will need to select a voice for your voice over. Basically
+[11:09] here you can find many free voices that you can use, but I recommend using the Callum voice since it sounds really good. As always though, feel free to choose the voice that you like the most.
+[11:19] With that done, in the model section below, make sure to select the 11 multilingual model since it provides very good voice quality and is easy to
+[11:26] use. Next, below that, you can also adjust additional settings for the voice over. However, I don't recommend changing anything here since the default
+[11:34] settings are already optimized. So, now that everything is set, click on the generate button below, which will initiate the voiceover creation process.
+[11:42] And once it's done, as easy as that, the entire voice over is now complete. Now the last thing that you need to do is download the voice over from here. And
+[11:50] that's pretty much it. So now that you have created the voice over, let's move on to the visual creation stage where I will show you how to create all of the
+[11:57] visuals needed for your video. Now to start off, open the same Claude session from before. Then tell it to continue and run the command. And just like that,
+[12:05] Claude will provide you with a consistency sheet where it will break down the settings, all of the main characters, and the monster included in your script. And these exact consistency
+[12:14] elements are very important. Now, with that out of the way, it will provide you with a full list of text to image prompts that you will use to create all
+[12:21] of the images for your video. Basically, all of the prompts will also include their own section of the script, so you can easily see where each visual
+[12:28] belongs, which makes the process much easier. Now, in my case, it gave me 14 prompts in total, which is enough for a 1 minute video. So, now that all of the
+[12:37] prompts are set, let's create the actual images. [music] Now, to start off, open Claude and copy the prompt for the first scene. Next, open a new session in Flow
+[12:45] and paste the prompt into the prompt section below. With that done, open the settings and make sure to set the aspect ratio to 9x6. Then, copy all of the
+[12:54] other settings that I'm using right here. Now, with that out of the way, click on the generate button. And just like that, Flow will provide you with an image that represents the first part of
+[13:03] your script. As you can see, the image is created in a creepy dark style, which is exactly what we need. So now that the first image is ready, head back into
+[13:11] Claude, but this time copy the prompt for the second scene. Next, head back into Flow, paste the prompt into the prompt section below, and then click on
+[13:19] the generate button. And just like that, we have created a brand new image that represents the next part of our script.
+[13:25] So now that you know how to create the images, what you need to do next is repeat the same exact process until you have used all of your image prompts from
+[13:33] the list. And just to save some time, I have already done that. Now you can see that all of my images are fully consistent because they include the same
+[13:40] characters and the color palette remains consistent throughout the entire set, which is exactly what we were aiming for. Now, at the end, make sure to
+[13:48] download each image by using the original size. And with that out of the way, you are ready for the next step where I will show you how to get background music without needing to use
+[13:56] any paid tools. So, make sure to watch closely. Now, for this step, we will use a website called Pixabay. So, once you are in, click on the music filter and
+[14:05] then simply search by using the keyword creepy or any other keyword that matches your video. And just like that, all of the tracks that match that keyword will
+[14:13] appear. Now, this is very straightforward since all you need to do is find the track that you like the most and then download it by clicking on the download button right next to it. And
+[14:21] since this process is very simple, we don't really need to spend any more time here. So, now that you have created all of the elements for your video, you are
+[14:28] finally ready to start with the video editing process where we will use Cap Cut to edit the entire video. Now, once you are in, start by importing all of
+[14:37] the assets that you have created so far, which are the images, voice over, and background music. With that done, start by placing the voice over into the
+[14:45] editing timeline below where you will immediately notice these small gaps that you need to remove. Now, this is very simple since all you need to do is place
+[14:53] the playhead where a gap starts, then cut the voice over at that point, and simply shorten the gap by dragging it to the left side. Next, place the playhead
+[15:01] where the next gap starts, then cut the voice over at that point, and shorten the gap by dragging the voice over to the left side. And that's pretty much
+[15:08] it. Now, simply repeat the same process for the rest of your voice over until all of the larger gaps have been removed. And to save some time, I've
+[15:16] already done that. And as you can see, all of the larger pauses are now gone, which helps make the voice over sound much more engaging and natural. Now,
+[15:23] with that out of the way, select the image for your first scene and place it at the beginning of your editing timeline. Next, go through the voice over and then extend or trim the image
+[15:32] so that it's perfectly timed with its corresponding section of the voiceover.
+[15:36] With that done, select the second image and place it right next to the first one. Then go through the voice over again and based on what's happening there, simply trim or extend the second
+[15:45] image so that it matches its corresponding section of the voice over.
+[15:48] This step is very straightforward since all you need to do is place all of the images in the editing timeline and make sure that they match what is happening in the script. Now, I have already done
+[15:57] that and as you can see, all of my images are perfectly aligned with the length of the voice over, which is exactly what we need. Now, with that out
+[16:04] of the way, let me show you how to create a smooth zoom animation that many creators in this niche are already using. To start off, place the playhead right at the beginning of your first
+[16:13] image. Then, in the settings on the right side, click on the key frame button, which will add a key frame at the start of your image. Next, place the play head near the end of the image. And
+[16:22] then, in the settings, scale the image to 115%.
+[16:26] Which will automatically add another key frame near the end. Now, with that done, drag the last key frame to the end of your image. Then right click on it and
+[16:33] select the easing option which will automatically smooth the animation. And as you can see we have now added a smooth zoom animation that looks really
+[16:41] good. Now let me show you how to continue the animation into the second scene. To start off place the playhead right at the beginning of the second image. Then in the settings on the right
+[16:50] side scale the image to 115% and then add a key frame at that exact part. With that done place the playhead near the
+[16:57] end of the image. And in the settings on the right, make sure to scale the image to 100% which will add a new key frame near the end of the image. Next, place
+[17:05] the ending key frame at the end of your image. Then, right click on it and adjust it by using the easing option.
+[17:11] And with that done, you can now see that the first image is slowly zooming in while the second image is slowly zooming out, which creates a very smooth effect and helps the video feel more dynamic.
+[17:20] Now, with that out of the way, let me show you how to create another cool animation. For this one, start by placing the playhead right where your third image starts. And then in the settings, scale that image to 115%.
+[17:32] Next, add a position key frame by clicking on the button right here, which will add a key frame at the start of your image. Once that's done, simply
+[17:39] drag your image to the right side until the far left side of the image is shown, just like I'm doing right here. With that done, place the playhead near the
+[17:47] end of the image, and this time, drag the image to the left side so that the right side of the image is shown. Now that everything is set, place the second key frame right where the image ends.
+[17:56] And then adjust it by using the easing option. And just like that, you can now see that we have created a smooth slide animation where the image is slowly
+[18:03] sliding to one side. But now let me show you how to continue the same animation into the next scene. Start by placing the playhead at the beginning of the
+[18:11] next image and then scale that image to 115%.
+[18:16] Next, add a position key frame at the beginning of that image. And this time, start by dragging the image to the left side, which is the opposite of what we
+[18:23] did before. With that done, place the playhead near the end of the image. And this time, drag the image to the right side to complete the animation. Now that
+[18:31] everything is set, place the second key frame at the end of your image and adjust it in the same way as before by using the easing option. And just like
+[18:38] that, you can now see that we have created an animation where the first image is sliding to one side and then the next one is sliding to the opposite side. So now that you know how to add
+[18:47] these animations, simply use the same method to animate all of your scenes.
+[18:51] And to save even more time, I have already done that and now all of my images include animations, which is very important and helps make the final video
+[18:59] look more engaging. So, now that all of the animations are set, what you need to do next is open the effects menu above and then search for an effect called shake, which is this effect right here.
+[19:09] Next, select that effect and place it right above your images in the editing timeline. Then, [music] make sure to extend it so that it covers all of the scenes. With that out of the way, in the
+[19:18] settings on the right side, make sure to set the speed to one and the strength to two, which is very important. And once that's done, you can see that we have
+[19:25] added this cool shake effect that a lot of videos in this niche are using. Now that everything is set, select all of the images in your timeline. Then open
+[19:33] the adjustment menu. If you scroll down, you will see the vignette effect, which you should set to around plus 10. This will add a darker atmosphere to your
+[19:41] video and help reinforce the creepy style. So, now that we have added all of the effects, the next thing that you need to do is open the text menu, then
+[19:49] navigate to the auto captions feature and click on the generate button below.
+[19:53] And once it's done, as you can see, captions have been added throughout the entire video. But the problem is that the captions look pretty plain. So, let
+[20:01] me show you how to improve them. To start off, open the font section on the right side where you will need to select a font for your text. You have a lot of
+[20:08] options to choose from. But in my case, I will use this font right here since I like how it looks. [music] Next, you can also enable the uppercase setting, which
+[20:16] will convert all of your text to uppercase and will make it stand out more. Now, with that done, scroll down and enable the shadow feature. Then, set
+[20:24] the opacity to 100%. And just like that, the text becomes much more readable and stands out better. Next, open the
+[20:31] animation section and navigate to caption animations where you will find a lot of animations that you can use. Now, this is totally up to you. So, feel free
+[20:39] to select the one that you like the most. But in my case, I will use this one right here. Now, with that out of the way, you can also make the text
+[20:46] slightly larger so that it's easier to read. You can also place it in the center of your video since this is a common style used in many videos within
+[20:54] this niche, but this is completely optional. So, now that you have added the captions and improve their appearance, the next thing that you can do is open the effects menu above and
+[21:03] search for the 4K effect, which is this exact effect right here. With that done, select the effect and place it above the captions in your timeline. Then, extend
+[21:11] it so that it covers the entire video from start to finish. Next, in the settings on the right side, start by setting the blur and sharpen values to
+[21:19] zero since you don't need those. After that, set the glow to 10%. And with that out of the way, you can see that we have
+[21:26] added a subtle glow effect to the entire video, which gives it a nice visual touch. So, now that everything is set, open the media menu. Then, select the
+[21:34] background music and place it right below the voice over in the editing timeline. With that out of the way, in the settings on the right, make sure to lower the volume of the track to around
+[21:43] minus8. so that it doesn't overpower the voice over. Once that's done, make sure to trim the background track so that it fully matches the length of your voice
+[21:51] over, which is very easy to do. Now, at the end, make sure to add a 2se secondond fade out to your track just to make it end more smoothly. And with that
+[21:59] done, your background track is now fully set. Now, to add the final touch, select everything above the voice over. Then, right click on any of the elements and
+[22:07] create a compound clip, which will merge everything into one clean asset.
+[22:11] [music]
+[22:11] Next, open the animation section on the right and under out animations, make sure to apply the fade out animation, which will help your video end more
+[22:19] smoothly and look more professional. And with that out of the way, your video is now fully complete and ready to be exported. Now, click on the export
+[22:27] button above and simply copy all of the settings that I'm using right here. Once that's done, click on the export button below. And just like that, your video
+[22:35] will be saved. So, now that the video is ready, let's finally see how it turned out. Did you know in Kentucky there's a creature that lives under a railroad [music] trestle? Half man, half goat.
+[22:46] And it doesn't chase you. It calls you.
+[22:49] Locals call him the Pope Lick [music] monster. Train workers say if you ever hear your name from the woods near the trestle, you don't answer. You don't
+[22:57] even look. There's a sign at the base of the bridge. It just says stay off the tracks. A group of teenagers climbed up
+[23:05] [music] anyway one night, daring each other to walk across. One of them, a boy named Eric, said he heard his older
+[23:13] brother's voice calling from the far end of the [music] trestle. His brother had died 2 years before. Eric started walking toward the voice. His friends
+[23:21] yelled at him to stop, that there [music] was nothing out there, just black space between the ties. He didn't stop. Down below in the brush, something stood watching with yellow slitted eyes.
+[23:34] Goat horns curling back from its skull.
+[23:36] Its body covered in matted gray fur, standing upright like a man. It didn't move. It didn't need to. Eric's foot
+[23:45] slipped through the gap between the ties. They found his shoe wedged in the tracks the next morning. Nothing else.
+[23:52] People still climb that trestle every year. Some of them still hear their name. So, now that you have created a highquality horror video, let me show
+[24:00] you how to upload it correctly to improve its chances of reaching the right audience. To start off, open the YouTube studio and then upload the video
+[24:08] that you have just created. Now, you can see that we are still missing the video title and other optimization elements.
+[24:14] So, let me show you how it's done. Now, head back into the same Claude session from before. Then, tell it to continue and run the command. And just like that,
+[24:21] Claude will provide you with a video title that is specifically created for your video topic along with high-erforming tags that can help improve your video's visibility. Now,
+[24:30] with that done, copy the title from here. Then head back into YouTube Studio and paste it into the title section right here. And that's pretty much it.
+[24:38] Now, if we head over to the check section, you can see whether there are any copyright or policy related issues that need attention before publishing.
+[24:45] And this is super important. Now to publish the video, head over to the visibility section, then set the video to public and click on the publish
+[24:53] button below. And just like that, your video is now live and ready to start gaining traction. Now, I have shown you two different methods for creating
+[25:00] videos in the horror niche. So, it's up to you to choose the one that fits you best and start creating content in this niche. But keep in mind that consistency
+[25:08] is important and it's always a good idea to think outside the box. That means adding your own ideas to the process, which can help make your channel feel
+[25:15] more unique and stand out from the crowd. Also, if this video helped you out, make sure to hit the like button and leave a comment below. And as
+[25:23] always, keep [music] pushing and I'll see you in the next

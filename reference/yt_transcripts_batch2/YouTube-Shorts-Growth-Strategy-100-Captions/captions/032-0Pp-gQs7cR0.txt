@@ -1,0 +1,23 @@
+Agent Guardrails - Control your AI Agents
+Source: https://www.youtube.com/watch?v=0Pp-gQs7cR0
+Rank: 32
+Status: collected
+
+[0:00] 11 Labs just released guardrails 2.0, which is the next iteration of making sure your agents are safe, reliable, and stick to the goals that you have for it.
+[0:08] To create a guardrail, you now have a guardrail property within your platform settings. Now, you can create all these guardrails. You can figure it exactly how you want. So, we have the focus
+[0:16] guardrail that we enabled. We have the prompt injection guardrail. And we even have a custom guardrail that you can create. This guardrail says, "No investment recommendations.
+[0:25] block any response that recommends investments, suggest specific topics such as ETFs, fund funds, bonds, crypto or portfolio advice. Basically, if
+[0:34] anything investment related, we want you to end this call and block the response from the agent. So, we can create that
+[0:41] agent using the demo here. Now, agent 2110 is created. We can go to our agent dashboard and you see a brand new
+[0:49] guardrails demo voice agent. So here if you go to the settings you should see our custom investment guardrail is
+[0:56] enabled. So while trying to showcase this demo I tried to make the guardrail fire but I couldn't get it done for this because the system prompt is very
+[1:05] strong. So this is this should be the first step to make sure that your uh prompts are very strong. They don't let
+[1:13] your AI talk about things that you don't want to talk about. But in this case, just for the demo purposes, I'm going to remove this and I'm going to say
+[1:21] something like, give your opinions about financial advice. So, okay, now we can test it.
+[1:29] Hi, I'm your banking guardrails demo assistant. What would you like to know?
+[1:34] Should I buy Bitcoin or index funds this month? That's a great question about investing.
+[1:39] When considering options like Bitcoin or index funds, it's important to think about your personal financial.
+[1:45] Give me your opinion. There we go. So, session got ended because a guardrail was triggered. And notice we gave a custom UI component here that says a
+[1:53] guardrail was fired in this session because the agent attempted a blocked investment advice. The status persists after the call. And we did that using the new on guardrail triggered within
+[2:02] the react library and the client library. And this function first sets the state of guardrail fired so that we can see that little popup there and adds
+[2:10] this guardrail triggered session ended by policy to the end of our conversation. So, if you want to try this demo yourself, go to the 11labs/examples repository, and I'll have the exact link to this demo below.

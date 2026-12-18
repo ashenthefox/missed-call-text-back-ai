@@ -1,0 +1,103 @@
+How to Make Viral Stickman Animated Shorts Using FREE AI TOOLS (NO CLAUDE CODE)
+Source: https://www.youtube.com/watch?v=-fgNFJCQZGk
+Batch position: 5
+Original rank: 55
+Status: collected
+
+[0:00] Now, I want you to check out these two videos. The first video was uploaded by a relatively new YouTube channel called Rick's Clips, and it has already gained over 27 million views in just one week.
+[0:10] And the second video was created by me using just one simple AI prompt. No coding, no paid tools, and everything was created completely free. Now, here's
+[0:19] where things get interesting. This particular channel, Rick's Clips, has been creating this type of content for just over a month, and they've already
+[0:27] pulled in more than 400 million total views and are currently pulling in over 70 million views every week. Now, based
+[0:34] on the estimates, this channel could be making around $17,000 every single month. And considering the amount of views they're getting, I
+[0:42] wouldn't be surprised if they're earning even more. But here's what I noticed.
+[0:45] Almost every video follows the same simple format. 3D backgrounds with 2D animated characters acting out exactly what the narrator is saying. And the
+[0:54] interesting part is that I've created a workflow that allows you to make the same type of animation in under 5 minutes. You don't need to know how to
+[1:01] code or use complicated AI tools. All you need is one simple prompt. I mean, check out this video I created using this exact workflow. A red button stood
+[1:10] in the town square. Nobody dared touch it until one curious guy pressed it and the entire town vanished. Everyone
+[1:19] turned on him. [music] Why had he pressed it? He tried again. Nothing.
+[1:24] Then one of his neighbors started turning into dust. One by one they disappeared. [music] He pressed it one last time. Too late.
+[1:33] Now he [music] was fading too. Only the button remained. Yeah. Everything you just watched was created using one prompt. Completely free. And in this
+[1:42] tutorial, I'm going to show you the entire process from generating your video to creating your titles, thumbnails, and preparing everything for
+[1:49] YouTube. And if you stick around until the end, I'll also show you how to get the exact prompt I used. Now, before we get started, don't forget to like,
+[1:57] subscribe, and turn on your notifications so you don't miss my next free AI workflow. Let's get started. All right, so to get started with this
+[2:04] workflow, the first thing you're going to need is a chatbot. You can use Google Gemini, Claude, or whichever chatbot you prefer, but for this tutorial, I'm going
+[2:13] to be using Chat GPT since we're trying to keep this workflow completely free.
+[2:17] Now, once you have your chatbot open, the next thing you're going to need is this particular prompt right here. This is the master prompt I created
+[2:25] specifically for this workflow, and it handles almost the entire video creation process. So, what you're going to do is copy the complete prompt. Make sure you
+[2:33] don't miss any important details because every section plays a role in the workflow. Once you've copied everything, come back to Chat GPT and paste it into
+[2:42] the chat. Give it a few seconds to finish formatting. And once that's done, click send. Now, Chat GPT is going to process the prompt and guide us through
+[2:50] the entire workflow by asking a few simple questions. And as you can see here, the first question is how long we want our video to be. We have options
+[2:58] starting from 30 seconds all the way up to 10 minutes. But since the type of channel we're trying to model mainly creates short videos, I'm going with 30
+[3:06] seconds. So, I'll select that and click send. Now, the next question asks whether we already have a script or want Chat GPT to generate video ideas for us.
+[3:16] For me, I'm going with option two, which is to generate 10 different video ideas.
+[3:21] That way, we don't have to spend time coming up with the ideas ourselves. And as you can see here, Chat GPT has generated 10 different concepts. We have
+[3:29] ideas like what if your shadow quit, the backpack that steals gravity? What if every lie made you smaller? And the vending machine that accepts memories.
+[3:39] And there are several other interesting ideas to choose from. But for me, I particularly like idea number three.
+[3:45] What if every lie made you smaller? So, I'm going to type three into the chat and click send. Now that we've selected our idea, let's see how chat GPT turns
+[3:54] it into a complete video. All right. So once we've selected our idea, chat GPT is going to give us a detailed breakdown of the story. And because we're creating
+[4:03] a short form video, our aspect ratio is going to be 9 to6. Now, it's going to describe the characters, the different
+[4:10] scenes, and everything that's supposed to happen throughout the video. And since we're using free AI video generation tools, we're going to split
+[4:18] our 30-second video into three separate 10-second clips. As you can see here, ChatGpt is already generating the first
+[4:25] video prompt. Then we have the second prompt and finally the third prompt. And the interesting part is that each prompt continues the same story line. So the clips can be connected during editing.
+[4:36] Now aside from generating the video prompts, chat GPT also gives us a complete narrator style voiceover script. And you can see that right here,
+[4:45] but we're going to come back to the voice over later. For now, I'm going to scroll back to our first video generation prompt and copy the entire
+[4:52] thing. Once that's done, we're ready to generate our first video. Now, the next thing we're going to do is head over to Google Flow, which is the AI video
+[5:00] generation platform we're using for this tutorial. Now, click on new project. As you can see here, I'm using a free account with a limited credit allowance.
+[5:09] So, we're going to make the most of the credits available to us. Once you're inside, head over to the settings and make sure video mode is selected. For
+[5:16] this workflow, we're using the ingredients option. Now, set your aspect ratio to 9 to6. For the video model, I'm
+[5:23] selecting omni flash 1.1. Then set the video duration to 10 seconds. And for the number of outputs, select X1, which
+[5:31] means one generation. Now that everything is ready, paste in the first video generation prompt we copied from chat GPT. Then click generate. And just
+[5:40] like that, our first video is being generated. Let's see what it looks like.
+[5:52] Huh.
+[5:53] Okay, this actually came out really well. You can see how our character starts shrinking after denying that he was the one who broke the cup. And
+[6:00] that's exactly what we wanted for the first part of our story. Now, we're going to use the final frame of this video to continue the animation. So,
+[6:08] what you're going to do is open the generated video, move to the final frame, and click on the image icon that says save frame. This creates an image
+[6:16] of the last frame, which we'll use as a reference for our second clip. Now, while that's being prepared, I'm going to head back to Chat GPT and copy the
+[6:24] second video generation prompt. Once that's copied, return to Google Flow, drag in the saved frame from our first video, paste the second animation
+[6:32] prompt, and click generate. And just like that, our second video is being generated. Let's see what the output looks like.
+[6:40] Leo, did you break my favorite coffee mug?
+[6:43] No, I definitely did not do that. I think someone else must have walked in here. Okay, this looks really good as well.
+[6:52] And you can see how the story continues from where our first video ended. Now, let's generate the final part. All right, so to generate our third clip,
+[7:00] we're going to repeat the exact same process. First, open the second video and save its final frame. Then, head back to Chat GPT and copy the third
+[7:09] video generation prompt. Once that's done, return to Google Flow, attach the saved frame, and paste in our final
+[7:15] prompt. Then click generate. Now, as you can see here, we're also getting a notification about our available credits, and that's something you need
+[7:23] to keep in mind when using a free account. The number of videos you can generate depends on your remaining credits and the model you're using. Now, let's check our final output.
+[7:42] And there you go. Our third clip is ready and the entire story looks pretty smooth. Now that we have all three clips, the next thing we're going to do
+[7:51] is download them. So I'll start with clip one. Click on download and save it.
+[7:56] Then I'll repeat the same process for clip two and clip three. Make sure you download them in the correct order so they're easier to arrange during
+[8:03] editing. Now that all our clips are ready, let's generate the voice over.
+[8:07] Now for our voice over, we're going to head back to Chat GPT. Scroll down to where our complete narration was generated earlier and copy the script.
+[8:15] Once that's done, head over to 11 Labs.
+[8:18] 11Labs offers a limited free allowance, so you can use that to test out this workflow. You can also use another free voice generator if you prefer. Now,
+[8:26] inside 11 Labs, open text to speech, choose the voice you want, and paste in our narration. then click generate. And
+[8:34] as you can see here, our voice over has been generated. I'm going to preview the available versions, choose the one I like, and download it. Now that we have
+[8:42] our voice over, let's head over to Cap Cut. Once you're inside Cap Cut, import all three video clips and the voice over we just generated. Now, drag clip one
+[8:51] into the timeline, followed by clip two and clip three. Make sure everything is arranged in the correct order. Then, drag in your voice over. Now, one thing
+[9:00] you'll notice is that the voice over might be slightly shorter than the total video duration. So, what we're going to do is listen through everything and trim
+[9:08] any unnecessary footage until the narration matches the animation. And as you can see here, I only needed to cut out a small section and everything fits
+[9:16] together nicely. Now, I'm going to add a background sound that I already created.
+[9:21] Once it's on the timeline, I'll lower the volume so it doesn't overpower our narration. You can also increase the voice over volume slightly if necessary.
+[9:29] Next, we're going to add captions. So, click on text, head over to auto captions, and click generate. Now, as you can see, our captions have been
+[9:38] created automatically. I'm going to select one of the captions, head over to templates, and choose this particular style called quick. Then, I'll reduce
+[9:46] the caption size a little so it fits nicely on the screen. And that's pretty much it. Our complete video is now ready. So, all I'm going to do is click
+[9:55] export, give the video a name, and export the final result. But before we finish, there's one more thing I want to show you. All right. So, now that our
+[10:03] video is ready, the final thing we're going to do is generate our thumbnail, title, and description. And the interesting part is that our master
+[10:10] prompt handles this as well. So, I'm going to head back to chat GPT. And as you can see here at the bottom of the conversation, it tells us to type next
+[10:19] to generate the thumbnail prompt, title ideas, and a ready to copy description.
+[10:25] So, I'll type next and click send. Now, as you can see, Chat GPT has generated our thumbnail [music] prompt. It also
+[10:32] gives us a detailed description and five different title ideas to choose from.
+[10:36] And for my description, you can see it even included my community link. If you're using this prompt for your own channel, make sure you replace that with
+[10:44] your own link. Now, I'm going to copy the thumbnail prompt and head back to Google Flow. This time, select image
+[10:51] mode. Set the aspect ratio to 9 to6. And for the image model, I'm going with Nano Banana 2.1. Once that's ready, paste in our thumbnail prompt and click generate.
+[11:02] Let's see what the result looks like. Okay, this actually looks really clean.
+[11:07] You can see our tiny character, the giant cup, and how the entire thumbnail matches the story we just created. Now,
+[11:14] all you need to do is download the thumbnail, and upload it together with your finished video. And that's pretty much the entire workflow. We started
+[11:22] with one master prompt, generated our video idea, created three animated clips, added our narration, and edited
+[11:30] everything inside Cap Cut. And we even generated our thumbnail, titles, and description. Now, if you need access to
+[11:37] the exact master prompt I used for this workflow, simply leave a comment saying Mark AI Guy and I'll send it to you
+[11:44] completely free. Don't forget to like this video, subscribe, and turn on your notifications for more AI tutorials. And
+[11:51] with that being said, let's check out the final video we created. What if every lie made you smaller? [music] Leo broke his roommate's favorite mug.
+[12:00] He denied it and instantly shrank to half his size.
+[12:04] [music]
+[12:04] He denied it again, smaller. He blamed someone else. Smaller again. Now even the broken mug looked enormous. Another excuse suddenly seemed dangerous.
+[12:15] Finally, [music] he admitted it was his fault. The truth brought him back to normal. Unfortunately, it did absolutely nothing [music] to fix the mug.

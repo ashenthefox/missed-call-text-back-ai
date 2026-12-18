@@ -1,0 +1,105 @@
+How to Start Making AI Videos in 14 Minutes
+Source: https://www.youtube.com/watch?v=o50NuZruy1s
+Batch position: 83
+Original rank: 133
+Status: collected
+
+[0:00] People who are making AI videos the normal way are just falling behind and they don't even know it. But there are some who make several times more videos
+[0:07] way faster and get the exact result they pictured every single time while the rest use outdated workflows. So in this video, I'll walk you through the entire workflow I use now from start to finish.
+[0:17] So by the end, you know exactly how to structure your own AI videos yourself and never get left behind working with AI again. The whole workflow really
+[0:25] comes down to just three ways to make a video. And we're starting with the one that is by far the fastest to run. And everything I'll make in this video runs inside one platform called Higsfield.
+[0:35] I'll use it deliberately because instead of paying for and hopping between a different tool at every step, I've got every tool I need in one place. To get
+[0:43] the most out of it, you can use the Higsfield bonus package. It's a brand new tool I made that turns a plain description of what you want into a full
+[0:50] readyto-use prompt. All you do is describe the result in your own words and it builds the prompt for you. One thing first, you'll need to tell it
+[0:58] which model you're using before it writes anything. That one step matters more than it looks because the prompt comes out tuned for that exact model
+[1:06] instead of some generic version. So the result actually lines up with what you had in your head. Once I'm inside the bonus package, I'll select CDN's 2.5 as
+[1:14] the model because it generates the sound right along with the video. So all that audio you're about to hear comes straight out of the same generation.
+[1:22] Then I'll set the type, the ratio to 16x9, and the length to 14 seconds. Hit generate, and it hands you a full prompt ready to paste. So once I'm inside
+[1:31] Higsfield, I'll move to the video tab on the top navigation bar. Set the model to seeds 2.5, the duration to 13 seconds,
+[1:38] and make sure the resolution is set to 1080p. The first one is a potter shaping a vase on a wheel. So I'll paste my prompt in, hit generate, and see how it goes.
+[2:00] And I like how realistic the clay looks.
+[2:02] And I'm genuinely surprised how smoothly the model forms the whole pot. And what made that potter prompt work is that it was written in timed parts of the video.
+[2:10] So the first few seconds the wheel spins up and the hands settle. The middle stretch, the clay rises and [music] narrows. Then in the last part, the vase
+[2:18] finishes and the hands lift away. It's one unbroken shot with no cuts, but it still has a real beginning, middle, and end because the prompt gave it one. So
+[2:27] write your shot in timestamps even when nothing is cutting or the model just gives you one generic motion that goes nowhere. Next, I'll push it further and
+[2:35] put three separate cuts inside a single generation. A chef plating a dish late at night. This time, I push the length up to 18 seconds, so all three cuts fit
+[2:44] inside one generation. So, let's paste the prompt, hit generate, and give it a check.
+[3:06] And the moment the chef adds the sauce and the garnish very slowly and precisely looks incredibly good. On top of that, the music playing in the
+[3:13] background builds real tension in the scene. For the last one, I'll go the opposite direction and strip it all back. An astronaut sitting in a cockpit
+[3:21] without any ramps and the camera staying in one place. I'll keep this one short at 10 seconds. Paste the prompt, hit generate, and see how it turns out.
+[3:38] And from the visual side, the video looks good. Especially the reflection in the astronaut's helmet glass. All the tension you feel while watching it. The
+[3:46] hum of the running systems in the background, the astronaut breathing through the helmet, that's all coming from the audio. A quiet scene with
+[3:53] strong sound will almost always beat an ambitious one trying to do 10 things at once. And that's usually why your early videos might feel empty when there's
+[4:01] nothing on the audio track. So, with nothing but words in a box, that's already three finished videos. And what makes all three work is the sound and
+[4:08] the timing written into the prompt, way more than the picture. But a plain prompt can't give you the same face twice. So, the moment you want one
+[4:15] specific person in every video, words alone stop being enough. The fix for all of that is to stop describing the video and start building it from an image you
+[4:24] make first. This is the method I'll use for the next few generations, and it's the one that finally gives you real control. because instead of hoping the
+[4:32] model reads a whole paragraph the right way, you give it a finished frame and only ask it to move. So, I'll go up to the image tab, pick Nano Banana Pro as
+[4:40] the model, set the aspect ratio to 16x9, bump the resolution to 2K. The first one I'm building is a blacksmith at a forge.
+[4:47] So, I'll give it a prompt, hit generate, and give it a shot. And the prompt locked the hardest part, which is the exact light and composition with the
+[4:55] hammer frozen at the top of its swing over the glowing metal. I like how the model emphasized the sparks flying around in the air. And even the blurred
+[5:03] wood in the background has so much detail which makes it look even more realistic. Then I'll take that exact frame over to the video tab. Switch the
+[5:10] model back to seedance 2.5. Set the duration to 15 seconds. Attach the image I just made as the starting frame. I'll
+[5:17] paste the prompt in. Hit generate and see how it runs.
+[5:35] And once it actually moves, the sparks look even better, especially during this slow motion at the start. But the moment the man drops the red hot metal into the
+[5:43] water looks great, too, because the steam spreads and the water starts boiling right away. But here's the part people get wrong. The image only fixes where you start, not where you can go.
+[5:53] So the video opens right on that star frame. Then the camera pulls back to reveal the whole forge and follows him across the room to the water trough for
+[6:01] the quench. You're locking in the part that's hard to explain with words, the lighting and framing, and then letting the camera move from there. Now for the
+[6:08] next ones, I actually want to put myself in the video. So I'll head back to the image tab, same Nano Banana Pro, and the same settings as before. Drop in a photo
+[6:16] of myself and turn it into a character sheet. One image with my full body and a clear straight-on look at my face. Now, let's give it this prompt and see how it
+[6:24] handles it. And I feel like the face is slightly too thin, but I like how the model kept that little pimple on the right cheek, so it looks more natural.
+[6:32] The first scene I'll put myself in is a quiet one, just me pouring a cup of tea, where I'll push hard on realism. Then I'll attach the reference sheet, paste
+[6:39] the prompt, hit generate, and check how it turns out. And I like how the steam spreads in the air as my character pours the tea, and my character actually stays consistent with the reference sheet.
+[6:49] This one turned out realistic because I named the exact things I wanted in the shot inside the prompt, like visible pores and a little asymmetry. And the
+[6:57] bit people skip is carrying that same texture wording into the video prompt, too. And the second it starts animating, the model smooths all that right back
+[7:05] out. So, let's go back to the video tab, select CDN's 2.5 as the model, set the duration to 10 seconds, and the resolution to 1080p. Then, I'll attack
+[7:14] the reference sheet, paste the prompt, hit generate, and let it run.
+[7:27] And here, my character's movements look very impressive, but I also like how the shadows change as he pours the tea into the cup. Now, the last scene is the
+[7:35] opposite of that calm one because it's an action shot. Me on a fast basketball breakaway driving up the court in a busy arena. Let's go back to Nano Banana Pro,
+[7:44] then. I'll keep the same settings as before. Attach the reference image, paste in the prompt, and see how it goes. And I'm impressed by how the model
+[7:51] handled the shadows reflecting on the park floor, and also how [music] the characters catch the light from the headlight. Action like this is exactly
+[7:58] where these models slide into that shiny video game look. So, I'll aim it at the opposite on purpose. Real broadcast sports photography. sweat on the skin,
+[8:07] hard overhead arena light, the polished cord catching the highlights, shot like it's on an 85mm lens, but also a plain line telling it to not make the skin
+[8:16] look plastic. Naming an actual kind of photography, like sports photojournalism, gives the model a far clearer target than just asking for
+[8:23] realistic. Now, I'll go back to Cedance 2.5 again. Set the duration to 22 seconds. Attach that star frame, paste in the prompt, and give it a check.
+[8:52] And the physics looks incredibly good here, especially in the slow motion when my character rushes into his opponent and bounces off him. You can clearly see
+[8:59] the natural reaction on their faces and in their body movement at the moment of impact. So now you've got a repeatable way to make any scene you want at any
+[9:08] level of realism with the same me in every one of them. But this method still can't control where the shot ends up.
+[9:14] And this last one is the method where you get the most control of all three.
+[9:18] Here you lock both ends of the shot yourself. So you make a star frame and an end frame first, then hand the model both of them and let it invent all the
+[9:26] motion in between. The reason this is so powerful is there's no guessing anymore.
+[9:30] You're not hoping a camera move ends up in the right spot or a transformation finishes the way you want it because the first frame and the last frame are both
+[9:38] locked before you ever hit generate. So, I'll move to the image tab. Back on Nano Banana Pro, set the aspect ratio to 16x9
+[9:45] and the same 2K resolution. And I'll generate my two frames one at a time.
+[9:50] The start frame is an extreme close-up of a woman's face. I'll give it a prompt, hit generate, and see how it turns out. There's not much to say here
+[9:57] other than the model caught the sweat on her forehead really well. Then the end frame is the wide shot. Her tiny on a treadmill in the middle of a flat yellow
+[10:05] room. And I'll attach that [music] star frame so it stays the exact same woman.
+[10:09] I'll paste the prompt, hit generate, and let it run. And I like how clean the whole image looks and the slight shadows in the corners of the room. Once I've got both frames, I'll move to the video
+[10:18] tab, switch back to seedance 2.5, set the duration to 10 seconds and the resolution at 1080p. Drop the close-up
+[10:25] in as the first frame and the wide shot as the last. Write a prompt for just the motion. Generate and give it a shot.
+[10:41] For this one, I genuinely like how smoothly the camera pulls [music] back and how her running stays consistent the whole way through. And there's a real
+[10:49] trick to this one because in that opening closeup, you can't see her legs at all. So, I can't lean on the legs to show she's running. Instead, all the
+[10:56] running has to come through her upper body, the frame bouncing with every footstep, her hair moving to the same bead, her shoulders going up and down,
+[11:04] and that heavy rhythmic breathing. The model can only animate what's actually inside the frame, so your motion cues have to match how close the shot is. The other deliberate choice is the color.
+[11:14] The whole room is one flat yellow and her tracksuit is blue. So when the camera pulls all the way out and she's tiny, she still stands out instead of
+[11:21] getting lost in all that yellow. For the last one, I'll do the same two steps, both frames in Nano Banana Pro first.
+[11:27] Then I'll put myself into the video, so I'll attach my reference sheet to both frames to keep my face consistent. The start frame is me up on the blocks,
+[11:36] ready to dive. And in that frame, I spell out exactly which way I'm facing on the block and where the camera sits.
+[11:42] Because the model only animates what you actually describe, it won't guess exactly how you pictured it for yourself. Let's paste the prompt, hit
+[11:49] generate, and see how it goes. And I'm genuinely impressed by how well the model handled the light reflection in the water, and how clean the muscles look on the character's left arm. Then
+[11:58] the end frame is my character slamming the touchpad at the wall, looking completely spent. In this one, the character clearly looks like me, and it
+[12:06] kept the pimple on the right cheek, which makes it look more natural right away. The water flying through the air looks really cool, too. Now, I'll generate the video. So, I'll go back
+[12:14] into the video tab. Select seed ends 2.5. Set the duration to 30 seconds and the resolution to 1080p. Then, use the
+[12:21] dive as my first frame and the finish as my last. The motion prompt fills in everything in between. I'll paste the prompt, then generate.
+[12:37] Keep up.
+[12:58] And for me, the water physics look incredibly good. But the moment the camera goes underwater and a huge tentacle that comes out of nowhere grabs
+[13:06] my character looks genuinely terrifying, which is exactly what I wanted because the whole idea here is that halfway through the race, something drags my
+[13:14] character underwater while every other swimmer just keeps going over the top of me like it's a completely normal race.
+[13:20] So, my character is the only one panicking. The thing that makes it work is that the fight underwater almost costs my character [music] the lead. So,
+[13:28] my character takes a few deep breaths and keeps going. That way, my character finishes the race first with his hand hitting the touchpad. One slight issue,
+[13:35] though, is another swimmer ends up in my character's lane for a moment, which obviously shouldn't happen in a real race, but that's the kind of thing you can just rerun or edit out. One last
+[13:44] thing worth stealing. The whole look of this one is written straight into the prompt. the muted teal and blue palette and the soft daylight coming down from
+[13:52] the high windows and describing it in words like that gives you finer control than forcing it with another image. But even with a concrete workflow, you'd
+[13:59] normally still have to jump between different image and video tools, which would take way longer and still come out looking worse. Luckily, every one of
+[14:07] those tools is inside Higsfield. And right now, you can get the newest Cedans 2.5 model with 30% off. So, sign up to Higsfield with my link in the
+[14:15] description and start making your AI videos today.

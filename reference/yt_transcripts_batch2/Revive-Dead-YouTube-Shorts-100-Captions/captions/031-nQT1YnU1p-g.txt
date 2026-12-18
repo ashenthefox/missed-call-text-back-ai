@@ -1,0 +1,30 @@
+Revive Your Dead YouTube Video Today
+Source: https://www.youtube.com/watch?v=nQT1YnU1p-g
+Rank: 31
+Status: collected
+
+[0:00] All right, so we had this video that completely flopped and then after one small change after the video got uploaded, it shot to over 100,000 views.
+[0:09] And the only reason this happened is because of this tool inside of YouTube Studio. Okay, so we uploaded this video around Black Friday. And like many
+[0:18] creators, we included a promotion ad except ours incredibly steep drop in retention. And on YouTube, when a big
+[0:26] chunk of viewers drop off, YouTube takes that as a signal that people aren't interested or satisfied with your content. So, the algorithm stops recommending your video to new viewers.
+[0:37] And this sucks because even if your video gets better later on, nobody stuck around long enough to see it and YouTube's not going to push it out to
+[0:45] new people to watch. But there is a simple fix for this that you can do for your videos. And I'm going to show you what I did. I went into YouTube Studio.
+[0:53] I clicked on content, selected the video, opened the editor, and this is where this tool lies that not many
+[1:00] creators have ever used. It's called trim and cut. This tool right here lets you trim out the beginning, trim out the end, or trim out content within your
+[1:09] video. And any changes that you make here will replace the current upload, but you don't lose any views. You don't lose any subscribers or comments. And
+[1:17] there's absolutely no need to delete or re-upload anything. For my video, I removed the problematic 28 seconds that
+[1:24] caused that huge dip, just the ad, and left everything else the same. Now, it's worth noting now that YouTube never gives up on a video. It keeps testing it
+[1:33] with small pockets of viewers. At first, that might only be a handful of people just to see how they respond. And if they respond negatively, h they might
+[1:41] not push it to more. But if they start responding positively, YouTube will push it out to more and more people. And after we trimmed out that part of the
+[1:49] video, people started watching it longer. They stayed and they sent positive signals to YouTube that they were satisfied and that they were
+[1:56] interested in the video. And once YouTube saw this shift in viewer behavior, it started recommending the video to more people, then more and more. And that's how the video took off.
+[2:07] It wasn't random. It was by fixing the friction point that was pushing viewers away. That change took it from a flop to a very successful video on this channel.
+[2:17] This tool is insanely useful and here's some ways that you can use it. First, if you're like me and people are dropping off at the start of the video, just trim
+[2:24] out the intro. Get right into the content. Please don't let your intro hold your video back. Now, if your outro is long and drawn out, you can also trim
+[2:33] that here. But sometimes the mistake happens in the middle of the content.
+[2:37] You can make very precise cuts with this tool. Just be careful with midv video edits. If it doesn't transition well, it
+[2:45] can feel pretty jarring. And finally, this tool is perfect for stuff like merch drops or promos that are only relevant for a few days. You can put it
+[2:53] into your video and just trim it out later so your video stays evergreen. So, if you have a video that underperformed,
+[3:00] do not delete it or give up on it. Look at your retention grab. If there's a huge moment where viewers dropped off, it might be best just to try cutting
+[3:08] that part out the video. That one small fix might be all it takes to bring the video back to life. Now, that's how you can fix a video after you upload. But
+[3:17] here are things that you should do before you upload if you want your video to be as successful as possible. I'll see you over there. And until next time, keep creating.

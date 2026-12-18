@@ -1,0 +1,188 @@
+How a Faceless Channel Made $39K With Claude + ChatGPT
+Source: https://www.youtube.com/watch?v=8Rf0xna31xg
+Batch position: 57
+Original rank: 107
+Status: collected
+
+[0:00] Over the last 3 months, this faceless YouTube channel has made almost $40,000 using AI, and that's from YouTube shorts
+[0:07] alone. There's no long- form content, and the person behind it never even shows their face in a single short. And
+[0:14] today, I'm going to show you exactly how to replicate the same model, explain why this is one of the biggest opportunities on the internet right now, and give you
+[0:24] everything you need to get started. So, on the screen right now are three faceless YouTube shorts channels that I've been tracking. [music] And
+[0:31] according to Vid IQ, in the last 90 days, the first one generated an estimated $40,000 from $250 million
+[0:39] views. The second made almost 25,000 and the third clocked in at around $33,000.
+[0:46] And to add to that, over the last 365 days, just one of them has done two billion views and over 170K in estimated
+[0:55] revenue. [music] And we're seeing this across three completely different channels. So clearly, this isn't just one random success story. And honestly,
+[1:04] you don't need a team or a complicated production setup to do it. The whole thing runs on just [music] three tools.
+[1:11] Claude, Chachi PT, and one other tool that I'm going to show you guys a little bit later. So, why is right now such a good time to start? Three reasons.
+[1:20] First, despite everybody saying that faceless YouTube is getting more and more saturated, the data actually shows something pretty interesting. Now, if we
+[1:29] look at Google Trends, searches for YouTube automation and faceless YouTube have dropped massively from their peaks
+[1:36] in 2023 and 2024. And right now, search interest is actually sitting almost at its lowest point in 5 years. So, while
+[1:45] everyone out there keeps saying that people are jumping into faceless YouTube, the search trend is actually moving in the opposite direction.
+[1:52] Second, shorts can generate real money at scale. Now, Air Media Tech analyzed 274 real channels using data directly
+[2:01] from the YouTube analytics API. And according to what they saw, shorts RPM in most niches ranged from 7 to 20 cents
+[2:08] per thousand views, while US heavy audiences were actually reaching around 33 cents per thousand views. Now, you
+[2:15] might hear 33 cents and say, well, that sounds tiny. But it's only tiny until you actually scale it. [music] Now, at
+[2:22] that RPM, 100 million views is worth roughly $33,000.
+[2:27] And keep in mind, one of the channels that we just looked at did 250 million views in only 90 days. Now, the third
+[2:35] reason is probably the biggest one of all. Now, just a year or two ago, actually running one of these channels meant doing almost everything manually.
+[2:45] But today, AI can handle almost the entire workflow. Just look at this. Chat GPT handles the channel itself, your
+[2:52] name, your description, profile picture, banner. Claude will handle the content, analyzing competitors, finding out what's working, coming up with ideas,
+[3:01] doing the research, and ultimately writing the actual scripts. And the last tool takes those scripts and turns them
+[3:08] into finished shorts with voice over footage, captions, and everything else in one timeline. So, instead of talking
+[3:16] about it, let me show you exactly how this whole system works. I'm going to start with Claude and show you how to automate the actual content side of the
+[3:23] channel. Then we're going to jump back to ChachiBT and we'll use it to set up everything else. The branding, the description, profile picture, banner,
+[3:32] essentially all of the things that you need before you can actually start posting. But first, let's figure out what kind of videos we're actually going
+[3:39] to be making. [music] Now, picking the right niche is obviously one of the most important parts of this. So, instead of giving you 50 different options, I'm
+[3:48] just going to show you one that's working super well right now. [music] And that's interesting facts videos.
+[3:54] They're basically 30 second mini documentaries built around one interesting story, person, event, or fact. And channels that are doing this right now are getting ridiculous views.
+[4:06] So, here's one with around 180,000 subscribers that makes interesting facts videos about weird moments in history.
+[4:13] Now, you can see some of these getting 2, 4, even 7 million views, and a few of them were posted just weeks ago. But you don't have to make history videos.
+[4:24] Here's another channel with over 320,000 subscribers doing basically the same exact thing, except their videos are all
+[4:32] about science and space. And here's a third, which is focused on strange facts, true stories, and unexplained
+[4:39] events. Now you see over and over it's the same format but completely different topics. You can see videos like this
+[4:47] getting hundreds of thousands or even millions of views. [music] And that's the cool thing about this niche. You can basically adapt it to whatever you're
+[4:55] interested in. History, space, animals, tech, mystery, geography, literally anything. It becomes less about the
+[5:03] specific content [music] and more about the quality and the tooling of the workflow that I'm about to teach you.
+[5:09] And the best thing about this format is that AI can do almost all of the heavy lifting for you. So, the first thing we're going to do is find a few competitors and give them to Claude.
+[5:19] Now, you really only need three to five good channels. And we're not trying to copy them. We just want to figure out what's actually working. We're asking
+[5:28] questions around what topics are getting the most views, what are they doing in the first few seconds, how long are the videos, and what kind of stories are going viral over and over [music] again.
+[5:38] And finding these channels, honestly, is actually really easy. Just watch shorts in the niche that you're interested in.
+[5:45] [music] Like a few of them, subscribe to the channels that are doing particularly well, maybe leave a couple of comments, and you'll notice pretty quickly your
+[5:53] entire shorts feed basically becomes a research tool. Now, YouTube is just going to keep showing you more and more channels and viral videos in the exact
+[6:02] niche that you're interested in. So once we've got a few good competitors, we're going to give all of them to Claude and let it do the actual analysis for us.
+[6:11] Now that we have a few competitors, step two is using Claude to actually analyze them and find the best video ideas for us. So what I'm going to do is I'll pick one of the channels that we just found.
+[6:22] Open up Claude. And the first thing we have to do is to connect to VidIQ. So you just need to search for the Vid IQ
+[6:29] Chrome extension right here and install it. It's completely free. Now, once that's installed, I'm going to go back
+[6:36] to Claude. I'll refresh the page, and you should see Vid IQ pop up right about here. I'm going to click the dropown,
+[6:44] hit connect YouTube insights, and it'll take us straight to the connectors page where we can connect it to Claude. And
+[6:51] once that's done, you can now see Vid IQ is active. [music] So now I'm going to click the little plus right here. Go to connectors,
+[7:00] select Vid IQ for Claude, and I'll choose competitor breakdown. Now it's asking us for the channel ID. So I'm
+[7:08] going to go back to the competitor that we found earlier. Click more, then share channel, and I'll copy the channel ID right here. Jumping back into Claude.
+[7:19] Paste it in. Click add prompt. And you can see it's automatically going to add the whole prompt for us. That all that's left for me is just to click send.
+[7:29] [music] And right away, Claude is going to start analyzing the entire channel.
+[7:34] It's pulling their shorts, looking at which videos perform best, and basically figuring out what's working for them.
+[7:40] Now, this can take a minute, especially if the channel has a lot of videos. And Claude might ask for permission a few times while it's doing its research.
+[7:48] Make sure to just hit always allow so that it can keep going and save you some hassle. And there we go. You can see
+[7:56] that Claude just gave me a full breakdown of the channel and it analyzed their best performing videos. And the coolest thing is that this is all sitting inside of a normal Claude chat.
+[8:07] So, I can literally ask it about anything in the channel. So, I'm going to go ahead and I'll ask give me their best five performing video topics,
+[8:16] include the original video links, and give me a full summary of each one. Now, hit send. Give it a second. And [music]
+[8:24] we got it. Now, I have five video ideas based on topics that have already gotten millions of views on this channel. It's
+[8:32] a proven success formula. So instead of sitting here trying to guess what might work, we already have five ideas that we
+[8:40] know people are interested in. For example, we've got one about why airplane windows have tiny holes in them. Another about what happens if an
+[8:48] elevator cable snaps, a third explaining why Formula 1 tires are completely smooth. These are exactly the kind of
+[8:56] topics that work for the interesting facts format that we're going to be making. [music] So now we have the ideas. Next, we need to turn one of
+[9:04] those into an actual video. Now, I'm going to pick one of the topics that Claude just found for us, and I'll open up a fresh Claude chat. What I'll do in
+[9:13] there is I'll paste in this prompt right here. I'm making sure to leave it on the screen for a little bit so you can screenshot it if you want to reuse it
+[9:21] yourself. Now, I'm going to jump back to our competitor analysis, grab the summary of the topic that I want to use, I'll copy it, and I'll paste it right
+[9:30] underneath the prompt. For this example, I'm going to be going over the one about why airplane windows have those tiny holes in them. And basically, what I'm
+[9:39] asking Claude to do is to take that proven topic and turn it into a completely new 30-second YouTube short script for our channel. So, I'm going to
+[9:48] hit send. And there we go. Claude just wrote the entire script for us, and it's already structured to fit into around 30
+[9:56] seconds. But now, we need the actual visuals. So, I'm going to paste in one more prompt. Again, I'll leave this on
+[10:04] the screen for a second so that you guys can screenshot it. And what this does is it's actually really simple. It takes the script that we made, breaks it down
+[10:12] into individual scenes, and then it tells us exactly what should be happening on screen for every single part of the voiceover. So, instead of
+[10:21] having one giant block of text, [music] we now have an entire video mapped out scene by scene with a voice over. what
+[10:29] visuals we need and then timestamps for when they should appear. And honestly, don't worry about creating any of the
+[10:36] visuals yet because that's the next step. And this is where the third AI tool I mentioned comes into the picture.
+[10:43] Now, we have the script and we have every visual mapped out. So, what's left is to actually build the video. And for that, we're going to be using a tool
+[10:51] called Rank [music] Reel. Essentially, what it does is it gives us everything we need to create the entire video in one place. So, to that end, I'm going to
+[11:00] open up Rank Real right here. And the first thing we need to do is generate our voice over. So, I'll jump back to Claude and I'll grab the original script
+[11:08] that we generated. Now, keep in mind, it's not the visual breakdown. It's just the full word for word script. You'll
+[11:15] copy that, jump back to Rank Real, and paste the entire thing right here. Now, we just need to choose a voice. Rank
+[11:23] Real gives you a bunch of different AI voices to choose from. So, I'm going to click select voice, and I'll just be using this one right here. Obviously,
+[11:32] you can take some more time and pick whichever fits your channel best. But for the interesting facts videos, I want something that feels pretty natural and
+[11:40] is a bit more fastpaced. So, I'm going to select it, hit generate, and [music] there we go. Rank Real just generated
+[11:49] the entire voice over and it automatically dropped it onto our timeline. So, let's go ahead and listen to the first few seconds. Ever notice
+[11:58] the tiny hole at the bottom of your airplane window? That's not damage.
+[12:02] That's the only thing keeping you comfortable at 38,000 ft. Perfect. So, now we have the script and we have the
+[12:09] full voice over. Next, we need to create everything that's going to play on screen. Now, obviously, we still need the actual footage and the captions. So,
+[12:18] that's what we're going to be focusing on next. I'm going to go back to Claude and I'll open the visual breakdown that we generated earlier. And you can see
+[12:25] that for every part of this clip, Claude has already told us exactly what should be happening on screen and how long each clip should be. So, I'm going to go
+[12:34] ahead and start with the first one. I'll copy the clip description right here.
+[12:38] And now, we've got two options. We can either find a real clip that matches it or just generate one with AI. Now, for
+[12:46] this clip, let's see if we can find something real. [music] I'm going to search for exactly what Claude described. And you can see none of these
+[12:55] clips quite really fit what I'm looking for. So, instead of wasting my time trying to find the perfect one, I'm just going to go ahead and generate [music]
+[13:02] it. I'll jump back to Rankre, click media, go to AI generation, and select video. [music]
+[13:10] Then I'm literally just going to paste in the description that Cloud gave us.
+[13:14] I'm going to go ahead and set the aspect ratio to 9 by6 since we're making a YouTube short. I'll hit generate and
+[13:21] then [music] give it a second. And it generated exactly the shot that we needed. So I'm just going to click add
+[13:28] to timeline. And now our first clip is already in the video. It also generated audio with the clip, which we obviously
+[13:36] don't need because we already have our voice over. So I'm just going to go ahead and mute that. And now [music] we
+[13:43] have this. Perfect. Now we just move on to the second clip. I'm going to go back to Claude, copy the next visual
+[13:50] description, and this time let's see if we can find a really good clip for it.
+[13:56] Yeah, this looks much better. I'm going to grab this one right here. I'll copy the link, go back to Rank Real, click
+[14:04] import, paste the link, and [music] hit download. And there we go. I'll set the preview ratio to 9x6.
+[14:11] Add it to the timeline. And now [music] I just need the exact part of the clip that matches our script. So I'll go ahead and scrub through here. Right
+[14:20] there. I'm going to split it at the beginning, delete everything that we don't need, and then do the same thing at the end. And remember, Claude already
+[14:29] gave us the timestamps, so really I don't need to do any guessing for how long any of these clips should be. I'll go ahead and line this one up with the
+[14:38] voice [music] over. And now we've got this.
+[14:42] And from here, you literally just repeat the same exact process for the rest of the video. Go through Claude's visual breakdown one by one. If you find a good
+[14:50] clip, use it. If you can't, generate exactly what you need with AI. And after just a few minutes, you should have the entire voice over covered with visuals.
+[15:01] Now, there's only one thing missing, captions. And this part is super easy.
+[15:07] I'm just going to go to subtitles and click generate captions. Give it a second and Rank Real will automatically
+[15:14] generate captions for the entire voice over. Obviously, they don't look the best by default, so I'm going to need to go into style and quickly clean them up.
+[15:23] [music] I'll choose a caption preset, maybe make the text a little bit bigger, and then you can play around with a font, shadows, colors, or honestly whatever else fits your channel's needs.
+[15:34] And that's basically it. We started with nothing but a competitor channel. Use Claude to find the idea, write the
+[15:42] script, plan every single visual, and now we have a finished YouTube short ready to post. All that's left is to hit
+[15:50] render, export the video, and that's our first short done. Ever notice the tiny hole at the bottom of your airplane
+[15:56] window? That's not damage. That's the only thing keeping you comfortable at 38,000 ft. Every window is actually
+[16:04] three panes. Now you know exactly how to make these faceless YouTube shorts. But before we start posting, we need to
+[16:11] actually set up the channel and make sure that everything is properly optimized. So before you create anything, the first thing I want you to
+[16:18] do is go ahead and check if you already have an aged YouTube channel. And when I say aged, I literally just mean a
+[16:26] channel that you've had for a few years [music] now. A lot of people have had one without ever even realizing it. If you have ever commented on videos,
+[16:34] subscribed to channels, or honestly just used YouTube normally. there's a pretty good chance that you've created a channel a couple of years ago or maybe
+[16:42] even longer and then completely forgot about it. So, go ahead and check your account. If you find an old channel that
+[16:49] you're not using anymore, you can just repurpose that for your new faceless channel. Now, the reason that I prefer doing this is that an older account
+[16:58] already has some history with YouTube rather than being something completely fresh created 5 minutes ago. But if you don't have one, don't worry. you can
+[17:06] just go ahead and create that brand new channel. The only difference is going to be is that with a new account, I like to spend a little bit of time warming it up
+[17:15] before I start posting. And honestly, the warm-up is super simple. You're basically just going to go ahead and use
+[17:22] YouTube like a normal person. So, on day one, I'm going to open the Shorts feed and I'll spend around 30 minutes just
+[17:29] scrolling through videos. And while I'm doing that, I'll make sure to interact with some of the content naturally.
+[17:35] Watch some of the videos, leave a few likes, maybe post a couple of comments, and subscribe to the channels that I'm actually enjoying. That's literally it.
+[17:45] And then on day [music] two, I'm going to do the same thing again for a little bit. Watch some shorts, interact with a
+[17:52] few videos, subscribe to a few channels, but this time, we're going to start setting up the actual channel. So, I'll
+[17:58] go ahead and open up YouTube Studio. Go down to settings, click channel, and then [music] I'll go to feature eligibility. The first thing that you
+[18:07] want to check is standard features. Now, for most channels, these should already be enabled by default, as long as there aren't any community guideline
+[18:15] restrictions on your account. [music] Now, you can see mine are green here, so we're good to go. Then, we're going to
+[18:22] move down to intermediate features. for this. YouTube is going to ask you to verify a phone number. So, I'm just
+[18:30] going to go ahead and click right here and go through the verification process.
+[18:34] [music] And there we go. Now, intermediate features are enabled as well. Next, you'll also see advanced
+[18:41] features underneath this. Now, we typically don't really need these for what we're doing right now, so you can either leave them alone or come back and
+[18:49] unlock them later. And that's pretty much everything that we need on the technical side. Now, what's left is to
+[18:56] make this look like a real channel. The name, the profile picture, the banner, a description, all that good stuff. And
+[19:04] instead of doing any of that ourselves, we're actually going to let Chad Chapiti handle the entire branding process for us. So, let's start with the name.
+[19:12] [music]
+[19:13] I'm just going to type give me short one-word channel name ideas for a YouTube channel about interesting facts.
+[19:20] I'll hit send. And you can see we've already got a bunch of options. And honestly, don't overthink this part. If
+[19:27] you don't like any of these, just ask chat chip t for more. But you definitely don't need to spend hours trying to find the perfect [music] name. I'm going to
+[19:35] scroll through these and let's go with curio for this example. Sounds cool. So now we've got the name. We need a
+[19:42] profile picture. [music] So for that, I'm going to paste in this prompt right here. I'll leave it on screen for a few seconds so that you can go ahead and
+[19:50] screenshot it as well. All that you need to do is replace this part with whatever channel name you choose. [music]
+[19:57] So, I'll type in Curio right here. Hit send and I'll give it a second. [music] All right, this actually looks pretty
+[20:04] good. It's simple. The icon is easy to recognize. And most importantly, it'll still be readable when it's super small
+[20:12] on the shorts feed. [music] And that's exactly what you want. Now, if you look at some of the other channels out there, they're doing the same exact thing. One
+[20:20] simple character, symbol, or logo, nothing too complicated. And if you don't like the first option that Chat GT
+[20:27] gives you, you can always just regenerate it. You really don't need to overthink your logo either. Now, I'm happy with this one, so I'm going to go
+[20:35] ahead and I'll save [music] it. So, now we have the name and the profile picture. The next thing we need is the channel banner that goes right up here.
+[20:44] And if you look at other channels in this niche, you'll see that people do this in a bunch of different ways. Some just put the channel name, some have a
+[20:52] little tagline, and some add a bunch of graphics. But honestly, I've always felt like the simpler ones look the best and
+[20:59] cleanest. So, I'm going to keep ours clean, same colors, and overall the same style as the profile picture, just with one short line of text in the middle.
+[21:09] And again, I'll be using Chat PT to make this whole thing for us. Basically, what I'm asking you to do is to create a YouTube banner that matches the exact
+[21:18] colors and the style of the profile picture that we just made. And for the text, you can literally put whatever you want. I'm going to keep it simple and
+[21:27] I'll say subscribe for random facts. So then let's hit send. And honestly, again, this looks pretty good. It
+[21:36] matches the profile picture. The colors are consistent and everything feels like it's in line with the same channel. Now,
+[21:43] for my taste, the text is a little too small. So, I'll go ahead and tell Chachi BT make the text roughly 50% bigger. Hit
+[21:51] send. And yeah, that's looking way better. So, now we've got the name, the profile picture, and the banner. There's
+[22:00] just one thing that we need left, and that's the channel description. And if you haven't guessed, I'm not going to be
+[22:06] writing this one manually either. I'm gonna go in one last time into chat GPT right here. And I'll paste this prompt
+[22:14] once more. I'll leave it on the screen for a few seconds so that you guys can screenshot it if you want. And basically what this tells Chat GPT is to give us a
+[22:22] short tagline, explain what the channel is about, and make sure that people know what kind of videos they can expect. So
+[22:29] I'll hit send. Uh once it generates, I'm going to go ahead and quickly read through it. I'll make sure everything looks good. Copy the whole thing and
+[22:37] I'll paste it straight into our YouTube channel description. And that's it. Our channel is officially ready. Now, if you
+[22:46] think about the big picture, we basically just built an entire system from scratch. We use Chat PT to create
+[22:53] the channel, Claude to find proven ideas, do the research, write the scripts, and plan every visual. And
+[23:00] lastly, rank real to turn all of that into an actual finished short. And from here, you just repeat that same process
+[23:09] over and over again. Now, at a high level, what you're going to do is find what's already working, make your own version, post it, see what gets views,
+[23:18] and then use that same exact system to repeat more of what works. That's literally the whole idea behind this model. You're not out here trying to
+[23:26] create one viral video. You're creating a system and a process that can keep [music] producing them. And that's how you can run an entire faceless YouTube
+[23:35] shorts channel with AI doing [music] almost all of the work. So, everything that I showed you throughout this video is actually linked below if you want to
+[23:43] try it out for yourself. As always, thank you so much for watching and I'll see you guys in the next one.

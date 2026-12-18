@@ -1,0 +1,93 @@
+How I Create YouTube Automation Videos With AI (Step-by-Step Method)
+Source: https://www.youtube.com/watch?v=dvu3y8vcZy4
+Batch position: 79
+Original rank: 129
+Status: collected
+
+[0:00] in this video I'm going to teach you step by step how to create a YouTube automation video using Ai and other free tools my name is Alex let's jump
+[0:09] straight into it now when it comes to YouTube one of my favorite types of videos is ancient history so for the purpose of this video I'm going to be
+[0:16] creating a YouTube automation video about ancient Egypt now you can literally make videos about anything
+[0:23] simply use the formula that I'm going to teach you in this video Let's jump straight into it now the first thing we're going to need is the script which
+[0:31] is going to be the backbone of our video and we're going to use our good friend chat gbt okay so we're on chat gbt and
+[0:38] now we're going to get it to create our script and what I'm going to type is create me a script for a YouTube video which is about ancient Egypt and the
+[0:47] rise of their empire I'm going to press enter and as you can see it's literally creating our script in a matter of seconds guys so we've got our script and
+[0:56] now we're going to move over to getting our narrator to actually do a voice over of it so we're going to be using AI for that now what I'm going to do is go on
+[1:04] to clipchamp now I think clipchamp is still one of the most underused Ai and it's completely free so what we're going to do is go to record and create we're
+[1:13] going to go to text to speech and we're just going to play around with different voices that we can potentially use for
+[1:20] our video now I'm going to use Tony I'm going to grab my intro I'm going to go and paste that into here I'm going to
+[1:28] actually change the voice pcture just a bit to see how it sounds and play hello fellow history enthusiasts Welcome to
+[1:36] our Channel where today we embark on an exciting Journey Through Time to explore the ancient civilization of Egypt in this episode we delve into the
+[1:43] fascinating topic of ancient Egypt's rise to power and the birth of their Mighty Empire and it's as simple as that you just save it to Media now that's about 28 seconds in terms of the editing
+[1:52] for our video there are different options now we can use platforms such as invid pictur Etc to have the AI completely generate our video but as you
+[2:00] probably know and as most of us know the quality of those videos aren't great and anyone who's telling you that you can just simply press a button and your
+[2:08] YouTube automation videos are going to be crazy for you is lying and you won't be able to get monetized and to be honest you won't be getting that many views now there is going to be an
+[2:16] element of having to do certain parts manually and I really think that that section should be when you're editing the video but I'm going to show you how
+[2:24] it's not difficult at all and you can probably do it in less than 5 10 minutes now we're going to be using cap cut because that's very popular right now
+[2:32] and most people have access to it for free or use a similar program but it's completely free and it's good software so guys let's jump over to cap cut okay
+[2:40] guys so now we're on cap cut what we're going to do now is essentially we're going to drag our voice over which we got from of AI into the timeline we're
+[2:48] going to right click and we're going to press separate audio and we're just going to remove that black screen and delete it and now we have our audio
+[2:57] hello fellow history enthusiasts Welcome to our Channel where today we embark on an exciting Journey so basically now what we need to do is
+[3:04] actually fill our video now in terms of filling your video there are numerous places you can get stock footage from you can go to pixabay pexels free pck
+[3:13] guys there's so many resources online now for free that it's silly for you not to use them now guys so what you want to do is find one of these freest stock
+[3:20] video websites and look for content for whatever video you're making so I'll do some research and find some ancient Egypt videos and I will then start
+[3:28] dragging them onto my timeline and guys this shouldn't take you long this should take you maybe like 5 minutes open up a few of these stock video websites you
+[3:35] know for example if you're doing a video about planets type in you know planets and some space Stuff Etc you can also use Graphics guys you just need to be
+[3:43] creative but let's move over to a timeline where I've already got stock videos on so okay guys so I've downloaded a bunch of ancient Egypt stock videos and I've got my AI narrated
+[3:52] voice now what I'm going to do is basically now combine or shorten all of my stock videos to make it a clear
+[4:00] looking aesthetic now a quick recommendation here is when it comes to YouTube It's All About watch time it's all about user retention so what I'm
+[4:08] going to do is basically have a bunch of different stock videos and I want it to change every 3 to 4 seconds so that the viewers watching my video will be
+[4:17] intrigued they will constantly be getting fed new visuals so you just want to basically clean up your timeline exactly how I've just mentioned so for
+[4:25] example I've got all of these I'm just going to short them up and then obviously you know as time goes what you need to do is find a pattern that works
+[4:32] or a sequence of your stock videos which suits the narration of the AI so for example let's listen to it so far hello
+[4:40] fellow history enthusiasts Welcome to our Channel where today we embark on an exciting Journey Through Time to explore the ancient civilization of Egypt in
+[4:49] this episode we delve into the fascinating topic of ancient Egypt's rise to power and the birth of their Mighty Empire the story of ancient Egypt
+[4:56] begins around 3100 BC when the upper and lower Nile region reunited under the first pharaoh Nur guys make sure you stick around until the end so that I can
+[5:04] show you my YouTube automation video that I've made in this video now of course guys you know you need to play around with the AI voice as I showed you earlier on clipchamp you can make it
+[5:12] slower you can use a female there's so many different options I just really picked one quickly just to show you how easy it is take time to pick certain
+[5:19] things and then in the future you can just keep using that same structure now what I'm going to do next is have a small intro in this video because he
+[5:26] says you know welcome to the channel Etc so what I'm going to do is I'm going to go over to canva I'm going to type in YouTube video video intro now you've got
+[5:36] so many different templates here I'm going to just literally pick one which I think will suit my video for example something like this press customize
+[5:44] template guys this is so easy to do you know and again once you've done this once you can use this for a bunch of different videos and what I'm going to
+[5:51] do is I'm going to type on C ancient EG and see what we have now what I'm
+[5:59] going to do shorten shorten this all the way down to like 4 seconds maybe and that's it and then I'm going
+[6:08] to download that and guys as you can see it's really not hard it's just about understanding what software what AI to use to create your different components
+[6:17] okay so now what we want to do is I think it's beneficial to add some captions to this video so I'm going to press text I'm going to press Auto
+[6:25] captions and I'm going to press create and this is a good reason to use cap cut because you're able to just Auto create captions which can be really useful for
+[6:34] your video and the way it creates the captions is you don't necessarily need to have the captions at every point in your video you can like you know just
+[6:41] delete this part and then play around with it so for example on that canva clip I will delete this part so I don't Welcome to our Channel where today we
+[6:48] embark on an exciting journey through for the purpose of the video I will not spend too long on this text there is so many different options on YouTube
+[6:55] Library there is a bunch of royaltyfree music that you can use but on platforms such as pixel Bay Etc where you got your stock videos there's also going to be
+[7:04] audio that you can use in your videos so you just want to kind of pick something that matches the video for the purpose of this video I'm just going to go onto cap cart see if there's anything you
+[7:12] know that would suit this video and if there is any issues with my audio once I upload my video it will say you know this has got copyright Etc you can't use
+[7:21] this or you won't be monetized and then I can simply change it on YouTube Studio or I can just come on here and you know reexport it so it's not really difficult
+[7:29] guys now what you want to do is just bring down the audio just so that it's in the background okay guys so now you want to play around with this some more add your AI Voice add your own voice
+[7:37] over add your captions the way you want to do your text add some elements from canva and essentially that's how you'll be creating your video now the final
+[7:45] steps that you want to do when uploading your video is creating a thumbnail and choosing the title now we're just going to run through this quickly just so that
+[7:53] I can make sure that you understand every step of the process now the first thing you want to do is understand the title of your video now this can be done
+[8:01] of course before you choose the topic you know do some research but what I really recommend you doing is downloading vid IQ there'll be a link in
+[8:08] the description and it will give you information on certain keywords certain topics on YouTube and you know how
+[8:16] competitive they are and the overall score in terms of if you should be creating that type of video or not if you really think you have a good idea
+[8:23] and that your video can be really good then go for it but it's important to understand this and see what videos have done best and why you know like this one
+[8:31] for example why did ancient Egypt eventually fall Immortal Egypt timeline and you know obviously that thumbnail is epic you know it looks really good and
+[8:39] you can see the styles of videos that are coming up on the first page and from there you should be able to understand what keywords should be on your title
+[8:46] how you can potentially Stand Out Etc and this will also from this research you'll be able to see potentially what type of thumbnails you should use now
+[8:55] for the purpose of this video we're going to be using an AI called Blue Willow to create for us a thumbnail Blue Willow is currently in the basa stage
+[9:03] and you simply need to have access to Discord and if you do have access to Discord make sure you join my community link in the description but what you need is a Discord account so we're going
+[9:12] to go on Discord and we're just going to type in Blue Willow AI free AI art generator now what you need want to press is join the free beta now if
+[9:20] you've Used Blue Willow or mid Journey before you already know the rou but essentially we want to create an image for our thumbnail using this now I'm
+[9:28] going to type in imagine and then I'm going to put ancient Egypt epic Rise of
+[9:34] an Empire then I'm going to put a 3X two and let's see what it creates now you just simply wait okay perfect so you've
+[9:43] seen already now let's just go for one of them I think Rise of an Empire this number four looks good so I'm going to pick u4 I'm going to wait for that to be
+[9:51] scaled to high quality I'm going to press save image ancient Egypt now if you've got two options here
+[10:00] if you think in your Niche that a thumbnail without text is good and that this is clickbait enough then guys that's fine go ahead with it but if you
+[10:07] want to add text to your thumbnail just to incentivize people to press it more then we're going to go over to canva and just finalize it what I'm going to do is
+[10:16] type in YouTube thumbnail I'm going to press enter and I'm going to pick a template which I think would suit my
+[10:24] video I like this one here into the nature I'm going to press customize this template I'm going to drag in my blue
+[10:31] willow image which I've just generated and there's my image I'm going to then press position to back I'm going to
+[10:39] remove this travel blog I'm going to type in Rise of an Empire I'm going to go to effects I'm
+[10:46] going to bring up the lift to Max intensity and I'm going to play around with that's how easy it is to create thumbnails using Ai and smart free tools
+[10:55] guys remember with YouTube automation you don't want to go into with the mindset that you're just simply going to press a button and everything's going to be done for you there are going to be a
+[11:04] few different ways that you're going to need to have some manual input but trust me that manual input is going to transform the way your videos are viewed
+[11:12] are edited everything guys use the formula that I've used in this video and you'll be able to create YouTube automated videos which are really really
+[11:19] good and that will generate you a lot of views if you've enjoyed this video make sure you subscribe and drop me a comment and join my Discord community and if you
+[11:27] want me to make more videos about YouTube automation let me know guys my name's Alex let's grow

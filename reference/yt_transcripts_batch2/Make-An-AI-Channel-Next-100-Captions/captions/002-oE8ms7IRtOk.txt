@@ -1,0 +1,69 @@
+Build a $10,000 YouTube Automation Channel with Claude Code
+Source: https://www.youtube.com/watch?v=oE8ms7IRtOk
+Batch position: 2
+Original rank: 52
+Status: collected
+
+[0:00] One person can run a faceless YouTube channel like this one. No face, no crew, no filming, just AI videos going up on a
+[0:08] schedule while they sleep. A while ago, building something like that meant a team, a budget, and months of work.
+[0:16] Right now, it's a couple of prompts. The bottleneck of writing, voicing, sourcing footage, editing over and over every
+[0:25] single upload, that's over. And I'm going to show you exactly how I'm building a channel like this from zero
+[0:32] to a fully automated faceless YouTube pipeline in minutes. The research, the script, the visuals, the voice, all of
+[0:41] it handled by Claude. And I'll show you two ways to do it. First with the freshly launched Higsfield explainer and
+[0:49] second with Claude Code and Higsfield working on autopilot. So to get started, you'll need Higsfield. the links in the
+[0:57] description. Click that and sign up to build along with me. Let me get Higsfield connected first. Just hit the
+[1:04] link to Higsfield in the description and sign up once you're in. You're looking for the MCP option. Higsfield gives you
+[1:12] a connection link right here. I'm going to copy that. Now, over to Claude. I open up the connector settings, hit add
+[1:20] a connector, and paste that Higfield link straight in. Give it a name, connect, and sign in with the Higsfield
+[1:26] account I just created. And that's the whole setup. Claude Code handles the brains, the research, the writing, the
+[1:34] decisions. Higsfield's engine handles everything you can see and hear. Image, video, voice, one system, end to end.
+[1:44] Step one, I point it at the channel I want to replicate. I type study this channel, its best videos, its hooks, how
+[1:52] the scripts are built, then write me an original script in that style. And I drop in the link and it digs in, pulls
+[2:00] the top performing videos, maps out the hooks, spots the patterns they repeat, picks a fresh topic, and writes a
+[2:07] complete script from scratch. And that's the important part. This is a brand new script on a brand new topic. [music]
+[2:14] Now, here's the part that used to be a nightmare. Turning a script into a finished video normally means chopping
+[2:21] it into dozens of separate shots, then prompting and generating and syncing every one of them to the audio by hand.
+[2:30] It's the single most tedious day in this whole process. But I'm skipping all of it. One prompt. Turn this into a 5minute
+[2:38] video for a faceless channel. 1080p and it just does. It breaks the script into scenes, times them out, generates every
+[2:46] shot, lays in the voice over and the music, and holds the same visual style the whole way through. It's even
+[2:54] fact-checking and filling gaps on its own off one line. You're at your kitchen table late at night filling out a form.
+[3:02] 18,000 people fill out the same one tonight. 11 spots. You've wanted this since you were six, watching a satellite
+[3:09] crawl across the sky. That's a full video start to finish and Cloud Code already saved the entire project, every asset into a folder on my machine.
+[3:20] That's ridiculous. Then we package it. I type build the full upload package, thumbnails, title, description, tags. It
+[3:30] gives us all of it, including thumbnail options, so you can test which one wins the click. Everything's in the folder without me asking twice. One video is a
+[3:39] demo. A channel needs volume. So, let's scale. Make two more. Pick topics that perform for the same channel [music]
+[3:47] because it researches each topic on its own. Every video gets a unique script and a unique look. No template. Now, all
+[3:55] that's left to do is to post the videos on YouTube. And here's the thing, none of this is locked to YouTube. That same
+[4:03] engine works just as hard the second you point it at something else. Now, let's use the Higsfield explainer directly in
+[4:10] the web for those who are looking for a simpler version. Higfield also has some presets so you can just name them and
+[4:18] get a video in your preferred style. Now watch, here's my entire instruction.
+[4:23] Make me a clay motion explainer on why we dream. Style topic done. Hitting
+[4:30] enter. And there it is. Narrated, animated, styled, finished. One prompt in, one ready video out. You have pixel
+[4:39] art, whiteboard, 3D mix, isometric,
+[4:42] [music]
+[4:42] more. So your channel lands on a look that's yours instead of the same recycled stock footage in everyone else's feed.
+[4:50] Every night your brain switches on a private theater.
+[4:54] The lights go down and you start to dream. [music] Whether you remember it or not, they relieved were onion [music] or m dreams
+[5:03] mostly happen during REM sleep when your brain is nearly as active as when you're awake. Your eyes dart [music] behind closed lid. One leading theory says dreams help sort your memories.
+[5:14] If you run a business, the same setup is a video department. A clean product explainer on what your tool does. The
+[5:22] kind agencies bill four figures for done in an afternoon. a walkthrough of your app's onboarding, a pitch video that
+[5:30] actually holds an investor's attention, and with one prompt translate. That same video is in Spanish, German, Japanese, a
+[5:38] whole new market off one build. And it's not just business owners who win here. Your phone is a pocket-sized powerhouse.
+[5:46] [music] It makes calls, sends messages, snaps photos, and connects you to the entire internet in it. Navigates you through cities, tracks
+[5:55] your health, manages your money, and keeps [music] your memories safe. Every lesson you'd normally screen record and
+[6:03] edit becomes a clean narrated video from a single prompt. a whiteboard explainer for the core concept, then the same
+[6:12] lesson in a softer style for a younger group. Just by swapping the preset, change voice keeps one narrator across
+[6:20] your entire course. Your whole curriculum turns into a styled video library with no studio and no editing while you outline the next module.
+[6:31] Every time you yawn, your brain is cooling itself down. That deep inhale sends fresh air [music] rushing past blood vessels inside your skull.
+[6:40] And here's [music] the strange part.
+[6:42] Yawning is wildly contagious, wired to empathy, a silent [music] signal that social animals have shared for millions of years.
+[6:50] So whether it's a channel, a business, or even a course, it's the same handful of prompts doing all of the work. Now,
+[6:58] there are a few things to be careful about. First, the big one. Don't publish without watching it back. You're the
+[7:05] editor now. Check the voice over matches the visuals and cut anything off. That review is the difference between growing
+[7:12] and getting buried. Second, don't chase whatever's viral this week. Pick a lane and let the channel build an identity.
+[7:21] And last, don't dump 10 videos out day one and then vanish. The algorithm rewards consistency. And this system
+[7:28] makes steady output very easy. So use it that way. Avoid these three mistakes and you're ahead of most people trianglers.
+[7:37] So that's the build. A real channel rebuilt from scratch with AI. Two different ways in one sitting. Script,
+[7:44] visuals, voice, thumbnails, scheduling off a handful of prompts. Now pick a niche, spin up a channel, and get your first AI video live this week.
+[7:55] Everything's linked below. Xfield, the engine doing all the heavy lifting, is in my description. Click now, sign up,
+[8:03] and build away. Hit subscribe, and I'll see you in the next video. Goodbye.

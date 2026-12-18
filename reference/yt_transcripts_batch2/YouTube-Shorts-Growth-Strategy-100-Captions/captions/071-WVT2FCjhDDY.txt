@@ -1,0 +1,103 @@
+Claude Code (Free Plan) + YouTube = $77,000/Month
+Source: https://www.youtube.com/watch?v=WVT2FCjhDDY
+Rank: 71
+Status: collected
+
+[0:00] It's 2 am at night. You can't sleep.
+[0:02] You're scrolling YouTube. Thumb moving automatically. Not really looking for anything. Um, and then one thumbnail
+[0:09] stops you cold. A stickman. A simple handdrawn stickman. 7.5 million views.
+[0:16] Um, you tap it. No fancy animation, no 3D characters, no cinematic visuals, not
+[0:24] even video clips, just still images of stick figures one after another. uh stitched together into a full video. Um
+[0:32] that's it. Static images, stick figures with 7.5 million views. You go to the channel, 14 videos,
+[0:41] 137,000 subscribers, 14.5 million total views. Um with first video published just 2 months ago, you
+[0:50] sit up, one thought hits you. If a stickman channel can do this in 2 months, like why can't I? You open your laptop. You try to build the workflow.
+[1:01] But you hit a wall at the very first step. You don't know how to write a script that people actually want to watch. And every AI tool that could help requires a paid subscription.
+[1:11] You close the laptop. That stickman channel just crossed another million views while you're still at zero. I know that feeling exactly cuz I was sitting
+[1:20] in the same place until I built a complete free workflow that creates these videos from script to final upload. No paid tools, no design skills,
+[1:29] just a system that works. But before we dive in, there's one thing you need. A single prompt. Not five tools, [music]
+[1:37] not a paid subscription, not a complicated setup, just one prompt.
+[1:42] I spent weeks engineering and optimizing this specifically for this workflow. Uh, it's in the pinned comment below. Copy it.
+[1:51] And now open Claude AI free plan. That's all you need. You can see I'm on the free plan right now. Paste the prompt and and watch what happens next.
+[2:01] The prompt loads and Claude doesn't just give you one idea. It gives you five five viral topic ideas.
+[2:09] Each one engineered to explode if you follow this workflow completely. Pick your number, hit send. What comes back
+[2:17] will surprise you. Not just a script. A complete long- form video script like anywhere from 5 to 15 minutes. ready to
+[2:25] um ready to use. And it doesn't stop there. Uh Claude automatically creates a text file you can download instantly.
+[2:32] Here's the download file. Now, before we move to the next step, I need to stop you because what I'm about to tell you
+[2:39] next is the single most important thing in this entire video. Most creators follow this workflow. Write script,
+[2:47] create text to image prompt for each scenes, generate scenes, create voice over, then try to sync everything together.
+[2:56] Sounds logical, right? It's completely wrong. And if you've been following the same workflow, this is exactly why your videos aren't
+[3:05] exploding. Here's the problem. When you generate scenes first and create the voice over second, you're forcing two
+[3:12] things together that were never built for each other. you're not creating rhythm, you're creating a collision. Um, and viewers feel that collision, even if
+[3:21] they can't explain why they clicked away. The correct workflow is the opposite. Voice over first, scene
+[3:27] second, always. Here's why. Look at this voice over. You can hear the natural pauses between sentences. That pause at 1 second, 12 frames.
+[3:38] That's where scene one ends. The next pause at 3 seconds, 18 frames. Scene two ends there. 6 seconds, seven frames.
+[3:46] Scene three. 8 seconds, 11 frames. Scene four. 12 seconds, 16 frames. Scene five.
+[3:54] Every scene is born from a pause. Not forced, not guessed, not synced after the fact. Built around the natural
+[4:01] rhythm of the voice. This is why that Stickman channel crossed 7.5 million views with still images. Not because of
+[4:09] fancy tools, not because of better graphics, because of rhythm. And rhythm starts with the voice over. Get this
+[4:18] right and everything else falls into place. Now, let's build the voice over.
+[4:23] Copy your complete script. Now, visit 11 Labs free plan. 10,000 credits every month. This that's all you need. Go to
+[4:32] voices in the left sidebar. Search for Ronac. You'll see it. viral, relatable,
+[4:38] real voice. Add it to your library. Now go to text to speech in the left sidebar. Make sure round is selected.
+[4:47] Paste your complete script. Hit generate. Download the audio. Your voice over is ready. Now comes the part that
+[4:55] separates this workflow from every other tutorial you've watched. Remember, voice over first, scene second.
+[5:02] But how do you know exactly where each scene should start and end? That's where most creators guess. You're not going to guess. Visit fuzziescribe.ai.
+[5:11] Link is in the description. Sign up and log in. Free account gives you 10 minutes of AI credit. Once that runs
+[5:19] out, create another free account and keep going. Upload your voice over file.
+[5:24] Uh you'll see two modes, fast and accuracy. Choose accuracy. Every frame matters here. Click transcribe audio and
+[5:32] watch what it does. And it doesn't just transcribe your words. Uh it finds every pause in your audio. Every single one uh
+[5:39] with exact timestamps. Pause at 2 seconds. Pause at 4 seconds. Pause at 7 seconds. Now you don't need to guess
+[5:47] where scenes begin and end. The voice over tells you exactly.
+[5:52] One more thing you may automatically detect the language of your audio in the English udu any language. This
+[6:01] workflow works for all of them. Now download the timestamp script or simply copy it. Go back to your Claude AI
+[6:08] conversation. Paste the full timestamp script. Hit send. Claude now generates a detailed text to image prompt for every
+[6:16] single timestamped line. It won't give you everything at once. It works in parts. When the first batch is done,
+[6:24] type next. Keep going until every line has a prompt. Um, once all prompts are ready, Claude will ask if you want a
+[6:32] text file. Type yes. Uh, within seconds, a complete prompt file is ready to download. Every scene, every timestamp,
+[6:41] every prompt in one file. Now, it's time to bring these prompts to life. Uh, copy the prompt for scene one. Visit
+[6:50] flow.google. Create a new project. If agent mode is already on, turn it off.
+[6:56] Select image mode. Set aspect ratio to 16-9. Set output per prompt to one.
+[7:03] Select nano banana 2 as your image model. This model gives you the best results uh without hitting generation
+[7:10] limits. Paste scene one prompt. Hit send. Within seconds, scene one is ready. Um you can repeat this manually for every scene. But here's the truth.
+[7:22] With 100 plus scenes, that process will take hours. There's a faster way, a completely free, faster way. Go to
+[7:31] Google and search Zappy Flow Chrome extension. Open the first Chrome Web Store link. You'll see the extension I
+[7:38] personally built for you. Completely free and free forever. One thing, make sure the developer name says Zapiwala.ai.
+[7:47] This protects you from fake or duplicate versions. Add it to Chrome. Pin it.
+[7:52] Launch it. Now follow these steps carefully. Go to Google Flow. Open a new project. Uh turn agent mode off. You'll
+[8:01] see two messages in the extension connected to Google Flow. Agent mode off.
+[8:08] That means everything is ready. Uh now set up the flow for bulk generation.
+[8:13] Select image mode. Set aspect ratio 16-9.
+[8:18] Set output per prompt one. Set model to nano banana 2. Now paste all your prompts into the prompt box. Uh one line
+[8:26] break between each prompt. This is important. You can see we have have prompts with one line break between them. You can simply copy all the
+[8:34] prompts from here or simply upload the prompt text file you downloaded earlier.
+[8:40] You can see 103 prompts loaded. One setting before you run. Toggle off include serial number and file name. You
+[8:48] don't need this for our workflow. Set your download folder. Click autosave settings and make sure the first option
+[8:55] is turned off. Go back to Flow. Adjust the random delay if you want or leave it as it is. Now hit generate. Um, and this
+[9:03] is where the magic happens. The extension starts generating every single image and downloading them one by one automatically. And here's the best part.
+[9:12] You don't have to watch it. Switch tabs.
+[9:15] Open another Chrome profile. Minimize the window. It keeps running in the background. No more staring at a screen
+[9:22] waiting. Just keep one rule. Do not close the tab, the browser, or the extension. Everything else, you're free.
+[9:31] Once complete, you'll see the result.
+[9:34] 103 prompts executed. 102 images generated successfully. One failed. Scene 15 at the 39 second time stamp.
+[9:44] Don't worry, generate that one manually using the same process. And just like that, all 103 scenes are ready. Now
+[9:52] comes the part that ties everything together. Editing. Open your favorite video editor. Import the voice over
+[10:00] file. Drag it to the timeline. Now import all your scene images. Drag them to the timeline in the correct sequence.
+[10:08] Here's how you sync them perfectly. Look at the file name of the next scene. Uh, it tells you the exact timestamp where
+[10:14] it starts. Next scene starts at 4 seconds. Move your playhead to exactly 4 seconds. Trim from the right. Next scene
+[10:23] starts at 7 seconds. Move playhead to 7 seconds. Trim again. Sometimes you'll need to adjust the playhead slightly.
+[10:32] That's normal. Take your time here. This is the step that creates the rhythm.
+[10:36] This is what made that Stickman channel cross 7.5 million views. Follow this process for every single scene. Once
+[10:44] done, do a full preview. Watch it from the beginning. Feel the rhythm. If it feels right, export the video. You'll
+[10:52] find the full video link in the description. Now, it's time to make it go viral. Um, head back to Claude.
+[10:59] You'll see it's already asking, uh, do you want to generate metadata?
+[11:03] Type yes. within seconds. Uh, a viral title, viral description, and viral tags. All generated specifically for
+[11:11] your video. But we still need one more thing. A thumbnail that stops the scroll. Type this prompt. Ask for five
+[11:18] high CTR thumbnail prompts for your video with one line break between each and ask Claude to provide them in a
+[11:26] copyable code block. Copy all five prompts. Go to the Zappy extension.
+[11:32] Toggle it once. Paste the prompts. Set your download folder. Hit generate. Five thumbnails. One click. Done. Now go to your YouTube channel. Upload your video.
+[11:43] Use the viral metadata claw generated.
+[11:46] Pick your strongest thumbnail. Uh, publish. You just build a complete stickman doodle video from a blank page
+[11:53] to a published YouTube video using nothing but free AI tools. No paid subscriptions, no design skills, no
+[12:03] team, just you, this workflow, and the system that works. If this helped you, hit the like button and subscribe. Small creators like me run on your support.
+[12:14] All master prompts and resources are in the description and pinned comment. And if you want a complete money printing
+[12:21] YouTube workflow, you cannot afford to miss the video above. See you inside.

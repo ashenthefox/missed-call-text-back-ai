@@ -32,3 +32,5 @@ RETIRE NOW: none. Closest: ShoeBilly "story/people" Apollo 13 = 1 attempt (93 vi
 - Chose-to-view (target 70%+): UNKNOWN. Windsor youtube has no shown-in-feed or viewed-vs-swiped field (checked get_fields); Zernio returns impressions, reelsSkipRate, completionRate = 0 for YouTube. Last manual Studio values (2026-12-09): manhole 74.9%, pringles 37.5%, jerrycan 40.8%.
 - 72 h views vs median (3x / 5x): UNKNOWN as a 72 h figure; lifetime multiples used. Watches (1,150 at 15.6 h) and Pen Caps (1,111 at 9.6 h) are TOO YOUNG: read them at 12-19 17:30Z and 23:30Z.
 - Series count: Street Object Secrets 0 episodes; Ashen state series: sb3d_explainer 6, hybrid_facts 4 (1 superseded), in_this_town 3 (private), too_sigma 1.
+
+## 2026-12-18 (compile, batch 2 transcripts): see state/topic_queue.md MEASURED FINDINGS PART 4 (rules 17-26) and reports/2026-12-18_transcripts_batch2_analysis.md. These apply on top of OUTLIER VARIANTS: a variant still follows rules 17-22 (first-frame gate, story spine with a doubt beat, novelty check, metadata alignment).

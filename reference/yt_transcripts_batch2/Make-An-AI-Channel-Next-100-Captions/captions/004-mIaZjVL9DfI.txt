@@ -1,0 +1,165 @@
+How To Start a YouTube Channel With Claude AI in 2026
+Source: https://www.youtube.com/watch?v=mIaZjVL9DfI
+Batch position: 4
+Original rank: 54
+Status: collected
+
+[0:00] In this video, I'm going to be showing you exactly how to start a YouTube channel with Cloud AI step by step, button byutton, using the exact same
+[0:07] five-stage system that I've used to build a channel with over 1.5 million subscribers and personally earn over $10 million from YouTube. And look, I don't
+[0:15] say that to flex. I say it because I've also helped hundreds of my community members using the exact same system. And collectively, they've generated over $und00 million in results. So, when I
+[0:24] tell you that this works, I'm not guessing. I've done it. They've done it.
+[0:27] And in the next 20 minutes, I'm going to show you how you can do it as well. So, five steps, one AI, zero excuses. So, if you appreciate me actually pulling back
+[0:35] the curtain on the entire process and you want me to make more videos like this in the future, then let me know by gently cheersing that like button and
+[0:42] let's jump into it right now. Now, before we begin, uh some of the skills or prompts that I talk about in this video will be given away for free. It's going to be the third link in the description and the pin comment below.
+[0:52] So, just check down there. All right, step one is naming your channel. So, let's go ahead and open Claude here. And I'm just going to type I'm starting a YouTube channel and I want to name it
+[1:00] Shane McComemus. And then I'm just going to hit enter. Now, by the way, typically I just talk to Claude. I usually don't actually type anything to it. I just
+[1:07] think it's way easier to just use the voice command feature and talk to Claude. Now, while that is cooking, let me tell you why I used my own name or a
+[1:15] pseudonym. This is what I call a hybrid personal brand. And basically, this means that your channel can evolve with you. So, your audience subscribes to
+[1:22] you, not necessarily your topic. So when you naturally pivot over to something else in the next 5 or 10 years, and you will probably want to pivot at some
+[1:30] point. Almost every successful creator does, your audience can follow you, right? So you don't necessarily lose that many people and you don't have to start over from scratch because they
+[1:38] came for you. But you might be thinking, "But Shane, shouldn't I just use a niche name like hummus recipes or pharmacist career tips so that YouTube knows what
+[1:46] I'm all about?" Yeah, for about 6 months. Then it would trap you for the rest of your career. Think about Duncan, right? They used to be called Dunkin Donuts. Then a few years back, they
+[1:55] dropped the donuts and they rebranded to just Duncan. Why? Because coffee was already out selling the donuts and sandwiches were a thing and drinks were
+[2:02] a thing. And they wanted to be more than just a doughnut shop. And honestly, that donut sitting in the name was a ceiling that they couldn't break through. And
+[2:09] that probably set them back decades and probably lost them billions of dollars, right? So, they paid millions of dollars to just strip one word out of their
+[2:16] logo. A multi-billion dollar company knew that the name itself was the ceiling. That was the thing that was limiting them. They had the data. They had the analytics and they had the
+[2:24] proof. So they paid millions just to rip one word off of their logo in order to have a much higher ceiling. So if Duncan had to spend that kind of money to fix a
+[2:32] niche locked name, don't make the mistake on day one. Name your channel after you. Now there's several different ways to do this. You can go back and
+[2:39] forth with Claude on this. But there it goes. Claude's coming back with a solid brandable, memorable personal name. Now you can ask it to give you several different examples, then choose your
+[2:46] favorite one. Your call there. But there's no niche locked into the name.
+[2:50] And so I can pivot content without the name becoming irrelevant. Now, one thing that Claude flags that you should always double check, which is pronunciation.
+[2:57] MCMUS reads one way to some people, MC hummus, and a totally different way to other people, MC hummus. So, it's not necessarily a problem, but it is
+[3:06] memorable. But just think about things like that and try to be intentional.
+[3:09] Hey, quick break. I'm going to be doing a live training this week on how to start a YouTube channel step by step for beginners. This is going to be for people who want to start a channel, but
+[3:17] they don't know what niche to pick, what videos to make, or how to actually get started the right way. And it's a completely free training. No strings attached. In fact, I'm giving away even
+[3:26] more bonuses at the training. So, just as an example, I'm going to be giving away my niche validator. Um, this is going to be available both for Chat GBT
+[3:33] as well as Claude, which is a super valuable piece of software where you can finally figure out what the best niche for you is. So, do not miss out on this
+[3:41] training. Make sure you sign up for it down in the description and the pin comment below because you only get it if you join the training. So, if you don't join now, you might miss it. But that
+[3:50] being said, in the workshop, you'll get to meet me and you'll get to ask me questions directly. So, I look forward to seeing you in there. So, click the link in the description and the pin comment below, put it in your calendar,
+[3:58] and if for whatever reason you missed out on or you weren't able to attend, make sure you still click that link because we might be having workshops in the future as well and you'll be the
+[4:06] first to know about it. So, yeah, hope to see you there. And now, back to your regularly scheduled content. All right.
+[4:11] So, step two is to lock in your preliminary niche. And I'm using the word preliminary here on purpose cuz like I said before, we want this to be flexible. So, I'm just going to type in
+[4:19] /niche validator pro and say my channel is Shane Hummus. And I will create a channel based on this. I am a pharmacist. So, yeah, I'm going to
+[4:26] choose pharmacy because I used to work in healthcare and I used to be a pharmacist. Then I started a YouTube channel and a career business on the side where I'd help people get jobs and
+[4:33] I was able to quit my pharmacy job from that. And now skipping ahead, while the skill is doing its job, I'm going to tell you about this niche validator pro and what it's doing in the simplest way
+[4:42] possible. So this skill is generating what's called a niche hypothesis statement. Now the format here is I help X do Y or I help X overcome Y or I help
+[4:51] X overcome Y by Z. Now the X is the who, the Y is the what. Usually it's the problem that you're helping them overcome, and the Z is the how. So don't
+[4:59] worry about the Z part right now. That's something you can worry about and take care of later on. And it might sound simple, but this one sentence is the difference between a channel that makes five grand a month and a channel that
+[5:08] makes 50 grand a month. So, think about it like a doctor, right? The general doctor says, "I help people feel better." Vague, replaceable. Anyone with
+[5:15] an MD can do it, right? They're going to be making 200 grand a year or less after going through medical school, getting like probably $300,000 in debt, and
+[5:23] they're going to be working really long hours, right? The subsp specialist says, "I help kids with heart defects survive through minimally invasive surgery. a
+[5:30] very specific who, a specific what, and a specific how. And there might be 50 of them that specialize in helping people with this specific ailment that they
+[5:39] have on the entire planet. So, they're going to be making millions of dollars a year minimum. Right? Same job category, but wildly different pay. So, the more specific your niche is, the more money
+[5:48] you make, the more respect you get, and the better lifestyle you're going to live. So, if you can't fill that sentence about your channel, you don't have a niche, you have a vibe, and vibes
+[5:56] don't pay. Now, it's asking me questions to give me my niche hypothesis statement. And so I'm going to go ahead and answer this. Okay, so first one, what part of pharmacy do I have the most experience in? Retail and community
+[6:05] pharmacy. Next question is, what kind of audience do I most want to help? Uh, we're going to go with aspiring pharmacists figuring out their career.
+[6:11] Last question, long-term, where do I want the money to come from? And this is where most people mess up, right? The instinct is to say AdSense or low ticket
+[6:18] courses or maybe affiliate marketing because it feels safer and easier. So, I'm going to say high ticket coaching or consulting because 10 clients at 2,000 a
+[6:26] month is the same money as a,000 customers at $20 a month, but it's a hundred times easier to find 10 buyers
+[6:33] than it is to find a,000 buyers. Okay, hit enter. Now, Claude's cross referencing everything I just gave it against all the coaching data that I
+[6:41] trained it on. It's figuring out which niches will actually make money for me versus which ones will just get views, right? Niches that pay you versus uh
+[6:48] niches that just keep you busy. And here it goes. four niche options. Okay, so niche one is I help aspiring pharmacists get into and succeed in pharmacy school.
+[6:58] Niche two is I help retail pharmacists figure out what to do with their career before they burn out. Niche three is I help pharmacy students survive school and pass their boards on the first try.
+[7:07] But look at niche four, medication literacy for patients. Claude red flagged this one, right? It looks like Claude pulled from my coaching data and
+[7:14] knows the brutal truth. The audience for medication literacy doesn't have a problem that they'll pay to solve, right? They just want free info. So,
+[7:22] it's great for views, but it's terrible for revenue. And this is the difference between a YouTube channel and a YouTube business. A channel just gets views, but
+[7:29] a business gets paid. So, I'm going to be picking niche one. I help aspiring pharmacists get into and succeed in pharmacy school. This is a preliminary niche, like I said, and it is locked in.
+[7:38] Does this mean this is going to be my final niche ever? No. This is just a preliminary niche, but it's good enough to get started, and that's the point.
+[7:45] Now, if you really want to dial your niche in, if you really want to pick the perfect niche for you, and if you want the advanced version of this niche validator pro skill, both the Claude
+[7:53] version as well as the Chat GBT version, I'm actually giving it away for free at my live workshop this week. You can click the link in the description and the pin comment below to attend that.
+[8:01] Additionally, I'll be going over exactly how to pick your niche, how to pick the right video ideas to get views, how to monetize your channel correctly, and a step-by-step guide to get started with
+[8:10] YouTube. Plus, at the very end, I'll answer literally any questions that you have. So, if that sounds good to you, go ahead, click that link in the description in the pin comment below, and I look forward to seeing you there.
+[8:18] Now, back to the system. Okay, so step three is find video ideas that win. So, I'm going to type /vide idea. I'm going
+[8:25] to paste in my niche hypothesis statement from the last step. Hit enter.
+[8:29] And the skill is going to be scanning the entire pharmacy niche right now for videos with 100K plus views from channels with less than 100K subs and at
+[8:37] least a 5:1 viewsto ratio. Right? That is the minimum. And ideally, you want videos that have garbage packaging, right? Cuz you want the videos to be
+[8:45] either mediocre or preferably bad. Now, while Claude is doing its job, let me tell you what this skill is actually running. I call it the icon method, right? And this is named after the
+[8:53] legendary finance investor Carl Icon. He is the corporate raider who built a fortune finding undervalued companies.
+[8:59] But the easiest way to think about this is house flipping, right? So, smart house flippers don't build new houses from scratch. It's too expensive. It's
+[9:06] too risky. and instead they hunt for ugly houses in great neighborhoods. So, if the neighborhood is already proven and people want to live there, the house
+[9:14] just needs paint, new floors, and a kitchen renovation. They'll buy it for $300,000. They'll put $50,000 into it, and then they sell it for $700,000. So,
+[9:22] the demand was already there, but the flipper just fixed the packaging. So, this is exactly what we're going to be doing with video ideas as well. And the skill is done, and we can check it out
+[9:30] right here. So, it is giving me the keywords that it got from Vid IQ. And there we go. It gave us six video ideas to choose from. So, the first video the skill found is I was fired from
+[9:38] Walgreens as a pharmacist. It has 195,000 views from a 13,000 subscriber channel. That is a 15 to1 ratio. That's pretty solid. Number two, pharmacist
+[9:47] profession dying. 119,000 views. Same 13,000 subscriber channel. 9:1 ratio.
+[9:53] Another gold mine just sitting right there. Number three, pharmacist interview Q&A. Retail and hospital, 302,000 views, 19,000 subscriber
+[10:00] channel, 16 to1 ratio. Solid. Now, it wants me to pick the first one, which is I was fired from Walgreens as a pharmacist. So, it's designed to give you suggestions, but at the same time,
+[10:08] you can overwrite it if you think another one is better. So, let's go with that one. And it also gave us the reason why this video is good. All right. So, step four is you want to nail the holy
+[10:17] trifecta, right? So, I'm going to type in /holy trifecta, right? Then paste in the video idea that I picked from step three. Then, hit enter. And while Claude
+[10:26] is doing its job, let me tell you what the holy trifecta is, right? It's three things. It's the title, the thumbnail, and the intro. And these three things
+[10:34] need to be congruent to each other. It's very important that they are. Right?
+[10:37] It's actually more important that the title and thumbnail and intro are congruent with each other than it is that they're good. Okay? I'm serious.
+[10:44] Right? You could have a 10 out of 10 title, thumbnail, and intro. But if they're not all pointing in the same direction, aka they're congruent with
+[10:51] each other, then it will lose to an 8 out of 10 title, thumbnail, and intro that are actually congruent with each other and they're pointing in the same direction, right? Every single time. And
+[10:59] what this means is whatever the title is saying, it should be expressed in the thumbnail. And the intro also should deliver what the title and thumbnail are saying as well, right? So they should
+[11:07] all fit with each other. And the easiest way to think about this is like a movie, right? A great movie is going to have a poster, a trailer, and an opening scene that are all telling the same story. A
+[11:16] horror poster is going to have a horror trailer and a horror opening. So the audience knows exactly what they're getting into. They know that they're watching a horror movie. But a bad movie
+[11:24] might have a comedy poster and then an action trailer and then a dark drama opening. Even if the movie itself is really good, the expectation that the
+[11:33] audience had when they saw the comedy poster or the trailer is not going to be met with the opening. And so they're probably just going to get up and walk out and probably get their money back as
+[11:41] well. And it's going to be a box office bomb. Hopefully that makes sense. But they all need to be pointed in the same direction and congruent with each other.
+[11:47] Now, by the way, if you ever don't like any of these things or you need to ask questions or anything like that, again, just ask it questions. Also, I highly
+[11:55] recommend that you have it interview you, right? You can literally have it interview you and just have it ask you questions if you're confused about any of these steps and you want to get the
+[12:03] best possible outcome. But with that being said, for the purposes of this video, I'm just keeping it simple. Now, the skills done here. So, first thing I check, the congruency score is 9.1 out
+[12:11] of 10. And it gave me a title suggestion which is why I quit retail pharmacy after 10 years which is kind of like a confession angle. So it also gave me an
+[12:19] alternative title which I like and it gave me a bunch more title options. So next is going to be the thumbnail block right? So dead pan stare raised eyebrows
+[12:27] on screen text reads retail pharmacy truth. So it gave me more text on thumbnail options along with the expressions that you should have on your face for each thumbnail. And it also
+[12:36] gave me instructions on how to design the thumbnail. and it gave me a mockup that you can follow as a guide to creating the thumbnail. Now, the one thing that Claude is a little bit weak
+[12:43] at, and it is getting stronger at this, but it's still uh definitely lagging behind both ChatGBT as well as Gemini at
+[12:50] this point, is certain types of visuals, right? So, ChatGBT and Gemini are at this particular moment much better at
+[12:57] making visuals than Claude is. With that being said, you can take this mockup, you can put a picture of yourself into Chat GBT, into Gemini, and then tell it
+[13:06] to make a YouTube thumbnail, and you'll probably come out with something pretty good. With our community members, we give them a bunch of templates that are proven to be really good in YouTube,
+[13:14] right? We've actually split tested these templates, and they've worked in many different niches. And so, this can kind of tell you what to do, but then you can just use the template and put the text
+[13:22] and then, of course, replace uh my picture with your picture and it'll be good to go. So, there's a lot of different ways to do thumbnails. Just for purposes of this video, I'm not going to dive really deep on that, but
+[13:30] there's a lot of other content on my channel as well as just content in general on how to make thumbnails. And yeah, it's going to give you a mockup that you can follow as a guide to creating the thumbnail. And then for the
+[13:39] intro block as well, and it gave me five intro options. Now, the first option is confession/breaking common beliefs. Next is the straight into it option. Then is
+[13:48] the asking a question option, then the social proof option, and then five is the pattern interrupt or stat lead option. Now, I'm just going to choose
+[13:56] what Claude recommended here. And usually, its recommendation is very solid. I have to say that Claude, especially if you're not an advanced YouTuber, is pretty much going to be
+[14:04] better than 99% of non-advanced YouTubers. Right now, if you're a very advanced YouTuber, uh you can probably make something better than what it
+[14:13] originally suggests, but you'll make something even better if you are an advanced YouTuber, if you use Claude to help you come up with better ideas. Now,
+[14:22] once I'm happy with the holy trifecta, I'll just paste the title and the thumbnail details, and then I'm going to have Claude write the scripts for me, and it's going to write the whole thing
+[14:30] for me. Now, here's one thing that I do before I let Claude write a single word.
+[14:34] I do what's known as a YAP session. So, I open up a voice recorder. Uh, there's many different ways to do it. You can voice record directly into Claude. You
+[14:41] can use something like Whisper Flow. The reason I like Whisper Flow is because of the fact that you can record for longer, or you can literally just take out your phone and do the recorder on your phone.
+[14:50] Like there's lots of free apps online that do this as well. It just takes a few extra steps cuz you have to copy and paste it. But the whole point is I talk, right? I talk off the top of my head
+[14:58] like I'm explaining the video to a friend at a bar. No structure, no bullet points, no outline, just me yapping. And I talk about what I want to say, how I
+[15:07] want to say it, the stories that I'll want to drop in, the stupid jokes, the hot takes that nobody else in my niche is brave enough to make. And then I feed
+[15:14] that yap session to Claude. And that is when I let it write the script. Now, you can let it write the script immediately, or you can have it interview you first,
+[15:22] pull more information out of you, and that'll help it write an even better script because Claude can't make a script sound like you unless you give it
+[15:29] you first. So, the YAP session is your voice, your personality, your weird obsessions, your hot takes. So, Claude isn't the writer here. Claude is the
+[15:37] editor. It's taking the messy, beautiful version of you and turning it into something polished that you can read off of a teleprompter. or it could even just
+[15:45] turn it into an outline, but it'll remind you step by step of what you're going to be talking about. And actually, you can have it just do both and then just figure out which one you want to do. Everyone's going to be a little bit
+[15:53] different there, and everyone has their own preferences in terms of how they actually deliver the content. All right, so I said I was only going to give five steps, but step six is posting every
+[16:01] week. And I think this one is kind of obvious, but you know, I just showed you the entire system, the name, the niche, the video ideas, the package trifecta, the script, all in a very short period
+[16:08] of time. But none of it matters if you don't do one thing, and that is post every single week without fail, without excuses. Think about it like the gym.
+[16:17] You don't bench 300 lb on day one. You don't run a marathon in your first week of training. You don't lose 50 lbs in 30 days. You get jacked from reps,
+[16:26] consistent, boring week after week. And I would recommend starting with at least one video a week. That's where everybody starts. But the sweetest spot, the one
+[16:34] that actually makes channels explode and the ones that makes them explode as fast as possible is three videos a week. And by the way, this is not just vibes. This is based on literally like a lot of
+[16:42] tests that I've done. And I think Vid IQ found the same exact thing that people who post three videos a week get the most views. And the difference between once a week and three times a week isn't
+[16:50] double the work. It's 10 times the growth. Right? Because three a week hits a threshold that the algorithm rewards, right? you show up enough that your
+[16:58] audience expects you and the recommendation engine starts trusting your channel and the compounding gets brutal in your favor. But like I said,
+[17:05] start off with just once a week, get a month ahead, and then once you're a month ahead, then you can try to start doing multiple times a week. But this video is about how to start a channel,
+[17:13] not how to grow a channel really quickly. So, I'm not going to get too deep into that. Now, each one of these steps used to take like 20 to 40 hours the old way, right? Like, if you wanted
+[17:21] to make a really good video, it's probably going to take you 20 to 40 hours. But now you can build the entire foundation of your YouTube channel like name, the niche, the validated ideas,
+[17:29] the package trifecta, ready to record script in as little as a single afternoon. And I've watched my clients do exactly that multiple times in multiple different niches. So if you
+[17:38] want to know the exact way that I would do this, and you want help actually picking your channel, picking how to monetize your channel, help making your first videos, etc., etc., and a step-by-step guide to get started, then
+[17:47] go ahead and join me by clicking the link in the description in the pin comment below to attend my live training this week. Additionally, you'll be getting that AI that I talked about before that'll help you pick your niche
+[17:55] or dial in your niche. And this AI is available with both Claude as well as Chat GBT. Plus, at the very end, you get to ask me questions live on Zoom. But here's the thing, knowing the system isn't the same as running the system.
+[18:05] And running it at the level that my best clients run it at, like Josh making $180,000 in a single month, Nicole making $80,000 in a single month, or Sean making 500,000 in a single month.
+[18:16] That requires people who have actually done it. So, if you're serious about this, and I mean serious, not curious, we want to help you. I'm opening up three to five spots on my coaching team
+[18:24] right now. And this is intensive onetoone coaching. And these spots are for four types of people. One, complete beginners who need someone to literally hold your hand through the first 90
+[18:32] days. We've taken total beginners from zero to their first 10 grand a month over and over again. And this point, we've helped countless amount of people make full-time incomes from YouTube.
+[18:40] Two, people who tried YouTube before, uploaded a few videos, got 47 views per upload, and quit because you didn't know what was wrong. We can help you fix what's wrong. And usually it's one of the five steps that you just watched.
+[18:49] Now, by the way, for these first two categories, typically we only work with people who are very serious about growing and making money on YouTube. And we work with them in a done with you
+[18:57] one-on-one coaching capacity, or we just literally do the work for you. A lot of the time, the types of people we work with are a bit on the older side.
+[19:02] They're professionals, they're experts, and they have value to give to the world. They can solve other people's problems. Then three is creators with subscribers, but no money, right? So
+[19:11] channels with 10K, 50K, 100K plus subs that are pulling in 200 bucks a month, and they can't figure out why. Now, typically we only work with educational
+[19:18] channels here, but we've taken people in your exact situation to five figures or even six figures a month. And then four, business owners who want to use YouTube
+[19:25] to bring in qualified leads for your existing offer. Now, this is the highest leverage path because YouTube plus Cloud AI plus a real business is obscene
+[19:34] amounts of leverage. So, my client Felix, for instance, used this exact pipeline to scale to number one in his particular investing niche and he makes multiple eight figures a year off of one
+[19:42] YouTube channel. Now, this is for online businesses like coaches, consultants, online service providers, agency owners and expert type businesses, but it also
+[19:50] is working for a lot of different types of local businesses. So, realtors for instance, we're seeing a lot of success with realtors or real estate related businesses. Law firms, we're seeing a
+[19:59] lot of success with them. Cosmetic dentists, we're seeing tons of success with them. And also financial advisors as well as insurance type businesses too. We're seeing a lot of success with
+[20:07] them as well. So, if that sounds like you, go ahead and click the link in the description in the pin comment below.
+[20:11] Book a call. We'll talk. And if we're fit, you're in. If not, no hard feelings. You'll still get value from the call whether we end up working together or not. But with that being said, only book the call if you're very
+[20:20] serious about growing and making money on YouTube. We only accept about 18% of people who book, and we're actually getting more and more picky as time goes on. With that being said, check out this
+[20:27] video right here where we talk about exactly how we helped Shawn grow to $500,000 in a single month on YouTube.

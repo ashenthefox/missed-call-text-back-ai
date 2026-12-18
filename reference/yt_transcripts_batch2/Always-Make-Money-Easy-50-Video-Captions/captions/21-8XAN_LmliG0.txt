@@ -1,0 +1,253 @@
+The EASIEST Ways to Make Money With AI in 2027
+Source: https://www.youtube.com/watch?v=8XAN_LmliG0
+Status: collected
+
+[0:00] What's the easiest way for beginners to make money online using AI?
+[0:04] That's one of the most common questions I get asked every single day, and honestly, when you see what AI can do these days, it's not hard to understand why.
+[0:13] I've made videos like this one before, but things are moving so fast, the best opportunities have already changed.
+[0:19] So as a millionaire businessman, I'm going to compare all the best ways to make money online with AI right now, starting with the easiest method
+[0:27] for beginners, and working our way to the opportunities with the biggest income potential.
+[0:34] What if you could make money from YouTube without ever showing your face, filming a video or learning how to edit?
+[0:40] Well, that's exactly what you can do with AI.
+[0:43] And some people are making an absolute fortune from faceless YouTube channels.
+[0:48] Look, I don't agree with the way most people are doing this, but we'll get onto that in a second after I've explained how it works.
+[0:54] I watch this channel all the time with my son.
+[0:57] It makes mini documentaries about everything from travel to economics.
+[1:01] But unlike my channel, there's no one appearing on camera and most people watching have no idea who's behind it.
+[1:07] Now, let's say you get 5 million views in a month and YouTube pays you $6 USD for every thousand views, which is about average.
+[1:16] That's around $30,000 USD a month from YouTube ads alone.
+[1:20] If you make good stuff, getting views like this is actually pretty achievable.
+[1:24] The first step is to connect Claude to a tool like Higgsfield.
+[1:27] Add custom connector, call it HF and paste this link. And you only have to do this once.
+[1:36] In fact, we'll be using this connection again later for some of the other money-making methods. So it's worth getting it all set up.
+[1:42] Now for the actual videos, I'd focus on topics that teach people something, but in an entertaining way. It's called edutainment.
+[1:50] And I particularly like this content because advertisers are often willing to pay more to reach these curious audiences.
+[1:57] As a quick example, let's type in, I want to create a one minute faceless YouTube video about
+[2:07] what you should actually do if you win the lottery.
+[2:10] I'll add all of the prompts I use in this video to a free cheat sheet down in the description.
+[2:14] If you guys want to try it for yourself, feel free. Okay.
+[2:17] So it's generated the full script for us and then planned out each shot.
+[2:21] And then it's asked, would you like to go ahead and generate the full video using Higgsfield? Let's click yes.
+[2:28] And it looks like it's already getting to work.
+[2:30] If you were doing this properly, then I'd recommend putting in a lot more thought to it. Okay. Let's have a look at what it's created.
+[2:37] You beat odds of nearly 300 million to one.
+[2:42] The next 48 hours decide if it was worth it.
+[2:46] Say your jackpot is $1,000,000,000 USD. Beating the odds was the easy part.
+[2:54] Still being rich in 10 years. That part is on you.
+[2:57] Seeing as we gave it the most basic instructions, and this is our first attempt, that is pretty impressive.
+[3:03] So how easy is it to make a faceless channel for learning curve? I'm going to say one to three days.
+[3:10] You've just seen how quickly we made a video. So the tools take hardly any time to learn. For AI does, I'd say 90%.
+[3:19] Your 10% is choosing what to make, checking it's accurate and making sure each video is actually worth watching.
+[3:25] For startup capital, we use Claude's Opus 5.5 on Claude's Pro tier, which is about $20 USD a month.
+[3:32] And then Higgsfield Ultra plan, which is around $129 USD a month before any discounts.
+[3:38] So let's estimate around $150 USD a month in total for creating AI faceless YouTube videos.
+[3:45] This is going to be the highest number on the board. So everything gets less expensive from here.
+[3:49] The tool stack, which is how many tools you actually need to use is just two. And finally, competition. This is actually pretty high at the moment.
+[3:59] Faceless Channels have been around for years, and now that AI has made them easier, loads of people are doing it.
+[4:05] The original faceless channels ran entirely by humans, such as Fern, are even getting annoyed because the overall quality of the videos are dropping, and I 100% agree with them.
+[4:14] So, if you do try this money-making method, check for accuracy and make something original, and don't produce AI slob.
+[4:25] Imagine having your own online shop selling all sorts of different products without ever buying or shipping a single one yourself.
+[4:32] That's exactly how print-on-demand works.
+[4:35] You can sell products you never physically touch.
+[4:37] You come up with a design, put it on things like T-shirts, mugs, and posters, and list them for sale online.
+[4:43] When someone buys one, another company prints it and ships it straight to your customer.
+[4:47] You only pay for the product once it's sold, and you keep the difference.
+[4:51] Now, step one is to find a niche where people are already spending money.
+[4:56] My son's girlfriend has been trying to persuade him to get a dog recently, and I know how much people love spending money on their pets.
+[5:03] Look at this shop here, for example.
+[5:05] They're selling all of these pet-related T-shirts, and they've made over 33,000 sales in four years.
+[5:12] Now, if each T-shirt sells for $25 USD, that's $825,000 USD in sales.
+[5:20] Now, we could make something similar, but for this example, I wanna try something a little different, posters.
+[5:26] I've actually made a whole video before where I tried selling motivational posters online, and it went pretty well.
+[5:32] So this time, let's see if we can make some dog posters. Step two is to make our designs.
+[5:38] So let's type, using Higgsfield, create a print-ready poster featuring
+[5:46] a dash hound set against a solid cream-colored background. And there it is, look at that.
+[5:53] That's actually really nice.
+[5:55] If my son does end up getting that dog, I might have to make him one of these posters for his wall. Right, let's try a few more breeds.
+[6:03] Golden Retriever, a Border Collie, and a French Bulldog.
+[6:09] And just like that, we've got a whole collection of posters without drawing a single thing.
+[6:14] Step three is to upload our designs to a site like this, which will handle all the printing and shipping for us.
+[6:20] As a side note, throughout this video, I'll be showing you different tools you can use.
+[6:24] These are just some of the ones I've used myself, but there are plenty of alternatives out there.
+[6:29] So don't get too caught up in which tools I use.
+[6:32] As long as you start making money, that's all I care about.
+[6:35] Now we can choose our poster sizes, and it even creates these realistic-looking product photos so the customer can see what our designs look like on their wall.
+[6:45] Then finally, step four is to connect it to a marketplace like Etsy.
+[6:48] And whenever anyone places an order, your chosen print-on-demand company prints and ships a poster straight to them, and you never have to touch a thing.
+[6:56] Just make sure you disclose that AI helped create the designs.
+[7:00] I always think it's best to be open and honest about these things, especially since some people prefer artwork that's been created by a real artist.
+[7:07] So how easy is print-on-demand?
+[7:09] For LearningCurve, I'm gonna say about one week. You've seen how simple the tools are.
+[7:15] What takes a bit longer is setting up your shop properly and figuring out which designs people actually want to buy. AI does, I'd say, 80%.
+[7:23] Your main job is coming up with the product ideas, getting them seen, and adapting as you go.
+[7:29] For startup capital, around $59 USD a month for the Higgsfield Plus plan.
+[7:34] Claude's free version is more than enough for this.
+[7:37] Most print-on-demand platforms offer free plans to get started, and Etsy charges just 20 cents per listing. And the tool stack is four.
+[7:46] Finally, competition.
+[7:47] I'd say high, because print-on-demand is so easy to get started with.
+[7:53] There are already loads of people selling T-shirts, posters, and all sorts of other things online.
+[7:57] So the more specific your designs are, The easier it is to stand out from everyone else.
+[8:05] You'd be shocked at just how much money some people are making from selling simple digital products using AI.
+[8:12] This can be things like spreadsheets, workbooks, planners, or mini courses.
+[8:16] And you don't have to worry about stock manufacturing or shipping. Take this woman, for example.
+[8:22] She sells a variety of inexpensive digital products with some costing as little as $27 USD and she says she's generated over $23 USD million.
+[8:31] Now, obviously that's an exceptional result and she spent years building her business, but it shows you just how big the opportunity can be.
+[8:39] But before you rush off and start selling random digital products, there's something worth bearing in mind.
+[8:44] These days, it's incredibly easy to create a basic ebook or PDF using AI.
+[8:49] So I wouldn't waste my time selling generic information that people can find anywhere.
+[8:54] Instead, I'd focus on products that actually hold someone's hand and help them get something done like interactive workbooks,
+[9:01] challenges, and templates they can use straight away. So let's see if we can make one of those.
+[9:06] First, we need to find a specific problem worth solving.
+[9:09] Now, I recently went to a friend's wedding and it got me thinking about just how much planning goes into the big day. Honestly, there's so much to organize.
+[9:18] So why don't we create a wedding planning workbook to help couples keep track of everything?
+[9:22] So let's type into Claude, I want to create an interactive wedding planning workbook to sell online.
+[9:31] Then write one detailed prompt I can give you to create the finished PDF and spreadsheet using Higgsfield.
+[9:39] I thought it was just going to give me a prompt, but it's, it's gone ahead and made the whole thing. Okay.
+[9:44] Well, to be honest, this is very impressive. We've got a contents page here.
+[9:49] We've got mood boards, a timeline, checklists, all of the illustrations, you know, that actually looks really professional.
+[9:57] And look, it's even made a spreadsheet that works out how much you've spent and how much you've got left.
+[10:03] And I speak from experience when I say weddings can get very expensive if you don't keep track of your spending. And mine was over 20 years ago.
+[10:11] Now, obviously, if I was going to sell this, I'll spend some time going through it properly, checking everything works and making sure it's genuinely useful.
+[10:19] But once we're happy with the product, the next challenge is getting people to actually buy it. We've got a few options here.
+[10:25] We could list it on marketplaces where people can actually discover products like these, or we could create our own simple website and get people to visit it through paid ads or social media.
+[10:35] And remember that faceless YouTube method we tried earlier.
+[10:38] We could even use the same method to make video sharing wedding planning tips, then direct viewers to our wedding workbook.
+[10:44] So how easy is AI digital products?
+[10:47] For learning curve, I'm going to say about a week.
+[10:52] As you've just seen, creating the product is pretty simple.
+[10:55] What takes a bit longer is figuring out what people actually want to buy, making sure it's useful and learning how to promote it.
+[11:02] AI does, I'd say 75%.
+[11:06] And most of the creation is taken care of, but you still need to check everything properly to make sure the finished product is up to scratch and then spend time marketing and promoting it.
+[11:15] Startup capital is around $59 USD a month for the Higgsfield plus plan.
+[11:20] Although you might be able to get started on their cheapest plan.
+[11:24] You won't need to pay for Claude and most marketplaces let you start selling without a monthly subscription.
+[11:29] Now, as I use Higgsfield for the first couple of methods, I thought, why not reach out to them to see if they'd be willing to give you guys some sort of discount.
+[11:36] And they actually agreed to sponsor this part of the video and they put together an exclusive offer to the first 5,000 people who sign up using
+[11:44] the link in the description and enter the code Tilbury.
+[11:47] They also told me no other creator has a discount code, anything like this, but we're closing in on 10 million subscribers. Thanks to you.
+[11:54] So I wanted to make sure you got something special in return. And the tool stack is just three. Claude.
+[12:00] To create the product, Higgsfield for the illustrations and a marketplace or website to sell it. And finally, competition.
+[12:07] I'd say medium.
+[12:09] There are already plenty of people selling digital products online and now AI can make it so easy there's only going to be more.
+[12:16] But that's why I'd focus on making something genuinely useful.
+[12:21] Believe it or not, the advert I'm about to show you was made entirely by AI.
+[12:27] And businesses are spending hundreds, even thousands of dollars to have professional adverts like this made to help sell their products.
+[12:33] Now, just a couple of years ago, getting paid to produce these kinds of videos would have required years of experience, expensive camera equipment and a whole team of people helping you out.
+[12:43] But thanks to AI, you can now create professional looking adverts from your laptop, even as a complete beginner without ever picking up a camera.
+[12:51] And it's not just videos, you can also make product photos and image ads as well.
+[12:55] I actually made a whole YouTube video where I tried this side hustle myself to see if I could make any money from it.
+[13:01] And I've got to say, I was pretty impressed how it turned out.
+[13:04] So let me show you how to turn this into a business.
+[13:07] First, we need to find businesses that are already spending money on advertising.
+[13:11] So let's head over to Meta's free ad library where we can see the adverts that businesses are currently running on Facebook and Instagram. Do you know what?
+[13:19] Let's try a sneaker brand.
+[13:22] I'm thinking No Two Ways because it's made by a fellow YouTuber. Look at this.
+[13:27] They're currently running all of these cool ads and probably spending a ton of cash on videographers and studio time.
+[13:34] So let's try and create a cinematic sneaker advert ourselves using AI.
+[13:38] We can upload some photographs of sneakers and then we can tell Claude
+[13:45] to create a detailed prompt for a 25 second cinematic sports commercial.
+[13:54] OK, now it's generated this massive detail prompt.
+[13:59] It's literally planned every single second of the video without us having to think about anything.
+[14:04] Now, let's copy this prompt and then head over to Higgsfield website for this one.
+[14:11] I've played around with this a bit before.
+[14:14] It does look a little bit confusing at first, but I think I've got the hang of it now.
+[14:19] We can create a new project in Cinema Studio, upload our photos, paste our prompt and click generate.
+[14:29] Right. Let's see what it comes up with.
+[14:55] OK, now that is very impressive.
+[14:59] Just look at the camera movements and the lighting.
+[15:01] You'd never think that that started with a photograph.
+[15:04] Now, you might be thinking, why wouldn't these businesses just make the adverts themselves?
+[15:09] Well, they could, but most business owners like myself are busy enough running their own companies without having to worry about making adverts as well.
+[15:17] And to be honest, lots don't even know how to use AI.
+[15:20] So if you can take that job off their hands and do it well, there's a good reason for them to pay you.
+[15:25] If I was starting out, I'll create a few impressive product photos for a business and send them over for free.
+[15:31] That's because showing someone what you can actually do for the product is far more convincing than just telling them.
+[15:36] Then, after you've impressed them with a taster, you can offer to create some video adverts too.
+[15:41] And to begin with, I'd probably charge something like $50 USD per advert or take a percentage of any profits that your advert generates.
+[15:48] You could even offer them a monthly package where you regularly create new adverts for them. So how easy is AI ad creatives?
+[15:56] For learning curve, I'm going to say around. Two weeks.
+[16:01] The tools are pretty easy to use, but it'll take some practice to make adverts that look professional without any of those little AI mistakes.
+[16:09] AI does, I'd say, about 75%.
+[16:14] It handles most of the actual production from generating product images to creating the finished videos, but you're still responsible for coming up with the good ideas,
+[16:23] refining the results, and making sure everything is good enough to deliver to a paying customer.
+[16:28] For startup capital, you could probably get started with the Plus plan, but because generating videos uses more credits than generating images, I'd personally go with the $129 USD a month Ultra plan.
+[16:40] That means the tool stack is just one, and you can use the free Meta ad library to find potential customers.
+[16:46] And finally, for competition, I'd say Medium.
+[16:50] There are already plenty of agencies and creators making adverts for businesses, but a lot of them are still relying on traditional filming and editing, and that's where I think AI gives you a real advantage.
+[17:00] You can create professional-looking adverts much faster, experiment with different ideas, and offer businesses something that would have been far more
+[17:08] expensive to produce just a couple of years ago.
+[17:13] People are secretly making thousands of dollars a month from AI-generated social media influencers, like this one, who makes over
+[17:21] $10,000 USD per month, or this one, who apparently makes 1.2 million a year.
+[17:26] Now, I actually tried this side hustle myself in a separate video, which ended up going pretty viral, so if you wanna see how that went, make sure to check it out.
+[17:35] And since making that video, AI influencers have absolutely exploded in popularity. I think I might have started a trend.
+[17:42] And it makes sense when you think about it.
+[17:45] Once you've built an audience, you can make money in loads of different ways, through brand deals, affiliate marketing, advertising, or even selling your own products.
+[17:53] Let me show you how it works.
+[17:55] First, we need to decide what our influencer's gonna look like.
+[17:59] Now, last time I tried this, I made my influencers look as realistic as possible.
+[18:03] But today, let's have a bit of fun with it, and create something that stands out a little bit more.
+[18:08] So, I've written a prompt here, asking Higgsfield to actually create a ridiculous-looking elderly chef, with enormous white hair,
+[18:16] a huge mustache, round glasses, and a bright purple outfit. Okay, here we go.
+[18:21] Okay, so it's given us a few different versions to choose from.
+[18:26] Look at him, he looks like he's escaped from a Michelin-star restaurant, or a circus.
+[18:30] Now, let's see if we can actually bring him to life.
+[18:35] So, I'm gonna ask Claude to make some fun viral videos. Right, let's see what we've got.
+[18:43] Actually, that's quite funny. He looks like a right nutter.
+[18:53] I reckon he is gonna go absolutely viral.
+[19:00] That is actually pretty good, that is.
+[19:13] Imagine him coming out to your table and serving you, you'd send him back.
+[19:17] I have to say, I think we've just found the next big social media sensation.
+[19:22] Now, of course, creating a character is only the beginning.
+[19:25] To actually make money, we need to build an audience.
+[19:27] And from my experience, it's usually best to pick a profitable niche and become known for one particular thing.
+[19:32] For example, you could create an AI influencer around food, like we just did.
+[19:37] Or, you might choose the fitness niche, personal finance, relationships, or even cars.
+[19:42] The important thing is to choose something people are interested in, and where there are products you could eventually sell or promote.
+[19:47] With our chef, for example, we could eventually sell our own digital cookbook, or promote kitchen equipment through affiliate links.
+[19:54] So how easy is it to actually make money with AI influencers?
+[19:58] For LearningCurve, I'm going to show you how to do that. I'm gonna say one to two months.
+[20:02] Creating a character is pretty straightforward.
+[20:04] What takes longer is figuring out what kind of content people actually want to watch and how to build an audience around it.
+[20:10] And I actually made a mistake when I tried this myself.
+[20:13] I created three different AI influencers, but only gave myself seven days to test them.
+[20:18] After just a few days, I'd already decided which one to focus on, but then one of the others started going viral.
+[20:25] So looking back, I really should have given them more time before deciding which one had the most potential.
+[20:30] If you want me to rerun that experiment with 30 days, let me know in the comments.
+[20:35] AI does, I'd say, 70%, but you're still responsible for coming up with entertaining ideas and growing the account.
+[20:43] For startup capital, let's go with $149 USD.
+[20:49] That's around $129 USD a month for the Ultra plan, which will allow you to create plenty of videos, and then $20 USD for Claude's Pro plan.
+[20:56] And the tool stack, that's two.
+[20:59] That's all we're using to create the character and generate the videos.
+[21:02] And finally, for competition, I'm gonna say low.
+[21:06] More and more people are experimenting with AI influencers, but to be honest with you, most of what people are creating isn't being monetized.
+[21:13] If you want to make money, you have to think outside the box and create a character who's genuinely entertaining and unique that people will keep coming back for.
+[21:22] Just make sure you always make it clear that your character is AI, so you're not tricking anyone into watching your videos.
+[21:30] Just a few years ago, if you wanted to build your own app, you'd even need to learn how to code or pay someone thousands of dollars to build it for you.
+[21:38] Now, you can build one in an afternoon by just typing what you want and get paid every time someone uses it.
+[21:45] There are two ways you can go about making money from this.
+[21:47] The easiest is to publish your app on Higgsfield.
+[21:50] They've actually got their own marketplace where people can discover and use apps that other people have built.
+[21:54] And when someone uses your app, they pay in credits and then you can add your own margin on top.
+[22:00] Or if you'd rather charge people a monthly subscription, you can take your app's code and run it on your own website.
+[22:06] The key is to build something that businesses will want to use over and over again.
+[22:10] So let's take real estate agencies, for example.
+[22:13] When they're selling an empty property, it can be difficult for buyers to imagine what it would look like furnished.
+[22:18] So some agents pay to have their properties virtually staged with furniture, making homes look more appealing and increasing their perceived value.
+[22:25] But what if we could create an app that does this in seconds and then get real estate agencies to pay us for virtually staging their properties?
+[22:32] Well, I've written a prompt here in Claude asking it to build an app called Room Stager for real estate agents. Okay, it's getting to work.
+[22:41] The moment of truth. Let's test it out.
+[22:44] I'll upload a photo of an empty room and then let's pick luxury. And look at that.
+[22:52] I mean, that is clearly the same room, but the decor makes it look so much more desirable.
+[22:57] So just how easy is it to make money with AI app building?
+[23:00] For LearningCurve, I'm gonna have to say two to three months.
+[23:05] Building the app is the quick bit, as you've just seen.
+[23:08] What takes the time is testing it, fixing whatever breaks by telling the AI what's wrong and finding people who actually use it.
+[23:15] For AI Does, I'd say 70%.
+[23:19] Your 30% is coming up with an idea people actually want to use, making sure everything works properly and getting it in front of them.
+[23:27] Startup capital is around $39 USD a month, $20 USD a month for Claude's pro plan and then $19 USD a month for
+[23:36] Higgsfield's starter plan, which should give you enough credits for this one. And the tool stack is obviously just two.
+[23:43] And finally, for competition, I'm gonna say low.
+[23:47] Now, AI app builders are becoming more popular, but I think we're still early when it comes to people using them to create useful tools for businesses.
+[23:54] If you wanna see me actually try out an AI side hustle and document the real results, I'll leave that.
+[24:00] Video right up there, but don't click on it just yet.
+[24:02] Make sure to subscribe if you wanna grow your wealth, okay? I'll see you over there.

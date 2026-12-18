@@ -1,0 +1,110 @@
+Create ANY Faceless YouTube Shorts Channel with Claude
+Source: https://www.youtube.com/watch?v=IqBGOwbUlcA
+Batch position: 26
+Original rank: 76
+Status: collected
+
+[0:00] Faceless shorts are pulling millions of views right now and I've cracked the code on how to make them. This whole lineup of shorts that you're seeing on
+[0:08] screen right now, it all started as a prompt inside Claude. And of course, once something works to this, well, everyone wants in and the copycat
+[0:17] channels just get scrolled past. So, if you really want to stand out, you need a niche that already works, plus a style that is truly yours and looks different
+[0:26] from everyone else's. Doing all of that by hand is where things get really hard.
+[0:30] But the funny thing is you don't need an editor or animation software because Claude can take care of all of the heavy lifting for you. So today I'm going to
+[0:39] show you how to make YouTube shorts with Claude. I'll spin up six different styles and show you how to make each one your own. But first, a quick setup.
+[0:51] A good short takes more work than it looks. You need an idea, a script, visuals, and a voice. Claude can handle most of that except the part you
+[0:59] actually see in here because it has no image, video, or voice models on its own. And that's why I'm connecting it to
+[1:06] Higsfield. Hicksfield has top image and video generators plus voice tools all under one single account. Claude plans
+[1:14] everything and writes the prompts, and Higsfield is the one that brings it to life. The two connect through MCP, which basically gives Claw direct access to
+[1:22] Higsfield and lets it pick the right model for each shot on its own. The link for Higfield is down in the description.
+[1:28] Inside Tor, I'll head into plugins, click add, add a custom connector, drop in the Higfield link, login, and approve
+[1:36] access. With that connected, let's get into the six different styles. Let's go.
+[1:43] First up, stickman explainers. They're blowing up right now because they're so easy to follow and they work for literally any topic. I'll start with one
+[1:52] I've always wondered about. Why is yawning so contagious? Claude writes it with a friendly narrator and Higsfield
+[1:59] animates it. See, clean and it gets to the answer fast. Perfect for science or how things work type of stuff. And the
+[2:07] narrator keeps it light so it never feels like a lecture. One yawn and the whole row goes down. So why is yawning contagious?
+[2:17] Watching someone yawn may light up special copycat cells inside your brain.
+[2:22] It's spread fastest between family and friends and barely jumps between strangers. I ask Claude to save the stickman look and narrator as a skill.
+[2:31] Kind of like a recipe card for the channel so I never have to describe the style ever again. Then I just give Claude a couple of topics in one message
+[2:39] like why we get goosebumps and why we forget our dreams and both come back in the exact same style like they're from
+[2:46] one channel. Same stickman, same voice, same vibe, and I didn't have to explain a single thing twice.
+[2:53] Epic dream. You wake up and poof, it's gone. Why do we forget our dreams? Most dreams happen inm sleep when your
+[3:01] brain's memory saver is barely recording. In mice, special neurons even fire during RAM to actively erase memories. To truly make it yours, pick a lane instead of covering everything.
+[3:12] Maybe it's only human body facts or only weird history and give your little stick man a little personality like a signature color or a catchphrase so
+[3:20] people recognize him the second he shows up. Explainers are great for teaching people something, but what if you want them hooked on a story instead with
+[3:29] characters that look completely real? That's where AI drama series come in.
+[3:36] They're the kind of realistic short you just can't skip. I come up with the story and everything else gets built around it. From what the characters look
+[3:45] like to how they actually talk. My first one's a wedding showdown. Right before the vows, the best man says he can't
+[3:52] keep quiet anymore. A glass hits the floor, and the groom turns around.
+[3:56] Before it makes anything, Claude checks in with a few questions like, "How long should it be, the quality, and how all the characters are?" I answer, and it
+[4:05] gets to work. It's a small step, but it means the result actually matches [music] what I had in my head. See, that looks so real. The tension, the tears,
+[4:13] the way the bride just freezes up. Thing is, people come back to these for the same faces. So, I asked Cl to save how
+[4:20] each character looks and sounds, and they carry over into every new scene. And now the vows.
+[4:29] Stop. Sit down, Eli.
+[4:36] I can't. Not today. Don't you dare.
+[4:43] Next up, romance. On a rainy road at night, the bride's crying alone under a street light until the best man walks up
+[4:50] with an umbrella. And yep, you can tell it's still them. Same faces, same voices, just a completely different mood.
+[4:59] [music]
+[5:15] You [music] always forget yours.
+[5:16] Eli, to make a drama channel yours, build it around one world, like an office or a family, and give each character one
+[5:24] clear trait that people root for or root against. That's what keeps them coming back for the next episode. Real looking
+[5:31] faces, real tension, and not a single camera in sight. But a story doesn't have to look real to keep people hooked.
+[5:38] Sometimes a cartoon does the job even better.
+[5:44] You've probably seen those blocky in this world videos. They look like a kids game, and people still binge them
+[5:50] episode after episode. My idea for this one is a world where every lie you tell makes it rain on you. I ask Cord for a
+[5:57] blocky 3D Roblox style episode with a main character in a bright orange jacket ending on a cliffhanger. It plans the
+[6:06] shot. I ask it for a weirder opening and Higsfield animates it all with a dramatic narrator. That tiny storm cloud
+[6:13] raining into his cereal is exactly the kind of weird that makes people stop scrolling. Okay, that's so good. He looks right at home in the world. And that ending has me wanting the next one.
+[6:24] And since we ended on a cliffhanger, I just asked Claude to make part two. And wow, here it is. Same style, same orange
+[6:32] jacket, and the story picks up right where it stopped. This time with an actual ending. It honestly feels like the next episode of a real show.
+[6:42] In this world, every lie you tell makes it rain on you. One lie from me makes a drizzle. One lie from the mayor floods the whole town.
+[6:54] Everything is under control. Just say it.
+[7:05] I lied about everything.
+[7:08] Reexplaining all of this, every episode would get old fast. So, just like with the stick man, I asked Lord to save the whole setup as a skill. That way, the
+[7:17] entire workflow is reusable, and the next episode is just one message away.
+[7:22] To make yours truly stand out, take something every day, like lying or scrolling, and give it a weird consequence. Add a main character people
+[7:30] can spot instantly, and end episodes on cliffhers so people come back for the next one. That's a channel nobody else
+[7:38] has. A whole series that basically runs itself. But what if I want a story that feels less like a game and more like a tiny movie?
+[7:48] That's what cinematic animated shorts are for. And with these, the story really has to land. So I asked Claude
+[7:55] for one with a twist. A lonely robot waits every night at his lighthouse for a ship. And what finally shows up is a
+[8:03] giant glowing whale. Claude plans every shot like a little film. I want that reveal to feel huge, though. So, I asked
+[8:10] for the whale to rise up right next to the lighthouse and then Hicks animates the whole thing. Just look at that.
+[8:16] Honestly, it looks like it came out of an animated movie. The storm, the glow, all of it. And that moment when the whale rises up next to the lighthouse is exactly the reveal I was going for.
+[8:28] At the edge of the world, a little lighthouse kept one promise. Every night, the old keeper lit the lamp for a ship that never came.
+[8:43] Years rusted by, still he waited. Then one stormy night, a light answered.
+[8:52] [music]
+[8:54] And when I'm out of ideas, I always code for a few stories with the same kind of twist, so the next episodes are already
+[9:02] lined up. That way, I'm never stuck staring at a blank page wondering what to make next. What really makes a channel like this yours is the feeling
+[9:10] behind it. Pick the vibe you want people to walk away with, cozy, bittersweet, or a little eerie, and stick with it.
+[9:17] People end up coming back for that feeling, and not just the visuals. Those take a bit more planning, though, and some days I just want to finish short fast.
+[9:28] For those days, there's Higsfield's content factory, and it's the easiest of all of the bunch. All I need is a what if question, something like, "What if
+[9:37] every ocean on Earth froze for a day?" Claude sends it over, and it builds the whole shot for me. Scenes, voice over, everything. And look at that pacing.
+[9:47] It's crazy fast. Every scene rolls straight into the next one with no dead air in between. And I can keep them
+[9:54] coming. So, I toss in another one. What if the moon was twice as close to Earth, half the distance it is today? From the
+[10:01] ground, it looks twice as wide, and a full moon shines four times brighter.
+[10:06] Nights would glow. But its tidal pull gets eight times stronger. A 2 m tide becomes 16 m, flooding coastal cities twice a day. The ground stretches, too.
+[10:17] More earthquakes, more volcanoes. What if the moon was twice as close to Earth and give it a totally different look so
+[10:24] they don't feel the same? Then Cord spreads them out over a week. And just like that, my posting schedule sorted.
+[10:31] No guessing and no scrambling the night before. Just shorts ready to go.
+[10:35] What if every ocean on Earth froze solid for one day? Ice races out from the shore and ships lock in place. [music]
+[10:42] Within hours, 71% of the planet turns white. Water expands about 9% when it freezes, shoving slabs onto the streets.
+[10:51] Fish stop mid swim. and a dolphin under the ice about 10 minutes of air.
+[10:55] To make this feel like an actual channel and not just some random mix, have Claude come up with what if questions around one niche like space, the human
+[11:04] body, or even animals. Same kind of question every single time, and people know exactly what they're subscribing.
+[11:10] Every single short so far has had a story or a voice behind it. So, what about shorts that don't need a single word?
+[11:20] That's exactly what satisfying ASMR clips are for. The ones people can't stop re-watching. They're honestly way easier to make than they look. I just
+[11:29] asked Lord for a slow closeup of a knife slicing through a strawberry made of glass with soft studio lights and the
+[11:36] crisp cracking sound. [music] Hicksfield takes care of the visuals and the sound.
+[11:41] Oh, that's satisfying. I could watch this like 10 times. The way each slice catches the lights and that little crack
+[11:48] every time. It's just so clean. The thing with this style is you need a lot of them.
+[12:02] So, I asked Claude for 50 more ideas and to make two of them with Higsfield right away. He comes right back with a honey
+[12:08] dipper sinking into a jar of honey and a knife gliding through swirly marble.
+[12:13] both ready to post, plus the whole list with a title, a short description, and five hashtags for each one. So, I'm not
+[12:21] getting ideas, I'm getting clips I can post right away.
+[12:41] If you want this to feel like your channel, give it a theme. Maybe it's only gloss fruit or everything in one signature color. Or you switch it up
+[12:49] with the seasons. That way, your clips don't blend in with every other ASMR page. Pure eye candy, right? So that's
+[12:56] six styles and every single one of them started as a prompt include stickman explainers, drama series, in this world
+[13:04] episodes, cinematic stories, content factory shorts, and ASMR clips, all made without an editor, animation software,
+[13:12] or a single camera. Making shorts used to take a whole team, but with tools like Claude and Higsfield, it just takes
+[13:19] you and an idea. So make sure to check out the link to Higsfield down in the description. Claude plans and writes it.
+[13:25] Higsfield brings it to life. Now, just pick the style that fits you, make it your own, and save it as a skill. So, every new shaw is just one single
+[13:34] message away. So, what's your channel going to be about? Drop it in the comments. If this helped you, hit the subscribe button, hit the like button, and I'll see you in the next video.
+[13:43] Peace.

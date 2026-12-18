@@ -1,0 +1,11 @@
+How to Automate Your YouTube Channel with Claude AI for FREE (Viral Video Workflow)
+Source: https://www.youtube.com/shorts/avBv-T8pdAo
+Batch position: 89
+Original rank: 139
+Status: collected
+
+[0:00] People are now using Claude to create and run faceless YouTube channels on autopilot. Here's how you can do it, too. Open Claude, go to customize, then connectors. Click add custom connector.
+[0:10] Name it faceless.video. Paste the MCP link and hit connect. Now, just ask create and post animated explainers to my YouTube channel every day. Claude
+[0:19] will help you connect your YouTube channel and set up a daily video series.
+[0:22] Once configured, Faceless.video video takes care of the stories, animations, voiceovers, and automatic publishing.
+[0:28] So, you don't have to create and upload every video yourself. To try this, go to YouTube and I'll send it to you.

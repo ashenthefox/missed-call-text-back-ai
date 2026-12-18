@@ -1,0 +1,198 @@
+Making Money With Claude AI (No Investment Needed)
+Source: https://www.youtube.com/watch?v=7YJtacrq1NU
+Status: collected
+
+[0:00] So, according to Peter Levels here's own website, he was making over $105,000 per month in March 2026. That is from a website that takes a simple selfie and hands you back a professional photo.
+[0:10] Then there's a guy called Sam. He's selling bags of sugar for hummingbirds on a website that he viodated in 12 minutes using AI on the corner office
+[0:18] podcast in 2025. He said he made $5,000 in the first 21 days after he launched this app. And then there's Sebastian Georgu. He built an app that can build
+[0:27] anyone, a whole online store using AI for only $29 a month. And in October 2025, he made a YouTube video showing
+[0:34] his app surpassing $250,000 in profit with over 10,000 users. Now, if you want to check the sources for everything that I'm talking about here in this video, they're linked down in the description.
+[0:44] And I could go on and on here all day long talking about people that made huge amounts of money using boring businesses. And by the way, thanks for Hicksfield for sponsoring today's video.
+[0:52] So, the fastest way to start doing this strategy here is to find a boring business idea that you can start doing right now. And if you haven't already, go ahead and open the text guide down below in the description of this video.
+[0:59] It includes every single link resource prompt that you could possibly need. And I also provide you a completely free skill that you can just throw into Claude Code and Claude will actually do
+[1:06] this process for you. Not only that, I have here a viewer steps, which is a web page that you can just access that has all the steps in it and you can just follow along with me while we're doing
+[1:15] this video. Not only that, includes all the links that you need and prompts that you can just throw into AI by clicking this button here and the AI will do all of the process for you. So, you can go
+[1:23] ahead and open that. It's completely free and it's linked down in the description. Now, these boring businesses are actually the types of business that make the most amount of money because most people don't find
+[1:31] them very sexy and most people have never even heard about them before. So, the way that I actually like to look for these boring business ideas myself is to just look at the things that usually
+[1:40] annoy me on a day-to-day or things that I'm already paying some money for, some subscription that I have or something like that. Now, these are the easiest wins, easiest way to find something that
+[1:48] you can actually build. Now, there's a guy called Noah Kagan. He actually started his own business like this in less than 24 hours, which now is worth over $270 million. Now, if you really
+[1:57] want to go to this route of just looking at the things that you already pay for and things that actually annoy you on a day-to-day, then you can just write them down. Go into Cloud Code here. And don't
+[2:04] get scared when I say Cloud Code. Just look at this screen. It looks exactly like chat GPT, but it's far better. And you can just simply type in your list here and cloud code will actually generate like five or 10 business ideas
+[2:13] for you based on the things that you typed in like your list of things that you pay for and things that might annoy you on a day-to-day. Now, if you don't want to do this manually like I just
+[2:21] explained, you can simply come here on Claude and you can say to Claude something like, "Hey Claude, I'm looking for ideas of boring businesses that I
+[2:28] can start right now of things that people probably get annoyed about on a dayto-day basis that they possibly don't
+[2:35] really realize it's annoying them every single day." and things that people might be paying for subscriptions that they might not realize they're actually
+[2:43] paying for and that is a and that there are a gaps and I can start a business on these fields right now using AI and I can just yap into my computer like that.
+[2:53] Let's select here a lower reasoning level just so we can get a faster response from Claude and just hit enter and I'm actually going to add something
+[3:01] else here. I'm just going to ask Claude here to give me 10 ideas so I'm more objective. And you can go ahead and give me specifically 10 ideas that I can start.
+[3:12] Now, if you're wondering how I yap into my computer like this, I use something called Whisper Flow. I'm not sponsored by these people. They just have a great app. And if you want to get Whisper Flow
+[3:20] for free for 1 month, I actually have an affiliate link. I'll link it down in the description. Okay, so it didn't even take that long. And as you can see here, one, subscription clean up for cleanup
+[3:28] for small businesses. Number two, bill negotiation service, warranty and refund chaser, AI phone answer for trades people, home upkeep reminders, plus
+[3:37] booking, paperwork concurge. Um, and there's a bunch of ideas. There's actually 10 of them. And I can just, there's actually more. Oh, no, just 10.
+[3:44] Now, I actually went ahead here and I asked Claude to create a sheet. And I actually typed in create twice. Create a sheet with price, cost per sale, sales
+[3:52] needed per month to reach $10,000 a month with the easiest to start online business out of the 10 ideas that it gave me. Okay, so as you can see here, Claude actually gave me the entire
+[4:00] thing. The business AI replies to Google reviews and social messages for local shops. The math at the middle plan, 199 per month, about 15 calls per client,
+[4:09] 184 in profit. You need 51 paying clients to hit 10K a month because it is a subscription. Every sale keeps paying.
+[4:15] So at 8 to 10 clients per month, you hit 10K a month in around month six, which is not that bad. And as you can see, here is the CSV that Claude actually
+[4:22] created for me. I'm not even going to look at it right now. I can already see here month one, two, it already built the entire plan for me out here until I reach $10,000 per month, which is my
+[4:30] goal. Now, I'm going to ask Claw to actually come up with a business plan for me that I can use to start this business for completely free. So, now I want you to create a full business plan
+[4:38] for me that allows me to create this business for completely free and if not for free on the minimum budget possible.
+[4:46] And I've also gone ahead and included here a few more things that I want as well. We're going to need this further in into the video. also create for me the full business identity, a brand
+[4:54] name, a tagline color, a full detailed prompt for the logo, ready to paste into a free image generation tool, the mood and the layout in detail. So now it's
+[5:01] actually using my skill which is called master plan to be able to create this entire thing. So it's asking me a few questions. This is due to the fact that I have this skill installed called
+[5:09] master plan which allows me to do some very deep planning and it's asking me uh what effort I want to use codeex in because every single plan that I do here
+[5:17] I actually grill that plan with a different AI model and in this case here my model default is codeex your copy of the plan how it wants to how I want this
+[5:25] plan to be delivered to me which I chose here an HTML page then it's asking me the budget strictly free or can I allow like $15 to buy a domain name I said
+[5:32] strictly free brand name I chose Raesk company. It's asking me if I want to sell under my existing business setup and obviously not because I'm doing this
+[5:41] for this video here. So, I said no, separate from anything else that I have.
+[5:45] Number six, website rules to confirm. I just said just a macup for a mockup for now and no grilling needed. Grilling is actually something that I do here to
+[5:52] make the plan more battle tested. And for the purposes of this video, we actually don't need that. It's overkill.
+[5:57] Now, whilst it's doing this here, I just want to explain something for you guys that actually scared of using cloud code. You don't have to be scared of using cloud code because it's literally
+[6:06] just like chat GPT. It's like a better version of chat GPT that can actually do things for you on your computer. So, as you can see, when you ask it for something, it doesn't just create it for
+[6:14] you, it does it for you. So, there's nothing to be scared of. I'm literally just talking to it as if I was talking to ChatgPT. But actually, Cloud Code is
+[6:21] much more capable of doing something than ChatGpt. Not only that, ChatGpt also has a different option here which is called Codeex. And inside codeex you
+[6:30] can actually do really good things just like in cloud code. So if you're using chat GPT you're doing it wrong. You should be using this version right here
+[6:38] which is codeex that can allow you to do things and makes codeex do things on your behalf. So that's just a tip for you guys out there that are scared to
+[6:45] use claude code. There's literally nothing to be scared of. You can see here I'm [snorts] talking to it. It's talking back to me and it's doing the the stuff that I want it to do and that's it. I'm actually going to ask
+[6:53] Claude here to be able to give me a little briefing of this plan here in the chat summarized in a few steps just so I can actually explain this plan to you because I'm pretty sure that Claude is
+[7:02] going to come up with something very detailed for me in this HTML page that is creating. So I'm just going to say something like this. Once you finish creating the plan, just go ahead and
+[7:09] give it to me here. Summarize, concise, straight to the point in a few steps how it should work. Like where am I going to host the website? All of how the
+[7:16] everything is going to happen. Now I can just wait a little bit. Okay, so the plan is done. It's created and now I'm going to explain to you how it works exactly. I'm going to show you the page
+[7:24] here just so you see what Claude actually created and how it looks. So, as you can see, it's really well organized. It's really beautiful as well. I really like the design. It gave
+[7:32] us all that we asked for. There's a whole brand colors and everything here.
+[7:36] It also gave me a prompt that I can use to create a logo for the business, which I'm actually going to throw this here into ChatGpt since ChatgPT has free
+[7:43] image generation even for the free users. I'm just going to use ChatGpt here to create this logo for me. Go ahead and create this logo here for me.
+[7:53] And that is it. Let me show you the rest of the plan. And now I'm going to go back to, as you can see here, the road to $10,000 a month, 51 clients per
+[8:01] month. At $199 a month, 51 clients surpasses $10,000 a month. At 8 to 10 new clients a month, the goal lands around month six, just like it told us
+[8:10] before. Now, if I go back here to the actual chat with Claude, you can see here that how it runs step by step. The setup actually takes 30 minutes, $0, a new Gmail, logo from a free image tool.
+[8:21] The prompt is linked down below. You can get a free Stripe account for getting paid. Number two, the website. You can get free hosting on Netlify. Addresses.
+[8:28] Address will be raved.app that cost absolutely nothing. The selling trick. Find 50 local businesses on Google Maps with ignoring reviews.
+[8:36] Message 10 a day with two replies already written in their real reviews.
+[8:39] Free to keep plus a free first week. The work sells itself. Getting paid. After the free week, you send a strike payment link. The money lens monthly
+[8:47] automatically. Stripe also sets up all of the subscriptions for you. You don't even have to do anything. Daily work 15 minutes per client. AI draft supplies. Owner approves by email or WhatsApp.
+[8:55] Replies gets posted from their Google profile on Friday. A threeline result note keeps them subscribed. And how you scale at three clients new ones pay
+[9:03] $199. Keep 10 messages a day. Ask happy clients for referrals. 51 clients equals 10K a month around month six. Like I
+[9:10] said, you don't usually start making $10,000 a month, but these businesses have the potential to take you there.
+[9:16] So, let's go ahead here and check out this logo that Chachi Pitt created for us. Okay, so here is the logo that Chachi Pit created for me. Is it the best logo in the world? Probably not. Is
+[9:24] it enough? 100%. [snorts] We don't need anything more than this. It's fine. You can either use it just like this one or you can ask Chachi PT to just remove the background and you can use it wherever
+[9:32] you want. It's good enough. It doesn't have to be some crazy logo. Don't overthink this part. Now, we also we have the entire business plan. It's
+[9:39] pretty easy. You don't even need much here to get started. Like it said here, the setup takes 30 minutes. So, we actually need somehow to promote this
+[9:47] business on autopilot without us having to do much. Not only we're going to be technically, if you're going to run this business, you should be reaching out to the customers that have ignored reviews.
+[9:55] But you can also get them to come to you just like I do with all of my businesses, which is by running ads. And when I say ads, I mean running content on social media. So, the way that we're
+[10:03] going to do that right now is by using the sponsor of today's video, Hicksfield, and also Claude Code to come up with these for me. Now, I could simply type in here on Claude that
+[10:11] connects Claude to Hicksfield called an MCP and simply type in here what I want and Claude would actually use Higfield and give me those ads and give me that
+[10:19] content, but I actually want to have more control over it and use a very specific feature that Higsfield has that I find just incredible. So, I'm going to ask Claude here to instead give me the
+[10:28] following. Hey, Claude. So, I actually want you to write me a prompt that I can use to create some professional level TV ads for this business to paste on uh
+[10:38] social media to get clients to come to me and potentially run ads to those pieces of content as well. Now, I'm going to hit enter here and I'm going to ask Claude and I'm going to wait for
+[10:46] Claude to give me the answer. I'm going to take this prompt and head over to higsfield.ai.
+[10:51] And you can use the first link at the top of the description to be able to access the website here along with me.
+[10:55] And let me just explain something here really quick. Everyone knows that a business needs ad. It needs to be promoted somehow. And everything that
+[11:03] we've done here so far is completely free. But here's the part. Here's the problem with the next part here in this video. A brand new business that nobody ever sees will actually earn no money.
+[11:13] It doesn't matter if you have the best product in the world or service. If nobody sees that product or service, they're not going to know about it. They cannot even buy it from you even if they wanted to. And the ways that people
+[11:21] actually try to fix this problem are usually brutal. You try to film yourself for hours. you try to learn how to edit your own videos or maybe you just pay a
+[11:29] video editor more than your entire business just cost you, which is absolutely free just to go ahead and post that video and get zero views. And that is why I've partnered with
+[11:37] Higsfield to be the sponsor of today's video. Higfield is an AI content platform that will turn your normal words into finished, polished, professional video ads. Now, as a
+[11:46] business owner, this is what it means for you. It means that you're going to get professional level video ads with no camera, no editor, and without ever having to show your face on screen ever.
+[11:55] And it literally takes you minutes to make one of these ads just by prompting the AI with completely natural language.
+[12:02] Now, one of the features that I personally love about Higsfield is called Higsfield Supercomputer. Now, one of the features that I personally love
+[12:09] about Higsfield Supercomputer is their explore page, which shows anything that everybody has ever done. And Supercomputer literally takes my first
+[12:17] prompt and turns it into a finished ad from start to end. Pause the video right now, click the first link at the top of the description, and let's get started with Hicksfield. So once you hit
+[12:26] higfield.ai, all you need to do to get started is simply sign up to an account. After you signed up, simply go here at the top and click on supercomput. So let's go ahead
+[12:34] and grab the professional video prompt here that Claude just gave me. And I'm going to copy it from start to finish.
+[12:40] Paste it here into Higfield supercomputer. And I'm simply going to hit enter here and let supercomputer decide everything for me. I don't have
+[12:49] to do anything myself. As you can see, this is supercomputer working by itself.
+[12:53] it will create the entire thing from you end to end without you ever having to choose a video model uh type in a single prompt. I didn't even have to go to
+[13:00] claude here and write this full complicated prompt. I do this because you know I really want to get the best out uh the best result possible that I can but I could simply talk to
+[13:09] supercomputer here and ask for these ads myself if I wanted to in natural language. And as you can see here it's just doing a bunch of things. It's thinking it's activating each model doing what it needs to do here. I don't
+[13:17] even know what it's doing but it just comes out with the result at the end.
+[13:20] That's all I know. That's all you have to know as well. I don't need to understand this entire process. I know I don't. Okay. So, after like 30 to 40 seconds or so, now it's asking me some
+[13:28] questions here. So, what Higfield is telling me here is that these scenes require a consistent character. This means that every single shot in the
+[13:36] scene in different scenes will have the same person in it. And this is actually very important if you're trying to create something that has consistency of character inside it. So, I'm going to
+[13:44] actually choose yes, I want this uh and the location references as well that it's asking me for. And I'm just going to let Hicksfield do its job. While it's creating everything here for me, I just
+[13:52] want to say something that Higsfield is literally Oh, there's uh here another question. Approve the three image generations. One, a mid a man in his
+[13:59] mid-50s, tired but kind eyes. Uh number two, a man in his mid-50s with a gentle, wary face. And number three, tired and softspoken look. I'm just going to
+[14:08] approve it. I don't even know what it's creating here. I just want to see the final result. And one of the things that I really like about Higsfield is that I can actually use it from inside Cloud Code right now. I can just talk to
+[14:16] Claude here. Hey, create this image here or create this video on Higsfield for me. and it will actually just literally do it from inside the cloud chat here.
+[14:22] So I don't even ever have to leave this chat to be able to create things. And most of the time I'm actually using it from inside cloud code itself. Only when
+[14:30] I actually have to use supercomputer to get very specific results like this professional level ad here that we're doing right now. That's when I actually enter the platform itself. I just find it much more enjoyable to use it here.
+[14:41] Actually, not only that, Higfield is not just a platform that I'm promoting here as a sponsor, but it's something that I use every day on a dayto-day basis for
+[14:49] every single area of my businesses. So, as you can see here, the I'm assuming this is the character that is on his mid-50s that Hfield was talking about.
+[14:57] It's already generated. You can see here it has his on his back, the entire character standing up. And then there's a few scenarios here like it explained here on the prompt just prior asking me
+[15:06] to accept as well. And I can already see here that Hicksfield just launched a new feature called faceless channel. And I'll probably be covering this in a future video. If you want me to cover that, go ahead and leave a comment down
+[15:14] below. Now, it's asking me here after a few minutes, which of these three restaurant owners references should be the man in his 50s sees in scenes 1, three, and four? I'm just going to
+[15:22] choose the number C here is this guy. I actually think he looks pretty good. So, which of the three couples uh references
+[15:28] should be the young couple seen in scene two and four? Let's go ahead and choose number letter C here actually as well.
+[15:34] So, as you can see, the process here is pretty smooth. I don't have to think about what model to use. I don't have to think about what prompt to use. you know, Higfield Supercomputer does it by itself. All I have to do is simply
+[15:43] accept the recommendations that Higfield Supercomputer is actually going to give me. All right, so Higfield has finally finished. And as you can see here, there's a bunch of things generated. It generated some videos, images of people.
+[15:54] It generated like a voice over here. I'm not going to listen to all of this because it's not really necessary. That's not really actually what I want.
+[15:59] So, I'm just going to go ahead and look at the final video here. Let me download that first. I could just play it here, but you know, we actually need it to download it anyway. And I'm just going
+[16:08] to open it. And here's the final video.
+[16:18] Every unanswered review quietly sends your customers somewhere else.
+[16:24] Ravees answers every review in your voice within 24 hours. You approve every word.
+[16:35] Ravees. First week free.
+[16:39] Raveesk answers every review in your voice within 24 hours. You approve every word.
+[16:46] So, as you can see, we have now our ad that we can use to start promoting our business. And this same video that we created, you can not only run ads to
+[16:55] this video here, but you can also post it on Tik Tok, Instagram, and YouTube shorts to get native views and get actually business owners to come to you.
+[17:03] Now, I generated only one video here.
+[17:05] You could do potentially tens of these videos. And if there's ever anything that you don't like about the video, you can simply come here and just tell Hickfield to make a change and Higfield
+[17:12] will completely generate a new video for you. And by using this strategy here, you actually never have to reach out to anybody. So they called the M start an agency. Nothing like that. Okay, so step
+[17:20] five. Now we have the video. We can start promoting the business. Where actually are we going to promote this business? Like where are people going to find us? So to be able to do that, I'm
+[17:28] going to go back here to Claude Code and I'm just going to tell it to not to worry about this stuff because this is just a YouTube video. And I'm going to give it this prompt here. So it can build a page for my new business for me.
+[17:38] Build me a onepage sales page offer site for the product using the brand name, the tagline, and colors we made. The page says in plain words what it is,
+[17:46] who's it for, what they get, and when it starts 2 weeks from today. And one join button that allows them to purchase to get the product in two weeks. And add
+[17:54] one line at the bottom that says that if they don't receive that product in two weeks, they get a full refund guaranteed. Now, this is a way to get paid automatically. So, when you're
+[18:01] running ads or content on social media, when people actually find you, they will go to your website and they have the option to start giving you money. If you don't have this online, there's no way
+[18:10] for people to pay you except if you send them a payment link. Now, this uh here is just to expedite the process and also make it more automated. Now, what we're
+[18:18] doing this for is to actually validate your business idea. So, when you put this up online, you're going to start sending uh cold DMs to people if you actually want to go through that route
+[18:26] or you're going to start posting content and people are going to start going to your website if they're interested in getting uh your business service. And the way that you actually validate this
+[18:34] page is to get traffic to that page, you're going to make it a waiting list.
+[18:38] And if people actually buy that service from you, then basically your idea is validated. If you post this and you reach out to people and you post content
+[18:45] online and nobody buys the service, then you know that this business idea here probably won't work long term. And the way that you get this is doing exactly
+[18:53] what I told you before. You add one line at the checkout page saying that if people buy it and they don't get their product in two weeks, they get a completely full refund. Now, I just
+[19:01] asked Claude here to create this page for me. And this is what Claude just created for me. Literally took less than 30 seconds, I would say. So, it's pretty
+[19:09] good. You can see here. And they [snorts] can join now to start September 5th. So, if they want to join the business now, they can they have many ways of clicking here to give us money.
+[19:17] They can click make a purchase. They can simply click this button here, make a purchase, and we will validate this idea and see if people actually want to buy it. There's one more thing here that I
+[19:25] want to tell you. Uh, most people will have to be on a $20 a month plan to be able to access Claude the coding version that is actually capable of creating
+[19:34] these things here for us. So, if you want to get this for completely free, I'm going to make a step-by-step video teaching you and I'm going to post here
+[19:41] on my channel in a few days, actually like in in a week. So, if you want to see that video on how to get Cloud Code or Codeex, the coding version of ChatGpt
+[19:49] for completely free, I highly recommend that you're subscribed to the channel to see that video because I've noticed that if you're not subscribed, YouTube just won't show you the future videos. So, if
+[19:57] you want to see that video, go ahead, scroll down, subscribe to the channel, turn on the bell notification so you can be notified when I post this new video.
+[20:02] Now, if you remember the guy that I told you in the beginning of this video that made $5,000 in 21 days, Sam, he actually did exactly what I'm telling you here,
+[20:09] and he made $5,000 in his first 21 days validating his idea. Now, after you have that, it's very simple. Go back to Claude, tell Claude to actually create
+[20:18] that product for you. I've actually created here a prompt that you can get access to that in the viewer steps that I gave you in the text guide before in the beginning of this video. It's linked
+[20:25] down in the description. If you didn't still get it, what are you doing? And you can just paste it in here. Cloud will actually create that product for you and it will make it in a way that
+[20:33] you can actually charge monthly for this product. It knows exactly what you're doing here because it literally created the entire plan for you. So, it's just going to give you that product, hand it
+[20:40] to you, and that's it. Now, as you can see, Claude has started working building a product now, a working Rave Desk app that the client uses today, plus a plane
+[20:48] guide that teaches them how to use it themselves. Now, a problem that annoys people on a daily basis is actually
+[20:56] something that they're willing to pay for. And all you need to be able to actually automate this process without people having to physically send you
+[21:03] money every single month is to either sign up for a PayPal account or a Stripe account. PayPal can help you set up an automated subscription for your
+[21:12] customers. Stripe, same thing. Both are completely free to use. Now, if you don't know, then Claude Code or even Codeex, I actually prefer Codeex to do
+[21:20] this, can actually go and sign up for anything and do things for you by driving your Chrome, driving your mouse, driving your browser, typing in your information. and it does everything for
+[21:28] me. I literally barely do things by hand manually myself nowadays. I usually just ask Codex to go ahead and do that for me. So, if you don't have like a PayPal
+[21:36] or Stripe account, you can come here and say, "Hey chat, I actually want you to sign up for a PayPal account for me." Just go ahead and use your inapp browser and sign up for a PayPal account for me.
+[21:45] When it comes time to type in my email and password, just tell me and I'll do it myself. So, I could simply do that and Codeex will drive my browser and create it for me. I'm not going to type
+[21:53] it in because I already have it and I don't need it. So Claude has actually finished. It took me like I would say around two minutes to be able to create
+[22:00] this product and it's done. Gave me the product and I asked it to put it on my downloads folder. It's explaining here what it is. And I opened here the guide
+[22:08] explaining the user how to actually use this app for themselves. One, open your desk, set up your desk, answer a review, post it on Google, blah blah blah blah
+[22:16] blah blah. And there's all the instructions here for the person that's actually going to buy that service from you. And if you go here on the app, then you can actually see here how the app
+[22:24] actually works. Now, here at the top, if you click here on my desk, you can set up your business. And I just typed in Ree business, viewers, warm and friendly, and I set up the way I want it
+[22:32] to actually function. Then I can go here on a Friday note. Every Friday, send a short note to yourself or your team. It shows the desk is working. Fill three
+[22:40] boxes. Copy and send. And there's also here the new reply thing that you can go ahead and set up. Obviously, this is a very basic product that I just set up in
+[22:47] two minutes using cloud code. You can ask it to do something else if you wanted to make it more complex. I recommend you do something simple because people don't really like two
+[22:55] complex things that they don't know how to use. Now, as you can see here, I just typed in some information and it created the reply for me. This is actually the review. If I had posted this online, it
+[23:03] would have posted this for me live. But since this is a local app on my desktop, it's not really doing anything. But here it is. It's done. It's built. And how
+[23:12] exactly do you monetize scale? How do you actually make money from using this strategy here? I recommend that you charge anywhere from $9 to $29 per month
+[23:20] for this service or app. I've actually gone ahead and created a full road map here that you can just download and use along with the text guide as well. This
+[23:27] will include how to reach this amount in profit here using this type of business just like I showed you uh back in the beginning of this video in the examples.
+[23:35] And if you scroll down here, you can also click here at the top monetize, how you monetize your app. There's a starter plan, pro plan, multilocation, [snorts]
+[23:42] DIY, uh, reply desk app, which is the thing that we just created, catchup, setup, $149, one time, and there's also other things here, how the money math,
+[23:51] how the money adds up. $145 pro clients at $199 is $28,855.
+[23:57] And you can just read through this page here if you wanted to. There's a bunch of explanations here. If you go to the road map, then you can see roughly how long it's going to take you to reach
+[24:05] each step in this business. not only how long it's going to take you, but also what you have to do specifically to be able to finish each one of these phases
+[24:13] here. So, phase one, prove it. Months one to two, you get 10 founding clients at $99 a month. Deliver perfectly, collect the first happy quotes, get some
+[24:21] reviews. You can also see here that you can do 10 a day outreaches uh all 14 months. You can uh raise your price, you can do referral asking, you can niche
+[24:29] down, you can set up fee, you can also do this helper hire and a bunch of other things. You can see here at standard price months 3 to five or actually 3 to
+[24:37] six systemized from months 7 to 9, leverage from months 10 to 12 and the target which is this amount here from
+[24:44] months 12 to 14. So there's a full road map here and everything here explained step by step for you. Now here in this video I literally showed you how to go
+[24:51] from nothing to a full business in one sitting. But this is only one of the types of businesses that you can start online. And I actually have here a video
+[25:00] showing you the six best business you can start using AI in 2026 that you can watch right now by clicking this video right here. I'll see you there.

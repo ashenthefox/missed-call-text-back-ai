@@ -1,0 +1,108 @@
+How to Start YouTube Shorts Automation in 2026 - My Exact System
+Source: https://www.youtube.com/watch?v=FJgxXaXONNw
+Rank: 23
+Status: collected
+
+[0:00] Three years ago, I discovered a way to build profitable faceless YouTube shorts channels using AI and outsourced editing before the term YouTube shorts
+[0:08] automation even became a real thing. And since then, I have built numerous profitable channels, generated hundreds and hundreds of millions of views, all without editing a singular short myself.
+[0:19] So, in this video, I'm going to be walking you through my exact refined system to start YouTube shorts
+[0:25] automation in 2026. So, back in 2023, I was working as an editor and cameraman to my buddy Sunny. We built his channel
+[0:35] from zero to over half a million subscribers. Together, we produced tons of viral long- form and short form videos. So, I knew from firsthand
+[0:43] experience that shorts could generate substantial revenue if they were able to go viral. And at the time, I was also starting to develop an interest in
+[0:52] YouTube automation, which at the time was something that was only taught for long- form content, not yet shorts. But then one day, my grandfather was
+[1:00] watching YouTube on the TV. And he came across some shorts that really caught my attention. They were animal fact shorts.
+[1:06] And when I saw this, it clicked in my brain. I could come up with these ideas and write these scripts with Chad GPT. I could use 11 Labs for the voiceovers and
+[1:14] I could outsource to my editor friend for $5 a short. I could take the concept of YouTube automation and apply it to
+[1:22] shorts. So that is exactly what I did and within about 2 to 3 months I was monetized and soon making about $2 to
+[1:29] $3,000 a month from that one channel and I was only investing about $200 a month into it. So it was a huge profit and I
+[1:36] eventually got less consistent with that specific channel and focused on building other ones. But that channel still generated over $30,000. And much of that
+[1:45] actually came from old shorts that were posted a while before that just continued to keep growing. When I stopped posting, I was still earning
+[1:52] money essentially passively, which meant that I could invest that money into new channels. So that's what I did. I built more channels and helped numerous others
+[2:00] do the same through communities I've run. And I just released a new short school community where I'm helping people build profitable shorts
+[2:08] businesses. Tons of people have been joining lately. So, make sure to join after this video is done. So, what exactly is YouTube Shorts automation then? How is it different from just
+[2:16] making YouTube shorts? Well, you basically just outsource the process to AI and freelancers. This does not mean
+[2:24] you make automated AI slop garbage. That is not what I encourage one single bit.
+[2:29] There are AI tools out there which are designed to generate automated crappy AI videos or maybe to semi-automate the
+[2:37] process or clipping or the ranking format. That is not what I do. You see, AI should be used as a tool, yes, but
+[2:45] not to replace human touch or effort. I mainly use AI to help with ideiation and to aid script writing, to make a voice
+[2:52] over, not to replace the editing process. That's where human editors excel. I'd rather have a human editor
+[2:59] using Cap Cut than rely on an AI editing tool. So, let me walk you through my process. The process that stays in accordance with YouTube's policies and
+[3:08] produces valuable, transformative, and original content. Let's get started.
+[3:13] Now, step one is not just to choose a viral niche. It is a choose a niche with demand that can easily be outsourced.
+[3:21] So, for me, it really comes down to a simple checklist. Are there endless topic ideas? We want to never run out of ideas so that way we can run the channel
+[3:30] for a long time. That's why clip commentary is so popular because there's always new viral clips to commentate over, but you want a niche and format
+[3:38] that allows you to never run out of topics to cover. Next, is it easy to outsource to AI and human editors?
+[3:45] There's niches that are just focused on facts, for example, where AI can help you do the research, come up with topic ideas, and help you write the scripts.
+[3:54] Finally, it should fall under YouTube's monetization policies. Edited footage from other creators where you add a storyline and commentary is an example
+[4:02] of what is allowed to monetize according to YouTube. This allows for tons and tons of different niches. And then also, if you don't want to transform existing
+[4:11] footage, you can also use AI to generate new footage. Do a bit of AI film making.
+[4:16] Right now, I have videos on my channel to help you choose a niche. I also have a niche index inside of Short School with hundreds of niches. And I kid you
+[4:24] not, there's over 1,500 successful example channel links. But the way that I find niches nowadays is with AI. When
+[4:32] I first started, this wasn't yet an option. Didn't exist. But now you can actually connect realtime YouTube data to chat bots like Claude, and that can help you do niche research way easier.
+[4:43] So, I've left a link to the tool I'm going to use down below. So once you're here on the tool, you're going to want to come up here to connect quad/ chatgpt. Come here to setup and we're going to want to copy these in a cloud.
+[4:53] So here in your cloud settings, you're going to want to come down here to connectors and come up here to add and add custom connector. And now we're just going to copy and paste each one of
+[5:01] these in there. And once you've done that, just come down here and click add.
+[5:04] And after it's connected, I'm going to say to Claude, find me shorts channels that average over 1 million views per short, but less than 5 million views per short. And you can do this however you
+[5:13] want. This is just an example prompt that I might commonly use. The reason for at least 1 million views per short is that's a pretty good sign of success.
+[5:19] But if it's over 5 million views per short on average, then there's a good chance that the content might be challenging to make, but not always, of course. So, make sure these are channels
+[5:28] where topic ideas are repeatable and almost endless, where AI can help to research topics and help write.
+[5:34] Organized by highest number of views in the last 24 hours, provide a niche description for each and a link to each.
+[5:40] So, let's send that message. And here are the results Claude has given us.
+[5:44] This one is focused on film and cinema trivia, curious facts, animal rescue stories. So, we can take a look at this.
+[5:51] And yeah, that's exactly what it is. And this channel has gotten over 89 million views in the last 30 days, which is really good. We have this one, which is
+[5:59] history, maps, and language facts with a comedic delivery, it's saying. And yeah, it looks like it has this little animated character, but this seems to have a pretty repeatable formula, too.
+[6:09] They're going viral on the majority of their shorts. I can see there are some animal facts channels as well, ones that are getting over a million views in the
+[6:17] last 24 hours. So, there's lots of good options here. And if you're not satisfied with like the first batch of options it gives you, you can keep going with this. You can keep giving
+[6:25] specifications. Oh, I want to see more fact channels. I want to see more meme channels or any other type of format and it's going to show you those. So you can
+[6:33] keep going with this and keep researching very deeply and you can uncover so many amazing channels this way. Channels that are in niches that
+[6:40] you can take inspiration from. And now most of the play buttons behind me actually came from fax channels, animal facts or miscellaneous facts. So I'll
+[6:49] use the fact niche as my chosen niche for this example. More specifically, we will do food facts. So with step two, we
+[6:56] are going to create scripts and voiceovers with the help of AI. So here's an example channel that we can take inspiration from. It's focus on facts and information regarding food.
+[7:06] It's a very repeatable format. The script writing and voice over can be easily outsourced to AI as I'm going to show you. And then the editing can be
+[7:14] easily outsourced to an editor. So what I'm going to say to Claude is study this channel. Break down exactly how their best performing shorts are written, the
+[7:23] hook, how many facts, what order they go in, the pacing, the wording, and how it ends. Then give me 20 original topic ideas in the same style. You know, the
+[7:31] keyword is original. We're going to do original topics. So don't copy their topics. Come up with new ones that fit the format. After that, I'll tell you which topics I like. And you'll write
+[7:39] those scripts in the exact style we're going for. Fact check everything before you write it. So, let's send that prompt. And it's gone ahead and analyzed
+[7:46] the channel, and it's given us 20 original topics that are likely to go viral based off of what performed well on that inspiration channel. So I can
+[7:55] ask it to write a script for any of these ideas, but let's do most versus least sugarloving countries. So this is
+[8:01] number four. So let's say do four. And as you can see, it's verifying the data on its own. It's actually fact-checking this and conducting research. So that
+[8:10] way we're actually making factual content. And it's also actually I didn't ask for this, but it's giving us a description. It's being really, really helpful. And it's also given us its
+[8:18] sources. So we could double check that if we want. And then we could just keep asking it to write more scripts like this and tailor it. We could edit it a
+[8:26] little bit. Often times we might even want to edit the scripts ourselves, change up a few things, but this looks good to me. This would not have been so easy if Claw didn't have access to all
+[8:35] of that data that we gave it. So actually in the same tool, we can generate voiceovers. So we can paste in our script. And this tool actually gives
+[8:43] us unlimited access to 11 labs up here, right? We have unlimited credits, unlimited generations as part of our
+[8:49] plan. We have multilingual V2, V3, all these different models right here. If we come here to voice, we have a bunch of different options for different voices
+[8:57] that we can use. And we can actually paste in a public 11 Labs voice ID, too.
+[9:02] But let's just choose a voice. Let's do Britney right here. And we can adjust the settings. I'm going to do multilingual V2. And I'm going to come here and generate speech. And once it's
+[9:11] downloaded, you can come here to history. Click on this. And we can click this download icon. So, let's see how it turned out. The country that eats the
+[9:18] most chocolate in the world is Switzerland. The country that eats the least chocolate sounds pretty good to me. Nigeria.
+[9:24] So you can use this or you can use 11 Labs. Up to you. You get high quality from both. But if you already subscribe to this tool for niche research and for
+[9:32] help with script writing through Claude, then it makes sense to just use this.
+[9:36] But I've linked both tools down below whether you want to use this or 11 Labs.
+[9:40] So the next step is what makes us really different from typical faceless YouTube shorts. And that's outsourcing to human
+[9:47] editors. This saves so much time. It's only through this that running one channel can become under an hour of work
+[9:54] a week, you know, after you really get started. I personally outsource from the beginning. I always do that. I believe in it because if I invest money into the
+[10:02] operation from the beginning, it gives me this psychological thing where it's like I have to make this work, right? To truly succeed with this business model.
+[10:11] at least some financial investment is typically required even if it's just for 11 labs but it is far less than most other business models and I think that
+[10:20] the more that you invest as long as those investments are smart and necessary well then it's going to increase your likelihood of winning not
+[10:27] just because of the psychological thing but because you're actually investing into useful tools or resources or editors. So as long as you do it that
+[10:35] way it can be a huge huge help. So this is the site that I use for editors. I've left it linked down below. I've used tons of hiring sites. And this is the
+[10:43] one I always come back to. But I'm just going to search for Shorts Editor. We can see just for shorts editor, there's 221 job seekers. But if we switch it to
+[10:51] just video editor, then there's 21,000 job seekers, right? And many of them are looking for $5 an hour or $3 an hour. So
+[11:00] oftent times, depending on the editing style, I'll pay anywhere from $3 to $8 per short, depending on how intensive the editing work is. But when I make job
+[11:08] postings on here, I really get tons and tons of applicants. So, this is a really good site to use. And then I'll typically give them some example editing
+[11:16] styles or make a quick Loom video explaining what I'm looking for. But through running my channels, I've primarily worked with Filipinos, which has changed my life quite positively.
+[11:25] Through this, I've made lots of great friends and spent lots of time with them. So, it's become something far greater than just working with a few guys. Super grateful for that. So, you
+[11:34] see, building a team can make this whole process a lot more enjoyable and more worthwhile. It might just change your life for the better, like it did with
+[11:42] me, and it gives you the opportunity to help change other people's lives as well. The final step is to post and scale. Keep posting every single day.
+[11:51] Analyze what works versus what doesn't and improve your content with every single post. When you get a channel monetized, scale it more, create more
+[11:59] channels, and keep repeating. That's how you do it. And now I don't even really like the term automation when combined with YouTube shorts because it still
+[12:07] requires human effort. Fully AI autonomous channels with no human oversight are not the move. People on YouTube don't really want to watch that
+[12:14] and you're not likely to succeed doing that. I'm only using the term automation because it's popular. So don't assume that automation means no work. That is
+[12:22] not accurate. You must become the brains of the operation. Understand the YouTube Shorts algorithm and business model at the highest possible level. you know,
+[12:31] study this stuff. If you want to learn from someone who already figured it out, join short school down below. It's going to help out a lot. Trust me, it's been helping lots of people make progress.
+[12:40] But you see, you can take this concept very far. You can take it to a very high level where you are running dozens of channels, higher quality channels, you
+[12:47] have a huge team, you eventually don't just hire editors, but you have script writers, channel managers, maybe even voice actors or animators. Everything.
+[12:56] What I went through in this video is just the beginning, the tip of the iceberg. YouTube Shorts as a platform is going to keep growing and more opportunities are certain to come. So,
+[13:04] start right now and get on this. Don't miss out. Don't hesitate. Dedicate yourself to this. Make it work and I don't think you'll regret it. Thank you
+[13:12] so much for watching. I wish you the best of luck and I'll see you

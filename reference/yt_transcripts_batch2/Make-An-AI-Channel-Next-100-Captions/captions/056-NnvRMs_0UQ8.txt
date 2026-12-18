@@ -1,0 +1,181 @@
+How to Build a Kids Animation Channel with AI (Full Workflow)
+Source: https://www.youtube.com/watch?v=NnvRMs_0UQ8
+Batch position: 56
+Original rank: 106
+Status: collected
+
+[0:00] AI just unlocked a hidden gold mine, [music] and it's probably not what you'd think. Content made for kids generates
+[0:07] billions of dollars every year. Imagine an entire business empire built around videos [music] like this. Until now, you'd need an entire production team.
+[0:17] We're talking animators, voice [music] actors, and musicians. But you can now build everything you need with AI. I'm Jack. I've spent over a decade creating
+[0:26] visual effects for many of the biggest brands on the planet. And now I'm using AI to reinvent creative workflows. In this video, I'll teach you how to create
+[0:34] animated musical content that [music] kids and even parents will love. So, by the end, you can build your very own children's animation channel. I truly
+[0:43] believe this is one of the biggest money-making opportunities in the AI space, but the door won't stay open for [music] long. Trust me. If you do enjoy
+[0:52] today's content, be sure to whack a like on there for me and consider subscribing. All right, let's get into it. So, we're going to start today's video by looking at image [music]
+[1:00] generation. This is where we'll create our characters and our world. Then, we'll move on to animating storydriven
+[1:06] scenes, followed by animating musical scenes, including how to generate your own nursery rhyme style music using AI.
+[1:14] But for anyone who's not really buying into this idea, let me show you the market we're targeting here. We can start with a channel like Dave and Ava
+[1:22] who have just shy of 16 million subscribers. I'm sure you guys would have also heard of Pink Fong. These are
+[1:29] the team behind Baby Shark. They've got almost 85 million subscribers. And then
+[1:36] we have Coco Melon who have 200 million subscribers. And just taking a look at their videos, pretty much every single
+[1:45] one has millions of views. These guys are making a ton of money. And this is the point that I'm trying to get across.
+[1:54] Even though you might not take this type of content seriously, it represents a huge money-making opportunity. I've got
+[2:01] two young children, so I understand just how strong this content can be, especially if it's actually decent
+[2:08] quality and teaches the child something beneficial. As you've seen, the right video in this niche can generate
+[2:14] millions of views and make the creator a lot of money. So, the first step is to build out our visuals. And to do this,
+[2:23] we're over on Higsfield AI. This is where we're going to prepare all of our assets that we'll animate later on in
+[2:30] the video. The beauty here is that once we have our characters and location set, we can actually reuse them to create any
+[2:37] type of content for our channel that we want. [music] And you'll notice that when I start pulling up these images, I actually jump between Nano Banana Pro
+[2:46] and GPT Image 2. And that's because I think Nano Banana is the best at locking in style. But then GPT Image 2 is much
+[2:55] better at building things like character sheets, for example, and making these kind of technical edits. The first thing I wanted to generate was the main
+[3:04] character for our kids animation. So, I started off by actually uploading some image references of myself. I added a
+[3:11] short description and then went ahead and asked Nano Banana to remove my beard. Now, the part of the prompt that's actually doing all of the work is
+[3:19] this really large section at the end, which is defining our style. And this is something that I actually put together
+[3:26] using Claude. So, I uploaded a bunch of references of kids animation that I knew was really successful and that I personally thought was decent quality.
+[3:36] And then I asked Claude to perform an analysis to work out why this visual style works so well and particularly why
+[3:44] it appeals to children. [music] And a bit further down the chat, I asked Claude to pull all of this analysis together and put me together a style
+[3:52] prompt that I could use. Quick tip as well. I noticed that Claude was referencing existing IP. So I went ahead and just asked it to remove any mention
+[4:01] of that and I got this prompt which is the one that I actually copied and then took over to use inside of Higsfield.
+[4:07] And just so you guys know, all of the prompts and materials that I used for this project will be available for free over on my school community. Link for
+[4:16] that down below in the description. So I really loved this first image here. was exactly the type of style that I was
+[4:22] going for. So once I was happy with this starting image, the next step was to go ahead and click on this icon here to use
+[4:30] it as a reference going forward. You want to go ahead and switch from Nano Banana Pro across to GPT image 2. And to
+[4:38] get our character sheet, we have this really long prompt here. Let me go ahead and break it all down. First, I'm describing our character once again to
+[4:46] be really specific about how I want him to look, but also what I want him to wear. And then I'm actually dropping in that same style prompt that we made with
+[4:56] Claude earlier on. So, these first two kind of sections of the prompt are really about locking in that style and
+[5:03] consistency. And the final section here is just a framework which is telling GPT image 2 that I want to have various different views of the same character.
+[5:13] [music] And the reason a character sheet is so important is that it's going to show the AI video model will use to animate later on in the video what our
+[5:23] characters look like from every single angle. If we don't provide this information, this is where things tend to go wrong. the AI ends up having to
+[5:32] guess and ultimately you waste your credits. And then what I went ahead and did is using that very first image as
+[5:39] our reference created various different characters in the same style. Now this prompt could actually be really really simple. So I just said in the same art
+[5:47] style with no clothes or accessories show a cute crocodile stood up. So we also went ahead and made a bear. We've
+[5:54] got a duckling, a rabbit, a fox [music] cub, an owl, and a hedgehog. And as you can see, I ended up using the exact same
+[6:02] character sheet process once again, so that we have these details for our additional characters, too. [music] And something else I built was this lineup
+[6:11] here where we have each of our characters stood next to each other. And I thought this was important to define the height, especially compared to our
+[6:20] main character here. I figured it would be kind of weird if [music] the animals were the same height as him or even taller would just be not the vibe that
+[6:28] we were going for. So again, we're providing more context to the AI by generating this. [music] So here I'm
+[6:34] referencing all of our character sheets and another pretty simple prompt to describe the lineup and just define that I only want one of each animal to be
+[6:43] present. And using a very similar process once again, we can actually create various different locations. So we have like a nice little town here.
+[6:52] We've got like a playroom and we've also got a bathroom as well. And what's really important is that everything feels like it belongs to the same style
+[7:01] and ultimately the same world. And this allows us to combine our character sheets with our designed location to
+[7:09] actually place our characters into this environment. Again, a very simple prompt here to get this level of result, but
+[7:16] the point being that we can place any character into any environment to create just endless stories. We're building out
+[7:23] this really diverse library of image assets that we can go on to animate to create our videos. The next step of the
+[7:32] process is to finally start bringing our scenes to life. So to do this, you want to head up to the top leftand corner and
+[7:38] head over to use seance 2. This is the best AI video model on the market right now and actually has been for a while now. No one seems to be able to come
+[7:47] close to what bite dance have built. So the first thing we want to go ahead and do is select any relevant image assets.
+[7:55] So for example, we want the character sheet of the boy, the crocodile, and the rabbit, as well as the image we
+[8:02] generated for our kind of playroom location. We also want to upload an audio reference of our character's
+[8:09] voice. This means we can generate as many videos as we'd like, but the voice remains the same. To do this, I pulled one of my first generations into
+[8:18] Premiere Pro and I just cut the sequence down so that it was only the dialogue left. I then went ahead and actually hid
+[8:25] the video itself [music] and went across to export. Now, for some reason, actually kicking this out as an MP3 file
+[8:33] just doesn't work. But if you export it as a blank video with that dialogue track on there, that's what's going to function really well inside of Seed
+[8:41] Dance 2. So, we can go ahead and throw in this blank video here, which contains our voice reference. Now, the missing piece of the puzzle is our text [music]
+[8:50] prompt. And you don't want to just vaguely describe the type of scene that you're after. Seance 2 needs a lot of
+[8:58] technical information to actually give you the output you want. [music] This can be pretty complex to do, but I'm going to show you a method which really
+[9:06] simplifies things. The first thing I want you to go ahead and do is open up a tool like chatpt Gemini or Claude in my
+[9:14] case. And we want to upload this MD file here. As I mentioned earlier, this will be available on the school community.
+[9:21] This MD file is going to give Claude a really clear framework to use, meaning we can give it a pretty minimal, loose
+[9:28] description of what we're after, and it will give us back that really detailed technical prompt. You also want to go ahead and upload any relevant images.
+[9:37] So, this is our character sheets as well as [music] the location. And then we want to go ahead and describe the type of scene that we'd like. For example,
+[9:46] show the boy teaching the crocodile and rabbit about the importance of tidying up. There's a small basket in the corner. He teaches them to put their
+[9:54] toys away when they finish playing by putting them in that basket. The video ends on a high. They're all happy and celebrate. Mommy and daddy will be
+[10:03] happy. We can go ahead and send this off. and you're going to get back something like this where the scene is
+[10:10] actually broken up into individual shots dictated by these timestamps. Claude is describing the framing and any camera
+[10:20] movement as well as the action that's taking place and any necessary dialogue.
+[10:24] From our very simplistic input, we've got back this incredibly detailed prompt specifically built to function with
+[10:33] Cance 2. So, we can go ahead and copy this and take [music] it straight over to Higsfield and drop it in the text
+[10:40] prompt field. A quick note that my framework always adds this to the end of every prompt. It's essentially telling
+[10:48] Cance 2 not to put any music in the generation, which just makes things easier from an editing perspective. If
+[10:55] you're trying to stitch together multiple generations and they have music baked into them, it becomes a nightmare.
+[11:01] This allows you to add [music] your own music. Equally, if you wanted to just let Seance 2 do its thing, you just go ahead and remove the end of the prompt
+[11:10] like that. And what's really useful as well is we can add an additional line that says ensure the voice matches. And
+[11:17] then if we hit the at key on our keyboard, we can select video one, which is the blank video that contains our
+[11:24] voice reference. This means you can reuse the reference for as many video generations as you like. and Cance 2 is
+[11:31] going to make sure that the voice remains consistent. Let me go ahead and show you the result that I got from using this exact process.
+[11:40] Let's tidy up. When we're done playing, everything goes in the basket. Just pop it in nice and easy.
+[11:48] Great job, you two. Look how tidy it is now. And that keeps mom and daddy happy, too. So, this approach is perfect for
+[11:57] building out scenes where music isn't really the focus. It's more about the storytelling. And let me go ahead and show you guys a few more generations
+[12:05] that I put together to act as a bit of a proof of concept. Firstly, we have this what's in the box style video.
+[12:12] What's in the box? Shall we take a look? What do you think it could be?
+[12:21] [music]
+[12:22] Kids absolutely love this type of video.
+[12:25] You can see that the animation came out really, really clean. And this is kind of inspired by something like Miss Rachel where it's a bit of a recurring
+[12:34] segment in her content. And we can also do more educational style content where we're actually teaching children about things like letters, numbers, and in this example, shapes.
+[12:44] Let's look at some shapes today.
+[12:47] circle, square, triangle, star, heart.
+[12:56] Those were our shapes today. See you next time.
+[12:59] Again, really slick, professional feeling animation. But what I want you guys to focus on is that each of these generations, even though they're
+[13:07] separate, they feel like they're part of the same world. And finally, something that my son has been learning recently, how to brush his teeth.
+[13:16] Let's learn how to brush our teeth. Wet your brush, then a little toothpaste.
+[13:20] Brush in little circles all the way around. Don't forget the [music] back teeth, too. Then a gentle brush on your tongue. Spit it out into the sink. Rinse and you're all done.
+[13:31] Really amazing to see the level of quality you can get by using this process. Combining our image and audio
+[13:38] references with our detailed text prompt engineered by Claude, we get a result like this. [music] But what if we want music to play a much
+[13:47] more important role in our videos? At the start of this tutorial, we were speaking about channels like Pink Fong
+[13:55] and Coke Melon, and a real driver for them is musical content. So, how do we actually go about building content like
+[14:02] this for our own channel? There are various different ways to generate music with AI. But in my opinion, the best tool for this is a platform called Suno.
+[14:12] We can actually use to generate these kind of nursery rhyme style songs.
+[14:17] Combine this with our video generations to get musical storytelling content. And if we want to take things one step
+[14:24] further, there's actually a technique I'm going to show you in a minute where we can have our characters lip sync along to the music. Now, you can
+[14:32] actually use chat GPT, Gemini, or Claude [music] to get you set up and ready for generating your music. You can see that
+[14:39] I first asked Claude to write me a style prompt with a similar vibe to channels like Miss Rachel or Dave and Ava. I'm
+[14:47] saying I want it to be catchy children's music. And I ended up getting a prompt like [music] this. So, over in Sunno, if
+[14:55] you go over to the create tab and then click on advance, you're going to see you've got more options. I went ahead and just dropped that style prompt into
+[15:03] this field here. And next, I actually asked Claude to help me construct the lyrics for our song. So, I'm saying now
+[15:11] let's think about a few different things the track could be about. It needs to be aimed at young kids. Let's say between the age of 1 and four. And I did mention
+[15:19] at this point it would be useful to kind of cover understanding the world or children understanding their own emotions. [music] My four-year-old boy, for example, his
+[15:28] emotions are just completely all over the place. He hasn't quite got to that stage yet where he can kind of keep them under control or fully understand them.
+[15:37] So, this was particularly relevant in my case, I guess. And you can see that I got back a whole bunch of different ideas from Claude, but its instinct was
+[15:46] also to focus on the kind of emotional side of things. I started to hone in this idea of it's okay to have a little
+[15:54] cry. And then the concept of big feelings came up the idea here feelings that just feel completely overwhelming
+[16:01] essentially. And with a little bit more back and forth once again Claude is saying that the concept of big feelings in terms of like emotional literacy is
+[16:10] the way to go. I just say go for it fire away. And we get back this brilliant section of lyrics which just feels
+[16:19] exactly like what you'd imagine to hear on a channel like Miss Rachel or Cocamela. So, I went ahead and copied this and dropped it straight over into
+[16:28] the lyrics section on Suno. And by hitting generate, we get back a result [music] like this. Sometimes I feel
+[16:35] happy and I [music and singing] want to jump around.
+[16:40] Now, I know as adults, we're kind of pre-programmed to cringe at this type of music, but when I tell you that my
+[16:47] one-year-old was one side of the house, I started playing this song and he sprinted all the way through the house
+[16:54] to get to my laptop and listen. I'm being completely honest, that happened just this morning. That for me was enough proof that I was on to something
+[17:02] here. So now that we're happy with our generation, we can click on these three dots here. We can get it downloaded as an MP3 or a WAV file or we can download
+[17:11] the individual stems. And this is what you want to do if you want to use your pseudo generation to create lip sync.
+[17:18] When you click into get stems, it's going to give you a few different options here. You want to go for the middle one, which is split from mix.
+[17:26] This is going to give you your lead vocal and then all of the instrumental tracks. And then inside of your editing software of choice, you want to go ahead
+[17:34] and cut out the section of the song that you want to use for the lip sync. Here we just have the vocal track. We don't want the instrumental as part of this.
+[17:44] So, for example, we've got this section here. It's okay. You're not on your own.
+[17:52] So, once again, we want to go ahead and export this as a blank video. Back over on Higsfield using Seance 2. Once again,
+[17:59] you first want to upload any relevant image references. You can see here I've just put up the key visual for this
+[18:06] scene. I didn't feel I needed a character sheet cuz it's a very brief generation where I don't want the character to be turning around and doing a lot of complex movement. I also then
+[18:15] uploaded that blank video with that snippet of the vocal track. And the text prompt [music] for this can actually be really quite simple. So, we're just
+[18:24] saying a cinematic shot shows an animated character singing happily.
+[18:28] Really important that you also add in the lyrics for the section of the track.
+[18:33] And we can go ahead and once again tag our vocal [music] reference that we uploaded. Now, in terms of the length of your generation, you essentially want to match this to your vocal reference.
+[18:45] Maybe just add an extra second at the end for some wiggle room. If your vocal reference is 4 seconds long, for example, but then you send off a
+[18:53] 10second generation, Cance 2 is going to try and fill that empty space, and that's where it will just produce its own lyrics and music, and things just
+[19:01] get very weird very quickly. With that being said, we've got everything set up to actually generate our lips synced video. So, let me go ahead and show you the result we can get from this.
+[19:11] It's okay. You're not on your own.
+[19:17] As you can see, this is working really nicely, but I wanted to give you guys an example of what you can actually build
+[19:24] by stitching together multiple [music] generations. So, we're here back once again in Premiere Pro. So, just starting off from an audio perspective. We've got
+[19:33] a snippet from the [music] big feeling song that I generated earlier on. The top track here is the vocal track. The
+[19:40] bottom track is the instrumental. And then all of these bits of audio actually came along with the [music] seed dance 2
+[19:47] generations that I put together. So what I did was for the start of the track, we've kind of just got these [music] scenes that are kind of relevant to the
+[19:55] lyrics to add a bit of more context and storytelling. And then at the end, we've got two examples of lip syncing. One with every single character singing
+[20:03] along to the song. And then the example that I just showed you guys where the boy version of me is getting into bed and just singing [music] those closing
+[20:12] lines. I also added these subtitles here, which is quite typical [music] of this type of content because it gives it that kind of singalong vibe. So, with a
+[20:20] pretty basic level of editing, let me go ahead and show you the finished result.
+[20:26] [laughter]
+[20:35] I feel angry [music] and I stomp it on the ground. And sometimes [music] sometimes
+[20:43] [Singing; possible song lyrics omitted]
+[20:48] It's okay [music] to feel this way.
+[20:54] Big [music] feelings come and feelings go.
+[20:59] [music]
+[21:00] It's okay. It's okay. You're not on your own.
+[21:05] I'm not going to lie, the song did actually end up getting stuck in my head whilst I was editing this together, which is exactly what you want. And I
+[21:14] was really impressed by the overall quality of this. This is exactly the type of thing that you'd expect to find
+[21:21] on a kids animation channel. It's still just wild to me that I was able to build out all of the music and visuals using
+[21:29] nothing but AI tools. With that being said, guys, we've now reached the end of today's video. I really do hope you've enjoyed it. This is a little different
+[21:38] to the type of content that I normally make. So, if you guys learned something today, I'd really appreciate if you whack a like on the video for me and
+[21:44] consider subscribing. I genuinely think making content for this niche with AI represents a massive money-making
+[21:52] opportunity. There is a definite gap in the market here. I feel I'd really encourage you guys if you do want to try this out for yourself to be as creative
+[22:01] as possible. Try to avoid just putting out slop. It needs to be both entertaining and [music] genuinely
+[22:08] beneficial to the child because this means that parents are also going to get on board with your content. There's also a lot of brain rot within this niche.
+[22:18] So, I'd really try to make something that [music] feels like it's got thought behind it and actually has quality there. Again, thank you so much for watching, guys. Best of luck with your
+[22:26] own projects, and I'll catch you in the next video.

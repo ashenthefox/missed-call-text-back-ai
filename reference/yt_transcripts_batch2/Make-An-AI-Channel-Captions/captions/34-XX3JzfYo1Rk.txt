@@ -1,0 +1,72 @@
+How to Make YouTube Shorts with AI (Full Guide)
+Source: https://www.youtube.com/watch?v=XX3JzfYo1Rk
+Status: collected
+
+[0:00] I've spent more than 3 years working with AI generators and I can tell you there is actually a proven way to create viral YouTube shorts in less than 15
+[0:08] minutes. There are only five steps inside, but once you learn them, you can just repeat the same process over and over again and watch your channel get
+[0:15] millions of views. So, let's start with the first step, which is honestly the most misunderstood yet most important part of the entire process. And I'm
+[0:23] talking about the video idea and structure. Many beginners think that in order to go viral, they need to come up with some original idea, which is
+[0:30] actually the reason why over 90% of them get under 1,000 views. The truth is that you don't want to reinvent the wheel.
+[0:37] You just want to find what's actually working right now and replicate it for your niche. And to do that, you just need to find a YouTube channel that's already blowing up and simply borrow the
+[0:46] structure of one of its best videos. So, I'll do exactly that. And for this tutorial, I'm going to create a fitness short. So, here's the YouTube channel I found. As you can see, it's in a
+[0:54] completely different niche, but it's been proven to get hundreds of thousands of views. So, it's a high chance to do the same in the fitness niche. So, I'll
+[1:02] scroll through its shorts and pick the one that performed the best because the more views it got, the more proof I have that the structure actually works. But here's the important part. I'm not going
+[1:10] to simply copy it or steal the story. I only want the structure and the style.
+[1:14] So, for this, I'll copy the URL and paste it into this website to get the transcript. It's called YouTube totranscript.com and it's completely
+[1:22] free. Then I just copy the whole thing and move on to the next step where we'll extract all the viral components out of it. So now you have two options. You can
+[1:29] either go through it line by line inside the transcript and try to figure out why and what made it go viral or you can simply use Claude to do it for you in
+[1:37] just a few seconds. So of course I'll go with the second option. I'll open up Claude, start a brand new chat, and paste this prompt right here. Then right
+[1:44] underneath, I paste the transcript I just copied and swap out the topic for fitness, but you'll change it to whatever your niche is. And by the way,
+[1:52] I leave all the prompts and assets I've used in this tutorial down in the description below if you want to check them out. Now, what this prompt will actually do is tell Claw to research my
+[2:00] niche and then write a brand new script in the same style, length, and tone as the original one. So, basically, it'll take the viral structure of the YouTube
+[2:08] short I found and create a similar one for the fitness niche. So, I'll hit enter and let it cook for a few seconds.
+[2:14] And you can see it comes back with a brand new gym script following the exact same style as the original with the same sharp punchlines. So, just like that, we
+[2:22] pulled an original proven script straight from Claude. But, we want to create a video. So, there's something else we need besides the script, and that's obviously the voice over. And for
+[2:30] this, I've tested multiple tools over the years, but honestly, nothing can beat 11 Labs when it comes to a natural voice that simply doesn't sound like a
+[2:38] robot. So to access it, I'm going to be using Open Art, which not only has 11 Labs, but also gives me everything I need for image and video later in the
+[2:46] tutorial. If you want to follow along with this part of the workflow, the Open Art signup link is in the description below. Once you're inside, this is what the homepage looks like. You want to go to audio and press on create voice over.
+[2:57] For the audio model, I'm going with 11v3. Now for the prompt, I'll simply copy paste what Cl gave me a few seconds ago. And now I can choose the voice. The
+[3:05] cool thing about this is that you can choose from dozens of pre-made voices.
+[3:08] And what I like to do is filter them by accent, gender, and use case. So, I'll go with an American accent. For the gender, I'll select male. And when it
+[3:16] comes to the use case, I want something conversational. And if you want to test and hear a preview of the voice, you can press on this play button. For example, here's how this person sounds.
+[3:25] It is not so important to know everything as to appreciate what we learn. And here's how this guy Mark sounds.
+[3:30] I think this is a really nice way to just talk naturally together. you know, talk plainly. Let's give it a shot.
+[3:36] I actually like it. So, I'll select Mark. And the only thing left is to press generate. And here's the result we get back.
+[3:41] Nobody talks about the social hierarchy at the gym, but it is very real. At the bottom, you have the treadmill people.
+[3:48] And it's probably the best AI voice I've heard. It's actually so good that you can hear it multiple times and not even recognize its artificial intelligence.
+[3:56] And that is the whole point. But there's still a big problem. We do not have any visuals done yet. So now I'll go back to Claude and ask it to write some image
+[4:04] prompts for me. So here's the prompt I'll paste in in the same chat where it already has all the context. And this will give us multiple prompts that we can later on use to create some funny
+[4:13] memestyle images which have been proven to go viral just like we've seen with the first short. Now one more thing to do when asking Claude for image or video
+[4:20] prompts is to specify which model you are working with. In this case we're going to be using GPT image 2 because it's one of the best generators when it
+[4:28] comes to this type of work. This way, Clot will know exactly how to structure the prompt because not all AI models have the same preferences when it comes
+[4:36] to prompting. So, we basically do this to get the best results. And here's what it gave us back after a few seconds.
+[4:42] There are five prompts in total. And you'll see exactly how they come out in a second when we generate the images.
+[4:48] But let's first actually take a look at number three to see what it included.
+[4:52] First, we get a suggestive title. In this case is the chest only guy. And then it simply goes and gives details about the character while also
+[4:59] explaining really well why and how this is a funny meme. So this way we get image prompts that are fully done by AI and we don't have to worry about writing
+[5:07] them from scratch. We just need to copy paste them which brings us to the next step. So to create the actual images I'm going back to open art. I head over to
+[5:15] the image section and make sure to choose the GPT image 2 model. Then paste in all the prompts one by one. Now I'll start with the treadmill people meme.
+[5:23] So, here's the prompt. For the aspect ratio, I'll go with 1x one. I'll set the resolution to 4K, and the only setting remaining is the quality, which I'll set
+[5:31] to high. Let's press generate and wait for the result. So, this is actually a very funny meme with everyone doing their own random stuff on the treadmill,
+[5:38] and they're not even wearing gym clothes, like this woman who's listening to music with a coffee in one hand and her phone in the other while walking on the treadmill. So, let's do the same
+[5:46] with this second meme. I'll keep all the settings the same and paste in this prompt. Now, GPT image 2 gives us this image where a very skinny guy looks
+[5:54] extremely angry at the other people walking on the treadmill. Next comes one of my favorites, which is the chest only guy. So, let's paste in this prompt and
+[6:02] look at the result. Like, this is the average Joe in the gym with a huge chest and those chicken legs. And I really like that we also get that mirror in the background that reflects extremely
+[6:10] [music] well. Now, take a look at the fourth meme. I don't really know what he's doing, but he looks kind of weird.
+[6:15] He's probably trying to meditate, but he chose the wrong place. Let's use this prompt to create a fifth meme. And check this out. This guy looks a bit similar
+[6:22] to Arnold Schwarzenegger. But besides this coincidence, you can see that everyone around is happy to be around him. So with this, we have a complete
+[6:30] set of memes ready to go. But there's still one really, really important step that so many people are actually skipping and they end up with a banned
+[6:37] YouTube account, which is actually using safe gameplay footage. So what I mean by that is using a video that has no copyright on it. because if it does,
+[6:44] YouTube won't just take down your ads, it will actually ban your channel for using stolen content. So, to make sure you never get into this problem, look
+[6:51] for copyright free gameplay, and you can find quite a lot of it on YouTube.
+[6:55] Here's one that I'll be using for this video. Now, one thing you want to do is put it on mute. So, we can actually use the voice over we created previously.
+[7:03] So, for this, I'll go inside Cap Cut, put the entire gameplay video on the timeline, press this button to mute it, and lay the voice over on the bottom.
+[7:10] Now, let's drop the meme images at their specific places. Now, let me add captions. I'll hit the captions tab up top, click auto captions, hit generate,
+[7:18] and it transcribes the voice over automatically.
+[7:21] Nobody talks about the social hierarchy at the gym, but it is very real. At the bottom, you have the treadmill people just walking, headphones in, minding their business. Genuinely the most peaceful humans in the building. No ego,
+[7:29] no drama, just steps. Above them, you have the weight room guys, and they know they're above the treadmill people. You can see it in their face when they walk past, like they just passed a homeless pigeon. Then, you have the guys who only
+[7:37] train chest every single day. Monday is [music] chest day. Tuesday is also chest day. Wednesday chest. Their upper body looks like a helmet and their legs have simply given up. And they are very proud
+[7:45] of this. Next level up. The guy doing something completely made up in the corner. No machine.
+[7:49] Well, it is actually so funny that I could spend all day watching this type of content. And this is definitely a strong result with solid viral
+[7:57] potential. And you can create one just like this in less than 15 minutes if you have the right tools. So go ahead and sign up to Open Art using my link in the
+[8:04] description down below. Thank you for watching and I'll see you in the next one.

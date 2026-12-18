@@ -1,0 +1,152 @@
+NEW Way People Are Making Money With AI At Night
+Source: https://www.youtube.com/watch?v=km441E2Qv8w
+Status: collected
+
+[0:00] Did you know that there is a new way that people are using AI to make money passively at night while they sleep that
+[0:06] uses just one prompt that you can copy and paste? Honestly, their method is kind of crazy. First, they use AI to write and draw books around trendy high
+[0:15] demand topics. Then they get their AI to draw a super cool book cover and to then convert both the book and cover images
+[0:22] into print ready PDF files which the AI then uploads autonomously to Amazon's self-publishing service Amazon KDP
+[0:30] optimizing it to get free traffic and sales. And the AI can do all of this with just one prompt that you can
+[0:36] schedule to run at any time, even while you sleep. It's pretty insane. It's basically a modified version of that automated workflow that I've been using
+[0:45] in my own AI clothing business. And so in this tutorial, I'll share with you what this prompt is so that you can copy and paste it and try it out for
+[0:53] yourself. Plus, I'll also show you the two very important things that you, the human, need to do as part of the workflow so that you can avoid creating
+[1:01] AI slop by combining your human talents with AI automation so that together you can create a unique book that customers
+[1:09] actually love and want to buy. And while this workflow I'll show you works for a lot of different types of books, for this specific tutorial I'll just be
+[1:16] focusing on trivia books, otherwise known as fun fact books. And that's because there are lots of hidden opportunities to make books in this niche to get free traffic. Plus, these
+[1:25] sorts of books are just super popular right now and making quite a lot of money because there is a growing trend of people trying to find ways to stop
+[1:32] scrolling mindlessly on phones and trivia books are actually a great way to help stop that. And there are two types of books that you can focus on. One is
+[1:40] kids books. So for example, you take this book here. It is aimed at boys who enjoy gross facts. And as you can see, it's a pretty simple book. Claude can
+[1:48] make a book like this, no problem. And the way it works is that each chapter is themed around something that people consider gross, like say ears. And what
+[1:56] it will do is it will have a bunch of trivia books with multi-choice answers.
+[2:00] And at the end of the chapter, it'll will contain the answers in the form of a list of fun facts. So, it's a simple little book that is perfect for kids mixing and matching text with images.
+[2:10] And I'll tell you what, people love it.
+[2:12] Like, love it. Because you see, if we scroll down to the product details, you'll see that it was released less than 2 months ago as of me filming this video, but it has a really high daily
+[2:21] bestseller rank. And if we copy and paste this seller rank into an Amazon sales estimator tracker, you'll see it estimates that it sold 79 copies today.
+[2:29] And it's pretty cool because this is just one of six fun fact and trivia style books that this creator has made.
+[2:34] So you think about it, every day these books are now bringing in passive income for them. I love it. The other type of book that you can make, of course, is
+[2:42] one aimed at adults like this one. This style is also pretty popular. It's when you make a trivia book with fun facts aimed to be read during downtime, like
+[2:49] when you're on the toilet or waiting in the car for something. This is exactly the sort of time when people usually pick up their phones and scroll, which is why these books have become so
+[2:58] popular. They help people not do that and instead stay off of their screens.
+[3:02] And if we check out the preview for this book, you'll see that it's also a really simple book, too. It just features little boxes with fun trivia facts about
+[3:10] specific topics like animals paired with pictures. And this type of trivia book is also a very easy style of book for
+[3:18] Claude to make. Plus, it's also selling super well, too. If we come down to the book details, you'll see that this one is ranked even higher with a rank of 70,
+[3:26] which if we pop it into an Amazon sales tracker, estimates that this means it has sold 406 copies today. Wow. And it's
+[3:34] pretty cool because using this figure, we can estimate the profit, too, because again, these books are being published through Amazon's self-publishing service, Amazon KDP. You just upload
+[3:43] your book PDF files into it, and it will then turn it into a book listing on Amazon. And each time a customer buys a book, Amazon will print the book and
+[3:50] ship it to the customer. They'll remove their printing fees from the money the customer paid, and they'll send the rest of the money to your bank account as a commission. And using the KDP profit
+[3:59] calculator, we can estimate that each of these books has a $6.19 profit margin, which if you do the math, a $6.90
+[4:07] commission times $46 books is roughly $2,494 per day, which I think is pretty cool.
+[4:16] So, yeah, let's go ahead and make our own trivia book and get an AI agent to upload it for us. And to do that, I have spent my tokens testing and creating
+[4:25] what I think is the perfect prompt. And here it is. No gatekeeping. You can literally just pause this video and take a screenshot of the prompt and then give
+[4:32] it to an AI and ask it to turn it into text for you. And as you can see, it's a pretty complex prompt. It asks the AI to do multiple things. So, first it'll plan
+[4:41] and research your book, and then it will create your book, generating the text and the images for it. Then it'll make the book cover. So, Amazon has some very
+[4:50] specific printing requirements, which before AI used to genuinely be a bit of a nightmare to have to design around.
+[4:56] So, this prompt tells the AI to edit the cover and the book PDF to meet all of Amazon's printing requirements. And then
+[5:03] the prompt tells the AI to upload the book to Amazon KDP. And while uploading it, it tells it to optimize the book for free search engine traffic since this
+[5:12] will be our main marketing strategy. So, yeah, I wasn't kidding when I said that this is a very complex prompt. The AI is going to need to be able to complete and
+[5:20] do a lot of tasks autonomously by itself, which is why I recommend giving this prompt to an AI agent, not just a standard chatbot. So, if you prefer Chat
+[5:29] GPT's agent codeex or you prefer Gemini's agent Spark, you can use them.
+[5:34] For me though, I use Claude. Like, don't get me wrong, I like Chat GPT and Gemini, and I use them for other tasks, but I have found that Claude's AA agent
+[5:42] creates the best products, which is why I'll be using it. And in particular, I'll be using Claude Co-work. This is Claude's new beginnerfriendly web-based
+[5:50] AI agent that you can use on any device, even a phone. It's available on all paid plans, even the cheapest. To access it, just open up Claude and ask it to switch
+[5:59] into co-work AI agent mode. Then you can copy and paste the prompt I've given you. And then that's it. Claude will go ahead and work its magic. And work its
+[6:06] magic it did. You can see that it started out by creating a step-by-step plan to follow autonomously. Then it went ahead and generated the book by
+[6:13] creating the actual book itself along with the book cover. And just a heads up, we will need to install an AI image generator into cord so that it can do
+[6:21] this, which yes, I'll show you how to do shortly. And then this is super cool. It used my Chrome internet browser to upload this book while optimizing it for
+[6:30] free search engine traffic. To do this, you will need to give Claude access to your Chrome internet browser, which yes, don't worry. I'll show you how to do. In
+[6:38] total, it took about 45 minutes. And that's it. It was done. Then, when I came back to my computer, I just looked over what it made and asked it to make
+[6:45] some tweaks. It made those tweaks and re-uploaded new files into my listing.
+[6:49] And so, check it out. Here is the book cover that Cord made for me, designed to appeal to my specific target audience. And here is the book PDF that it made.
+[6:57] It researched what to include in the book, then wrote the text for it and created each of the images to include with the pages, which are correctly formatted to meet all of Amazon's
+[7:05] printing requirements. It also picked to design them in this cool medieval style, too, which I loved. And here is the listing for it that it made in Amazon.
+[7:14] You can see that Claude saved it as a draft just like I asked so that I could, of course, review it and make any tweaks to it like I did before I potentially send it live. And look at the listing.
+[7:25] Claude researched and came up with an optimized book subtitle for me. And it created an optimized book description that included lots of relevant keywords and phrases. Plus, it even picked three
+[7:34] relevant book categories for it. And it chose some great keywords for the book, too. And you know, since Claude did all of this autonomously, you can literally
+[7:42] just set this prompt up to run at any time that you like, even while you're sleeping. And when you wake up in the morning, it will have created a book for
+[7:49] you that you can sell. It is really super cool. However, for this prompt to work, as I said, we will need to do a little bit of setup. First, we'll need
+[7:57] to install Claude in an internet browser. And since Chrome is the most popular internet browser, I'll show you how to install it in that so that Claude can then use it to upload your book.
+[8:07] Then we'll need to install an image generator into Claude because by default Claude doesn't have its own image generator. And this is where today's video sponsor, Higsfield, comes in. As
+[8:16] my longtime subscribers know, Higsfield is my personal favorite AI image generator right now. And they have kindly agreed to sponsor today's video,
+[8:23] which I do appreciate. And I'll show you shortly how I have personally installed it into Claude. Then next, you also need to research what type of trivia book to
+[8:32] make. And this is where the human factor comes in that I was talking about before because you see most people use AI to copy top selling books and usually it
+[8:41] just makes a worse copy that no one wants to buy. So instead what we are going to do is we are going to team up with our AI agent. Yep. We'll use our
+[8:50] human intuition to spot a low competition high demand book niche using a method that I'll show you. Then we'll get our AI agent to create the book and
+[8:58] prepare the listing while we're busy or sleeping. And we'll get the AI to set the listing to draft mode so that when we're back at our computer or phone, we
+[9:05] can review it to spot any changes that need to be made. And we'll then get the AI to fix them up for us. And then we'll publish it. That way, rather than
+[9:13] creating slop, we will create a book that customers actually love and actually want to buy. So then, let's go ahead and start the setup process. And
+[9:21] first, we'll need to install Claude into our Chrome browser so that it can control it when uploading our book. And this is actually pretty easy to do because Claude has a Chrome extension.
+[9:29] You can just do a Google search for it.
+[9:31] Then on the Chrome extension page, just click to add it into Chrome. And on the pop-up box, click to add the extension.
+[9:37] And then that's it. Claude will now be added in. You'll see a little Claude icon now in your Chrome browser. You just need to click to authorize the Chrome connection and then click on that
+[9:46] little Chrome button in your Chrome browser. This will open up the Claude widget. You just then need to accept the terms of service and then click through its little introduction. And then that's
+[9:54] it. You're done. You'll now see a little mini Claude chat window in your browser.
+[9:58] Super cool. And then that's it. Claude can now use your Chrome browser just like you can. Then next up, we're going to install Higsfield into Claude because
+[10:06] you see Claude itself does not have an image generator built into it, which obviously we need to generate the book cover images and the images in the book
+[10:14] itself. Luckily though, all layer agents, including Claude, have a way to connect compatible external tools into them so that they can use them to make
+[10:22] anything that you want. So, what I've done is I've connected Higsfield into Claude as it has a connector compatible with Claude. Because you see, if you
+[10:29] don't know what Higsfield is, it's the biggest all-in-one AI media generator.
+[10:33] It has the best AI video and image generators built into it. So if you subscribe to Higsfield and connect Claude to it, then Claude can access all of these video and image generators and
+[10:42] use them to create anything that you want. So all you need to do is come to the Claude connection page in Higsfield and click to add it in. Then on the
+[10:49] pop-up box, confirm you want to continue using the custom connector. Then on the next pop-up box, confirm you want to add the connector into Claude. Then on the
+[10:57] next popup, select to continue it. And then on the next popup, click to continue. And then that's it. Claude is now connected. Nice. Now Claude can
+[11:06] generate any image that you like to make pretty much any product that you want, which is super cool. So next up, we now need to choose a high demand, low
+[11:14] competition niche to create our book around. And this is key if you want to get free traffic. Because you see, as I said before, most people seem to create
+[11:21] products by just finding an already popular product like this book and then using AI to copy it. And not only do they usually just end up making a worse
+[11:29] copy, but I think it's a bad way to get traffic and sales because lots of other people are copying popular books like this too, making it very hard to stand
+[11:37] out in the crowd. So instead, as my longtime viewers know, if I create any sort of product to sell online, I prefer to create products that fill a gap in
+[11:45] the market. And a gap in the market means that there is a product that people would like to buy, but they can't buy it. either because the product doesn't yet exist and no one has made it
+[11:54] yet or the products that are available for it are just bad. And in my experience, these are the easiest types of products to sell because they
+[12:02] basically just sell themselves. People are already looking for them and wanting to buy them. So all you really need to do is make the product to fill that gap.
+[12:10] That's it. No fancy marketing strategy required. So for example, I asked Lord to create a research report on what topics kids 8 to 11 these days are
+[12:18] interested in so that I could potentially write a book about it. And the research report it prepared for me was super interesting. And in
+[12:25] particular, there was one topic that stood out to me, which was this haunted houses. According to Claude's research, kids love haunted house books. So, I did
+[12:35] a search for kids fact and trivia books about haunted houses on Amazon. And guess what? Wild Claude was right and
+[12:42] that haunted house books did indeed seem to be very popular. No one had made a fun fact or a trivia book for kids based
+[12:49] on this. And so guess what? We just stumbled on a potential hidemar niche that has low competition. Because you
+[12:56] think about it, we know that kids love fun fact and trivia books and they love haunted houses. So, chances are there have indeed been parents looking for a
+[13:05] book like this that mixes these two very popular things together. But no books like this actually exist yet. So, each
+[13:12] time they've been searching to buy them, their searches will have failed. Which means then that if we were to create this book and fill this gap in the market, then our book should jump
+[13:21] straight to the top of Amazon search results, bringing in free traffic from people looking for a niche book like ours. Nice. So, let's go ahead and
+[13:28] actually create and publish this book then optimize for these search phrases.
+[13:32] But first, if you're wondering about why I personally seem to know so much about how to use Claude to create products to sell online, it's because I actually do
+[13:40] it. I actually get Claude to create products for me that I then sell online for a profit. Yep. There is a misconception that I only make money on
+[13:48] YouTube, but I don't. I also have an AI clothing store where I use Claude to generate products for me that I then sell to earn passive income online. And
+[13:57] if you'd like to learn more about how I do this, in addition to watching my free tutorials, I also have a free step-by-step ebook that you're welcome
+[14:04] to get a copy of, my oneperson AI business unlocked. Plus, I also have a step-by-step course, the Ecom Clubhouse, that shares my AI tool workflows and
+[14:12] prompts I use. And as a bonus, if you download a copy of my ebook today, I will give all new readers an optional coupon that lets them join my course for
+[14:21] 7 days for just $1. So yes, again, I'll include links to these in the description below. But now back to the tutorial. And now we're going to come
+[14:29] full circle and get Claude to create our new book for us. And here's how to do it. First, you'll need an account with Amazon self-publishing service, KDP. You
+[14:37] can either sign up using your pre-existing Amazon account or you can sign up using an email address. if you don't already have an Amazon account.
+[14:45] Either way, it's free to register. Then once you have an account, make sure that you're logged in to your Chrome internet browser. And then in a new tab, open up
+[14:52] your AI agent, which again for me will be Claude. Then next up, you'll need to make sure that you've got a copy of this prompt to copy and paste into your AI
+[15:01] agent and that you've filled in the different prompt details. Again, you could take a screenshot of this prompt on screen and then give it to your AI to
+[15:08] turn it into a text prompt for you so that you can customize. So, for me personally, this is what my prompt looked like after I filled out all of
+[15:16] the details. You can see I added in my target audience, which is kids aged 8 to 11, and my niche, which is haunted houses. You can also see that I picked
+[15:25] for my book to also be in black and white, and for it to be in a 6x9 in print size, since other kids trivia books were also using those print
+[15:32] specifications, too, and they got good reviews. And since I'm using Higsfield to generate my pictures, I also told it that it can use this connector to
+[15:40] generate the images. And I also added in a pen name. So on Amazon, you don't actually have to use your own real name as the author. So if you want, you can
+[15:48] use a pretend pen name for privacy reasons. It's up to you. And you got two ways that you can paste this prompt in.
+[15:55] One way is that if you want, you can actually schedule it in the claw menu.
+[15:58] Click to schedule a task and then ask good to create a schedule task for you.
+[16:02] It will then ask you a bunch of questions. Tell it that you want to schedule it to create a book and upload it to Amazon KDP using your prompt. So you could for example schedule this
+[16:10] prompt to run while you're sleeping to maximize your token usage and then when it asks for it just copy and paste in the prompt that we have created and then
+[16:18] that's it. that Claude will now run this task for you automatically at the time that you request it. Just make sure your computer is logged in with Chrome active with your Amazon KDP account signed in.
+[16:27] This is basically the easiest way to have it set up so that your AI agent is working for you overnight. It's super cool. Or alternatively, you can just
+[16:35] copy and paste this prompt directly into Claude to have it immediately run it.
+[16:39] Either way, once you're done, you can then just sit back and let it work. It's AI magic. You can see that it switched into its AI agent mode just like I asked
+[16:47] it to and it created a step-by-step plan on how to make and publish my book from start to finish. And it then generated all the text and images to write the
+[16:55] book and create the book cover ready for printing. And it then opened up Amazon KDP. And it went through the process of uploading the book and manuscript cover
+[17:02] while optimizing the listing for free traffic. And just as I requested, it set the book to be a draft so that once I was back at my computer or phone, I
+[17:10] could look over it and fix up or make any changes to it before publishing. And so, check it out. Here is the final book PDF and manuscript that Claude made for
+[17:18] me. It is very cool. Claude not only researched the questions, but it came up with some fun interactive pages for kids to fill out. And it also designed the
+[17:26] book to visually match up with the theming as well, creating a cute little ghost character icon that it used throughout to create this cohesive
+[17:33] aesthetic. And take a look at the book cover that Claude made for the book, too. I got it to make a small tweak to it after it was finished. And now it is very kid-friendly and it looks great
+[17:42] when printed onto an actual book. And check out the book listing that it made for me in my Amazon KDP account. It features an optimized subtitle and
+[17:50] description written to be optimized for both search engines and conversions.
+[17:53] Plus, Claude also strategically chose my book categories for me and also came up with different keyword tags which were again optimized for search engines.
+[18:01] Super cool. However, since I'm a fairly big AI YouTuber, I won't actually be publishing the book because I do have a
+[18:08] lot of anti-AII trolls who watch my videos to find the products that I sell to go and troll them. So, I no longer publish products I create in tutorials
+[18:17] and I keep my products a secret. But if you're at home watching this tutorial, you don't have that problem. So you can just go ahead and publish your final
+[18:25] book. No problem. Just come to the publish button on the final upload page and instead of clicking draft, click
+[18:32] publish. And that's it. So then, if this video helped you, please consider supporting the channel by clicking like and subscribing. And if you'd like to
+[18:40] learn more about creating automated online businesses with Claude, be sure to check out my next video here on screen. and I will see you in the next video.

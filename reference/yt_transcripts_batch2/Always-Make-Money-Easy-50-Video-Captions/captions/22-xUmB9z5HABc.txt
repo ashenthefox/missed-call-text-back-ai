@@ -1,0 +1,90 @@
+How Faceless AI Kids Songs Channels Actually Make Money
+Source: https://www.youtube.com/watch?v=xUmB9z5HABc
+Status: collected
+
+[0:00] This is about to blow your mind. The single most watched video in YouTube history is not Mr. Beast, is not a
+[0:07] gaming channel, and it is not a music star, it's Baby Shark. This song has over 16 billion views. And the channel
+[0:14] behind it, they are bringing in upwards of $2 million every single month from Simple Kid songs. And if you think they're the only one, they are not
+[0:23] alone. There's also Coco Melon super simple songs, Little Baby Bum, Choo Choo TV, and Gracie's Corner. What do they
+[0:31] all have in common? They are making millions from super simple animated kids songs that even you can make. And I know
+[0:39] you're probably thinking, "Okay, Mon'nique, I don't sing. I don't animate. I don't have a studio." But what if I told you there's a way for you
+[0:46] to make this same type of content faster, cheaper, and easier than ever before? Because right now, thanks to AI,
+[0:53] you can create these same kind of kids animations and songs, all using one prompt from one tool. And you can do
+[1:00] this right from your phone or laptop in minutes. And I'm about to show you exactly how to do it in three easy steps. And I'll be revealing a strategy
+[1:09] that no one on this internet is talking about. And guess what I'm doing? I'm giving it to you for free. All right, we getting right into this. And the first
+[1:17] step is going to be the most important because everything else we do after this is going to be built on it. And that is choosing the right type of song. If you
+[1:26] just go on here and try to make any kind of random kids song, you will definitely get lost in the noise. And we don't want that. So, how do we find the right ones?
+[1:34] I'm going to give you two ways. And the first is going to be for my old schoolers who like to get it out the mud. All you have to do is go on YouTube, type in kids songs or nursery
+[1:43] rhymes, and then you'll sort by most viewed this year, and get to scrolling. You will instantly see what is trending.
+[1:51] Listen, we don't have to reinvent the wheel because I'm telling you, the people that's getting those billions of views didn't do it themselves. Now, the second way is actually my favorite. Why?
+[2:00] Because it is going to be using AI to uncover the most demand topics that parents are searching for. So, all we
+[2:07] have to do is open up chat GPT and you can create a free account and we are going to ask it to give me 20 kids animated song ideas that will put me in
+[2:17] the top 5% of earners on YouTube for my brand new channel. Now, before we hit enter, this is one of the things that people aren't going to tell you. You
+[2:25] need to make sure you keep in mind who you are creating these songs for. Baby Shark exploded because they were targeting toddlers between 1 and three.
+[2:33] Coco Melon locks in kids ages 2 to 5. So, we need to figure out our target.
+[2:38] So, that's why in this prompt, I'm going to add make it for kids ages 1 through three. And then boom, Chad GPT is handing this to us on a silver platter.
+[2:47] And when you look at what it spits out, it's exactly the kind of stuff kids are obsessed with. These are literally proven topics that parents actually want
+[2:56] their kids watching. So, out of all of these that Chat GPT showed us, I'm going to stick to the movement and play songs.
+[3:03] All right. So, now that we have the type of song we are creating, it is time for us to bring it to life with some actual lyrics. And since we are trying to be
+[3:11] Baby Shark in the making, here's what you need to keep in mind. Toddlers do not like complicated words. They need
+[3:18] something fun, repetitive, and easy to move their little hands and feet to. And let me show you what the lyrics to Baby Shark looks like. It's literally the
+[3:27] same lines over and over again. And yet this is the most watched video in YouTube history that is definitely
+[3:35] showing us the power of simple and catchy. So how do we now come up with something like this? Again, we are going
+[3:42] to turn to our friend Chad GPT. And this is the prompt that I am going to give it. Write a simple two-minute kids song lyrics for toddlers ages 1 through three
+[3:51] in the style of Baby Shark, but with original fun sounds. Make it about something light. And this is where you are going to enter whatever topic you found. I'm putting clap, stump, or jump.
+[4:03] And then also, we want to make sure we tell it to use short lines, lots of repetition, playful nonsense words like la, na na, or clap clap, and clear
+[4:11] motions. Kids can do clapping, waving, stomping. Keep it super simple and engaging. And as another bonus tip, the
+[4:19] reason I towed it 2 minutes because you will find that the most viral, most trending, most popular songs are in that 2 minute range. No more than 3 minutes.
+[4:29] So, it has generated our lyrics. And looking at these, it definitely looks like something that we will find in the baby shopoo. And I can definitely see
+[4:37] the kids singing along to it. But now that we have our lyrics, it is time for us to make the song come alive. And no, I am not about to sing it for you. And
+[4:45] neither do you have to. But in addition to music, we will also need an animated video. And I'm telling you, this next step is about to blow your mind because
+[4:54] with this one AI tool, you can create both the full kids song using your lyrics and the animated video. And it's
+[5:02] all going to be done from one single prompt. I'm talking about a full scale production. The kind of thing that looks like it came out of a professional
+[5:10] studio done for us in a matter of minutes. And the tool that's going to do this for us is none other than Nvidia AI, which I have talked about before.
+[5:18] Now, let me show you how easy it is to do. So, inside of Invido, all you have to do is enter a text prompt into this box, but not just any prompt. This is
+[5:27] the one I am going to be using. It is pretty long, but it's going to get the job done. So, I'll tell it to create a 2-minute animated kids video for
+[5:34] toddlers in 16x9 landscape format optimized for YouTube. The style should be bright, colorful, and playful, similar to Baby Shark or Coco Melon.
+[5:43] Show animated characters like kids, animals, and simple shapes dancing, clapping, and moving to the beat. And here is where we are going to just copy
+[5:51] and paste those lyrics from Chad GPT for it to use. And after that, you also want to tell it the music style. So, I'm going to say we want a background choir.
+[6:01] It to be playful, upbeat, repetitive. We want some percussion, simple scent, self kids voice and make it 115 beats per
+[6:10] minute. Why? Because I went to search to see how fast that Baby Shark song is.
+[6:14] Remember, we are using it for inspiration and it is 115 beats per minute. So, the last thing we want to tell it is to just use bold repetitive
+[6:21] visuals with lots of motion to keep toddlers engaged like bouncing balls, clapping hands, or jumping animals. Sync the lyrics as on-screen subtitles time
+[6:30] perfectly to the vocals. Add cheerful backgrounds like sunny skies and end with a big cheerful group animation of everyone singing together. You don't
+[6:38] have to be this detailed if you don't want to. However, I really wanted to spell everything out. And I will give you this prompt down below so that you can copy and tweak and use it yourself.
+[6:48] But once we hit enter, it will ask you a few more questions to make sure it's getting it right. And for the audience, we definitely want it to be a toddler and it has the timing and the platform
+[6:56] right. The only thing that we will have to do is come on down right here where it says basic because we are everything but basic and we want to make sure we
+[7:05] let it know we want the ultra and the ultra will give you the highest quality video for you to be able to monetize on YouTube. So next we just hit generate
+[7:13] and after a few minutes it has created our entire kids animated song and this is what it looks like.
+[7:23] Dance la.
+[7:32] Stomp stomp stomp your feet. Stomp stomp stomp your feet.
+[7:45] Now listen friend, all the other channels better watch out because you have arrived. And at this point, the video is pretty much done. But if you
+[7:52] want to make any changes to it, like for instance, the first scene has this hater nation and we know we are not haters. Or
+[7:59] we can just go down to the edit button and we'll have to choose media. And from here, select the scene we want to change, which is the first one. Then
+[8:07] we'll tell it to replace it with generative media and then give it a description of the new media that we want to be here. And once we hit
+[8:16] generate, it will create an entirely new scene for us. We just hit replace and apply.
+[8:22] Clap your hands. Stomp your feet. Let's move together. Clap clap clap your hands.
+[8:32] Comment animations down below if you think that this is an amazing video, especially for AI doing everything for
+[8:39] us. And honestly, the videos on this surpasses some of those top channels, if you ask me. Now, I do want to let you know that yes, you can get started with
+[8:47] Invido for free. However, if you want to use the advanced generative capabilities that I use today, then you will need a
+[8:56] generative plan. And this is the exact plan that I am using. And it starts at $100 a month. And if you already have a
+[9:04] plan and you are looking to upgrade, you can easily go to your subscriptions and in the add-on section, you can add some generative minutes. But honestly, with
+[9:12] all of the things that you are able to do in this one tool is definitely worth it. But I'm not going to leave you here.
+[9:19] Just on that note, I do want to show you quickly how you can upload this to YouTube. So, first and foremost, we all know you need to create a YouTube
+[9:27] channel, which is very simple to do. You can log in with your free Google account and then you'll hit create channel. And of course, when you create your channel,
+[9:34] you will have to give it a name and a profile pick. And to keep this as low stress as possible, you can always use chat GPT again and ask it to give you a list of possible names for your channel.
+[9:45] And if you have the plus version of chat GPT, you can also ask it to create a profile picture for your channel. And if
+[9:53] you don't have the plus, you can always just snap a screenshot of the video you just created and upload that because it look fun and represent your channel. But
+[10:02] once you have your account created, then you can upload your video. And once you drag and drop it into that, you're going to have to give it a good title. And you can do this one or two ways. You can
+[10:10] either go and search for those nursery rhymes and kids songs and see how people are titling theirs and then you kind of
+[10:17] adapt to that because if it ain't broke, don't fix it. We know that's working. Or again, you can just ask Chat GPT to help
+[10:24] you to do it. Chat GPT is free, so why not put it to use. Now, this is the part that you definitely don't want to miss.
+[10:31] You need to create a good thumbnail. And this is important because this is what's going to capture the attention of people as they are scrolling through. and you
+[10:40] have to pop and stand out against all the other videos there. And an easy way to do this because of the beautiful video that Invido created for us, you
+[10:48] can just scan through, find a part of that video that you absolutely love, and then you can take a screenshot of it.
+[10:55] And from there, you'll just go back into YouTube and upload it. It's as simple as that. Also, when you upload your video, YouTube will usually pull three
+[11:03] different parts of the video out for you, and you can see if you like those, and if you do, use it. But just make sure it's something that's going to be
+[11:11] strong and represent your video. And when it comes to the description, you don't really have to put much in it. You can just put the name of the song again,
+[11:19] and you can list the lyrics if you want to, just to add some extra for people to sing along to and to see what's actually
+[11:26] being said in the song. But that is pretty much all you need to get started with making your very own kids animated channel. And you only had to do about 5%
+[11:35] of the work because AI did the rest. So if you enjoyed this video, please like it for me. Thank you so much for watching. And until next time, we are out. Peace.

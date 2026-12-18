@@ -1,0 +1,414 @@
+What YouTube Actually Wants in 2026
+Source: https://www.youtube.com/watch?v=zjNfThCXXJw
+Rank: 47
+Status: collected
+
+[0:00] 20 million uploads a day. How do I stand out on YouTube? What is YouTube doing for those new creators? What would you do differently based on what's changing or how the algorithm works now?
+[0:09] I would have four videos ready to go when I told people about the channel.
+[0:11] Somebody landing on the first video was a no-brainer to watch the second video.
+[0:15] Watch history is really important for recommendations cuz that's what tells us what people are interested in.
+[0:18] What do you think is the legitimate opportunity [music] though for like the new creator starting right now to make it in today's landscape?
+[0:26] Welcome back to the Think Media podcast.
+[0:28] Sean Kel here [music] with Renee Richie, creator liaison, YouTube employee, going to be dropping the latest on the algorithm, some of the changes. Renee, welcome back to the podcast.
+[0:37] Thank you. Thank you again for having me. So fired up to have you on the show. Let's drive right into things. Yeah.
+[0:43] One of the biggest theories, uh, maybe frustrations happening in the YouTube world is people feeling like long form views are declining.
+[0:51] Yeah.
+[0:52] And attributing that to perhaps homepage redesign.
+[0:56] Yeah. Whereas you would typically land on the homepage maybe see six large you know long form thumbnails you could click on seeing those numbers shift to
+[1:04] four or to two short shelves taking up the homepage your experience on whether mobile or desktop break it down what's
+[1:11] really happening and what are the numbers behind the scenes.
+[1:14] Yeah. So the nice thing about YouTube is that you can test things at scale and YouTube is always running experiments. I'm sure you see that all the time.
+[1:19] Someone will say hey did you change something? And there's like 1% experiments, 2% experiments just to get data and to get an idea of what is better init like inevitably for YouTube
+[1:28] and for creators because like one of the best things about YouTube just to back up for a second for me is that that revenue share deal. It means like
+[1:36] YouTube succeeds when creators succeed and creators succeed when YouTube succeeds. So there's every motivation in the world. There's every alignment in the world for YouTube to do things that
+[1:43] help creators help videos get watched more, help viewers find better videos.
+[1:47] So, one of the things that we tested initially was bigger thumbnails. U it turned out people liked bigger thumbnails. They could click on them more. It meant there were fewer
+[1:55] thumbnails on like a load screen depending on your desktop size, but people like that they could see things better. One of the phenomenons of a lot of thumbnails is one, it makes it harder
+[2:04] to choose like you just see a whole board and you have like the the paralysis of choice sometimes like you just don't know what to click on. But also like there might be a video you really like over here, but you're
+[2:12] looking at the center and it's not the first video, but it's like the middle video. And so you click on that, you never realize everything around you. So the next redesign was sort of making the best choices we could right at the top.
+[2:24] So there's fewer things for you to choose from, but we hope those are better recommendations. And so far, what it's seeming like is that people are finding the video they want to watch
+[2:31] right up there and they're clicking on it. So it is doing better for people to click through and it's doing better for people to watch long form videos. Do you feel like the less options though is
+[2:41] affecting midsize and smaller creators in the sense of they might not get that real estate unless they put out a great video?
+[2:47] Yeah. Well, I think like one of the things we do is we also make sure we put smaller recommendations very close to the top in one of those first slots just so that those videos can get a better
+[2:55] chance. But as people scroll down, there'll be a wide variety because the other thing that we found is that people do want a variety of recommendations.
+[3:02] They don't want like just the big creators. They don't want just the same topic. They want to be able to either go deeper or change the channel. We have to provide them with both options.
+[3:10] I have noticed that consistently new and small channels are showing up on my home feed and are being recommended to me.
+[3:18] Not just videos with 10,000 views or 100,000 or a million views, but even just a few. Yeah.
+[3:23] 26 views, especially related to my watch history. Can you explain how that would happen for someone that's like 20 million uploads a day is the number?
+[3:33] How do I stand out on YouTube in the midst of 20 million uploads a day? What is YouTube doing for those new creators?
+[3:38] So, I think there's like two things to break out on that. One is if you are the creator and you want to stand out, I think you have to find that unique
+[3:45] differentiated value. Like if you're the 20th person doing the same thing, it's really hard to stand out. But then also, you have to build that audience. Like an
+[3:53] audience is a relationship. And often times you'll find a creator is like, I don't want to be put in a box. I want to do all these different topics. Um, but if someone like let's say you find a
+[4:01] pasta restaurant you love and you go there every day or every week and it's your favorite meal and it's a no-brainer to go there. Like I'm in the mood for it. I'm going to go there. I'm going to
+[4:09] get it. And then you go there one day and it's it's giving you fish and you're like but I I just want my pasta. The guy I'm bored with pasta. I'm making fish
+[4:17] there. He can't force you to eat it. So, like one of the the best things to do if you are struggling with that is to think of a consistent audience member like who
+[4:24] am I making this video for and make videos that that person will love over and over again. It's cliched, but Mr.
+[4:31] Beast works because if you like that kind of video and you see Jimmy's face, you click on it, you get exactly what you expect. It's a no-brainer. If you
+[4:38] clicked on Jimmy's face and you got a knitting video, you'd be like, "Oh, this isn't what I expected." And maybe super fans would watch, but everyone else would be like, "I'm going to go find
+[4:46] something else." and then you'll try again because like you you like those videos, you click on it and now he's fishing and you're like I don't understand what's happening and then
+[4:53] maybe the third time you won't even click. But if you're getting that like your expectation is delivered on that's like that's retention across videos. Not just retention in a video but retention
+[5:02] across videos that's how you start to build an audience that's consistently there for you and the recommendations are consistently there for you. So that's one of the biggest debates in
+[5:10] YouTube and I'm curious in today's environment that's to niche down or not and it sounds like one is do I niche down my channel topic around cooking of
+[5:18] a particular type or gardening or do I niche it down around an audience because there might be some variety but there's a common audience. What is your advice
+[5:26] there? There seems to be a whole wave that says oh there's no need to niche down.
+[5:30] Yeah. So it comes down to your expectations. So, uh, for example, on my channel, I covered a lot of tech companies and then I decided to make a couple videos about Twitter because it
+[5:38] was in the news and they didn't do very well at all because the people who are used to watching my channel weren't used to watching Twitter videos, so they weren't that interested in them. And so,
+[5:46] at that point, the algorithm tries to find, well, who is interested in this?
+[5:49] And because they were topical and about Twitter, it eventually found them. But by then, people had watched channels they knew who talked about that and they
+[5:56] didn't care to watch a sixth video on Twitter. Uh, if it was evergreen, I would probably not have that problem.
+[6:02] But it it just means like you can make that choice. I did videos on phone reviews and I did videos on accessibility. I knew the videos on accessibility would never get the amount of views that the phone reviews would,
+[6:10] but they were important to me, so I made them. So, I think sometimes the creator expectation is I get a million views for this. I do a different topic. I'm not getting a million views. Something's
+[6:18] broken. When it's really like your audience is totally aligned with you and the and the size of the potential audience is huge. and then you do like a topic where the audience is not aligned
+[6:26] with you and it's a very small niche topic and you don't get money like that's fine. It's the same as a Hollywood star making a blockbuster in order to be able to go and make the art
+[6:33] house movie. They have no expectation the art house movie is going to get blockbuster numbers or payday but they do the blockbuster so they can afford to make the art house projects. And I think
+[6:41] like creators can think more along those lines.
+[6:43] That's a great analogy. I've heard a theory going around and I'm curious your take on this. It's that algorithmically
+[6:51] now YouTube is penalizing content that is uh repetitious or that's
+[7:00] been done before. I'm curious if there's any ground to that. You cuz what you had just mentioned if somebody's already talked about this Twitter story 20 times
+[7:07] and you're late to the party, it could be human behavior. They've already watched videos. They've already heard it. But the theory was that because of
+[7:15] AI being able to scan content that essentially a new story has a chance of being promoted and something that is
+[7:22] already been like repackaged or recovered. Is there any credence to that theory?
+[7:27] So the only the only part where YouTube is careful is when it's literally repetitious like templated. So if you make a hundred almost exactly the same
+[7:35] videos that's spam. That that's the definition of spam. And whether you do that with AI or with like CGI or with like stock footage, that doesn't matter.
+[7:44] So like if you are staying on topic, that's great. Like there's a lot of channels that are really successful that make videos like all about logistics of different things. Logistics of FedEx,
+[7:52] logistics of like Uber, logistics. It's like a formula that works, but the videos are not the same. They're not cookie cutters, but someone might upload
+[8:01] like the exact same video over and over again with like a very slight difference. That becomes indistinguishable from spam. There's also creators who are very good like it
+[8:09] it really is audience psychology. All the YouTube algorithm is trying to do is understand the audience. And if creators worry less about the algorithm and worry more about the audience, you're doing
+[8:17] the the same job. So there's channels like Dr. Mike or Legal Eagle where they do news interviews with government
+[8:24] officials. Um movie like they they do movie analysis like how many laws were broken in Top Gun or uh like Grey's
+[8:33] Anatomy, is it medically accurate? and they do like wide variety of content, but they've told their audience like they've primally branded for their audience. This is like think like a lawyer and that gives them the ability.
+[8:43] No one's coming there expecting I'm going to get a reaction video or I'm going to get an interview. They're coming there expecting I'm going to get stuff that is interesting to lawyers or interesting about the law or interesting
+[8:52] about doctors. And that that overarching framework lets them do much more variety.
+[8:56] So your channel's made a promise to the audience that the formats can be a variety because you're answering the audience expectation is clear for the channel. you've set the expectations for
+[9:04] the audience to get more than one thing from you.
+[9:06] So, there's been another new update, uh, many, but one is the subscription feed now has recommendations above the linear
+[9:14] experience. Can you explain what happened and why that happened?
+[9:17] Sure. So, uh, there's a bunch of dedicated people who love the subscription feed. It's not used by many people anymore, but the people who use it, myself included, really love it. But
+[9:26] over time we subscribe to more and more channels and most people also myself included tend not to go through and take out stuff we don't watch anymore. So the
+[9:33] subscription list gets longer and longer and the amount of videos we watch from it because everybody inspir like inspirationally we want to watch everything but we have very limited
+[9:41] time. So I might really want to watch uh this video but there's like five other subscription videos I've got on top and I click one and two and then I'm out of
+[9:49] time and I've not even scrolled down further to see. So, if some if the channels I follow published a 100 videos today, there's very little chance I'm
+[9:56] going to get all the way down. Um, but so what we're trying to do is do a subset of recommendations based on your recent interests that only include the
+[10:04] channels you're subscribed to. So that way, even if it's like the 50th video in the chronological index, but we know like you've been watching a lot of those
+[10:12] kinds of videos lately, we want to make that easier for you to find.
+[10:15] Got it. So, it's kind of an amalgamation for that user of their watch history, their recent behavior meets their subscription feed.
+[10:23] It's a it's not all of YouTube like the homepage is. It's just your subscription vid subscription videos and we want to help you find the ones you want to watch.
+[10:30] And so, and then of course people can still skip past that and see the linear experience.
+[10:34] Yeah, it's one little shelf and you can blow right past it.
+[10:36] If you're an entrepreneur or a creator that wants to scale their online business, that's why we created the Think Media Mastermind. I have so much
+[10:44] more clarity as to my ideal target audience now, which means my content is about to be so much better and more targeted towards the exact person I'm trying to reach.
+[10:52] Super intimate, highlevel strategy.
+[10:55] I had the skills that I already knew sharpened. I feel like I went to my next level for entrepreneurs and creators that want
+[11:04] to scale with YouTube. This was the first time that I was able to get in a room with a lot of other serious YouTubers and talk with other people who love creating content and love YouTube.
+[11:15] Usually I don't get to do that. So this is really special.
+[11:18] You can check it out at think mediamastermind.com.
+[11:22] So another interesting thing is an update to shorts in terms of your own consuming experience of shorts. Shorts.
+[11:29] Shorts are polarizing. Obviously, it's massive.
+[11:32] Uh way bigger than Tik Tok now in terms of I think daily views.
+[11:36] I don't know if it's bigger than Tik Tok or not, but there's a lot of daily views.
+[11:38] Yeah, a lot of daily views. And then um obviously some people though say, you know, I don't watch shorts. I only watch long form. You can adjust your
+[11:46] experience of shorts. How do you do that?
+[11:49] Yeah. So, there's a shorts timer. You can go into settings and into the shorts timer and you can set it all the way down to zero if you want.
+[11:56] What does the timer mean? What does it mean? It means how so some people just like I they think that they like you feel like I'm scrolling shorts too much.
+[12:02] I only want to be able to scroll shorts for 10 minutes or I only want to give myself 15 minutes a day or like you can use it as parental controls too. You can say I only want my kid to get 5 minutes
+[12:09] of shorts a day or 10 minutes of shorts a day. And you can set that timer to a range. You can also set it to zero. And when you set it to zero there's no more
+[12:17] shorts feed but it also takes the shorts grids out of the homepage. Wow.
+[12:21] If you really want to find shorts you can still go to the subscription tab for channels you've subscribed to or the channel page for those creators. you'll still see the shorts tab there and you
+[12:28] can find them and play that one short, but you won't be able to keep scrolling shorts.
+[12:31] So, basically, if you want to remove shorts from your YouTube experience, you just set the timer to zero.
+[12:37] Yeah. And you can still go find like if there's a specific thing they want to find, you could do that. I mean, for some people, some people only watch shorts. Some people only watch certain
+[12:44] topics and shorts. Like I will watch a dancing short. Uh I like I will not watch a like 30-minute dancing video.
+[12:50] Nothing against it. It's just not like totally what I enjoy. And I'll watch like some people watch cooking shorts but not cooking videos. Everyone has their own thing and some people only want to watch long form. So we just want
+[12:58] to give people like the ability to control their experience.
+[13:00] Do you think best practice for shorts is to be thoughtful with selecting the thumbnail?
+[13:06] So I think if you look at your your traffic source for the vast majority of channels it comes from the feed where where there are no thumbnails. But there are some people that get like
+[13:14] significant search or browse traffic like they people click on the short shelf on the homepage or the short shelf in like in the in the search lead. And
+[13:22] there it can be helpful because you're it's the same as a traditional thumbnail in that point where you're you're you're helping people decide if they want to spend their time with you cuz I have noticed that for some search
+[13:30] shorts can show up as a result and also in just homepage experience you have long form you have a short shelf and in that case the thumbnail
+[13:39] matters. I mean it can really help stand out and my workflow for doing it is when posting a short on mobile you can go in and select a frame and you can add text.
+[13:48] Yes. So you could add like some clear one or two words to sort of reinforce that frame. Is that accurate with how Yeah, absolutely. And but I think like people are going to experiment with it
+[13:56] because for some people in some channels highly polished like if you're running a videography channel something you might want a highly polished thumbnail like you would a long form but for a lot of
+[14:04] people shorts are a casual experience and they want like you know there are huge shorts creators who like dance with like all the clothing all over their room and like they don't even think
+[14:12] about thumbnails. Uh and some people do that in long form. probably white like moist critical penguin zero often doesn't even put a thumbnail. He just uses a frame millions of views every
+[14:20] time he posts. So like figure out the vibe of your audience and then start experimenting around that.
+[14:24] Gotcha. Okay. So you just did a couple talks here at the National Association of Broadcasters in Vegas.
+[14:30] One of the things was on the algorithm and I'm curious if you were starting a YouTube channel today, what would you do differently based on what's changing or
+[14:39] how the algorithm works now? if you explain maybe the understanding of some of that as well it could as what it could mean for us as everyday creators and business people that want to get views.
+[14:48] Yeah. So I'm just going to predicate it by saying like I know how to make videos. If I didn't know how to make videos there'd be like a different answer including like a big learning curve on how to make videos. But like
+[14:56] assuming I know what I know now I would in terms of storytelling.
+[14:59] Yeah. Like I just know I can edit a video. I can make a video. Like I can make a thumbnail. I know like the whole process. If I was coming into it cold I would start making like a ton of videos just to get good at making videos first.
+[15:08] Um, but now that I know that, I would make like the the 10 first videos I wanted for the channel. I'd make sure they had a very clear viewer journey so that somebody landing on the first
+[15:17] video, it was a no-brainer to watch the second video. I would upload three to four of those videos right away when I launched the channel so that somebody landing on the first video would have a
+[15:26] clear like they'd be able to binge watch immediately.
+[15:28] You do it all on the same day. What would actually be that launch schedule?
+[15:30] I would have four videos ready to go like when I hit when I told people about the channel. Like I'll just upload them all at the same time, put them live because like if someone likes the first video and there's nothing else for them
+[15:39] to watch, I've only got one video in their watch history. And watch history is really important for recommendations cuz that's what tells us what people are interested in. So if I get three to four
+[15:46] videos and someone's like, I love this, I want to watch. And at the end of that video, I'd be like, for the next video, like if you want the big picture, if you want the details, if you want like
+[15:54] what's next, watch this video. And I get them to that video. And then I get to the next one. Suddenly I get two videos in watch history, three videos, maybe four videos. And then I would go to the
+[16:01] regular schedule after that. and I would have enough videos that I'd have like a couple weeks to get the next batch ready.
+[16:06] One of the uh statements we throw around here at Think Media is there's a couple things that are people are saying. This is an extreme, but I understand what
+[16:14] people mean. They say subscribers don't matter anymore. Yeah.
+[16:17] Because we we both know you could have millions of subscribers and get like 50 views on a video. You could have 5,000 subscribers and get 500,000 views on a video.
+[16:26] That each video needs to win on its own merits. Is that true?
+[16:29] Yeah. I think like depending on what your goal is, like a friend of mine, Dave Whiskers, has a great saying that subscribers are every dollar you've ever had in the bank, which is an interesting
+[16:37] number, but it's not as important as your current balance, which is like unique viewers per month or like average monthly viewers, things like that.
+[16:43] Subscribers can matter. Like if somebody subscribed a week ago, 2 weeks ago, a month ago, and they're watching your content, it's a strong signal. If they
+[16:51] subscribed 10 years ago, and haven't watched your channel in 5 years, it's a very weak signal. So YouTube does consider whether someone subscribed or not, but again it's depending on how recently and how engaged they are.
+[17:00] Engaged viewers like people watching your channel, regular viewers are much more important these days.
+[17:05] So then this would be the statement we throw around. Consumption is greater than subscription. Yeah. Is that true?
+[17:11] Yeah. People subscribe for a variety of reasons. Some people just want to bookmark the channel. Some people just think, hey, you deserve like a super like. I guess I'll give you a subscription instead. Different
+[17:19] cultures, different regions subscribe at different rates. Some barely subscribe anymore. Some subscribe a ton. Uh, so it really varies, but I think like you
+[17:26] can't depend on that number translating into like current success. I think it's like it's true for every media. Like just because you sold a million records before doesn't guarantee your next album
+[17:35] is going to be great. Just because you had a great first two seasons of your TV show doesn't mean everyone's going to watch the third season. There's movie franchises where some of the movies aren't that good. So I think like this
+[17:44] is just like the YouTube version of that. So when I say consumption matters more than subscription because if somebody consumes one or two videos, they start being recommended more.
+[17:54] You're now in their watch history.
+[17:57] And so that is why that's more powerful for future views.
+[18:01] And people like if you subscribe to a channel when you're 17 and now you're 27, like your interest is so different and you might come back to it, but like you need to be engaged. There's
+[18:08] literally like infinite content at this point and very finite time and people just like aspirationally they want to watch everything. But in terms of like
+[18:15] they they can't. So being being recent, being there for them and those can change as like the news changes or other creators they'd find. But yeah, having
+[18:23] someone who's an engaged regular viewer is more important than a subscriber.
+[18:26] So coming back to if you were starting a channel from zero today, you would shoot a bunch of videos, you release four immediately. They're connected.
+[18:34] You're going to keep that momentum up.
+[18:36] One of the things you were talking about before we hit record though is also how the algorithm has evolved. There's been some changes to the YouTube algorithm.
+[18:44] You mentioned more parameters. Explain that and how that would influence our content creation journey to maybe take advantage of it.
+[18:51] Yeah, so the algorithm is always evolving. Like every day the team tries to make it better and better. Um, and by better and better, I mean like the algorithm's job is to serve the viewers
+[18:59] to give you the video you want to watch at the time and on the device that you want to watch it. So for example, if you're on your phone waiting for coffee in the morning, you'll get a different
+[19:07] set of recommendations than if you're in front of your television like ready to watch something long for the night. Uh so it does it tries to be smart about recommendations. What we're using now is
+[19:16] like these larger models that let you hold more parameters so it can understand you better. Like one example is like let's say you watch a video on
+[19:23] Indian food. Is it Indian food that you're interested in? Maybe it could be curries that you're interested in. And then maybe the recommendation should be for Thai curries. Like it should learn
+[19:32] to understand you better. That's good for creators because we don't want our videos put in front of people who don't want to watch them. We like our numbers go down and we get all antsy about that.
+[19:39] But also viewers don't want to have to like go through a bunch of videos they don't want to watch. They want to find something they want to watch relatively quickly. Uh so it serves the interest of both parties.
+[19:48] Do keywords still matter?
+[19:51] So depending on what you mean by keyword. So like the tags if you go like more about like tags at all. So yeah we know tags carry very little weight but
+[19:59] when I think of an actual keyword or a keyword phrase it might be something very prominent in the title. Yeah.
+[20:04] To really latch on to a current idea or a current trend.
+[20:08] Yeah. So the keywords only matter in so far as they serve the audience. So if like if your video is targeted for search and someone types in a question, you want to reflect back the language
+[20:15] that's going to make them think your video is going to answer their question or their query or like best vacation spots in X. These are the best vacation
+[20:22] spots in X. So like those are keywords, but really what you're doing is answering the question. And on the homepage you want to spark interest. And there's thing like someone might just
+[20:30] say, I can't believe this happened to me today. None of those words are key to anything, but someone's like, well, what happened to them today? Yes. So it really only matters as much as it like it helps the viewer decide what to watch.
+[20:39] Yeah. So while tags carry almost no weight, titles carry a ton of weight for clarity, for accuracy.
+[20:48] What about keywords being reinforced in what you're saying? Like the script themselves, the reinforcing
+[20:54] of uh what that video is about to Google so knows how to organize it or Yeah. So like in like have a good an accurate description, but YouTube really
+[21:04] goes off of the behavior. So like people will try to stuff stuff in the in the description. That's fine if it relates to the video, but you can't really trick it. Yeah. So because like people will be
+[21:12] behaving like we will get data on that video very quickly. And if it's not what it says it is, people will click out and then it doesn't matter. Like there's no SEO in the world that can make a bad
+[21:21] video good or get someone to watch the video that's not like a good match for them. So I wouldn't spend a ton of time on that. I would just make sure it's accurate and really helps serve the
+[21:28] user. And so to the degree that you're writing like a quality script for the video or a quality outline, end of the
+[21:35] day, even saying the keyword in that, it's still about viewer experience.
+[21:39] Yeah. And like you can do it for primal brand, like again like primal branding reasons. Like if you want to reinforce what this video is about, when people click on a video, they take a risk. Like they could be clicking on any video,
+[21:47] they could be watching any platform, they could be going outside and like touching grass. Uh so like they're turn they're going to give their time to you and it's a risk and it's an investment.
+[21:55] And if you pay that risk off, like if you d-risk that when they click it, you tell them what the video what they're going to get in that video, they are more likely to keep watching it because you've sort of taken away the anxiety.
+[22:03] You know, you're mentioning a really good uh framework and book that I know actually probably a lot of listeners have never heard of.
+[22:10] And if you were starting a channel from zero today, you know, you mentioned Primal Branding.
+[22:15] What is that? I'll make sure to link to it, but for those who maybe have just hearing about that for the first time.
+[22:19] Yeah, it's sort of like uh you have a series of words that you think are important to you or you think it's important to your mission or to what you're the value that you're providing
+[22:27] and you just hang a flag on that. Like again, like if I go back to Legal Eagle, it's think like a lawyer. He says that in the beginning of his video and he establishes what you're going to get out of that video. By watching this video,
+[22:35] you will be better at thinking like a lawyer. Uh and a lot of channels will have that. Like they'll start off, they'll tell you what the video is about. In this video, you are going to
+[22:43] XYZ. And the more you give people that, they're like, "Okay, I know what this video is going to be about." Then if that you if you deliver on that promise because no pro if you don't deliver on it people again will abandon the video.
+[22:53] If you deliver on that you start to build uh basically like a reputation and retention across videos and I can very quickly say like go to Sean Kel he will teach you how to YouTube. Yes.
+[23:03] And like whatever your branding is like I know Sean how to YouTube in my head I see your video I know what I'm going to get. It just builds that connection with the audience.
+[23:10] That's great. And so Think Media Podcast uh that's a great classic book. I think it's been updated too for the social
+[23:17] uh era as well and just a good book on branding and uh for all creators and there's a bunch of really good books on branding too but it's it's an important thing to understand if you're
+[23:25] dealing with audiences. Is there others that you'd recommend? If there's thoughts of you, but I've read a ton of them, you know, there's also like great
+[23:32] books on like uh Save the Cat, like on storytelling and Yeah. So, there's like like just be like if you want to be a creator, like be a viewer, like think
+[23:40] like a viewer, ultimately serve the viewer, but also like learn all the things that people would learn like that you want to be good at, the skills you want to be good at.
+[23:47] Yeah. Save the cat. One of the best on storytelling of all time for that every creator could learn from. One of the um
+[23:54] biggest things I'm seeing creators talk about this all the time. There's layers to it, but there are channels that are potentially being deleted or demonetized
+[24:02] and a big thing has been mainly AI slop would be the reason, but it would seem that YouTube is using AI clearly to be able to do this at scale.
+[24:12] And maybe some channels are getting sucked into this and they they are able to appeal in in these cases and maybe get monetization back, but it seems to
+[24:21] be pretty massive. It's a big wave right now. What exactly is happening with channels being demonetized or deleted?
+[24:28] Are you a business owner or serious content creator that is struggling to crack the YouTube code? Are you feeling stuck, overwhelmed, or just plain
+[24:36] frustrated with slow growth? If so, then our new one-on-one coaching program at viral videocoach.com
+[24:44] is your premier ticket to YouTube success. [music] becoming the authority in your niche, attracting engaged leads
+[24:52] and loyal customers. We offer one-to-one coaching with our YouTube experts that will help you get results fast and a
+[25:01] supportive community that's cheering you on. So, if you're ready to stop wasting time with trial and error and to stop leaving money on the table, then head to
+[25:09] viralvideocoach.com to apply to see if you qualify for our coaching program. But heads up, this offer is not for everybody. It's only
+[25:18] for serious content creators and entrepreneurs that are ready to take action. So, if that's you, head to viralvideoccoach.com
+[25:26] to apply or click the link in the show notes. All right, let's jump back into the episode.
+[25:30] The core of it, there's no difference if you're using AI or not AI. Like if you are creating spam as a person, if you're creating spam with CGI, with stock
+[25:39] footage, with AI, like that is all against the community guidelines of YouTube, the ad friendly guidelines or monetization guidelines. So I think like
+[25:48] AI can help you scale like people who are making spam can scale it more if they're using AI just because there's so many tools to automate those processes now. But the core is the same thing. And
+[25:56] just like YouTube had to like deal with clickbait back in the day and then had to deal with waves of spam during the during like back in the day, this is
+[26:04] like the next generation of spam. So, it's very similar. Like there's there's no I know it's like a trendy thing, but there's no like new AI moderation in
+[26:12] place. Um YouTube has always used like a mix of humans and AI for things like recommendations, for anti-PAM, for
+[26:19] moderation. Uh, and if you you go back, I think like whatever is happening now always feels like the most in your face, but if you go back a year, 2 years, 3
+[26:27] years, 10 years, like there's always been this tension. So, as much as possible, YouTube wants to make sure they get everything right. Um, they want
+[26:35] to make sure that people have a great experience on YouTube. Uh, and I think like our CEO Neil Moan called out in his annual letter that specifically AI slop
+[26:43] as a challenge for YouTube and we want to use technologies and the practices, the principles that we develop to fight clickbait and to fight spam to do the
+[26:51] same thing with with slop content because it really is the new spam. Uh, so you might see like channels that are just doing like doing again highly repetitive content or like there's a
+[27:00] whole list you can see for like spam, scam, all those kinds of engagement bait, those sorts of things. low effort, low quality. Uh we really want to get
+[27:08] that right. And if we make a mistake, we really want to fix that. Uh and you can do that in creator chat, you can do that in in Twitter. We might miss some channels that that people think we
+[27:17] should take down. We might take down some channels incorrectly and we want to fix those. Uh I always tell people it's like if if the referee sees your foot
+[27:24] out of bounds and calls you, the other guy's foot's out of bounds, too. It's just the ref didn't see it. But if you point it out, like someone will go, "He didn't take this channel down." The ref will go, "Thanks. You're out of bounds,
+[27:32] too." It's not going to stop you being out of bounds, but like you got the other guy, too.
+[27:37] One of the strongest words that I've heard related to this, the word interchangeability.
+[27:42] That if if you're like a faceless channel and you're making content, but
+[27:48] nobody would know it was you, like that video and that script was from Chad GBT, could be on any other 100red or a
+[27:57] thousand channels. And so one of the advice pieces ofi advice that's floating around is how important it is to have a unique brand if especially you're going
+[28:06] to do like an AI channel if you will which another way to put it would almost be like maybe an animation channel but now AI just gives any creator the
+[28:14] ability to create an AI avatar or something that's a unique brand. Would you give advice around that? Like that seems to be that if you're going to use
+[28:21] AI, you want there to be kind of some unique IP there, some human creativity behind there. So it can't just be interchanged with any other channels.
+[28:30] Yeah. So I would give that advice as a creator foremost. Like I don't think YouTube has a huge opinion on that. I think like as a creator though, like if I like Wendover is a faceless channel,
+[28:38] real life floor is a faceless channel. I could pick out their videos in a second.
+[28:41] Like there's no mistaking that video for anything else. Like it is distinct to those channels. But there are some videos where like to your point, it could be on any of a thousand channels.
+[28:50] And again, that's not new to AI. People have been clipping TV shows or clipping cartoons or like anime for years and trying to do the same thing. Um, and
+[28:59] like there's a whole bunch of like you can doing that you can get you can have copyright infringement issues because I think like sometimes people don't understand fair use like fair use is an
+[29:07] affirmative defense. Um, and it's not like I edited it. That's uh like it has to actually be transformative. Yeah. But that you can also be demonetized for
+[29:15] reused content. You can also have community guidelines for spam content like if you uploaded 300 movie clips like one after the other that are like
+[29:23] very similar. So there's just like the not being original I think has some issues that you could face. But also like no one builds an identity. No one
+[29:31] cares if you're there or not. Um and also like you could eventually be found violative and then the effort you put into that even if you think it's minimal because you automated it, it was wasted.
+[29:41] Yes. Yeah. So that's good advice. So what you're you're saying is is now we do have all these AI tools and Alphabet
+[29:49] parent company of Google and YouTube is very pro AI adding all kinds of AI tools.
+[29:53] YouTube has a ton of AI tools and not Yeah. So the even AI video generation but the key though is spam or
+[30:01] interchangeability and you'd still want to be putting human creativity behind it, originality behind it if you go down like a YouTube automation faceless path.
+[30:11] Yeah. Yeah, I think like YouTube wants creators in the loop. Like YouTube is built for creators. Uh it's not built for machines. Like if you do machine
+[30:19] content, that's technically against the community guidelines as well. Like we want we want like AI and any tool to service human creativity and have humans
+[30:27] in the loop. Like you should still be the taste person, the person deciding these things, making artistic choices. This should be a tool that helps you.
+[30:34] I've used this analogy before, but like I used to do graphic design and I would paint like paintbrush cars out of ad copy and then I got an airbrush and then
+[30:42] I got Photoshop and then I got um contentaware fill and now I have generative fill. Like I'm still doing the job but these tools have made it so much faster to do it. It doesn't take me
+[30:50] a day anymore. It takes like a few seconds and like AI can help you do things that you could never do before and help me do things faster and at bigger scale but they should be helping
+[30:58] you do things. So, speaking of AI, there's a massive uh button on your YouTube channel. Now, in the back end,
+[31:05] it's called Ask Studio. On the front end, it's called Ask Studio, I think. Yeah.
+[31:11] And I'm noticing we could hit it from two sides. One, it's this very powerful tool on the back, which is like a chatbot related to your channel. Break down what it is and what it can do.
+[31:20] Yeah. So, YouTube Analytics has always tried to give as much metrics, as much information to people as possible. Like, I'm not great at that though. So, I'm
+[31:29] not good at spreadsheets. I'm not good at pivot tables. And uh to be honest, like averages can be confusing.
+[31:34] Statistics can be confusing. Like we've seen that when people panic if a video gets embedded somewhere and suddenly they think their view duration has gone down and it hasn't. It's only gone down
+[31:43] for the embedded video because people clicked on it, didn't want to watch it.
+[31:46] But if they go through traffic sources, go to browse homepage or they go to search like their their view duration is still great. But nobody really thinks to
+[31:54] do that. So they think that then they turn off embedding or they react to it and they think it's it's hurt their channel.
+[31:58] And your point there is that view duration on one video is a is a average number.
+[32:04] But when you go to traffic sources, you actually see different lengths.
+[32:07] And the only thing that matters for the homepage is the homepage view duration.
+[32:10] The homepage view the homepage recommendations do not care about embedded view duration. Every traffic source is primarily motivated by the same traffic source. But people worry about that. They think it's hurting
+[32:18] their video. Or like stat or like they might do multi-track audio and do a different language and see like, oh, I
+[32:24] got a $10 CPM in America, but I got a $2 CPM in another country. Now I'm only getting $6. And it's that's the average, but the total you're getting is $12.
+[32:33] That's what you're actually making. But they get confused and then they're like, I'm going to turn off the translation.
+[32:37] Uh, and there's just like a ton of uh or CTR. CTR will tend to go down as virality goes up and then people wonder why I have a high CTR but I'm not
+[32:45] getting views. It's because the oppo. So I think there's like a bunch of stuff in there that if you're not like really deeply in analytics are confusing and also like some people are visual not
+[32:54] like numbers oriented and with ask studio I think you can just have a conversation. So you can just ask like what's happening in my comments? What's the sentiment? Like what what are people
+[33:02] saying? What like how did my last video do? What's the opportunity for the next video? And just talk to it. And that just seems to me to unlock accessibility for so many people.
+[33:11] So those are some of your favorite prompts. What listeners can do is they can uh go into Ask Studio when they're logged into their account and start
+[33:18] talking to an AI about their YouTube channel.
+[33:20] Yeah. And then you can like like repeat the questions or like ask the qu like ask deeper questions like again like have a whole conversation.
+[33:27] So then at the same time the same technology is on the front end and can be a a button that is
+[33:34] on a YouTube video. So, I can click like, I could click share, and I might be able to click ask. Yeah.
+[33:39] Which it might say, do you want a summary of this video? Yeah.
+[33:42] What are your thoughts on the fears, founded or unfounded, for creators that are like, shoot, now I put
+[33:51] all this effort into a video, upload it, and someone could just summarize the the whole thing, and they might not watch it.
+[33:58] Yeah. I mean, so I go back to like YouTube. YouTube only makes money when people watch the videos, too. So, it's in YouTube's best interest to make sure that people are watching videos. There's
+[34:07] a whole there's no guarantee someone's going to watch a video. Even if they click on it, they might pause it. They might click out of it. So, a lot of the stuff, it's the same reason a creator
+[34:14] can put a description into a video. It's to sort of like you've clicked on it, you're still not sure. They're reading the description. Do I really want to watch this? I only have so much time.
+[34:22] And the overview is there to try to help people make an informed decision. So, the overview will tell them what's the video is about. And if you think it's a bad overview, you can also hit a button
+[34:30] and complain about it. Uh send us feedback on it. Uh, but it's it's there to think like, does this really serve my need right now? And if it serves my need right now, I want to watch that video.
+[34:38] It's the same thing like some people worry about chapters. They're like, "Oh, people are going to jump around. It's going to hurt my video." But what we found is that previously people would be like, "I'm bored. I'm leaving." But now
+[34:46] they'll check the chapters and go, "Oh, this part is interesting.
+[34:49] Oh, skip ahead." Yeah. Yeah. So, it's not like, yes, you are losing some watch time, but you're also preventing abandonment, which is better than than losing the watch time.
+[34:57] And here it's the same feeling like yes there might be an element that people start to pick and choose what they want to watch more but it's going to stop people from just leaving.
+[35:04] Is there any other aspects like in your talk you just did in regards to ask studio that we should be thinking about or need to know about?
+[35:10] I think we're going to be working on developing it like as fast as we can too. So it's it's going to be a moving target and I think like keep using it, keep us feedback. If you see questions
+[35:19] that aren't being answered the way you want, let us know. Uh because these things are trained uh it takes time to to get them up. Um, I think right now
+[35:26] it's doing a lot of good stuff, but there's huge potential. Now, there's also some changes to live.
+[35:31] One of the biggest is that you can dual stream horizontal and vertical at the same time. How's that work?
+[35:36] That so that's great. So, one of the things we have like we have vertical video and the thing about vertical video is it can go into the shorts feed. So, it can lead to a lot more discovery, a
+[35:44] lot more reach. You might get people who just tire kick come in and dip out again, but you might also find a lot of new viewers that way. uh but people were
+[35:51] having to either go live horizontally and then start a whole separate stream for vertically then you have separate chat rooms and like two URLs to manage
+[35:59] and it became a lot. So what we announced last year and have shipped already is you can go into the YouTube studio the live studio and you can
+[36:07] create a stream that is both horizontal and vertical with a unified chat. So people on on phones will get the vertical uh video and people on desktops and TVs will get the horizontal one.
+[36:17] They're both in the same chat room. The part we're building out now is to be able to do that for third parties as well, like your OBS or your V-Mix or your eCam to be able to set up different
+[36:25] separate canvases. Put in two stream keys, have that unified chat as well.
+[36:29] So once that's integrated with third party, it could just be cleaner. Yeah. With more customization.
+[36:35] Yeah. More customization. Get it all set and then have it go live. But you're doing both and Yeah. And you know what that's going to look like the way that
+[36:44] I guess com Yeah. They'd be at the bottom of the screen and horizontal a little bit different vertical if you bring them on screen.
+[36:49] Well, like if you're a gamer like you might have your game on the side in your horizontal stream, but you want it on the bottom on your vertical stream or you might have graphics or like other
+[36:57] information. It just lets you set up the canvas the way you want it.
+[36:59] That's cool. YouTube recently did the four big priorities, right, of the year.
+[37:04] What What are you most excited about or what do you think for the new creator or those that want to stay on the edge?
+[37:09] What people should be paying attention to? What are you excited about? So I like my answer is going to just totally identify me like uh it's like the dynamic brand mentions like segments. So
+[37:17] like right now you burn in uh brand segment and it's just there. Like you can go in with the studio and cut it out if you really want to but basically like it's either burned in forever or you're
+[37:26] cutting it out. Doesn't change. So what you're going to be able to do is just set a spot like you do for a midroll ad, upload your asset, and it'll play that brand deal at that spot. Uh we're
+[37:35] working on on more for this. For example, maybe you have a different brand deal in the US versus the UK versus um Hong Kong maybe. And so you
+[37:43] can set a different deal. Well, initially it's going to be I believe based on a month. So like after that month, you can go back to that brand and
+[37:50] say, "Hey, it's working really great. Do you want to reup?" Or you can go to another brand and say, "Hey, do you want to take on this lot?" Or you could switch to a house product if like the brand is not going to pay you anymore.
+[37:59] You're not giving them free advertising anymore.
+[38:01] When you say house product, do you mean your own product?
+[38:03] Yeah, your own product. Like let's say like you're doing the Think Media convention. And you could have like for the first month all your videos cuz eventually we want to do back catalog as
+[38:10] well. You have all your videos saying hey sign up for the Think Media convention and then as soon as the convention is over switch to hey get the replays and then a month later switch to like some other product.
+[38:19] Yeah. So I would say that this is one of the biggest things that we're excited about. Lots of rumblings about this.
+[38:25] Right now on audio podcasting you can do dynamic ad insertion at the beginning, in the middle, at the end. Turn it on, turn it off. And that could be anything.
+[38:33] It could be, of course, something you've paid a sponsor for based on CPMs or your own in-house advertising, but what when's this coming out?
+[38:43] So, we're working on it now. It's going to come out, we hope, by the end of the year. It is constrained to creator though. So, like it's not meant to be a replacement for midroll ads. So, you
+[38:51] still have to be doing the ad. You can be about anyone's product, but it has to be Yeah. And that is it uh is it like the
+[38:59] video plays and it triggers an ad at the point as opposed to changing the length of the YouTube video?
+[39:05] Uh yeah, it'll it'll just insert whatever. So if you have like a two-minute brand spot, you could change it to a threeminute brand spot and it'll dynamically increase the length of the video to to So would video lengths be changing?
+[39:16] They could be depending on video depending on the spot.
+[39:19] So there's still it seems like there's still a lot of questions about exactly how this is going to how often could you do it? Could you change it every day?
+[39:26] Yeah, I think right now we're working on like a month-long interval, but like I think in the future we'll we might do like a views like you've sold a million views, then after a million views you
+[39:34] swap it out. I don't think we're going to have very rigid time limits. Uh sometimes people use way things unexpected ways. So I can't speak specifically cuz that's what I wonder if like yeah to
+[39:43] your point you're changing every 5 minutes maybe that's not good for the system, right? We do we do have our own events in Vegas. We do like four a year total
+[39:50] YouTube events. And so it would of course be nice to be able to dynamically insert an ad, but yeah, how often could we do it?
+[39:58] We'll have a lot of more details later in the year. Those detailers are still rolling out.
+[40:02] So as we land the plane um and we think about, you know, starting a channel from scratch, some new opportunities for
+[40:09] seasoned and advanced creators. Also across the board, we all want to get views. What do you think is one thing that creators are doing right now that's actually hurting their growth that you notice?
+[40:18] Yeah, I think it goes back to that original thing. I think like uh think of the algorithm as the audience. Think about your audience. I think if it it's
+[40:25] if if you are in mainstream media um like there's a lot of really big properties now that aren't pulling views and there's no algorithm to blame it on.
+[40:33] So, they're forced to think about audience affinity. But I think on YouTube because there is an algorithm, you can see like the video did great, yay me, the video did badly, damn it,
+[40:41] the algorithm hates me. It's punishing me. And that doesn't give you an opportunity like you lose all your power that way. You don't have any opportunity to change your destiny. But if you think
+[40:48] about it and like what did this video miss like what didn't this video do well. Uh in hindsight you can tell like oh this video is great. It's hard to
+[40:56] predict what's the next video doing greatest. All you can do is look at it learn from it and and implement. And I think if you have that like I want to make the audience happy mentality that
+[41:04] unlocks like just so much agency so much power so much like future resiliency for you on YouTube.
+[41:11] I love that. And when you look ahead and you think about trends, you obviously get to connect with a lot of creators.
+[41:17] I what's funny about this is sometimes uh a lot of people like to think in extremes. There's been the term of like the Mr. Beastification of YouTube,
+[41:24] which would be like high retention energy editing. And then people go to the extremes of like that's dead. And I'm like, that's
+[41:32] ridiculous. It's obviously not. You know, there's massive audiences, but they'll say the pendulum swing is to authentic content. What does that mean?
+[41:39] But it might be more stripped back, laid-back vlogs. I'm just kind of curious maybe what do you see on the horizon when you think about trends, white space.
+[41:48] Yeah. Where the puck's going.
+[41:50] Yeah. Create to where the the audience is going to be. Um I think part of this is that we create our own bubbles. So sometimes people think like there's a beastification because all they're
+[41:58] watching is Mr. Beast content. But at that same time that when when Jimmy was blowing up, the biggest trend on YouTube was cozy comfort content. It came out of
+[42:06] the pandemic with people doing study with me and then it turned to like cozy camping and like woodworking where it was no longer I want to learn how to
+[42:13] make wood or leather. I just want to watch someone who's good at it while I'm doing things. It's like it's playing in the background. It reminds me other humans are out there. And that was like
+[42:21] the the biggest channel. They were like hourlong videos getting millions of views. Uh not one channel but all these channels and we've seen a lot of that
+[42:28] too like just people like making epoxy tables and all sorts of things. So, uh, YouTube is so vast that it's very hard to say like there's a beastification or
+[42:37] any like an authenticification of anything. It's just what what you're looking at, um, is where you see that.
+[42:44] And like our our friend Todd Brey loves to send me like corners of YouTube I've never imagined before. And like there it
+[42:51] it serves so many people. So like you can do almost anything you want on YouTube. You have to be realistic in terms of what's the size of the audience
+[42:59] for this because some topics just don't have as broad an appeal. Mr. Beast works because almost anybody can watch a challenge video. If you're doing like folk pottery from a civic region,
+[43:07] there's probably a smaller audience for that. But like if that's what you love, you can find and build an audience and a community around that. I think like the
+[43:15] trend is going more towards like having those relationships doing live like you know the power of live like just in building audiences and community. Um I
+[43:22] think speed has also shown like how fast you can blow up but also like how you can mobilize people. Like the amount of people that will go to a street that they think speed is on is ridiculous.
+[43:32] And I think people are going to figure out like what like the next generation like there's always like everything gets reinvented. They discover podcasts every 3 years. They discover rediscover live
+[43:39] streaming every 3 years. I think now we're in a phase with video podcast with live streaming that all of that is going to be like just growing more and more for the next year or two.
+[43:47] And then finally, what what would you say is kind of the mindset cuz I think it's easy.
+[43:51] You know, I've been doing this a long time. I started in 2007 making videos for my small town church and so that's almost you know up on the
+[44:00] whole two decades of YouTube itself and all the time people are always like is it too late you get you kind of get more saturation idea or more more
+[44:08] competition but yet YouTube is just ever expanding and to your point I like that you mentioned the bubbles because it's totally true our algorithm makes us think
+[44:16] this is exactly what's happening or our social media circles Yeah or our social media circles whereas somebody else's algorithm or the homepage is a whole different thing
+[44:23] I get all the time like you only reply to big creators. I'm like no like you can go to my timeline I respond to everybody but you're only following the big creators so that's the only thing
+[44:31] that you see me both of you guys. [laughter] Yeah.
+[44:34] Yeah. It's interesting like perception versus reality. So I am curious when we look forward cuz YouTube just turned 20 years old in the recent you know event it was kind
+[44:42] of like what what's on the horizon of the next 20 years. Like what do you think is the legitimate opportunity
+[44:49] though for like the new creator starting right now looking at the uphill battle of like how competitive it feels to make it in today's landscape.
+[44:58] One of my favorite things and this by no by no means the first person to say this is like go to a big creator go to like Jimmy's page or Marquez's page sort by oldest
+[45:07] like you will see like they started at the bottom and it took hundreds if not thousands of videos for them to start making it. I think there is a bit of
+[45:15] mentality now like if I haven't and we I see this on Reddit and I see this other places. It's like ah I posted videos for a couple weeks and I'm I'm not blowing
+[45:21] up yet like I'm over. Um like just like we had to like post videos for a long time to get any subscribers to get any
+[45:28] growth. And it like the first few years on YouTube were school. They're not business. You've got to learn. I think the advantage now is that there's so many more people to learn from. Like
+[45:36] when we were starting there was no road map. There were no giant YouTubers to like certainly not across many genres to actually learn from to see things. There
+[45:44] was nowhere nearly as much information available. There weren't channels like Think Media to help people. Now there's so much information available that if
+[45:51] you I think if you are strategic about it, you pay attention and you look at it like I need to learn this like you were going to do any other job. Like there's
+[45:59] basketball courts everywhere. Getting to the NBA is still hard. They're like anyone can upload to YouTube. Getting to like to become a top creator is still hard. But if you apply yourself, if
+[46:07] you're a student of that, I think there's just endless opportunity now. That's good. And there is a resource.
+[46:11] There always has been, but what's been the journey of the uh creator insider channel?
+[46:17] There used to be two channels. Now there's one. We'll make sure it's linked up. Oh, thank you. Yeah. What? Yeah. What is this resource?
+[46:22] So, uh YouTube has a few channels cuz it's YouTube. Um, one of them was creator insider which was started by the product team and it was really like the
+[46:30] the goal was to put YouTube creators together with the creators of YouTube so it could be more of a dialogue like the the product teams would see the feedback
+[46:37] from the creators and the creators would see like the actual human beings making YouTube and what they cared about and how important creators were to them. And
+[46:45] we also had YouTube insider which was like where I would go and like go to events and talk to creators and do that but it became like unwieldly to manage both. So, we've combined them together.
+[46:54] Now, under creator insider, you can find creator advice shorts where all like all different kinds of creators and all different kinds of places give you their
+[47:01] best advice on all sorts of things like how to deal with flop videos or like how to monetize or how to do brand like everything that you can think of. And
+[47:08] then we have Ask YouTube where like I'll go to ask Todd like recently there was a video that said the file name mattered like the file name of the video upload
+[47:16] really matters and I asked Todd he's like no it does doesn't matter at all.
+[47:19] And I want to be able to give people those answers from the sources of the information. And then we we're going to have like news and stuff on there. And we do a podcast on there where we try to
+[47:27] bring um people who work at YouTube together with creators to talk about like the stuff that we're launching.
+[47:32] Yeah, I love it. So we'll make sure that that's linked up in the show notes and then if people want to connect with you, follow you, where can they find you?
+[47:37] Yeah, I'm I'm Renee Richie on all the things.
+[47:39] Yeah, Big Media Podcast. Check out uh links in the show notes and smash like if you're on the video version of this.
+[47:47] If you're on audio, rate and review. My name is Sean Kel, your guide to building a profitable YouTube channel.

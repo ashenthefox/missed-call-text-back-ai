@@ -1,0 +1,148 @@
+The Only 4 Ways to Make Money with AI in 2027 (For Beginners)
+Source: https://www.youtube.com/watch?v=sAo4Ind8REw
+Status: collected
+
+[0:00] Imagine this. You're scrolling YouTube.
+[0:02] You're saving 50 to 60 videos about side hustles. You're dropping them into a folder for later. And what happens? That folder just sits there collecting dust.
+[0:12] And you still haven't made even a single dollar. Now, I know exactly what that feels like. And the most frustrating part of all, you've never needed less to
+[0:21] start. To make 10K a month right now, you don't need an office. You don't need a team or even a camera. And all of that
+[0:29] is because of AI. Now, there are a few niches with a gap in the market right now, and nobody is taking advantage of them, but a small group of creators is
+[0:37] making real money off of that very content. So, why are you still stuck?
+[0:43] Well, because one day you see something talking about drop shipping, the next day it's PDF ebooks, automated cryptobots, or faceless [music] pages.
+[0:52] There's so many ways out there to make money that it's almost impossible not to get lost. And when you have endless
+[0:58] choices, your brain tends to completely freeze up. You end up doing nothing at all. And this isn't just a feeling. Now,
+[1:05] in a famous study published in 2000, two researchers set up a jam table in a grocery store. When they offered shoppers a display with 24 flavors of
+[1:14] jam, tons of people stopped to look, but only 3% of them actually bought a jar.
+[1:19] When they cut those same jars to just six flavors, then 30% of the people who stopped ended up buying the product.
+[1:26] Now, that means that people were 10 times more likely to buy [music] and more choices literally kill your ability to take action. So, look, this doesn't mean that you're doing anything wrong.
+[1:37] [music] You're simply overwhelmed by the options. And the good news is that you've already started on step one, which is understanding what AI can do.
+[1:46] Today, though, we're going to move to step two, picking the one way that you're actually going to want to start.
+[1:52] Now, I'm going to cut all of that noise down to just four things. the four proven ways to make money with AI with
+[1:59] the exact niches where that gap is ranked from worst to best. [music] From needing a business to say yes to an asset that's 100% yours [music]
+[2:08] with the exact pros, cons, and numbers for each. So, there's no BS here. And without further ado, let's get right
+[2:15] into it. So, the number one way is AI ads. Every business gets customers through two doors. either a free organic
+[2:23] content, which we're going to get to in a minute, or paid ads on a platform like Meta. Here's the thing with paid ads.
+[2:30] One ad almost never works. It's like fishing. If you drop in one rod in the lake with one worm, then you've got no idea and no clue really if the fish
+[2:39] aren't biting or if your bait just sucks. But if you throw in 10 [music] rods with 10 different baits, then you find out in 20 minutes what's actually
+[2:48] working. And behind the scenes, ads get tired. When people see the exact same video over and over again, then they
+[2:55] simply stop clicking and the ad gets way more expensive. What Meta's algorithm does is it constantly requires fresh
+[3:02] videos. So why doesn't a brand just make them in-house? Well, that's because hiring an agency costs two to three
+[3:09] grand for every single video. And doing it themselves means buying cameras, studio lights, actors, writing scripts,
+[3:16] and spending all week editing because they need new videos every single month.
+[3:22] Which means that this isn't a onetime gig. It's actually a monthly retainer. Now, here's the simple math behind this.
+[3:28] You deliver three videos a week, which is 12 videos a month. You charge a flat $2,000 a month and that comes out to
+[3:35] around $170 per video for the client compared [music] to thousands from the agency. So to a brand spending $20,000 a
+[3:43] month on Meta, paying you 2K for 12 tested videos feels like a no-brainer.
+[3:48] [music]
+[3:49] Five clients at $2,000 is $10,000 a month. And that is your entire goal. But the obvious question is, how do I find
+[3:58] clients? [music] And here is a super simple solution. You simply open up the meta ad library. We look for two simple
+[4:06] things. First, we want to make sure that the ad has been running for 60 days or more. That means that these guys have real cash to spend on ads. And second,
+[4:14] we want the ad to look bad. A flat, boring photo with zero motion. We want to grab their email from their website.
+[4:22] And here's the secret to actually getting hired. It's called the free sample method. You never want to send an email asking for $2,000. And don't send
+[4:30] a portfolio link. You want to take their product photo, make one or two clean AI video ads for free, send them over, and
+[4:38] only talk about money after they've written back. And here's a real email thread with a real client that I actually closed. Feel free to pause and
+[4:47] screenshot it, or you can find the full thread in the description below. The next logical step is to show you how to actually make them. I open Claude, and
+[4:55] this here is Fable 5.2 connected to Higsil. I drop in the brand's flat photo and ask it for a few video ad variations. Claude will write the
+[5:04] prompts, then run them in Higsfield, and the videos will ultimately come back here in my chat. All the prompts and workflows that I used are down in the
+[5:12] description below. And when you make your variations, you only want to change one thing at a time. [music] If you change the hook, the actor, and the
+[5:19] offer all at once, then it's really hard to tell what makes people actually click. So, here's the four things that
+[5:25] we test first. First is the hook. We want the first three seconds like an aggressive zoom versus a fast text
+[5:33] flash. Second is the format. [music] We want an AI creator talking to the camera versus a clean product demo. Third is the angle. So we want to be solving a
+[5:42] meaningful problem versus showing a fivestar review. And [music] fourth is the offer. We want something like a BOGO badge versus free shipping. Now look at the differences of those side by side.
+[5:53] On the left is their boring photo that everybody scrolls past. On the right are our high energy AI video variations. It
+[6:00] costs about.7 cents in credits to make [music] this kind of ad. And we don't promise crazy sales numbers upfront. We
+[6:07] simply let the test do the talking for us. Now, the client runs the two free videos. A few days later, you ask them
+[6:14] for a screenshot from Ads Manager to see how many people watched past the first 3 seconds and to understand how cheap the sales were. So, you'll drop that
+[6:22] screenshot into the same chat and Claude will read the numbers and tell you which video [music] won. And when one of your videos wins, don't start over. You keep
+[6:30] that winner and next week you ask Claude for three new variations of that exact video. And that's [music] why the client is going to keep paying you every single
+[6:39] time. Now, here's the exact message to send. Again, feel free to pause and screenshot it or simply copy it from the description below. Now, looking at our
+[6:47] ranking table, it's going to give you the predictable monthly income. The hard part here is getting a business that already pays for ads to reply. It's the
+[6:56] hardest yes on this list, and you need to understand basic ads. The next one gets a yes way faster because the result
+[7:02] is visible in 1 second. Method two is content makeovers for Airbnb and local [music] businesses. Now, think about how
+[7:10] you typically book an Airbnb. You're going to scroll through the listings, and when you see an apartment that has terrible yellow lighting or dark, blurry
+[7:18] photos, you almost always skip it instantly. And ultimately, more clicks means more bookings and people click on
+[7:25] photos that look good. It's the same thing with real estate agents, small hotels and restaurants. [music] They sell to their clients in the world
+[7:33] with pictures, but hosts don't have the time or the expertise to fix them because they're busy cleaning, managing guests, and dealing with regular
+[7:42] maintenance. They don't have time to hire an expensive photographer. So, here's the offer that I propose. a $500
+[7:49] flat package that gets somebody 15 upgraded photos plus one clean video walkthrough tour for their social media.
+[7:57] Now, 20 of those clients at 500 bucks is $10,000. And here's the simple pitch. In New York, an apartment goes for around
+[8:04] $200 a night. So, if better photos bring in just two or three extra nights, then a $500 package has already paid for
+[8:12] itself. So, for the host, this ends up being a no-brainer. And that's at New York prices. In a smaller city, it does
+[8:19] take a little bit longer. Now, big warning. Do not message hosts inside of the Airbnb app. Airbnb hides their contact info, and sending cold pitches
+[8:28] inside of a chat breaks Airbnb's rules and can ultimately get your account fully suspended. Go to Google Maps instead. You're going to want to look
+[8:36] for rental property management companies, local real estate agents, and boutique hotels. And we're going to use the same exact free sample trick here.
+[8:44] So, we grab two or three of their worst photos. upscale them with AI and email them to the vendor. And let me show you
+[8:51] exactly how I made the before and the after. Now, it's going to be the exact same setup. We'll use Claude connected to Hixold. You drop the raw photo into
+[8:59] Claude and ask it to fix the lighting, bring in soft daylight from the windows, and make the colors pop. The place goes from looking like a cheap motel to
+[9:08] something that you actually want to stay in. Then you ask it to turn those photos into a smooth video tour. Now, there is
+[9:15] one strict rule here. You don't want to invent stuff that isn't there. So, don't [music] add things like a pool if there's no pool. And make sure to watch
+[9:23] out because AI loves to sneak in a nicer view or extra furniture on its own unprompted. So, you always, always,
+[9:31] always want to check the result against the original. Now, I let Claw do the first pass. I compare every result to the original photo, and I flag anything
+[9:39] that wasn't [music] there. And then, I go to the client myself. The second a guest shows up and realizes that [music] it's fake, the host is going to get hit
+[9:47] with a one-star review and Airbnb can ultimately refund the guest and take away the revenue from the client. So, you want to make sure that the lighting
+[9:55] and the angles look great, but that you don't lie about the quality of the apartment. [music] Now, I tested this by sending five free samples to local
+[10:03] rental companies. Two of them wrote back within a single day because when an owner sees their own property looking twice as good and twice as expensive,
+[10:11] they get it immediately. Now, on our ranking table, this is going to get the fastest yes on the entire list. But the downside is that it usually is just a
+[10:19] one-time job. [music] So, to make 10K every month, you're going to need 20 new clients every single time, unless you sell them on something like monthly
+[10:28] recurring short videos. But in both of these, somebody has to say yes. What if nobody has to approve anything? Method
+[10:36] number three is the Tik Tok shop with AI video. Now, this is the creator affiliate model. With something like Tik Tok shop, you don't buy inventory, you
+[10:44] don't pack boxes, and you don't deal with customer support. You post short videos showing a product, you tag that product, and when somebody buys, the
+[10:53] seller ships it, and [music] you get a cut of the sale. Before, you had to wait weeks for samples to arrive in the mail and then film the video yourself.
+[11:01] [music] But now, you can generate the entire video straight from product photos using [music] AI. Now, there are real accounts today pulling in over
+[11:10] $45,000 in sales over 30 days doing purely this through the Tik Tok algorithm. [music] At a 15% cut, that's
+[11:17] about $6,700 for an individual creator. So, here's the math for $10,000.
+[11:24] Say the product is 30 bucks and your cut is 15%. That's $4.50 per sale. So, to hit 10K, you need about 2200 sales a
+[11:33] month or around 74 sales a day. Now, from your first video, that's probably not happening. This is a [music] volume
+[11:40] game. You post two to three videos a day, and most of them, frankly, are going to flop. So, you're looking for the one that doesn't. And that's why I
+[11:48] don't prompt clip by clip. One message to Claude with the same product, three hooks. Hickfield is going to send you three videos back. So, to start, join
+[11:57] the Tik Tok shop affiliate program. Rule number one, never guess what's going to sell. So go back to the marketplace and look for products that already have
+[12:05] thousands of sales and lots of videos from other creators. Demand is already proven, so don't waste time testing random [music] stuff. And here's the
+[12:13] workflow. Grab product photos straight from the listing. Drop them into Claude and ask for a clean problem to solution clip or a product showcase. And in that
+[12:22] same message, ask for three different hooks for the same product just like we did with the ads. I mean, hook one is something like if you clean your desk
+[12:29] like this, then [music] stop. Hook two will be this gadget has over 10,000 sales and here's why everybody's buying.
+[12:37] And hook three will be here's a $15 fix for a messy desk setup. All three hook templates are in the direction that
+[12:44] feels right. So we just want to swap in the product. Now two quick rules. The product has to look like the real thing
+[12:52] and you always have to check the AI generated content box when upload. Tik Tok requires it and unlabeled AI videos
+[12:59] can get taken down super quickly on our table. The plus here is that you don't need any clients, [music] but the downside is this whole time you're
+[13:07] building somebody else's business. You don't own the product and when the hype ends, the money stops. The last one is the slowest and it's the only one where
+[13:16] the asset is yours. Method number four is faceless YouTube automation. YouTube doesn't pay you for views. It actually
+[13:23] pays you for who watches. And that concept is RPM. How much you make for every thousand views. Look at these two
+[13:30] faceless YouTube channels. Hamesh Hotter makes videos about investing and Pi makes videos about dark mysteries.
+[13:37] They're almost the same size at around 400,000 subscribers each. And it's almost the same views in the last month,
+[13:44] about 3.6 million each. But according to Vid IQ estimates, the Finance channel makes around $21,900
+[13:51] a month, whereas the Mystery Channel is making only $10,00.
+[13:56] So it's the same views, but more than double the money. That's RPM and the power of the right faceless niche. Now, the best niches, head and shoulders
+[14:05] above the rest, are finance, tech, [music] and education. Pick the right niche, and every view can be worth two
+[14:12] to three times more than in the wrong niche. Now, let's look at what it actually takes to get paid by YouTube.
+[14:18] You need 1,000 subscribers, 4,000 watch hours in a year, [music] or 10 million shorts views in 90 days. Now, 4,000
+[14:26] hours is 240,000 [music] minutes. On a 10-minute video, that's around 24,000 full views, but nobody ever actually
+[14:34] watches the full video. [music] So, even on this channel, people watch about 4 to 5 minutes of a 20-minute video. So, in
+[14:41] real life, it's more like 50 to 60,000 views. Now, compare that to shorts. In US heavy niches, shorts pay around 33
+[14:49] cents per 1,000 views. So, you still need roughly 30 million views to make $10,000 from ads. And that's why we bet
+[14:57] on longer videos in higher paying niches, plus selling our own products. Now, watch just how fast this can go.
+[15:04] This is literally my favorite part. I dropped just a single sentence into Claude Fable 5.2 two, running our custom skill on top of Hicksfield. And I'll
+[15:12] give it a topic like how payment processors [music] secretly move money across borders. And the skill builds the entire script with micro hooks, scene
+[15:21] bycene storyboards, and clean visual prompts that are ready to render. And here's what comes out on the other end.
+[15:28] Now, one quick rule, [music] YouTube does not punish you for using AI, but what it does do is demonetize you for mass-produced [music] repetitive
+[15:36] content. So, here's the part that I still do myself. The skill and the prompts that we use are linked in the description below. Once your channel has
+[15:45] viewers, you make money in four [music] ways. One, gigs from other creators, so people will see your videos and pay you
+[15:52] to [music] make theirs. Your channel becomes your portfolio. Two is sponsorships. Brands are going to start paying around 10K [music] subscribers.
+[16:01] Three, YouTube AdSense. It's monthly ad money that goes straight into your bank account. and for your own product. It's
+[16:09] a link to something like a digital tool, a guide, or a template that sits in the description of your videos. Looking at
+[16:15] the table, there's no clients, no asking for permission, and the asset is 100% yours, and it has the highest ceiling on
+[16:24] this entire list. That's why it's last tier, because it's ultimately the best of the four. Now, the catch is that it takes the most patience [music]
+[16:32] before your first payout. So looking at all four together, can you hit 10K next month? The honest truth is probably not,
+[16:41] right? We need to be transparent with ourselves. AI takes away all the cameras, the studio, and the team, but making real money takes consistency.
+[16:50] [music]
+[16:51] The tools here that I've described certainly make it fast, but you still need to do the work. [music] And are you ultimately not sure about each one?
+[16:58] Well, here's the shortcut. Do [music] you want to make steady money every single month? then your answer is AI ads. Do you need the fast first yes?
+[17:07] Then it's something like Airbnb and hotels. Do you hate pitching clients?
+[17:11] Well, then go to Tik Tok shop. Are you patient and do you want something that's 100% yours? Then pursue faceless [music]
+[17:18] YouTube. So, pick one single way today and take just that first baby step before you go to sleep tonight. If you
+[17:25] picked AI ads, open the meta ad library and find one brand that's running bad ads. If you picked Airbnb, find three local listings on Google Maps and clean
+[17:34] up their photos. If you picked Tik Tok shop, then find one trending product with lots of sales. And if you picked Faceless YouTube, then connect
+[17:42] Hicksfield to Claude and run the skill on just one topic. [music] And whichever one of these you picked, it's the same setup. Claude Fable 5.2 connected to
+[17:51] Hicksfield. As always, the link is in the description below. So, do just that one thing tonight. And you're not the
+[17:59] person with 50 saved videos in a folder anymore. You're the person who actually started. So, drop a comment below. Which
+[18:06] of these four methods are you most excited about starting today? Everything that we used, the tools, the skills, and the prompts, [music] it's all linked in
+[18:14] the description below. So, as always, please subscribe, pick your path, and I'll see you guys in the next one.

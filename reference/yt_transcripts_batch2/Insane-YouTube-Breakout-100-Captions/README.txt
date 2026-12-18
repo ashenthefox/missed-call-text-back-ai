@@ -1,0 +1,2 @@
+Original search: insane youtube massive breakout blow up channel.
+100 exact requested URLs checked. 53 available caption tracks (7 reused from earlier archives), 47 unavailable. One music-heavy track has possible song lyrics omitted; original time positions retained. Some search results were off-topic and retained because they were part of the requested list. No audio speech recognition was performed. Captions may contain automatic-caption errors.

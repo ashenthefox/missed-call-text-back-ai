@@ -1,0 +1,7 @@
+How I made an AI Lo-Fi Music Channel in Minutes!
+Source: https://www.youtube.com/shorts/h9_3jT4KbI4
+Status: collected
+
+[0:00] Did you know that if you open chat GBT and ask for 100 unique prompts for loi songs, grab those prompts and then put them into this Google spreadsheet.
+[0:08] Connect that Google spreadsheet to this make.com automation. Then connect the automation to Sunno AI which generates the music. Then you'll have a YouTube channel fully managed by your AI agent.
+[0:19] This is just a preview. The full step-by-step drop soon. Lock in your spot from the link in bio before it's gone.

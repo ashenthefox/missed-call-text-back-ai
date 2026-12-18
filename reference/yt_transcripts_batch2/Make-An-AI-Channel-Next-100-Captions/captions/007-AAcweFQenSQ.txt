@@ -1,0 +1,54 @@
+Claude Finally Makes Viral Rick's Clips Shorts Easy (FREE Skill Tutorial)
+Source: https://www.youtube.com/watch?v=AAcweFQenSQ
+Batch position: 7
+Original rank: 57
+Status: collected
+
+[0:00] These two shorts were made with Claude and one free skill. Last time I gave that skill away for free, and people went crazy over it, but a lot of you
+[0:09] asked the same question. How do I actually use it? So, today I'm making that wish come true. I'll show you exactly how to use it. From the download to your first finished short, no coding.
+[0:20] Claude runs every script for you. Here's what people said after trying it. One person wrote, "I've watched like 20 videos researching this and this was the
+[0:29] best one." Another said, "This is a huge help for my content because I'm trying that same style. Someone even changed the code, so it works on Android." And
+[0:38] on Gumroad, it's rated 4.8 out of five from 49 ratings. One review just says, "Wow, thanks for saving a year." So, why
+[0:46] does this work? Most people just ask an AI to make a cartoon and get something that looks like everyone else's. This skill is different. It's a full
+[0:55] pipeline, not one prompt. The [snorts] camera rules, the lighting, the character style, the story formula, all written down so Claude follows them
+[1:02] every time. So, you're not starting from zero. You're starting with a system.
+[1:07] Here's what's inside the zip. Blender scripts that build the world. Ships, harbors, sky, and light. Character tools that draw the flat cards with every pose
+[1:15] and face. A one-take scene with all the camera moves. Post tools for the color grade, captions, sound effects, and the mix. and the story formula. So, every
+[1:24] script has a hook and a twist. Now, here's what you need. Claude on a plan that supports skills. The Claude desktop app because that's where Blender
+[1:32] connects. Blender, it's free. And a computer that can render vertical video, a gaming graphics card helps a lot. [snorts] Step one, get the skill.
+[1:41] Comment skill under any of my videos and I'll send you the link. Or grab it straight from my Gumroad. It's free, so just enter zero. You'll get one zip
+[1:49] file. Don't [music] unzip it. Step two, open Claude and go to settings. Under capabilities, turn on create and edit
+[1:56] files. Skills need this to run their code. Without it, nothing works. Step three, upload the skill. Go to
+[2:03] customize, then skills. Click the plus, then create skill, then upload a skill.
+[2:09] Pick the zip you downloaded. It shows up in your list. Make sure it's switched on. If the upload fails, upload the zip itself, not the folder inside it. Step
+[2:18] four, connect Blender. In the Claude desktop app, go to Customize, then connectors. Search for Blender and add
+[2:25] the official connector. Then install the Blender add-on it links to inside Blender. Keep Blender open while you work. That's how Claude builds your
+[2:33] scene. This only works in the desktop [music] app, not in the browser. Step five, your first prompt. Start a new chat and tell Claude what you want. Give
+[2:42] it a true story with one move that looks like a mistake. Claude writes the script using the story formula. Read it. Change
+[2:49] anything you don't like, then tell it to go. Always check the facts. Claude can search the web, but you're the one
+[2:55] posting it. Step six, the voice. Connect 11 Labs the same way, and Claude makes the voice for you, or record it yourself
+[3:03] and send Claude the file. Every scene gets timed to that voice, so get it right before anything else. Step seven,
+[3:10] let Claude build it. It draws your characters. It builds the world in Blender and it plans one continuous camera move from the first line to the last. This [snorts] part takes a while.
+[3:20] Let [music] it work. Step eight, check the stills. Before the full render, Claude shows you a still of every shot.
+[3:27] This is where you fix things. Be specific. The rival is too small. This shot is too dark. A fix here takes minutes. After the render, it [music] takes hours. [snorts] Step nine, render.
+[3:38] Claude renders in chunks, so one crash doesn't cost you everything. Then it adds the color grade, the captions, the sound effects, and the music. And you
+[3:47] get a finished vertical short. Here's what it can make. This is the captain who poured oil on the storm. Every character gets a full sheet. Every pose,
+[3:55] and every face, the captain, the rival, the sailor, and the rowers, all made with the skill. And it's not just ships.
+[4:03] Here's one about two doctors. Same skill, a different story, a different world, and different characters. Here
+[4:09] are three prompts you can copy. One, to start, [music] use the Rick's clip skill. Find a true story where a strange decision turned
+[4:17] out to be smart and write [music] the script first. Two, to fix. Shot five is too dark and the hero is too small. Fix only those shots and show me new stills.
+[4:28] Three, to finish. Render the full video in chunks. Add the captions and music and give me the final file. Pause [snorts] the video and copy them or grab
+[4:37] them from the description. A few tips that make a big difference. Keep [music] it bright. Dark scenes look cheap on a phone. Make the rival big and clear in
+[4:46] the frame. Every character who talks should move their mouth. End on a line that runs straight back into the first one. And [music] write your title like a
+[4:54] question people need answered. Now, your questions from the comments. Can you make your own videos with it? Yes.
+[5:01] That's the whole point. Your story and your characters. Does it work on a phone? No. Blender runs on a computer, so you need one. Do you need a paid
+[5:09] plan? Skills work on the free plan, too, but you'll hit the limits fast. A paid plan is a lot smoother. Can a normal laptop handle it? Yes, it's just slower.
+[5:18] Render a short preview first and see how long it takes. Three problems you'll probably hit. One, Claude says it can't connect to Blender. Open Blender and
+[5:27] start the add-on again. [music] Two, Claude doesn't use the skill. Just tell it use the Rick's clip skill. Three, the
+[5:34] render is too slow. Ask for a fast preview first, then the full quality render. Now, be honest with yourself.
+[5:41] The skill gets you about 60 to 70% of the way. The rest is you tweaking shots until they feel right. And please make
+[5:49] your own stories and your own characters. Mass-produced copies get punished. Original work doesn't. After you post, watch the first two days. If
+[5:58] people leave in the first few seconds, the hook is the problem. Ask Claude for three new hooks. Pick the best one and use it on your next short. One [snorts]
+[6:05] short a week made properly beats 10 rushed ones. If you get stuck, ask Claude what went wrong. It can read its own errors. The link is in the
+[6:14] description and it's free. Make one and tell me in the comments which story you picked. I'm Ben. This was Ben Explains.
+[6:20] Now go make your first one.

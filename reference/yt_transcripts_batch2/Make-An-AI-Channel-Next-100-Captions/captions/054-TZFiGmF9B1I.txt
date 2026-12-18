@@ -1,0 +1,108 @@
+Build a Faceless Youtube Channel with ChatGPT (Youtube Automation)
+Source: https://www.youtube.com/watch?v=TZFiGmF9B1I
+Batch position: 54
+Original rank: 104
+Status: collected
+
+[0:00] Building a faceless YouTube channel used to mean writing the script, recording the voice over, sourcing the footage, [music] and editing it all together.
+[0:08] Every single upload over and over and over again. But you can build videos and thumbnails like this in two easy steps.
+[0:17] Chad GBT studies the reference videos.
+[0:20] It makes the style decisions. It generates the finished video. It even makes the thumbnail. No editing software
+[0:27] and no team. In today's video, I'm going to show you how to use reference videos plus a single prompt and turn that into
+[0:35] a finished video with one MCP connection live right now. Nothing pre-made. Three times, three completely different
+[0:43] styles, thumbnails included, and at the end, a shortcut most people are going to want instead. All right, let's get into it.
+[0:56] First, we need to connect Higsfield to Chad GPT. So, why are we even using this integration? Well, Chad GBPT can write,
+[1:05] plan, and reason, but it can't generate a video on its own. It needs something to produce the actual footage. That's
+[1:13] Higsfield. One platform holding basically every current image and video model. Sedons, Cling, VO, all of them.
+[1:22] Instead of paying for four separate tools and picking one every single time, you prompt one connection and it handles
+[1:28] which model does what. [music] So that's what makes this one conversation instead of five tabs. The link's in the description, so check it out right now.
+[1:38] It takes you straight to Higsfield. The setup only takes 2 minutes and you only do it once. Just go to Codeex, go to
+[1:45] plugins, and search for plugins. You can also click on the link in the description. It takes you straight to the plug-in page [music] and install the
+[1:53] Higsfield plugins and then just sign in with your Higsfield account. That's the entire setup. From here on, JBT and Higsfield talk to each other directly.
+[2:04] No copying prompts back and forth and no switching tabs. And the last thing before we build the model, next to the
+[2:12] message box, there's a pickup 5.6 Soul Terra Luna, then the older 5.5, 5.4. 4
+[2:20] and 5.4 mini. I'm on 5.6 soul because the newer models are the ones that actually reason well. Effort on light,
+[2:29] speed on standard. You don't need to max everything out. Now, here's where it actually gets good before we generate a single video.
+[2:42] There's no point if there's no channel for it to actually live on. So, let's build one. Same conversation, same
+[2:48] connection, nothing new to open. I'm typing, "Give me short oneword channel name ideas for a YouTube channel about
+[2:56] history." And there's the list. I don't need to overthink this. If none of these land, I'll just ask for more. I'm going
+[3:03] to go with this one. Now, the profile picture. Same chat. Generate a simple, recognizable profile picture for my
+[3:11] channel. Something that still reads clearly at a small size. And there it is. Clean one vocal element. Nothing too
+[3:20] busy because this is going to be the size of the actual thumbnail. Banner [music] is next. And I want it matching the exact same colors and style as the
+[3:28] profile picture. So the channel actually looks like one thing instead of five things bottled together. Same chat.
+[3:34] Generate a channel banner matching this profile picture style and colors. There's the banner. Consistent identity.
+[3:41] No design software and no separate tool.
+[3:44] [music] Now, we've actually got somewhere to put what we're about to build.
+[3:52] The reason we're doing this in Chai GBT is because it studies, it reasons, and it makes a decision based on what's [music] actually working in this niche,
+[4:00] not a generic template that looks the same for everybody. Step one, feed it the reference videos. So, step one, I'm
+[4:08] dropping in a handful of reference videos from the channel I want to replicate. I'm not just picking a random channel and hoping it's a good reference. [music]
+[4:16] I'm pointing ChBT at a channel in the niche I want it to be in and asking it actually to analyze it. Here's my
+[4:23] prompt. Study these videos. Break down the hooks, the pacing, and how the script built and tell me what's actually making them work. Hitting enter and hook
+[4:32] patterns, pacing, rhythm, and in 30 seconds, we have a real breakdown. But we're not generating anything yet. Step
+[4:39] two, lock in the style first before we generate a single frame. We lock in the style. So, I'm asking based on what
+[4:47] you've just studied, give me a visual style direction for my channel. The tone, look, format, all of it. And
+[4:55] here's the proposal. Color palette, camera style, pacing. This is where you get a say. If I don't like anything, I
+[5:03] tell it right now, I'm happy with this one, so I'm approving it. Here's why this step matters and why skipping it is the biggest mistake I see people make.
+[5:13] Without a lock style, you might end up with something you never really wanted.
+[5:17] So, it's better to lock it first. Now, everything we generate from here matches. Step three, generate the full
+[5:24] video. Now, for the part you actually came here for. One prompt and Chad GBD plus Hakesfield build the entire video.
+[5:32] scripts, scenes, voice over, visuals, all of it matching the exact style we just locked in. The video we're making
+[5:40] is a 30-cond explainer on how currency works, why a piece of paper has value when the paper itself is worthless.
+[5:48] Simple topic, one clear idea, and perfect for testing whether this thing can actually hold a style across a full
+[5:55] video. And I'm naming the model in the prompt. field will pick one on its own, but I'm asking for seedons 2.5
+[6:03] specifically because it handles motion and scene coherence better than most of the other alternatives. Hitting enter.
+[6:11] And this one takes a minute. It's running in the background, so it's not instant like the image generations are.
+[6:17] And here it is. Watch this. And here's the thing. That's not five clips stitched together. Sedons 2.5 generated
+[6:25] the whole 30 seconds in one pass. one continuous generation start to finish.
+[6:32] And this is the same quality faceless channels are publishing at right now without a camera or an editing timeline
+[6:38] anywhere in the process. This paper is almost worthless. So why can it buy lunch? Because money is a shared
+[6:47] promise. You accept a bill because you trust someone else will accept it later.
+[6:52] Governments reinforce that trust through taxes, controlled supply, and anti-counterfot laws.
+[6:59] Now, watch this because we're not done with this one video yet. I'm typing, "Dub this video into Spanish." That's
+[7:07] the whole prompt. And what's coming back is the same video, same visuals, same timing, new audio track synced to match.
+[7:15] One video, two markets, and I didn't generate anything. Do that across four or five languages. And one video turns into five uploads.
+[7:36] And [music] one more. Right now, this is horizontal 16x9, which is fine for long form upload, but every one of these
+[7:44] should also be a short. So, I'm [music] typing refframe this to vertical for short. And that takes Field's refframe feature. It's not just cropping the
+[7:52] middle out and hoping the subject stays in frame. It's expanding and recomposing for the new aspect ratio. So, what mattered in the shot is still what
+[8:00] you're looking at. There it is. Same video, 9x6, ready for short. Same conversation, one line of plain English, and no editing software.
+[8:11] This paper is almost worthless. So why can it buy lunch? Because money is a shared promise. You accept a bill
+[8:20] because you trust someone else will accept it later.
+[8:23] Now, here's the part almost nobody talks about. The thumbnail. Same MCB connection, same chat. I'm not opening a new tool. I'm not going anywhere else.
+[8:33] I'm just typing generate a thumbnail for this video using the GPT2 image model
+[8:39] matching the style we locked in. And there it is. Same visual identity as the video done in the same conversation in
+[8:48] about 10 seconds. The thing people always treat as a separate job bolted on at the end with a different tool is
+[8:55] actually just one more message in the same chat. Video done. Thumbnail done.
+[9:00] translated vertical cut ready all from one conversation. Now watch what happens when I run this exact same process on a
+[9:09] channel that looks nothing like this one.
+[9:15] Different reference videos this time. A finance breakdown channel. Completely different niche. Dropping the links in.
+[9:22] Same process. Study it. Lock in a style and generate. And the styles coming back. None of the punch emotion from the
+[9:30] first video. That's it. Reading a completely different reference set and landing somewhere completely different on its own. Approving it, generating.
+[9:39] And here's the video and the thumbnail.
+[9:42] Same conversation matching. Look at how different this feels from the first one.
+[9:47] Same exact process, completely different results. That's the whole point. Four stocks can cost the same and still be
+[9:55] four completely different bets. Growth stocks bet on a company's future getting much larger. Value stocks bet that the market price something too cheaply.
+[10:04] Dividend stocks trade some explosive growth for regular cash payments. Blue chips bet on companies with size, history, and staying power.
+[10:16] Last one. And I picked the most different style on purpose. This time it's a history channel. Same three
+[10:22] steps. study dropping the references in lock and the styles that's coming back is fully animated flat illustrated
+[10:31] characters handdrawn textures a completely different visual language from the first two I'm just going to approve and generate and look at that
+[10:39] another video done three videos three styles the same process every single time that's the loop I opened at the
+[10:47] start of the video and that's a closed you wake in Pompei thinking this is an
+[10:54] ordinary day. It will be your last. At noon, the mountain tears open and daylight disappears.
+[11:06] Now, I promised you a shortcut, and here it is. Higsfield has a built-in tool called Higsfield Faceless Studio in
+[11:13] their web app, and it comes with style presets already baked in. So, watch this. Same topic as demo 3, but instead
+[11:22] of studying anything, I'm just picking a preset and hitting generate and 10 seconds done. That's genuinely fast and
+[11:31] the output is clean. The manual route gets you something completely different. Div 19 hours to live.
+[11:40] This ordinary Pompei morning, the green mountain behind your house looks harmless.
+[11:47] less warm bread fill a clay amphora with wine.
+[11:51] Chad GBT studies real videos, reasons about the style and lands on a direction built for that specific niche. Presets
+[11:59] give you a look. Chad GBT gives you a decision. Both are worth having. Use the web faceless studio when you just want
+[12:07] to use one preset style. Use the full build when you want a style that is actually yours. Now that you've seen
+[12:14] both back to back, you know which one fits what you're making.
+[12:22] Before you go build this yourself, a few things to keep in mind. Never publish without watching it back first. You're the editor now, even if you didn't touch
+[12:31] a single timeline. Catch anything off before it goes live, not after. Don't chase whatever is trending this week.
+[12:39] Pick a lane, let Chargbt study within that lane, and let the channel build an identity. Don't reuse the exact same style prompt across every video either.
+[12:49] Let it restudy every so often, because niches evolve, and your visual style should evolve with it. A channel that
+[12:56] looks identical for a year starts to feel stale, even if the content is good.
+[13:01] And don't dump 10 videos out on a day and then disappear. Consistency is what the algorithm actually rewards. And this process makes staying consistent easy.
+[13:12] Use it that way. If you want to try this for yourself, Hicksfield is the tool that actually made all three of these videos possible today. The links in the
+[13:20] description for that, too. If this helped you, subscribe. We're breaking down workflows like this every single week. And I'll see you in the next video. Goodbye.

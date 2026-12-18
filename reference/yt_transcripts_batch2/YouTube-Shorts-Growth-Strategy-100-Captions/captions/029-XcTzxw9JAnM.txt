@@ -1,0 +1,163 @@
+How YouTube Wants You to Make Shorts
+Source: https://www.youtube.com/watch?v=XcTzxw9JAnM
+Rank: 29
+Status: collected
+
+[0:00] Going viral with YouTube shorts has nothing to do with luck and everything to do with strategy. So, if you want to see explosive growth with your YouTube
+[0:08] shorts this year, you need to master these two metrics that YouTube really cares about. So, in this video, I'm going to show you exactly what you
+[0:14] should measure, monitor, and improve to make your shorts go viral. So, whenever you post a YouTube short, is this a problem that you see? Do most of your
+[0:22] shorts maybe look like this where you have like a spike in views at the beginning. It begins to flatline. You maybe get a couple thousand views, maybe a couple hundred. You get your one
+[0:30] subscriber and your 41 cents of YouTube ad revenue, right? So, it kind of is underwhelming and you're like, why did I spend all this time making a short? But
+[0:38] more specifically, you're wondering like about this weird thing at the beginning.
+[0:41] Why does this happen? Right? You get this spike in views at the beginning and then it just completely flatlines. Well, something actually is happening in here
+[0:49] that's really important. And this is called the trial phase. So YouTube is actually testing your video, your short
+[0:56] in the first 24 to 48 hours. And this is an example and a case study of what that might look like in the first day. So we
+[1:04] can see this is a video that I posted on my personal YouTube channel. And within the first hour, we get a little spike in views. It's not much, but YouTube is
+[1:11] testing this with an initial wave of audience. Maybe my subscribers, maybe a few people that don't subscribe to me as well. And that's the first test. And
+[1:19] actually with this video, there was a couple tests. Now, you won't always see two tests in the first, you know, couple days of your video. You might only see one test, but it did send it through a
+[1:28] second wave of testing here at about hour 18 of this video being live. And within the first 24 hours, it did 10,000
+[1:35] views, got 13 subscribers and 36 cents in ad revenue. I'm rolling in it with that 36 cents, let me tell you. But of course, the question is, what is YouTube
+[1:43] testing during this trial phase? Well, they're actually testing two key metrics that we're going to deep dive into this video and talk about how you can improve
+[1:51] them. The first is swipe away rate and the second is average percentage viewed.
+[1:56] These are absolutely the two most important metrics you need to know about if you want your shorts to go viral. So, let's spend some time deep diving into swipeway rate and how we can improve
+[2:04] this metric. So, what even is swipeway rate, right? So, it measures how quickly a viewer is swiping away from your short. And if you're a Tik Tok user, if
+[2:12] you use Instagram reels or even YouTube shorts, you've you've done the doom scroll, right? Where you're sitting there, you're going through video after video, but YouTube is actually measuring
+[2:20] all this data. So if you are presented with a video in front of you, and within like a second you decide, ah, no, this video is not for me, and you swipe away,
+[2:27] that is the swipeway rate. So you want a low swipeway rate percentage. If too many people are leaving within the first two to three seconds, YouTube is going
+[2:35] to stop pushing that video to the broader YouTube community and your short is not going to pick up any steam. If you have a high swipeway rate, meaning a
+[2:43] lot of people are swiping away from your video and not choosing to watch it, you have a very, very low chance of virality. Now, here's a couple examples of some swipeway percentages. So, on the
+[2:51] left side here, we have what I call like the icebergs. You see the icebergs over here? It's cold. You don't want to see these percentages. Over 52% of people
+[2:59] are choosing to swipe away. So over half of people when they're presented with that short are like, "Nah, this short's not for me. I'm going to swipe away to the next one." On the inverse though,
+[3:07] these fire emojis over here, this is a fire swipeway percentage. Over 72% of people are choosing to view and only 28%
+[3:17] are choosing to swipe away. So ideally, you want low swipeway rates that are going to increase your chances of virality. A basic rule of thumb here. If
+[3:24] you can get 70% of people to view your short instead of swipe away, so keeping that swipe away below 30% is going to be really helpful. A quick word from
+[3:32] today's sponsor, Riverside. Riverside is a platform that lets you capture studio quality content from anywhere. I'm literally recording in my home office
+[3:41] right now and my kids are going crazy downstairs. And this still all looks and sounds really good because Riverside can record up to 4K video with uncompressed
+[3:50] audio. It's also super easy to record and collaborate with guests. They don't need to download any apps. They can just tap a link on their browser and then
+[3:58] they instantly are ready to start recording. One of my favorite features is the separate audio and video tracks for each speaker. This is a lifesaver.
+[4:07] If your guest's dog starts barking or their kids start running in, you can actually just mute their audio track in particular without messing up your
+[4:15] audio. And Riverside doesn't just stop at recording. It also has a very easy built-in editing workflow that's flexible and really fast. You can even
+[4:24] edit by deleting words in the transcript, and the video will update automatically. Plus, right after recording, you can generate captions and
+[4:32] clips optimized for YouTube shorts, Tik Toks, and Instagram reels, all directly in the app. It's the ultimate all-in-one
+[4:40] tool for content creation. And so if you're a creator or business owner at any stage who wants professional quality without the headache, you've got to
+[4:48] check out Riverside. So if you want to give it a try, go ahead and visit the link down in the description and use code think media at checkout to get one
+[4:55] month free of their pro plan. Now that brings us to the second very important metric, which is average percentage viewed. And basically average percentage
+[5:03] viewed or APV as the abbreviation would be is pretty straightforward. It's how much of your short people are actually watching. And YouTube specifically wants
+[5:12] them to watch 80% or more of the total runtime of that short. So if viewers are not sticking around for long enough, YouTube's just going to decide this
+[5:20] short is not engaging. It's not retaining people's attention. And that's like the number one goal of YouTube.
+[5:25] They want people to spend time on the platform. So if they're only watching like a few seconds of your video, YouTube's not going to serve up that video to many more people. We do have a
+[5:33] couple examples we can show you. The iceberg's return on the left side. This is numbers we don't want to see, right?
+[5:39] We don't want to see a 52% average percentage view. That means they're only watching about half of our short and then they're swiping on to the next short. We don't want to see that. On the
+[5:48] inverse though, look at the fire emojis are back. We got a 95% average percentage viewed. So, if the average view duration, you can see right here,
+[5:55] is 26%. That means that this video's total runtime is probably only about 27 seconds or 26 and a half seconds and
+[6:04] they're watching almost the entire thing. Now, we can look at this data all we want, but there's no better way to learn than looking at some successful short examples and learning from those.
+[6:11] So, let's take a look at this one right here from the main Think Media channel.
+[6:15] This short got 4.8 million views, got us 4,000 subscribers and a couple hundred in ad revenue. But, let's check it out.
+[6:22] Have you guys heard of that channel, Dad? How do I do you guys know how many subscribers he got in his first month? 1 million subscribers in his first month.
+[6:28] The guy's in his mid-50s. So, he says, "Today, I'm going to show you what to do if you have a leak in the plumbing." What a sweet man. I love this man.
+[6:35] Secretly, I have no clue how to fix my plumbing when it leaks. Other people need to watch this as well. Cool. For that, the mission is more about I wish I
+[6:44] had a father like him growing up that taught me how to do this, right? People connect with that. People connect emotionally to a mission.
+[6:50] I love this short. I think it's a great example of different tactics you can apply like split screen effects or captioning or an engaging story. So,
+[6:57] there's reasons why, and we'll talk about those in just a few minutes as to why this video went viral. But we can look at those back-end analytics and see
+[7:04] it's got a 98% average percentage viewed as well as only a 25% swipe away rate.
+[7:10] Here's another example from my personal channel that did 220,000 views and got me a couple hundred subscribers. And this is also like a different style.
+[7:18] It's more of like a joke. This video is a joke, by the way. I don't actually need to bring this many cameras to a wedding, but you'll see. These are all
+[7:26] the cameras I have to bring for a wedding. Instax Mini because I mean, come on, it's a wedding. The Sony A1 because I want the best for my clients.
+[7:32] Full-size Instaxs because widescreen rules. RX100 for super high frame rate.
+[7:36] An EX6 because I need a camera for YouTube reviews. Another Instax because these things are so unreliable. A Super Eight film camera because clients think it's cool. A backup Super Eight because
+[7:44] these are also unreliable. An A6000 for the Grimsman that thinks he's a photographer. A full-size VHS camera because I can charge more. And whatever other cameras will fit in my bag.
+[7:53] Honestly, I usually only bring like two or three cameras to a wedding at most, but I just thought this would be a funny concept and would drive retention, and it absolutely did. Average percentage viewed, 96.5%.
+[8:04] And again, we're right around the same swipeway percentage with only 25% choosing to swipe away. Here's one more example from one of our Video Ranking Academy students. Her name is Deianne.
+[8:13] And if you did not know, we actually have an online course called Video Ranking Academy where we teach you the best strategies for growing on YouTube
+[8:20] and monetizing your channel and having a sustainable business model. And if you're curious about joining other creators like Deianne in our video ranking academy course, you can check
+[8:28] out thinkv.com or I'll also link it down in the description below so you can check that out.
+[8:33] I love a good whitening toothpaste and I have my Philips Sonicare toothbrush. So let's see a little before and after.
+[8:42] All right. What do you think? Actually, it does look whiter. That's pretty awesome. Plus, I like the taste of it.
+[8:49] I'm not a big super mint person, and this one's like a light mint flavor. So, I like it. I think you're going to like it, too.
+[8:56] I love this short from Dan because it is so simple. It's just her kind of brushing her teeth, but it did 80,000 views, which is above her channel
+[9:03] average in terms of shorts views. So, the question is like, why did this short perform well and other shorts don't necessarily perform well? Well, for her,
+[9:10] there's these three reasons that I could identify, and we're going to deep dive into some of these strategies here in just a minute. But some quick things about Deian short here is that it does show like this transformative piece.
+[9:21] There's a before and after. She starts brushing her teeth with the whitening toothpaste and then she smiles and you see like her super bright white smile.
+[9:30] So, it like establishes that authority figure too of like, oh, she actually has really white teeth, so maybe this whitening toothpaste does work. It gives
+[9:38] you that reason to stick to the end too because you want to see that transformative piece. And it also speaks to the common pain point of everybody
+[9:45] wants brighter teeth. And I think Deian's like target audience is like maybe like anti-aging women in their like 30s, 40s, 50s around there. So that
+[9:53] is a pretty niche audience. But the beauty of this reel is everybody wants wider teeth. So this speaks to both men and women alike. Like I'm a man who's 29
+[10:01] years old. I'm not her target audience at all. But I still find this short interesting because I want wider teeth.
+[10:06] Like, who doesn't want a nice bright smile? Now, somebody we've had on the podcast before is named Brendan Kaine, and he's a social media strategist, an
+[10:13] author, and content creator himself. And he would classify this in his book, The Guide to Going Viral, as what's called the generalist principle. So, this is
+[10:22] making your content universally accessible, capturing the attention of the broadest possible audience. And we think Deian did this so well right here.
+[10:30] And this is something that you got to think about for your shorts as well. I know something we teach at Think Media here is to like niche down, answer specific questions for exactly who your
+[10:39] target audience is. And while that is still a winning strategy, especially for YouTube long form, if you want to succeed and have shorts that go mega
+[10:46] viral and do hundreds of thousands or millions of views, you have to apply this generalist principle and make your content more accessible to people from different demographics and niches, etc.
+[10:57] So, a challenge for you if you want to make your shorts go viral is how can you make a short with the broadest possible appeal that's still going to honor and resonate with your core audience? That
+[11:06] is the perfect type of short for you to make on your personal channel. Now, those are some great examples, but I do want to dive into some more strategy and growth tips for shorts with specific use
+[11:14] cases for how you can improve some of these swipeway rates and average view percentages that we're talking about.
+[11:20] So, some common causes though of a high swipeway rate are these things. You might have a weak hook. Like your first one to two seconds of your short is just
+[11:28] not engaging. Maybe you have like a bunch of dead space at the beginning and it's not very snappy. So hooks are so vitally important. Like that first
+[11:36] second, first one to two seconds is essential for getting high views. It also might be confusing or like lacking clarity. And I see this especially with
+[11:44] like people who repurpose podcast episodes. They'll like repurpose a portion of the episode that really needs context in order to understand what's
+[11:52] going on, but they'll just like repurpose a random section and it's a little bit confusing. Those kinds of videos often lead to pretty high swipeway rates. Also, your short just
+[11:59] might be a little bit low quality, like you didn't film on a high quality phone or camera, or your resolution is poor, things like this, or the audio sounds really bad. Those could be indicators.
+[12:09] But a little note here is it's not always an indicator of like downward or poor performance if you have a lowquality short. If your story is
+[12:16] really good or it's like a crazy like news clip or something, those shorts can still go viral. But oftentimes we'll see people just make videos in their home and the lighting is really bad and it
+[12:24] just looks pretty grainy. So that could be an indicator as to why your swipeway rate is high. Now, if you want to improve your swipeway rate, here are some things you can do. Think about the
+[12:33] first frame of video. Is your first frame interesting? Is it visually pleasing? Is it funny or strange? Like look at this first frame of this short I
+[12:41] found over here to the right. There's like a nurse hugging a tree and then it says up top like I looked outside to find my dad trying to save his favorite
+[12:48] tree from a windstorm. It's like this is a very weird situation. Like why is this guy in his scrubs and he's holding on to a tree in a windstorm? Like is the tree going to fall on him? This is very
+[12:57] interesting. It's like I want to keep watching this video and you can see hundreds of thousands of likes, millions of views, lots of comments. So this is a
+[13:05] winning first frame. Some other first frames that I found interesting over here on the left is like putting a 360° camera on a leaf. Like that's a weird
+[13:13] idea. Like what actually happens when you do that? Like does the leaf look like it's just floating all around in the air? I thought that was kind of interesting. The middle one here is
+[13:21] fascinating. It's got a little title card up top that says engineer built himself a bionic hand after losing four fingers. And right now it's just showing
+[13:29] the back side of the hand, but you sort of want to like you want to know what happens. Does he flip the hand over? And like are his fingers really missing? It creates curiosity and a desire to watch
+[13:37] till the end of the short to see how this all unfolded. And then the one on the right is just a farmer who's going to mow some grass, but it is just like visually pleasing to see like you're in
+[13:46] the middle of the action right now. A little bit of the grass is mowed so far, but not the entire thing. So, I want to see like how does he actually go about
+[13:54] mowing this whole thing. It's almost like there's a timer on screen, but the timer is like the grass and you want to see the entire grass get mowed. So,
+[14:01] these are three really interesting first frames of video and you can think about how you could make your first frame of content interesting and compelling to
+[14:09] drive better swipeway percentages. And then, of course, there is the hook.
+[14:12] Like, how did you hook the viewer into getting them interested in watching your video in the first place? And I have a few examples I do want to show you right here. So, let's watch this video. And
+[14:21] we're just going to watch like the first two seconds of these videos to show you how these videos were successful.
+[14:29] And boom, that's the hook. It's two seconds in length and there's literally a lion jumping on top of a man and it's like what just happened? Is this dude
+[14:36] gonna get eaten? Is he gonna die? Like what's going on? But if you let this video play out, you'll actually see that this is a story of a man who raised this
+[14:44] line up since it was a young cub. So there's a story, there's an emotional element here. So this video did really well and it has a great hook. Our second
+[14:51] example is for a university that I actually work for and we produced this short that did a couple million views and let's watch the hook together. Why were there even Confederate monuments?
+[15:00] Were those all erected by the South in order to celebrate their lost cause?
+[15:04] So really the hook there is like why were there even Confederate monuments?
+[15:08] And people from all walks of life, not just historians, but anybody who like has a basically a high school education who's learned about the Civil War would
+[15:15] be wondering, yeah, why are there Confederate monuments? It is kind of a weird thing. Like why do they exist? And so in this episode, we were interviewing
+[15:22] a historian who walks through the actual reasons as to why these Confederate monuments were there in the first place.
+[15:27] So it's a minute long short and got a really good average percentage viewed and swipeway rate because of a compelling hook. This last example I think is hilarious. It's literally just
+[15:36] seven dogs getting ready to jump out of a plane. And that is literally all the hook is. It's just these dogs like they're right there. Are they actually going to jump out of a plane? I have to
+[15:43] know this. Like I I need to know. Do these dogs jump? So, those are all examples of shorts that actually performed really well and had low swipeway rates. Now, let's look at some
+[15:52] ways we can improve our average percentage viewed. So, this really is first and foremost just weak storytelling. So, there's no clear payoff potentially in your video. Like,
+[16:00] nobody knows why they're watching. They maybe watch four or 5 seconds and there's no payoff. There's maybe too much dead space or no pattern
+[16:07] interruptions. Like, there's no B-roll or no text coming on screen to sort of keep the viewer engaged. Additionally, you might not have captions on your
+[16:15] screen. And it's really important to know that 60 to 85% of viewers who watch shorts are watching vertical video without the sound on. So, if you're not
+[16:24] having captions on your video, you're missing out on like 60 to 85% of the population who wouldn't even know what's happening because they don't have the
+[16:31] captions available to them to view. And third, you might have also poorly formatted the video for vertical viewing. And maybe you like repurposed a
+[16:38] horizontal video for vertical. And here's an example on screen. My kids love these YouTubers, good news guys.
+[16:45] It's like Bible stories for kids. But you can see over here like they put like goodnewsguys.com down below where like their title card and the subscribe
+[16:52] button is. You can't even see that. And then the vertical video is not even filling the frame. So it's just kind of a messy short and it didn't perform very well because of that. So whenever you
+[17:01] can, you want to format your vertical videos as best as possible for the vertical viewing experience. Now, I already mentioned one of these books, The Guide to Going Viral. But another
+[17:09] book by Brendan Kane that I found really helpful is Hook Point as well. So, a couple books by him. We'll link those down in the description below. If you really want to get serious about hooking
+[17:18] viewers better and improving your storytelling, these are some awesome ways that you can do that. Now, one of the things that Brendan Kane talks about in his books is that social media has
+[17:26] sort of developed these different formats that you can apply to increase your average percentage viewed. And really all a format is are like these
+[17:34] proven video structures that help a viewer know what to expect when they're deciding to watch your video for longer than 3 seconds or so. So some common
+[17:42] formats that maybe you've seen emerge on social media in the past year or so are first what he calls the two characters one light bulb format. And I'll show you an example of that right here.
+[17:51] I tried freezing motion with my flash but it's still blurry. What am I doing wrong? Let me guess. You're focused on shutter speed right? Yeah. Doesn't that
+[18:00] fast? So, as you can see, it's one creator, but he's playing both sides of the coin. He's playing the beginner as well as the pro and answering the
+[18:07] questions that the beginner has. So, this is a proven format that's really viral right now and something you can apply to your own channel. This format has been around forever. It's the viral
+[18:15] video reaction plus commentary. So, it's just you as a creator reacting to some sort of viral clip. It could be a news clip. It could be a cooking clip like
+[18:23] this video is right here. Let's check it out. Frozen meat. Here we go. Wait. Frozen meat straight into pan. What?
+[18:30] and the garlic on their nose. Taco seasoning. What? So, yeah, this is a super fun format that you could explore.
+[18:36] And there's one more format I wanted to show you, which is the power of this, which is kind of just like starting seemingly boring stuff potentially that
+[18:44] you can turn and spin into a really interesting thing by using the power of this thing only cost $69. This strategy will take your channel from 0 to a,000 subscribers. It's the power of this.
+[18:55] Let's watch Anthony right here demonstrate that. This is a two terbte hard drive. This is a two terbyte
+[19:02] solidstate drive. And this is a two terbte NVME drive. This is a great example of maybe a seemingly boring
+[19:10] topic like hard drives can be kind of interesting if you format it in the right way. And the key here is that each of these creators are actually using the
+[19:18] same format over and over again and they're mastering that one format to generate millions of views. You don't have to try 17 different formats. you
+[19:25] can actually maybe try to just master one or two formats and find repeatable success in your content strategy by just
+[19:33] mastering a couple. So that's kind of a challenge for you. Like what one or two formats could you maybe explore and do some research on in your own niche that could lead to that repeatable success
+[19:41] for your channel. So that's a basic overview of the two most important metrics to make your short succeed.
+[19:46] Swipe away rate and average percentage viewed. If you can master these two things and continue to improve those metrics, you're going to find success with your short strategy. And if you're
+[19:54] serious about growing on YouTube this year, you should definitely check out our online course, Video Ranking Academy, that I'll link right here at this end card. And if you want to check
+[20:02] out another video from us here at Think Media, you can click or tap the screen right
