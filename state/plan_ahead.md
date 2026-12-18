@@ -41,3 +41,7 @@ The first pass over batch 2 was keyword-level. Every compile (AM and PM) must no
 
 ## UPDATE 2026-12-18 (user order: make it funny)
 Rules 36-37 added at the top of state/topic_queue.md (deadpan one-gag humor, T9 test). Every make report gets a 'gag:' line. All earlier rules still apply (answer last, first frame, 2 sources, no music, no real people, no deleting, no uploads of held shorts).
+
+## ADDED 2026-12-18 (user asked: did you deep-analyze the txt files AND the first 3-5 seconds of the Shorts)
+HONEST STATUS: transcripts 22 of 341 read in full (313 UNREAD, 6 PARTIAL); first-5-seconds comparison so far = Windsor retention curves (Manhole vs flat) plus 3-5 s frame checks inside each make report, NOT a frame-by-frame comparison of finished Shorts.
+PM compile 12-18 (and every compile until done) MUST: (1) FIRST-5-SECONDS TEARDOWN: for Manhole (if its mp4 is on the branch), Stop Signs, Power Lines, Storm Drains (and Ashen zipper): fetch ONE mp4 at a time with curl from raw.githubusercontent.com, extract frames every 0.5 s for 0-5 s (ffmpeg -ss before -i), look at every frame, write per frame what is on screen, caption, motion, and whether a new visual/payoff appears; compare with the retention curve (relative retention at 1/5/10/20%); write reports/YYYY-MM-DD_first5s_teardown.md with the pattern that separates Manhole from the flat band; delete the temp mp4 and frames after. Never check out shorts/. (2) Read 12+ transcripts in full per run, long courses in chunks of about 10k words. (3) Add the teardown findings as numbered rules.
