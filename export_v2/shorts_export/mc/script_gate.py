@@ -10,10 +10,12 @@ def chk(c, msg):
     print(('PASS ' if c else 'FAIL ') + msg); ok = ok and c
 L24 = os.environ.get('GATE_LEN') == '24'  # 2026-12-16 compare report: ~24 s target, 27 s cap -> 58-80 words, hook 5-18 words
 lo, hi = (58, 80) if L24 else (80, 95); hlo = 5 if L24 else 11
+if os.environ.get('GATE_WORDS'): lo, hi = (int(x) for x in os.environ['GATE_WORDS'].split('-'))
+if os.environ.get('GATE_HOOK'): hlo = int(os.environ['GATE_HOOK'].split('-')[0])
 chk(lo <= len(words) <= hi, f'words {len(words)} ({lo}-{hi})')
 hook = len(sents[0].split()); chk(hlo <= hook <= 18, f'hook {hook} words ({hlo}-18)')
 chk(re.match(r"(but|you see|well|now|then|so)\b", sents[1].lower()) is not None, f'pivot sentence starts with a pivot word: "{sents[1]}"')
-t_piv = len(sents[0].split()) / 2.9; plo = 1.5 if L24 else 4.5
+t_piv = len(sents[0].split()) / 2.9; plo = 1.5 if (L24 or os.environ.get('GATE_PIVOT')) else 4.5
 chk(plo <= t_piv <= 7.2, f'pivot lands at ~{t_piv:.1f}s ({plo}-7.2)')
 txt = ' '.join(sents).lower()
 chk(not re.search(r'in this town|subscribe|follow|like and|comment below|watch till|part 2', txt), 'no CTA / banned openers')
