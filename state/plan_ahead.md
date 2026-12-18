@@ -19,3 +19,5 @@ Never upload mayor-farts or creeper shorts without explicit go; never upload Cha
 - Money: Shorts pay about 3-7 cents per 1,000 views (creator claim); judge Shorts by subs and audience, not revenue. After a confirmed 5x breakout and 1k+ subs, test ONE 3-5 min long-form on the winning object class.
 - Topic check: before queueing a riddle topic, open 1-2 small channels' Popular tab for the same question shape (views far above subs = demand).
 - Reject: clip compilations, mass re-uploads, multi-channel warm-up tricks, stock-clip filler. Transcripts live in reference/yt_ai_income_transcripts/.
+
+## UPDATE 2026-12-18 (user decisions): ShoeBilly slot 2 job DELETED (one short/day, slot 1 only); cloud backup compiles DELETED; daily decision job DISABLED (trig_01AxXV3xBGm3VT7e2ik61k2o) because the in-chat AM/PM compile now does the full decision analysis. Cadence rule: ONE ShoeBilly Short/day; add a second slot back only after a confirmed 5x breakout and usage headroom. Cloud jobs left: slot 1 (05:23 ET), Ashen make (08:03 ET), stats 19:17 ET, compare 20:47 ET. Two cloud runs failed on 12-17 with USAGE_LIMIT_REACHED (backup compile, Ashen make): do not loop retries.
