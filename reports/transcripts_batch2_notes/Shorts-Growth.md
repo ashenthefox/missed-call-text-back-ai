@@ -118,3 +118,18 @@ Evidence-bearing:
 - XPy6CiEuATM: ElevenLabs free tier has NO commercial license; Opus clip free watermarks; check license and watermark of every tool. Our stack (Chatterbox, Blender, Pillow) is CC0/own: keep a one-line license list in the repo README when a compile has room.
 - Pwu-TppZTEo: 'ranking niche' channel, 2.7M and 8.7M-view videos. REJECT as a format (templated, comments-bait); only note: a repeatable ranking format is what the purge calls templated.
 Zero-value (ads, vague teasers, tool promos, money talk, kids AI trash complaint, MMA bet): LZfpO5er5_g, h9_3jT4KbI4, S1tWeMIR5Yw, x5lj1SmTojc, yV3dTHxRULE, 2um3oGl3QwI, U-ZRZ4IvyYs, EqAZ3MLa6UA, IQ1jumy1s2Y, -xOr9KxhsPc, gdZv6GcQAJw, TohP0gp_rPs, dim2rlmlK1A, CMF5V1XEoE8, 7fp5X3MpDjE, Xe5L56c_6os, _jGugDCpjOw.
+
+## 2026-12-19 batch E: 40 Shorts-size transcripts (700-1,100 chars each), all read in full
+Evidence-bearing:
+- OxA7LUSRsek (July 15 2025 policy as read out): to stay monetized add HUMAN narration/voice-over with personal style, insights or storytelling; creative editing, graphics, transitions, overlays, sound design; value through analysis, education, ORIGINAL OPINIONS, HUMOR or entertainment; repetitive/inauthentic content is what they target. Our compliance story = own script + own 3D animation + opinion line + deadpan gag (rules 20, 36). The one exposed element is the default AI voice (rule 38 stands).
+- Rlz78oCz-BM: show the result in the very first frame (viewed vs swiped); keyword + year in the first 40 characters of the title; loop the ending into the opening. Confirms rules 17-19. Our titles are a question with the object first.
+- NNZhGkHvjgE + Yma2jYgv4QU + iv8idxjQ9v0 (3 sources now): no universal best time; use your own audience clock; a steady slot beats a perfect hour; the opening beats the hour. Our 12:30 ET slot stays; no time test.
+- utFO4IVHK6I (vidIQ data): 14% of channels post only Shorts, 22.5% none, hybrid outnumbers each extreme 3 to 1. Supports the 2027-01-05 long-form pilot (rule 34) for monetization reach.
+- JYKifI2Xils (RPM claim): gaming about $3 RPM; small-business tax $20-45; AI software $14-28; food history $8-15; check that channels under 50k subs pull 5x their sub count in views. Not for Shorts payout; only informs the long-form pilot topic choice (objects/engineering history is our lane; Shorts pool pays far less).
+- eK6hunmJkmg: AI cat Shorts channel (548M views, $100-3,000/month earnings in recent months). Claim; reject (templated AI animals, music).
+- 3_PXVz_W9j8 (seven-step AI channel pitch): 1,200 to 10,500 subs in 11 days, $3,916 in 9 days of ads (claim; sales pitch); one useful line: pick each story by what people already watch on YouTube, not what trends on X. We already pick by outlier packaging (rule 21).
+- 9U_OVC1JKH0, Ag8q5vACaLA, 0aFPM3v9EjU, 5-mMYIMgLNI: monetization needs original script, edited AI output, value; one creator reports a free all-AI channel failed (script control hard, cost, time).
+- xlO4uefvuXU: a dead 316k-sub channel makes $10 per 28 days. No relevance.
+- 1Xt9kHJHU0c: use community posts + polls between uploads (see GsBPmxiP2Kk): check at the next compile whether Zernio can post YouTube community polls (UNKNOWN).
+- jKP4_LTf5kc: captions help muted viewers (we have them).
+Zero-value (ads, money/side-hustle talk, cooking, tool promos, medical clip, song, quote bulk): Vf6iqNEcgms, AV_X6hlXypw (niche list, 3rd hidden), avBv-T8pdAo, oGH17v9KVC8, EGxY189-VFc, E_fjVtXyQ7U, uzMgifPqEVE, efbpiglAJfM, Fw5Q5EfO5gY, U-e831mTa30, 3XW9A2cB0uI, 2UjNHv8iRRk, K3NqEpOzvqk, cLAYo2eCmKI, Dvu28HzA7gM, ZxhCAVKz2ZA, 0n5KgMqLzSg, HIR99KMS1PM, iU2WFJV-8eY, 6r25kqfDg3c, cZdR10djRGM, wKqq6BGc8TU, 0dAaGuXVo3g, W3ozW7T5kAE, 8aX3m2f1fHM, MOTrZfTOqv8.
