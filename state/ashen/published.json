@@ -2,7 +2,7 @@
  {
   "date": "2026-12-09",
   "slug": "too-sigma-for-gravity",
-  "title": "Too Sigma For Gravity \ud83d\uddff",
+  "title": "Too Sigma For Gravity 🗿",
   "series": "too_sigma",
   "length_s": 10.4,
   "file": "shorts/2026-12-09_too-sigma-for-gravity.mp4",
@@ -18,7 +18,7 @@
  {
   "date": "2026-12-11",
   "slug": "nobody-can-poop",
-  "title": "In This Town, Nobody Can Poop \ud83d\udc80",
+  "title": "In This Town, Nobody Can Poop 💀",
   "series": "in_this_town",
   "length_s": 63.2,
   "file": "shorts/2026-12-11_nobody-can-poop.mp4",
@@ -30,14 +30,12 @@
    "lufs": -14.0,
    "tp": -1.3,
    "voice_wps_overall": 3.65
-  },
-  "intentionally_private": true,
-  "note": "In this town Minecraft short, set private on purpose by owner; never schedule or flag as stuck"
+  }
  },
  {
   "date": "2026-12-11",
   "slug": "skibidi-only",
-  "title": "In This Town, Nobody Can Say Anything But Skibidi \ud83d\udc80",
+  "title": "In This Town, Nobody Can Say Anything But Skibidi 💀",
   "series": "in_this_town",
   "length_s": 64.8,
   "file": "shorts/2026-12-11_skibidi-only.mp4",
@@ -49,9 +47,7 @@
    "lufs": -14.0,
    "tp": -1.2,
    "voice_wps_overall": 3.65
-  },
-  "intentionally_private": true,
-  "note": "In this town Minecraft short, set private on purpose by owner; never schedule or flag as stuck"
+  }
  },
  {
   "date": "2026-12-11",
@@ -68,9 +64,7 @@
    "lufs": -14.0,
    "tp": -1.4,
    "voice": "user_clone_chatterbox"
-  },
-  "intentionally_private": true,
-  "note": "In this town Minecraft short, set private on purpose by owner; never schedule or flag as stuck"
+  }
  },
  {
   "date": "2026-12-13",
@@ -92,7 +86,7 @@
  {
   "date": "2026-12-13",
   "slug": "ice-caves-blue",
-  "title": "Why Real Ice Caves Glow Blue \ud83e\uddca",
+  "title": "Why Real Ice Caves Glow Blue 🧊",
   "series": "hybrid_facts",
   "trend": "Minecraft Deep Freeze ice caves",
   "length_s": 35.4,
@@ -110,7 +104,7 @@
  {
   "date": "2026-12-13",
   "slug": "ice-caves-blue-v2",
-  "title": "Why Real Ice Caves Glow Blue \ud83e\uddca",
+  "title": "Why Real Ice Caves Glow Blue 🧊",
   "series": "hybrid_facts",
   "trend": "Minecraft Deep Freeze ice caves",
   "length_s": 35.6,
@@ -128,7 +122,7 @@
  {
   "date": "2026-12-13",
   "slug": "kfc-japan-christmas",
-  "title": "Why Japan Eats KFC On Christmas \ud83c\udf57",
+  "title": "Why Japan Eats KFC On Christmas 🍗",
   "series": "hybrid_facts",
   "trend": "KFC Japan Christmas (queue q2)",
   "length_s": 30.2,
@@ -151,7 +145,7 @@
  {
   "date": "2026-12-14",
   "slug": "christmas-lights-shunt",
-  "title": "Why Christmas Lights Stay On When One Dies \ud83c\udf84",
+  "title": "Why Christmas Lights Stay On When One Dies 🎄",
   "series": "sb3d_explainer",
   "trend": "Christmas lights (seasonal)",
   "length_s": 29.2,
@@ -170,7 +164,7 @@
  },
  {
   "video_id": "0Rr_bGHv_dk",
-  "title": "Why A Giant Ball Drops On New Year's Eve \ud83c\udf86",
+  "title": "Why A Giant Ball Drops On New Year's Eve 🎆",
   "publish_at": "2026-12-20T23:30:00Z",
   "series": "sb3d_explainer",
   "slug": "new-years-ball-drop",
@@ -180,7 +174,7 @@
  {
   "date": "2026-12-15",
   "slug": "spray-can-rattle",
-  "title": "Why Spray Paint Cans Have A Ball Inside \ud83c\udfa8",
+  "title": "Why Spray Paint Cans Have A Ball Inside 🎨",
   "publish_at": "2026-12-17T23:30:00Z",
   "video_id": "PhBxTf_NWf4",
   "gate": "gate60 GATE_V9 all PASS; 60fps 27.6s -16.5 LUFS peak -1.8",
@@ -208,25 +202,15 @@
   "series": "sb3d_explainer"
  },
  {
-  "date": "2026-12-16",
-  "slug": "snowflake-six-sides",
-  "title": "Why Every Snowflake Has Six Sides \u2744\ufe0f",
-  "publish_at": "2026-12-23T23:30:00Z",
-  "video_id": "kkHaWoHBqLM",
-  "gate": "GATE_V9 all PASS (duration window adapted to 12-15.5 s), 60fps 540x960 14.9s, -16.5 LUFS, peak -2.0, black=0, freeze=0, 15 shots",
-  "note": "12-15 s variant, 41 words, hook 7 words; slot 12-23 = next free after 12-22 per published.json; no queued shorts moved",
-  "series": "sb3d_explainer",
-  "length_s": 14.9,
-  "file": "shorts/2026-12-16_snowflake-six-sides.mp4",
-  "trend": "winter science (seasonal)",
-  "gate_detail": {
-   "fps": 60,
-   "res": "540x960",
-   "lufs": -16.5,
-   "tp": -2.0,
-   "words": 41,
-   "voice": "chatterbox default 0.35/0.5/0.7 seed 7",
-   "gate60": "PASS GATE_V9"
-  }
+  "date": "2026-12-18",
+  "slug": "zipper-ykk",
+  "title": "Why Do Zippers Say YKK? | Ashen Secrets #1",
+  "publish_at": "2026-12-24T23:30:00Z",
+  "video_id": "cSIG2gydl1A",
+  "gate": "gate60 V9 all PASS; -16.6 LUFS; TP -1.8",
+  "note": "lane=hardware (regen override); series=ashen_secrets #1",
+  "series": "ashen_secrets",
+  "lane": "hardware",
+  "episode": 1
  }
 ]
