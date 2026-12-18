@@ -583,5 +583,28 @@
    "peak_dbfs": -1.9,
    "dup_ratio": 0.0
   }
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "storm-drain-grates",
+  "title": "Why Do Storm Drain Grates Look Like That? | Street Object Secrets #3 🚲",
+  "topic": "Storm drain grates: bars along the road can trap a bike wheel; bike-safe grates turn bars across the path or add transverse rods; 3 sources TxDOT RDM 18.3.9, GGWash/FHWA, FHWA ROSAP grate study",
+  "video_id": "zernio:6b2517f2f7674ed9b623b0d4",
+  "slot": "2026-12-18 12:30 America/New_York",
+  "status": "scheduled",
+  "gate": "PASS (GATE_V9=1; 22.37 s, -15.8 LUFS, -1.7 dBFS)",
+  "note": "slot 1, object lane, outlier variant 3 of Manhole Covers; series Street Object Secrets #3; overcast wet street green bike lane look; zernio_post_id 6b2517f2f7674ed9b623b0d4",
+  "zernio_post_id": "6b2517f2f7674ed9b623b0d4",
+  "lane": "object",
+  "file": "shorts/2026-12-18_storm-drain-grates.mp4",
+  "series": "Street Object Secrets #3",
+  "script_words": 64,
+  "hook_words": 8,
+  "gate_detail": {
+   "duration_s": 22.37,
+   "lufs": -15.8,
+   "peak_dbfs": -1.7,
+   "dup_ratio": 0.0
+  }
  }
 ]
