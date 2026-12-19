@@ -11,3 +11,6 @@ Targets, NOT claims. Measured with Windsor only; never reported as achieved unti
 - Day-14 gate (2027-01-02): lanes under 100 median at 72 h are dropped; lane with best median gets all slots.
 ## Method
 Daily compile reads results, kills losers fast, doubles winners. Stage experiments: one change at a time where possible. Reversible actions only (private/unlist, never delete) unless a video is clearly policy-risky or dead weight and measured useless.
+
+## Cadence update 2026-12-19 (quality over quantity, see IDEOLOGY at top of state/topic_queue.md)
+Ashen: 4 Shorts/week (Mon, Wed, Fri, Sun 08:03 ET job). ShoeBilly: 1/day, quality gate applies; skip beats filler.
