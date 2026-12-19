@@ -606,5 +606,28 @@
    "peak_dbfs": -1.7,
    "dup_ratio": 0.0
   }
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "train-tracks-rocks",
+  "title": "Why Are Train Tracks Built On Rocks? | Street Object Secrets #4 🚂",
+  "topic": "Railroad ballast: crushed sharp stone spreads a train's weight, locks ties in place so they do not sink, drains rain, keeps weeds out; 3 sources Mental Floss, Gizmodo, Interesting Engineering",
+  "video_id": "zernio:6b267189092205452321df0e",
+  "slot": "2026-12-19 12:30 America/New_York",
+  "status": "scheduled",
+  "gate": "PASS (GATE_V9=1; 24.32 s, -15.9 LUFS, -1.6 dBFS)",
+  "note": "slot 1, object lane, street/transport class (reserve item after outlier variants 1-3); series Street Object Secrets #4; golden-hour dry-ground look, red boxcar; zernio_post_id 6b267189092205452321df0e (an empty draft 6b2671650870208d04d901ff was created by mistake and left untouched)",
+  "zernio_post_id": "6b267189092205452321df0e",
+  "lane": "object",
+  "file": "shorts/2026-12-19_train-tracks-rocks.mp4",
+  "series": "Street Object Secrets #4",
+  "script_words": 66,
+  "hook_words": 7,
+  "gate_detail": {
+   "duration_s": 24.32,
+   "lufs": -15.9,
+   "peak_dbfs": -1.6,
+   "dup_ratio": 0.0
+  }
  }
 ]

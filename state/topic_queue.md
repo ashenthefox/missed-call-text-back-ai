@@ -142,3 +142,4 @@ USED (2026-12-17): power lines orange balls (SB 12-17, slot 2, Street Object Sec
 USED (2026-12-18): zippers say YKK (Ashen 12-18, lane: hardware/gadget per ASHEN REGEN override; day-of-year mod 3 = 1 would be winter, skipped because regen forbids winter/kitchen mixing; Ashen Secrets #1)
 USED (2026-12-18): storm drain grates bike-safe bars (SB 12-18, slot 1, Street Object Secrets #3, decisions.md outlier variant 3; sources TxDOT RDM 18.3.9, GGWash/FHWA, FHWA ROSAP bicycle-safe grate study, opened 2026-12-18)
 USED (2026-12-19): railroad track ballast / train tracks on rocks (SB 12-19, slot 1, Street Object Secrets #4, decisions.md reserve transport item; sources Mental Floss, Gizmodo, Interesting Engineering, opened 2026-12-19)
+RESERVE (2026-12-19, teased at the end of Street Object Secrets #4): "Why Do Bridges Have Gaps?" = bridge expansion joints (transport/street class, Street Object Secrets #5). Make job must open 2 sources first (none opened yet).
