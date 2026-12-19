@@ -141,3 +141,4 @@ USED (2026-12-17): stop sign octagon (SB 12-17, slot 1, Street Object Secrets #1
 USED (2026-12-17): power lines orange balls (SB 12-17, slot 2, Street Object Secrets #2, decisions.md outlier variant 2)
 USED (2026-12-18): zippers say YKK (Ashen 12-18, lane: hardware/gadget per ASHEN REGEN override; day-of-year mod 3 = 1 would be winter, skipped because regen forbids winter/kitchen mixing; Ashen Secrets #1)
 USED (2026-12-18): storm drain grates bike-safe bars (SB 12-18, slot 1, Street Object Secrets #3, decisions.md outlier variant 3; sources TxDOT RDM 18.3.9, GGWash/FHWA, FHWA ROSAP bicycle-safe grate study, opened 2026-12-18)
+USED (2026-12-19): railroad track ballast / train tracks on rocks (SB 12-19, slot 1, Street Object Secrets #4, decisions.md reserve transport item; sources Mental Floss, Gizmodo, Interesting Engineering, opened 2026-12-19)
