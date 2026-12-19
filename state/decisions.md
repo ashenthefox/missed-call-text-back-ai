@@ -41,3 +41,8 @@ RETIRE NOW: none. Closest: ShoeBilly "story/people" Apollo 13 = 1 attempt (93 vi
 - Rules: MEASURED FINDINGS PART 5 (rules 29-35) added to state/topic_queue.md; T4 REVISED (no file-name slug, no tag stuffing: YouTube's own liaison says neither matters). New tests T7 (series binge: do neighbor episodes rise after a 3x outlier), T8 (26 h vs 72 h second-wave read; EARLY WIN = over 2.5k at 26 h). Long-form pilot gate: 2027-01-05 compile (rule 34).
 - Retention (Windsor): only Manhole has a full curve; the 12-16/17 Shorts return no retention rows yet (lag). Manhole relative retention 0.76 at 1%, 0.78 at 5-10%, 0.73 at 20%, 0.72 at 25%, 0.76 at 50%, 0.79 at 75%, 0.89 at 100%; average viewed 100.1%.
 - Buffer: Zernio shows the storm-drain post scheduled; ShoeBilly slot 1 job (05:23 ET) makes the next slot daily and last ran OK (10:23Z, 61 min). Ashen make job fires 13:03Z today.
+
+## 2026-12-19 PM compile (9:30 pm ET)
+- ShoeBilly median 1,215.5 (unchanged). Stop Signs 1,599 at about 33 h (1.32x), Power Lines 1,123 at about 27 h (0.92x), Storm Drain 1,213 at about 9 h (1.00x): flat band again, no outlier, Package B rules 17-22 not proven yet (need 5 Shorts at 72 h+). Retention rows for these still lag (UNKNOWN).
+- Ashen explainers 1-9 views at 27-85 h: gate for 12-20 (median under 50 at 72 h) will fail, so the 12-20 compile switches to BRIDGE hooks and rule 48 title refresh. Not acted on yet.
+- Rules 82-83 added (hook layers, first 5 seconds plan). Buffer: Zernio has 0 scheduled by design (slot 1 job makes same-day 17:30Z slot, fires 10:23Z).
