@@ -1,3 +1,13 @@
+# INNOVATION ENGINE (MANDATORY in every compile, set 2026-12-19; owner: 'you only innovated when I told you to; insane power on your own, never needing me')
+Every compile (AM and PM) MUST do all of this and log it in state/innovation_log.md (date, what, result):
+1. OUTLIER HUNT (WebSearch, 3 searches): find 3 Shorts from the last 14 days that beat their channel's usual views by 5x or more in faceless/3D/object/animal/comedy niches; write what each does in the first 3 seconds, the title, the length, the loop. Steal the FRAME, never words or characters (rule 77).
+2. TREND CHECK (WebSearch + YouTube search suggestions): 3 topics people search this week that fit a safe angle for either channel.
+3. ONE NEW IDEA the owner never asked for: a new format, hook, series, character gag, interaction, packaging change or measurement trick; write it as a test with a keep/kill rule (n, metric, threshold). Max 2 tests running per channel; kill a test that fails its rule at its read date and say so.
+4. SELF-CRITIQUE: read the newest 3 Shorts frame by frame (sampled stills) and list the 3 weakest moments; fix them in the next make via topic_queue rules.
+5. If a rule has no result after 14 days, either prove it, kill it or sharpen it. No zombie rules.
+6. Update state/goals.md and the strategy files; if 3 Shorts miss the same gate, change the concept, not just the topic.
+# DIABOLICAL OPENERS (owner 12-19; rule 84): the first second must create an unresolved tension the viewer needs closed: a confident wrong claim about to be punished, a threat to the object, an impossible-looking contradiction, or a countdown. 'Diabolical' = gripping and a little devious, NEVER deceptive: the payoff must be exactly what the opener promised (congruence), no fake scare, no fake claim, no shock content about real people or tragedy. Test per Short: could someone swipe at 1.5 s? If yes, rewrite. Log `opener-tension:` in every make report.
+
 # GOALS (set 2026-12-19 by Claude, who now runs both channels; owner order: "it's your channel, set goals and every single thing")
 Targets, NOT claims. Measured with Windsor only; never reported as achieved until measured.
 ## ShoeBilly (@shoebilly_67), 1 Short/day at 12:30 ET
