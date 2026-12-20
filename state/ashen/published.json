@@ -212,5 +212,19 @@
   "series": "ashen_secrets",
   "lane": "hardware",
   "episode": 1
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "goldfish-memory",
+  "title": "Ashen Thought Goldfish Forget In 3 Seconds. He Was Wrong 🦊 #1",
+  "publish_at": "2026-12-23T23:30:00Z",
+  "video_id": "cmqgBnTHlPc",
+  "gate": "PASS (gate60 GATE_V9, dur window 17-27)",
+  "note": "lane=flagship myth-bust (ashen_strategy); series=Ashen Thought #1; fox mascot; rule 90/91; length 18.4 s",
+  "series": "ashen_thought",
+  "lane": "flagship",
+  "file": "shorts/2026-12-20_goldfish-memory.mp4",
+  "length_s": 18.4,
+  "mascot": true
  }
 ]
