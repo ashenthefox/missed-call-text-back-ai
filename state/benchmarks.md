@@ -79,3 +79,9 @@ NEXT TESTS: (1) numbered physics-premise series for Ashen (e.g. 'Fox Bite Counte
 - PokeTest3D: shapes WITH FACES (eyes, mouths) falling through a sorter; title 'When the circle is TOO BIG...'. Faces on plain objects = the story.
 - Nutshell Animations / Everyday Random Facts: flat vector characters (ghost, spider, shark), myth question as title ('Do Hair and Nails REALLY Grow After Death'), giant text, one color per Short.
 - TAKEAWAY: every winner has a RECURRING OR FACED CHARACTER plus ONE visible paradox in the title. Our object Shorts have neither. -> RULE 93.
+
+## 2026-12-20 WEIRD-TRUE-HISTORY LANE (search 'strange true history facts animated', viewCount, Shorts after 11-20): a whole GENRE is winning
+- Channels: Epoch, RootsOfEmpires, inkthul, Lost-To-Time, CurioToon, Twistvale, The Rich Brain, True Story, Stick to History.
+- Titles = absurd TRUE premise in <10 words: 'The Army Defeated by Cats', 'They Parachuted Cats Into a Jungle', 'The US Army Bought 33 Camels for War', 'This Chicken Lived 18 Months With No Head', 'The Man Who Sold the Brooklyn Bridge', 'He Sold Coal to Newcastle... and Got Rich'.
+- Frames (8 Shorts watched): simple round-head cartoon people in period costume (hats, uniforms), HUGE exaggerated face close-ups, one big in-frame prop word ('SOLD!'), flat saturated backgrounds, tiny labels. One cast per channel.
+- Gap: Ashen has the fox as a face but no weird-true-story lane running daily.

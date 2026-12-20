@@ -1,5 +1,8 @@
 # ASHEN USED 2026-12-20: flagship 'Ashen Thought Goldfish Forget In 3 Seconds. He Was Wrong #1' (goldfish memory myth; sources: livescience.com/goldfish-memory.html + discoverwildlife.com/fish/goldfish-memory, both opened). Next flagship candidates in order: bats, 8 spiders, lightning twice, bulls and red, camel humps; lane rotation next = B skit.
 
+## RULE 94 (2026-12-20): ASHEN WEIRD-TRUE-STORY LANE C, the fox plays every role
+Next 5 Ashen Shorts alternate lane C and the fact lane: title = absurd TRUE premise in 10 words or fewer; the fox in a costume close-up reacts at frame 0; one big in-frame prop word; 2 opened sources per fact (never from memory). Premise bank (verify each with 2 sources before scripting): the US Army Camel Corps, Operation Cat Drop (cats parachuted into Borneo), the Great Emu War, Mike the Headless Chicken, the man who sold the Eiffel Tower. Log `lane:C` and `premise:`.
+
 ## RULE 93 (2026-12-20, from the frame-watch of 18 top Shorts): FACE + HOST + PARADOX TITLE
 Every ShoeBilly Short for the next 5 days: (a) the object gets eyes and a mouth OR a recurring blob host stands next to it (log `character:`); (b) the title states ONE paradox or myth ('Why Tape Measure Hooks Are Loose On Purpose', 'Do X REALLY Y?'); (c) one labelled cutaway frame at 3-5 s; (d) yellow impact marks on the key part. Original characters only. Compare at 24 h to the last-5 median (about 1.6k); keep if 1.3x.
 Ashen: same paradox title style; fox stays the face.
