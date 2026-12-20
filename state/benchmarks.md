@@ -94,3 +94,11 @@ Credibility note: many 'Claude + $X/month' guides are product funnels (Higgsfiel
 - Others (LinkedIn 'Professor Neuron': 6 months, 640 subs; Medium 'Frankie': 42 Shorts, 130 subs, 92.9k views): same story, volume without a hook gives views but few subs.
 - YouTube policy (TechCrunch, Tubefilter, Jul 2026): 'inauthentic content' = generic/repetitive/template-based, off-putting content, AI personas on sensitive topics. Templates are a MONETIZATION risk, not a distribution ban. Our 3 lanes + varied structures are the defense.
 - Vendor claims (unverified): 'stayed to watch above 70-80%', 'scene change every 2-3 s = 82% retention', 'swipe-away under 30% in first 3 s'.
+
+## 2026-12-20 BLOG HARVEST PART 2 (animated-channel growth, conversion, cadence)
+- Metricool 2026 study (799,718 videos, 71,177 accounts): each Short 'performs best at two to four a week'; monthly Shorts views keep rising with more posting, but channels posting 35+ Shorts a month fell back to the level of channels posting none in long-form lift. We post 30/month per channel: near the top of the band.
+- vidIQ (Dec 2026): AnimatedShortsYT (2D stickman Shorts) +34,000 subs and 12.5M views in 28 days with 32 uploads (about 1/day) = ~2.7 subs per 1,000 views. Our Ashen brainrot history was ~0 per 1,000 views.
+- vidIQ first-10-videos study (448k channels): best of a channel's first 10 Shorts reached 1,000 views in 30 days for 86.5% and 10,000 views for 48.0%. A 1.1-1.4k plateau on ShoeBilly is a normal-band result, not a failure; breakouts are best-of-N events -> flood the hit (RULE 91/95d).
+- Zack D. Films 'How Stitches Work' teardown (Substack summary): question stated in the first second; ends as soon as the question is answered; ~1.4 plays per viewer (loop); title = a few words + ONE emoji; EMPTY description. Matches our rules; our description carries source URLs (kept for honesty, not a growth lever).
+- Series/mascot claims (virvid: +67% sub conversion; influencers-time: 2-3x) are VENDOR numbers: test, do not trust. Test already running via RULES 92/93.
+- T26 CANDIDATE (not active): ShoeBilly at 4 Shorts a week with 1.5x work per Short vs daily. Decide at the Day-14 gate 2027-01-02 from measured data; do not change cadence before then.
