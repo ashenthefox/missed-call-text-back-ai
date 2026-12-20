@@ -4,3 +4,4 @@
 2026-12-20 | compile AM | health ok, median 1,212.5, Ashen same-day guard bug fixed so the 13:03Z run makes A-1 n=1 | lesson: a job guard keyed only on the date silently skips a bet episode; key it on the bet line
 2026-12-20 | compile AM | added Sunday competitor scan, comment mining, hook audit to compile.md step 8 | lesson: more breadth goes in the weekly review only
 2026-12-20 | compile | added cloud backup (07:47 / 21:47 ET) with same-slot guard so compile no longer depends on the chat | lesson: anything that must survive the owner's absence must not live in the chat
+2026-12-20 | owner | recurring cloud compile created (daily 07:37 ET, trig_01MWeRfM8MS4dvxDYgxBz13z); in-chat chain retired | lesson: one recurring task beats a self-renewing chain

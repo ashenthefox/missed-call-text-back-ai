@@ -4,4 +4,5 @@
 | Ashen make+upload (Mon, Wed, Fri, Sun) | trig_01X24GfUJhUHVqvb9NjVCcFq | CRON_TZ=America/New_York 3 8 * * 0,1,3,5 | yes |
 | Daily stats report | trig_014KEMaTY6NLuxbp9V1mKxvW | CRON_TZ=America/New_York 17 19 * * * | yes |
 | Daily comparison report | trig_01AxEnR8MRzysRKsCfJkeRjz | CRON_TZ=America/New_York 47 20 * * * | yes |
-Compile chain: one-shot in-chat slots at 02:30Z (PM) and 12:30Z (AM) daily, at least 4 queued ahead (compile.md keeps them). Every stub prompt is identical per kind and tells the job to read this repo.
+| Daily compile (AM) | trig_01MWeRfM8MS4dvxDYgxBz13z | CRON_TZ=America/New_York 37 7 * * * | yes |
+Old compile chain (retired, leftover one-shots end on their own): one-shot in-chat slots at 02:30Z (PM) and 12:30Z (AM) daily, at least 4 queued ahead (compile.md keeps them). Every stub prompt is identical per kind and tells the job to read this repo.
