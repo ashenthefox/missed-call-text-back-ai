@@ -1,3 +1,35 @@
+# 2026-12-20 Ashen make A-1 n=1 (camels): DONE (uploaded private, scheduled)
+
+Video Y6NMmdQ4W_w, "The US Army Imported Camels To Texas 🐪", private, publish_at 2026-12-20T23:30:00Z (echoed by YouTube via Zapier, connection 0225b841-d0ca-89b9-b759-ef399e0af8a8 = the default and only YouTube connection). File: shorts/2026-12-20_camels.mp4 (24.07 s, 540x960, 60 fps; hosting URL returned 206 for a 0-99 range). Slot: lane-C had no earlier episode; non-lane-C explainers already share 12-20 (they may share), so next free lane-C slot = today 23:30Z.
+Reading taken: the 12-20 goldfish report above (kept below) has no 'bet: A-1' line, so it does not count; made pack L1 camels (marked USED in state/topic_queue.md before making). Next pack: L4 headless chicken.
+
+bet: A-1
+n: 1 of 5 (L1 camels)
+pack: L1 CAMELS (state/script_packs.md), title adapted to 'The US Army Imported Camels To Texas'
+hook_text: ARMY BOUGHT CAMELS?! (frame 0 caption) with HUD CAMELS 33; spoken hook "The US Army once bought thirty-three camels." (7 words)
+length_s: 24.07 (24.0 s voice+tail; cap 27 not approached)
+first_frame: fox in a blue cavalry cap, extreme close-up, huge scream expression, a camel head looming behind his shoulder, HUD CAMELS / 33 and the claim caption visible, no logo or title card
+face-closeup: yes (fox face fills the frame at 0 s, and the last shot pulls back to the exact same pose)
+counter: yes (CAMELS 33 -> 32 at 'died' -> 34 at 'calves'/'landed' -> 33 on the loop frame)
+gag: Ashen salutes the camels and the camel spits on his cap (PTOO! caption, cap flies off, fox screams). Spat at 19.4 s; the last line 'Camels in Texas. True story.' starts 21.2 s, so the gag is not in the last 2 s
+loop: yes; S7 pulls back to the frame-0 pose, the counter returns to 33; end fade-out removed for this run (NOFADE=1 in assemble60b_jpg.py) so the last frame is a bright frame-0 match. No CTA, no spoken tease.
+sources (2+ opened per fact, 2026-12-20): army.mil https://www.army.mil/article/19778 (opened: $30,000 on 3 Mar 1855; first group 33 camels; USS Supply sailed 15 Feb 1856; landed Indianola TX 14 May 1856; 66 camels sold at auction in 1866) ; History Today https://www.historytoday.com/archive/history-matters/rise-and-fall-us-army-camel-corps (opened: $30,000 in 1855; 33 aboard; 34 landed Indianola May 1856, one died, two calves born) ; Wikipedia https://en.wikipedia.org/wiki/United_States_Camel_Corps (opened: 33 acquired; 34 unloaded 14 May 1856 'a net gain of one'; sold at auction 1864 and 66 camels sold 1866). Spoken 'sold them off in the eighteen sixties' is the hedge covering 1864/1866. Skipped: the pack's 'camel is Turkey/Egypt/Tunisia' and '5 Arab and Turkish drivers' details (not spoken).
+search_phrase: WebSearch "US Army Camel Corps 1855 Congress $30,000 camels landed Indianola Texas May 1856 USS Supply 34 camels". YouTube autocomplete NOT checked (no autocomplete tool in this run), demand for the exact title phrase UNKNOWN.
+mute-test: PASS (frame 0-2 s: fox scream + 'ARMY BOUGHT CAMELS?!' + CAMELS 33 readable with sound off; herd of 33 camels at 1 s; money bag $30,000 at 4 s)
+swipe-risks-fixed (ADVERSARIAL REVIEW, one re-render of all 722 frames): at 1.5 s the HUD plates and caption were low-contrast grey-on-lavender (fixed: dark emissive plates, brighter text); at 1.5-2.9 s a stray round gavel block showed in the herd shot (fixed: hidden until the 'sold' shot); at 12-17 s the Texas/sold beats were a static line and the herd (fixed in part: kept short cuts 1.4-2.2 s; the 'sold' beat has the gavel slam + SOLD! stamp); the spit blob was invisible (fixed: bigger emissive blob and the cut to the fox moved to 0.3 s after the spit; blob is still small in the final, see soft spots); the last 0.15 s faded to black which broke the loop (fixed: NOFADE).
+
+## Script (59 words, default Chatterbox narrator 0.35/0.5/0.7 seed 7, hook took 3 attempts, whisper transcript of the final audio matches the script word for word)
+The US Army once bought thirty-three camels. / So Congress paid thirty thousand dollars in eighteen fifty-five. / At sea, one camel died, but two calves were born. / In May, eighteen fifty-six, thirty-four camels landed in Texas. / The army sold them off in the eighteen sixties. / Ashen saluted the camels. The camel spat on his hat. / Camels in Texas. True story.
+Claim notes: no purpose of the camels is spoken (sources opened did not state it in the pages read). 'died' is shown as the camel tipping over with a halo and a -1 on the counter, no blood. The coin rain, salute and hat-spit are jokes about the fox; the description says so.
+
+## QA
+Script gate PASS (GATE_WORDS=56-70 GATE_HOOK=5 GATE_PIVOT=1 GATE_LEN=24). gate60 GATE_V9 all PASS on both renders (60 fps, 540x960, 24.07 s, hook_move 33.7, dup 0, frozen 0, no shake, demo moves, cadence); duration window GATE_DUR_MIN=17 GATE_DUR_MAX=27. Raw audio -15.8 LUFS / peak -1.3 dBFS; remuxed -0.5 dB: final -16.3 LUFS, true peak -1.8 dBFS. freezedetect and blackdetect empty; silence only at phrase gaps and the 1.25 s loop tail. 20 frames sampled twice (0, 0.6, 1.2-5.5 s and the rest, plus 6 frames around the gag) and the stills sheets looked at.
+Known soft spots: look is pastel/washed in the sand and sea; the camels are simple and a bit spindly on the ship; the spit blob is small and mostly implied by 'PTOO!' and the flying cap; HUD plates are plain black boxes; the salute arm is a raised grey arm beside the head rather than a hand at the brim; the 'PTOO!' plate smears slightly in the 60 fps interpolation.
+Env: setup.py ran clean on the first try (venv_tts resolver conflict then fallback install finished; doctor problems []; the 'example video present' self-test line FAILs and is irrelevant). pkg_resources fixed with setuptools<81. Render ~4.1 s/frame (two renders of 722 frames, 50 min each). Disk 52 GB free. Frames in camels_frames_v1 and camels_frames deleted after upload.
+Read at 24 h / 72 h: A-1 reads at n=5 (about 2027-01-02): KEEP if median >= 300 views at 72 h or any >= 1,000.
+
+---
+# (earlier same-day report, kept for history: goldfish flagship, made before the V2 revamp, does not count toward A-1)
 # 2026-12-20 Ashen make: DONE (uploaded private, scheduled)
 
 Video cmqgBnTHlPc, "Ashen Thought Goldfish Forget In 3 Seconds. He Was Wrong 🦊 #1", private, publish_at 2026-12-23T23:30:00Z (echoed by YouTube via Zapier). File: shorts/2026-12-20_goldfish-memory.mp4 (18.4 s, 540x960, 60 fps). Slot: published.json held 12-20, 12-21, 12-22, 12-24, so next free = 12-23.

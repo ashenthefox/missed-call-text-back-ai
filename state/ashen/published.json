@@ -226,5 +226,19 @@
   "file": "shorts/2026-12-20_goldfish-memory.mp4",
   "length_s": 18.4,
   "mascot": true
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "camels-army-texas",
+  "title": "The US Army Imported Camels To Texas 🐪",
+  "publish_at": "2026-12-20T23:30:00Z",
+  "video_id": "Y6NMmdQ4W_w",
+  "gate": "PASS",
+  "note": "A-1 n=1 L1 camels; private + publish_at; 24.07 s",
+  "series": "a1_weird_true_story",
+  "lane": "weird-true-story",
+  "bet": "A-1",
+  "n": 1,
+  "pack": "L1 camels"
  }
 ]

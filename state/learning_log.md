@@ -9,3 +9,4 @@
 2026-12-20 | owner | Instagram cross-post step added to ashen_make (YouTube first, Windsor instagram, waits until connected) | lesson: wire the step before the account exists so it starts the day it connects
 2026-12-20 | owner | Instagram @ashenthefoxy connected in Windsor (17841424232669532); Ashen Reels start after each YouTube upload
 2026-12-20 | owner | THE PROMPTER added: every job reads and rewrites state/next_brief.md so runs push each other
+2026-12-20 | ashen make | A-1 n=1 camels uploaded private, publish_at 12-20 23:30Z (Y6NMmdQ4W_w); 24.07 s, gate60 PASS, one 50 min re-render | lesson: grey-on-lavender HUD plates and a 0.15 s end fade-out both fell out of the adversarial review; plates are now dark emissive and NOFADE=1 keeps the loop frame bright
