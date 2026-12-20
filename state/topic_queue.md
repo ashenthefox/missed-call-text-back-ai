@@ -1,3 +1,7 @@
+## RULE 92 TREND-PREMISE WITH ONE CHARACTER (from AnimatedShortsYT vs Clay Anim, 2026-12-20)
+Views without subscribers = volume of one-off remixes (Clay Anim). Growth with subscribers = ONE recurring simple character riding a live trend (AnimatedShortsYT). So Ashen: when a safe trend is live (check trends at run time), the FOX does the trend's PREMISE within 48 h, no copyrighted audio/music, no copied characters, original animation only. Always the same fox + scarf. ShoeBilly: recurring original blob host in the talking-object test (RULE 89) so viewers can subscribe to a character, not a topic.
+Log 'recurring-character: yes/no' and 'trend-premise: <name or none>'.
+
 ## RULE 91 NO END-TEASE, FLOOD THE HIT (from 2026-12-20 outside research on Jake Fellman, Nion Anarchy, Boggs, Tubefilter; sources vary in quality, so TEST)
 a) END-TEASE TEST T25: for the next 3 Shorts on EACH channel, drop the spoken 'Next: ...' tease and any end-card line; end on the frame-0 loop image instead. (One growth post claims trimming a trailing CTA took a Short from 16k to 200k views, UNVERIFIED; Social Media Examiner says end-CTAs lower retention.) KEEP if the 3 Shorts' median beats the last-5 median by 1.2x at 24 h.
 b) FLOOD THE HIT: Jake Fellman's first Short went viral and he made dozens more of the same format fast (vidIQ, tubefilter 2021). When ANY Short of ours clears 3x the last-5 median at 24 h, the NEXT 5 daily Shorts on that channel are variants of the same shape (same beats, new object/topic), logged 'flood: n of 5'.

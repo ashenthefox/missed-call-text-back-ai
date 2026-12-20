@@ -13,3 +13,11 @@ Access notes: YouTube channel pages and RSS feeds return no Shorts list to WebFe
 - Jake Fellman (2020-21): first Short 22M views, then dozens of same-format Shorts (tubefilter, vidIQ).
 - Land of Boggs: months of no traffic, then very large growth (tubefilter 2022).
 Access note: channel pages are robots-disallowed for WebFetch; use vidIQ/Social Blade pages and i.ytimg frames.
+
+
+## 2026-12-20 vidIQ pulls (public pages, retrieved copies, not verified by us)
+- AnimatedShortsYT: 212K subs (+36K in 28 d), 157.9M views, 745 videos, about 1 upload/day; latest 'Green Stickman Does the BASSA SABABA TREND' = 104.95K views in first 7 h (Dec 18). Pattern: ONE simple recurring character + a live trend, daily.
+- Clay Anim Shorts: 319K subs, 1.06B views, about 3.9 uploads/day, only +1K subs in 28 d. Pattern: huge volume of remix/trend clips, views but almost no subscribers (same shape as old Ashen brainrot).
+- BrodyAnimates: 3.29M subs, 60K subs in 28 d with only 2 long-form uploads. Pattern: rare high-effort storytelling. Not our lane (long form).
+- vidIQ fastest-growing list (Dec 2026): top 30 is almost all personalities/vlog/gaming channels; no animated Shorts channel in the top 30.
+- 3dbrainrotfunny vidIQ page failed to fetch.
