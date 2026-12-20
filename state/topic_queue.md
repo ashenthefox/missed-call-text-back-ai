@@ -1,6 +1,6 @@
 # ASHEN USED 2026-12-20: flagship 'Ashen Thought Goldfish Forget In 3 Seconds. He Was Wrong #1' (goldfish memory myth; sources: livescience.com/goldfish-memory.html + discoverwildlife.com/fish/goldfish-memory, both opened). Next flagship candidates in order: bats, 8 spiders, lightning twice, bulls and red, camel humps; lane rotation next = B skit.
 
-## READY QUEUE R97 (2026-12-20): Ashen next four, in this order = PACK L1 camels, PACK L4 headless chicken (owner approved, censored/cartoon, no blood), PACK L2 cats, PACK L3 emus in state/script_packs.md (verified; job opens the URLs once, then scripts). Rule 94 lane C.
+## READY QUEUE R97 (2026-12-20): Ashen next four, in this order = PACK L1 camels, PACK L4 headless chicken (owner approved, censored/cartoon, no blood), PACK L2 cats, PACK L3 emus, PACK L5 Eiffel Tower seller in state/script_packs.md (verified; job opens the URLs once, then scripts). Rule 94 lane C.
 
 ## RULE 96 (2026-12-20, from reading the real comments on ShoeBilly Shorts)
 - The 31.9k Manhole Covers Short (21 comments) has a top comment 'Why the camera shaking like that' (6 likes, 12 replies). Viewers notice and discuss the shake; that thread is engagement, not proof it hurt retention. T27: make ONE Short with a calm camera (no shake, no smash zoom) and compare its 24 h views and comments to the last-5 median; do not remove the shake globally before that read.
