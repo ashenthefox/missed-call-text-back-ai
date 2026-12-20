@@ -58,3 +58,6 @@ TIER B (staged TEST, not done): about 100 near-identical '@spizee ...' brainrot 
 
 ## 2026-12-20 PM compile: TIER B DONE
 30 brainrot loops private (ids in reports/2026-12-20_compile_PM.md). 7-day read 12-27. ShoeBilly Train Tracks #4 776 at 9 h (0.63x), first under 0.7x.
+
+## 2026-12-20 cloud compile 12:54Z
+SB-1 n=1/10, A-1 n=0/5, no read due. ShoeBilly trailing-14 median 1,229, subs/1k 0.52. Weekly review: no STRATEGY_V2 change (bets too young).
