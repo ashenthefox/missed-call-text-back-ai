@@ -1,3 +1,5 @@
+# ASHEN USED 2026-12-20: flagship 'Ashen Thought Goldfish Forget In 3 Seconds. He Was Wrong #1' (goldfish memory myth; sources: livescience.com/goldfish-memory.html + discoverwildlife.com/fish/goldfish-memory, both opened). Next flagship candidates in order: bats, 8 spiders, lightning twice, bulls and red, camel humps; lane rotation next = B skit.
+
 ## RULE 92 TREND-PREMISE WITH ONE CHARACTER (from AnimatedShortsYT vs Clay Anim, 2026-12-20)
 Views without subscribers = volume of one-off remixes (Clay Anim). Growth with subscribers = ONE recurring simple character riding a live trend (AnimatedShortsYT). So Ashen: when a safe trend is live (check trends at run time), the FOX does the trend's PREMISE within 48 h, no copyrighted audio/music, no copied characters, original animation only. Always the same fox + scarf. ShoeBilly: recurring original blob host in the talking-object test (RULE 89) so viewers can subscribe to a character, not a topic.
 Log 'recurring-character: yes/no' and 'trend-premise: <name or none>'.
