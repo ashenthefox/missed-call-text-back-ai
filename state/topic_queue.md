@@ -1,5 +1,7 @@
 # ASHEN USED 2026-12-20: flagship 'Ashen Thought Goldfish Forget In 3 Seconds. He Was Wrong #1' (goldfish memory myth; sources: livescience.com/goldfish-memory.html + discoverwildlife.com/fish/goldfish-memory, both opened). Next flagship candidates in order: bats, 8 spiders, lightning twice, bulls and red, camel humps; lane rotation next = B skit.
 
+## RULE 97 (2026-12-20, revival harvest): (a) The first spoken sentence of every Short contains the topic keyword (searchable phrase), not only the caption. (b) Mute-test: grade the first 2 s with sound off; if the premise is not readable, rewrite the opener before rendering. (c) Ashen = one lane at a time: lane C (weird true story, fox in costume) for 5 episodes with NO brainrot or other lanes mixed in; judge at ~4 weeks, not per video (new format is tested on old audience first). (d) ShoeBilly stays object-secrets; variations happen inside the lane only. (e) Do NOT set old Ashen videos private yet; decision T28 after the lane-C test (conflicting evidence, see benchmarks). (f) Related-video link under Shorts = BLOCKED (no tool); do not claim it was done.
+
 ## READY QUEUE R97 (2026-12-20): Ashen next four, in this order = PACK L1 camels, PACK L4 headless chicken (owner approved, censored/cartoon, no blood), PACK L2 cats, PACK L3 emus, PACK L5 Eiffel Tower seller in state/script_packs.md (verified; job opens the URLs once, then scripts). Rule 94 lane C.
 
 ## RULE 96 (2026-12-20, from reading the real comments on ShoeBilly Shorts)
