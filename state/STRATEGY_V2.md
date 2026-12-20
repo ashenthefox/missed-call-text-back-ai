@@ -1,5 +1,7 @@
 # STRATEGY V2 (2026-12-20, Claude, owner order: 'RADICALLY REVAMP THIS ENTIRE STRATEGY'). THIS FILE SUPERSEDES EVERY RULE, TEST AND RUN-MINIMUM IN state/archive/ (topic_queue_v1 rules 1-97, goals_v1). Read it FIRST in every job. Max one page; a new rule must replace an old one.
 
+## 0. THE GOAL (never lose it): subscribers, 'kaboom', through quality over quantity; these channels are the owner's legacy and Claude carries them. Every decision is judged by: does this make a stranger subscribe?
+
 ## 1. Why the revamp (measured, Windsor + reports, 2026-12-20)
 - ShoeBilly: 23 public Shorts. About 12 sit in a 1.1k-1.4k band, Train Tracks #4 is 0.63x, ONE breakout (Manhole Covers 31.9k), 0-1 subs per Short, 96-98% of views from the Shorts feed. Twelve variations of one recipe taught us only that the floor is stable.
 - Ashen: 3 explainers at 6-11 views (gate failed 12-20); old brainrot loops 1.03M views at about 0 subs per 1k; Tier B (30 weakest loops private) done 12-20, read 12-27.
@@ -16,6 +18,15 @@ ONE BET per channel. Frozen recipe, only the topic changes. Read it once at the 
 5. ONE gag (never in the last 2 s), 22-27 s, ends by looping back to the frame-0 image. No CTA, no spoken 'next' tease.
 6. FACTS: 2 opened credible sources written in the report; hedge disputed numbers; no gore on screen (cartoon, off-screen, CENSORED star-burst allowed), no real person's face or voice, no copyrighted characters.
 7. QUALITY GATE: gate60 passes, 8+ sampled frames inspected, mute test (premise readable in 2 s with sound off). Fail twice = upload private and say so.
+
+## 3b. THE ZACH ENGINE (measured by Claude on the 30 Zach D. Films videos the owner supplied: full whisper scripts, shot lists, 4 frames per sentence, sound levels; files state/ashen/ZACH_FINAL_ANALYSIS.md, ZACH_SENTENCE_NOTES.md, GELO_STORY_ANALYSIS_2026-12-12.md). Makers READ the 15-point MASTER TOOLKIT in ZACH_FINAL_ANALYSIS.md. Distilled, these refine checklist items 2-5 and do not add new rules:
+- SCRIPT: one-sentence hook of 11-18 words stating what people think; a PIVOT word ('But', 'You see', 'Actually') at 5-7 s; 3-5 short cause->effect sentences; biggest number/consequence last; no outro, no question to the viewer. Speak at about 2.8 words/s. Zach averages 82 words / 30.6 s; OUR gate keeps 22-27 s (about 62-75 words) because it is our measured length; do not stretch past 27 s without a measured reason.
+- ONE HERO OBJECT: every sentence changes ONE thing about ONE centred object (a new image per sentence, never repeated pictures); a scale comparison per number (pennies, SUV, Central Park).
+- WORLD SWITCH at the pivot: real/macro scene -> clean diagram stage with a whip-blur, black frame or radial zoom; one saturated emissive highlight on the explained part only; big 3D arrows for direction; colour code (blue = safe/cold, red = harm/heat, yellow = signal).
+- CAMERA: mostly slow push/pull-back holds of 5-9 s, with ONE burst of 3-6 flash cuts (0.2-0.4 s) for energy; punch-zoom on the reveal; last 3 s = pull-back or return to the opening subject, resolved.
+- LOOK: centred subject filling 40-90% of the frame on a soft gradient, shallow depth of field, glossy speculars, soft contact shadows, captions 2-3 words a chunk (about every 0.9 s) at y 0.75.
+- SOUND: voice only plus about 5 hits on reveals, NO music, digital-silence tail.
+Where the Zach engine and our measured results disagree (he ends resolved and silent, we loop to frame 0), keep our checklist item 5 until the bet read says otherwise.
 
 ## 4. BET SB-1 (ShoeBilly) 'THE FAMOUS QUESTION'
 - Hypothesis (n=1, UNPROVEN): the only breakout, Manhole Covers, is a famous riddle-grade question with a visual proof by 3-5 s. Topic curiosity may beat polish.
