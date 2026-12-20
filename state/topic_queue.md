@@ -1,5 +1,11 @@
 # ASHEN USED 2026-12-20: flagship 'Ashen Thought Goldfish Forget In 3 Seconds. He Was Wrong #1' (goldfish memory myth; sources: livescience.com/goldfish-memory.html + discoverwildlife.com/fish/goldfish-memory, both opened). Next flagship candidates in order: bats, 8 spiders, lightning twice, bulls and red, camel humps; lane rotation next = B skit.
 
+## RULE 95 (2026-12-20, from the blog/site harvest): VARIATION GUARD + SEARCH TITLES + SUBSCRIBE REASON
+(a) Never ship two Shorts in a row with the same shot structure, camera move and palette; the object Shorts must differ in at least 3 of: setting, host/character pose, demo type, caption style. Repetition with the same template is what collapsed stayed-to-watch to 15% in the documented shadow-ban test and is YouTube's 'template-based' demonetization bucket.
+(b) At least 1 of every 3 titles is a plain search phrase people type ('Why Do Zippers Say YKK?', 'Is X Real?'): search titles kept earning for weeks in the Kapwing test.
+(c) The last 2 seconds say what the next Short will show AND one reason to subscribe tied to the series (log `subscribe-reason`). Faceless channels need it more (Kapwing). Exception: T25 no-end-tease test windows in RULE 91 stay as written.
+(d) When one Short clears 3x the last-5 median at 24 h: next 5 are variants of its question shape (this is what Kapwing did with 'Hardest routine on ___').
+
 ## RULE 94 (2026-12-20): ASHEN WEIRD-TRUE-STORY LANE C, the fox plays every role
 Next 5 Ashen Shorts alternate lane C and the fact lane: title = absurd TRUE premise in 10 words or fewer; the fox in a costume close-up reacts at frame 0; one big in-frame prop word; 2 opened sources per fact (never from memory). Premise bank (verify each with 2 sources before scripting): the US Army Camel Corps, Operation Cat Drop (cats parachuted into Borneo), the Great Emu War, Mike the Headless Chicken, the man who sold the Eiffel Tower. Log `lane:C` and `premise:`.
 

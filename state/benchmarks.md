@@ -85,3 +85,12 @@ NEXT TESTS: (1) numbered physics-premise series for Ashen (e.g. 'Fox Bite Counte
 - Titles = absurd TRUE premise in <10 words: 'The Army Defeated by Cats', 'They Parachuted Cats Into a Jungle', 'The US Army Bought 33 Camels for War', 'This Chicken Lived 18 Months With No Head', 'The Man Who Sold the Brooklyn Bridge', 'He Sold Coal to Newcastle... and Got Rich'.
 - Frames (8 Shorts watched): simple round-head cartoon people in period costume (hats, uniforms), HUGE exaggerated face close-ups, one big in-frame prop word ('SOLD!'), flat saturated backgrounds, tiny labels. One cast per channel.
 - Gap: Ashen has the fox as a face but no weird-true-story lane running daily.
+
+## 2026-12-20 BLOG / SITE HARVEST: AI & Claude-made channel case studies (6 searches, ~100 results scanned, 5 pages opened)
+Credibility note: many 'Claude + $X/month' guides are product funnels (Higgsfield, Creatify, Skool communities); treat their numbers as UNVERIFIED. Opened pages with real numbers:
+- Kapwing (6 staff, 60 videos / 157 days, 1.1M views, 1.2k subs, nobody monetized in 6 months): one video passed 200k -> they repeated the title pattern 'Hardest routine on ___' about 10 times; search-phrase titles ('Is X injured?') kept earning over time; AI script hallucinations got called out in comments; a subscribe call to action matters MORE for faceless channels; channel was wrongly terminated once and reinstated on appeal.
+- Shadow-ban experiment (gist.ly summary of a creator video, May 2026): one base prompt x 30 Pixar-style dog videos; stayed-to-watch dipped to ~15% vs 70-80% for healthy Shorts channels; views went 500-2,500 per video, then 16, then 0 by video 26+. Advice: hook in 1.5 s, judge engaged views, never mass-produce template variants.
+- dev.to MaxxMini (29 videos, finance niche): 774 views/video in first 8 days, then 0-1/day; author's own theory: daily uploads from a brand-new channel + saturated topics; 'automation solves production, not distribution'.
+- Others (LinkedIn 'Professor Neuron': 6 months, 640 subs; Medium 'Frankie': 42 Shorts, 130 subs, 92.9k views): same story, volume without a hook gives views but few subs.
+- YouTube policy (TechCrunch, Tubefilter, Jul 2026): 'inauthentic content' = generic/repetitive/template-based, off-putting content, AI personas on sensitive topics. Templates are a MONETIZATION risk, not a distribution ban. Our 3 lanes + varied structures are the defense.
+- Vendor claims (unverified): 'stayed to watch above 70-80%', 'scene change every 2-3 s = 82% retention', 'swipe-away under 30% in first 3 s'.
