@@ -11,3 +11,6 @@
 
 ## 2026-12-20 WATCHED TOP VIDEOS
 Sheets: Manhole (10 frames) and Ashen top 6 (thumb frames; YouTube blocks downloads from here). Result in rule 86. Test T20: next 5 ShoeBilly Shorts must have a demo by 5 s; keep if median >=1.3x of last 5 (about 1.6k).
+
+## 2026-12-20 BLOW-UP LEVER (T21)
+Manhole (31.9k) pulled 680 SEARCH views (decisions job 12-17): famous searched question + demo = search traffic that keeps compounding, unlike the feed-only Shorts that die in 9 h. Rule: every ShoeBilly title = the exact searched phrase ('Why Do Coins Have Ridges?'), no clever rewording; description repeats it. Test T21: next 5 Shorts; keep if search-source views share rises above 10% of views or any Short passes 3x median. Compile reads traffic_source per Short in Windsor.
