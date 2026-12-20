@@ -8,3 +8,6 @@
 ## 2026-12-20 PM
 - Tier B executed (audience-mismatch test, reversible). Read 12-27: keep if any new Ashen Short >= 100 views at 72 h or explainer median doubles; else restore.
 - Observation: ShoeBilly infrastructure-object run (stop signs, power lines, storm drain, train tracks) fell from 1.3x to 0.63x: topic fatigue likely; next ShoeBilly picks should switch object class (kitchen/body/animal) per the retire rule.
+
+## 2026-12-20 WATCHED TOP VIDEOS
+Sheets: Manhole (10 frames) and Ashen top 6 (thumb frames; YouTube blocks downloads from here). Result in rule 86. Test T20: next 5 ShoeBilly Shorts must have a demo by 5 s; keep if median >=1.3x of last 5 (about 1.6k).
