@@ -1,3 +1,9 @@
+## RULE 88 ABSURD ESCALATION (owner 2026-12-20: 'insanely absurdly radical'). Test T23, 1 in every 3 Shorts, stacks on RULE 87.
+ShoeBilly: pick the fact, then ESCALATE THE DEMO TO ABSURD SCALE in 3 beats: normal -> 10x -> impossible, each beat 4-6 s, one slam sound-free caption per beat ('1X', '100X', '???'). Example coins: one coin is filed -> a giant filed coin crushes a toll booth -> a planet-sized smooth coin is 'spent' and the shopkeeper (original blob character) faints. Example manhole: square cover falls through -> falls through the whole street -> falls through the Earth, exits as a tiny dot. Funny first, true fact stays exact (rule: never state a number not seen in a source).
+Ashen: the fox's reaction escalates 3 steps (smirk -> scream -> the screen itself cracks), counter on HUD goes 1, 10, 9999, shock end gag, loop to frame 0.
+All original characters only. No fake engagement, no clip reuse.
+T23 read at 24 h: KEEP if the absurd Short beats the median of the last 5 by 1.3x, KILL if under 0.8x twice. Log 'absurd: yes/no, beats: 3' each run.
+
 ## RULE 87 RADICAL: PAYOFF-FIRST COLD OPEN (owner 2026-12-20: 'be insanely radical'; overrides the old question-first script shape)
 Frame 0 = the shock result, no intro, no question. Example coins: frame 0 is the filed coin with the bite missing, glowing red, caption 'CAUGHT'. THEN rewind with a 0.3 s whip, 'Here's why' (3 words max), run the demo, and END on the same frame 0 so it loops. Total 18-22 s, under 50 words. One extreme visual per Short (big zoom, glow, 3D number slam). Ashen: the fox's reaction face fills frame 0 mid-scream, then rewind.
 Still never: fake engagement, clip reuse, copyrighted characters, unseen numbers.
