@@ -1,3 +1,12 @@
+## RUN MINIMUM (owner 2026-12-20: 'every run must be insane'). Every compile and every make run MUST, in addition to its normal job:
+1. Search the web for 5 NEW things about other channels or formats (never repeat a source already in state/benchmarks.md) and write 3 lines on each: what they do, what we copy as a test.
+2. Pre-write the next 3 script packs (state/script_packs.md) with sources opened, demo-by-5s shot list, payoff-first frame 0, an absurd 3-beat escalation and a loop ending, so make jobs only render.
+3. Frame-watch 6 of our own Shorts (top 3, bottom 3) or 6 outside Shorts via i.ytimg frames, look at the contact sheet, and turn one finding into a rule with a keep/kill number.
+4. Ship one 'increment:' over the last run and log it.
+5. Queue an ordered backlog 10 deep so no run ever starts empty.
+6. Report 5 honest lines. Never claim growth that was not measured.
+If time runs short, do 2 and 4 first; a run that skips this block must say why in its report.
+
 ## LEGACY (owner, 2026-12-20): these channels are the owner's legacy and Claude carries them. Treat every Short as something the owner will be proud to have their name on. No junk, no shortcuts, no fake engagement. Make people smile or learn something true. When in doubt, choose the version the owner would be proud of. Keep the channels running every day, forever, with care.
 
 ## INCREMENT RULE (owner, 2026-12-20: 'increment, increment, increment')
