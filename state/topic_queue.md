@@ -1,5 +1,11 @@
 # ASHEN USED 2026-12-20: flagship 'Ashen Thought Goldfish Forget In 3 Seconds. He Was Wrong #1' (goldfish memory myth; sources: livescience.com/goldfish-memory.html + discoverwildlife.com/fish/goldfish-memory, both opened). Next flagship candidates in order: bats, 8 spiders, lightning twice, bulls and red, camel humps; lane rotation next = B skit.
 
+## RULE 96 (2026-12-20, from reading the real comments on ShoeBilly Shorts)
+- The 31.9k Manhole Covers Short (21 comments) has a top comment 'Why the camera shaking like that' (6 likes, 12 replies). Viewers notice and discuss the shake; that thread is engagement, not proof it hurt retention. T27: make ONE Short with a calm camera (no shake, no smash zoom) and compare its 24 h views and comments to the last-5 median; do not remove the shake globally before that read.
+- Accuracy comments ('We have square ones in the UK', 'we have both') are real viewers correcting an absolute claim. Every claim states its region or qualifier ('In the US...', 'Most...'), and a Short with a correction comment gets a pinned-style reply from the channel that thanks and adds the nuance.
+- Reply to real comments within 24 h, short and human (the owner account already did on Manhole). Never reply to comments that are only 'useful' or emoji just to inflate numbers; no fake engagement.
+- Do not delete comments. Comment reading is available via Zernio comments_list_inbox_comments / comments_get_inbox_post_comments (account 6b099843ce60fbbd120eeddd).
+
 ## RULE 95 (2026-12-20, from the blog/site harvest): VARIATION GUARD + SEARCH TITLES + SUBSCRIBE REASON
 (a) Never ship two Shorts in a row with the same shot structure, camera move and palette; the object Shorts must differ in at least 3 of: setting, host/character pose, demo type, caption style. Repetition with the same template is what collapsed stayed-to-watch to 15% in the documented shadow-ban test and is YouTube's 'template-based' demonetization bucket.
 (b) At least 1 of every 3 titles is a plain search phrase people type ('Why Do Zippers Say YKK?', 'Is X Real?'): search titles kept earning for weeks in the Kapwing test.
