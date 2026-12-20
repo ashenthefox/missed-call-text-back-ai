@@ -29,3 +29,45 @@ Access route that works: mcp__Zapier__youtube_find_video (official search API, n
 - 'why do objects ... explained 3D': facts Shorts are science explainers with a 'Why Does Your Car Mirror Say Closer Than They Appear' style (Cliffhanger Club X_hfwz5oVnE), whatifexplained3d (En3LrPC6r-Q 'The Moon Vanished, Here's What Happens'), MICRO 3D bats (TLvBw2OLc2I). 'What if' + catastrophe framing in 3D.
 - 'fox character 3D animation shorts': fox appears almost only in moral-story / revenge / karma toons ('The Arrogant Fox Got Instant Karma', 'The Rabbit Finally Got Her Revenge on This Fox', 'Clever Fox vs Angry Chicken'). A reaction-face fox with counters and gags is NOT what these do; gap = our angle.
 NEXT TESTS: (1) numbered physics-premise series for Ashen (e.g. 'Fox Bite Counter #N' one repeated action, counter), (2) object-vs-human conflict framing for ShoeBilly talking-object test (object judges the human), (3) 'what if' catastrophe framing as an occasional ShoeBilly/Ashen lane.
+
+## 2026-12-20 HARVEST: 368 unique Shorts, 286 channels (Zapier YouTube search, viewCount order, after 2026-11-20, lanes: satisfying 3D, funny animals, science facts, what-if, POV, reaction face, everyday objects, myth busting). Views NOT returned; rank order only.
+- Nutshell Animations (UChFs0d8syPIK6x8q4C6BrJw): 10 hits; e.g. 'Learning Spanish 😎 Orig: @MeloLingo  (Animation Meme) Anim: Thatry_Guy' id 0CSCZbTyZp8
+- Bounce Theory (UCKPFnQaxJFuIiuq_OVHCFCQ): 7 hits; e.g. 'Orange Squishy Rods Fold Like Noodles 🤯 #satisfying #shorts' id z9G6QiRvR2o
+- PokeTest3D (UCMeKzq8BkU-owDZ3uDFfWhw): 6 hits; e.g. 'When the circle is TOO BIG… 🔵😰' id 79cYzqSNNsA
+- Radoukens (UCz9KHX5VTJYPtUKIDVFR1ng): 6 hits; e.g. 'POV: TADC Sideshow Animations' id -97wrnBxmB0
+- Everyday Random Facts (UCa31Zugo54QHEiJE7tZoXfw): 5 hits; e.g. 'Are Daddy Longlegs REALLY the Most Venomous? 🕷️ #spiders #mythbusting ' id UMWQA7uKD0Y
+- Shape Reasoned (UC_VC662_e6JWRlSsu47xjcQ): 5 hits; e.g. 'Why Soda Bottles Have Bumpy Feet#EverydayObjects #SodaBottle #Engineer' id 1coU_Yo4aHI
+- face cover react (UCqB04015HV57Kdsryr5_Dqw): 4 hits; e.g. 'Salp was Personal 🤣🤣 #shorts #cartoon #animation #reaction' id k_Lir3t9YiQ
+- MM Reaction (UCJCT3q7axGqX3oAlc3rhXYA): 4 hits; e.g. 'dog so funny video 😜#shorts #youtube #viral #funny #dogs #animals #com' id _bYzbVezzXA
+- Livani's Studio (UC88EmtKVIfA4jNqruZKviDA): 4 hits; e.g. 'Accidental DODGE MASTER🕺- Animal Hospital Animation #shorts' id L3cAdk1OIQM
+- Oddlume (UC1GTPAEts7Rda3-O6PmcFTw): 4 hits; e.g. 'Is the Dark Square Getting Smaller or Deeper? 🖤 | Satisfying 3D Loop #' id jV-fTHgKU6Y
+- Oops Zoo (UC5QSNsBauB--OoWbeJTOIPw): 3 hits; e.g. 'This Animal Moment Was Too Funny Not To Draw 😂#funnyanimals #funnyshor' id pWSOQeqYU-o
+- Tiny Fun (UCT4MfY2cwnlpdXsMwlOphsw): 3 hits; e.g. 'Adorable Baby &amp; Animal Adventures 👶🐾 | Funny Moments, Cute Reactio' id lX0wnNgdY_s
+- Naruteiro (UCvy1BS2nDf5PlRRwV7nckuA): 3 hits; e.g. 'POV: SEM FREIO NA DESCIDA DA SERRA!! 😱 (Parte 1)#pov #oquevocefaria  #' id Jm-3kyp_Gh4
+- Kleo&Medusa (UCfbzPQmPRKnSB_91jHTpCvA): 3 hits; e.g. 'POV: you&#39;re Wendy and you just saw the roller coaster crash... bef' id USBwZlQKhmE
+- ChollShorts (UCZF_G19F2W3MJW-BOuVe82w): 3 hits; e.g. 'You Were Born as a Kitsune 🦊 #shorts  #mythology  #japanesemythology  ' id CTn1zubb4yE
+- Dr. Tie (UCR2fdmvYdss-9xnpojpGXKg): 3 hits; e.g. 'What If You Built A Creature Whose Heart Grows 3x?! 😳💚 #shorts' id 8NNUswIC_94
+- MNKYEntertainment (UCjoJtGAiwIL6oBeZNkPKRkw): 3 hits; e.g. 'Why Childproof Caps Only Stop You 💊' id J7y1jofQO8k
+- Fact_by_kakashi  (UCz9qPJ7tkIIcXfRntp4oUHQ): 3 hits; e.g. 'मगरमच्छ वाली नदी में सुरक्षित कैसे तैरें? 🤯🐊 गज़ब की इंजीनियरिंग! | #s' id Labuouf8TMw
+- Jamine-Aki_ Artz (UCWLURxDFCcrFec75uZ8wqOA): 2 hits; e.g. '☆Meet Dessa and Dioda☆ || Dandy&#39;s world #dandysworld #animation #s' id QJleE1mQ-nU
+- Đức Trần (UCzpZBFXKFDhZZqGSPqNncXw): 2 hits; e.g. 'before and after 🤔 #skibiditoilet #animation #shorts' id bOJPc1k-2-Q
+- Goshay Toons (UC3lvpfbbv2RPplPE60xTQlQ): 2 hits; e.g. 'Little Age, Big Brain… Sometimes! 😂🧠 | Funny 3D Animation #shorts  #3d' id evQb_VwrnXw
+- Sahid YT (UCAmnyN0ij62jOCEDUbkuoMA): 2 hits; e.g. 'এমন পেটুক ছাগল জন্মেও দেখোনি! পৃথিবী খেয়ে এবার চাঁদের পালা! 😂🐐🌍 #cart' id rN0W8XB8QDA
+- manojai.studio_7 (UCCATu8CyKSJUsYKd6_IQq0g): 2 hits; e.g. 'తెలంగాణ రాజధాని అమెరికా అంటున్నాడు 😂🔥 | Sheru Bhai Comedy | Chhota She' id y16LnGjaZDc
+- Ask the Universe Clips (UCWKJFLIkvltQTvgNIrg-bag): 2 hits; e.g. 'Would a Dropped Penny Really Hit Like a Bullet? #didyouknow #mythbusti' id 1XUMbi7hLe8
+- Oddipedia (UCxpcY-PgKer4cEKpEGPxB3g): 2 hits; e.g. 'Do Bulls Hate Red? #BullFacts #AnimalFacts #DidYouKnow #MythBusting #S' id 7wE6BOJ6-3E
+- Busted in 60 (UC2J46bNF0laGXvs64MFK0lA): 2 hits; e.g. 'Does Oiling Your Hair Make It Grow Faster? 💆 #shorts #mythbusting #ind' id LBYLlGL6eMw
+- Myth or Fact? (UCKLI-BUd_HBSUQj6eS9gjvw): 2 hits; e.g. 'Myth or Fact: Bulls HATE the Color Red?' id fhanaKYetU4
+- Mango Lab (UCZRlJ2NlW2dcaJMrknlrJYA): 2 hits; e.g. 'Watch the Domino Loop Restart Itself 🔁 #satisfying  #loop  #shorts' id gYhFR1n9tzg
+- Hook 3D (UC1mEMEVUt4PJyGNrvWgn7Ow): 2 hits; e.g. 'Minecraft Mobs vs Iron Golem The Hero Satisfying 3d Fluid and Cloth Si' id Di1wXcCWGhM
+- Loop Cab (UCeQBEL_Wb7ZgBrb3-pdWzow): 2 hits; e.g. 'Relaxing Ball Animation ✨🟢' id CENGT5jQGts
+- 3Dドラレコ図鑑 (UCEmpkyBndEQZpx-IqFjw5QA): 2 hits; e.g. '社名入りの社用車で煽り運転する奴#車あるある #煽り運転 #shorts' id zZcEAxdtGjk
+- SimRush3D (UC7lZci6feLzlCk0QsXXE85g): 2 hits; e.g. 'Infinite Dice Layers 🎲' id 1aj7jCBLC-c
+- Nasib di Tanganmu (UCh-Dr96_Ckf_8Na3prwhy7A): 2 hits; e.g. 'Kalau Kamu Kejebak di Lift Merosot, Diam atau Hentak Biar Jalan? #shor' id SdGNoPvApOI
+- YourNoobDude (UCPOClr-xmulZASixNO_MCpw): 2 hits; e.g. 'Grandpa&#39;s first love.. #roblox #robloxanimation' id T89HdvXnUd8
+- MotionStories (UC1Spz1xEK4cTc12h24MCfLg): 2 hits; e.g. 'POV: A man deeply in love with the woman of his dream can do anything ' id _NkK3ypH5Q8
+- lunamoongo (UC7D7tk6hzlXaXuBA8JDk88A): 2 hits; e.g. 'What If You Were Born in Nepal? 🇳🇵 #shorts #nepal #animation  #whatif' id jdYRbkaUPDw
+- Thanh TV (UCwkPF6f967pb6Kxi7uDNUOw): 2 hits; e.g. 'Your Aura is CRAZY if You..🗿 #stealanegg #shorts #animation #thanhtv' id kHrFagI25UM
+- Ten Second Truth (UCPIuIrZkGWGtan1ZX1U2V6w): 2 hits; e.g. 'God Never Asked You to Carry It Alone ❤️#shorts #faith #animation' id W-hGvMAneks
+- Stick Verse (UCrCqDPf6r28J55unrWCb2hQ): 2 hits; e.g. 'What If You Were Born in Morocco? 🇲🇦 #shorts  #animation #viral #moroc' id cbVaCmlhAjA
+- Tea Time Learn (UC5tsMLXMdXKUQBUloc_EFVQ): 2 hits; e.g. 'Why Do We Hiccup? #Shorts' id 7wEVSyRsRPA
