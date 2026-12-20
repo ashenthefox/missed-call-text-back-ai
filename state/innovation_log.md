@@ -14,3 +14,6 @@ Sheets: Manhole (10 frames) and Ashen top 6 (thumb frames; YouTube blocks downlo
 
 ## 2026-12-20 BLOW-UP LEVER (T21)
 Manhole (31.9k) pulled 680 SEARCH views (decisions job 12-17): famous searched question + demo = search traffic that keeps compounding, unlike the feed-only Shorts that die in 9 h. Rule: every ShoeBilly title = the exact searched phrase ('Why Do Coins Have Ridges?'), no clever rewording; description repeats it. Test T21: next 5 Shorts; keep if search-source views share rises above 10% of views or any Short passes 3x median. Compile reads traffic_source per Short in Windsor.
+
+## 2026-12-20 CORRECTION (T21 RETRACTED)
+Earlier today I logged T21 claiming search traffic drove the Manhole hit. Correct data (Windsor `views` by traffic_source, last 29 d, ShoeBilly): Manhole 31,899 views = 96.6% Shorts feed, 680 search (2.1%). All ShoeBilly: 58,001 Shorts feed, 1,445 search (2.4%), 583 other pages, 74 channel, 25 subscribers. The channel lives or dies on the SHORTS FEED (viewed-vs-swiped), so hook + demo-by-5s (rule 86) is the lever; search-phrase titles are NOT a lever. T21 = dead. WARNING for jobs: Windsor `video_view_count` repeats the lifetime total on every traffic_source row (non-additive); use the `views` field for per-source splits.
