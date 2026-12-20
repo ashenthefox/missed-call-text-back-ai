@@ -71,3 +71,11 @@ NEXT TESTS: (1) numbered physics-premise series for Ashen (e.g. 'Fox Bite Counte
 - Ten Second Truth (UCPIuIrZkGWGtan1ZX1U2V6w): 2 hits; e.g. 'God Never Asked You to Carry It Alone ❤️#shorts #faith #animation' id W-hGvMAneks
 - Stick Verse (UCrCqDPf6r28J55unrWCb2hQ): 2 hits; e.g. 'What If You Were Born in Morocco? 🇲🇦 #shorts  #animation #viral #moroc' id cbVaCmlhAjA
 - Tea Time Learn (UC5tsMLXMdXKUQBUloc_EFVQ): 2 hits; e.g. 'Why Do We Hiccup? #Shorts' id 7wEVSyRsRPA
+
+## 2026-12-20 FRAME-WATCH of top harvested channels (3 frames each, 18 Shorts)
+- Shape Reasoned (same lane as ShoeBilly, 'Why Soda Bottles Have Bumpy Feet', 'How a LEGO Brick Grips', 'Why Your Tape Measure Hook Is Loose'): ONE recurring stick-figure host beside the real object, labelled cutaway diagrams, yellow impact rays on the key part, huge flat-color caption text, 'WHY'/'HOW' title. Same topics as ours (tape measure, soda can) but with a character host and labelled diagram frames.
+- Oddlume: satisfying 3D loop, one changing detail (a gap that never closes), bricks, saturated red/white checker. Titles state the paradox ('120 Bricks This Time, Still One Gap Left').
+- Bounce Theory: physics sim, neon colors, one object class per Short, title = the odd behavior. No face, no voice.
+- PokeTest3D: shapes WITH FACES (eyes, mouths) falling through a sorter; title 'When the circle is TOO BIG...'. Faces on plain objects = the story.
+- Nutshell Animations / Everyday Random Facts: flat vector characters (ghost, spider, shark), myth question as title ('Do Hair and Nails REALLY Grow After Death'), giant text, one color per Short.
+- TAKEAWAY: every winner has a RECURRING OR FACED CHARACTER plus ONE visible paradox in the title. Our object Shorts have neither. -> RULE 93.
