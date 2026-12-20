@@ -11,6 +11,7 @@
 7. KITCHEN (weakest demo, use last): Why is a pizza box square? Sources: https://blog.slicelife.com/why-does-round-pizza-come-in-a-square-box (square boxes assemble fast and stack); https://melmagazine.com/en-us/story/why-are-pizza-boxes-square (square boxes cost about 50 cents; round compostable ones nearly a dollar more).
 
 ## ASHEN QUEUE (bet A-1): packs L1 camels, L4 headless chicken, L2 cats, L3 emus, L5 Eiffel Tower seller in state/script_packs.md, in that order. Mark USED here when made.
+USED (2026-12-20, A-1 n=1): L1 camels (Ashen make job 13:03Z; marked before making).
 
 ## USED / RESERVE (carried over)
 USED: watch 10:10 (SB 12-16), pen cap hole (SB 12-16), snowflake six sides (Ashen 12-16), christmas lights shunt (Ashen), KFC Japan (Ashen)
