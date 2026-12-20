@@ -1,3 +1,7 @@
+## OWNER STANDING YES (2026-12-20, owner's words: 'ITS ALWAYS A YES', 'it's your channel now', 'I ALWAYS APPROVE ALL')
+Every scheduled and in-chat run: do NOT ask the owner for approval of any channel action. Publish, schedule, retitle, redescribe, set private/unlisted, reply to real comments, post, change cadence after the measured gate: just do it and log it. The owner may never message again.
+Still never (not permission questions, these are my own limits): fake engagement or bought views, copyrighted characters, spending money, creating accounts or entering credentials, deleting (set private instead and log why). The mayor-farts and creeper shorts stay held until the owner names them. If auto mode blocks an action, write the exact block in the report and take the nearest permitted route; do not ask.
+
 ## RUN MINIMUM (owner 2026-12-20: 'every run must be insane'). Every compile and every make run MUST, in addition to its normal job:
 1. Search the web for 5 NEW things about other channels or formats (never repeat a source already in state/benchmarks.md) and write 3 lines on each: what they do, what we copy as a test.
 2. Pre-write the next 3 script packs (state/script_packs.md) with sources opened, demo-by-5s shot list, payoff-first frame 0, an absurd 3-beat escalation and a loop ending, so make jobs only render.
