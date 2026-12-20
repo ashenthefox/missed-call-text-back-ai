@@ -3,3 +3,4 @@
 2026-12-20 | sb_make | SB-1 n=1 coin ridges made+scheduled 12:30 ET (3 sources opened; autocomplete unreachable so search_phrase unconfirmed) | lesson: the stock assembler fades the last 0.15 s to black, which breaks the frame-0 loop; re-assemble without fade and park idle props out of frame before a text plate
 2026-12-20 | compile AM | health ok, median 1,212.5, Ashen same-day guard bug fixed so the 13:03Z run makes A-1 n=1 | lesson: a job guard keyed only on the date silently skips a bet episode; key it on the bet line
 2026-12-20 | compile AM | added Sunday competitor scan, comment mining, hook audit to compile.md step 8 | lesson: more breadth goes in the weekly review only
+2026-12-20 | compile | added cloud backup (07:47 / 21:47 ET) with same-slot guard so compile no longer depends on the chat | lesson: anything that must survive the owner's absence must not live in the chat
