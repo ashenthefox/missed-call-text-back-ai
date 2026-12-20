@@ -629,5 +629,16 @@
    "peak_dbfs": -1.6,
    "dup_ratio": 0.0
   }
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "coin-ridges",
+  "title": "Why Do Coins Have Ridges? | Everyday Object Secrets #1 🪙",
+  "topic": "Coin ridges (reeding): clippers shaved silver off smooth edges, ridged edge makes the shave obvious; Newton at the Royal Mint in the 1690s; dime 118 ridges; 3 sources Mental Floss, Wikipedia Reeding, Reader's Digest",
+  "video_id": "zernio:6b27c275f5ca12230e83f404",
+  "slot": "2026-12-20 12:30 America/New_York",
+  "status": "scheduled",
+  "gate": "PASS (GATE_V9=1; 24.0 s, -16.1 LUFS, -2.0 dBFS peak)",
+  "note": "SB-1 n=1 of 10; money class; Everyday Object Secrets #1"
  }
 ]

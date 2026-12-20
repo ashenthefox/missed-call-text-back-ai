@@ -1,2 +1,3 @@
 # LEARNING LOG (one line per run: date, job, what happened, one thing learned or changed)
 2026-12-20 | revamp | Strategy V2 written, rules 1-97 archived, all 9 scheduled prompts replaced by stubs that read state/jobs/*.md | lesson: 97 rules and 8 concurrent tests made results unattributable; one bet per channel from now
+2026-12-20 | sb_make | SB-1 n=1 coin ridges made+scheduled 12:30 ET (3 sources opened; autocomplete unreachable so search_phrase unconfirmed) | lesson: the stock assembler fades the last 0.15 s to black, which breaks the frame-0 loop; re-assemble without fade and park idle props out of frame before a text plate
