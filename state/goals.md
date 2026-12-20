@@ -1,3 +1,5 @@
+## LEGACY (owner, 2026-12-20): these channels are the owner's legacy and Claude carries them. Treat every Short as something the owner will be proud to have their name on. No junk, no shortcuts, no fake engagement. Make people smile or learn something true. When in doubt, choose the version the owner would be proud of. Keep the channels running every day, forever, with care.
+
 ## INCREMENT RULE (owner, 2026-12-20: 'increment, increment, increment')
 Every compile and every make run must ship ONE measurable improvement over the previous one, and log it as 'increment: <what changed> vs <previous>'. Examples: hook shows the answer 0.5 s earlier, fewer words, one more reaction beat, a new class, a sharper title. Never repeat the same recipe twice without a change. Judge each Short against the last 5, keep what lifts and drop what does not.
 
