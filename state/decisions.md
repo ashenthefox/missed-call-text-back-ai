@@ -55,3 +55,6 @@ TIER B (staged TEST, not done): about 100 near-identical '@spizee ...' brainrot 
 ## 2026-12-19 AM compile (7:30 ET)
 - ShoeBilly median 1,215.5; new three Shorts flat (1,605 / 1,190 / 1,223); measured plateau within about 9 h. Ashen explainers 4-11 views; 12-20 gate will fail; Tier B at the 12-20 compile.
 - T19 (slot-time test) proposed for 12-21. Ashen fox series starts 12-20 13:03Z.
+
+## 2026-12-20 PM compile: TIER B DONE
+30 brainrot loops private (ids in reports/2026-12-20_compile_PM.md). 7-day read 12-27. ShoeBilly Train Tracks #4 776 at 9 h (0.63x), first under 0.7x.

@@ -5,3 +5,6 @@
 ## 2026-12-19 AM
 - Measured: ShoeBilly Shorts plateau by about 9 h (Storm Drain 1,213 at 9 h, 1,223 at 19 h). Test T19 (slot time 5:30 pm ET for 5 Shorts, keep if median >= 1.3x) proposed, starts 12-21.
 - Faceless 500-Short analysis supports rule 82 (voice + text + visual open together).
+## 2026-12-20 PM
+- Tier B executed (audience-mismatch test, reversible). Read 12-27: keep if any new Ashen Short >= 100 views at 72 h or explainer median doubles; else restore.
+- Observation: ShoeBilly infrastructure-object run (stop signs, power lines, storm drain, train tracks) fell from 1.3x to 0.63x: topic fatigue likely; next ShoeBilly picks should switch object class (kitchen/body/animal) per the retire rule.
