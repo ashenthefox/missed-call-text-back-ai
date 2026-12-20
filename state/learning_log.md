@@ -7,3 +7,4 @@
 2026-12-20 | owner | recurring cloud compile created (daily 07:37 ET, trig_01MWeRfM8MS4dvxDYgxBz13z); in-chat chain retired | lesson: one recurring task beats a self-renewing chain
 2026-12-20 | compile cloud 12:54Z | first recurring cloud compile; health ok, SB median 1,229, subs/1k 0.52, weekly review done (frames, 3 sources), no STRATEGY change | lesson: winners are one bright hero object on dark with a glance-readable contrast; dark-on-dark frames sit at the bottom
 2026-12-20 | owner | Instagram cross-post step added to ashen_make (YouTube first, Windsor instagram, waits until connected) | lesson: wire the step before the account exists so it starts the day it connects
+2026-12-20 | owner | Instagram @ashenthefoxy connected in Windsor (17841424232669532); Ashen Reels start after each YouTube upload
