@@ -640,5 +640,30 @@
   "status": "scheduled",
   "gate": "PASS (GATE_V9=1; 24.0 s, -16.1 LUFS, -2.0 dBFS peak)",
   "note": "SB-1 n=1 of 10; money class; Everyday Object Secrets #1"
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "bottle-cap-teeth",
+  "title": "Why Do Bottle Caps Have 21 Teeth? | Everyday Object Secrets #2 🍾",
+  "topic": "Crown cap: first 1892 cap had 24 teeth, reportedly too tight to open, modern standard is 21 teeth worldwide; sources Croxsons, interpack, All About Beer, BYO, Promet Glass, Idea Bottles",
+  "video_id": "zernio:6b29100993355a92cf355329",
+  "slot": "2026-12-21 12:30 America/New_York",
+  "status": "scheduled",
+  "gate": "PASS (GATE_V9=1; 24.17 s, -16.3 LUFS, -1.9 dBFS)",
+  "note": "SB-1 n=2 of 10; kitchen class; Everyday Object Secrets #2; zernio_post_id 6b29100993355a92cf355329",
+  "lane": "object",
+  "file": "shorts/2026-12-21_bottle-cap-teeth.mp4",
+  "series": "Everyday Object Secrets #2",
+  "script_words": 66,
+  "hook_words": 12,
+  "zernio_post_id": "6b29100993355a92cf355329",
+  "search_phrase": "why do bottle caps have 21 teeth",
+  "object_class": "kitchen",
+  "gate_detail": {
+   "duration_s": 24.17,
+   "lufs": -16.3,
+   "peak_dbfs": -1.9,
+   "dup_ratio": 0.0
+  }
  }
 ]
