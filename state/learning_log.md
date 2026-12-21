@@ -11,3 +11,4 @@
 2026-12-20 | owner | THE PROMPTER added: every job reads and rewrites state/next_brief.md so runs push each other
 2026-12-20 | ashen make | A-1 n=1 camels uploaded private, publish_at 12-20 23:30Z (Y6NMmdQ4W_w); 24.07 s, gate60 PASS, one 50 min re-render | lesson: grey-on-lavender HUD plates and a 0.15 s end fade-out both fell out of the adversarial review; plates are now dark emissive and NOFADE=1 keeps the loop frame bright
 2026-12-20 | postcheck | camels 6/7, coin ridges 4/7 (frame 0 grey-on-teal, answer only at 8 s, 118 plate covered) | lesson: the gate passes Shorts a viewer would swipe; contrast and answer-by-3 s must be checked by eye
+2026-12-21 | stats | daily report: no STUCK, Ashen camels + NYE public on slot, ShoeBilly coin ridges 1,120 at 6.9 h, SB Zernio buffer still 0 (3rd run), Ashen queue 4 | lesson: Tier B made 30 loops private so the private count jumped 12 to 43; exclude them by the 12-20 compile list, not as stuck
