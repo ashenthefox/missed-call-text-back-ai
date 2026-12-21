@@ -13,6 +13,7 @@
 ## ASHEN QUEUE (bet A-1): packs L1 camels, L4 headless chicken, L2 cats, L3 emus, L5 Eiffel Tower seller in state/script_packs.md, in that order. Mark USED here when made.
 USED (2026-12-20, A-1 n=1): L1 camels (Ashen make job 13:03Z; marked before making).
 USED (2026-12-21, A-1 n=2): L4 headless chicken (Ashen make job 13:03Z; marked before making).
+MADE (2026-12-21): L4 headless chicken = DsVJakiCBBo, public 23:30Z. NEXT PACK: L2 cats, then L3 emus, L5 Eiffel Tower, L6 Pig War.
 ADDED 2026-12-21 AM compile: PACK L6 Pig War (after L5; replaces used L1; only used if A-1 is KEPT or makes continue before the read).
 
 AUTOCOMPLETE CHECK 2026-12-21 AM compile (suggestqueries, client=firefox): item 3 'why are pencils hexagonal' (YouTube ds=yt, exact); item 4 'why do jeans have a tiny pocket' (YouTube, exact); item 5 'why do soda cans have a concave bottom' (Google only, not YouTube: title it with 'concave'/'dented' per the make job's own recheck); item 6 'why is one side of a plug bigger than the other' and 'why do some plugs have one bigger prong' (Google only).

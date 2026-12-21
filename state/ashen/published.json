@@ -240,5 +240,21 @@
   "bet": "A-1",
   "n": 1,
   "pack": "L1 camels"
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "headless-chicken",
+  "title": "The Chicken That Lived 18 Months Without A Head 🐔",
+  "publish_at": "2026-12-21T23:30:00Z",
+  "video_id": "DsVJakiCBBo",
+  "gate": "PASS (gate60 GATE_V9, dur window 17-27; -16.8 LUFS, TP -1.6)",
+  "note": "A-1 n=2 L4 headless chicken; private + publish_at; 24.5 s; file shorts/2026-12-21_headless-chicken.mp4",
+  "series": "a1_weird_true_story",
+  "lane": "weird-true-story",
+  "bet": "A-1",
+  "n": 2,
+  "pack": "L4 headless chicken",
+  "file": "shorts/2026-12-21_headless-chicken.mp4",
+  "length_s": 24.5
  }
 ]
