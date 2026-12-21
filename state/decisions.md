@@ -61,3 +61,6 @@ TIER B (staged TEST, not done): about 100 near-identical '@spizee ...' brainrot 
 
 ## 2026-12-20 cloud compile 12:54Z
 SB-1 n=1/10, A-1 n=0/5, no read due. ShoeBilly trailing-14 median 1,229, subs/1k 0.52. Weekly review: no STRATEGY_V2 change (bets too young).
+
+## 2026-12-21 AM compile (cloud 12:37Z)
+SB-1 n=2/10 (bottle cap fills 17:30Z), A-1 n=1/5. No read due. ShoeBilly trailing-14 median 1,231, Shorts feed 96.4%, subs/1k 0.41 (29 d). Ashen new uploads 1-11 views, camels 2 at 13 h. Added Ashen pack L6 Pig War. No STRATEGY_V2 change.
