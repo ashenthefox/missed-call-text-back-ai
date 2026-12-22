@@ -18,9 +18,9 @@ class Man:
         tube([(.236 * math.cos(a), .02 + .228 * math.sin(a), .405) for a in np.linspace(0, 2 * math.pi, 13)[:-1]], .042, W, s.neck, 8, True); sph((.37, .13, .55), .075, W, s.neck)
         for a in (-1, 1):
             for k in range(4): sph((a * .222, -.06 + .055 * k, .345 - .012 * k), .045, HR, s.neck, (.6, 1, 1.2), u=12, v=8)
-        s.arm = {sx: Limb(.078, .062, .32, .30, PL, SKH, .072, (1, 1, 1), s.hips) for sx in (-1, 1)}; s.leg = {sx: Limb(.112, .080, .36, .36, PL, None, 0, parent=s.root) for sx in (-1, 1)}
+        s.arm = {sx: Limb(.078, .062, .32, .30, PL, SKH, .072, (1, 1, 1), s.hips) for sx in (-1, 1)}; PT_ = mat("pjt", (.01, .36, .43), .8, sheen=.5); s.leg = {sx: Limb(.112, .080, .36, .36, PT_, None, 0, parent=s.root) for sx in (-1, 1)}
         s.shoe = shoes.add("sneaker", RED, (0, -.03, -.105), (0, 0, 0), 1.2, s.leg[-1].e); npz_obj("msock", SO, s.leg[1].e, (0, 0, -.11), fur=False)
-        for sx in (-1, 1): sph((sx * .0, -.0, .0), .075, SO if sx > 0 else SKH, s.leg[sx].e, (1, 1, 1.5), u=16, v=10)
+        for sx in (-1, 1): sph((0, .01, .045), .072, SO if sx > 0 else SKH, s.leg[sx].e, (.95, .95, 1.0), u=16, v=10)
         s.torch = empty("torch", (0, 0, 0), s.arm[-1].e); cyl((0, -.10, 0), .038, .22, DKM, s.torch, (D2R(90), 0, 0)); cyl((0, -.235, 0), .058, .07, DKM, s.torch, (D2R(90), 0, 0), r2=.042); cyl((0, -.272, 0), .050, .008, s.lens, s.torch, (D2R(90), 0, 0))
     def pose(s, f, loc=None, yaw=None, hips=(0, 0, .74), lean=(0, 0, 0), head=(0, 0, 0), gaze=(0, 0), up=0., lo=0., big=1., brow=0., browz=0., mouth=(1., .12), hands=None, feet=None, torchq=None):
         K = lambda o, *pp: [o.keyframe_insert(p, frame=f) for p in pp]

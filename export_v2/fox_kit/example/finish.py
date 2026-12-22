@@ -68,7 +68,7 @@ def caption(im, t):
             if (k, act) not in cc:
                 a = C.draw_chunk(W, H, ch, act, .92); bb = a.getbbox(); cc[(k, act)] = a.crop(bb)
             st = cc[(k, act)]; q = t - s; paste(im, st, 540, CAPY(t), 1 + .16 * math.exp(-q / .035)); return
-YS = dict(S1=1545, S8=1545, S2a=1500, S2b=1500, S2c=1500, S2d=1440, S3=1235, S3b=1400, S4b=1330, S5b=1500, S6=1500, S7b=1500)
+YS = dict(S1=1545, S8=1595, S2a=1500, S2b=1500, S2c=1500, S2d=1440, S3=1235, S3b=1400, S4b=1330, S5b=1500, S6=1500, S7b=1500)
 def CAPY(t):
     n = [k for k in ORD if t_of[k] <= t + 1e-6][-1]; return YS.get(n, 1420)
 # ---- 3) sound (all synthesised here; no music)
@@ -106,7 +106,7 @@ import wave; w = wave.open(f"{tmp}/a.wav", "wb"); w.setnchannels(1); w.setsampwi
 r = subprocess.run(["ffmpeg", "-nostats", "-i", f"{tmp}/a.wav", "-af", "loudnorm=I=-15:TP=-1.6:LRA=9:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr; j = json.loads(r[r.rindex("{"):]); print("raw loudness", j["input_i"], "tp", j["input_tp"])
 run("ffmpeg", "-y", "-loglevel", "error", "-i", f"{tmp}/a.wav", "-af", f"loudnorm=I=-15:TP=-1.6:LRA=9:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']},aresample=48000", f"{tmp}/a2.wav")
 # ---- 4) picture
-enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-framerate", "60", "-i", "-", "-i", f"{tmp}/a2.wav", "-vf", "eq=contrast=1.07:saturation=1.30:gamma=1.02,format=yuv420p", "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-profile:v", "high", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", f"{D:.4f}", OUT], stdin=subprocess.PIPE)
+enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-framerate", "60", "-i", "-", "-i", f"{tmp}/a2.wav", "-vf", "eq=contrast=1.07:saturation=1.30:gamma=1.02,format=yuv420p", "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-profile:v", "high", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", f"{D:.4f}", OUT], stdin=subprocess.PIPE)
 WHIP = {"S2a": 1, "S2b": -1, "S2c": 1, "S2d": 1, "S4c": 1, "S6b": -1, "S7": 1}; cuts = [(start[n], n) for n in ORD]; SMASH = {1.42: .10, 7.52: .09, 11.72: .08, 15.88: .06}
 lut = None
 for i, im in enumerate(reader()):

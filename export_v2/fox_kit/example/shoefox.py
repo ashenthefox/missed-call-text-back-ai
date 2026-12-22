@@ -112,7 +112,7 @@ def S4b():
     night_world(k=.8); ground(); porch((.10, .20, .70), (.80, .30, .22), (.95, .62, .06), 1.1, True, 4); sh = Shoes(); mn = Man((0, .40, .18), 0, sh); rim(.7); light("AREA", (-1.0, -2.2, 1.6), 130, (1., .82, .62), 1., (0, .3, .3)); light("AREA", (0, 1.0, .8), 40, (1., .55, .18), .8, (0, -2, .2))
     sock = [c for c in mn.leg[1].e.children if c.name.startswith("msock")][0]
     for f, t, u, s_ in frames("S4b"):
-        w = seg(s_, .12, .3) * (1 - seg(s_, .9, 1.05)); mn.pose(f, feet={-1: (-.17, -.02, .13), 1: (.17, -.10, .13 + .09 * w, -14 * w + 9 * w * sin(s_ * 26))}); sock.scale = (1.35 + .06 * sin(s_ * 26) * w, 1.35, 1.35); key(sock, f, "scale")
+        w = seg(s_, .12, .3) * (1 - seg(s_, .9, 1.05)); mn.pose(f, feet={-1: (-.17, -.02, .13), 1: (.17, -.10, .13 + .07 * w, -4 * w + 5 * w * sin(s_ * 26))}); sock.scale = (1.35 + .06 * sin(s_ * 26) * w, 1.35, 1.35); key(sock, f, "scale")
     cam_track("S4b", lambda t, u: ((-.05 + .22 * u, -1.02 + .10 * u, .62), (.0 + .08 * u, .30, .17)), 34)
 def walk(ph, A=.24, H_=.12): return {sx: (sx * .13, -A * cos(ph + (0 if sx > 0 else pi)), .12 + H_ * max(0, sin(ph + (0 if sx > 0 else pi))), -16 * sin(ph + (0 if sx > 0 else pi))) for sx in (-1, 1)}
 def S4c():
@@ -121,8 +121,8 @@ def S4c():
     for f, t, u, s_ in frames("S4c"):
         ph = s_ * 9.5; y = 1.1 - 1.35 * u; sw = 46 * cos(u * pi * 1.02); mn.pose(f, loc=(0, y, 0), hips=(0, 0, .70 + .03 * abs(sin(ph))), lean=(15, 3 * sin(ph), 0), head=(-8, 0, sw * .55), gaze=(sw * .4, 0), up=.22, lo=.22, brow=-22, browz=-.02, mouth=(1.05, .14), feet=walk(ph), hands={-1: (-.20, -.50, .60), 1: (.42, -.16, .30 + .05 * sin(ph))}, torchq=Euler((D2R(6), 0, D2R(sw))).to_quaternion())
     cam_track("S4c", lambda t, u: ((.10, -3.05, 1.02), (0, 0, 1.24)), 31)
-def night_pile(H=1.75, py=2.35, n=320, k=.55):
-    night_world(k=k); ground(); grass((-3, 3, -2.6, 3.0), skip=lambda x, y: x * x + (y - py) ** 2 < 2.6); sh = Shoes(); L = mound(H, 1.85, n, sh, 6, (0, py)); O = place(sh, L); fill(H, 1.85, (0, py)); tree(-3.4, 5.4, 4., 1.4, (.03, .13, .24), 3); tree(3.6, 6., 4.2, 1.4, (.03, .13, .24), 4); return sh, O
+def night_pile(H=1.75, py=2.35, n=320, k=.55, clear=None):
+    night_world(k=k); ground(); grass((-3, 3, -2.6, 3.0), skip=lambda x, y: x * x + (y - py) ** 2 < 2.6); sh = Shoes(); L = mound(H, 1.85, n, sh, 6, (0, py)); L = [d for d in L if not clear or abs(d["p"].x - clear[0]) > .50 or d["p"].y > clear[1]]; O = place(sh, L); fill(H, 1.42 if clear else 1.85, (0, py)); tree(-3.4, 5.4, 4., 1.4, (.03, .13, .24), 3); tree(3.6, 6., 4.2, 1.4, (.03, .13, .24), 4); return sh, O
 def torchspot(name, frm, aimf, on, E=1500, ang=30):
     l = light("SPOT", frm, 0, (1., .88, .64), .07, None, None, ang); l.rotation_mode = "QUATERNION"
     for f, t, u, s_ in frames(name): l.data.energy = E * on(t); l.data.keyframe_insert("energy", frame=f); l.rotation_quaternion = (V(aimf(t)) - V(frm)).to_track_quat("-Z", "Y"); key(l, f, "rotation_quaternion")
@@ -157,11 +157,11 @@ def S6b():
         d = seg(s_, .10, .28); w = 1 + .10 * sin(s_ * 24) * math.exp(-max(0, s_ - .25) * 5); mn.pose(f, head=(-6 * d, 5 * d * sin(s_ * 5), 0), gaze=(16 * sin(s_ * 8) * d, -4), up=.32 * (1 - d), lo=.25 * (1 - d), big=1 + .34 * d * w, brow=-20 + 34 * d, browz=-.02 + .085 * d, mouth=(1. + .15 * d, .14 + 1.25 * d * w), hips=(0, 0, .74 + .05 * math.exp(-((s_ - .2) / .06) ** 2)), hands={-1: (-.40, -.20, .30 + .1 * d), 1: (.30 - .06 * d, -.30, .22 + .80 * d)}, torchq=Euler((D2R(50), 0, 0)).to_quaternion())
     cam_track("S6b", lambda t, u: ((.10, -1.95 + .30 * ease(u), 1.72), (0, 0, 1.80)), 32)
 def digging(name, mx=0., K=1.):
-    sh, O = night_pile(2.2, 2.2, 440, .8); mn = Man((mx, .62, .0), 180, sh); rim(1.5); light("AREA", (-1.8, -3.6, 3.2), 380 * K, (1., .78, .48), 1.4, (0, 1.2, 1.)); light("AREA", (2.4, -2.8, 1.2), 90, (.95, .30, .62), 1.4, (0, .6, .6)); moon((2.7, 13, 6.6), 1.5, 1.6); rnd = random.Random(5); FL = []; a, b = SHOT[name]; t0 = (a - 1) / FPS
-    for i in range(26): FL.append((sh.add(rnd.choice(["clog", "sandal", "boot", "slipper", "flipflop"]), rnd.choice(PAL), (0, 0, 0), (0, 0, 0), 1.2), t0 - .5 + i * .085, rnd.choice((-1, 1)) * rnd.uniform(.5, 2.0), rnd.uniform(-2.6, -.9), rnd.uniform(2.9, 4.3), rnd.uniform(-9, 9), rnd.uniform(-9, 9)))
+    sh, O = night_pile(2.2, 2.35, 480, .8, (mx, .92)); mn = Man((mx, .42, .0), 180, sh); rim(1.5); light("AREA", (-1.8, -3.6, 3.2), 380 * K, (1., .78, .48), 1.4, (0, 1.2, 1.)); light("AREA", (2.4, -2.8, 1.2), 90, (.95, .30, .62), 1.4, (0, .6, .6)); moon((2.7, 13, 6.6), 1.5, 1.6); rnd = random.Random(5); FL = []; a, b = SHOT[name]; t0 = (a - 1) / FPS
+    for i in range(26): FL.append((sh.add(rnd.choice(["clog", "sandal", "boot", "slipper", "flipflop"]), rnd.choice(PAL), (0, 0, 0), (0, 0, 0), 1.2), t0 - .5 + i * .085, rnd.uniform(.9, 2.7), rnd.uniform(-2.6, -.9), rnd.uniform(2.9, 4.3), rnd.uniform(-9, 9), rnd.uniform(-9, 9)))
     for f, t, u, s_ in frames(name):
         w = t * 15; mn.pose(f, hips=(0, 0, .72 + .03 * sin(w)), lean=(58, 4 * sin(w), 0), head=(-20, 0, 12 * sin(w * .5)), up=.1, mouth=(1, .3), hands={-1: (-.22, -.42, .62 + .28 * sin(w)), 1: (.22, -.42, .62 - .28 * sin(w))}, feet={-1: (-.22, .05, .12), 1: (.22, .02, .12)}); mn.torch.scale = (.001,) * 3; key(mn.torch, f, "scale")
-        for o, ta, vx, vy, vz, r1, r2 in FL: q = t - ta; ok = 0 < q < 1.1; vis(o, f, ok); q = max(0, q); o.location = (mx + vx * q, .95 + vy * q, max(.06, .85 + vz * q - 4.9 * q * q)); o.rotation_euler = (r1 * q, r2 * q, r1 * q * .6); key(o, f, "location", "rotation_euler")
+        for o, ta, vx, vy, vz, r1, r2 in FL: q = t - ta; ok = .05 < q < 1.1; vis(o, f, ok); q = max(0, q); o.location = (mx + math.copysign(.34, vx) + vx * q, 1.15 + vy * q, max(.06, .75 + vz * q - 4.9 * q * q)); o.rotation_euler = (r1 * q, r2 * q, r1 * q * .6); key(o, f, "location", "rotation_euler")
     return sh
 def S7(): digging("S7"); cam_track("S7", lambda t, u: ((.75 - .35 * u, -3.5 + .25 * u, 1.05), (0, .9, .98)), 30)
 def S7b():
