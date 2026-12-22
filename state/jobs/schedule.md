@@ -1,7 +1,7 @@
 # SCHEDULE (desired state; edit this file to change timing, the next job reconciles it, see COMMON.md rule 3)
 | job | trigger id | desired cron | enabled |
 | ShoeBilly make+schedule (12:30 ET slot) | trig_018Xhga8bPFfaQA3Pm3hosqQ | CRON_TZ=America/New_York 23 5 * * * | yes |
-| Ashen make+upload (Mon, Wed, Fri, Sun) | trig_01X24GfUJhUHVqvb9NjVCcFq | CRON_TZ=America/New_York 3 8 * * 0,1,3,5 | yes |
+| Fox stories make+upload (Mon, Wed, Fri, Sun; 12-23 and 12-25 publish on ShoeBilly 18:30 ET, see ashen_make.md 0a) | trig_01X24GfUJhUHVqvb9NjVCcFq | CRON_TZ=America/New_York 3 8 * * 0,1,3,5 | yes |
 | Daily stats report | trig_014KEMaTY6NLuxbp9V1mKxvW | CRON_TZ=America/New_York 17 19 * * * | yes |
 | Weekly comparison report (Sat, feeds the Sunday weekly review; was daily until 2026-12-22) | trig_01AxEnR8MRzysRKsCfJkeRjz | CRON_TZ=America/New_York 47 20 * * 6 | yes |
 | Daily compile (AM) | trig_01MWeRfM8MS4dvxDYgxBz13z | CRON_TZ=America/New_York 37 7 * * * | yes |

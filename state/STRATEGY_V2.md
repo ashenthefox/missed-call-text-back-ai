@@ -4,7 +4,7 @@
 
 ## 1. Why the revamp (measured, Windsor + reports, 2026-12-20)
 - ShoeBilly: 23 public Shorts. About 12 sit in a 1.1k-1.4k band, Train Tracks #4 is 0.63x, ONE breakout (Manhole Covers 31.9k), 0-1 subs per Short, 96-98% of views from the Shorts feed. Twelve variations of one recipe taught us only that the floor is stable.
-- Ashen: 3 explainers at 6-11 views (gate failed 12-20); old brainrot loops 1.03M views at about 0 subs per 1k; Tier B (30 weakest loops private) done 12-20, read 12-27.
+- Ashen: 3 explainers at 6-11 views (gate failed 12-20); old brainrot loops 1.03M views (CORRECTED 2026-12-22: they earned 1.1-2.1 subs per 1k views and 1,525 subs gained per the Studio export in state/ashen/ANALYSIS_2026-12-09.md; the "0 subs per 1k" figure came from a short Windsor window and was wrong); Tier B (30 weakest loops private) done 12-20, read 12-27.
 - The PROCESS was the problem: 97 rules, 8 tests (T20-T27) changing every Short, a 74 KB queue file. Nothing could be attributed and every Short was a checklist compromise.
 
 ## 2. Operating law
@@ -39,6 +39,8 @@ Where the Zach engine and our measured results disagree (he ends resolved and si
 - Recipe: packs in state/script_packs.md in order L1 camels, L4 headless chicken (censored cartoon), L2 cats, L3 emus, L5 Eiffel Tower seller. ONE lane only, no brainrot or explainers mixed in. The make job opens the pack's URLs once before scripting. Cadence 4/week (Mon, Wed, Fri, Sun). Already-queued explainers still publish; they do not count toward A-1.
 - N = 5 episodes. READ 72 h after the 5th (about 2027-01-02).
 - DECISION TREE: median >= 300 views at 72 h or any >= 1,000 -> KEEP, 5/week, flood the best shape; median 100-300 -> one tweak (bigger counter, tighter close-up) for 5 more; median < 100 -> PLAN B = lane D (original look-alike characters, satisfying counter loops, the old winning structure, never copyrighted characters), N=5; if lane D also < 100 -> Ashen drops to 2/week and the saved effort goes to ShoeBilly.
+- REACH FINDING (2026-12-22, state/ashen/shorts_rows_2026-12-09.json): Ashen's reach broke in late October, BEFORE any 3D episode. Same @spizee format before 10-20 vs after 10-26: median 7,832 (n=68) -> 263.5 views (n=14) with similar stayed-to-watch (49 -> 43%). Explainers from the same pipeline get 2-27 views on Ashen and 1.1k-1.6k on ShoeBilly. So the CHANNEL's distribution is the bottleneck, not one episode's quality. Cause unproven.
+- FOX TRIAL (dated change 2026-12-22, owner order 'do whatever to blow up'): A-1 pauses at n=2. The next 2 fox stories (12-23 L2 cats, 12-25 L3 emus) publish on SHOEBILLY at 18:30 ET as an EXTRA Short; they do not count toward SB-1 or A-1 and are excluded from SB medians. Precedent: per-Short views on 2+ upload days were 1.03x the 1-upload days (decisions.md). READ at 72 h after the 2nd (12-29 AM compile, using lifetime views): both >= 800 AND at least one >= 1,500 or 2+ subs -> fox stories stay on ShoeBilly 2/week and Ashen drops to 2/week; both 800-1,500 with 0-1 subs -> the story works no better than objects there: resume A-1 on Ashen; either < 800 -> the story format itself is weak: fix it before making more. From Sun 12-27 the Ashen job goes back to A-1 on Ashen (L5) unless the read says otherwise; the A-1 read moves to 72 h after its real 5th episode.
 - Old videos: no more private batches until the 12-27 Tier B read; never delete.
 
 ## 6. Cadence of the machine

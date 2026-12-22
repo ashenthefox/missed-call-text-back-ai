@@ -64,3 +64,6 @@ SB-1 n=1/10, A-1 n=0/5, no read due. ShoeBilly trailing-14 median 1,229, subs/1k
 
 ## 2026-12-21 AM compile (cloud 12:37Z)
 SB-1 n=2/10 (bottle cap fills 17:30Z), A-1 n=1/5. No read due. ShoeBilly trailing-14 median 1,231, Shorts feed 96.4%, subs/1k 0.41 (29 d). Ashen new uploads 1-11 views, camels 2 at 13 h. Added Ashen pack L6 Pig War. No STRATEGY_V2 change.
+
+## 2026-12-22 (owner's chat): ASHEN REACH DIAGNOSIS + FOX TRIAL
+Same @spizee format: median 7,832 views before 10-20 (n=68), 263.5 after 10-26 (n=14), swipe rate similar (49 vs 43%). The break predates the 3D episodes, so better episodes alone are unlikely to repair it. Same-pipeline explainers: 2-27 views on Ashen, 1.1k-1.6k on ShoeBilly. Decision: next 2 fox stories run on ShoeBilly 18:30 ET as extras (rules and read in STRATEGY_V2 section 5). Correction: the claim that old loops earned about 0 subs per 1k was wrong (Studio export: 1.1-2.1 per 1k); weigh that at the 12-27 Tier B read, restoring the 30 private loops is a real option.
