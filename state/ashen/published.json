@@ -109,7 +109,7 @@
   "trend": "Minecraft Deep Freeze ice caves",
   "length_s": 35.6,
   "file": "shorts/2026-12-13_ice-caves-blue-v2.mp4",
-  "publish_at": "2026-12-22T23:30:00Z",
+  "publish_at": "2027-12-31T23:30:00Z",
   "video_id": "rY3ETS4_tqI",
   "gate": {
    "fps": 30,
@@ -117,7 +117,8 @@
    "lufs": -14.0,
    "voice": "shoebilly_default_chatterbox_clarity_v2"
   },
-  "note": "rescheduled 2026-12-16 via Windsor (was stuck private / slot collision)"
+  "note": "rescheduled 2026-12-16 via Windsor (was stuck private / slot collision) | HELD private 2026-12-22 (weak pre-standard look); far publish date is only a parking spot, never publish as is",
+  "held": true
  },
  {
   "date": "2026-12-13",
@@ -205,27 +206,29 @@
   "date": "2026-12-18",
   "slug": "zipper-ykk",
   "title": "Why Do Zippers Say YKK? | Ashen Secrets #1",
-  "publish_at": "2026-12-24T23:30:00Z",
+  "publish_at": "2027-12-31T23:30:00Z",
   "video_id": "cSIG2gydl1A",
   "gate": "gate60 V9 all PASS; -16.6 LUFS; TP -1.8",
-  "note": "lane=hardware (regen override); series=ashen_secrets #1",
+  "note": "lane=hardware (regen override); series=ashen_secrets #1 | HELD private 2026-12-22 (weak pre-standard look); far publish date is only a parking spot, never publish as is",
   "series": "ashen_secrets",
   "lane": "hardware",
-  "episode": 1
+  "episode": 1,
+  "held": true
  },
  {
   "date": "2026-12-20",
   "slug": "goldfish-memory",
   "title": "Ashen Thought Goldfish Forget In 3 Seconds. He Was Wrong 🦊 #1",
-  "publish_at": "2026-12-23T23:30:00Z",
+  "publish_at": "2027-12-31T23:30:00Z",
   "video_id": "cmqgBnTHlPc",
   "gate": "PASS (gate60 GATE_V9, dur window 17-27)",
-  "note": "lane=flagship myth-bust (ashen_strategy); series=Ashen Thought #1; fox mascot; rule 90/91; length 18.4 s",
+  "note": "lane=flagship myth-bust (ashen_strategy); series=Ashen Thought #1; fox mascot; rule 90/91; length 18.4 s | HELD private 2026-12-22 (weak pre-standard look); far publish date is only a parking spot, never publish as is",
   "series": "ashen_thought",
   "lane": "flagship",
   "file": "shorts/2026-12-20_goldfish-memory.mp4",
   "length_s": 18.4,
-  "mascot": true
+  "mascot": true,
+  "held": true
  },
  {
   "date": "2026-12-20",
@@ -259,5 +262,19 @@
   "length_s": 24.5,
   "reel_file": "shorts/2026-12-21_headless-chicken_vivid.mp4",
   "instagram": "17878900818639533"
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "goldfish-memory-vivid",
+  "title": "Goldfish 3 Second Memory Is A Myth 🐟",
+  "publish_at": "2026-12-22T23:30:00Z",
+  "video_id": "vWrM0dqar1Y",
+  "gate": "regrade of goldfish-memory (gate PASS 2026-12-20), 1080x1920 60 fps, sat 0.39",
+  "note": "owner chat 2026-12-22; replaces ice caves tonight; no bet",
+  "series": "ashen_thought",
+  "lane": "flagship",
+  "file": "shorts/2026-12-22_goldfish-memory_vivid.mp4",
+  "length_s": 18.4,
+  "mascot": true
  }
 ]
