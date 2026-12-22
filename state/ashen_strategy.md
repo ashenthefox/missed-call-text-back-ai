@@ -12,6 +12,7 @@ AshenTheFox = a small, confident, always-wrong 3D fox who investigates weird tru
 18-22 s: the surprising best fact (the bigger payoff in the last 20 percent).
 22-24 s: Ashen's next wrong claim as the loop/tease ('Ashen knows lightning never strikes twice.') + episode number. No CTA.
 Title: 'Ashen Thought <claim>. He Was Wrong 🦊 #N' (Title Case, ONE emoji, '(fiction)' only if invented).
+## Mascot spec UPDATED 2026-12-22 (owner order): black furry fox, white cheeks, chest and tail tip, amber eyes, orange scarf = export_v2/fox_kit. The spec below is history.
 ## Mascot spec (ORIGINAL, designed from scratch)
 Ash-grey fox, round simple shapes, big tail, one signature detail (a small orange scarf), expressions via eyes and ears only, no copying of any existing fox or character. Same design every episode; build once as a Blender asset in the pipeline and reuse.
 ## Lanes after the pilot

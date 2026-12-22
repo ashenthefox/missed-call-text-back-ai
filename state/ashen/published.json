@@ -292,5 +292,22 @@
   "instagram": "skip: horizontal long video, never post as a Reel",
   "tiktok": "skip: horizontal long video",
   "note": "OWNER VIDEO (his footage and voice, edited in another chat, owner asked Claude to schedule it 2026-12-22). Do not touch, hide, retitle, move or count it in any Shorts median or bet."
+ },
+ {
+  "date": "2026-12-23",
+  "slug": "fox-shoe-thief",
+  "title": "The Fox That Stole 100 Shoes 🦊",
+  "publish_at": "2026-12-23T23:30:00Z",
+  "video_id": "cTzL6UvfnK0",
+  "note": "A-1 RESTART n=1 (pack L8), first video with the new black Ashen (fox kit v3); private + publish_at; es/fil/th titles sent; owner chat 2026-12-22",
+  "series": "animals_really_did_this",
+  "lane": "weird-true-story",
+  "bet": "A-1",
+  "n": 1,
+  "pack": "L8 shoe thief",
+  "file": "shorts/2026-12-22_fox-shoe-thief.mp4",
+  "reel_file": "shorts/2026-12-22_fox-shoe-thief.mp4",
+  "length_s": 21.4,
+  "mascot": true
  }
 ]
