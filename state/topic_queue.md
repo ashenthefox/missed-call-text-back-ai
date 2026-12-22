@@ -16,6 +16,8 @@ USED (2026-12-21, A-1 n=2): L4 headless chicken (Ashen make job 13:03Z; marked b
 MADE (2026-12-21): L4 headless chicken = DsVJakiCBBo, public 23:30Z. NEXT PACK: L2 cats, then L3 emus, L5 Eiffel Tower, L6 Pig War.
 ADDED 2026-12-21 AM compile: PACK L6 Pig War (after L5; replaces used L1; only used if A-1 is KEPT or makes continue before the read).
 ADDED 2026-12-22 AM compile: PACK L7 Wojtek the soldier bear (after L6).
+USED (2026-12-22 owner chat, A-1 restart n=1): L8 shoe thief = first video with the new black Ashen.
+NEW ORDER for ASHEN from 2026-12-24: L9 Inky octopus, L10 ferret, L5 Eiffel, L11 squirrel, L7 Wojtek, L6 Pig War. (L2 cats 12-23 and L3 emus 12-25 stay on ShoeBilly.)
 
 AUTOCOMPLETE CHECK 2026-12-21 AM compile (suggestqueries, client=firefox): item 3 'why are pencils hexagonal' (YouTube ds=yt, exact); item 4 'why do jeans have a tiny pocket' (YouTube, exact); item 5 'why do soda cans have a concave bottom' (Google only, not YouTube: title it with 'concave'/'dented' per the make job's own recheck); item 6 'why is one side of a plug bigger than the other' and 'why do some plugs have one bigger prong' (Google only).
 

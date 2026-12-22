@@ -1,0 +1,3 @@
+import sys; sys.path.insert(0, "/home/claude/fox_kit"); from world import *
+s = setup(640, 640, 32, exposure=.1); s.render.film_transparent = True; s.render.image_settings.file_format = "PNG"; s.render.image_settings.color_mode = "RGBA"; night_world(top=(.5, .5, .55), mid=(.5, .5, .55), low=(.5, .5, .55), stars=False)
+sh = Shoes(); sh.add("sneaker", RED, (0, 0, 0), (0, 0, D2R(90))); light("AREA", (-.5, -.9, .9), 14, (1, .95, .88), .5, (0, 0, .07)); light("AREA", (.7, .5, .6), 8, (.7, .8, 1), .5, (0, 0, .07)); s.camera = camera((.05, -1.0, .34), (0, 0, .070), 85); s.render.filepath = "/home/claude/fox_kit/sneaker.png"; bpy.ops.render.render(write_still=True)
