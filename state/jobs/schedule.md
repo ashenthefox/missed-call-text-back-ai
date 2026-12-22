@@ -7,3 +7,8 @@
 | Daily compile (AM) | trig_01MWeRfM8MS4dvxDYgxBz13z | CRON_TZ=America/New_York 37 7 * * * | yes |
 Old in-chat compile chain: retired; the last 3 leftover one-shots were turned OFF on 2026-12-22 (owner let Claude set the schedules). There is no PM compile. Do not re-enable or recreate them.
 All recurring jobs run on claude-sonnet-5-6 (owner request 2026-12-22). Publish times and Shorts per week stay frozen until the bet reads (SB-1 about 2027-01-03, A-1 about 2027-01-02).
+
+## Owner long-form on Ashen (owner request 2026-12-22; HE films and uploads, the jobs never do)
+Every other Saturday 14:00 America/New_York: 2027-01-09 (Myth: The Minecraft Mace That Shouldn't Exist), 2027-01-23, 2027-02-06. Dates move if he is not ready. Saturday stays free of Ashen Shorts. No Ashen job runs on Saturday.
+Promo Shorts cut from HIS footage, only if he has supplied it and the long video's link: Fri 01-08 teaser, Sun 01-10 and Wed 01-13 clips, published 18:30 ET in place of that day's fox story. They count toward no bet or median. No footage supplied = make the normal fox story. Never film, generate or upload other Minecraft content.
+Compile: after a long video goes public, report its views, RELATED_VIDEO + YT_SEARCH + SUBSCRIBER views at day 3, 7, 14 and 28; judge it at day 28, not before.
