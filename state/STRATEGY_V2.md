@@ -43,11 +43,11 @@ Where the Zach engine and our measured results disagree (he ends resolved and si
 
 ## 6. Cadence of the machine
 - Make jobs: pick the next unused queue item, follow section 3 and the bet, log the report lines: bet, n, search_phrase, hook_text, length_s, first_frame, demo-by-5s (SB) or face-closeup (Ashen), sources, loop.
-- Compiles (AM/PM): health check (list_triggers), buffer, Windsor numbers (median of trailing eligible, outliers, subs per 1k), bet progress n/N, reply to REAL comments within 24 h (no padding replies, no deletions), keep the queue 3 packs ahead, write the report. NO new rules, NO new tests. If a bet reached its N, run its decision tree and log it in state/decisions.md.
+- Compile (daily 07:37 ET): health check (list_triggers), buffer, Windsor numbers (median of trailing eligible, outliers, subs per 1k), bet progress n/N, reply to REAL comments within 24 h (no padding replies, no deletions), keep the queue 3 packs ahead, write the report. NO new rules, NO new tests. If a bet reached its N, run its decision tree and log it in state/decisions.md.
 - Sunday compile only = WEEKLY REVIEW: frame-watch own top 3 + bottom 3 (i.ytimg contact sheet), at most 5 NEW outside sources (never repeat a source in benchmarks.md), then at most one dated change to this file per channel.
 
 ## 7. Limits that never move
 No fake engagement, bought views, or clip reuploads; no copyrighted characters; no spending money, accounts or credentials; no deleting (set private, log why); no music, no Minecraft; never upload the mayor-farts (ON HOLD) or creeper (SHELVED) shorts or ChatGPT's videos without an explicit owner go that names them; never claim growth Windsor did not show; if auto mode blocks something, write the exact block in the report and take the nearest permitted route.
-BLOCKED, no tool (log, never claim): related-video link under Shorts, pinned comments, About text, collab outreach, TikTok/Instagram cross-posting (owner accounts needed), auto-dub, long-form pilot.
+BLOCKED, no tool (log, never claim): related-video link under Shorts, pinned comments, About text, collab outreach, TikTok cross-posting (owner account needed; Instagram is LIVE since 2026-12-22 via compile.md step 5b), auto-dub, long-form pilot.
 
-## 8. Parked (not running; revisit only at a bet read): calm-camera test (Manhole comment about shake), talking-object, absurd escalation x3, no-end-tease test as a separate test (now default), ShoeBilly at 4/week (inside SB decision tree), trend-premise single character.
+## 8. Parked (not running; revisit only at a bet read): GRADE=vivid for ShoeBilly (live on Ashen since 2026-12-22; SB-1 look stays frozen until its read), calm-camera test (Manhole comment about shake), talking-object, absurd escalation x3, no-end-tease test as a separate test (now default), ShoeBilly at 4/week (inside SB decision tree), trend-premise single character.

@@ -57,7 +57,9 @@ fc = ";".join(parts) + ";[0]anull[vo];[vo]" + "".join(f"[a{i}]" for i in range(l
 sfx = os.path.join(tmp, "audio.wav"); run("ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(vodir, "vo.wav"), *si, "-filter_complex", fc, "-map", "[a]", sfx)
 # ---- 5) true-60fps effects pass -> encoder
 dec = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-i", joined, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
-grade = "eq=contrast=1.06:saturation=1.12,vignette=PI/6,unsharp=5:5:0.5,%sformat=yuv420p" % ("" if os.environ.get("NOFADE") else "fade=t=out:st=%.3f:d=0.15," % (D - 0.15))
+# GRADE=vivid (2026-12-22): no vignette, saturation near the Zach measurement 0.45 (classic look measured 0.30 on the Ashen episodes). Default = classic.
+BASE = "eq=contrast=1.14:saturation=1.9:gamma=0.92," if os.environ.get("GRADE") == "vivid" else "eq=contrast=1.06:saturation=1.12,vignette=PI/6,"
+grade = BASE + "unsharp=5:5:0.5,%sformat=yuv420p" % ("" if os.environ.get("NOFADE") else "fade=t=out:st=%.3f:d=0.15," % (D - 0.15))
 enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-framerate", "60", "-i", "-", "-i", sfx, "-vf", grade,
                         "-c:v", "libx264", "-crf", "16", "-preset", "veryfast", "-r", "60", "-c:a", "aac", "-b:a", "160k", "-shortest", final], stdin=subprocess.PIPE)
 random.seed(3); fsz = W * H * 3
