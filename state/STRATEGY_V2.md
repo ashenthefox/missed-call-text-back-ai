@@ -50,6 +50,6 @@ Where the Zach engine and our measured results disagree (he ends resolved and si
 
 ## 7. Limits that never move
 No fake engagement, bought views, or clip reuploads; no copyrighted characters; no spending money, accounts or credentials; no deleting (set private, log why); no music, no Minecraft; never upload the mayor-farts (ON HOLD) or creeper (SHELVED) shorts or ChatGPT's videos without an explicit owner go that names them; never claim growth Windsor did not show; if auto mode blocks something, write the exact block in the report and take the nearest permitted route.
-BLOCKED, no tool (log, never claim): related-video link under Shorts, pinned comments, About text, collab outreach, TikTok cross-posting (owner account needed; Instagram is LIVE since 2026-12-22 via compile.md step 5b), auto-dub, long-form pilot.
+BLOCKED, no tool (log, never claim): related-video link under Shorts, pinned comments, About text, collab outreach, TikTok cross-posting (until the owner connects it in Zernio, then compile.md 5c; Instagram is LIVE since 2026-12-22 via compile.md step 5b), auto-dub, long-form pilot.
 
 ## 8. Parked (not running; revisit only at a bet read): GRADE=vivid for ShoeBilly (live on Ashen since 2026-12-22; SB-1 look stays frozen until its read), calm-camera test (Manhole comment about shake), talking-object, absurd escalation x3, no-end-tease test as a separate test (now default), ShoeBilly at 4/week (inside SB decision tree), trend-premise single character.
