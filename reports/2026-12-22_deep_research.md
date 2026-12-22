@@ -1,0 +1,23 @@
+# Deep research, 2026-12-22 (owner request: massive analysis + third-party data for Ashen's revival)
+Data: Windsor YouTube last_29d (23 public ShoeBilly Shorts, 100-point retention curve each; Ashen traffic, countries, age, subscribed status), Ashen Studio export 2026-12-09, frames of 5 Shorts at 0-6.5 s, vidIQ public page for Ashen (as of 12-20), 16 outside pages/searches. Script: reports/2026-12-22_retention_analysis.py. Sheet: reports/2026-12-22_second4_sheet.jpg.
+
+## A. ShoeBilly: what separates 31,899 from about 1,200
+1. The 1.2k is the normal start, not a penalty. vidIQ (367,243 new Shorts channels): median Short 1,275-1,362 views in 30 days; 20.9% of Shorts reach 10k. ShoeBilly: median about 1.24k, 1 of 23 over 10k (4%). So the floor is normal and the BREAKOUT RATE is low. (vidIQ sample excludes channels that quit before 10 Shorts.)
+2. YouTube's own comparison with similar-length videos (relative_retention, 0.5 = average): our median is 0.55 at 1 s and 0.45 at 5 s. Manhole is 0.78 at 1 s and 0.73 at 5 s; the next best at 1 s is 0.65 (storm drain).
+3. SECOND 4: viewers lost between 4 and 6 s, in points of the curve: Manhole 9; typical about 20; worst Pringles 34, Candy bar 34, Streetlights 27. In 11 of 23 the steepest 2-second loss starts at 4.0-4.5 s. Frames: typical Short switches at second 4 to a NAME, DATE or CHEMICAL over a near-still shot (FREDRIC BAUR, SODIUM, MEDIEVAL KING). Manhole ACTS OUT the answer (square cover falls through its own hole, 3-5 s).
+   Caveat: almost every curve is flat from 2 to 4 s and drops after 4 s, so part of this can be how YouTube reports Shorts; the difference BETWEEN videos is the usable signal. One breakout = strong hint, not proof.
+4. Length: <=25 s (n=10) hold better than >=29 s (n=9): relative retention at 5 s 0.50 vs 0.32, average viewed 95% vs 60%, median views 1,430 vs 1,204.
+5. Pen Caps was watched 132% on average and still got 1,254 views: loops alone do not break out. Likes and shares per 1k do not track views here (rank correlation -0.41 each).
+PREDICTION to test our own idea: the jeans Short (12-22) goes to '1870s' at second 4 and has an emptied frame at second 5, so it should lose 15+ points between 4 and 6 s despite its better look.
+
+## B. Ashen
+1. vidIQ monthly views: Aug +314k, Sep +510k, Oct +242k, Nov +41k; last 28 days 4.1k. 1,430 subs, -20 in 28 days.
+2. TWO separate drops, not one: (a) late October, 7,832 -> 264 median on the same format, right after YouTube's 2026-10-01 originality change (likely, unproven); (b) December, to 0-10 per upload. YouTube confirmed a Shorts fault ('0 views' / sudden drops in views and impressions) on 2026-12-21 and marked it fixed the same day; many creators report near-zero Shorts-feed views since Dec 2-18 and some say it continues after the fix; one says a second channel of theirs is normal, which is our exact pattern. YouTube has not said the older reports are the same fault.
+   => CORRECTION: Ashen's December uploads (explainers, camels, chicken) are NOT a fair test of their quality, and the 'same pipeline: 2-27 on Ashen vs 1.2k on ShoeBilly' comparison is contaminated. Clean reads start with uploads from 2026-12-22 on.
+3. WHO Ashen reaches: countries shown for the last 29 days are Philippines 46%, Mexico 31%, Thailand 17%, US 3% (small sample, low counts hidden); 52% of views are existing subscribers. The old loops needed almost no English. New stories lean on spoken English and US places. ShoeBilly: UK 27%, US 17%, India 11%, Philippines 11%.
+4. Minecraft SMP is the only thing that beat Ashen's own November level: 'Misclicked on The Unstable SMP' 4.43k (vidIQ outlier >100x) and the FlameFrags/Wemmbu/ParrotX2 one 1.39k while loops got about 264. On ShoeBilly FlameFrags got 4,353 (2nd best Short) and Wemmbu 1,607. Four of four above the channel's usual. => Myth and its clips fit Ashen better than any explainer.
+5. Recovery: YouTube says reach is re-evaluated after a shift to original content, no timeline. A community (NOT official) reply says 2-6 weeks of steady posting. YouTube's help page: a single weak video does not penalise a channel; each video is judged by viewers' response; subscriber count is not active audience. Nothing official says hiding old videos helps.
+6. Instagram: fox Reels reach 119-130 from 0 followers; avg watch 10.0 s on camels vs an 8.5 s average Reel (Metricool 2026). Reels rank on watch time first, then sends, then likes per reach.
+
+## C. Money note
+From 2027-02-01 new YouTube Partner applicants need 8,000 watch hours or 20M Shorts views in 90 days (today 4,000 or 10M). Neither channel is near the Shorts bar; long videos are the realistic path.

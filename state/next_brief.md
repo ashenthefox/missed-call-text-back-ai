@@ -1,4 +1,5 @@
 # NEXT BRIEF (rewritten 2026-12-22 12:50Z by the AM compile)
+0) READ FIRST (deep research 12-22 16:20Z): SECOND-4 RULE. Our Shorts lose about 20 points of viewers between 4 and 6 s, Manhole lost 9, because we start a history lesson there while Manhole acted the answer out. 3-7 s = the answer happens. Cap 25 s. Ashen's clean reads start 12-22 (YouTube Shorts fault, fixed 12-21).
 1) Biggest gap: distribution. ShoeBilly trailing-14 median 1,244, subs/1k 0.38 (29 d) vs 0.8; Ashen uploads since 12-15 have 8 Shorts-feed views; camels 2 views on YouTube (reach 130 as a Reel).
 2) SB make 12-23: answer the title by 3 s, leave a second surprise open in the same breath, hero object in every history shot; copy the no-bpy.ops helpers from short_jeanspocket.py (build 289 s -> 5 s).
 3) Fox make 12-23 (L2 cats): REVISED BEATS, GRADE=vivid NOFADE=1, counter 1 -> 23 by 5 s, strong new picture at 8-12 s (camels Reel avg watch 10 s of 24, n=1), SHOEBILLY 18:30 ET via Zernio, 'bet: FOX-TRIAL'. 12-25 emus same.
