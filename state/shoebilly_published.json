@@ -665,5 +665,30 @@
    "peak_dbfs": -1.9,
    "dup_ratio": 0.0
   }
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "jeans-tiny-pocket",
+  "title": "Why Do Jeans Have A Tiny Pocket? | Everyday Object Secrets #3 👖",
+  "topic": "Jeans tiny pocket is a watch pocket: made to protect a pocket watch, on Levi's earliest pairs in the 1870s, before the second back pocket (1901)",
+  "video_id": "zernio:6b2a69b6d75920a672376f7d",
+  "slot": "2026-12-22 12:30 America/New_York",
+  "status": "scheduled",
+  "gate": "PASS (GATE_V9=1; 22.61 s, -16.2 LUFS, -1.9 dBFS)",
+  "note": "SB-1 n=3 of 10; household class; Everyday Object Secrets #3",
+  "lane": "object",
+  "file": "shorts/2026-12-22_jeans-tiny-pocket.mp4",
+  "series": "Everyday Object Secrets #3",
+  "script_words": 64,
+  "hook_words": 11,
+  "zernio_post_id": "6b2a69b6d75920a672376f7d",
+  "search_phrase": "why do jeans have a tiny pocket",
+  "object_class": "household",
+  "gate_detail": {
+   "duration_s": 22.61,
+   "lufs": -16.2,
+   "peak_dbfs": -1.9,
+   "dup_ratio": 0.0
+  }
  }
 ]
