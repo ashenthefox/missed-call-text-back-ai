@@ -73,3 +73,6 @@ Likely cause = YouTube's 2026-10-01 Shorts originality change (details and sourc
 
 ### 2026-12-22 LONG-FORM: owner's own Minecraft video 'Myth: The Minecraft Mace That Shouldn't Exist' (about 24-27 min, he plays, made in another chat)
 Allowed on Ashen as an owner upload: it is original, so it fits the recovery path. It is NOT a Shorts bet and is excluded from every Shorts median and from A-1. Do not touch, hide or retitle it. The jobs keep making no Minecraft Shorts of their own.
+
+## 2026-12-22 AM compile (cloud 12:37Z)
+SB-1 n=3/10, A-1 n=2/5 (paused), fox trial 0/2. No read due. ShoeBilly trailing-14 median 1,244, subs/1k 0.38 (29 d). Ashen feed indicator: 8 SHORTS views on uploads since 12-15. Chicken Reel posted (17878900818639533). A chat session parked 3 Ashen videos to 2027-12-31 at 12:22Z and uploaded goldfish vWrM0dqar1Y; left untouched. No STRATEGY_V2 change.
