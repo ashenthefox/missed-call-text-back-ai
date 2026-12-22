@@ -9,6 +9,7 @@ Old in-chat compile chain: retired; the last 3 leftover one-shots were turned OF
 All recurring jobs run on claude-sonnet-5-6 (owner request 2026-12-22). Publish times and Shorts per week stay frozen until the bet reads (SB-1 about 2027-01-03, A-1 about 2027-01-02).
 
 ## Owner long-form on Ashen (owner request 2026-12-22; HE films and uploads, the jobs never do)
-Every other Saturday 14:00 America/New_York: 2027-01-09 (Myth: The Minecraft Mace That Shouldn't Exist), 2027-01-23, 2027-02-06. Dates move if he is not ready. Saturday stays free of Ashen Shorts. No Ashen job runs on Saturday.
+FIRST ONE IS ALREADY UPLOADED: Sat 2026-12-26 14:00 America/New_York (19:00Z), 'I Became Minecraft's Tuffest Player' (2:03, video dXON4bNTdmc, private + publish_at, notify subscribers on, custom thumbnail). Jobs only read its numbers; never move, hide, retitle or repost it.
+Every other Saturday 14:00 America/New_York after that: 2027-01-09 (Myth: The Minecraft Mace That Shouldn't Exist), 2027-01-23, 2027-02-06. Dates move if he is not ready. Saturday stays free of Ashen Shorts. No Ashen job runs on Saturday.
 Promo Shorts cut from HIS footage, only if he has supplied it and the long video's link: Fri 01-08 teaser, Sun 01-10 and Wed 01-13 clips, published 18:30 ET in place of that day's fox story. They count toward no bet or median. No footage supplied = make the normal fox story. Never film, generate or upload other Minecraft content.
 Compile: after a long video goes public, report its views, RELATED_VIDEO + YT_SEARCH + SUBSCRIBER views at day 3, 7, 14 and 28; judge it at day 28, not before.

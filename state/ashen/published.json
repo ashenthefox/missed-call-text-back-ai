@@ -276,5 +276,21 @@
   "file": "shorts/2026-12-22_goldfish-memory_vivid.mp4",
   "length_s": 18.4,
   "mascot": true
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "tuffest-player",
+  "title": "I Became Minecraft's Tuffest Player",
+  "publish_at": "2026-12-26T19:00:00Z",
+  "video_id": "dXON4bNTdmc",
+  "series": "owner_longform",
+  "lane": "owner-longform",
+  "bet": null,
+  "length_s": 123.1,
+  "format": "16:9 2560x1440 60 fps, regular video (not a Short)",
+  "notify_subscribers": true,
+  "instagram": "skip: horizontal long video, never post as a Reel",
+  "tiktok": "skip: horizontal long video",
+  "note": "OWNER VIDEO (his footage and voice, edited in another chat, owner asked Claude to schedule it 2026-12-22). Do not touch, hide, retitle, move or count it in any Shorts median or bet."
  }
 ]
