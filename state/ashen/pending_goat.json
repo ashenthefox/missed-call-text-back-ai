@@ -42,5 +42,12 @@
  "script": "mc/goat_script.py",
  "facts_checked": "2026-12-23",
  "video_id": "KTFZPo9MP-k",
- "publish_at": "2026-12-24T12:00:00Z"
+ "publish_at": "2026-12-24T12:00:00Z",
+ "replacement": {
+  "status": "WAITING_FOR_UPLOAD_QUOTA",
+  "video_url": "https://raw.githubusercontent.com/pbisjoint/missed-call-text-back-ai/95bbea00ef6307dcbc99da47bd86c3e8043c1b7e/shorts/2026-12-23_gavle-goat-v2.mp4",
+  "why": "captions in the first upload sit under the YouTube title bar",
+  "tried": "2026-12-23 16:4xZ: Zapier throttled; Windsor 1 upload a day used (resets 08:00Z)",
+  "do": "after 2026-12-24T08:00Z upload once with Windsor (account 211184), private, publish_at 2026-12-24T12:00:00Z, same metadata; then set KTFZPo9MP-k publish_at 2027-12-31T23:30:00Z; update published.json video_id. If it fails, leave KTFZPo9MP-k to publish."
+ }
 }
