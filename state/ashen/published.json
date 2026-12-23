@@ -310,5 +310,22 @@
   "length_s": 21.4,
   "mascot": true,
   "status": "HELD, never publish"
+ },
+ {
+  "date": "2026-12-25",
+  "slug": "fox-shoe-thief",
+  "title": "The Fox That Stole 100 Shoes 🦊",
+  "publish_at": "2026-12-25T23:30:00Z",
+  "video_id": "c4dRBkvQHsQ",
+  "note": "A-1 restart n=1, ready-made fox (kit v4). HELD from 12-23 by the feed gate; private + publish_at; es/fil/th titles",
+  "series": "animals_really_did_this",
+  "lane": "weird-true-story",
+  "bet": "A-1",
+  "n": 1,
+  "pack": "L8 shoe thief",
+  "file": "shorts/2026-12-23_fox-shoe-thief.mp4",
+  "reel_file": "shorts/2026-12-23_fox-shoe-thief.mp4",
+  "length_s": 21.4,
+  "mascot": true
  }
 ]

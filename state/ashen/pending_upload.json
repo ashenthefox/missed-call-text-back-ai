@@ -1,5 +1,5 @@
 {
- "status": "PENDING",
+ "status": "DONE",
  "why": "Zapier upload returned 429 at 05:11Z, 05:14Z, 05:22Z on 2026-12-23; Windsor quota used up until 08:00Z",
  "before_uploading": "Read published.json and the channel's private list in Windsor (youtube, 211184) first. If a private 'The Fox That Stole 100 Shoes' other than cTzL6UvfnK0 exists, do not upload again: only check its publish_at.",
  "deadline": "2026-12-23T23:15:00Z; later than that use the next free 23:30Z slot",
@@ -17,7 +17,7 @@
  ],
  "category_id": "24",
  "privacy_status": "private",
- "publish_at": "2026-12-23T23:30:00Z",
+ "publish_at": "2026-12-25T23:30:00Z",
  "made_for_kids": false,
  "notify_subscribers": false,
  "default_language": "en",
@@ -38,5 +38,7 @@
    "localized_title": "จิ้งจอกที่ขโมยรองเท้ากว่า 100 ข้าง 🦊",
    "localized_description": "เรื่องจริง: ปี 2020 ที่เบอร์ลิน จิ้งจอกตัวหนึ่งขโมยรองเท้าจากบ้านคนไปกว่า 100 ข้าง แต่รองเท้าของชายที่จับได้กลับไม่อยู่ในกองนั้น"
   }
- ]
+ ],
+ "video_id": "c4dRBkvQHsQ",
+ "done_at": "2026-12-23T08:05Z via Zapier"
 }
