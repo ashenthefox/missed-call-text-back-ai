@@ -50,6 +50,6 @@ Sources: support.google.com/youtube/answer/9229980 (thumbnails), /2801973 (spam 
 ## Files made
 - Tuffest Player (dXON4bNTdmc): red "he was hungry" is live. Daylight version made, waiting for the owner's pick.
   Colour/detail score vs all 2,468: red beats 24%, daylight 63%, in-your-face 67%. Weak evidence (see top).
-- Tuffest Player max-bait version: Ashen takes a selfie inside Yara Yara's mouth, bots screaming behind him, "why is everyone screaming". Real moment: 1:48-1:52 in the video. Colour/detail score beats 72%. Waiting for the owner's yes.
+- Tuffest Player max-bait version: Ashen takes a selfie inside Yara Yara's mouth, bots screaming behind him, "why is everyone screaming". Real moment: 1:48-1:52 in the video. Colour/detail score beats 72%. A massive-tongue version (owner asked) beats 64%. Waiting for the owner's yes.
 - Myth mace: glitched mace in a hotbar slot with stack count 0. Beats 97% on the same score. Draft for 2027-01-09.
 - Do not change a live thumbnail or title from this file without the owner's yes.
