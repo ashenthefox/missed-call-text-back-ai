@@ -30,6 +30,16 @@ Every video is compared with ITS OWN channel's median views (x), so big channels
 | I became / become | 50 | 46% | 0.81x |
 | strongest / god / king / overpowered | 81 | 36% | 0.82x |
 
+## Max bait without crossing YouTube's line (checked 2026-12-23)
+Sources: support.google.com/youtube/answer/9229980 (thumbnails), /2801973 (spam and misleading), /10291745 (gaming ads), /16391400 (A/B test).
+- The hard line: the picture may exaggerate, but the thing it promises must happen in the video.
+- Never: blood or gore, violence made to shock or disgust, swearing, anything sexual (hints and circled or blurred "censor" jokes included), a person or event that isn't in the video.
+- No strike but still hurts: violence as the main focus can get a thumbnail age-restricted or removed.
+- Graphic game violence in a thumbnail can cut or remove ads.
+- Best bait = dramatic irony: the viewer sees the danger, Ashen doesn't. Deadpan caption asks a question the picture already answers.
+- Title bait, same study (share of channels where it beat the rest): betrayed/lied 69% (16 channels, small), joined/someone/stranger 62% (37), scary/cursed 60% (40), why/what/who 58% (76), killed/died 48% (56), ALL-CAPS word 45% (120), emoji 36% (25), hunted/chased/trapped 33% (54), don't/never 33% (27).
+- Let YouTube decide: Studio on a computer can A/B test up to 3 thumbnails, winner picked by watch time, so empty bait loses. Not for Shorts.
+
 ## Rules to use
 1. One absurd situation readable in half a second at phone size. Ashen's real skin, real map behind it, daylight.
 2. Fill the background with the real world. No dark red void, no poster pose, no montage.
@@ -40,5 +50,6 @@ Every video is compared with ITS OWN channel's median views (x), so big channels
 ## Files made
 - Tuffest Player (dXON4bNTdmc): red "he was hungry" is live. Daylight version made, waiting for the owner's pick.
   Colour/detail score vs all 2,468: red beats 24%, daylight 63%, in-your-face 67%. Weak evidence (see top).
+- Tuffest Player max-bait version: Ashen takes a selfie inside Yara Yara's mouth, bots screaming behind him, "why is everyone screaming". Real moment: 1:48-1:52 in the video. Colour/detail score beats 72%. Waiting for the owner's yes.
 - Myth mace: glitched mace in a hotbar slot with stack count 0. Beats 97% on the same score. Draft for 2027-01-09.
 - Do not change a live thumbnail or title from this file without the owner's yes.
