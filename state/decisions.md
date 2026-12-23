@@ -87,3 +87,4 @@ Compile 12-26 or 12-27: confirm it went public. If Windsor shows it still privat
 - Thumbnail: letters raised to about 10% of the picture height (CollabPals: 9%+ counts as big words, 66 of 100 wins), fox lifted from the dark background.
 - Autocomplete evidence 2026-12-23 (ds=yt, US): 'yara yara minecraft' + 9 variants, 'vexbot minecraft', 'vexbot maps', 'tuff yara yara', 'minecraft mace pvp / smp / guide' (useful for Myth's title and description).
 2026-12-23 | OWNER ORDER | Characters are complete ready-made models only, never sculpted or assembled by Claude ('it looks creepy'). Reversal trigger: only the owner.
+2026-12-23 | REACH | Premium videos wait (max to 12-27) while a channel's Shorts feed is DEAD, measured on canaries (compile.md 5a). Evidence that a wasted launch never recovers is weak (one creator reposted and stayed at 0), so the hold is capped. Reversal: two ALIVE days in a row, or 12-27.
