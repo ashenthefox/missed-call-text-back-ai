@@ -1,0 +1,6 @@
+# Re-render jobs (exact copies of the 2026-12-23 scene files; paths are hard coded, so recreate them)
+1. Sparse checkout export_v2 (not shorts/). Install bpy per export_v2/shorts_export/setup.py; the python with bpy must be at /home/claude/work/venv/bin/python (symlink if needed). System python needs numpy opencv Pillow scipy.
+2. mkdir -p /home/claude/shoe /home/claude/export_v2/shorts_export ; cp export_v2/rerender/shoe/* /home/claude/shoe/ ; cp -r export_v2/fox_kit/gen4 export_v2/fox_kit/dl /home/claude/shoe/ ; cp -r export_v2/rerender/*_vo export_v2/shorts_export/scripts /home/claude/export_v2/shorts_export/ . Missing models download through ready.py get(slug).
+3. SHOE THIEF: cd /home/claude/shoe; python3 run_all.py /home/claude/shoe/final 720 1280 4 S2a,S2b,S2c,S2d,S3,S3b,S4a,S5,S6b,S7,S7b  (about 3 h; keep polling until final.log says ALLDONE, a background process dies if your turn ends) ; python3 finish.py /home/claude/shoe/final out.mp4
+4. GRAPES: python3 run_grape.py /home/claude/shoe/grape_final 720 1280 4 S1b,S2,S2b,S4,S4b,S6,S7,S8,S9 ; python3 finish_grape.py /home/claude/shoe/grape_final out.mp4 . Metadata: state/ashen/pending_grapes.json.
+5. Check: a 16-frame sheet (captions centre at y 1400 or higher, nothing under y 1498), sound about -15 LUFS. Read UPLOAD QUOTA in state/next_brief.md before uploading.

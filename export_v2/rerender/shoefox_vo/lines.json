@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hook",
+  "text": "This fox stole over one hundred shoes.",
+  "gap": 0.3,
+  "phrases": [
+   "This fox stole over",
+   "one hundred shoes."
+  ]
+ },
+ {
+  "id": "b1",
+  "text": "Porch by porch, he grabbed them, and ran.",
+  "gap": 0.25,
+  "phrases": [
+   "Porch by porch,",
+   "he grabbed them, and ran."
+  ]
+ },
+ {
+  "id": "b2",
+  "text": "Slippers, sandals, sneakers. He built a mountain.",
+  "gap": 0.45,
+  "phrases": [
+   "Slippers, sandals, sneakers.",
+   "He built a mountain."
+  ]
+ },
+ {
+  "id": "b3",
+  "text": "Then one man, missing a running shoe, went looking.",
+  "gap": 0.3,
+  "phrases": [
+   "Then one man, missing a running shoe,",
+   "went looking."
+  ]
+ },
+ {
+  "id": "b4",
+  "text": "He caught the fox holding two blue flip-flops.",
+  "gap": 0.35,
+  "phrases": [
+   "He caught the fox",
+   "holding two blue flip-flops."
+  ]
+ },
+ {
+  "id": "b5",
+  "text": "And behind him? The whole pile.",
+  "gap": 0.45,
+  "phrases": [
+   "And behind him?",
+   "The whole pile."
+  ]
+ },
+ {
+  "id": "b6",
+  "text": "But the man's own shoe wasn't there.",
+  "gap": 0.75,
+  "phrases": [
+   "But the man's own shoe",
+   "wasn't there."
+  ]
+ },
+ {
+  "id": "end",
+  "text": "Berlin. True story.",
+  "gap": 0.2,
+  "phrases": [
+   "Berlin.",
+   "True story."
+  ]
+ }
+]

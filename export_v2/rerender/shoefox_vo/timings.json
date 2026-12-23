@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hook",
+  "text": "This fox stole over one hundred shoes.",
+  "start": 0.05,
+  "end": 2.34,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.06
+ },
+ {
+  "id": "b1",
+  "text": "Porch by porch, he grabbed them, and ran.",
+  "start": 2.64,
+  "end": 5.157,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.18
+ },
+ {
+  "id": "b2",
+  "text": "Slippers, sandals, sneakers. He built a mountain.",
+  "start": 5.407,
+  "end": 7.749,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 2.99
+ },
+ {
+  "id": "b3",
+  "text": "Then one man, missing a running shoe, went looking.",
+  "start": 8.199,
+  "end": 11.196,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.0
+ },
+ {
+  "id": "b4",
+  "text": "He caught the fox holding two blue flip-flops.",
+  "start": 11.496,
+  "end": 14.155,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.01
+ },
+ {
+  "id": "b5",
+  "text": "And behind him? The whole pile.",
+  "start": 14.505,
+  "end": 16.505,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.0
+ },
+ {
+  "id": "b6",
+  "text": "But the man's own shoe wasn't there.",
+  "start": 16.955,
+  "end": 18.757,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.88
+ },
+ {
+  "id": "end",
+  "text": "Berlin. True story.",
+  "start": 19.507,
+  "end": 20.561,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 2.85
+ }
+]

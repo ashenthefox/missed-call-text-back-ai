@@ -1,0 +1,83 @@
+[
+ {
+  "id": "hook",
+  "text": "Every New Year's Eve, people hide under a table, and eat twelve grapes.",
+  "start": 0.05,
+  "end": 3.483,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.79
+ },
+ {
+  "id": "b1",
+  "text": "One grape for every bell.",
+  "start": 3.783,
+  "end": 5.309,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.28
+ },
+ {
+  "id": "b2",
+  "text": "In Spain, it's for good luck.",
+  "start": 5.659,
+  "end": 7.484,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.29
+ },
+ {
+  "id": "b3",
+  "text": "Farmers with way too many grapes helped it spread.",
+  "start": 7.734,
+  "end": 10.369,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.42
+ },
+ {
+  "id": "b4",
+  "text": "The table part? That's for love.",
+  "start": 10.669,
+  "end": 12.797,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 2.82
+ },
+ {
+  "id": "b5",
+  "text": "The Philippines does twelve round fruits.",
+  "start": 13.147,
+  "end": 14.989,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.26
+ },
+ {
+  "id": "b6",
+  "text": "Colombians run around with a suitcase.",
+  "start": 15.239,
+  "end": 17.06,
+  "attempts": 2,
+  "wer": 0.167,
+  "rate": 3.3
+ },
+ {
+  "id": "b7",
+  "text": "And Danes jump off chairs.",
+  "start": 17.31,
+  "end": 18.84,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.27
+ },
+ {
+  "id": "end",
+  "text": "So this year, just do everything.",
+  "start": 19.24,
+  "end": 21.381,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 2.8
+ }
+]
