@@ -33,12 +33,14 @@ Follow SETUP.md.
 4. Instagram route for @ashenthefoxy: show the account. Post nothing.
 PASS: real data pasted; video ids match STATE.md.
 
-## R5 - Make a real Short end to end (this one is needed, not a drill)
-The cats Short (pack L2 in ops/state/script_packs.md, "2026-12-22 REVISED BEATS", title idea "Why 23 Cats Were Parachuted Into Borneo") was never made: the old job hit a usage limit. It is due on ShoeBilly **Sat 2026-12-26 18:30 ET**.
-1. Follow ops/state/jobs/ashen_make.md step 0a + checklist + safe area, with the fox kit.
+## R5 - Make a real Short end to end
+First `git pull` ops and read STATE.md + `state/next_brief.md`. Pick the FIRST of these that does not exist yet (not in published.json / shoebilly_published.json and no pending_*.json):
+a) cats, pack L2 "2026-12-22 REVISED BEATS" (ShoeBilly 12-26 18:30 ET)  b) emus, pack L3 REVISED BEATS (ShoeBilly 12-28 18:30 ET)  c) pack L10 ferret (next free Ashen 23:30Z slot).
+The old account may still make (a) on 12-24. Say in your report which you chose and the proof it did not exist.
+1. Follow ops/state/jobs/ashen_make.md (step 0a for a and b) + hit checklist + safe area, with the fox kit.
 2. Stills first. Push a 12-frame sheet to R5/ BEFORE the final render.
 3. Final 1080x1920 mp4 to R5/ (under 45 MB), plus title, description, sources.
-4. DO NOT upload. Upload happens after SWITCH.
+4. DO NOT upload. Upload happens after SWITCH, only if the slot is still empty.
 PASS: all 7 hit-checklist items shown with proof; 3 swipe risks written and fixed.
 
 ## R6 - Cutover

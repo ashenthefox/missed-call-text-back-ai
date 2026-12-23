@@ -8,10 +8,14 @@
 | 12-25 23:30 | Ashen | The Fox That Stole 100 Shoes | c4dRBkvQHsQ |
 | 12-26 14:10 | Ashen | OWNER long video, do not touch | dXON4bNTdmc |
 
-## Still to be made
-- Cats fox story: ShoeBilly 12-26 18:30 ET (= 23:30Z). NOT made. Yours: mission R5.
-- Inky (L9): Ashen 12-27 23:30Z. The old job is set to make it 12-24 13:03Z; check published.json, make it if missing.
-- "Why People Eat 12 Grapes Under The Table": Ashen 12-28 12:00Z. `state/ashen/pending_grapes.json` says RENDERING (an old chat was making it; script `export_v2/fox_kit/example/grape_script.py`). If not DONE with a video id by 12-26, you make it.
+## CHANGED 12-23 16:34 UTC (the old account's chat moved things; `state/next_brief.md` line 00000 is the truth)
+- Cats fox story (ShoeBilly 12-26 18:30 ET): now made by the OLD Claude job on Thu 12-24 13:03 UTC. Do not make it twice.
+- Inky (L9): old job Sun 12-27, publishes Ashen **12-29** 23:30Z.
+- Shoe thief v2 (re-render, Ashen 12-25) and 12 grapes (Ashen 12-28): the old account's chat is rendering them (`export_v2/rerender/`, `state/ashen/pending_*.json`).
+- Goat: a fixed v2 is due to replace KTFZPo9MP-k after 12-24 08:00 UTC (`state/ashen/pending_goat.json`).
+- Upload quota: Windsor 1 YouTube upload a day (resets 08:00 UTC), Zapier throttling. Reserved: 12-24 goat v2, 12-25 shoe thief v2, 12-26 Inky, 12-27 grapes. Do not burn them.
+
+## Still to be made (check the repo first; skip what exists)
 - Emus (L3): ShoeBilly 12-28 18:30 ET.
 - ShoeBilly daily object Short: next free 12:30 ET slot, every day.
 - Myth Minecraft video: planned 2027-01-09 09:10 ET, owner films/uploads. See `mail/mailbox/myth/`.
