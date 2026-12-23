@@ -41,7 +41,7 @@ def bubble():
     for c, k in (((12, 10, 20, 255), 9), ((255, 255, 255, 255), 0)):
         for x, y, r in ((150, 150, 100), (240, 120, 105), (325, 160, 95), (235, 190, 115), (140, 200, 80), (330, 205, 80), (150, 330, 26), (112, 385, 15)): d.ellipse((x - r - k, y - r - k, x + r + k, y + r + k), fill=c)
     s = shoe(230); im.alpha_composite(s, (120, 105)); return im
-HOOK = [sticker("BURNED 30 TIMES?!", 104, (255, 226, 40, 255), rot=3)]; TALL = sticker("43 FEET TALL", 104, (255, 255, 255, 255)); PLAN = sticker("THE PLAN", 104, (120, 220, 255, 255), rot=-3); LIVE = sticker("LIVE", 100, (255, 255, 255, 255)); WHY = sticker("1976", 104, (255, 255, 255, 255)); Y05 = sticker("2005", 104, (255, 255, 255, 255)); Y10 = sticker("2010", 104, (255, 255, 255, 255)); Y23 = sticker("2023", 104, (255, 255, 255, 255)); Y66 = sticker("1966", 104, (255, 255, 255, 255))
+HOOK = [sticker("BURNED 30 TIMES?!", 88, (255, 226, 40, 255), rot=3)]; TALL = sticker("43 FEET TALL", 104, (255, 255, 255, 255)); PLAN = sticker("THE PLAN", 104, (120, 220, 255, 255), rot=-3); LIVE = sticker("LIVE", 100, (255, 255, 255, 255)); WHY = sticker("1976", 104, (255, 255, 255, 255)); Y05 = sticker("2005", 104, (255, 255, 255, 255)); Y10 = sticker("2010", 104, (255, 255, 255, 255)); Y23 = sticker("2023", 104, (255, 255, 255, 255)); Y66 = sticker("1966", 104, (255, 255, 255, 255))
 def flamepic(w):
     im = Image.new("RGBA", (w * 4, w * 5), (0,) * 4); d = ImageDraw.Draw(im); 
     def drop(cx, by, r, h, c): d.ellipse((cx - r, by - 2 * r, cx + r, by), fill=c); d.polygon([(cx - r * .97, by - r * 1.25), (cx + r * .15, by - h), (cx + r * .97, by - r * 1.25)], fill=c)
