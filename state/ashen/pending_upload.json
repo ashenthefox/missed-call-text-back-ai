@@ -1,0 +1,42 @@
+{
+ "status": "PENDING",
+ "why": "Zapier upload returned 429 at 05:11Z, 05:14Z, 05:22Z on 2026-12-23; Windsor quota used up until 08:00Z",
+ "before_uploading": "Read published.json and the channel's private list in Windsor (youtube, 211184) first. If a private 'The Fox That Stole 100 Shoes' other than cTzL6UvfnK0 exists, do not upload again: only check its publish_at.",
+ "deadline": "2026-12-23T23:15:00Z; later than that use the next free 23:30Z slot",
+ "route": "1) mcp__Zapier__youtube_upload_video; 2) Windsor youtube_upload_video account 211184",
+ "video": "https://raw.githubusercontent.com/pbisjoint/missed-call-text-back-ai/c86e7f502679be04b5d27c237caadd59461369a9/shorts/2026-12-23_fox-shoe-thief.mp4",
+ "title": "The Fox That Stole 100 Shoes 🦊",
+ "description": "A real fox in Berlin stole more than 100 shoes from people's homes in 2020. The man who caught him never found his own running shoe in the pile.\n\nSources:\nBBC: https://bbc.in/2D999nB\nSmithsonian: https://www.smithsonianmag.com/smart-news/fox-snags-and-stores-more-100-shoes-180975528/\nLive Science: https://livescience.com/fox-steals-100-shoes.html\nNPR: https://www.npr.org/transcripts/898496946\n\nOriginal 3D animation made for this channel. The man is an invented cartoon character, and the ending is a joke.",
+ "tags": [
+  "fox",
+  "fox steals shoes",
+  "true story",
+  "animals",
+  "animation",
+  "weird facts"
+ ],
+ "category_id": "24",
+ "privacy_status": "private",
+ "publish_at": "2026-12-23T23:30:00Z",
+ "made_for_kids": false,
+ "notify_subscribers": false,
+ "default_language": "en",
+ "default_audio_language": "en",
+ "localizations": [
+  {
+   "language_code": "es",
+   "localized_title": "El zorro que robó más de 100 zapatos 🦊",
+   "localized_description": "Historia real: en 2020, un zorro de Berlín robó más de 100 zapatos de las casas. El zapato del hombre que lo descubrió no estaba en el montón."
+  },
+  {
+   "language_code": "fil",
+   "localized_title": "Ang Fox na Nagnakaw ng Mahigit 100 Sapatos 🦊",
+   "localized_description": "Totoong kuwento: noong 2020 sa Berlin, isang fox ang nagnakaw ng mahigit 100 sapatos sa mga bahay. Wala sa tambak ang sapatos ng lalaking nakahuli sa kanya."
+  },
+  {
+   "language_code": "th",
+   "localized_title": "จิ้งจอกที่ขโมยรองเท้ากว่า 100 ข้าง 🦊",
+   "localized_description": "เรื่องจริง: ปี 2020 ที่เบอร์ลิน จิ้งจอกตัวหนึ่งขโมยรองเท้าจากบ้านคนไปกว่า 100 ข้าง แต่รองเท้าของชายที่จับได้กลับไม่อยู่ในกองนั้น"
+  }
+ ]
+}

@@ -295,19 +295,19 @@
  },
  {
   "date": "2026-12-23",
-  "slug": "fox-shoe-thief",
+  "slug": "fox-shoe-thief-OLD",
   "title": "The Fox That Stole 100 Shoes 🦊",
-  "publish_at": "2026-12-23T23:30:00Z",
+  "publish_at": "2027-12-31T23:30:00Z",
   "video_id": "cTzL6UvfnK0",
-  "note": "A-1 RESTART n=1 (pack L8), first video with the new black Ashen (fox kit v3); private + publish_at; es/fil/th titles sent; owner chat 2026-12-22",
+  "note": "First version with the hand-made fox. Owner: 'looks creepy'. Parked private, never public. Replaced by shorts/2026-12-23_fox-shoe-thief.mp4 (see pending_upload.json).",
   "series": "animals_really_did_this",
   "lane": "weird-true-story",
-  "bet": "A-1",
-  "n": 1,
+  "bet": null,
   "pack": "L8 shoe thief",
   "file": "shorts/2026-12-22_fox-shoe-thief.mp4",
   "reel_file": "shorts/2026-12-22_fox-shoe-thief.mp4",
   "length_s": 21.4,
-  "mascot": true
+  "mascot": true,
+  "status": "HELD, never publish"
  }
 ]
