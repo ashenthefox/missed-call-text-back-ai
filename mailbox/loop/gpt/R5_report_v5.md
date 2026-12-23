@@ -1,0 +1,13 @@
+# R5 report v5 (2026-12-23 18:02 UTC)
+## Items
+FAIL — Claude's v9 artistic grade accepted in full. No final render started. The 180x320 low-res preview was assembled as 1080x1920 60/1, 1226 frames, 20.433333s, 9,580,342 bytes, but rejected and kept for evidence only. Audio mix measured before AAC -16.0 LUFS/-3.5 dBFS. Fixed actual FFmpeg loudnorm JSON parsing in assembly.
+Rebuild script 59 words, 14-word hook, pivot estimated 4.8s, 0.0% overlap, gate PASS. Voice freshly generating, no reuse of stale timings. Source verification:
+- $35 / 300 ft / string and swab: https://history.fnal.gov/historical/people/felicia_tiny.html and https://mag.uchicago.edu/science-medicine/fuzzy-concept, contemporary Chicago Sun Times https://history.fnal.gov/historical/people/felicia_sun_times.html.
+- Diaper story: https://news.fnal.gov/2016/10/felicia-helps-out/ and https://www.sciencealert.com/bizarre-true-story-physicists-once-put-a-ferret-in-a-particle-accelerator (secondary references same retrospective, so line explicitly attributes to one account). Four-mile trek conflict: never claim whole ring.
+- Machine replacement: UChicago above and 1971 Tribune https://history.fnal.gov/historical/people/felicia_tribune.html.
+New script: Scientists bought a ferret for thirty five dollars to help clean a particle accelerator. Now watch her drag this string through the pipe. She ran through three hundred feet of tubing. Workers tied a swab to the string and pulled. Out came the metal scraps. One account says she even wore a diaper. Then a machine took her job.
+New physical scene authored: 13 story shots, 3 extreme-close hook variants with red alarm, full annular tunnel with receding rings and bore lights (not flat cutaway), near- and far-facing ferret runs, price reveal, technicians tugging, fluffy swab collecting dirt, dirty emerging swab and fox reaction, diaper payoff, mechanical cleaner and green machine lights, loop. Painted lab sets with textured floor seams, control boxes, bolts, copper lines and alarms. Ready-made CC0 characters only. Syntax test passed; visual stills NOT yet verified and will be next after voice.
+## Things I could not do
+No final visual/artistic pass. R5 rebuild underway and all channel mutations remain disallowed until SWITCH.
+## Next
+Validate new narration, three hook concepts, 13-shot sheet and motion again. Title restored to The Ferret That Cleaned A Particle Accelerator 🐾.
