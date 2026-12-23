@@ -1,0 +1,66 @@
+[
+ {
+  "id": "hook",
+  "text": "Why does a whole string of Christmas lights stay lit when one bulb burns out?",
+  "gap": 0.35,
+  "phrases": [
+   "Why does a whole string of Christmas lights",
+   "stay lit when one bulb burns out?"
+  ]
+ },
+ {
+  "id": "b1",
+  "text": "Well, every bulb hides a tiny extra wire.",
+  "gap": 0.3,
+  "phrases": [
+   "Well, every bulb hides",
+   "a tiny extra wire."
+  ]
+ },
+ {
+  "id": "b2",
+  "text": "Each bulb only needs two point five volts, so about fifty of them share the wall's one hundred twenty.",
+  "gap": 0.3,
+  "phrases": [
+   "Each bulb only needs two point five volts,",
+   "so about fifty of them share the wall's",
+   "one hundred twenty."
+  ]
+ },
+ {
+  "id": "b3",
+  "text": "When a filament snaps, the full voltage jumps the gap.",
+  "gap": 0.3,
+  "phrases": [
+   "When a filament snaps,",
+   "the full voltage jumps the gap."
+  ]
+ },
+ {
+  "id": "b4",
+  "text": "That burns the coating off a shunt wire, and the current takes the detour.",
+  "gap": 0.3,
+  "phrases": [
+   "That burns the coating off a shunt wire,",
+   "and the current takes the detour."
+  ]
+ },
+ {
+  "id": "b5",
+  "text": "But now every other bulb gets more power, so they burn hotter and die sooner.",
+  "gap": 0.3,
+  "phrases": [
+   "But now every other bulb gets more power,",
+   "so they burn hotter and die sooner."
+  ]
+ },
+ {
+  "id": "end",
+  "text": "Pull one out of its socket, though, and the whole string goes dark.",
+  "gap": 0.3,
+  "phrases": [
+   "Pull one out of its socket, though,",
+   "and the whole string goes dark."
+  ]
+ }
+]

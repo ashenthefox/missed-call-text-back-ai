@@ -1,0 +1,42 @@
+[
+ {
+  "id": "hook",
+  "text": "Why is it called a jerrycan?",
+  "gap": 1.1
+ },
+ {
+  "id": "answer",
+  "text": "Jerry was British slang for Germans, and Germany invented the can.",
+  "gap": 1.1
+ },
+ {
+  "id": "design",
+  "text": "A German firm designed it in nineteen thirty-seven.",
+  "gap": 1.1
+ },
+ {
+  "id": "stock",
+  "text": "By nineteen thirty-nine, the army had stockpiled thousands.",
+  "gap": 1.1
+ },
+ {
+  "id": "flimsy",
+  "text": "Meanwhile, British fuel cans were thin tin, and they leaked.",
+  "gap": 1.1
+ },
+ {
+  "id": "norway",
+  "text": "In nineteen forty, British troops met the German cans in Norway.",
+  "gap": 1.1
+ },
+ {
+  "id": "copy",
+  "text": "They copied the design and kept the nickname.",
+  "gap": 1.1
+ },
+ {
+  "id": "twist",
+  "text": "So a fuel can still carries the enemy's nickname.",
+  "gap": 0
+ }
+]

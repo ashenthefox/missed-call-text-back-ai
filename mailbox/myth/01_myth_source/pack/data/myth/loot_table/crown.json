@@ -1,0 +1,29 @@
+{
+ "type": "minecraft:generic",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:mace",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:custom_name": {
+         "text": "The Crown",
+         "italic": false,
+         "color": "gold"
+        },
+        "minecraft:enchantments": {
+         "minecraft:density": 5
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

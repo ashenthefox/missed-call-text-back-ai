@@ -1,0 +1,62 @@
+[11:55:40] [Server thread/INFO]: Done (16.380s)! For help, type "help"
+> gamerule spawn_mobs false
+   Gamerule spawn_mobs is now set to: false
+> gamerule random_tick_speed 0
+   Gamerule random_tick_speed is now set to: 0
+> gamerule advance_time false
+   Gamerule advance_time is now set to: false
+> gamerule advance_weather false
+   Gamerule advance_weather is now set to: false
+> gamerule block_drops false
+   Gamerule block_drops is now set to: false
+> time set 1000
+   Set the time to 1000
+> forceload add -768 -192 -513 63
+   
+> forceload add -512 -192 -257 63
+   
+> forceload add -768 64 -513 319
+   
+> forceload add -512 64 -257 319
+   
+> place structure minecraft:trial_chambers -560 -30 -90
+   
+  ~ sleep 6 
+[11:58:07] [Server thread/INFO]: Generated structure "minecraft:trial_chambers" at -560, -30, -90
+
+> kill @e[type=!player]
+   Killed 104 entities
+> save-all flush
+   Saving the game (this may take a moment!)
+  ~ sleep 10 
+[11:58:16] [Server thread/INFO]: ThreadedAnvilChunkStorage (myth): All chunks are saved
+[11:58:16] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[11:58:16] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[11:58:16] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[11:58:16] [Server thread/INFO]: Saved the game
+
+[11:59:25] [Server thread/INFO]: Done (22.542s)! For help, type "help"
+> gamerule max_command_sequence_length 1000000
+   Gamerule max_command_sequence_length is now set to: 1000000
+> gamerule max_block_modifications 2000000
+   Gamerule max_block_modifications is now set to: 2000000
+> function myth:build/everything
+   Running function myth:build/everything
+  ~ sleep 22 
+[11:59:34] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5730ms or 114 ticks behind
+
+> kill @e[type=item]
+   Killed 245 entities
+> gamerule block_drops true
+   Gamerule block_drops is now set to: true
+> forceload remove all
+   Unmarked all force loaded chunks in minecraft:overworld
+> save-all flush
+   Saving the game (this may take a moment!)
+  ~ sleep 12 
+[11:59:53] [Server thread/INFO]: ThreadedAnvilChunkStorage (myth): All chunks are saved
+[11:59:53] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[11:59:53] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[11:59:53] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[11:59:53] [Server thread/INFO]: Saved the game
+

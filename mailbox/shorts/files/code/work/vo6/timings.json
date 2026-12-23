@@ -1,0 +1,38 @@
+[
+ {
+  "id": "hook",
+  "text": "Why are manhole covers round?",
+  "start": 0.4,
+  "end": 1.823
+ },
+ {
+  "id": "drop",
+  "text": "Because a square cover can fall right through its own hole.",
+  "start": 2.173,
+  "end": 4.971
+ },
+ {
+  "id": "edge",
+  "text": "Turn it on its edge, line up the diagonal, and down it goes.",
+  "start": 5.271,
+  "end": 8.914
+ },
+ {
+  "id": "circle",
+  "text": "A circle is the same width in every direction, so no angle works.",
+  "start": 9.364,
+  "end": 13.078
+ },
+ {
+  "id": "weight",
+  "text": "Good thing, because New York covers weigh up to three hundred pounds.",
+  "start": 13.478,
+  "end": 16.53
+ },
+ {
+  "id": "twist",
+  "text": "And circles aren't the only safe shape. A rounded triangle also has constant width.",
+  "start": 17.03,
+  "end": 21.488
+ }
+]

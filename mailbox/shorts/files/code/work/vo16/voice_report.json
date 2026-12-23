@@ -1,0 +1,165 @@
+{
+ "settings": {
+  "exaggeration": 0.35,
+  "cfg": 0.5,
+  "temperature": 0.7,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 3.48,
+  "verify": true,
+  "tries": 3,
+  "ref": null
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Marie Curie's notebooks are still radioactive.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.97,
+     "rate": 3.05,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.12
+  },
+  {
+   "id": "answer",
+   "text": "Her papers carry radium, and radium fades very slowly.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.92,
+     "rate": 3.08,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.12
+  },
+  {
+   "id": "half",
+   "text": "Its half-life is about sixteen hundred years.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.286,
+     "dur": 1.97,
+     "rate": 3.55,
+     "tail_cut": true,
+     "rejected": [
+      "wer 0.29"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.429,
+     "dur": 2.23,
+     "rate": 3.14,
+     "tail_cut": true,
+     "rejected": [
+      "wer 0.43"
+     ]
+    },
+    {
+     "attempt": 2,
+     "wer": 0.0,
+     "dur": 2.39,
+     "rate": 2.93,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.12
+  },
+  {
+   "id": "cook",
+   "text": "Even her furniture and cookbooks are still radioactive.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.29,
+     "rate": 3.49,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "lead",
+   "text": "Her notes now sit in lead-lined boxes at the national library in Paris.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.67,
+     "rate": 3.54,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "waiver",
+   "text": "Anyone who opens them must sign a waiver first.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.45,
+     "rate": 3.67,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.948
+  },
+  {
+   "id": "pocket",
+   "text": "She used to carry radium bottles in her coat pocket.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.48,
+     "rate": 4.02,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "twist",
+   "text": "She studied radioactivity so well that her notebooks are still doing it.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.46,
+     "rate": 3.47,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.22",
+  "TP": "0.38",
+  "LRA": "3.00"
+ }
+}

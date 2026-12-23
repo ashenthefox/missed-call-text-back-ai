@@ -1,0 +1,1173 @@
+[
+ {
+  "word": "A",
+  "start": 0.4,
+  "end": 0.51,
+  "probability": 0.6871212720870972,
+  "line": "hook",
+  "script_text": "A",
+  "observed": [
+   "A"
+  ],
+  "expected_tokens": 1,
+  "w": "A",
+  "s": 0.4,
+  "e": 0.51
+ },
+ {
+  "word": "melted",
+  "start": 0.51,
+  "end": 0.71,
+  "probability": 0.9027334451675415,
+  "line": "hook",
+  "script_text": "melted",
+  "observed": [
+   "melted"
+  ],
+  "expected_tokens": 1,
+  "w": "melted",
+  "s": 0.51,
+  "e": 0.71
+ },
+ {
+  "word": "candy",
+  "start": 0.71,
+  "end": 1.11,
+  "probability": 0.9940221905708313,
+  "line": "hook",
+  "script_text": "candy",
+  "observed": [
+   "candy"
+  ],
+  "expected_tokens": 1,
+  "w": "candy",
+  "s": 0.71,
+  "e": 1.11
+ },
+ {
+  "word": "bar",
+  "start": 1.11,
+  "end": 1.45,
+  "probability": 0.9896638989448547,
+  "line": "hook",
+  "script_text": "bar",
+  "observed": [
+   "bar"
+  ],
+  "expected_tokens": 1,
+  "w": "bar",
+  "s": 1.11,
+  "e": 1.45
+ },
+ {
+  "word": "invented",
+  "start": 1.45,
+  "end": 1.77,
+  "probability": 0.9016129970550537,
+  "line": "hook",
+  "script_text": "invented",
+  "observed": [
+   "invented"
+  ],
+  "expected_tokens": 1,
+  "w": "invented",
+  "s": 1.45,
+  "e": 1.77
+ },
+ {
+  "word": "microwaves.",
+  "start": 1.77,
+  "end": 2.57,
+  "probability": 0.9887265563011169,
+  "line": "hook",
+  "script_text": "microwaves.",
+  "observed": [
+   "microwaves."
+  ],
+  "expected_tokens": 1,
+  "w": "microwaves.",
+  "s": 1.77,
+  "e": 2.57
+ },
+ {
+  "word": "In",
+  "start": 3.216,
+  "end": 3.306,
+  "probability": 0.9903905391693115,
+  "line": "spencer",
+  "script_text": "In",
+  "observed": [
+   "In"
+  ],
+  "expected_tokens": 1,
+  "w": "In",
+  "s": 3.216,
+  "e": 3.306
+ },
+ {
+  "word": "nineteen",
+  "start": 3.306,
+  "end": 3.506,
+  "probability": 0.0011849153088405728,
+  "line": "spencer",
+  "script_text": "nineteen",
+  "observed": [
+   "nineteen"
+  ],
+  "expected_tokens": 1,
+  "w": "nineteen",
+  "s": 3.306,
+  "e": 3.506
+ },
+ {
+  "word": "forty-five,",
+  "start": 3.506,
+  "end": 4.246,
+  "probability": 0.968390703201294,
+  "line": "spencer",
+  "script_text": "forty-five,",
+  "observed": [
+   "forty-five,"
+  ],
+  "expected_tokens": 1,
+  "w": "forty-five,",
+  "s": 3.506,
+  "e": 4.246
+ },
+ {
+  "word": "Raytheon",
+  "start": 4.566,
+  "end": 5.006,
+  "probability": 0.9377221266428629,
+  "line": "spencer",
+  "script_text": "Raytheon",
+  "observed": [
+   "Raytheon"
+  ],
+  "expected_tokens": 1,
+  "w": "Raytheon",
+  "s": 4.566,
+  "e": 5.006
+ },
+ {
+  "word": "engineer",
+  "start": 5.006,
+  "end": 5.426,
+  "probability": 0.8058074712753296,
+  "line": "spencer",
+  "script_text": "engineer",
+  "observed": [
+   "engineer"
+  ],
+  "expected_tokens": 1,
+  "w": "engineer",
+  "s": 5.006,
+  "e": 5.426
+ },
+ {
+  "word": "Percy",
+  "start": 5.426,
+  "end": 5.746,
+  "probability": 0.8961934447288513,
+  "line": "spencer",
+  "script_text": "Percy",
+  "observed": [
+   "Percy"
+  ],
+  "expected_tokens": 1,
+  "w": "Percy",
+  "s": 5.426,
+  "e": 5.746
+ },
+ {
+  "word": "Spencer",
+  "start": 5.746,
+  "end": 6.146,
+  "probability": 0.9908742904663086,
+  "line": "spencer",
+  "script_text": "Spencer",
+  "observed": [
+   "Spencer"
+  ],
+  "expected_tokens": 1,
+  "w": "Spencer",
+  "s": 5.746,
+  "e": 6.146
+ },
+ {
+  "word": "stood",
+  "start": 6.146,
+  "end": 6.626,
+  "probability": 0.9914590120315552,
+  "line": "spencer",
+  "script_text": "stood",
+  "observed": [
+   "stood"
+  ],
+  "expected_tokens": 1,
+  "w": "stood",
+  "s": 6.146,
+  "e": 6.626
+ },
+ {
+  "word": "beside",
+  "start": 6.626,
+  "end": 6.966,
+  "probability": 0.9938295483589172,
+  "line": "spencer",
+  "script_text": "beside",
+  "observed": [
+   "beside"
+  ],
+  "expected_tokens": 1,
+  "w": "beside",
+  "s": 6.626,
+  "e": 6.966
+ },
+ {
+  "word": "a",
+  "start": 6.966,
+  "end": 7.146,
+  "probability": 0.9864206314086914,
+  "line": "spencer",
+  "script_text": "a",
+  "observed": [
+   "a"
+  ],
+  "expected_tokens": 1,
+  "w": "a",
+  "s": 6.966,
+  "e": 7.146
+ },
+ {
+  "word": "radar",
+  "start": 7.146,
+  "end": 7.286,
+  "probability": 0.9922624826431274,
+  "line": "spencer",
+  "script_text": "radar",
+  "observed": [
+   "radar"
+  ],
+  "expected_tokens": 1,
+  "w": "radar",
+  "s": 7.146,
+  "e": 7.286
+ },
+ {
+  "word": "magnetron,",
+  "start": 7.286,
+  "end": 7.946,
+  "probability": 0.9571594595909119,
+  "line": "spencer",
+  "script_text": "magnetron,",
+  "observed": [
+   "magnetron,"
+  ],
+  "expected_tokens": 1,
+  "w": "magnetron,",
+  "s": 7.286,
+  "e": 7.946
+ },
+ {
+  "word": "and",
+  "start": 8.306,
+  "end": 8.346,
+  "probability": 0.9812226891517639,
+  "line": "spencer",
+  "script_text": "and",
+  "observed": [
+   "and"
+  ],
+  "expected_tokens": 1,
+  "w": "and",
+  "s": 8.306,
+  "e": 8.346
+ },
+ {
+  "word": "the",
+  "start": 8.346,
+  "end": 8.426,
+  "probability": 0.9928245544433594,
+  "line": "spencer",
+  "script_text": "the",
+  "observed": [
+   "the"
+  ],
+  "expected_tokens": 1,
+  "w": "the",
+  "s": 8.346,
+  "e": 8.426
+ },
+ {
+  "word": "candy",
+  "start": 8.426,
+  "end": 8.626,
+  "probability": 0.7883440852165222,
+  "line": "spencer",
+  "script_text": "candy",
+  "observed": [
+   "candy"
+  ],
+  "expected_tokens": 1,
+  "w": "candy",
+  "s": 8.426,
+  "e": 8.626
+ },
+ {
+  "word": "in",
+  "start": 8.626,
+  "end": 8.846,
+  "probability": 0.9850965142250061,
+  "line": "spencer",
+  "script_text": "in",
+  "observed": [
+   "in"
+  ],
+  "expected_tokens": 1,
+  "w": "in",
+  "s": 8.626,
+  "e": 8.846
+ },
+ {
+  "word": "his",
+  "start": 8.846,
+  "end": 8.966,
+  "probability": 0.9989181756973267,
+  "line": "spencer",
+  "script_text": "his",
+  "observed": [
+   "his"
+  ],
+  "expected_tokens": 1,
+  "w": "his",
+  "s": 8.846,
+  "e": 8.966
+ },
+ {
+  "word": "pocket",
+  "start": 8.966,
+  "end": 9.206,
+  "probability": 0.9982848763465881,
+  "line": "spencer",
+  "script_text": "pocket",
+  "observed": [
+   "pocket"
+  ],
+  "expected_tokens": 1,
+  "w": "pocket",
+  "s": 8.966,
+  "e": 9.206
+ },
+ {
+  "word": "melted.",
+  "start": 9.206,
+  "end": 9.546,
+  "probability": 0.3573733866214752,
+  "line": "spencer",
+  "script_text": "melted.",
+  "observed": [
+   "melted."
+  ],
+  "expected_tokens": 1,
+  "w": "melted.",
+  "s": 9.206,
+  "e": 9.546
+ },
+ {
+  "word": "Curious,",
+  "start": 10.203,
+  "end": 10.453,
+  "probability": 0.8590958714485168,
+  "line": "pop",
+  "script_text": "Curious,",
+  "observed": [
+   "Curious,"
+  ],
+  "expected_tokens": 1,
+  "w": "Curious,",
+  "s": 10.203,
+  "e": 10.453
+ },
+ {
+  "word": "he",
+  "start": 10.853,
+  "end": 10.893,
+  "probability": 0.9957194924354553,
+  "line": "pop",
+  "script_text": "he",
+  "observed": [
+   "he"
+  ],
+  "expected_tokens": 1,
+  "w": "he",
+  "s": 10.853,
+  "e": 10.893
+ },
+ {
+  "word": "held",
+  "start": 10.893,
+  "end": 11.053,
+  "probability": 0.9959186911582947,
+  "line": "pop",
+  "script_text": "held",
+  "observed": [
+   "held"
+  ],
+  "expected_tokens": 1,
+  "w": "held",
+  "s": 10.893,
+  "e": 11.053
+ },
+ {
+  "word": "popcorn",
+  "start": 11.053,
+  "end": 11.333,
+  "probability": 0.9887070655822754,
+  "line": "pop",
+  "script_text": "popcorn",
+  "observed": [
+   "popcorn"
+  ],
+  "expected_tokens": 1,
+  "w": "popcorn",
+  "s": 11.053,
+  "e": 11.333
+ },
+ {
+  "word": "kernels",
+  "start": 11.333,
+  "end": 11.733,
+  "probability": 0.9643926024436951,
+  "line": "pop",
+  "script_text": "kernels",
+  "observed": [
+   "kernels"
+  ],
+  "expected_tokens": 1,
+  "w": "kernels",
+  "s": 11.333,
+  "e": 11.733
+ },
+ {
+  "word": "near",
+  "start": 11.733,
+  "end": 12.053,
+  "probability": 0.9926005005836487,
+  "line": "pop",
+  "script_text": "near",
+  "observed": [
+   "near"
+  ],
+  "expected_tokens": 1,
+  "w": "near",
+  "s": 11.733,
+  "e": 12.053
+ },
+ {
+  "word": "the",
+  "start": 12.053,
+  "end": 12.173,
+  "probability": 0.9972085356712341,
+  "line": "pop",
+  "script_text": "the",
+  "observed": [
+   "the"
+  ],
+  "expected_tokens": 1,
+  "w": "the",
+  "s": 12.053,
+  "e": 12.173
+ },
+ {
+  "word": "tube,",
+  "start": 12.173,
+  "end": 12.373,
+  "probability": 0.9692869782447815,
+  "line": "pop",
+  "script_text": "tube,",
+  "observed": [
+   "tube,"
+  ],
+  "expected_tokens": 1,
+  "w": "tube,",
+  "s": 12.173,
+  "e": 12.373
+ },
+ {
+  "word": "and",
+  "start": 12.713,
+  "end": 12.753,
+  "probability": 0.9976636171340942,
+  "line": "pop",
+  "script_text": "and",
+  "observed": [
+   "and"
+  ],
+  "expected_tokens": 1,
+  "w": "and",
+  "s": 12.713,
+  "e": 12.753
+ },
+ {
+  "word": "they",
+  "start": 12.753,
+  "end": 12.853,
+  "probability": 0.9708230495452881,
+  "line": "pop",
+  "script_text": "they",
+  "observed": [
+   "they"
+  ],
+  "expected_tokens": 1,
+  "w": "they",
+  "s": 12.753,
+  "e": 12.853
+ },
+ {
+  "word": "popped",
+  "start": 12.853,
+  "end": 13.033,
+  "probability": 0.9949631690979004,
+  "line": "pop",
+  "script_text": "popped",
+  "observed": [
+   "popped"
+  ],
+  "expected_tokens": 1,
+  "w": "popped",
+  "s": 12.853,
+  "e": 13.033
+ },
+ {
+  "word": "across",
+  "start": 13.033,
+  "end": 13.333,
+  "probability": 0.9968492388725281,
+  "line": "pop",
+  "script_text": "across",
+  "observed": [
+   "across"
+  ],
+  "expected_tokens": 1,
+  "w": "across",
+  "s": 13.033,
+  "e": 13.333
+ },
+ {
+  "word": "the",
+  "start": 13.333,
+  "end": 13.533,
+  "probability": 0.9981865286827087,
+  "line": "pop",
+  "script_text": "the",
+  "observed": [
+   "the"
+  ],
+  "expected_tokens": 1,
+  "w": "the",
+  "s": 13.333,
+  "e": 13.533
+ },
+ {
+  "word": "lab.",
+  "start": 13.533,
+  "end": 13.733,
+  "probability": 0.9775599241256714,
+  "line": "pop",
+  "script_text": "lab.",
+  "observed": [
+   "lab."
+  ],
+  "expected_tokens": 1,
+  "w": "lab.",
+  "s": 13.533,
+  "e": 13.733
+ },
+ {
+  "word": "Its",
+  "start": 14.334,
+  "end": 14.444,
+  "probability": 0.46332117915153503,
+  "line": "waves",
+  "script_text": "Its",
+  "observed": [
+   "Its"
+  ],
+  "expected_tokens": 1,
+  "w": "Its",
+  "s": 14.334,
+  "e": 14.444
+ },
+ {
+  "word": "invisible",
+  "start": 14.444,
+  "end": 14.744,
+  "probability": 0.9720630645751953,
+  "line": "waves",
+  "script_text": "invisible",
+  "observed": [
+   "invisible"
+  ],
+  "expected_tokens": 1,
+  "w": "invisible",
+  "s": 14.444,
+  "e": 14.744
+ },
+ {
+  "word": "microwaves",
+  "start": 14.744,
+  "end": 15.464,
+  "probability": 0.9891667366027832,
+  "line": "waves",
+  "script_text": "microwaves",
+  "observed": [
+   "microwaves"
+  ],
+  "expected_tokens": 1,
+  "w": "microwaves",
+  "s": 14.744,
+  "e": 15.464
+ },
+ {
+  "word": "were",
+  "start": 15.464,
+  "end": 15.724,
+  "probability": 0.9547522664070129,
+  "line": "waves",
+  "script_text": "were",
+  "observed": [
+   "were"
+  ],
+  "expected_tokens": 1,
+  "w": "were",
+  "s": 15.464,
+  "e": 15.724
+ },
+ {
+  "word": "cooking",
+  "start": 15.724,
+  "end": 15.944,
+  "probability": 0.997525155544281,
+  "line": "waves",
+  "script_text": "cooking",
+  "observed": [
+   "cooking"
+  ],
+  "expected_tokens": 1,
+  "w": "cooking",
+  "s": 15.724,
+  "e": 15.944
+ },
+ {
+  "word": "food.",
+  "start": 15.944,
+  "end": 16.284,
+  "probability": 0.9974870681762695,
+  "line": "waves",
+  "script_text": "food.",
+  "observed": [
+   "food."
+  ],
+  "expected_tokens": 1,
+  "w": "food.",
+  "s": 15.944,
+  "e": 16.284
+ },
+ {
+  "word": "That",
+  "start": 16.875,
+  "end": 17.005,
+  "probability": 0.9437047839164734,
+  "line": "patent",
+  "script_text": "That",
+  "observed": [
+   "That"
+  ],
+  "expected_tokens": 1,
+  "w": "That",
+  "s": 16.875,
+  "e": 17.005
+ },
+ {
+  "word": "October,",
+  "start": 17.005,
+  "end": 17.325,
+  "probability": 0.9792527556419373,
+  "line": "patent",
+  "script_text": "October,",
+  "observed": [
+   "October,"
+  ],
+  "expected_tokens": 1,
+  "w": "October,",
+  "s": 17.005,
+  "e": 17.325
+ },
+ {
+  "word": "Raytheon",
+  "start": 17.785,
+  "end": 18.145,
+  "probability": 0.9439077178637186,
+  "line": "patent",
+  "script_text": "Raytheon",
+  "observed": [
+   "Raytheon"
+  ],
+  "expected_tokens": 1,
+  "w": "Raytheon",
+  "s": 17.785,
+  "e": 18.145
+ },
+ {
+  "word": "filed",
+  "start": 18.145,
+  "end": 18.325,
+  "probability": 0.9909989833831787,
+  "line": "patent",
+  "script_text": "filed",
+  "observed": [
+   "filed"
+  ],
+  "expected_tokens": 1,
+  "w": "filed",
+  "s": 18.145,
+  "e": 18.325
+ },
+ {
+  "word": "a",
+  "start": 18.325,
+  "end": 18.545,
+  "probability": 0.9984083771705627,
+  "line": "patent",
+  "script_text": "a",
+  "observed": [
+   "a"
+  ],
+  "expected_tokens": 1,
+  "w": "a",
+  "s": 18.325,
+  "e": 18.545
+ },
+ {
+  "word": "patent",
+  "start": 18.545,
+  "end": 18.705,
+  "probability": 0.9988687634468079,
+  "line": "patent",
+  "script_text": "patent",
+  "observed": [
+   "patent"
+  ],
+  "expected_tokens": 1,
+  "w": "patent",
+  "s": 18.545,
+  "e": 18.705
+ },
+ {
+  "word": "for",
+  "start": 18.705,
+  "end": 18.985,
+  "probability": 0.9990091323852539,
+  "line": "patent",
+  "script_text": "for",
+  "observed": [
+   "for"
+  ],
+  "expected_tokens": 1,
+  "w": "for",
+  "s": 18.705,
+  "e": 18.985
+ },
+ {
+  "word": "cooking",
+  "start": 18.985,
+  "end": 19.165,
+  "probability": 0.9932059049606323,
+  "line": "patent",
+  "script_text": "cooking",
+  "observed": [
+   "cooking"
+  ],
+  "expected_tokens": 1,
+  "w": "cooking",
+  "s": 18.985,
+  "e": 19.165
+ },
+ {
+  "word": "with",
+  "start": 19.165,
+  "end": 19.385,
+  "probability": 0.9985828399658203,
+  "line": "patent",
+  "script_text": "with",
+  "observed": [
+   "with"
+  ],
+  "expected_tokens": 1,
+  "w": "with",
+  "s": 19.165,
+  "e": 19.385
+ },
+ {
+  "word": "microwaves.",
+  "start": 19.385,
+  "end": 20.168,
+  "probability": 0.05060477927327156,
+  "line": "patent",
+  "script_text": "microwaves.",
+  "observed": [
+   "microwaves.",
+   "."
+  ],
+  "expected_tokens": 1,
+  "w": "microwaves.",
+  "s": 19.385,
+  "e": 20.168
+ },
+ {
+  "word": "The",
+  "start": 20.468,
+  "end": 20.578,
+  "probability": 0.7337985634803772,
+  "line": "big",
+  "script_text": "The",
+  "observed": [
+   "The"
+  ],
+  "expected_tokens": 1,
+  "w": "The",
+  "s": 20.468,
+  "e": 20.578
+ },
+ {
+  "word": "first",
+  "start": 20.578,
+  "end": 20.758,
+  "probability": 0.8362537026405334,
+  "line": "big",
+  "script_text": "first",
+  "observed": [
+   "first"
+  ],
+  "expected_tokens": 1,
+  "w": "first",
+  "s": 20.578,
+  "e": 20.758
+ },
+ {
+  "word": "ovens",
+  "start": 20.758,
+  "end": 21.218,
+  "probability": 0.7798435688018799,
+  "line": "big",
+  "script_text": "ovens",
+  "observed": [
+   "ovens"
+  ],
+  "expected_tokens": 1,
+  "w": "ovens",
+  "s": 20.758,
+  "e": 21.218
+ },
+ {
+  "word": "were",
+  "start": 21.218,
+  "end": 21.318,
+  "probability": 0.9914208650588989,
+  "line": "big",
+  "script_text": "were",
+  "observed": [
+   "were"
+  ],
+  "expected_tokens": 1,
+  "w": "were",
+  "s": 21.218,
+  "e": 21.318
+ },
+ {
+  "word": "as",
+  "start": 21.318,
+  "end": 21.438,
+  "probability": 0.9273302555084229,
+  "line": "big",
+  "script_text": "as",
+  "observed": [
+   "as"
+  ],
+  "expected_tokens": 1,
+  "w": "as",
+  "s": 21.318,
+  "e": 21.438
+ },
+ {
+  "word": "big",
+  "start": 21.438,
+  "end": 21.598,
+  "probability": 0.9959347248077393,
+  "line": "big",
+  "script_text": "big",
+  "observed": [
+   "big"
+  ],
+  "expected_tokens": 1,
+  "w": "big",
+  "s": 21.438,
+  "e": 21.598
+ },
+ {
+  "word": "as",
+  "start": 21.598,
+  "end": 21.738,
+  "probability": 0.9881510734558105,
+  "line": "big",
+  "script_text": "as",
+  "observed": [
+   "as"
+  ],
+  "expected_tokens": 1,
+  "w": "as",
+  "s": 21.598,
+  "e": 21.738
+ },
+ {
+  "word": "refrigerators.",
+  "start": 21.738,
+  "end": 22.418,
+  "probability": 0.9929418563842773,
+  "line": "big",
+  "script_text": "refrigerators.",
+  "observed": [
+   "refrigerators."
+  ],
+  "expected_tokens": 1,
+  "w": "refrigerators.",
+  "s": 21.738,
+  "e": 22.418
+ },
+ {
+  "word": "Now",
+  "start": 23.073,
+  "end": 23.243,
+  "probability": 0.9532065987586975,
+  "line": "twist",
+  "script_text": "Now",
+  "observed": [
+   "Now"
+  ],
+  "expected_tokens": 1,
+  "w": "Now",
+  "s": 23.073,
+  "e": 23.243
+ },
+ {
+  "word": "about",
+  "start": 23.243,
+  "end": 23.563,
+  "probability": 0.5374693274497986,
+  "line": "twist",
+  "script_text": "about",
+  "observed": [
+   "about"
+  ],
+  "expected_tokens": 1,
+  "w": "about",
+  "s": 23.243,
+  "e": 23.563
+ },
+ {
+  "word": "ninety",
+  "start": 23.563,
+  "end": 23.863,
+  "probability": 0.029676349833607674,
+  "line": "twist",
+  "script_text": "ninety",
+  "observed": [
+   "ninety"
+  ],
+  "expected_tokens": 1,
+  "w": "ninety",
+  "s": 23.563,
+  "e": 23.863
+ },
+ {
+  "word": "percent",
+  "start": 23.863,
+  "end": 24.343,
+  "probability": 0.9859929084777832,
+  "line": "twist",
+  "script_text": "percent",
+  "observed": [
+   "percent"
+  ],
+  "expected_tokens": 1,
+  "w": "percent",
+  "s": 23.863,
+  "e": 24.343
+ },
+ {
+  "word": "of",
+  "start": 24.343,
+  "end": 24.563,
+  "probability": 0.9943209886550903,
+  "line": "twist",
+  "script_text": "of",
+  "observed": [
+   "of"
+  ],
+  "expected_tokens": 1,
+  "w": "of",
+  "s": 24.343,
+  "e": 24.563
+ },
+ {
+  "word": "American",
+  "start": 24.563,
+  "end": 24.843,
+  "probability": 0.9789447784423828,
+  "line": "twist",
+  "script_text": "American",
+  "observed": [
+   "American"
+  ],
+  "expected_tokens": 1,
+  "w": "American",
+  "s": 24.563,
+  "e": 24.843
+ },
+ {
+  "word": "homes",
+  "start": 24.843,
+  "end": 25.203,
+  "probability": 0.9906094074249268,
+  "line": "twist",
+  "script_text": "homes",
+  "observed": [
+   "homes"
+  ],
+  "expected_tokens": 1,
+  "w": "homes",
+  "s": 24.843,
+  "e": 25.203
+ },
+ {
+  "word": "have",
+  "start": 25.203,
+  "end": 25.483,
+  "probability": 0.9980371594429016,
+  "line": "twist",
+  "script_text": "have",
+  "observed": [
+   "have"
+  ],
+  "expected_tokens": 1,
+  "w": "have",
+  "s": 25.203,
+  "e": 25.483
+ },
+ {
+  "word": "one,",
+  "start": 25.483,
+  "end": 25.703,
+  "probability": 0.6075440645217896,
+  "line": "twist",
+  "script_text": "one,",
+  "observed": [
+   "one,"
+  ],
+  "expected_tokens": 1,
+  "w": "one,",
+  "s": 25.483,
+  "e": 25.703
+ },
+ {
+  "word": "all",
+  "start": 26.183,
+  "end": 26.443,
+  "probability": 0.9837416410446167,
+  "line": "twist",
+  "script_text": "all",
+  "observed": [
+   "all"
+  ],
+  "expected_tokens": 1,
+  "w": "all",
+  "s": 26.183,
+  "e": 26.443
+ },
+ {
+  "word": "thanks",
+  "start": 26.443,
+  "end": 26.723,
+  "probability": 0.9964589476585388,
+  "line": "twist",
+  "script_text": "thanks",
+  "observed": [
+   "thanks"
+  ],
+  "expected_tokens": 1,
+  "w": "thanks",
+  "s": 26.443,
+  "e": 26.723
+ },
+ {
+  "word": "to",
+  "start": 26.723,
+  "end": 27.043,
+  "probability": 0.9976760745048523,
+  "line": "twist",
+  "script_text": "to",
+  "observed": [
+   "to"
+  ],
+  "expected_tokens": 1,
+  "w": "to",
+  "s": 26.723,
+  "e": 27.043
+ },
+ {
+  "word": "a",
+  "start": 27.043,
+  "end": 27.143,
+  "probability": 0.9940705895423889,
+  "line": "twist",
+  "script_text": "a",
+  "observed": [
+   "a"
+  ],
+  "expected_tokens": 1,
+  "w": "a",
+  "s": 27.043,
+  "e": 27.143
+ },
+ {
+  "word": "melted",
+  "start": 27.143,
+  "end": 27.343,
+  "probability": 0.9858357906341553,
+  "line": "twist",
+  "script_text": "melted",
+  "observed": [
+   "melted"
+  ],
+  "expected_tokens": 1,
+  "w": "melted",
+  "s": 27.143,
+  "e": 27.343
+ },
+ {
+  "word": "snack.",
+  "start": 27.343,
+  "end": 27.743,
+  "probability": 0.9945567846298218,
+  "line": "twist",
+  "script_text": "snack.",
+  "observed": [
+   "snack."
+  ],
+  "expected_tokens": 1,
+  "w": "snack.",
+  "s": 27.343,
+  "e": 27.743
+ }
+]

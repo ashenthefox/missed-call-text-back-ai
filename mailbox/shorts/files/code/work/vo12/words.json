@@ -1,0 +1,1157 @@
+[
+ {
+  "word": "A",
+  "start": 0.4,
+  "end": 0.47,
+  "probability": 0.4553467035293579,
+  "line": "hook",
+  "script_text": "A",
+  "observed": [
+   "A"
+  ],
+  "expected_tokens": 1,
+  "w": "A",
+  "s": 0.4,
+  "e": 0.47
+ },
+ {
+  "word": "square",
+  "start": 0.47,
+  "end": 0.67,
+  "probability": 0.900847315788269,
+  "line": "hook",
+  "script_text": "square",
+  "observed": [
+   "square"
+  ],
+  "expected_tokens": 1,
+  "w": "square",
+  "s": 0.47,
+  "e": 0.67
+ },
+ {
+  "word": "peg,",
+  "start": 0.67,
+  "end": 1.01,
+  "probability": 0.9984666109085083,
+  "line": "hook",
+  "script_text": "peg,",
+  "observed": [
+   "peg,"
+  ],
+  "expected_tokens": 1,
+  "w": "peg,",
+  "s": 0.67,
+  "e": 1.01
+ },
+ {
+  "word": "a",
+  "start": 1.41,
+  "end": 1.43,
+  "probability": 0.877899706363678,
+  "line": "hook",
+  "script_text": "a",
+  "observed": [
+   "a"
+  ],
+  "expected_tokens": 1,
+  "w": "a",
+  "s": 1.41,
+  "e": 1.43
+ },
+ {
+  "word": "round",
+  "start": 1.43,
+  "end": 1.61,
+  "probability": 0.9865276217460632,
+  "line": "hook",
+  "script_text": "round",
+  "observed": [
+   "round"
+  ],
+  "expected_tokens": 1,
+  "w": "round",
+  "s": 1.43,
+  "e": 1.61
+ },
+ {
+  "word": "hole.",
+  "start": 1.61,
+  "end": 1.91,
+  "probability": 0.9696711897850037,
+  "line": "hook",
+  "script_text": "hole.",
+  "observed": [
+   "hole."
+  ],
+  "expected_tokens": 1,
+  "w": "hole.",
+  "s": 1.61,
+  "e": 1.91
+ },
+ {
+  "word": "Mission",
+  "start": 2.795,
+  "end": 3.205,
+  "probability": 0.9316568970680237,
+  "line": "answer",
+  "script_text": "Mission",
+  "observed": [
+   "Mission"
+  ],
+  "expected_tokens": 1,
+  "w": "Mission",
+  "s": 2.795,
+  "e": 3.205
+ },
+ {
+  "word": "Control",
+  "start": 3.205,
+  "end": 3.545,
+  "probability": 0.7811825275421143,
+  "line": "answer",
+  "script_text": "Control",
+  "observed": [
+   "Control"
+  ],
+  "expected_tokens": 1,
+  "w": "Control",
+  "s": 3.205,
+  "e": 3.545
+ },
+ {
+  "word": "fixed",
+  "start": 3.545,
+  "end": 3.845,
+  "probability": 0.9279305338859558,
+  "line": "answer",
+  "script_text": "fixed",
+  "observed": [
+   "fixed"
+  ],
+  "expected_tokens": 1,
+  "w": "fixed",
+  "s": 3.545,
+  "e": 3.845
+ },
+ {
+  "word": "it",
+  "start": 3.845,
+  "end": 4.045,
+  "probability": 0.992030143737793,
+  "line": "answer",
+  "script_text": "it",
+  "observed": [
+   "it"
+  ],
+  "expected_tokens": 1,
+  "w": "it",
+  "s": 3.845,
+  "e": 4.045
+ },
+ {
+  "word": "with",
+  "start": 4.045,
+  "end": 4.165,
+  "probability": 0.9979920387268066,
+  "line": "answer",
+  "script_text": "with",
+  "observed": [
+   "with"
+  ],
+  "expected_tokens": 1,
+  "w": "with",
+  "s": 4.045,
+  "e": 4.165
+ },
+ {
+  "word": "plastic",
+  "start": 4.165,
+  "end": 4.385,
+  "probability": 0.9434378743171692,
+  "line": "answer",
+  "script_text": "plastic",
+  "observed": [
+   "plastic"
+  ],
+  "expected_tokens": 1,
+  "w": "plastic",
+  "s": 4.165,
+  "e": 4.385
+ },
+ {
+  "word": "bags,",
+  "start": 4.385,
+  "end": 4.805,
+  "probability": 0.9960657954216003,
+  "line": "answer",
+  "script_text": "bags,",
+  "observed": [
+   "bags,"
+  ],
+  "expected_tokens": 1,
+  "w": "bags,",
+  "s": 4.385,
+  "e": 4.805
+ },
+ {
+  "word": "cardboard,",
+  "start": 5.205,
+  "end": 5.405,
+  "probability": 0.989600419998169,
+  "line": "answer",
+  "script_text": "cardboard,",
+  "observed": [
+   "cardboard,"
+  ],
+  "expected_tokens": 1,
+  "w": "cardboard,",
+  "s": 5.205,
+  "e": 5.405
+ },
+ {
+  "word": "and",
+  "start": 5.885,
+  "end": 5.945,
+  "probability": 0.9130773544311523,
+  "line": "answer",
+  "script_text": "and",
+  "observed": [
+   "and"
+  ],
+  "expected_tokens": 1,
+  "w": "and",
+  "s": 5.885,
+  "e": 5.945
+ },
+ {
+  "word": "duct",
+  "start": 5.945,
+  "end": 6.045,
+  "probability": 0.9966598749160767,
+  "line": "answer",
+  "script_text": "duct",
+  "observed": [
+   "duct"
+  ],
+  "expected_tokens": 1,
+  "w": "duct",
+  "s": 5.945,
+  "e": 6.045
+ },
+ {
+  "word": "tape.",
+  "start": 6.045,
+  "end": 6.345,
+  "probability": 0.9989650249481201,
+  "line": "answer",
+  "script_text": "tape.",
+  "observed": [
+   "tape."
+  ],
+  "expected_tokens": 1,
+  "w": "tape.",
+  "s": 6.045,
+  "e": 6.345
+ },
+ {
+  "word": "After",
+  "start": 7.135,
+  "end": 7.345,
+  "probability": 0.9898186326026917,
+  "line": "crisis",
+  "script_text": "After",
+  "observed": [
+   "After"
+  ],
+  "expected_tokens": 1,
+  "w": "After",
+  "s": 7.135,
+  "e": 7.345
+ },
+ {
+  "word": "the",
+  "start": 7.345,
+  "end": 7.465,
+  "probability": 0.9989230036735535,
+  "line": "crisis",
+  "script_text": "the",
+  "observed": [
+   "the"
+  ],
+  "expected_tokens": 1,
+  "w": "the",
+  "s": 7.345,
+  "e": 7.465
+ },
+ {
+  "word": "explosion,",
+  "start": 7.465,
+  "end": 7.825,
+  "probability": 0.9980019927024841,
+  "line": "crisis",
+  "script_text": "explosion,",
+  "observed": [
+   "explosion,"
+  ],
+  "expected_tokens": 1,
+  "w": "explosion,",
+  "s": 7.465,
+  "e": 7.825
+ },
+ {
+  "word": "three",
+  "start": 8.285,
+  "end": 8.405,
+  "probability": 0.8763704895973206,
+  "line": "crisis",
+  "script_text": "three",
+  "observed": [
+   "three"
+  ],
+  "expected_tokens": 1,
+  "w": "three",
+  "s": 8.285,
+  "e": 8.405
+ },
+ {
+  "word": "astronauts",
+  "start": 8.405,
+  "end": 8.745,
+  "probability": 0.9904249310493469,
+  "line": "crisis",
+  "script_text": "astronauts",
+  "observed": [
+   "astronauts"
+  ],
+  "expected_tokens": 1,
+  "w": "astronauts",
+  "s": 8.405,
+  "e": 8.745
+ },
+ {
+  "word": "crowded",
+  "start": 8.745,
+  "end": 9.205,
+  "probability": 0.9745263457298279,
+  "line": "crisis",
+  "script_text": "crowded",
+  "observed": [
+   "crowded"
+  ],
+  "expected_tokens": 1,
+  "w": "crowded",
+  "s": 8.745,
+  "e": 9.205
+ },
+ {
+  "word": "into",
+  "start": 9.205,
+  "end": 9.465,
+  "probability": 0.9925464987754822,
+  "line": "crisis",
+  "script_text": "into",
+  "observed": [
+   "into"
+  ],
+  "expected_tokens": 1,
+  "w": "into",
+  "s": 9.205,
+  "e": 9.465
+ },
+ {
+  "word": "the",
+  "start": 9.465,
+  "end": 9.605,
+  "probability": 0.9980230331420898,
+  "line": "crisis",
+  "script_text": "the",
+  "observed": [
+   "the"
+  ],
+  "expected_tokens": 1,
+  "w": "the",
+  "s": 9.465,
+  "e": 9.605
+ },
+ {
+  "word": "lunar",
+  "start": 9.605,
+  "end": 9.725,
+  "probability": 0.9809015393257141,
+  "line": "crisis",
+  "script_text": "lunar",
+  "observed": [
+   "lunar"
+  ],
+  "expected_tokens": 1,
+  "w": "lunar",
+  "s": 9.605,
+  "e": 9.725
+ },
+ {
+  "word": "module,",
+  "start": 9.725,
+  "end": 10.105,
+  "probability": 0.9987844824790955,
+  "line": "crisis",
+  "script_text": "module,",
+  "observed": [
+   "module,"
+  ],
+  "expected_tokens": 1,
+  "w": "module,",
+  "s": 9.725,
+  "e": 10.105
+ },
+ {
+  "word": "and",
+  "start": 10.465,
+  "end": 10.505,
+  "probability": 0.9987161159515381,
+  "line": "crisis",
+  "script_text": "and",
+  "observed": [
+   "and"
+  ],
+  "expected_tokens": 1,
+  "w": "and",
+  "s": 10.465,
+  "e": 10.505
+ },
+ {
+  "word": "carbon",
+  "start": 10.505,
+  "end": 10.705,
+  "probability": 0.9283043146133423,
+  "line": "crisis",
+  "script_text": "carbon",
+  "observed": [
+   "carbon"
+  ],
+  "expected_tokens": 1,
+  "w": "carbon",
+  "s": 10.505,
+  "e": 10.705
+ },
+ {
+  "word": "dioxide",
+  "start": 10.705,
+  "end": 11.025,
+  "probability": 0.9919374585151672,
+  "line": "crisis",
+  "script_text": "dioxide",
+  "observed": [
+   "dioxide"
+  ],
+  "expected_tokens": 1,
+  "w": "dioxide",
+  "s": 10.705,
+  "e": 11.025
+ },
+ {
+  "word": "began",
+  "start": 11.025,
+  "end": 11.465,
+  "probability": 0.9988683462142944,
+  "line": "crisis",
+  "script_text": "began",
+  "observed": [
+   "began"
+  ],
+  "expected_tokens": 1,
+  "w": "began",
+  "s": 11.025,
+  "e": 11.465
+ },
+ {
+  "word": "building.",
+  "start": 11.465,
+  "end": 11.805,
+  "probability": 0.9987620115280151,
+  "line": "crisis",
+  "script_text": "building.",
+  "observed": [
+   "building."
+  ],
+  "expected_tokens": 1,
+  "w": "building.",
+  "s": 11.465,
+  "e": 11.805
+ },
+ {
+  "word": "Their",
+  "start": 12.704,
+  "end": 12.854,
+  "probability": 0.896970808506012,
+  "line": "fit",
+  "script_text": "Their",
+  "observed": [
+   "Their"
+  ],
+  "expected_tokens": 1,
+  "w": "Their",
+  "s": 12.704,
+  "e": 12.854
+ },
+ {
+  "word": "spare",
+  "start": 12.854,
+  "end": 13.074,
+  "probability": 0.9862251281738281,
+  "line": "fit",
+  "script_text": "spare",
+  "observed": [
+   "spare"
+  ],
+  "expected_tokens": 1,
+  "w": "spare",
+  "s": 12.854,
+  "e": 13.074
+ },
+ {
+  "word": "filters",
+  "start": 13.074,
+  "end": 13.394,
+  "probability": 0.9948704242706299,
+  "line": "fit",
+  "script_text": "filters",
+  "observed": [
+   "filters"
+  ],
+  "expected_tokens": 1,
+  "w": "filters",
+  "s": 13.074,
+  "e": 13.394
+ },
+ {
+  "word": "from",
+  "start": 13.394,
+  "end": 13.754,
+  "probability": 0.9965100884437561,
+  "line": "fit",
+  "script_text": "from",
+  "observed": [
+   "from"
+  ],
+  "expected_tokens": 1,
+  "w": "from",
+  "s": 13.394,
+  "e": 13.754
+ },
+ {
+  "word": "the",
+  "start": 13.754,
+  "end": 13.894,
+  "probability": 0.9976887702941895,
+  "line": "fit",
+  "script_text": "the",
+  "observed": [
+   "the"
+  ],
+  "expected_tokens": 1,
+  "w": "the",
+  "s": 13.754,
+  "e": 13.894
+ },
+ {
+  "word": "command",
+  "start": 13.894,
+  "end": 14.054,
+  "probability": 0.7249959707260132,
+  "line": "fit",
+  "script_text": "command",
+  "observed": [
+   "command"
+  ],
+  "expected_tokens": 1,
+  "w": "command",
+  "s": 13.894,
+  "e": 14.054
+ },
+ {
+  "word": "module",
+  "start": 14.054,
+  "end": 14.414,
+  "probability": 0.9985191226005554,
+  "line": "fit",
+  "script_text": "module",
+  "observed": [
+   "module"
+  ],
+  "expected_tokens": 1,
+  "w": "module",
+  "s": 14.054,
+  "e": 14.414
+ },
+ {
+  "word": "were",
+  "start": 14.414,
+  "end": 14.794,
+  "probability": 0.9965664148330688,
+  "line": "fit",
+  "script_text": "were",
+  "observed": [
+   "were"
+  ],
+  "expected_tokens": 1,
+  "w": "were",
+  "s": 14.414,
+  "e": 14.794
+ },
+ {
+  "word": "square,",
+  "start": 14.794,
+  "end": 15.054,
+  "probability": 0.9947721362113953,
+  "line": "fit",
+  "script_text": "square,",
+  "observed": [
+   "square,"
+  ],
+  "expected_tokens": 1,
+  "w": "square,",
+  "s": 14.794,
+  "e": 15.054
+ },
+ {
+  "word": "but",
+  "start": 15.494,
+  "end": 15.654,
+  "probability": 0.9983300566673279,
+  "line": "fit",
+  "script_text": "but",
+  "observed": [
+   "but"
+  ],
+  "expected_tokens": 1,
+  "w": "but",
+  "s": 15.494,
+  "e": 15.654
+ },
+ {
+  "word": "the",
+  "start": 15.654,
+  "end": 15.774,
+  "probability": 0.9984512329101562,
+  "line": "fit",
+  "script_text": "the",
+  "observed": [
+   "the"
+  ],
+  "expected_tokens": 1,
+  "w": "the",
+  "s": 15.654,
+  "e": 15.774
+ },
+ {
+  "word": "lander's",
+  "start": 15.774,
+  "end": 16.174,
+  "probability": 0.48172128200531006,
+  "line": "fit",
+  "script_text": "lander's",
+  "observed": [
+   "lander's"
+  ],
+  "expected_tokens": 1,
+  "w": "lander's",
+  "s": 15.774,
+  "e": 16.174
+ },
+ {
+  "word": "sockets",
+  "start": 16.174,
+  "end": 16.334,
+  "probability": 0.9893934726715088,
+  "line": "fit",
+  "script_text": "sockets",
+  "observed": [
+   "sockets"
+  ],
+  "expected_tokens": 1,
+  "w": "sockets",
+  "s": 16.174,
+  "e": 16.334
+ },
+ {
+  "word": "were",
+  "start": 16.334,
+  "end": 16.634,
+  "probability": 0.998465895652771,
+  "line": "fit",
+  "script_text": "were",
+  "observed": [
+   "were"
+  ],
+  "expected_tokens": 1,
+  "w": "were",
+  "s": 16.334,
+  "e": 16.634
+ },
+ {
+  "word": "round.",
+  "start": 16.634,
+  "end": 16.914,
+  "probability": 0.9767816066741943,
+  "line": "fit",
+  "script_text": "round.",
+  "observed": [
+   "round."
+  ],
+  "expected_tokens": 1,
+  "w": "round.",
+  "s": 16.634,
+  "e": 16.914
+ },
+ {
+  "word": "Engineers",
+  "start": 17.859,
+  "end": 18.149,
+  "probability": 0.7164620757102966,
+  "line": "build",
+  "script_text": "Engineers",
+  "observed": [
+   "Engineers"
+  ],
+  "expected_tokens": 1,
+  "w": "Engineers",
+  "s": 17.859,
+  "e": 18.149
+ },
+ {
+  "word": "on",
+  "start": 18.149,
+  "end": 18.569,
+  "probability": 0.9872819781303406,
+  "line": "build",
+  "script_text": "on",
+  "observed": [
+   "on"
+  ],
+  "expected_tokens": 1,
+  "w": "on",
+  "s": 18.149,
+  "e": 18.569
+ },
+ {
+  "word": "the",
+  "start": 18.569,
+  "end": 18.649,
+  "probability": 0.9985741376876831,
+  "line": "build",
+  "script_text": "the",
+  "observed": [
+   "the"
+  ],
+  "expected_tokens": 1,
+  "w": "the",
+  "s": 18.569,
+  "e": 18.649
+ },
+ {
+  "word": "ground",
+  "start": 18.649,
+  "end": 18.909,
+  "probability": 0.994956910610199,
+  "line": "build",
+  "script_text": "ground",
+  "observed": [
+   "ground"
+  ],
+  "expected_tokens": 1,
+  "w": "ground",
+  "s": 18.649,
+  "e": 18.909
+ },
+ {
+  "word": "designed",
+  "start": 18.909,
+  "end": 19.249,
+  "probability": 0.9852611422538757,
+  "line": "build",
+  "script_text": "designed",
+  "observed": [
+   "designed"
+  ],
+  "expected_tokens": 1,
+  "w": "designed",
+  "s": 18.909,
+  "e": 19.249
+ },
+ {
+  "word": "an",
+  "start": 19.249,
+  "end": 19.529,
+  "probability": 0.9936317801475525,
+  "line": "build",
+  "script_text": "an",
+  "observed": [
+   "an"
+  ],
+  "expected_tokens": 1,
+  "w": "an",
+  "s": 19.249,
+  "e": 19.529
+ },
+ {
+  "word": "adapter,",
+  "start": 19.529,
+  "end": 19.809,
+  "probability": 0.9456785917282104,
+  "line": "build",
+  "script_text": "adapter,",
+  "observed": [
+   "adapter,"
+  ],
+  "expected_tokens": 1,
+  "w": "adapter,",
+  "s": 19.529,
+  "e": 19.809
+ },
+ {
+  "word": "and",
+  "start": 20.509,
+  "end": 20.669,
+  "probability": 0.9926826357841492,
+  "line": "build",
+  "script_text": "and",
+  "observed": [
+   "and"
+  ],
+  "expected_tokens": 1,
+  "w": "and",
+  "s": 20.509,
+  "e": 20.669
+ },
+ {
+  "word": "the",
+  "start": 20.669,
+  "end": 20.789,
+  "probability": 0.9845641851425171,
+  "line": "build",
+  "script_text": "the",
+  "observed": [
+   "the"
+  ],
+  "expected_tokens": 1,
+  "w": "the",
+  "s": 20.669,
+  "e": 20.789
+ },
+ {
+  "word": "crew",
+  "start": 20.789,
+  "end": 20.949,
+  "probability": 0.998026430606842,
+  "line": "build",
+  "script_text": "crew",
+  "observed": [
+   "crew"
+  ],
+  "expected_tokens": 1,
+  "w": "crew",
+  "s": 20.789,
+  "e": 20.949
+ },
+ {
+  "word": "built",
+  "start": 20.949,
+  "end": 21.289,
+  "probability": 0.9943147301673889,
+  "line": "build",
+  "script_text": "built",
+  "observed": [
+   "built"
+  ],
+  "expected_tokens": 1,
+  "w": "built",
+  "s": 20.949,
+  "e": 21.289
+ },
+ {
+  "word": "it",
+  "start": 21.289,
+  "end": 21.409,
+  "probability": 0.9933406710624695,
+  "line": "build",
+  "script_text": "it",
+  "observed": [
+   "it"
+  ],
+  "expected_tokens": 1,
+  "w": "it",
+  "s": 21.289,
+  "e": 21.409
+ },
+ {
+  "word": "from",
+  "start": 21.409,
+  "end": 21.589,
+  "probability": 0.9978074431419373,
+  "line": "build",
+  "script_text": "from",
+  "observed": [
+   "from"
+  ],
+  "expected_tokens": 1,
+  "w": "from",
+  "s": 21.409,
+  "e": 21.589
+ },
+ {
+  "word": "items",
+  "start": 21.589,
+  "end": 21.849,
+  "probability": 0.9947132468223572,
+  "line": "build",
+  "script_text": "items",
+  "observed": [
+   "items"
+  ],
+  "expected_tokens": 1,
+  "w": "items",
+  "s": 21.589,
+  "e": 21.849
+ },
+ {
+  "word": "already",
+  "start": 21.849,
+  "end": 22.309,
+  "probability": 0.9903826117515564,
+  "line": "build",
+  "script_text": "already",
+  "observed": [
+   "already"
+  ],
+  "expected_tokens": 1,
+  "w": "already",
+  "s": 21.849,
+  "e": 22.309
+ },
+ {
+  "word": "aboard.",
+  "start": 22.309,
+  "end": 22.609,
+  "probability": 0.9835016131401062,
+  "line": "build",
+  "script_text": "aboard.",
+  "observed": [
+   "aboard."
+  ],
+  "expected_tokens": 1,
+  "w": "aboard.",
+  "s": 22.309,
+  "e": 22.609
+ },
+ {
+  "word": "They",
+  "start": 23.419,
+  "end": 23.529,
+  "probability": 0.8607359528541565,
+  "line": "name",
+  "script_text": "They",
+  "observed": [
+   "They"
+  ],
+  "expected_tokens": 1,
+  "w": "They",
+  "s": 23.419,
+  "e": 23.529
+ },
+ {
+  "word": "called",
+  "start": 23.529,
+  "end": 23.789,
+  "probability": 0.9944338202476501,
+  "line": "name",
+  "script_text": "called",
+  "observed": [
+   "called"
+  ],
+  "expected_tokens": 1,
+  "w": "called",
+  "s": 23.529,
+  "e": 23.789
+ },
+ {
+  "word": "it",
+  "start": 23.789,
+  "end": 23.989,
+  "probability": 0.9928951859474182,
+  "line": "name",
+  "script_text": "it",
+  "observed": [
+   "it"
+  ],
+  "expected_tokens": 1,
+  "w": "it",
+  "s": 23.789,
+  "e": 23.989
+ },
+ {
+  "word": "the",
+  "start": 23.989,
+  "end": 24.269,
+  "probability": 0.9249573349952698,
+  "line": "name",
+  "script_text": "the",
+  "observed": [
+   "the"
+  ],
+  "expected_tokens": 1,
+  "w": "the",
+  "s": 23.989,
+  "e": 24.269
+ },
+ {
+  "word": "mailbox.",
+  "start": 24.269,
+  "end": 24.489,
+  "probability": 0.8205151557922363,
+  "line": "name",
+  "script_text": "mailbox.",
+  "observed": [
+   "mailbox."
+  ],
+  "expected_tokens": 1,
+  "w": "mailbox.",
+  "s": 24.269,
+  "e": 24.489
+ },
+ {
+  "word": "It",
+  "start": 25.404,
+  "end": 25.474,
+  "probability": 0.9343001246452332,
+  "line": "twist",
+  "script_text": "It",
+  "observed": [
+   "It"
+  ],
+  "expected_tokens": 1,
+  "w": "It",
+  "s": 25.404,
+  "e": 25.474
+ },
+ {
+  "word": "kept",
+  "start": 25.474,
+  "end": 25.634,
+  "probability": 0.9921586513519287,
+  "line": "twist",
+  "script_text": "kept",
+  "observed": [
+   "kept"
+  ],
+  "expected_tokens": 1,
+  "w": "kept",
+  "s": 25.474,
+  "e": 25.634
+ },
+ {
+  "word": "three",
+  "start": 25.634,
+  "end": 25.914,
+  "probability": 0.8469871282577515,
+  "line": "twist",
+  "script_text": "three",
+  "observed": [
+   "three"
+  ],
+  "expected_tokens": 1,
+  "w": "three",
+  "s": 25.634,
+  "e": 25.914
+ },
+ {
+  "word": "astronauts",
+  "start": 25.914,
+  "end": 26.394,
+  "probability": 0.9954877495765686,
+  "line": "twist",
+  "script_text": "astronauts",
+  "observed": [
+   "astronauts"
+  ],
+  "expected_tokens": 1,
+  "w": "astronauts",
+  "s": 25.914,
+  "e": 26.394
+ },
+ {
+  "word": "breathing",
+  "start": 26.394,
+  "end": 26.754,
+  "probability": 0.9978092312812805,
+  "line": "twist",
+  "script_text": "breathing",
+  "observed": [
+   "breathing"
+  ],
+  "expected_tokens": 1,
+  "w": "breathing",
+  "s": 26.394,
+  "e": 26.754
+ },
+ {
+  "word": "all",
+  "start": 26.754,
+  "end": 27.054,
+  "probability": 0.9962418079376221,
+  "line": "twist",
+  "script_text": "all",
+  "observed": [
+   "all"
+  ],
+  "expected_tokens": 1,
+  "w": "all",
+  "s": 26.754,
+  "e": 27.054
+ },
+ {
+  "word": "the",
+  "start": 27.054,
+  "end": 27.194,
+  "probability": 0.9975346326828003,
+  "line": "twist",
+  "script_text": "the",
+  "observed": [
+   "the"
+  ],
+  "expected_tokens": 1,
+  "w": "the",
+  "s": 27.054,
+  "e": 27.194
+ },
+ {
+  "word": "way",
+  "start": 27.194,
+  "end": 27.294,
+  "probability": 0.9989511966705322,
+  "line": "twist",
+  "script_text": "way",
+  "observed": [
+   "way"
+  ],
+  "expected_tokens": 1,
+  "w": "way",
+  "s": 27.194,
+  "e": 27.294
+ },
+ {
+  "word": "home.",
+  "start": 27.294,
+  "end": 27.594,
+  "probability": 0.9989472031593323,
+  "line": "twist",
+  "script_text": "home.",
+  "observed": [
+   "home."
+  ],
+  "expected_tokens": 1,
+  "w": "home.",
+  "s": 27.294,
+  "e": 27.594
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hook",
+  "text": "One kick, and a hundred barrels were chasing him.",
+  "start": 0.4,
+  "end": 2.74
+ },
+ {
+  "id": "back",
+  "text": "You see, he had nudged the first one on a very steep street.",
+  "start": 3.04,
+  "end": 5.762
+ },
+ {
+  "id": "esc1",
+  "text": "So he ran. But every barrel he passed, joined the crowd.",
+  "start": 6.112,
+  "end": 9.907
+ },
+ {
+  "id": "esc2",
+  "text": "Ten became fifty. Fifty became a hundred.",
+  "start": 10.207,
+  "end": 12.748
+ },
+ {
+  "id": "peak",
+  "text": "He reached the corner, and found a wall.",
+  "start": 13.198,
+  "end": 14.897
+ },
+ {
+  "id": "calm",
+  "text": "He closed his eyes. Nothing happened.",
+  "start": 15.347,
+  "end": 17.41
+ },
+ {
+  "id": "turn",
+  "text": "The barrels had stopped, politely, an inch from his shoes.",
+  "start": 18.009,
+  "end": 20.868
+ },
+ {
+  "id": "twist",
+  "text": "Then the last one rolled in. It was the only one that was full.",
+  "start": 21.518,
+  "end": 24.511
+ }
+]

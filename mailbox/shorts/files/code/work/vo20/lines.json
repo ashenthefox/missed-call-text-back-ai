@@ -1,0 +1,47 @@
+[
+ {
+  "id": "hook",
+  "text": "If a skyscraper could fall, you'd think everyone would know.",
+  "gap": 0.3
+ },
+ {
+  "id": "flaw",
+  "text": "But in nineteen seventy-eight, Citicorp Center's own engineer found a flaw.",
+  "gap": 0.35
+ },
+ {
+  "id": "wind",
+  "text": "Corner winds strained its bolted joints.",
+  "gap": 0.35
+ },
+ {
+  "id": "power",
+  "text": "Without power, a sixteen-year storm could topple it.",
+  "gap": 0.35
+ },
+ {
+  "id": "fix",
+  "text": "So welders plated two hundred joints in two-inch steel.",
+  "gap": 0.35
+ },
+ {
+  "id": "night",
+  "text": "They welded all night, stopping before workers returned.",
+  "gap": 0.35
+ },
+ {
+  "id": "storm",
+  "text": "A hurricane raced north, then veered out to sea.",
+  "gap": 0.35
+ },
+ {
+  "id": "secret",
+  "text": "Nobody told the public for almost twenty years.",
+  "gap": 0.35
+ },
+ {
+  "id": "twist",
+  "text": "That is how a skyscraper was secretly fixed at night.",
+  "gap": 0
+ }
+]

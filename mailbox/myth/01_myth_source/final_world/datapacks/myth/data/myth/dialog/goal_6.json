@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:notice",
+ "title": "6. The Pit",
+ "pause": false,
+ "body": [
+  {
+   "type": "minecraft:plain_message",
+   "contents": "Go to the old arena past the east gate and stand in the middle. When you hear wind, he jumped: move, he lands where you were, then hit him. Pick up what he drops.",
+   "width": 320
+  }
+ ],
+ "action": {
+  "label": "OK",
+  "width": 150
+ }
+}

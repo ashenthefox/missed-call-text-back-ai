@@ -1,0 +1,44 @@
+[
+ {
+  "id": "hook",
+  "text": "A lightbulb in a California fire station has been burning since nineteen oh one.",
+  "start": 0.4,
+  "end": 4.273
+ },
+ {
+  "id": "made",
+  "text": "Handblown by Shelby Electric, with a thick carbon filament.",
+  "start": 4.673,
+  "end": 8.004
+ },
+ {
+  "id": "dim",
+  "text": "It now glows at just four watts, like a dim nightlight.",
+  "start": 8.354,
+  "end": 11.171
+ },
+ {
+  "id": "off",
+  "text": "It hangs above the fire trucks, and has only been switched off a few brief times.",
+  "start": 11.571,
+  "end": 15.399
+ },
+ {
+  "id": "record",
+  "text": "Guinness says it's the longest burning bulb on Earth.",
+  "start": 15.799,
+  "end": 18.594
+ },
+ {
+  "id": "cartel",
+  "text": "So why do yours die so fast? In nineteen twenty four, bulb makers formed a cartel that capped household bulbs at one thousand hours.",
+  "start": 19.044,
+  "end": 25.472
+ },
+ {
+  "id": "twist",
+  "text": "That's where planned obsolescence began.",
+  "start": 25.972,
+  "end": 27.992
+ }
+]

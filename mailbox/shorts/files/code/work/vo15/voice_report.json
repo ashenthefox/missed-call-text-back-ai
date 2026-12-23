@@ -1,0 +1,167 @@
+{
+ "settings": {
+  "exaggeration": 0.35,
+  "cfg": 0.5,
+  "temperature": 0.7,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 3.2,
+  "verify": true,
+  "tries": 3,
+  "ref": null
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Why are some streetlights orange?",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.57,
+     "rate": 3.18,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "answer",
+   "text": "They burn sodium, and sodium glows orange.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.75,
+     "rate": 2.55,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.12
+  },
+  {
+   "id": "one",
+   "text": "In the low-pressure kind, the glow is almost one color.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.64,
+     "rate": 3.79,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "vanish",
+   "text": "Under that light, nearly every color vanishes.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.51,
+     "rate": 2.79,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.12
+  },
+  {
+   "id": "eff",
+   "text": "That sounds bad, but the lamps are very efficient.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.55,
+     "rate": 3.53,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "astro",
+   "text": "Astronomers like them, because one color is easy to filter out.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.55,
+     "rate": 3.1,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.033
+  },
+  {
+   "id": "flag",
+   "text": "Flagstaff, Arizona used them to keep its sky dark.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.333,
+     "dur": 2.79,
+     "rate": 3.22,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.33"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.333,
+     "dur": 2.8,
+     "rate": 3.21,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.33"
+     ]
+    },
+    {
+     "attempt": 2,
+     "wer": 0.333,
+     "dur": 2.69,
+     "rate": 3.35,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.33"
+     ]
+    }
+   ],
+   "chosen_wer": 0.333
+  },
+  {
+   "id": "twist",
+   "text": "So a light that erases color helps us see the stars.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.39,
+     "rate": 3.24,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.77",
+  "TP": "0.77",
+  "LRA": "2.00"
+ }
+}

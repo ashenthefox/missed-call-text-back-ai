@@ -1,0 +1,170 @@
+{
+ "settings": {
+  "exaggeration": 0.35,
+  "cfg": 0.5,
+  "temperature": 0.7,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 3.0,
+  "verify": true,
+  "tries": 3,
+  "ref": null
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "If you visit Japan on Christmas Eve, you will see huge lines outside K F C.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.188,
+     "dur": 4.45,
+     "rate": 3.6,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.188,
+   "tempo": 0.93
+  },
+  {
+   "id": "b1",
+   "text": "But this is not an old tradition.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.63,
+     "rate": 4.29,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b2",
+   "text": "K F C opened in Japan in nineteen seventy.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.375,
+     "dur": 2.57,
+     "rate": 3.5,
+     "tail_cut": true,
+     "rejected": [
+      "wer 0.38"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.375,
+     "dur": 2.45,
+     "rate": 3.67,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.38"
+     ]
+    },
+    {
+     "attempt": 2,
+     "wer": 0.375,
+     "dur": 2.88,
+     "rate": 3.12,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.38"
+     ]
+    }
+   ],
+   "chosen_wer": 0.375,
+   "tempo": 0.93
+  },
+  {
+   "id": "b3",
+   "text": "Then in nineteen seventy four, an ad told the whole country, Kentucky for Christmas.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 4.51,
+     "rate": 3.1,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.966
+  },
+  {
+   "id": "b4",
+   "text": "The meal was a chicken bucket and a bottle of wine.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.35,
+     "rate": 4.67,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b5",
+   "text": "It worked so well that Christmas Eve is now the chain's busiest day.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.18,
+     "rate": 4.09,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b6",
+   "text": "In twenty eighteen, it made about sixty million dollars in five days.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.1,
+     "dur": 3.53,
+     "rate": 3.4,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.1,
+   "tempo": 0.93
+  },
+  {
+   "id": "end",
+   "text": "All because one ad said chicken is Christmas.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.19,
+     "rate": 3.65,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.14",
+  "TP": "1.05",
+  "LRA": "1.60"
+ }
+}

@@ -1,0 +1,9 @@
+[
+ {"id":"hook","text":"Why does a barrel of oil hold exactly forty-two gallons?","gap":0.30},
+ {"id":"king","text":"Blame a medieval English king. Richard the Third set a wine cask, called a tierce, at forty-two gallons.","gap":0.30},
+ {"id":"ship","text":"Merchants shipped fish, butter, even whale oil in it.","gap":0.35},
+ {"id":"mess","text":"By eighteen sixty-six, Pennsylvania oil barrels ranged from forty to fifty gallons, causing constant disputes.","gap":0.30},
+ {"id":"fix","text":"So the producers agreed to use the cask everyone already had.","gap":0.45},
+ {"id":"weight","text":"Full of oil, it weighs over three hundred pounds. About the most a man can wrestle.","gap":0.50},
+ {"id":"twist","text":"Today, oil is still sold in a wine cask from the fourteen hundreds.","gap":0.0}
+]

@@ -1,0 +1,48 @@
+{
+ "type": "minecraft:generic",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:elytra",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:enchantments": {
+         "minecraft:unbreaking": 3,
+         "minecraft:mending": 1
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:firework_rocket",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:fireworks": {
+         "flight_duration": 1
+        }
+       }
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 64
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

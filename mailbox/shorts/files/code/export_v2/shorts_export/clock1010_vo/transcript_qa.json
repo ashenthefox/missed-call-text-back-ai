@@ -1,0 +1,102 @@
+{
+ "expected_words": 92,
+ "raw_words": 94,
+ "lines": [
+  {
+   "line": "hook",
+   "matched_expected_words": 16,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "b1",
+   "matched_expected_words": 19,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "b2",
+   "matched_expected_words": 13,
+   "unexpected_raw_words": 1
+  },
+  {
+   "line": "b3",
+   "matched_expected_words": 17,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "b4",
+   "matched_expected_words": 14,
+   "unexpected_raw_words": 1
+  },
+  {
+   "line": "end",
+   "matched_expected_words": 13,
+   "unexpected_raw_words": 0
+  }
+ ],
+ "unexpected_words": [
+  {
+   "word": "You",
+   "start": 14.05,
+   "end": 14.306,
+   "probability": 0.00890294834971428,
+   "line": "b2"
+  },
+  {
+   "word": "done.",
+   "start": 23.457,
+   "end": 23.657,
+   "probability": 0.042328812181949615,
+   "line": "b4"
+  }
+ ],
+ "low_confidence_matches": [
+  {
+   "script_text": "ten",
+   "probability": 0.03650800138711929,
+   "start": 3.14,
+   "end": 3.32,
+   "line": "hook"
+  },
+  {
+   "script_text": "ten",
+   "probability": 0.08382795006036758,
+   "start": 5.09,
+   "end": 5.33,
+   "line": "b1"
+  },
+  {
+   "script_text": "eight",
+   "probability": 0.01959429867565632,
+   "start": 12.63,
+   "end": 12.85,
+   "line": "b2"
+  },
+  {
+   "script_text": "ten",
+   "probability": 0.016502022743225098,
+   "start": 16.176,
+   "end": 16.436,
+   "line": "b3"
+  },
+  {
+   "script_text": "nine",
+   "probability": 0.06703337281942368,
+   "start": 21.197,
+   "end": 21.377,
+   "line": "b4"
+  },
+  {
+   "script_text": "thirty",
+   "probability": 0.09945119172334671,
+   "start": 22.037,
+   "end": 22.197,
+   "line": "b4"
+  }
+ ],
+ "requires_listener_review": true,
+ "timings_invented": false,
+ "caption_intervals": 92,
+ "matched_expected_words": 92,
+ "all_script_words_matched": true,
+ "high_confidence_unexpected": []
+}

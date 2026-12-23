@@ -1,0 +1,151 @@
+{
+ "settings": {
+  "exaggeration": 0.35,
+  "cfg": 0.5,
+  "temperature": 0.7,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 3.25,
+  "verify": true,
+  "tries": 3,
+  "ref": null
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "A square peg, a round hole.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.5,
+     "dur": 1.76,
+     "rate": 3.4,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.50"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.333,
+     "dur": 1.84,
+     "rate": 3.25,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.33"
+     ]
+    },
+    {
+     "attempt": 2,
+     "wer": 0.333,
+     "dur": 2.08,
+     "rate": 2.88,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.33"
+     ]
+    }
+   ],
+   "chosen_wer": 0.333
+  },
+  {
+   "id": "answer",
+   "text": "Mission Control fixed it with plastic bags, cardboard, and duct tape.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 4.23,
+     "rate": 2.6,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.12
+  },
+  {
+   "id": "crisis",
+   "text": "After the explosion, three astronauts crowded into the lunar module, and carbon dioxide began building.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 5.64,
+     "rate": 2.66,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.12
+  },
+  {
+   "id": "fit",
+   "text": "Their spare filters from the command module were square, but the lander's sockets were round.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.062,
+     "dur": 4.61,
+     "rate": 3.26,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.062
+  },
+  {
+   "id": "build",
+   "text": "Engineers on the ground designed an adapter, and the crew built it from items already aboard.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 5.01,
+     "rate": 3.19,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "name",
+   "text": "They called it the mailbox.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.35,
+     "rate": 3.7,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "twist",
+   "text": "It kept three astronauts breathing all the way home.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.43,
+     "rate": 3.7,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.91",
+  "TP": "0.75",
+  "LRA": "2.80"
+ }
+}

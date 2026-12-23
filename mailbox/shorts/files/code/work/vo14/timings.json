@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hook",
+  "text": "Why is it called a jerrycan?",
+  "start": 0.4,
+  "end": 1.97,
+  "attempts": 3,
+  "wer": 0.333,
+  "rate": 3.82
+ },
+ {
+  "id": "answer",
+  "text": "Jerry was British slang for Germans, and Germany invented the can.",
+  "start": 3.07,
+  "end": 6.791,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 2.96
+ },
+ {
+  "id": "design",
+  "text": "A German firm designed it in nineteen thirty-seven.",
+  "start": 7.891,
+  "end": 10.349,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.26
+ },
+ {
+  "id": "stock",
+  "text": "By nineteen thirty-nine, the army had stockpiled thousands.",
+  "start": 11.449,
+  "end": 13.986,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.15
+ },
+ {
+  "id": "flimsy",
+  "text": "Meanwhile, British fuel cans were thin tin, and they leaked.",
+  "start": 15.086,
+  "end": 18.197,
+  "attempts": 1,
+  "wer": 0.2,
+  "rate": 3.21
+ },
+ {
+  "id": "norway",
+  "text": "In nineteen forty, British troops met the German cans in Norway.",
+  "start": 19.297,
+  "end": 22.687,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.24
+ },
+ {
+  "id": "copy",
+  "text": "They copied the design and kept the nickname.",
+  "start": 23.787,
+  "end": 26.094,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.47
+ },
+ {
+  "id": "twist",
+  "text": "So a fuel can still carries the enemy's nickname.",
+  "start": 27.194,
+  "end": 30.024,
+  "attempts": 1,
+  "wer": 0.1,
+  "rate": 3.18
+ }
+]

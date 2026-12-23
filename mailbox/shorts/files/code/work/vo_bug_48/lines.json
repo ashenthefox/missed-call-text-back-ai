@@ -1,0 +1,106 @@
+[
+ {
+  "id": "hook",
+  "text": "The first computer bug was a real bug.",
+  "gap": 0.4,
+  "phrases": [
+   "The first computer bug",
+   "was a real bug."
+  ]
+ },
+ {
+  "id": "a1",
+  "text": "September, nineteen forty-seven. Harvard's giant Mark Two computer kept failing.",
+  "gap": 0.3,
+  "phrases": [
+   "September, nineteen forty-seven.",
+   "Harvard's giant Mark Two computer",
+   "kept failing."
+  ]
+ },
+ {
+  "id": "a2",
+  "text": "Engineers traced the fault to relay seventy.",
+  "gap": 0.25,
+  "phrases": [
+   "Engineers traced the fault",
+   "to relay seventy."
+  ]
+ },
+ {
+  "id": "a3",
+  "text": "Inside the relay: a moth.",
+  "gap": 0.35,
+  "phrases": [
+   "Inside the relay:",
+   "a moth."
+  ]
+ },
+ {
+  "id": "a4",
+  "text": "They pulled it out and taped it into the logbook.",
+  "gap": 0.3,
+  "phrases": [
+   "They pulled it out",
+   "and taped it into the logbook."
+  ]
+ },
+ {
+  "id": "a5",
+  "text": "Then they wrote, first actual case of bug being found.",
+  "gap": 0.3,
+  "phrases": [
+   "Then they wrote,",
+   "first actual case",
+   "of bug being found."
+  ]
+ },
+ {
+  "id": "a6",
+  "text": "Actual? Because engineers already called faults bugs.",
+  "gap": 0.3,
+  "phrases": [
+   "Actual?",
+   "Because engineers",
+   "already called faults bugs."
+  ]
+ },
+ {
+  "id": "a7",
+  "text": "Thomas Edison used the word back in eighteen seventy-eight.",
+  "gap": 0.3,
+  "phrases": [
+   "Thomas Edison used the word",
+   "back in eighteen seventy-eight."
+  ]
+ },
+ {
+  "id": "a8",
+  "text": "So the moth didn't invent the word. It made the joke real.",
+  "gap": 0.3,
+  "phrases": [
+   "So the moth",
+   "didn't invent the word.",
+   "It made the joke real."
+  ]
+ },
+ {
+  "id": "a9",
+  "text": "The page is now kept by the Smithsonian.",
+  "gap": 0.3,
+  "phrases": [
+   "The page is now kept",
+   "by the Smithsonian."
+  ]
+ },
+ {
+  "id": "end",
+  "text": "So next time your code breaks, at least it probably isn't a moth.",
+  "gap": 0.3,
+  "phrases": [
+   "So next time your code breaks,",
+   "at least it",
+   "probably isn't a moth."
+  ]
+ }
+]

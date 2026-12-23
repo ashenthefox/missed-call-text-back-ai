@@ -1,0 +1,122 @@
+[
+ {
+  "id": "hook",
+  "text": "In this town, you must say goodbye to every door you walk through.",
+  "gap": 0.3
+ },
+ {
+  "id": "joke",
+  "text": "Not a joke.",
+  "gap": 0.3
+ },
+ {
+  "id": "g1",
+  "text": "Mr. Gus waves bye to the barn door.",
+  "gap": 0.3
+ },
+ {
+  "id": "g2",
+  "text": "Marge tips her hat to the trapdoor.",
+  "gap": 0.3
+ },
+ {
+  "id": "g3",
+  "text": "Little Dot bows to the fence gate.",
+  "gap": 0.3
+ },
+ {
+  "id": "g4",
+  "text": "The iron golem says, see you later, to the iron door.",
+  "gap": 0.3
+ },
+ {
+  "id": "g5",
+  "text": "Even the mayor kisses his front door goodnight.",
+  "gap": 0.3
+ },
+ {
+  "id": "they",
+  "text": "They say the doors remember everything.",
+  "gap": 0.3
+ },
+ {
+  "id": "moved",
+  "text": "We moved in on a Tuesday, and nobody told us the rule.",
+  "gap": 0.3
+ },
+ {
+  "id": "broke",
+  "text": "I walked out my own front door and forgot to say bye.",
+  "gap": 0.3
+ },
+ {
+  "id": "crowd",
+  "text": "Nothing happened. But the whole town gasped, and Dot fainted.",
+  "gap": 0.3
+ },
+ {
+  "id": "school",
+  "text": "At school, nobody sat near me. They called me Door Rude.",
+  "gap": 0.3
+ },
+ {
+  "id": "night",
+  "text": "That night, every door in my house started knocking, softly.",
+  "gap": 0.3
+ },
+ {
+  "id": "thu",
+  "text": "On Thursday, Mr. Gus ran through the barn door without saying bye.",
+  "gap": 0.3
+ },
+ {
+  "id": "lock",
+  "text": "The door locked behind him and never opened again.",
+  "gap": 0.3
+ },
+ {
+  "id": "ult",
+  "text": "The mayor said, say bye to every door by midnight, or they stay shut forever.",
+  "gap": 0.3
+ },
+ {
+  "id": "mid",
+  "text": "At midnight, I stood in front of the first door. It was shaking.",
+  "gap": 0.3
+ },
+ {
+  "id": "real",
+  "text": "Then I realized the doors weren't angry. They were lonely.",
+  "gap": 0.3
+ },
+ {
+  "id": "hello",
+  "text": "Everyone said bye. Nobody ever said hello.",
+  "gap": 0.3
+ },
+ {
+  "id": "do",
+  "text": "So I said hello to every single door in town.",
+  "gap": 0.3
+ },
+ {
+  "id": "open",
+  "text": "Every door swung open at once, and Mr. Gus walked out crying.",
+  "gap": 0.3
+ },
+ {
+  "id": "end1",
+  "text": "Now our town says hello and goodbye.",
+  "gap": 0.3
+ },
+ {
+  "id": "mayor",
+  "text": "The mayor still refuses to say hello to his door, so he lives in his yard now.",
+  "gap": 0.3
+ },
+ {
+  "id": "cta",
+  "text": "Like and subscribe. Or I'll tell every door in town you didn't.",
+  "gap": 0.3
+ }
+]

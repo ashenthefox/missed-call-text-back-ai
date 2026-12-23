@@ -1,0 +1,26 @@
+[12:11:29] [Server thread/INFO]: Done (0.789s)! For help, type "help"
+> gamerule random_tick_speed 0
+   Gamerule random_tick_speed is now set to: 0
+> forceload add -768 -192 -513 63
+   
+> forceload add -512 -192 -257 63
+   
+> forceload add -768 64 -513 319
+   
+> forceload add -512 64 -257 319
+   
+  ~ sleep 5 
+> execute if block -496 89 -40 air run say STAIR CLEAR
+   [Not Secure] [Server] STAIR CLEAR
+> execute if block -588 4 -64 trial_spawner run say SPAWNER OK
+   [Not Secure] [Server] SPAWNER OK
+> save-all flush
+   Saving the game (this may take a moment!)
+  ~ sleep 10 
+[12:14:09] [Server thread/INFO]: ThreadedAnvilChunkStorage (myth): All chunks are saved
+[12:14:09] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[12:14:09] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[12:14:09] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[12:14:09] [Server thread/INFO]: Saved the game
+
+SLIMDONE

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "hook",
+  "text": "In this town, the scariest monster was a mistake.",
+  "start": 0.05,
+  "end": 2.558,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.59
+ },
+ {
+  "id": "g1",
+  "text": "It started as a pig. A normal, four-legged pig. Round, pink, and harmless.",
+  "start": 2.958,
+  "end": 6.677,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.49
+ },
+ {
+  "id": "g3",
+  "text": "Then the game's creator mixed up the pig's dimensions.",
+  "start": 6.927,
+  "end": 9.231,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.91
+ },
+ {
+  "id": "g4",
+  "text": "The pig stood straight up. Tall. Thin. Wrong.",
+  "start": 9.481,
+  "end": 11.819,
+  "attempts": 1,
+  "wer": 0.125,
+  "rate": 3.42
+ },
+ {
+  "id": "g5",
+  "text": "But it still looked right at the player.",
+  "start": 12.019,
+  "end": 14.233,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.61
+ },
+ {
+  "id": "g5b",
+  "text": "He thought that was creepy.",
+  "start": 14.533,
+  "end": 15.903,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.65
+ },
+ {
+  "id": "g6",
+  "text": "He could have deleted it.",
+  "start": 16.253,
+  "end": 17.54,
+  "attempts": 2,
+  "wer": 0.0,
+  "rate": 3.88
+ },
+ {
+  "id": "g7",
+  "text": "Instead, he painted it green.",
+  "start": 17.89,
+  "end": 19.283,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.59
+ },
+ {
+  "id": "g8",
+  "text": "Then a friend said, what if it exploded?",
+  "start": 19.583,
+  "end": 21.793,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.62
+ },
+ {
+  "id": "g9",
+  "text": "Boom. The creeper was born.",
+  "start": 22.093,
+  "end": 23.697,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.12
+ },
+ {
+  "id": "end",
+  "text": "So next time one blows up your house, remember: it was supposed to be a pig.",
+  "start": 23.997,
+  "end": 28.456,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.59
+ }
+]

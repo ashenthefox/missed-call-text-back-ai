@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "text": "The inventor is buried in the can.",
+  "start": 0.4,
+  "end": 2.146,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.01
+ },
+ {
+  "id": "answer",
+  "text": "Fredric Baur designed the Pringles tube, and he asked to be buried in one.",
+  "start": 3.096,
+  "end": 6.622,
+  "attempts": 1,
+  "wer": 0.143,
+  "rate": 3.97
+ },
+ {
+  "id": "stack",
+  "text": "In nineteen sixty-six, a Procter and Gamble chemist found a way to stack chips unbroken.",
+  "start": 7.572,
+  "end": 11.533,
+  "attempts": 1,
+  "wer": 0.071,
+  "rate": 3.79
+ },
+ {
+  "id": "patent",
+  "text": "He won the patent in nineteen seventy.",
+  "start": 12.483,
+  "end": 14.284,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.89
+ },
+ {
+  "id": "died",
+  "text": "When he died in two thousand eight, his children honored that request.",
+  "start": 15.234,
+  "end": 18.215,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.03
+ },
+ {
+  "id": "urn",
+  "text": "Part of his ashes went into a can.",
+  "start": 19.165,
+  "end": 21.165,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.0
+ },
+ {
+  "id": "twist",
+  "text": "They bought it at a drugstore on the way to the funeral home.",
+  "start": 22.115,
+  "end": 24.899,
+  "attempts": 3,
+  "wer": 0.154,
+  "rate": 4.67
+ }
+]

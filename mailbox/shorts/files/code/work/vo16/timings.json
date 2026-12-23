@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hook",
+  "text": "Marie Curie's notebooks are still radioactive.",
+  "start": 0.4,
+  "end": 2.17,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.39
+ },
+ {
+  "id": "answer",
+  "text": "Her papers carry radium, and radium fades very slowly.",
+  "start": 3.27,
+  "end": 5.886,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.44
+ },
+ {
+  "id": "half",
+  "text": "Its half-life is about sixteen hundred years.",
+  "start": 6.986,
+  "end": 9.132,
+  "attempts": 3,
+  "wer": 0.0,
+  "rate": 3.26
+ },
+ {
+  "id": "cook",
+  "text": "Even her furniture and cookbooks are still radioactive.",
+  "start": 10.232,
+  "end": 12.522,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.49
+ },
+ {
+  "id": "lead",
+  "text": "Her notes now sit in lead-lined boxes at the national library in Paris.",
+  "start": 13.622,
+  "end": 17.292,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.54
+ },
+ {
+  "id": "waiver",
+  "text": "Anyone who opens them must sign a waiver first.",
+  "start": 18.392,
+  "end": 20.963,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.5
+ },
+ {
+  "id": "pocket",
+  "text": "She used to carry radium bottles in her coat pocket.",
+  "start": 22.063,
+  "end": 24.722,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.76
+ },
+ {
+  "id": "twist",
+  "text": "She studied radioactivity so well that her notebooks are still doing it.",
+  "start": 25.822,
+  "end": 29.282,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.47
+ }
+]

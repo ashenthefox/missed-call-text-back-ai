@@ -1,0 +1,204 @@
+{
+ "settings": {
+  "exaggeration": 0.55,
+  "cfg": 0.5,
+  "temperature": 0.75,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 3.6,
+  "verify": true,
+  "tries": 3,
+  "ref": "/home/claude/work/voice/ashen_ref.wav"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this town, the scariest monster was a mistake.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.03,
+     "rate": 2.97,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.212
+  },
+  {
+   "id": "g1",
+   "text": "It started as a pig. A normal, four-legged pig. Round, pink, and harmless.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 5.19,
+     "rate": 2.5,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.4
+  },
+  {
+   "id": "g3",
+   "text": "Then the game's creator mixed up the pig's dimensions.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.15,
+     "rate": 4.19,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "g4",
+   "text": "The pig stood straight up. Tall. Thin. Wrong.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.125,
+     "dur": 3.27,
+     "rate": 2.45,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.125,
+   "tempo": 1.4
+  },
+  {
+   "id": "g5",
+   "text": "But it still looked right at the player.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.12,
+     "rate": 3.76,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.956
+  },
+  {
+   "id": "g5b",
+   "text": "He thought that was creepy.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.37,
+     "rate": 3.65,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "g6",
+   "text": "He could have deleted it.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 0.95,
+     "rate": 5.24,
+     "tail_cut": false,
+     "rejected": [
+      "rate 5.24 w/s"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.0,
+     "dur": 1.21,
+     "rate": 4.15,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "g7",
+   "text": "Instead, he painted it green.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.79,
+     "rate": 2.79,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.289
+  },
+  {
+   "id": "g8",
+   "text": "Then a friend said, what if it exploded?",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.21,
+     "rate": 3.62,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "g9",
+   "text": "Boom. The creeper was born.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.25,
+     "rate": 2.23,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.4
+  },
+  {
+   "id": "end",
+   "text": "So next time one blows up your house, remember: it was supposed to be a pig.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 5.14,
+     "rate": 3.11,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.157
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.98",
+  "TP": "0.40",
+  "LRA": "2.00"
+ }
+}

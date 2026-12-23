@@ -1,0 +1,25 @@
+Your IP address has downloaded a large amount without being logged in over the last 30 days. To protect our platform health, once it reaches the max quota for anonymous downloads, downloads will be throttled or blocked. Log in to use your account's own allowance.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/home/claude/work/venv_tts/lib/python3.12/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+loaded PerthNet (Implicit) at step 250,000
+/usr/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+/usr/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+LINE hook 1.96 attempts 1 wer 0.0
+LINE answer 3.64 attempts 1 wer 0.0
+LINE punch 1.64 attempts 1 wer 0.0
+LINE iron 2.89 attempts 1 wer 0.0
+LINE dome 1.83 attempts 1 wer 0.0
+LINE neck 2.54 attempts 1 wer 0.0
+LINE flat 2.33 attempts 1 wer 0.0
+LINE seal 3.65 attempts 1 wer 0.0
+LINE twist 2.55 attempts 1 wer 0.1
+align_words.py failed, using the plain transcript:                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/work/scripts/reconcile_words.py", line 86, in reconcile_line
+    raise ValueError(f"Invalid measured word interval in line {line}")
+ValueError: Invalid measured word interval in line iron
+
+WORDS 84 END 55.28

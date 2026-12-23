@@ -1,0 +1,164 @@
+{
+ "settings": {
+  "exaggeration": 0.35,
+  "cfg": 0.5,
+  "temperature": 0.7,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 3.6,
+  "verify": true,
+  "tries": 3,
+  "ref": null
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Blue. Real ice caves glow blue, and nobody painted them.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.75,
+     "rate": 2.67,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.35
+  },
+  {
+   "id": "b1",
+   "text": "Minecraft just added ice caves, but the real ones have a better secret.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.85,
+     "rate": 3.38,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.066
+  },
+  {
+   "id": "b2",
+   "text": "Snow is white because it is full of tiny air bubbles that bounce every color back at you.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 4.36,
+     "rate": 4.13,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b3",
+   "text": "In a glacier, the weight of new snow squeezes those bubbles out.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.59,
+     "rate": 3.34,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.077
+  },
+  {
+   "id": "b4",
+   "text": "Now light travels deep into the ice, and the ice soaks up the red end of the rainbow.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 4.18,
+     "rate": 4.31,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b5",
+   "text": "Only blue makes it back to your eyes.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.02,
+     "rate": 3.97,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b6",
+   "text": "The biggest ice cave on Earth, in Austria, stretches forty two kilometers, but only the first kilometer is ice.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 6.37,
+     "rate": 2.98,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.207
+  },
+  {
+   "id": "b7",
+   "text": "And in Iceland, glacier caves usually last just one winter.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.69,
+     "rate": 2.71,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.327
+  },
+  {
+   "id": "end",
+   "text": "That is why real ice caves glow",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.89,
+     "rate": 3.7,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.972
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.82",
+  "TP": "0.47",
+  "LRA": "2.70"
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "settings": {
+  "exaggeration": 0.35,
+  "cfg": 0.5,
+  "temperature": 0.7,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 3.56,
+  "verify": true,
+  "tries": 3,
+  "ref": null
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "How is a soda can even made?",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.06,
+     "rate": 3.39,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.049
+  },
+  {
+   "id": "answer",
+   "text": "It starts as a flat aluminum disc, three tenths of a millimeter thick.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.56,
+     "rate": 3.65,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.974
+  },
+  {
+   "id": "punch",
+   "text": "A punch slams it into a cup.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.53,
+     "rate": 4.58,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "iron",
+   "text": "Rings iron the wall down to a tenth of a millimeter.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.69,
+     "rate": 4.08,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "dome",
+   "text": "The bottom gets pressed into a dome.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.71,
+     "rate": 4.09,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "neck",
+   "text": "Trim the top, narrow the neck, and it's ready.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.77,
+     "rate": 3.25,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.093
+  },
+  {
+   "id": "flat",
+   "text": "But empty, one tiny poke flattens it.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.61,
+     "rate": 2.68,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.12
+  },
+  {
+   "id": "seal",
+   "text": "Fill it, seal the lid, and the pressure inside holds the walls up.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.65,
+     "rate": 3.56,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "twist",
+   "text": "That paper-thin wall is held up by the fizz.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.1,
+     "dur": 2.55,
+     "rate": 3.53,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.1
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.79",
+  "TP": "0.68",
+  "LRA": "11.30"
+ }
+}

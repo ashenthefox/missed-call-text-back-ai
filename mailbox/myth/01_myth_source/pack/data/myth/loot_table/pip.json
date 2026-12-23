@@ -1,0 +1,53 @@
+{
+ "type": "minecraft:generic",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond_chestplate",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:enchantments": {
+         "minecraft:protection": 3,
+         "minecraft:unbreaking": 3
+        },
+        "minecraft:trim": {
+         "material": "minecraft:gold",
+         "pattern": "minecraft:silence"
+        },
+        "minecraft:damage": 140
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond_sword",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:enchantments": {
+         "minecraft:sharpness": 4,
+         "minecraft:unbreaking": 3,
+         "minecraft:sweeping_edge": 2,
+         "minecraft:looting": 2
+        },
+        "minecraft:damage": 300
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

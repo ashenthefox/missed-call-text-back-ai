@@ -1,0 +1,126 @@
+{
+ "settings": {
+  "exaggeration": 0.35,
+  "cfg": 0.5,
+  "temperature": 0.7,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 3.0,
+  "verify": true,
+  "tries": 3,
+  "ref": null
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Why do the watches in every ad always show the same time of ten past ten?",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.9,
+     "rate": 4.1,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b1",
+   "text": "Well, at ten ten, the two hands wrap around the brand name under the twelve, so nothing blocks it.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.222,
+     "dur": 5.59,
+     "rate": 3.4,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.22"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.0,
+     "dur": 5.25,
+     "rate": 3.62,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b2",
+   "text": "The hands also form a smile, while eight twenty looks like a frown.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.53,
+     "rate": 3.68,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b3",
+   "text": "One study found that watches showing ten ten made people feel better and more willing to buy.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.062,
+     "dur": 4.29,
+     "rate": 3.96,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.062,
+   "tempo": 0.93
+  },
+  {
+   "id": "b4",
+   "text": "Timex even sets its ads to nine minutes and thirty six seconds past ten.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 4.1,
+     "rate": 3.41,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "end",
+   "text": "So the hands keep the brand visible, and make the watch look happy.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 4.19,
+     "rate": 3.1,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.967
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.56",
+  "TP": "0.32",
+  "LRA": "4.00"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:notice",
+ "title": "11. For Pip",
+ "pause": false,
+ "body": [
+  {
+   "type": "minecraft:plain_message",
+   "contents": "Meet everyone outside the south gate, then lead them up the castle stairs.",
+   "width": 320
+  }
+ ],
+ "action": {
+  "label": "OK",
+  "width": 150
+ }
+}

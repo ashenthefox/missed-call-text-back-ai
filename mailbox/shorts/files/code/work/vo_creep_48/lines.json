@@ -1,0 +1,105 @@
+[
+ {
+  "id": "hook",
+  "text": "In this town, the scariest monster was a mistake.",
+  "gap": 0.4,
+  "phrases": [
+   "In this town,",
+   "the scariest monster",
+   "was a mistake."
+  ]
+ },
+ {
+  "id": "g1",
+  "text": "It started as a pig. A normal, four-legged pig. Round, pink, and harmless.",
+  "gap": 0.25,
+  "phrases": [
+   "It started as a pig.",
+   "A normal, four-legged pig.",
+   "Round, pink, and harmless."
+  ]
+ },
+ {
+  "id": "g3",
+  "text": "Then the game's creator mixed up the pig's dimensions.",
+  "gap": 0.25,
+  "phrases": [
+   "Then the game's creator",
+   "mixed up the pig's",
+   "dimensions."
+  ]
+ },
+ {
+  "id": "g4",
+  "text": "The pig stood straight up. Tall. Thin. Wrong.",
+  "gap": 0.2,
+  "phrases": [
+   "The pig stood straight up.",
+   "Tall.",
+   "Thin.",
+   "Wrong."
+  ]
+ },
+ {
+  "id": "g5",
+  "text": "But it still looked right at the player.",
+  "gap": 0.3,
+  "phrases": [
+   "But it still",
+   "looked right at the player."
+  ]
+ },
+ {
+  "id": "g5b",
+  "text": "He thought that was creepy.",
+  "gap": 0.35,
+  "phrases": [
+   "He thought that was creepy."
+  ]
+ },
+ {
+  "id": "g6",
+  "text": "He could have deleted it.",
+  "gap": 0.35,
+  "phrases": [
+   "He could have deleted it."
+  ]
+ },
+ {
+  "id": "g7",
+  "text": "Instead, he painted it green.",
+  "gap": 0.3,
+  "phrases": [
+   "Instead,",
+   "he painted it green."
+  ]
+ },
+ {
+  "id": "g8",
+  "text": "Then a friend said, what if it exploded?",
+  "gap": 0.3,
+  "phrases": [
+   "Then a friend said,",
+   "what if it exploded?"
+  ]
+ },
+ {
+  "id": "g9",
+  "text": "Boom. The creeper was born.",
+  "gap": 0.3,
+  "phrases": [
+   "Boom.",
+   "The creeper was born."
+  ]
+ },
+ {
+  "id": "end",
+  "text": "So next time one blows up your house, remember: it was supposed to be a pig.",
+  "gap": 0.3,
+  "phrases": [
+   "So next time one blows up your house,",
+   "remember:",
+   "it was supposed to be a pig."
+  ]
+ }
+]

@@ -1,0 +1,114 @@
+{
+ "settings": {
+  "exaggeration": 0.35,
+  "cfg": 0.5,
+  "temperature": 0.7,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 3.0,
+  "verify": true,
+  "tries": 3,
+  "ref": null
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Why does a tank of propane smell like rotten eggs when propane itself has no smell at all?",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 4.5,
+     "rate": 4.0,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b1",
+   "text": "Well, the smell is not natural, because propane companies add one sulfur chemical called ethyl mercaptan.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.125,
+     "dur": 5.27,
+     "rate": 3.04,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.125
+  },
+  {
+   "id": "b2",
+   "text": "Without it, a leaking tank would fill a room with a gas you could never notice.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.39,
+     "rate": 4.72,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b3",
+   "text": "People describe the added smell as rotten eggs, rotten cabbage, or even skunk.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 4.37,
+     "rate": 2.97,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "b4",
+   "text": "That strong smell is a warning, so you can catch a leak before it becomes dangerous.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.87,
+     "rate": 4.13,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "end",
+   "text": "So the stink is not a flaw, it is a safety feature.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.9,
+     "rate": 4.13,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.48",
+  "TP": "0.61",
+  "LRA": "3.00"
+ }
+}

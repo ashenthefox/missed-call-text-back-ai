@@ -1,0 +1,2 @@
+TASK: topic pitch. Niche/channel: <NICHE>. Already published topics: <LIST or "none">.
+Give 12 one-line ideas: hook + the single 3D visual (name a real Poly Haven model id that exists and would look detailed) + twist. Score each 0-3 on Visual, Hook, Verifiable (2+ credible sources), Twist, Fresh. Show a table. Recommend the top one (needs 11+/15), then verify every number against 2 sources and list them with URLs. Drop any claim you cannot confirm. Flag anything defamatory, medical, tragic or about private people. Ask me before continuing only if two ideas tie.

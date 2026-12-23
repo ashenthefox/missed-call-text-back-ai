@@ -1,0 +1,144 @@
+{
+ "settings": {
+  "exaggeration": 0.35,
+  "cfg": 0.5,
+  "temperature": 0.7,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 3.23,
+  "verify": true,
+  "tries": 3,
+  "ref": null
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "He drank bacteria on purpose.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.51,
+     "rate": 3.31,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.976
+  },
+  {
+   "id": "answer",
+   "text": "Doctor Barry Marshall swallowed a broth full of Helicobacter pylori.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.1,
+     "dur": 3.12,
+     "rate": 3.21,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.1
+  },
+  {
+   "id": "stress",
+   "text": "Doctors then believed stress and bad diet caused stomach ulcers.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.64,
+     "rate": 2.75,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.12
+  },
+  {
+   "id": "tested",
+   "text": "Nobody believed his bacteria theory, so he tested it on himself.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.35,
+     "rate": 3.28,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "putrid",
+   "text": "Within days his breath turned putrid, and he started vomiting.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.87,
+     "rate": 3.48,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "scope",
+   "text": "Then a scope showed his stomach was badly inflamed with gastritis.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.45,
+     "rate": 3.19,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "cure",
+   "text": "He cured himself with antibiotics.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.65,
+     "rate": 3.03,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.066
+  },
+  {
+   "id": "twist",
+   "text": "He never asked permission. Two decades later, he won a Nobel Prize.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.69,
+     "rate": 3.25,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.68",
+  "TP": "0.91",
+  "LRA": "3.30"
+ }
+}

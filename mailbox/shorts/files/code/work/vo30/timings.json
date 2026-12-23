@@ -1,0 +1,218 @@
+[
+ {
+  "id": "hook",
+  "text": "In this town, you must say goodbye to every door you walk through.",
+  "start": 0.05,
+  "end": 3.651,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.61
+ },
+ {
+  "id": "joke",
+  "text": "Not a joke.",
+  "start": 3.951,
+  "end": 4.756,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.73
+ },
+ {
+  "id": "g1",
+  "text": "Mr. Gus waves bye to the barn door.",
+  "start": 5.056,
+  "end": 7.263,
+  "attempts": 1,
+  "wer": 0.125,
+  "rate": 3.63
+ },
+ {
+  "id": "g2",
+  "text": "Marge tips her hat to the trapdoor.",
+  "start": 7.563,
+  "end": 9.5,
+  "attempts": 2,
+  "wer": 0.429,
+  "rate": 3.61
+ },
+ {
+  "id": "g3",
+  "text": "Little Dot bows to the fence gate.",
+  "start": 9.8,
+  "end": 11.732,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.62
+ },
+ {
+  "id": "g4",
+  "text": "The iron golem says, see you later, to the iron door.",
+  "start": 12.032,
+  "end": 15.072,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.62
+ },
+ {
+  "id": "g5",
+  "text": "Even the mayor kisses his front door goodnight.",
+  "start": 15.372,
+  "end": 17.581,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.62
+ },
+ {
+  "id": "they",
+  "text": "They say the doors remember everything.",
+  "start": 17.881,
+  "end": 19.558,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.58
+ },
+ {
+  "id": "moved",
+  "text": "We moved in on a Tuesday, and nobody told us the rule.",
+  "start": 19.858,
+  "end": 22.949,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.88
+ },
+ {
+  "id": "broke",
+  "text": "I walked out my own front door and forgot to say bye.",
+  "start": 23.249,
+  "end": 25.691,
+  "attempts": 2,
+  "wer": 0.0,
+  "rate": 4.91
+ },
+ {
+  "id": "crowd",
+  "text": "Nothing happened. But the whole town gasped, and Dot fainted.",
+  "start": 25.991,
+  "end": 28.771,
+  "attempts": 1,
+  "wer": 0.1,
+  "rate": 3.6
+ },
+ {
+  "id": "school",
+  "text": "At school, nobody sat near me. They called me Door Rude.",
+  "start": 29.071,
+  "end": 32.131,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.59
+ },
+ {
+  "id": "night",
+  "text": "That night, every door in my house started knocking, softly.",
+  "start": 32.431,
+  "end": 35.217,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.59
+ },
+ {
+  "id": "thu",
+  "text": "On Thursday, Mr. Gus ran through the barn door without saying bye.",
+  "start": 35.517,
+  "end": 38.837,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.61
+ },
+ {
+  "id": "lock",
+  "text": "The door locked behind him and never opened again.",
+  "start": 39.137,
+  "end": 41.657,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.57
+ },
+ {
+  "id": "ult",
+  "text": "The mayor said, say bye to every door by midnight, or they stay shut forever.",
+  "start": 41.957,
+  "end": 46.121,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.6
+ },
+ {
+  "id": "mid",
+  "text": "At midnight, I stood in front of the first door. It was shaking.",
+  "start": 46.421,
+  "end": 49.624,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.06
+ },
+ {
+  "id": "real",
+  "text": "Then I realized the doors weren't angry. They were lonely.",
+  "start": 49.924,
+  "end": 52.716,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.58
+ },
+ {
+  "id": "hello",
+  "text": "Everyone said bye. Nobody ever said hello.",
+  "start": 53.016,
+  "end": 54.958,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.6
+ },
+ {
+  "id": "do",
+  "text": "So I said hello to every single door in town.",
+  "start": 55.258,
+  "end": 58.031,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.61
+ },
+ {
+  "id": "open",
+  "text": "Every door swung open at once, and Mr. Gus walked out crying.",
+  "start": 58.331,
+  "end": 61.653,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.61
+ },
+ {
+  "id": "end1",
+  "text": "Now our town says hello and goodbye.",
+  "start": 61.953,
+  "end": 63.886,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.62
+ },
+ {
+  "id": "mayor",
+  "text": "The mayor still refuses to say hello to his door, so he lives in his yard now.",
+  "start": 64.186,
+  "end": 68.13,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.31
+ },
+ {
+  "id": "cta",
+  "text": "Like and subscribe. Or I'll tell every door in town you didn't.",
+  "start": 68.43,
+  "end": 71.774,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.59
+ }
+]

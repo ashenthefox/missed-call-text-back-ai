@@ -1,0 +1,61 @@
+[
+ {
+  "id": "hook",
+  "text": "Why does a tank of propane smell like rotten eggs when propane itself has no smell at all?",
+  "gap": 0.35,
+  "phrases": [
+   "Why does a tank of propane smell like rotten eggs",
+   "when propane itself",
+   "has no smell at all?"
+  ]
+ },
+ {
+  "id": "b1",
+  "text": "Well, the smell is not natural, because propane companies add one sulfur chemical called ethyl mercaptan.",
+  "gap": 0.3,
+  "phrases": [
+   "Well, the smell is not natural,",
+   "because propane companies add",
+   "one sulfur chemical called ethyl mercaptan."
+  ]
+ },
+ {
+  "id": "b2",
+  "text": "Without it, a leaking tank would fill a room with a gas you could never notice.",
+  "gap": 0.3,
+  "phrases": [
+   "Without it, a leaking tank",
+   "would fill a room with a gas",
+   "you could never notice."
+  ]
+ },
+ {
+  "id": "b3",
+  "text": "People describe the added smell as rotten eggs, rotten cabbage, or even skunk.",
+  "gap": 0.3,
+  "phrases": [
+   "People describe the added smell",
+   "as rotten eggs, rotten cabbage,",
+   "or even skunk."
+  ]
+ },
+ {
+  "id": "b4",
+  "text": "That strong smell is a warning, so you can catch a leak before it becomes dangerous.",
+  "gap": 0.3,
+  "phrases": [
+   "That strong smell is a warning,",
+   "so you can catch a leak",
+   "before it becomes dangerous."
+  ]
+ },
+ {
+  "id": "end",
+  "text": "So the stink is not a flaw, it is a safety feature.",
+  "gap": 0.3,
+  "phrases": [
+   "So the stink is not a flaw,",
+   "it is a safety feature."
+  ]
+ }
+]

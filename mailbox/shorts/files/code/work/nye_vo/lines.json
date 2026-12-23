@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "text": "Why do we drop a giant glowing ball at midnight to start the new year?",
+  "gap": 0.35,
+  "phrases": [
+   "Why do we drop a giant glowing ball",
+   "at midnight to start the new year?"
+  ]
+ },
+ {
+  "id": "b1",
+  "text": "Well, it started as a clock for sailors.",
+  "gap": 0.3,
+  "phrases": [
+   "Well, it started",
+   "as a clock for sailors."
+  ]
+ },
+ {
+  "id": "b2",
+  "text": "In eighteen thirty-three, a red ball on a roof fell at one o'clock daily.",
+  "gap": 0.3,
+  "phrases": [
+   "In eighteen thirty-three, a red ball",
+   "on a roof fell at one o'clock daily."
+  ]
+ },
+ {
+  "id": "b3",
+  "text": "Captains on the river watched it fall, then set their clocks to match.",
+  "gap": 0.3,
+  "phrases": [
+   "Captains on the river watched it fall,",
+   "then set their clocks to match."
+  ]
+ },
+ {
+  "id": "b4",
+  "text": "In nineteen oh seven, New York banned fireworks, so a newspaper owner needed a show.",
+  "gap": 0.3,
+  "phrases": [
+   "In nineteen oh seven, New York banned fireworks,",
+   "so a newspaper owner needed a show."
+  ]
+ },
+ {
+  "id": "b5",
+  "text": "He copied the sailors: a seven hundred pound ball with a hundred light bulbs.",
+  "gap": 0.3,
+  "phrases": [
+   "He copied the sailors: a seven hundred pound ball",
+   "with a hundred light bulbs."
+  ]
+ },
+ {
+  "id": "end",
+  "text": "Today it weighs about twelve thousand pounds, but it is still just a clock.",
+  "gap": 0.3,
+  "phrases": [
+   "Today it weighs about twelve thousand pounds,",
+   "but it is still just a clock."
+  ]
+ }
+]

@@ -1,0 +1,15 @@
+place template myth:p5_0_2 -528 30 -96
+place template myth:p6_0_2 -480 30 -96
+place template myth:p5_0_3 -528 30 -48
+place template myth:p6_0_3 -480 30 -48
+place template myth:p5_0_4 -528 30 0
+place template myth:p6_0_4 -480 30 0
+place template myth:p5_1_2 -528 78 -96
+place template myth:p6_1_2 -480 78 -96
+place template myth:p5_1_3 -528 78 -48
+place template myth:p6_1_3 -480 78 -48
+place template myth:p5_1_4 -528 78 0
+place template myth:p6_1_4 -480 78 0
+place template myth:p5_2_2 -528 126 -96
+place template myth:p6_2_2 -480 126 -96
+place template myth:p5_2_3 -528 126 -48

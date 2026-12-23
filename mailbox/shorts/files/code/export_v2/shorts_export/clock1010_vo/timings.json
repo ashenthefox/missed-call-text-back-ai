@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hook",
+  "text": "Why do the watches in every ad always show the same time of ten past ten?",
+  "start": 0.05,
+  "end": 4.23,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.83
+ },
+ {
+  "id": "b1",
+  "text": "Well, at ten ten, the two hands wrap around the brand name under the twelve, so nothing blocks it.",
+  "start": 4.58,
+  "end": 10.22,
+  "attempts": 2,
+  "wer": 0.0,
+  "rate": 3.37
+ },
+ {
+  "id": "b2",
+  "text": "The hands also form a smile, while eight twenty looks like a frown.",
+  "start": 10.52,
+  "end": 14.306,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.43
+ },
+ {
+  "id": "b3",
+  "text": "One study found that watches showing ten ten made people feel better and more willing to buy.",
+  "start": 14.606,
+  "end": 19.207,
+  "attempts": 1,
+  "wer": 0.062,
+  "rate": 3.7
+ },
+ {
+  "id": "b4",
+  "text": "Timex even sets its ads to nine minutes and thirty six seconds past ten.",
+  "start": 19.507,
+  "end": 23.901,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.19
+ },
+ {
+  "id": "end",
+  "text": "So the hands keep the brand visible, and make the watch look happy.",
+  "start": 24.201,
+  "end": 28.53,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.0
+ }
+]

@@ -1,0 +1,20 @@
+{
+ "fps_is_60": true,
+ "size_ok": false,
+ "duration_26_48": false,
+ "loudness_ok": true,
+ "peak_ok": true,
+ "hook_moves": true,
+ "frames_unique": true,
+ "no_frozen_picture": true,
+ "no_shake": true,
+ "demo_moves_2s": true,
+ "cadence_info": "0 shots, avg 22.20s, v9 below target",
+ "duration": 22.2,
+ "lufs": -14.8,
+ "peak_dbfs": -1.6,
+ "frames": 1332,
+ "dup_ratio": 0.0,
+ "frozen_run_s": 0.0,
+ "hook_move": 36.13
+}

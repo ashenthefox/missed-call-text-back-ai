@@ -1,0 +1,417 @@
+{
+ "settings": {
+  "exaggeration": 0.35,
+  "cfg": 0.5,
+  "temperature": 0.7,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 4.4,
+  "verify": true,
+  "tries": 3,
+  "ref": null
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this town, nobody has sat down in 100 years.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.01,
+     "rate": 3.32,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.324
+  },
+  {
+   "id": "g1",
+   "text": "Lunch is eaten standing.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.27,
+     "rate": 3.15,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.397
+  },
+  {
+   "id": "g2",
+   "text": "Class is taught standing.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.56,
+     "rate": 2.56,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.5
+  },
+  {
+   "id": "g3",
+   "text": "Weddings are four hours of standing.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.75,
+     "rate": 3.43,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.283
+  },
+  {
+   "id": "g4",
+   "text": "Benches are just for decoration.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.47,
+     "rate": 3.4,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.294
+  },
+  {
+   "id": "g5",
+   "text": "Grandma knits on one leg.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.42,
+     "rate": 3.52,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.25
+  },
+  {
+   "id": "g6",
+   "text": "The mayor's throne is a standing desk.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.08,
+     "rate": 3.37,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.307
+  },
+  {
+   "id": "g7",
+   "text": "Chairs are sold as art.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.5,
+     "rate": 3.32,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.324
+  },
+  {
+   "id": "they",
+   "text": "They say if you sit, something enormous sits down next to you.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.37,
+     "rate": 3.56,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.236
+  },
+  {
+   "id": "moved",
+   "text": "We moved in on a Monday and nobody told us the rule.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.68,
+     "rate": 4.48,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "broke",
+   "text": "I got tired and sat on a bench.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.82,
+     "rate": 4.4,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "crowd",
+   "text": "Nothing happened. But a man fainted. A woman covered her baby's eyes.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 4.11,
+     "rate": 2.92,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.5
+  },
+  {
+   "id": "school",
+   "text": "At school, they put my desk in the hallway. Alone. They called me Sitty.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.143,
+     "dur": 4.59,
+     "rate": 3.05,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.143,
+   "tempo": 1.444
+  },
+  {
+   "id": "night",
+   "text": "Something felt off. At night, the whole town sighed, super low.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.182,
+     "dur": 3.67,
+     "rate": 3.0,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.182,
+   "tempo": 1.468
+  },
+  {
+   "id": "thu",
+   "text": "On Thursday, Gus the farmer sat on his hay.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.79,
+     "rate": 3.23,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.362
+  },
+  {
+   "id": "lock",
+   "text": "He ran into his barn and locked the door. For good.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.5,
+     "rate": 4.4,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "ult",
+   "text": "The town surrounded me. Since you came, the ground is angry. Tonight, sit in the square. Alone.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 5.42,
+     "rate": 3.14,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.402
+  },
+  {
+   "id": "mid",
+   "text": "At midnight, the ground shook, and the iron house opened.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.07,
+     "rate": 3.26,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.351
+  },
+  {
+   "id": "real",
+   "text": "It was the Iron Golem. Taller than the town hall. He looked at me, then at the bench.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 4.61,
+     "rate": 3.9,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.127
+  },
+  {
+   "id": "reveal",
+   "text": "Then I got it. He had been standing for 100 years. Waiting for someone to sit first.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 4.43,
+     "rate": 3.84,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.147
+  },
+  {
+   "id": "sat",
+   "text": "So I sat. He sat. The whole town felt it.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.96,
+     "rate": 2.53,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.5
+  },
+  {
+   "id": "open",
+   "text": "And the town sighed for the first time in a century. Gus came out of his barn, crying.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.056,
+     "dur": 4.57,
+     "rate": 3.94,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.056,
+   "tempo": 1.117
+  },
+  {
+   "id": "end1",
+   "text": "Kids learned chairs exist. Grandma learned she hated standing.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.45,
+     "rate": 2.61,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.5
+  },
+  {
+   "id": "mayor",
+   "text": "And the mayor? He'd had a secret recliner the whole time.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.87,
+     "rate": 3.84,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.146
+  },
+  {
+   "id": "cta",
+   "text": "Like and subscribe. Or stand there.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.53,
+     "rate": 2.37,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.5
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-14.00",
+  "TP": "1.06",
+  "LRA": "2.00"
+ }
+}

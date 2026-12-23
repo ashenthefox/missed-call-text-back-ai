@@ -1,0 +1,227 @@
+[
+ {
+  "id": "hook",
+  "text": "In this town, nobody can poop.",
+  "gap": 0.38,
+  "phrases": [
+   "In this town,",
+   "nobody can poop."
+  ]
+ },
+ {
+  "id": "g1",
+  "text": "Toilets are museum exhibits.",
+  "gap": 0.38,
+  "phrases": [
+   "Toilets are museum exhibits."
+  ]
+ },
+ {
+  "id": "g2",
+  "text": "Everyone walks with crossed legs.",
+  "gap": 0.38,
+  "phrases": [
+   "Everyone walks with crossed legs."
+  ]
+ },
+ {
+  "id": "g3",
+  "text": "A scoreboard counts the days since the last flush.",
+  "gap": 0.38,
+  "phrases": [
+   "A scoreboard counts the days since the last flush."
+  ]
+ },
+ {
+  "id": "g4",
+  "text": "Even the dog holds it.",
+  "gap": 0.38,
+  "phrases": [
+   "Even the dog holds it."
+  ]
+ },
+ {
+  "id": "g5",
+  "text": "Bushes have security guards.",
+  "gap": 0.38,
+  "phrases": [
+   "Bushes have security guards."
+  ]
+ },
+ {
+  "id": "g6",
+  "text": "Flushing needs a permit.",
+  "gap": 0.38,
+  "phrases": [
+   "Flushing needs a permit."
+  ]
+ },
+ {
+  "id": "they",
+  "text": "They say if anyone poops, the Gurgler wakes up.",
+  "gap": 0.38,
+  "phrases": [
+   "They say if anyone poops,",
+   "the Gurgler wakes up."
+  ]
+ },
+ {
+  "id": "moved",
+  "text": "We moved in on a Monday and nobody told us the rule.",
+  "gap": 0.38,
+  "phrases": [
+   "We moved in on a Monday",
+   "and nobody told us the rule."
+  ]
+ },
+ {
+  "id": "broke",
+  "text": "I ate a bad taco and I went.",
+  "gap": 0.38,
+  "phrases": [
+   "I ate a bad taco",
+   "and I went."
+  ]
+ },
+ {
+  "id": "crowd",
+  "text": "Nothing happened. But a man fainted. A woman covered her baby's nose.",
+  "gap": 0.38,
+  "phrases": [
+   "Nothing happened.",
+   "But a man fainted.",
+   "A woman covered her baby's nose."
+  ]
+ },
+ {
+  "id": "school",
+  "text": "At school, nobody sat near me. They called me Stinky.",
+  "gap": 0.38,
+  "phrases": [
+   "At school,",
+   "nobody sat near me.",
+   "They called me Stinky."
+  ]
+ },
+ {
+  "id": "omen",
+  "text": "Something felt off. Every night, something gurgled under my floor. And every morning, the pipes were louder.",
+  "gap": 0.38,
+  "phrases": [
+   "Something felt off.",
+   "Every night, something gurgled under my floor.",
+   "And every morning, the pipes were louder."
+  ]
+ },
+ {
+  "id": "thu",
+  "text": "On Thursday, Pip the baker laughed too hard.",
+  "gap": 0.38,
+  "phrases": [
+   "On Thursday,",
+   "Pip the baker laughed",
+   "too hard."
+  ]
+ },
+ {
+  "id": "step",
+  "text": "The ground shook. A giant hand burst out and grabbed him.",
+  "gap": 0.38,
+  "phrases": [
+   "The ground shook.",
+   "A giant hand burst out",
+   "and grabbed him."
+  ]
+ },
+ {
+  "id": "ult",
+  "text": "The town surrounded me. Since you came, the pipes are louder. Tonight, come to the square. Alone.",
+  "gap": 0.38,
+  "phrases": [
+   "The town surrounded me.",
+   "Since you came,",
+   "the pipes are louder.",
+   "Tonight, come to the square.",
+   "Alone."
+  ]
+ },
+ {
+  "id": "mid",
+  "text": "At midnight, the square split open.",
+  "gap": 0.38,
+  "phrases": [
+   "At midnight,",
+   "the square split open."
+  ]
+ },
+ {
+  "id": "real",
+  "text": "It was huge. Taller than the town hall. It reached for me. I flinched.",
+  "gap": 0.38,
+  "phrases": [
+   "It was huge.",
+   "Taller than the town hall.",
+   "It reached for me.",
+   "I flinched."
+  ]
+ },
+ {
+  "id": "reveal",
+  "text": "Then I got it. The gurgling was a cry for help. It was never angry. It was constipated too.",
+  "gap": 0.38,
+  "phrases": [
+   "Then I got it.",
+   "The gurgling was a cry for help.",
+   "It was never angry.",
+   "It was constipated too."
+  ]
+ },
+ {
+  "id": "fix",
+  "text": "So I told the town to help. Everyone pushed. Together.",
+  "gap": 0.38,
+  "phrases": [
+   "So I told the town to help.",
+   "Everyone pushed.",
+   "Together."
+  ]
+ },
+ {
+  "id": "fin",
+  "text": "The Gurgler sighed, put Pip down, and waved.",
+  "gap": 0.38,
+  "phrases": [
+   "The Gurgler sighed,",
+   "put Pip down,",
+   "and waved."
+  ]
+ },
+ {
+  "id": "epi",
+  "text": "Toilets became public. Grandma still prefers bushes.",
+  "gap": 0.38,
+  "phrases": [
+   "Toilets became public.",
+   "Grandma still prefers bushes."
+  ]
+ },
+ {
+  "id": "mayor",
+  "text": "And the mayor? He had a private bathroom the whole time.",
+  "gap": 0.38,
+  "phrases": [
+   "And the mayor?",
+   "He had a private bathroom",
+   "the whole time."
+  ]
+ },
+ {
+  "id": "cta",
+  "text": "Like and subscribe. Or hold it.",
+  "gap": 0.38,
+  "phrases": [
+   "Like and subscribe.",
+   "Or hold it."
+  ]
+ }
+]

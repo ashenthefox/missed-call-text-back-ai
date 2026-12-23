@@ -1,0 +1,132 @@
+{
+ "settings": {
+  "exaggeration": 0.55,
+  "cfg": 0.5,
+  "temperature": 0.75,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 3.6,
+  "verify": true,
+  "tries": 3,
+  "ref": "/home/claude/work/voice/ashen_ref.wav"
+ },
+ "lines": [
+  {
+   "id": "t1",
+   "text": "In this town, nobody can say anything but skibidi.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.222,
+     "dur": 2.94,
+     "rate": 3.06,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.22"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.111,
+     "dur": 2.81,
+     "rate": 3.21,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.111,
+   "tempo": 1.122
+  },
+  {
+   "id": "t2",
+   "text": "Every night, something whispered under my floor.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.24,
+     "rate": 3.12,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.152
+  },
+  {
+   "id": "t3",
+   "text": "A giant hand burst out of the square and grabbed him!",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.67,
+     "rate": 4.12,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "t4",
+   "text": "Marcus paid six dollars and seventy-five cents. The code was seven, three, nine, two.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.545,
+     "dur": 6.0,
+     "rate": 2.34,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.55"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.364,
+     "dur": 4.85,
+     "rate": 2.89,
+     "tail_cut": true,
+     "rejected": [
+      "wer 0.36"
+     ]
+    },
+    {
+     "attempt": 2,
+     "wer": 0.364,
+     "dur": 6.32,
+     "rate": 2.22,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.36"
+     ]
+    }
+   ],
+   "chosen_wer": 0.364,
+   "tempo": 1.247
+  },
+  {
+   "id": "t5",
+   "text": "So I said hello. The giant said hello back. Like and subscribe. Or skibidi.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.143,
+     "dur": 5.74,
+     "rate": 2.44,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.143,
+   "tempo": 1.4
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.82",
+  "TP": "0.26",
+  "LRA": "2.80"
+ }
+}

@@ -1,0 +1,355 @@
+﻿task_id,criterion,task,status,evidence
+T001,1,Initialize audited execution before research,observed,"Caffeinate accepted at 09:42:56.956Z, min 18000 seconds, one goal; readonly audit d80ce417c51814141c624a74ca9429266537992cf5988fcba07e0d6ec7b6964b"
+T002,1,Independent visible absolute-deadline timer,observed,Pinned Chrome tab 781927493; read-back 04:38:04 at tool check; countdown distinct from credited work
+T003,1,Persist evidence tables,observed,All data tables and scripts saved alongside this file
+T004,2,Catalog and metadata row counts agree,verified,True
+T005,2,Catalog ID uniqueness,verified,True
+T006,2,Latest cohort count,verified,True
+T007,2,Popular cohort count,verified,True
+T008,2,Cohorts do not overlap,verified,True
+T009,2,All IDs have YouTube ID form,verified,True
+T010,2,Titles nonempty and URLs match IDs,verified,True
+T011,2,Views and likes nonnegative; likes <= views,verified,True
+T012,2,Positive duration and resolution,verified,True
+T013,2,All source timestamps parse and have zone,verified,True
+T014,2,All ages positive,verified,True
+T015,2,Latest order chronological,verified,True
+T016,2,Popular order nonincreasing exact view count,verified,True
+T017,2,All vertical delivery aspect ratios near 9:16,verified,True
+T018,2,All sampled public delivery frame rates 30,verified,True
+T019,2,Latest all offer vertical 4K,verified,True
+T020,2,Empty exposed descriptions in sample,verified,True
+T021,2,Exactly two nonempty exposed keyword lists,verified,True
+T022,2,All source metadata counts match joined CSV,verified,True
+T023,2,Verify official channel identity,observed,S01/S02: UCvz84_Q0BbvZThy75mbd-Dg; verified handle @zackdfilms
+T024,2,Read channel About totals,observed,"30m rounded subscribers; 4,365 videos; 85,179,979,309 lifetime views; joined 2021-06-08"
+T025,2,Inspect channel public keyword field,observed,Empty metadata field; generic HTML video terms are not channel tags
+T026,2,Inspect channel public monetization routes,observed,Patreon and merchandise links visible on official About
+T027,2,Verify official domain redirect,observed,S10: zackdfilms.com resolved to official YouTube handle
+T028,2,Validate individual public video metadata IrsHFsVhL8o,verified,latest | How Experience Keeps You One Step Ahead 😮 | 3658073 views | 118404 likes | 2026-12-13T13:00:02-08:00 | 45s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T029,2,Validate individual public video metadata fYGQZhhMTF4,verified,latest | Vet Worker Secretly Kept Their Cat 😣 | 1487922 views | 73569 likes | 2026-12-13T12:00:38-08:00 | 32s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T030,2,Validate individual public video metadata zi__hgwsAhU,verified,latest | Why Dirty Soap Still Cleans Your Hands 🤔 | 3069979 views | 93101 likes | 2026-12-13T10:30:24-08:00 | 30s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T031,2,Validate individual public video metadata sef1XT9uDO8,verified,latest | A Tiny Battery Burned Through His Throat 😱 | 1298999 views | 49530 likes | 2026-12-13T07:30:36-08:00 | 35s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T032,2,Validate individual public video metadata mol_p2ook_I,verified,latest | How To Make A Drawing Float On Water 😮 | 2050847 views | 72210 likes | 2026-12-13T05:30:20-08:00 | 29s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T033,2,Validate individual public video metadata 9AXOjHwur_w,verified,latest | The Chipotle Bowl Ordering Hack 😏 | 27604526 views | 841286 likes | 2026-12-12T14:30:15-08:00 | 59s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T034,2,Validate individual public video metadata eNvwXCSCi3k,verified,latest | Vets Repaired An Eagle's Burned Feathers 😥 | 1087008 views | 58898 likes | 2026-12-12T12:30:11-08:00 | 31s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T035,2,Validate individual public video metadata xgrfQMgRBw0,verified,latest | Why Moms Are So Good At Finding Things 🤔 | 5466286 views | 276042 likes | 2026-12-12T10:30:00-08:00 | 44s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T036,2,Validate individual public video metadata cvh_XNdd28s,verified,latest | The Dinner Surprise 😓 (fiction) | 2289963 views | 145349 likes | 2026-12-12T07:30:16-08:00 | 65s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T037,2,Validate individual public video metadata wTlLXn8WybI,verified,latest | What If You Filled Up With Emotions? 😨 | 2570268 views | 97257 likes | 2026-12-12T05:30:20-08:00 | 38s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T038,2,Validate individual public video metadata -z_6TmXdPaE,verified,latest | How Spies Hid Secrets In Chess Pieces 🧐 | 4119979 views | 105130 likes | 2026-12-11T14:30:11-08:00 | 22s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T039,2,Validate individual public video metadata Gi4El225vKE,verified,latest | The Man Who Swallowed Molten Lead 😨 | 2527650 views | 74282 likes | 2026-12-11T12:30:21-08:00 | 36s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T040,2,Validate individual public video metadata 1WCrN4aBesg,verified,latest | How Having Four Arms Would Work 🤔 | 3237841 views | 124259 likes | 2026-12-11T10:30:06-08:00 | 36s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T041,2,Validate individual public video metadata k7IQC4fvBsw,verified,latest | Teenage Sisters Forced To Form A Band 😒 | 3945612 views | 169083 likes | 2026-12-11T07:30:35-08:00 | 41s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T042,2,Validate individual public video metadata QqebjGHRw7U,verified,latest | How Street Gum Became Sneaker Soles 😮 | 7438296 views | 165167 likes | 2026-12-11T05:30:16-08:00 | 29s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T043,2,Validate individual public video metadata BoHBOOExqds,verified,latest | How A Man In The Middle Attack Works 😨 | 8313540 views | 300498 likes | 2026-12-10T14:30:04-08:00 | 59s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T044,2,Validate individual public video metadata s5kZV-KTJp8,verified,latest | She Catches Flags With Her Prosthetic Leg 😮 | 2707903 views | 77232 likes | 2026-12-10T12:30:29-08:00 | 31s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T045,2,Validate individual public video metadata cR9b05Eykug,verified,latest | What Makes Tornadoes So Dangerous 😱 | 3101622 views | 112871 likes | 2026-12-10T10:30:09-08:00 | 36s | 2160x3840 @30 | 0 keywords | 20 tracks; exact source row and catalog title joined
+T046,2,Validate individual public video metadata qxI7d3qYTBw,verified,latest | Fish Gets A Fake Eye After Being Bullied 😥 | 4998973 views | 182540 likes | 2026-12-10T07:30:30-08:00 | 33s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T047,2,Validate individual public video metadata NSeZeWVJ2c8,verified,latest | How This Tomb Can Stop Grave Robbers 😵 | 2915625 views | 89692 likes | 2026-12-10T05:30:20-08:00 | 36s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T048,2,Validate individual public video metadata qmDCsiQ7lns,verified,latest | Who Would Be Liable For The Orangutan’s Throw? 🤔 | 6087720 views | 233011 likes | 2026-12-09T14:30:29-08:00 | 53s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T049,2,Validate individual public video metadata -rjDxaPASqQ,verified,latest | How A Vibrating Machine Helps You Talk 😮 | 1992065 views | 65508 likes | 2026-12-09T12:30:03-08:00 | 23s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T050,2,Validate individual public video metadata hcahsvfK6W4,verified,latest | Why This Hiccup Trick Might Work 🤔 | 2977709 views | 121675 likes | 2026-12-09T10:30:17-08:00 | 25s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T051,2,Validate individual public video metadata a2tpRF1IKq8,verified,latest | The Plate With No Fish 😮 (parable) | 4789263 views | 176096 likes | 2026-12-09T07:30:10-08:00 | 46s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T052,2,Validate individual public video metadata hXOcVdngiDQ,verified,latest | How This Machine Made Tiny Portraits 🤔 | 8587656 views | 208879 likes | 2026-12-09T05:30:16-08:00 | 33s | 2160x3840 @30 | 0 keywords | 20 tracks; exact source row and catalog title joined
+T053,2,Validate individual public video metadata BOQ7bYmEjIw,verified,latest | The Murderer With A Fake YouTube Alibi 🤨 | 3472662 views | 139339 likes | 2026-12-08T12:30:08-08:00 | 46s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T054,2,Validate individual public video metadata 55s4jBuVNFA,verified,latest | How Squirrels Were Trained For A Movie 😮 | 4359208 views | 119922 likes | 2026-12-08T10:30:28-08:00 | 29s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T055,2,Validate individual public video metadata ePPFoLQn_wo,verified,latest | He Fell With A Collapsing Skyscraper 😱 | 6259069 views | 217545 likes | 2026-12-08T07:30:02-08:00 | 28s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T056,2,Validate individual public video metadata yFg_CkJnUAU,verified,latest | How To Make Chalk From Eggshells 😮 | 6563765 views | 207512 likes | 2026-12-08T05:30:34-08:00 | 31s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T057,2,Validate individual public video metadata y5AxNh-KsiE,verified,latest | How Ancient China Verified Military Orders 🤔 | 2259014 views | 102070 likes | 2026-12-07T14:30:24-08:00 | 27s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T058,2,Validate individual public video metadata j4-TjOXh9mU,verified,latest | He Was Wrongly Declared Brain Dead 😱 | 2942431 views | 117766 likes | 2026-12-07T12:30:15-08:00 | 35s | 2160x3840 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T059,2,Validate individual public video metadata v0iSrGWmJ3M,verified,latest | Why We Stay When We Should Leave 😢 | 7701244 views | 352384 likes | 2026-12-07T10:30:09-08:00 | 44s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T060,2,Validate individual public video metadata 7MJxHk4iv5E,verified,latest | The Voice On The Line 😨 (murder mystery) | 3665349 views | 153967 likes | 2026-12-07T07:30:36-08:00 | 68s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T061,2,Validate individual public video metadata hwpWAk6MxqU,verified,latest | How The CIA Used Dead Rats 🤨 | 2628690 views | 83044 likes | 2026-12-07T05:30:16-08:00 | 34s | 2160x3840 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T062,2,Validate individual public video metadata vHE_9gQSU1U,verified,latest | How Blocks Balance Past A Table’s Edge 🤔 | 7385341 views | 198473 likes | 2026-12-06T13:00:22-08:00 | 37s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T063,2,Validate individual public video metadata UBJl2_Q1Ek0,verified,latest | Scientists Made Food With Plastic Waste 😬 | 4420006 views | 159907 likes | 2026-12-06T12:00:00-08:00 | 38s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T064,2,Validate individual public video metadata hJ-i8C3OSO8,verified,latest | Why People Wait Until Problems Get Worse 🤔 | 3130144 views | 132519 likes | 2026-12-06T10:30:00-08:00 | 38s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T065,2,Validate individual public video metadata QjFtFGmUUDI,verified,latest | Woman Donates A Kidney And Gets Fired 😣 | 3900528 views | 179143 likes | 2026-12-06T07:30:21-08:00 | 53s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T066,2,Validate individual public video metadata oiU8ZD-gs-o,verified,latest | How An Elephant Trunk Works 🤔 | 5608608 views | 143662 likes | 2026-12-06T05:30:01-08:00 | 25s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T067,2,Validate individual public video metadata RBvYNSXb3-Y,verified,latest | How To Free A Tractor Stuck In Mud 🤔 | 2322379 views | 61553 likes | 2026-12-05T14:30:31-08:00 | 24s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T068,2,Validate individual public video metadata 1iKJElCong0,verified,latest | Rescued Dog Gets New Front Legs 😥 | 10969023 views | 353137 likes | 2026-12-05T12:30:39-08:00 | 30s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T069,2,Validate individual public video metadata 2rt1Xr8uvUI,verified,latest | Could An Obese Goalie Block Every Shot? 🤨 | 5640873 views | 193809 likes | 2026-12-05T10:30:20-08:00 | 44s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T070,2,Validate individual public video metadata 8DpEELuHZXQ,verified,latest | The Stray Cat 😨 (fiction) | 3537602 views | 266692 likes | 2026-12-05T07:30:33-08:00 | 74s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T071,2,Validate individual public video metadata 3oC7Ah-stbY,verified,latest | How To Cook A Printed Recipe 🤔 | 3929076 views | 170600 likes | 2026-12-05T05:30:33-08:00 | 30s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T072,2,Validate individual public video metadata dH18yh9fAWE,verified,latest | Why Your Stomach Growls 🤔 | 6085593 views | 160859 likes | 2026-12-04T14:30:18-08:00 | 35s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T073,2,Validate individual public video metadata HBiiZ1PJ3G0,verified,latest | Entertainers Took Charge As The Ship Sank 😮 | 5884425 views | 231325 likes | 2026-12-04T12:30:35-08:00 | 33s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T074,2,Validate individual public video metadata WIJwPqxBnCc,verified,latest | How Handshakes Transfer Bacteria 😨 | 11527386 views | 281547 likes | 2026-12-04T10:30:29-08:00 | 25s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T075,2,Validate individual public video metadata PBNaDVsJzbI,verified,latest | Hornbill Gets A Custom 3D-Printed Casque 😮 | 15352416 views | 400687 likes | 2026-12-04T07:30:05-08:00 | 30s | 2160x3840 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T076,2,Validate individual public video metadata ttuKeS5k4Uo,verified,popular | How Stitches Work 😯 | 256051331 views | 7689509 likes | 2024-02-24T07:30:14-08:00 | 31s | 1296x2304 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T077,2,Validate individual public video metadata yGw0nhlUtkQ,verified,popular | How Splinters Get Unstuck 😲 | 217106992 views | 5383028 likes | 2024-03-05T07:30:29-08:00 | 30s | 1296x2304 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T078,2,Validate individual public video metadata rRAmNz6G3Tk,verified,popular | The Reason The McFlurry Spoon Looks Weird 😮 | 167419922 views | 5352460 likes | 2022-12-19T07:30:10-08:00 | 24s | 1080x1920 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T079,2,Validate individual public video metadata c5G_25dhoeU,verified,popular | How Long Are Your Blood Vessels? 🤔 | 158282271 views | 6151688 likes | 2024-04-06T10:30:04-07:00 | 40s | 1296x2304 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T080,2,Validate individual public video metadata ciIAcD4eXsI,verified,popular | Could Ancient Armor Stop Bullets? 🤔 | 157367736 views | 4186478 likes | 2024-07-08T10:30:04-07:00 | 29s | 1296x2304 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T081,2,Validate individual public video metadata GYZ1JGPDsa8,verified,popular | An Island Of Toenail Clippings? 🤮 | 141083369 views | 1850884 likes | 2025-07-23T07:30:19-07:00 | 29s | 2160x3840 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T082,2,Validate individual public video metadata wUWuhmvibfs,verified,popular | Why One Shooter Gets A Blank Round 😧 | 139493347 views | 3976300 likes | 2025-05-21T05:31:10-07:00 | 27s | 2160x3840 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T083,2,Validate individual public video metadata J9t9XfHG1lc,verified,popular | Blown Veins 😟 (explained) | 139024181 views | 4435449 likes | 2024-02-28T07:30:06-08:00 | 30s | 1296x2304 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T084,2,Validate individual public video metadata IeuTYc8j3eE,verified,popular | This Magic Trick EXPLAINED 😱 (America's Got Talent) | 129676130 views | 6430805 likes | 2022-05-15T07:00:15-07:00 | 33s | 1080x1920 @30 | 0 keywords | 13 tracks; exact source row and catalog title joined
+T085,2,Validate individual public video metadata dOn3rgeW1Jg,verified,popular | Tootsie Rolls Used In War? 🤨 | 125296179 views | 4613390 likes | 2024-12-17T10:30:33-08:00 | 35s | 1296x2304 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T086,2,Validate individual public video metadata 9xbEWoPQ2zE,verified,popular | Bone Grafting Explained 🤔 | 124005712 views | 3878828 likes | 2024-03-12T07:30:08-07:00 | 32s | 1296x2304 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T087,2,Validate individual public video metadata gSMWeA5PchM,verified,popular | Saws That Stop For Fingers 😱 (How?) | 120829334 views | 3895196 likes | 2024-04-06T07:30:14-07:00 | 30s | 1296x2304 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T088,2,Validate individual public video metadata ukYLHNo0_mM,verified,popular | Why Bees Die After They Sting You 😳 (ouch) | 116067698 views | 3600225 likes | 2023-07-01T07:30:27-07:00 | 24s | 720x1280 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T089,2,Validate individual public video metadata KurmiI6lW68,verified,popular | What Is The Purpose Of Your Uvula? 🤔 | 114919118 views | 2652181 likes | 2023-11-03T07:30:09-07:00 | 31s | 1080x1920 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T090,2,Validate individual public video metadata -EwfDoNcfMc,verified,popular | The Indestructible Sword Paradox 🤯 | 114424388 views | 3666904 likes | 2025-06-12T05:30:00-07:00 | 46s | 2160x3840 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T091,2,Validate individual public video metadata l1zhga0fi6g,verified,popular | How This Expensive Wood Is Made 🤔 | 112952757 views | 2820616 likes | 2025-07-27T12:00:38-07:00 | 31s | 2160x3840 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T092,2,Validate individual public video metadata eulG1i95JPM,verified,popular | Stuck In A Water Slide 😨 | 111040528 views | 3729300 likes | 2024-11-06T07:30:13-08:00 | 31s | 2160x3840 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T093,2,Validate individual public video metadata w7PGmnhNUMY,verified,popular | Why Did People Put Bells On Graves? 🔔 | 109095940 views | 4309677 likes | 2024-06-17T07:30:17-07:00 | 35s | 1296x2304 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T094,2,Validate individual public video metadata Ia_Qwke1gEc,verified,popular | How To Escape A Car Trunk 🤔 | 105863123 views | 3263219 likes | 2024-08-01T07:30:12-07:00 | 26s | 2160x3840 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T095,2,Validate individual public video metadata yy5xxh0wt2U,verified,popular | How A Derma Roller Works 🤔 | 105620917 views | 4155630 likes | 2024-03-24T07:30:30-07:00 | 29s | 1296x2304 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T096,2,Validate individual public video metadata tXfQ6cFf9Ek,verified,popular | How Cheating Dice Work 🤔 | 105448878 views | 3082117 likes | 2025-03-31T10:30:10-07:00 | 39s | 2160x3840 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T097,2,Validate individual public video metadata hdW-XeoDzzA,verified,popular | What Is A Skin Tag? 😨 | 104113245 views | 3354390 likes | 2024-03-16T10:30:05-07:00 | 32s | 1080x1920 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T098,2,Validate individual public video metadata QCEhA_CwwfU,verified,popular | Why There Is No 'E' Grade 🤔 (EXPLAINED) | 100656885 views | 3025784 likes | 2022-06-08T07:00:12-07:00 | 26s | 1080x1920 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T099,2,Validate individual public video metadata IHyyfKmHrxA,verified,popular | What’s Inside A Pilonidal Cyst? 😨 | 100066739 views | 2046222 likes | 2024-05-07T07:30:10-07:00 | 31s | 1296x2304 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T100,2,Validate individual public video metadata kAW-bU01R3I,verified,popular | How Cartridge Traps Injured Soldiers 😨 | 99808294 views | 2775331 likes | 2024-06-21T07:30:29-07:00 | 25s | 1296x2304 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T101,2,Validate individual public video metadata RLoZ9UimZ2c,verified,popular | Tarantulas Keep Frogs As Pets? 😮 | 98743069 views | 3821655 likes | 2025-01-21T10:30:20-08:00 | 29s | 2160x3840 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T102,2,Validate individual public video metadata b6z0zKNrHRs,verified,popular | How Strong Is Your Hair? 🤔 | 98147846 views | 3180709 likes | 2024-06-07T10:30:06-07:00 | 24s | 1296x2304 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T103,2,Validate individual public video metadata aF5mx3sFXmw,verified,popular | Why George Washington Never Smiled 🤔 | 98054938 views | 1965681 likes | 2025-04-05T05:30:01-07:00 | 28s | 2160x3840 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T104,2,Validate individual public video metadata wcIiN4iL4lc,verified,popular | Buried In Manure And Saved By A Goat 😮 | 97987087 views | 2762435 likes | 2025-07-10T07:30:54-07:00 | 39s | 2160x3840 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T105,2,Validate individual public video metadata -PFDUOFCMl0,verified,popular | How To Remove Cactus Spines 🌵 | 97056566 views | 2161223 likes | 2024-04-26T10:30:00-07:00 | 24s | 1296x2304 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T106,2,Validate individual public video metadata W_4xqz1r754,verified,popular | I was wrong about this trick 😧 (true magic?) | 95915299 views | 5293831 likes | 2022-04-02T09:30:05-07:00 | 39s | 1080x1920 @30 | 3 keywords | 1 tracks; exact source row and catalog title joined
+T107,2,Validate individual public video metadata dv7oHrm2aug,verified,popular | Fixing A Chipped Tooth 😁 | 95654394 views | 2819997 likes | 2024-10-03T07:30:30-07:00 | 26s | 1296x2304 @30 | 0 keywords | 21 tracks; exact source row and catalog title joined
+T108,2,Validate individual public video metadata nRkSG1M3zms,verified,popular | How A Fly-Powered Plane Works 😨 | 94680309 views | 2215412 likes | 2025-09-12T12:30:18-07:00 | 27s | 2160x3840 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T109,2,Validate individual public video metadata lptq1-6G5ZM,verified,popular | The Fake $100 Made From A Real $1 😳 | 94395746 views | 2531790 likes | 2025-07-23T10:30:13-07:00 | 30s | 2160x3840 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T110,2,Validate individual public video metadata UMibmqrLIjE,verified,popular | Why Using Q-Tips Feels So Good 🥴 (not good) | 94010149 views | 2677764 likes | 2023-01-21T07:30:05-08:00 | 28s | 1080x1920 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T111,2,Validate individual public video metadata D3_H4RKENjY,verified,popular | Putin's Weird Walk EXPLAINED 🤔 | 93993997 views | 4932317 likes | 2022-03-17T14:04:58-07:00 | 38s | 1080x1920 @30 | 24 keywords | 1 tracks; exact source row and catalog title joined
+T112,2,Validate individual public video metadata qEOyWG-Q6-w,verified,popular | How Bouncing Betty’s Work 🫨 | 93444030 views | 3261485 likes | 2024-05-06T07:30:23-07:00 | 32s | 1296x2304 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T113,2,Validate individual public video metadata XwQAqJLhguA,verified,popular | How The Equals Sign Was Invented 🟰🤨 (EXPLAINED) | 92636833 views | 3312777 likes | 2023-04-11T22:00:25-07:00 | 26s | 1080x1920 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T114,2,Validate individual public video metadata iFCaw7dfyaI,verified,popular | The Boy With The Empty Pot 😮 | 91454628 views | 3512568 likes | 2025-10-03T07:30:38-07:00 | 61s | 2160x3840 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T115,2,Validate individual public video metadata BiWhAT_Z-bw,verified,popular | Octopus Limb Regrowth 🤔 | 90174527 views | 3078337 likes | 2024-06-26T10:30:02-07:00 | 27s | 1296x2304 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T116,2,Validate individual public video metadata RSKtUeTxJkM,verified,popular | Can Seeds Really Sprout Inside You? 🌱🧐 | 89567918 views | 3208821 likes | 2023-11-26T07:30:06-08:00 | 41s | 1080x1920 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T117,2,Validate individual public video metadata VbOD_n9cpos,verified,popular | Trapped On A Trapeze In The Sky 😱 | 89523980 views | 2811036 likes | 2025-06-07T12:30:04-07:00 | 48s | 1296x2304 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T118,2,Validate individual public video metadata trt4-DfOfCs,verified,popular | Best Weapon For The Zombie Apocalypse 😳 | 89352388 views | 2608231 likes | 2025-05-26T10:30:13-07:00 | 36s | 2160x3840 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T119,2,Validate individual public video metadata ttpaCc22iWc,verified,popular | How Strong Are Human Bones? 🤔 | 88297523 views | 3262968 likes | 2024-06-05T10:30:07-07:00 | 27s | 1296x2304 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T120,2,Validate individual public video metadata 0gASceRnltg,verified,popular | Whale Vomit Is Worth Millions 😳 | 88173062 views | 3011440 likes | 2025-01-08T05:30:00-08:00 | 28s | 1296x2304 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T121,2,Validate individual public video metadata f5q30_MaYpg,verified,popular | How Gas Pumps Know When To Stop⛽🤔 | 88032534 views | 2981714 likes | 2024-03-22T07:30:15-07:00 | 26s | 1080x1920 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T122,2,Validate individual public video metadata KXqjIF9PNV0,verified,popular | Using Ants To Stitch Wounds 🐜 | 88002903 views | 2890671 likes | 2024-06-03T07:30:07-07:00 | 26s | 1080x1920 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T123,2,Validate individual public video metadata ayT3dvFIdWI,verified,popular | What To Do If You Puncture A Lung 🤔 | 87995353 views | 1825258 likes | 2025-03-20T10:30:01-07:00 | 28s | 2160x3840 @30 | 0 keywords | 1 tracks; exact source row and catalog title joined
+T124,2,Oldest cohort complete,verified,True
+T125,2,Oldest cohort chronological,verified,True
+T126,2,Three-cohort distinct IDs,verified,True
+T127,2,Historical overlap explicitly deduplicated,verified,True
+T128,2,Historical oldest all 1080x1920 and 30fps,verified,True
+T129,2,Historical keyword metadata differs from latest,verified,True
+T130,2,Historical description metadata differs from latest,verified,True
+T131,2,Validate historical video qKP5dQVvCfA,verified,Jeff Bezos' Net Worth VS. Yours #Shorts | 22136215 views | 1039171 likes | 2022-02-09T18:52:43-08:00 | 28s | 12 keywords
+T132,2,Validate historical video 28tsWUtJP7U,verified,The BIGGEST Gas Station in the WORLD 😮 | 12114872 views | 597768 likes | 2022-02-25T07:52:51-08:00 | 53s | 25 keywords
+T133,2,Validate historical video IrmAqCMEPbA,verified,Buc-ee’s vs Alabama 🦫😬 | 12672235 views | 733573 likes | 2022-02-28T08:34:03-08:00 | 50s | 25 keywords
+T134,2,Validate historical video 1t4493BFQNs,verified,🚽 The Famous Buc-ee's Bathrooms | 6252650 views | 420024 likes | 2022-02-28T13:49:24-08:00 | 35s | 25 keywords
+T135,2,Validate historical video 7vwjyVLcAU8,verified,Buc-ee’s vs Denton | 15082846 views | 791181 likes | 2022-03-01T08:22:38-08:00 | 50s | 25 keywords
+T136,2,Validate historical video dEkugqcKW50,verified,This is why the Titanic is Disappearing😔 | 51777197 views | 3249280 likes | 2022-03-03T13:49:37-08:00 | 36s | 19 keywords
+T137,2,Validate historical video t0ezeZ4Iag4,verified,Creepy Abandoned Theme Park 😱 #shorts | 14492211 views | 755471 likes | 2022-03-04T08:49:56-08:00 | 56s | 7 keywords
+T138,2,Validate historical video jTbeIL5W-1M,verified,The Untold Turth of the OTHER What-A-Burger... | 5942550 views | 341327 likes | 2022-03-04T14:20:53-08:00 | 34s | 0 keywords
+T139,2,Validate historical video JEUlSDAXlXU,verified,Raising the Titanic 😦 | 13446136 views | 643922 likes | 2022-03-05T08:34:22-08:00 | 33s | 0 keywords
+T140,2,Validate historical video MMaQpXnMaDk,verified,The horrifying case of Mr. Blobby 😱 | 39733900 views | 1836482 likes | 2022-03-05T15:30:18-08:00 | 37s | 0 keywords
+T141,2,Validate historical video KpB_yOJcsmg,verified,Disney World Has A Secret 😨 | 41451959 views | 2623764 likes | 2022-03-06T13:55:45-08:00 | 55s | 0 keywords
+T142,2,Validate historical video GNCFMontiCA,verified,The Scary Truth about Disneyland 😱 | 28357483 views | 1840178 likes | 2022-03-08T14:06:28-08:00 | 52s | 8 keywords
+T143,2,Validate historical video yJkrAQ6SSsw,verified,107 Year Shipwreck Mystery Finally Solved | 19715714 views | 1248943 likes | 2022-03-09T13:47:23-08:00 | 41s | 11 keywords
+T144,2,Validate historical video UVxDndTd3tk,verified,The Yogi Bear Graveyard 😨 | 35516821 views | 1480755 likes | 2022-03-10T09:33:54-08:00 | 50s | 0 keywords
+T145,2,Validate historical video S_Jz1DOVneg,verified,Meet Norman | 22626306 views | 1201144 likes | 2022-03-10T13:50:03-08:00 | 44s | 0 keywords
+T146,2,Validate historical video fadyHWLLZq0,verified,Is your computer always listening? 🙁 | 6904397 views | 676596 likes | 2022-03-11T08:10:07-08:00 | 56s | 0 keywords
+T147,2,Validate historical video 0FdnGOMZC3o,verified,Watch where you step at Disneyworld... 😟 | 5306515 views | 264817 likes | 2022-03-12T08:13:19-08:00 | 23s | 0 keywords
+T148,2,Validate historical video wJXug9Dem4I,verified,The last one is terrifying (abandoned aquarium) 😱 | 36581928 views | 1683758 likes | 2022-03-12T17:31:13-08:00 | 30s | 0 keywords
+T149,2,Validate historical video XbJQrIayE5I,verified,Crazy Magic Trick Explained 😨 | 49981900 views | 1989917 likes | 2022-03-14T13:58:56-07:00 | 27s | 0 keywords
+T150,2,Validate historical video KR7dEtoIdb4,verified,Ghost Shark Explained 😱 #shorts | 33256510 views | 1510404 likes | 2022-03-15T13:17:16-07:00 | 31s | 0 keywords
+T151,2,Validate historical video U_f5RwEKY60,verified,Magic Trick Explained (Quarter Bite Trick) 😱 | 58768458 views | 2040171 likes | 2022-03-16T10:56:31-07:00 | 25s | 0 keywords
+T152,2,Validate historical video D3_H4RKENjY,verified,Putin's Weird Walk EXPLAINED 🤔 | 93993997 views | 4932317 likes | 2022-03-17T14:04:58-07:00 | 38s | 24 keywords
+T153,2,Validate historical video iq1KsHZgVgE,verified,The Unknown Rule of Monopoly 😶 | 7878148 views | 368782 likes | 2022-03-18T10:14:08-07:00 | 25s | 0 keywords
+T154,2,Validate historical video lf-1eGzOHqw,verified,David Blane Levitation REVEALED 😳 | 11467451 views | 528980 likes | 2022-03-19T08:29:31-07:00 | 42s | 0 keywords
+T155,2,Validate historical video ZahQSjc64B0,verified,Levitation Trick Explained 😨 | 35000021 views | 1326904 likes | 2022-03-20T13:50:57-07:00 | 55s | 0 keywords
+T156,2,Validate historical video LRywQvGxmvY,verified,This is why Ronald McDonald disappeared 😱 | 23495674 views | 1205470 likes | 2022-03-21T10:34:15-07:00 | 41s | 4 keywords
+T157,2,Validate historical video PK266_i5lio,verified,Zombie Stitch EXPLAINED 😱 | 26914482 views | 1332629 likes | 2022-03-22T11:33:49-07:00 | 43s | 4 keywords
+T158,2,Validate historical video xRfu-RFOUc0,verified,Magic Trick EXPLAINED😮(scarf-through-phone) | 12573579 views | 489936 likes | 2022-03-23T10:56:03-07:00 | 26s | 5 keywords
+T159,2,Validate historical video jvhHd4oOgUs,verified,Creepy Animatronic EXPLAINED 😨 (Ronald Mcdonald) | 9546760 views | 405232 likes | 2022-03-27T09:27:07-07:00 | 28s | 6 keywords
+T160,2,Validate historical video tq9IakJilZQ,verified,Levitation Trick REVEALED 😱 (America's Got Talent) | 31367789 views | 1072860 likes | 2022-03-28T10:02:11-07:00 | 31s | 7 keywords
+T161,2,Validate historical video RRXloXpPLAM,verified,Starbuck's Logo EXPLAINED 😱 (not a mermaid) | 28300339 views | 1353922 likes | 2022-03-29T09:27:13-07:00 | 35s | 6 keywords
+T162,2,Validate historical video zVF2HutBKvw,verified,This Phone Killed Millions 😔 (EXPLAINED) | 19646845 views | 1125765 likes | 2022-03-30T10:12:38-07:00 | 25s | 3 keywords
+T163,2,Validate historical video BOQZXKvH9Js,verified,Mattress Firm Conspiracy EXPLAINED 😱 | 9948730 views | 684645 likes | 2022-03-31T07:50:00-07:00 | 34s | 5 keywords
+T164,2,Validate historical video Iiw5kA3ciaM,verified,Walking-On-Water EXPLAINED 😱 (Criss Angel Magic) | 4154371 views | 155076 likes | 2022-04-01T07:00:14-07:00 | 23s | 7 keywords
+T165,2,Validate historical video 2KebeuxzGgw,verified,McDonaldland EXPLAINED 😮 (creepy fantasy world) | 8297565 views | 311599 likes | 2022-04-02T08:15:00-07:00 | 30s | 4 keywords
+T166,2,Validate historical video W_4xqz1r754,verified,I was wrong about this trick 😧 (true magic?) | 95915299 views | 5293831 likes | 2022-04-02T09:30:05-07:00 | 39s | 3 keywords
+T167,2,Validate historical video GavWU9VzzuE,verified,Why is this Roller Coaster in the Ocean? 🤔 | 5452292 views | 350510 likes | 2022-04-03T08:30:03-07:00 | 30s | 3 keywords
+T168,2,Validate historical video iTbvweCZaJk,verified,Disturbing Photo EXPLAINED 😱 (plot twist) | 31971882 views | 2091318 likes | 2022-04-04T08:00:21-07:00 | 51s | 4 keywords
+T169,2,Validate historical video Aj7X9eJzcI0,verified,Could Walt Disney be ALIVE? 😱 (cryogenics) | 2545569 views | 128580 likes | 2022-04-06T07:45:00-07:00 | 21s | 5 keywords
+T170,2,Validate historical video tAJS3PqkeF4,verified,Creepy Micky Mouse Costumes 😱 (EXPLAINED) | 18657843 views | 570318 likes | 2022-04-07T07:50:20-07:00 | 31s | 3 keywords
+T171,2,Validate historical video bCHNyFgXknI,verified,The ORIGINAL Toy Story 😬 (cancelled) | 14264624 views | 714385 likes | 2022-04-08T07:00:30-07:00 | 26s | 5 keywords
+T172,2,Validate historical video yht7EmrnFv8,verified,The DARK Story of Norman 😱 (link in comments) | 2294685 views | 114682 likes | 2022-04-09T10:46:51-07:00 | 18s | 6 keywords
+T173,2,Validate historical video KVpFGQbk8TA,verified,Tallest Man MEETS Shortest Woman 😮 | 10845887 views | 554424 likes | 2022-04-13T08:00:09-07:00 | 15s | 0 keywords
+T174,2,Validate historical video KTMhAyNvTJU,verified,Creepy Giant Bunny EXPLAINED 😱 (decomposing) | 54502993 views | 1592906 likes | 2022-04-14T08:32:07-07:00 | 25s | 4 keywords
+T175,2,Validate historical video Lmf4E2uYrR4,verified,The McPickle EXPLAINED 😆 (it's real) | 7663063 views | 403067 likes | 2022-04-15T07:44:11-07:00 | 19s | 7 keywords
+T176,2,Validate historical video PFceTilMCKs,verified,This Magic Trick Explained 😯 (levitation) | 55253421 views | 1981916 likes | 2022-04-16T07:40:24-07:00 | 32s | 0 keywords
+T177,2,Validate historical video qd1a5AXM7BA,verified,Why cartoon characters wear gloves 😶 (EXPLAINED) | 13220440 views | 677371 likes | 2022-04-18T09:46:49-07:00 | 29s | 0 keywords
+T178,2,Validate historical video 77gFoiRxHto,verified,This Magic Trick EXPLAINED 😱 (Britain's Got Talent) | 41049890 views | 2206597 likes | 2022-04-20T09:23:20-07:00 | 28s | 3 keywords
+T179,2,Resolve oldest metadata fetch failures,observed,"Initial temporary failed fetches and missing like counts retried; all 48 rows completed, final missing tAJS3PqkeF4 recovered"
+T180,3,Inspect sampled video yGw0nhlUtkQ capture integrity,verified,"815/911 frame records, count ratio 0.8946; gaps >70ms=13; max gap 1.1901 s; not unique coverage"
+T181,3,Validate sampled image features yGw0nhlUtkQ,verified,luma=125.10; contrast=43.28; saturation=144.70; change candidates=2
+T182,3,Review observed timeline and animation yGw0nhlUtkQ,verified,5 visual annotations with sampled timestamps; see visual_annotations.tsv
+T183,4,Validate audio window measurements yGw0nhlUtkQ,verified,1308 windows; p50 -18.1584 dBFS; peak -2.0489; median gap 0.020033
+T184,4,Check normalized spectral bands yGw0nhlUtkQ,verified,Band fractions sum 0.996930; centroid median 716.86Hz
+T185,10,Check raw numeric evidence persistence yGw0nhlUtkQ,partial,summary retained; raw file not saved
+T186,3,Inspect sampled video ttuKeS5k4Uo capture integrity,verified,"871/931 frame records, count ratio 0.9356; gaps >70ms=24; max gap 0.841319 s; not unique coverage"
+T187,3,Validate sampled image features ttuKeS5k4Uo,verified,luma=126.26; contrast=52.675; saturation=73.260; change candidates=0
+T188,3,Review observed timeline and animation ttuKeS5k4Uo,verified,4 visual annotations with sampled timestamps; see visual_annotations.tsv
+T189,4,Validate audio window measurements ttuKeS5k4Uo,verified,1330 windows; p50 -18.0179 dBFS; peak -1.47175; median gap 0.02006
+T190,4,Check normalized spectral bands ttuKeS5k4Uo,verified,Band fractions sum 0.996240; centroid median 664.32Hz
+T191,10,Check raw numeric evidence persistence ttuKeS5k4Uo,verified,verified local download id 560
+T192,3,Inspect sampled video rRAmNz6G3Tk capture integrity,verified,"638/703 frame records, count ratio 0.9075; gaps >70ms=16; max gap 0.85279 s; not unique coverage"
+T193,3,Validate sampled image features rRAmNz6G3Tk,verified,luma=106.52; contrast=53.758; saturation=29.774; change candidates=6
+T194,3,Review observed timeline and animation rRAmNz6G3Tk,verified,7 visual annotations with sampled timestamps; see visual_annotations.tsv
+T195,4,Validate audio window measurements rRAmNz6G3Tk,verified,1005 windows; p50 -18.0043 dBFS; peak -5.0050; median gap 0.020064
+T196,4,Check normalized spectral bands rRAmNz6G3Tk,verified,Band fractions sum 0.996020; centroid median 516.26Hz
+T197,10,Check raw numeric evidence persistence rRAmNz6G3Tk,verified,verified local download id 561
+T198,3,Inspect sampled video 9AXOjHwur_w capture integrity,verified,"1775/1778 frame records, count ratio 0.9983; gaps >70ms=10; max gap 0.201498 s; not unique coverage"
+T199,3,Validate sampled image features 9AXOjHwur_w,verified,luma=118.7563; contrast=56.9086; saturation=32.9501; change candidates=15
+T200,3,Review observed timeline and animation 9AXOjHwur_w,verified,6 visual annotations with sampled timestamps; see visual_annotations.tsv
+T201,4,Validate audio window measurements 9AXOjHwur_w,verified,2917 windows; p50 -17.9594 dBFS; peak -3.6658; median gap 0.020005
+T202,4,Check normalized spectral bands 9AXOjHwur_w,verified,Band fractions sum 0.998972; centroid median 573.8582Hz
+T203,10,Check raw numeric evidence persistence 9AXOjHwur_w,verified,verified local download id 562
+T204,3,Inspect sampled video vHE_9gQSU1U capture integrity,verified,"1118/1117 frame records, count ratio 1.0009; gaps >70ms=5; max gap 0.163804 s; not unique coverage"
+T205,3,Validate sampled image features vHE_9gQSU1U,verified,luma=159.1268; contrast=35.2342; saturation=136.2529; change candidates=0
+T206,3,Review observed timeline and animation vHE_9gQSU1U,verified,5 visual annotations with sampled timestamps; see visual_annotations.tsv
+T207,4,Validate audio window measurements vHE_9gQSU1U,verified,1832 windows; p50 -17.8595 dBFS; peak -3.4021; median gap 0.019975
+T208,4,Check normalized spectral bands vHE_9gQSU1U,verified,Band fractions sum 0.997271; centroid median 663.6159Hz
+T209,10,Check raw numeric evidence persistence vHE_9gQSU1U,verified,verified local download id 563
+T210,3,Inspect sampled video eNvwXCSCi3k capture integrity,verified,"849/916 frame records, count ratio 0.9269; gaps >70ms=11; max gap 0.767552 s; not unique coverage"
+T211,3,Validate sampled image features eNvwXCSCi3k,verified,luma=90.7358; contrast=49.0901; saturation=53.3920; change candidates=9
+T212,3,Review observed timeline and animation eNvwXCSCi3k,verified,5 visual annotations with sampled timestamps; see visual_annotations.tsv
+T213,4,Validate audio window measurements eNvwXCSCi3k,verified,1386 windows; p50 -17.7715 dBFS; peak -3.2010; median gap 0.020017
+T214,4,Check normalized spectral bands eNvwXCSCi3k,verified,Band fractions sum 0.997114; centroid median 563.0523Hz
+T215,10,Check raw numeric evidence persistence eNvwXCSCi3k,verified,verified local download id 564
+T216,3,Inspect sampled video PBNaDVsJzbI capture integrity,verified,"885/898 frame records, count ratio 0.9855; gaps >70ms=8; max gap 0.204059 s; not unique coverage"
+T217,3,Validate sampled image features PBNaDVsJzbI,verified,luma=143.0405; contrast=50.2845; saturation=47.3665; change candidates=10
+T218,3,Review observed timeline and animation PBNaDVsJzbI,verified,6 visual annotations with sampled timestamps; see visual_annotations.tsv
+T219,4,Validate audio window measurements PBNaDVsJzbI,verified,1447 windows; p50 -17.8955 dBFS; peak -3.7043; median gap 0.020033
+T220,4,Check normalized spectral bands PBNaDVsJzbI,verified,Band fractions sum 0.997236; centroid median 679.5647Hz
+T221,10,Check raw numeric evidence persistence PBNaDVsJzbI,verified,verified local download id 565
+T222,3,Inspect sampled video 8DpEELuHZXQ capture integrity,verified,"2210/2211 frame records, count ratio 0.9995; gaps >70ms=13; max gap 0.215316 s; not unique coverage"
+T223,3,Validate sampled image features 8DpEELuHZXQ,verified,luma=81.5764; contrast=40.7682; saturation=40.2797; change candidates=11
+T224,3,Review observed timeline and animation 8DpEELuHZXQ,verified,5 visual annotations with sampled timestamps; see visual_annotations.tsv
+T225,4,Validate audio window measurements 8DpEELuHZXQ,verified,3630 windows; p50 -18.4163 dBFS; peak -1.7042; median gap 0.020009
+T226,4,Check normalized spectral bands 8DpEELuHZXQ,verified,Band fractions sum 0.998898; centroid median 469.0771Hz
+T227,10,Check raw numeric evidence persistence 8DpEELuHZXQ,verified,verified local download id 566
+T228,3,Inspect sampled video zi__hgwsAhU capture integrity,verified,"888/913 frame records, count ratio 0.9726; gaps >70ms=9; max gap 0.362916 s; not unique coverage"
+T229,3,Validate sampled image features zi__hgwsAhU,verified,luma=119.7360; contrast=50.8469; saturation=52.7298; change candidates=5
+T230,3,Review observed timeline and animation zi__hgwsAhU,verified,5 visual annotations with sampled timestamps; see visual_annotations.tsv
+T231,4,Validate audio window measurements zi__hgwsAhU,verified,1435 windows; p50 -17.6435 dBFS; peak -3.7735; median gap 0.020061
+T232,4,Check normalized spectral bands zi__hgwsAhU,verified,Band fractions sum 0.997213; centroid median 578.4301Hz
+T233,10,Check raw numeric evidence persistence zi__hgwsAhU,verified,verified local download id 567
+T234,3,Inspect sampled video qKP5dQVvCfA capture integrity,verified,"812/844 frame records, count ratio 0.9621; gaps >70ms=13; max gap 0.336258 s; not unique coverage"
+T235,3,Validate sampled image features qKP5dQVvCfA,verified,luma=190.3219; contrast=44.5719; saturation=23.7851; change candidates=1
+T236,3,Review observed timeline and animation qKP5dQVvCfA,verified,5 visual annotations with sampled timestamps; see visual_annotations.tsv
+T237,4,Validate audio window measurements qKP5dQVvCfA,verified,1312 windows; p50 -21.0504 dBFS; peak -0.1709; median gap 0.020037
+T238,4,Check normalized spectral bands qKP5dQVvCfA,verified,Band fractions sum 0.995426; centroid median 387.0606Hz
+T239,10,Check raw numeric evidence persistence qKP5dQVvCfA,verified,verified local download id 568
+T240,3,Inspect sampled video f5q30_MaYpg capture integrity,verified,"762/776 frame records, count ratio 0.9820; gaps >70ms=7; max gap 0.294762 s; not unique coverage"
+T241,3,Validate sampled image features f5q30_MaYpg,verified,luma=148.0449; contrast=51.9417; saturation=89.6893; change candidates=0
+T242,3,Review observed timeline and animation f5q30_MaYpg,verified,5 visual annotations with sampled timestamps; see visual_annotations.tsv
+T243,4,Validate audio window measurements f5q30_MaYpg,verified,1244 windows; p50 -17.6604 dBFS; peak -4.2544; median gap 0.020036
+T244,4,Check normalized spectral bands f5q30_MaYpg,verified,Band fractions sum 0.993569; centroid median 573.6628Hz
+T245,10,Check raw numeric evidence persistence f5q30_MaYpg,verified,verified local download id 569
+T246,3,Inspect sampled video ukYLHNo0_mM capture integrity,verified,"617/716 frame records, count ratio 0.8617; gaps >70ms=27; max gap 0.60515 s; not unique coverage"
+T247,3,Validate sampled image features ukYLHNo0_mM,verified,luma=187.0639; contrast=32.3189; saturation=63.5379; change candidates=4
+T248,3,Review observed timeline and animation ukYLHNo0_mM,verified,5 visual annotations with sampled timestamps; see visual_annotations.tsv
+T249,4,Validate audio window measurements ukYLHNo0_mM,verified,983 windows; p50 -17.4546 dBFS; peak -4.3834; median gap 0.020049
+T250,4,Check normalized spectral bands ukYLHNo0_mM,verified,Band fractions sum 0.997966; centroid median 394.7195Hz
+T251,10,Check raw numeric evidence persistence ukYLHNo0_mM,verified,verified local download id 570
+T252,3,Inspect sampled video l1zhga0fi6g capture integrity,verified,"881/916 frame records, count ratio 0.9618; gaps >70ms=16; max gap 0.295784 s; not unique coverage"
+T253,3,Validate sampled image features l1zhga0fi6g,verified,luma=104.9390; contrast=46.0196; saturation=27.2333; change candidates=5
+T254,3,Review observed timeline and animation l1zhga0fi6g,verified,5 visual annotations with sampled timestamps; see visual_annotations.tsv
+T255,4,Validate audio window measurements l1zhga0fi6g,verified,1417 windows; p50 -17.3750 dBFS; peak -6.3544; median gap 0.020042
+T256,4,Check normalized spectral bands l1zhga0fi6g,verified,Band fractions sum 0.997884; centroid median 524.6743Hz
+T257,10,Check raw numeric evidence persistence l1zhga0fi6g,verified,verified local download id 571
+T258,3,Inspect sampled video mol_p2ook_I capture integrity,verified,"869/881 frame records, count ratio 0.9864; gaps >70ms=10; max gap 0.20809 s; not unique coverage"
+T259,3,Validate sampled image features mol_p2ook_I,verified,luma=172.974755; contrast=74.932528; saturation=14.433824; change candidates=7
+T260,3,Review observed timeline and animation mol_p2ook_I,verified,5 visual annotations with sampled timestamps; see visual_annotations.tsv
+T261,4,Validate audio window measurements mol_p2ook_I,verified,1421 windows; p50 -17.984273 dBFS; peak -2.08791; median gap 0.020015
+T262,4,Check normalized spectral bands mol_p2ook_I,verified,Band fractions sum 0.998593; centroid median 693.046957Hz
+T263,10,Check raw numeric evidence persistence mol_p2ook_I,verified,verified local download id 572
+T264,3,Inspect sampled video IrsHFsVhL8o capture integrity,verified,"1350/1351 frame records, count ratio 0.9993; gaps >70ms=7; max gap 0.17176 s; not unique coverage"
+T265,3,Validate sampled image features IrsHFsVhL8o,verified,luma=88.683395; contrast=53.590566; saturation=37.319608; change candidates=3
+T266,3,Review observed timeline and animation IrsHFsVhL8o,verified,5 visual annotations with sampled timestamps; see visual_annotations.tsv
+T267,4,Validate audio window measurements IrsHFsVhL8o,verified,2212 windows; p50 -17.365033 dBFS; peak -3.969487; median gap 0.020004
+T268,4,Check normalized spectral bands IrsHFsVhL8o,verified,Band fractions sum 0.997740; centroid median 500.459505Hz
+T269,10,Check raw numeric evidence persistence IrsHFsVhL8o,verified,verified local download id 573
+T270,3,Inspect sampled video fYGQZhhMTF4 capture integrity,verified,"874/946 frame records, count ratio 0.9239; gaps >70ms=8; max gap 2.257936 s; not unique coverage"
+T271,3,Validate sampled image features fYGQZhhMTF4,verified,luma=108.153983; contrast=46.304238; saturation=46.128922; change candidates=16
+T272,3,Review observed timeline and animation fYGQZhhMTF4,verified,5 visual annotations with sampled timestamps; see visual_annotations.tsv
+T273,4,Validate audio window measurements fYGQZhhMTF4,verified,1419 windows; p50 -18.311131 dBFS; peak -1.775029; median gap 0.020035
+T274,4,Check normalized spectral bands fYGQZhhMTF4,verified,Band fractions sum 0.997886; centroid median 519.67322Hz
+T275,10,Check raw numeric evidence persistence fYGQZhhMTF4,verified,verified local download id 574
+T276,4,Diagnose Gas Pumps spectral fraction QA failure,verified,"Raw local JSON readback: 1244 windows, 8 all-zero spectral vectors; every nonzero vector sums to 1 within 1e-6. Overall expected mean sum 1236/1244=0.993569; validation corrected using independently checked count."
+T277,3,Timestamp annotation ranges within duration,verified,True
+T278,3,Resolve sparse-frame callback failure,observed,Initial requestVideoFrameCallback run 164 frames; switched to MediaStreamTrackProcessor and reran; coverage still imperfect
+T279,3,Separate maximum delivered quality from decoded quality,observed,Public metadata max 2160x3840 for latest; sampled actual decode often1080x1920; do not claim source master resolution
+T280,3,Separate change candidate detector from shot boundaries,observed,"Luma delta >=24, histogram distance>=0.15, adjacent gap<=70ms, clusters 180ms; motion may trigger, low-contrast cuts can be missed"
+T281,4,Distinguish sample RMS from integrated loudness,observed,"FFT2048 AudioContext mixed decoded audio, 20ms windows, not BS.1770 LUFS or isolated speech/music"
+T282,4,Identify comparable audio-level consistency,observed,Modern samples have median window RMS close to -18 dBFS; first 2022 Short is a counterexample near -21 dBFS; not proof of a normalization algorithm
+T283,4,Investigate accessible caption transcript,partial,Official retrospective public caption endpoint returned HTTP 200 empty body; actual spoken text not recovered
+T284,2,Inspect evidence source S01,observed,"Official Zack D. Films channel | https://www.youtube.com/@zackdfilms/shorts | Verified channel, latest and popular catalog, exact metadata from public video responses"
+T285,2,Inspect evidence source S02,observed,Official channel identity | https://www.youtube.com/channel/UCvz84_Q0BbvZThy75mbd-Dg | About metadata and public totals; subscriber number displayed rounded
+T286,5,Inspect evidence source S03,observed,"Chris Reilly contributor portfolio | https://supersets.chrisreillyportfolio.com/zackdfilms.php | Self-reported 100+ shorts and 3B+ collective views; Blender, Cascadeur, BlenderKit, After Effects, EmberGen, Flamenco, custom pipeline, reusable templates, mocap and animation"
+T287,5,Inspect evidence source S04,observed,"Zack D. Films ArtStation recruitment | https://www.artstation.com/jobs/Br8v | Expired listing; contract 20–45-second clips, one-day test, character animation, camera work, lookdev, shaders and simulation, Blender major plus; flat project compensation"
+T288,5,Inspect evidence source S05,observed,"Nate Ladd 3D portfolio | https://www.nateladd.art/3d-animation | Self-reported 100+ Zack D. Films animated shorts and over 1B combined views, range of styles; separate project mentions Blender compositing, not proof all ZDF work used Blender"
+T289,7,Inspect evidence source S06,observed,"YouTube Shorts insights | https://support.google.com/youtube/answer/12942217?hl=en&co=YOUTUBE._YTVideoType%3Dshorts | Viewed versus swiped away and shown in feed are Studio analytics, not public competitor counts"
+T290,7,Inspect evidence source S07,observed,"YouTube Analytics API reports query | https://developers.google.com/youtube/analytics/reference/reports/query | Authenticated channel/content owner scope, OAuth required"
+T291,7,Inspect evidence source S08,observed,"YouTube Analytics API metrics | https://developers.google.com/youtube/analytics/metrics | Engaged views, average view percentage and audience watch ratio definitions"
+T292,7,Inspect evidence source S09,observed,YouTube Data API videos resource | https://developers.google.com/youtube/data/reference/rest/v3/videos | Public snippet and statistics fields; no public retention or swipe-away metric
+T293,2,Inspect evidence source S10,observed,Official channel website | https://zackdfilms.com | Redirected to verified YouTube handle; home promoted compilation and creator retrospective
+T294,7,Inspect evidence source S11,observed,"YouTube Help Shorts view counting change | https://support.google.com/youtube/answer/10059070?hl=en | From 31 March 2025, starts and replays count with no minimum watch time; prior metric retained as engaged views"
+T295,2,Inspect evidence source S12,partial,"Zack D. Films official retrospective | https://www.youtube.com/watch?v=9uIbPuBT0Uo | 6,813,645 public views at lookup; five unreleased videos and sponsorship in description; English automatic caption metadata, caption endpoint returned empty body so spoken claims not verified"
+T296,2,Check public audio and subtitle localization 9AXOjHwur_w,observed,Multiple captions do not imply multiple audio tracks in response
+T297,2,Check public audio and subtitle localization PBNaDVsJzbI,observed,20 additional language audio labels exposed in public response
+T298,2,Check public audio and subtitle localization rRAmNz6G3Tk,observed,11 additional language audio labels despite only one caption track in response
+T299,2,Check public audio and subtitle localization 8DpEELuHZXQ,observed,20 additional language audio labels exposed in public response
+T300,2,Check public audio and subtitle localization ttuKeS5k4Uo,partial,Follow-up public fetch failed; no claim about audio-track labels
+T301,8,Compute latest views distribution,verified,n=48; median=3914802.00000; mean=5163961.60417; min=1087008.00000; max=27604526.00000
+T302,8,Compute latest likes distribution,verified,n=48; median=149658.00000; mean=176229.81250; min=49530.00000; max=841286.00000
+T303,8,Compute latest duration_seconds distribution,verified,n=48; median=35.00000; mean=37.60417; min=22.00000; max=74.00000
+T304,8,Compute latest likes_per_100_views distribution,verified,n=48; median=3.61618; mean=3.67785; min=2.22050; max=7.53878
+T305,8,Compute latest lifetime_views_per_day distribution,verified,n=48; median=996847.45128; mean=1661580.05636; min=274083.54121; max=18734779.04560
+T306,8,Compute latest title_word_count distribution,verified,n=48; median=7.00000; mean=6.41667; min=4.00000; max=8.00000
+T307,8,Compute latest age_hours_at_common_cutoff distribution,verified,n=48; median=115.36306; mean=121.34064; min=12.86611; max=234.36528
+T308,8,Tabulate latest title_initial_word,verified,"{'how': 18, 'vet': 1, 'why': 6, 'a': 1, 'the': 7, 'vets': 1, 'what': 2, 'teenage': 1, 'she': 1, 'fish': 1, 'who': 1, 'he': 2, 'scientists': 1, 'woman': 1, 'rescued': 1, 'could': 1, 'entertainers': 1, 'hornbill': 1}"
+T309,8,Tabulate latest source_clock_slot_rounded_30m,verified,"{'13:00': 2, '12:00': 2, '10:30': 10, '07:30': 10, '05:30': 9, '14:30': 7, '12:30': 8}"
+T310,8,Tabulate latest public_caption_track_count,verified,"{'21': 44, '20': 2, '1': 2}"
+T311,8,Tabulate latest max_height,verified,{'3840': 48}
+T312,8,Tabulate latest publish_year,verified,{'2026': 48}
+T313,8,Tabulate latest title_topic,verified,"{'psychology': 5, 'animals': 7, 'health': 9, 'physics': 2, 'food': 2, 'fiction': 4, 'history': 5, 'biology': 1, 'human_story': 4, 'materials': 3, 'computing': 1, 'natural_hazard': 1, 'engineering': 2, 'crime': 1, 'hypothetical': 1}"
+T314,6,Compare latest title_question_mark groups,verified,"{'yes': {'n': 3, 'median_views': 5640873.0, 'median_age_hours': 107.35861111111112, 'median_lifetime_views_per_day': 1360908.8128830942, 'median_like_rate_pct': 3.7839244779143653, 'median_duration_s': 44.0}, 'no': {'n': 45, 'median_views': 3900528.0, 'median_age_hours': 116.36222222222223, 'median_lifetime_views_per_day': 988637.1599690355, 'median_like_rate_pct': 3.6145613060140445, 'median_duration_s': 34.0}}"
+T315,6,Compare latest title_parenthesis groups,verified,"{'yes': {'n': 4, 'median_views': 3601475.5, 'median_age_hours': 138.36027777777778, 'median_lifetime_views_per_day': 773439.7547388116, 'median_like_rate_pct': 5.273915001797636, 'median_duration_s': 66.5}, 'no': {'n': 44, 'median_views': 3937344.0, 'median_age_hours': 113.86208333333335, 'median_lifetime_views_per_day': 1037145.3415149181, 'median_like_rate_pct': 3.4983304554481593, 'median_duration_s': 33.5}}"
+T316,8,Compare latest duration 0–29s,verified,"{'n': 11, 'median_views': 4119979.0, 'median_age_hours': 135.35888888888888, 'median_lifetime_views_per_day': 772915.5643843937, 'median_like_rate_pct': 2.7510043108748197, 'median_duration_s': 25.0}"
+T317,8,Compare latest duration 30–44s,verified,"{'n': 27, 'median_views': 3929076.0, 'median_age_hours': 116.36222222222223, 'median_lifetime_views_per_day': 988637.1599690355, 'median_like_rate_pct': 3.6390959310966973, 'median_duration_s': 35.0}"
+T318,8,Compare latest duration 45–60s,verified,"{'n': 7, 'median_views': 4789263.0, 'median_age_hours': 107.35861111111112, 'median_lifetime_views_per_day': 1360908.8128830942, 'median_like_rate_pct': 3.6768914131464485, 'median_duration_s': 53.0}"
+T319,8,Compare latest duration 61–999s,verified,"{'n': 3, 'median_views': 3537602.0, 'median_age_hours': 162.35666666666665, 'median_lifetime_views_per_day': 541821.7668918226, 'median_like_rate_pct': 6.347220457273764, 'median_duration_s': 68.0}"
+T320,8,Compute popular views distribution,verified,n=48; median=99937516.50000; mean=112729376.93750; min=87995353.00000; max=256051331.00000
+T321,8,Compute popular likes distribution,verified,n=48; median=3262226.50000; mean=3551119.39583; min=1825258.00000; max=7689509.00000
+T322,8,Compute popular duration_seconds distribution,verified,n=48; median=30.00000; mean=31.54167; min=24.00000; max=61.00000
+T323,8,Compute popular likes_per_100_views distribution,verified,n=48; median=3.16520; mean=3.17817; min=1.31191; max=5.51928
+T324,8,Compute popular lifetime_views_per_day distribution,verified,n=48; median=122740.39840; mean=136320.79209; min=54252.36653; max=277282.83098
+T325,8,Compute popular title_word_count distribution,verified,n=48; median=5.00000; mean=5.64583; min=3.00000; max=9.00000
+T326,8,Compute popular age_hours_at_common_cutoff distribution,verified,n=48; median=22096.36486; mean=22187.74613; min=10483.35611; max=41580.78389
+T327,8,Tabulate popular title_initial_word,verified,"{'how': 15, 'the': 4, 'could': 1, 'an': 1, 'why': 6, 'blown': 1, 'this': 1, 'tootsie': 1, 'bone': 1, 'saws': 1, 'what': 3, 'stuck': 1, 'what’s': 1, 'tarantulas': 1, 'buried': 1, 'i': 1, 'fixing': 1, ""putin's"": 1, 'octopus': 1, 'can': 1, 'trapped': 1, 'best': 1, 'whale': 1, 'using': 1}"
+T328,8,Tabulate popular source_clock_slot_rounded_30m,verified,"{'07:30': 23, '10:30': 13, '05:30': 4, '07:00': 2, '12:00': 1, '09:30': 1, '12:30': 2, '14:00': 1, '22:00': 1}"
+T329,8,Tabulate popular public_caption_track_count,verified,"{'1': 45, '13': 1, '21': 2}"
+T330,8,Tabulate popular max_height,verified,"{'2304': 20, '1920': 12, '3840': 15, '1280': 1}"
+T331,8,Tabulate popular publish_year,verified,"{'2024': 23, '2022': 5, '2025': 15, '2023': 5}"
+T332,8,Tabulate popular title_topic,verified,"{'health': 13, 'food': 1, 'history': 8, 'hypothetical': 3, 'magic': 3, 'engineering': 3, 'animals': 3, 'biology': 4, 'materials': 2, 'human_story': 3, 'safety': 1, 'education': 1, 'crime': 1, 'politics': 1, 'fiction': 1}"
+T333,6,Compare popular title_question_mark groups,verified,"{'yes': {'n': 14, 'median_views': 106604592.5, 'median_age_hours': 22469.864305555555, 'median_lifetime_views_per_day': 113315.22843715304, 'median_like_rate_pct': 3.4116442772292346, 'median_duration_s': 31.0}, 'no': {'n': 34, 'median_views': 98021012.5, 'median_age_hours': 21677.86236111111, 'median_lifetime_views_per_day': 124131.18284444614, 'median_like_rate_pct': 3.092160443363338, 'median_duration_s': 28.5}}"
+T334,6,Compare popular title_parenthesis groups,verified,"{'yes': {'n': 8, 'median_views': 108362291.5, 'median_age_hours': 33179.6125, 'median_lifetime_views_per_day': 73245.666993769, 'median_like_rate_pct': 3.207066333596625, 'median_duration_s': 29.0}, 'no': {'n': 40, 'median_views': 99275681.5, 'median_age_hours': 21472.365833333333, 'median_lifetime_views_per_day': 131979.31658263758, 'median_like_rate_pct': 3.133962025771986, 'median_duration_s': 30.0}}"
+T335,8,Compare popular duration 0–29s,verified,"{'n': 23, 'median_views': 98054938.0, 'median_age_hours': 21739.35861111111, 'median_lifetime_views_per_day': 110187.20003890537, 'median_like_rate_pct': 3.0824888851994285, 'median_duration_s': 27.0}"
+T336,8,Compare popular duration 30–44s,verified,"{'n': 22, 'median_views': 110068234.0, 'median_age_hours': 23561.864166666666, 'median_lifetime_views_per_day': 129748.4641609265, 'median_like_rate_pct': 3.206141106986684, 'median_duration_s': 32.0}"
+T337,8,Compare popular duration 45–60s,verified,"{'n': 2, 'median_views': 101974184.0, 'median_age_hours': 13253.86611111111, 'median_lifetime_views_per_day': 184753.53970390483, 'median_like_rate_pct': 3.172316766321026, 'median_duration_s': 47.0}"
+T338,8,Compare popular duration 61–999s,verified,"{'n': 1, 'median_views': 91454628.0, 'median_age_hours': 10483.35611111111, 'median_lifetime_views_per_day': 209371.03049219662, 'median_like_rate_pct': 3.8407766526588465, 'median_duration_s': 61.0}"
+T339,8,Test sensitivity to top outlier: views,verified,mean all 5163961.6042; without top 4686502.7872; median all 3914802.0000; without top 3900528.0000
+T340,8,Test sensitivity to top outlier: lifetime_views_per_day,verified,mean all 1661580.0564; without top 1298320.5034; median all 996847.4513; without top 988637.1600
+T341,8,Test sensitivity to top outlier: likes_per_100_views,verified,mean all 3.6778; without top 3.5957; median all 3.6162; without top 3.6146
+T342,8,Contrast matched or illustrative pair PBNaDVsJzbI/eNvwXCSCi3k,verified,"{'views': 14.123553828490683, 'likes': 6.80306631804136, 'age_hours_at_common_cutoff': 6.272554252875272, 'lifetime_views_per_day': 2.2516431519132087, 'likes_per_100_views': 0.4816823301453988}"
+T343,8,Contrast matched or illustrative pair 9AXOjHwur_w/vHE_9gQSU1U,verified,"{'views': 3.737745623390985, 'likes': 4.238793185974918, 'age_hours_at_common_cutoff': 0.19552356173725, 'lifetime_views_per_day': 19.116599504329155, 'likes_per_100_views': 1.134050738886123}"
+T344,8,Contrast matched or illustrative pair ttuKeS5k4Uo/rRAmNz6G3Tk,verified,"{'views': 1.5293958325939252, 'likes': 1.4366308202209825, 'age_hours_at_common_cutoff': 0.7032488085565922, 'lifetime_views_per_day': 2.1747578012012383, 'likes_per_100_views': 0.93934532159957}"
+T345,7,Assess exact competitor stayed-to-watch / swipe-away,unavailable,Studio-only analytics; no authorized access; cannot calculate from public views and likes
+T346,7,Assess exact competitor retention curve,unavailable,No authorized private retention data; public video and captions are not retention
+T347,7,"Assess exact traffic source, impressions, unique viewers and geography",unavailable,Not established by public metadata; no authorized creator export
+T348,7,Assess exact per-video revenue and production cost,unavailable,No verified channel accounting or per-project quote; do not fabricate
+T349,5,"Assess specific model files, rigs, shader node graphs, exact engine settings",unavailable,Published renders and contributor stack do not identify exact project source files
+T350,4,"Assess exact narration WPM, music identity, stems and A/V sync",partial,No verified full timed transcript or separated stems; mixed-signal metrics only
+T351,8,Assess observational selection bias,verified,Latest cohort has disparate exposure times; popular cohort outcome-selected; lifetime view/day is descriptive not current velocity
+T352,10,Inspect prior local media files,partial,Exact prior WEBM path unavailable; numeric prior JSON files found and inspected; no claim original files recovered
+T353,9,Define original production and experimentation protocol,verified,"production_playbook.md: original formats, storyboard, asset pipeline, audio engineering, render QC, analytics experiment design; targets explicitly hypotheses"
+T354,10,Verify required 300-minute productive minimum,pending,See current Caffeinate audit; do not mark as met until accepted final receipt

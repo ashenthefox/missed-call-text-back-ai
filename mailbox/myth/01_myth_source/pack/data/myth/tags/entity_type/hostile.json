@@ -1,0 +1,12 @@
+{
+ "values": [
+  "#minecraft:zombies",
+  "#minecraft:skeletons",
+  "minecraft:creeper",
+  "minecraft:spider",
+  "minecraft:enderman",
+  "minecraft:witch",
+  "minecraft:slime",
+  "minecraft:breeze"
+ ]
+}

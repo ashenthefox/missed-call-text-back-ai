@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:notice",
+ "title": "8. The anvil",
+ "pause": false,
+ "body": [
+  {
+   "type": "minecraft:plain_message",
+   "contents": "Get to Pip's hut. Take the two books from the barrel and try to put them together in the anvil.",
+   "width": 320
+  }
+ ],
+ "action": {
+  "label": "OK",
+  "width": 150
+ }
+}

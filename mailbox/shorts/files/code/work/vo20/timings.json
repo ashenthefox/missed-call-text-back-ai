@@ -1,0 +1,83 @@
+[
+ {
+  "id": "hook",
+  "text": "If a skyscraper could fall, you'd think everyone would know.",
+  "start": 0.05,
+  "end": 3.383,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.0
+ },
+ {
+  "id": "flaw",
+  "text": "But in nineteen seventy-eight, Citicorp Center's own engineer found a flaw.",
+  "start": 3.683,
+  "end": 7.643,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 2.78
+ },
+ {
+  "id": "wind",
+  "text": "Corner winds strained its bolted joints.",
+  "start": 7.993,
+  "end": 10.143,
+  "attempts": 1,
+  "wer": 0.167,
+  "rate": 2.79
+ },
+ {
+  "id": "power",
+  "text": "Without power, a sixteen-year storm could topple it.",
+  "start": 10.493,
+  "end": 13.367,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 2.78
+ },
+ {
+  "id": "fix",
+  "text": "So welders plated two hundred joints in two-inch steel.",
+  "start": 13.717,
+  "end": 16.942,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 2.79
+ },
+ {
+  "id": "night",
+  "text": "They welded all night, stopping before workers returned.",
+  "start": 17.292,
+  "end": 20.172,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 2.78
+ },
+ {
+  "id": "storm",
+  "text": "A hurricane raced north, then veered out to sea.",
+  "start": 20.522,
+  "end": 23.687,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 2.84
+ },
+ {
+  "id": "secret",
+  "text": "Nobody told the public for almost twenty years.",
+  "start": 24.037,
+  "end": 26.826,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 2.87
+ },
+ {
+  "id": "twist",
+  "text": "That is how a skyscraper was secretly fixed at night.",
+  "start": 27.176,
+  "end": 30.005,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.53
+ }
+]

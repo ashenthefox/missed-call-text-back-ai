@@ -1,0 +1,168 @@
+{
+ "settings": {
+  "exaggeration": 0.35,
+  "cfg": 0.5,
+  "temperature": 0.7,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 3.21,
+  "verify": true,
+  "tries": 3,
+  "ref": null
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Why is it called a jerrycan?",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.333,
+     "dur": 1.47,
+     "rate": 4.1,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.33"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.333,
+     "dur": 1.81,
+     "rate": 3.31,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.33"
+     ]
+    },
+    {
+     "attempt": 2,
+     "wer": 0.333,
+     "dur": 1.52,
+     "rate": 3.95,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.33"
+     ]
+    }
+   ],
+   "chosen_wer": 0.333,
+   "tempo": 0.93
+  },
+  {
+   "id": "answer",
+   "text": "Jerry was British slang for Germans, and Germany invented the can.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 4.16,
+     "rate": 2.64,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.12
+  },
+  {
+   "id": "design",
+   "text": "A German firm designed it in nineteen thirty-seven.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.29,
+     "rate": 3.49,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "stock",
+   "text": "By nineteen thirty-nine, the army had stockpiled thousands.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.83,
+     "rate": 2.83,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.12
+  },
+  {
+   "id": "flimsy",
+   "text": "Meanwhile, British fuel cans were thin tin, and they leaked.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.2,
+     "dur": 3.29,
+     "rate": 3.04,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.2,
+   "tempo": 1.057
+  },
+  {
+   "id": "norway",
+   "text": "In nineteen forty, British troops met the German cans in Norway.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.39,
+     "rate": 3.24,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "copy",
+   "text": "They copied the design and kept the nickname.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.15,
+     "rate": 3.71,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "twist",
+   "text": "So a fuel can still carries the enemy's nickname.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.1,
+     "dur": 2.83,
+     "rate": 3.18,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.1
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.30",
+  "TP": "0.58",
+  "LRA": "2.50"
+ }
+}

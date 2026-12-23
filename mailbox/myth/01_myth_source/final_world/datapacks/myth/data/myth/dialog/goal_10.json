@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:notice",
+ "title": "10. Check the chat",
+ "pause": false,
+ "body": [
+  {
+   "type": "minecraft:plain_message",
+   "contents": "Pick up what Pip left. When you are ready, walk up to the king.",
+   "width": 320
+  }
+ ],
+ "action": {
+  "label": "OK",
+  "width": 150
+ }
+}

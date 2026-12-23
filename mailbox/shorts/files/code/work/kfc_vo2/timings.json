@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hook",
+  "text": "If you visit Japan on Christmas Eve, you will see huge lines outside K F C.",
+  "start": 0.05,
+  "end": 4.845,
+  "attempts": 1,
+  "wer": 0.188,
+  "rate": 3.34
+ },
+ {
+  "id": "b1",
+  "text": "But this is not an old tradition.",
+  "start": 5.195,
+  "end": 7.032,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.81
+ },
+ {
+  "id": "b2",
+  "text": "K F C opened in Japan in nineteen seventy.",
+  "start": 7.332,
+  "end": 10.261,
+  "attempts": 3,
+  "wer": 0.375,
+  "rate": 3.07
+ },
+ {
+  "id": "b3",
+  "text": "Then in nineteen seventy four, an ad told the whole country, Kentucky for Christmas.",
+  "start": 10.561,
+  "end": 15.159,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.04
+ },
+ {
+  "id": "b4",
+  "text": "The meal was a chicken bucket and a bottle of wine.",
+  "start": 15.459,
+  "end": 18.196,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.02
+ },
+ {
+  "id": "b5",
+  "text": "It worked so well that Christmas Eve is now the chain's busiest day.",
+  "start": 18.496,
+  "end": 22.332,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.39
+ },
+ {
+  "id": "b6",
+  "text": "In twenty eighteen, it made about sixty million dollars in five days.",
+  "start": 22.632,
+  "end": 26.35,
+  "attempts": 1,
+  "wer": 0.1,
+  "rate": 3.23
+ },
+ {
+  "id": "end",
+  "text": "All because one ad said chicken is Christmas.",
+  "start": 26.65,
+  "end": 29.3,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.02
+ }
+]

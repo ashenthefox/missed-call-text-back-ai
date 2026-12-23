@@ -1,0 +1,168 @@
+{
+ "settings": {
+  "exaggeration": 0.35,
+  "cfg": 0.5,
+  "temperature": 0.7,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 2.75,
+  "verify": true,
+  "tries": 3,
+  "ref": null
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Why are tires black?",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.34,
+     "rate": 2.97,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "answer",
+   "text": "Carbon black, basically soot, makes tires black and tough.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.63,
+     "rate": 2.48,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.109
+  },
+  {
+   "id": "pale",
+   "text": "Natural rubber is off-white, so early tires were white too.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.63,
+     "rate": 2.75,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "miles",
+   "text": "But pale tires lasted about five thousand miles.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.69,
+     "rate": 2.97,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "mix",
+   "text": "Mixing in soot boosted wear resistance about tenfold.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.25,
+     "dur": 2.95,
+     "rate": 2.71,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.25"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.375,
+     "dur": 2.88,
+     "rate": 2.78,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.38"
+     ]
+    },
+    {
+     "attempt": 2,
+     "wer": 0.375,
+     "dur": 2.85,
+     "rate": 2.81,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.38"
+     ]
+    }
+   ],
+   "chosen_wer": 0.25
+  },
+  {
+   "id": "heat",
+   "text": "It also pulls heat from the tread and blocks sunlight damage.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.9,
+     "rate": 3.79,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "share",
+   "text": "Today up to thirty percent of a tire is carbon black.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.9,
+     "rate": 3.79,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "twist",
+   "text": "Whitewalls keep a white stripe with no soot in it. Would you drive on white?",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.2,
+     "dur": 4.25,
+     "rate": 3.53,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.2,
+   "tempo": 0.93
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.69",
+  "TP": "0.92",
+  "LRA": "3.10"
+ }
+}

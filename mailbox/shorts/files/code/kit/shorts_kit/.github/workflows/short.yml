@@ -1,0 +1,127 @@
+name: Make a short
+
+# Renders a short in GitHub's cloud. Nothing is installed on anyone's computer.
+# Three ways to start it:
+#   1. Actions tab > "Make a short" > Run workflow  (pick project + mode)
+#   2. Commit a changed projects/<slug>.json  -> automatic PREVIEW (voice + safe-margin check + QA stills)
+#   3. Same commit with "[full]" in the commit message -> FULL render (about 1.5-2 h) + final gate
+# The kit must sit at the repository ROOT (setup.sh, run_short.sh, scripts/, projects/ next to .github/).
+
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Project JSON, e.g. projects/centennial_light.json"
+        required: true
+        default: "projects/centennial_light.json"
+      mode:
+        description: "preview = voice + check + stills (about 15 min); full = everything to the final MP4"
+        required: true
+        default: "preview"
+        type: choice
+        options: [preview, full]
+  push:
+    paths:
+      - "projects/*.json"
+      - "scripts/**"
+
+concurrency:
+  group: short-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Decide what to build
+        id: pick
+        shell: bash
+        run: |
+          set -eo pipefail
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            PROJ="${{ inputs.project }}"; MODE="${{ inputs.mode }}"
+          else
+            PROJ=$(git diff --name-only HEAD~1 HEAD -- 'projects/*.json' | grep -v '\.lines\.json$' | head -1 || true)
+            MODE=preview
+            git log -1 --pretty=%B | grep -qi '\[full\]' && MODE=full || true
+            if [ -z "$PROJ" ]; then
+              # scripts changed but no project JSON in this commit: preview the newest project
+              PROJ=$(ls -t projects/*.json | grep -v '\.lines\.json$' | head -1)
+            fi
+          fi
+          [ -f "$PROJ" ] || { echo "::error::project file not found: $PROJ"; exit 1; }
+          echo "proj=$PROJ" >> "$GITHUB_OUTPUT"; echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          echo "### Building \`$PROJ\` in **$MODE** mode" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Cache Python packages, Poly Haven assets and voice models
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/uv
+            ~/.cache/huggingface
+            assets
+          key: shorts-${{ hashFiles('requirements-render.txt', 'requirements-tts.txt') }}-v1
+          restore-keys: shorts-
+
+      - name: Install everything (setup.sh)
+        shell: bash
+        run: bash setup.sh
+
+      - name: Restore frames from an interrupted render (full mode only)
+        if: steps.pick.outputs.mode == 'full'
+        uses: actions/cache/restore@v4
+        with:
+          path: out/*_frames
+          key: frames-${{ steps.pick.outputs.proj }}-${{ github.run_id }}
+          restore-keys: frames-${{ steps.pick.outputs.proj }}-
+
+      - name: Run the pipeline
+        shell: bash
+        env:
+          SKIP_RENDER: ${{ steps.pick.outputs.mode == 'preview' && '1' || '0' }}
+        run: |
+          set -eo pipefail
+          mkdir -p out
+          bash run_short.sh "${{ steps.pick.outputs.proj }}" 2>&1 | tee out/run.log
+
+      - name: Summary of the run
+        if: always()
+        shell: bash
+        run: |
+          {
+            echo '```'
+            grep -E "PROJECT OK|FRAMECHECK|problems=|VOICE DONE|ALIGN|WROTE|ASSEMBLY VERIFIED|PASS|FAIL|FRAMES expected|Traceback|Error" out/run.log 2>/dev/null | tail -40 || echo "no log"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload results (MP4, contact sheet, QA stills, voice, logs)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: short-${{ github.run_number }}
+          retention-days: 14
+          if-no-files-found: warn
+          path: |
+            out/*.mp4
+            out/*.contact.png
+            out/*_meta.json
+            out/qa/**
+            out/run.log
+            vo*/vo.wav
+            vo*/words.json
+            vo*/timings.json
+            vo*/transcript_qa.json
+
+      - name: Keep rendered frames so a re-run resumes instead of starting over (full mode only)
+        if: always() && steps.pick.outputs.mode == 'full'
+        uses: actions/cache/save@v4
+        with:
+          path: out/*_frames
+          key: frames-${{ steps.pick.outputs.proj }}-${{ github.run_id }}

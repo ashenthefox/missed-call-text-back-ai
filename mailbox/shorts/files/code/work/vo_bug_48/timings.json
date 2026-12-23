@@ -1,0 +1,101 @@
+[
+ {
+  "id": "hook",
+  "text": "The first computer bug was a real bug.",
+  "start": 0.05,
+  "end": 2.27,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.6
+ },
+ {
+  "id": "a1",
+  "text": "September, nineteen forty-seven. Harvard's giant Mark Two computer kept failing.",
+  "start": 2.67,
+  "end": 5.783,
+  "attempts": 1,
+  "wer": 0.1,
+  "rate": 3.21
+ },
+ {
+  "id": "a2",
+  "text": "Engineers traced the fault to relay seventy.",
+  "start": 6.083,
+  "end": 8.037,
+  "attempts": 2,
+  "wer": 0.143,
+  "rate": 3.58
+ },
+ {
+  "id": "a3",
+  "text": "Inside the relay: a moth.",
+  "start": 8.287,
+  "end": 9.679,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.59
+ },
+ {
+  "id": "a4",
+  "text": "They pulled it out and taped it into the logbook.",
+  "start": 10.029,
+  "end": 12.344,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.32
+ },
+ {
+  "id": "a5",
+  "text": "Then they wrote, first actual case of bug being found.",
+  "start": 12.644,
+  "end": 15.438,
+  "attempts": 1,
+  "wer": 0.1,
+  "rate": 3.58
+ },
+ {
+  "id": "a6",
+  "text": "Actual? Because engineers already called faults bugs.",
+  "start": 15.738,
+  "end": 18.078,
+  "attempts": 1,
+  "wer": 0.143,
+  "rate": 2.99
+ },
+ {
+  "id": "a7",
+  "text": "Thomas Edison used the word back in eighteen seventy-eight.",
+  "start": 18.378,
+  "end": 20.889,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.58
+ },
+ {
+  "id": "a8",
+  "text": "So the moth didn't invent the word. It made the joke real.",
+  "start": 21.189,
+  "end": 24.559,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.56
+ },
+ {
+  "id": "a9",
+  "text": "The page is now kept by the Smithsonian.",
+  "start": 24.859,
+  "end": 26.695,
+  "attempts": 1,
+  "wer": 0.125,
+  "rate": 4.36
+ },
+ {
+  "id": "end",
+  "text": "So next time your code breaks, at least it probably isn't a moth.",
+  "start": 26.995,
+  "end": 30.66,
+  "attempts": 1,
+  "wer": 0.071,
+  "rate": 3.55
+ }
+]

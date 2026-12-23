@@ -1,0 +1,153 @@
+{
+ "settings": {
+  "exaggeration": 0.35,
+  "cfg": 0.5,
+  "temperature": 0.7,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 3.0,
+  "verify": true,
+  "tries": 3,
+  "ref": null
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Why does a whole string of Christmas lights stay lit when one bulb burns out?",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.75,
+     "rate": 4.0,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b1",
+   "text": "Well, every bulb hides a tiny extra wire.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.63,
+     "rate": 3.04,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "b2",
+   "text": "Each bulb only needs two point five volts, so about fifty of them share the wall's one hundred twenty.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.222,
+     "dur": 4.13,
+     "rate": 4.6,
+     "tail_cut": true,
+     "rejected": [
+      "wer 0.22"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.222,
+     "dur": 4.43,
+     "rate": 4.29,
+     "tail_cut": true,
+     "rejected": [
+      "wer 0.22"
+     ]
+    },
+    {
+     "attempt": 2,
+     "wer": 0.222,
+     "dur": 4.79,
+     "rate": 3.97,
+     "tail_cut": true,
+     "rejected": [
+      "wer 0.22"
+     ]
+    }
+   ],
+   "chosen_wer": 0.222,
+   "tempo": 0.93
+  },
+  {
+   "id": "b3",
+   "text": "When a filament snaps, the full voltage jumps the gap.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.87,
+     "rate": 3.49,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b4",
+   "text": "That burns the coating off a shunt wire, and the current takes the detour.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.92,
+     "rate": 3.58,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b5",
+   "text": "But now every other bulb gets more power, so they burn hotter and die sooner.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 4.38,
+     "rate": 3.43,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "end",
+   "text": "Pull one out of its socket, though, and the whole string goes dark.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.077,
+     "dur": 2.94,
+     "rate": 4.42,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.077,
+   "tempo": 0.93
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.53",
+  "TP": "0.99",
+  "LRA": "3.60"
+ }
+}

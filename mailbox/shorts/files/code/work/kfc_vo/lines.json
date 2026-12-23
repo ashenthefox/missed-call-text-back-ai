@@ -1,0 +1,78 @@
+[
+ {
+  "id": "hook",
+  "text": "If you visit Japan on Christmas Eve, you will see huge lines outside K F C.",
+  "gap": 0.35,
+  "phrases": [
+   "If you visit Japan on Christmas Eve,",
+   "you will see huge lines",
+   "outside K F C."
+  ]
+ },
+ {
+  "id": "b1",
+  "text": "But this is not an old tradition.",
+  "gap": 0.3,
+  "phrases": [
+   "But this",
+   "is not an old tradition."
+  ]
+ },
+ {
+  "id": "b2",
+  "text": "K F C opened in Japan in nineteen seventy.",
+  "gap": 0.3,
+  "phrases": [
+   "K F C opened in Japan",
+   "in nineteen seventy."
+  ]
+ },
+ {
+  "id": "b3",
+  "text": "Then in nineteen seventy four, an ad told the whole country, Kentucky for Christmas.",
+  "gap": 0.3,
+  "phrases": [
+   "Then in nineteen seventy four,",
+   "an ad told the whole country,",
+   "Kentucky for Christmas."
+  ]
+ },
+ {
+  "id": "b4",
+  "text": "The meal was a chicken bucket and a bottle of wine.",
+  "gap": 0.3,
+  "phrases": [
+   "The meal was a chicken bucket",
+   "and a bottle of wine."
+  ]
+ },
+ {
+  "id": "b5",
+  "text": "It worked so well that Christmas Eve is now the chain's busiest day.",
+  "gap": 0.3,
+  "phrases": [
+   "It worked so well",
+   "that Christmas Eve is now",
+   "the chain's busiest day."
+  ]
+ },
+ {
+  "id": "b6",
+  "text": "In twenty eighteen, it made about sixty million dollars in five days.",
+  "gap": 0.3,
+  "phrases": [
+   "In twenty eighteen,",
+   "it made about sixty million dollars",
+   "in five days."
+  ]
+ },
+ {
+  "id": "end",
+  "text": "All because one ad said chicken is Christmas.",
+  "gap": 0.3,
+  "phrases": [
+   "All because one ad",
+   "said chicken is Christmas."
+  ]
+ }
+]

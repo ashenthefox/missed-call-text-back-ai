@@ -1,0 +1,14 @@
+execute unless score #st myth matches 1..13 run return run dialog show @s myth:goal_0
+execute if score #st myth matches 1 run return run dialog show @s myth:goal_1
+execute if score #st myth matches 2 run return run dialog show @s myth:goal_2
+execute if score #st myth matches 3 run return run dialog show @s myth:goal_3
+execute if score #st myth matches 4 run return run dialog show @s myth:goal_4
+execute if score #st myth matches 5 run return run dialog show @s myth:goal_5
+execute if score #st myth matches 6 run return run dialog show @s myth:goal_6
+execute if score #st myth matches 7 run return run dialog show @s myth:goal_7
+execute if score #st myth matches 8 run return run dialog show @s myth:goal_8
+execute if score #st myth matches 9 run return run dialog show @s myth:goal_9
+execute if score #st myth matches 10 run return run dialog show @s myth:goal_10
+execute if score #st myth matches 11 run return run dialog show @s myth:goal_11
+execute if score #st myth matches 12 run return run dialog show @s myth:goal_12
+execute if score #st myth matches 13 run return run dialog show @s myth:goal_13

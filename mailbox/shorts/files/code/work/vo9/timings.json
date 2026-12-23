@@ -1,0 +1,44 @@
+[
+ {
+  "id": "hook",
+  "text": "Thousands of ducks crossed the ocean.",
+  "start": 0.4,
+  "end": 2.215
+ },
+ {
+  "id": "storm",
+  "text": "In nineteen ninety-two, a storm swept a container of bath toys off a cargo ship.",
+  "start": 2.565,
+  "end": 6.63
+ },
+ {
+  "id": "count",
+  "text": "Twenty-eight thousand eight hundred of them, including thousands of yellow ducks.",
+  "start": 6.93,
+  "end": 11.027
+ },
+ {
+  "id": "alaska",
+  "text": "Ten months later, beachcombers found some in Alaska, two thousand miles away.",
+  "start": 11.327,
+  "end": 15.186
+ },
+ {
+  "id": "model",
+  "text": "Two oceanographers collected the sightings and tested their ocean-current model.",
+  "start": 15.486,
+  "end": 19.197
+ },
+ {
+  "id": "predict",
+  "text": "It correctly predicted where the ducks would wash up next.",
+  "start": 19.497,
+  "end": 22.098
+ },
+ {
+  "id": "twist",
+  "text": "Years later, ducks were washing up in Hawaii and even Australia.",
+  "start": 22.398,
+  "end": 25.715
+ }
+]

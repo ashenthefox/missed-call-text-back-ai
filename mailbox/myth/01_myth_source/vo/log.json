@@ -1,0 +1,1482 @@
+{
+"a_a33a0c": {
+"n": "A",
+"t": "I live here.",
+"heard": "I live here.",
+"err": 0.0,
+"dur": 0.98,
+"take": 0
+},
+"a_4be8b1": {
+"n": "A",
+"t": "I live in the street.",
+"heard": "I live in the street.",
+"err": 0.0,
+"dur": 1.65,
+"take": 0
+},
+"a_1295e8": {
+"n": "A",
+"t": "...Garrick?",
+"heard": "Garrick, are you okay?",
+"err": 0.0,
+"dur": 0.55,
+"take": 9
+},
+"a_b9502a": {
+"n": "A",
+"t": "Can I have your boots?",
+"heard": "Can I have your boots?",
+"err": 0.0,
+"dur": 1.56,
+"take": 0
+},
+"a_bef151": {
+"n": "A",
+"t": "I was just looking.",
+"heard": "I was just looking.",
+"err": 0.0,
+"dur": 2.4,
+"take": 0
+},
+"a_0b7a4a": {
+"n": "A",
+"t": "He got flat.",
+"heard": "He got flat.",
+"err": 0.0,
+"dur": 1.09,
+"take": 0
+},
+"a_ca30ee": {
+"n": "A",
+"t": "Why me?",
+"heard": "Why me?",
+"err": 0.0,
+"dur": 1.7,
+"take": 0
+},
+"a_460939": {
+"n": "A",
+"t": "Hi.",
+"heard": "Hi.",
+"err": 0.0,
+"dur": 0.69,
+"take": 0
+},
+"oatmealbo_3ffcc2": {
+"n": "oatmealboyy!",
+"t": "Who took my bread?",
+"heard": "kokoro",
+"err": 0,
+"dur": 1.22,
+"take": 0
+},
+"berttheba_00fb8b": {
+"n": "bertthebaker!",
+"t": "What bread?",
+"heard": "kokoro",
+"err": 0,
+"dur": 0.79,
+"take": 0
+},
+"wulfwashe_af5ff9": {
+"n": "WulfWasHere",
+"t": "Sable said let you in. Do not lick anything this time.",
+"heard": "kokoro",
+"err": 0,
+"dur": 2.96,
+"take": 0
+},
+"oatmealbo_0e5153": {
+"n": "oatmealboyy",
+"t": "He was crouching on it!",
+"heard": "kokoro",
+"err": 0,
+"dur": 1.27,
+"take": 0
+},
+"aldwynn_76cda4": {
+"n": "Aldwynn",
+"t": "There he is!",
+"heard": "kokoro",
+"err": 0,
+"dur": 0.74,
+"take": 0
+},
+"thaddeuss_4f980a": {
+"n": "Thaddeuss",
+"t": "Why is he talking to the mace?",
+"heard": "kokoro",
+"err": 0,
+"dur": 2.08,
+"take": 0
+},
+"leofricis_fe3f04": {
+"n": "LeofricIsHere",
+"t": "He named it. It has a name!",
+"heard": "kokoro",
+"err": 0,
+"dur": 1.41,
+"take": 0
+},
+"sirnugget_4d8493": {
+"n": "Sir_Nugget",
+"t": "That's not a normal mace!",
+"heard": "kokoro",
+"err": 0,
+"dur": 1.68,
+"take": 0
+},
+"bricklaye_bcfe5d": {
+"n": "bricklayerr",
+"t": "Pip fixed my roof for free.",
+"heard": "kokoro",
+"err": 0,
+"dur": 1.5,
+"take": 0
+},
+"oatmealbo_a5df65": {
+"n": "oatmealboyy",
+"t": "He gave me bread.",
+"heard": "kokoro",
+"err": 0,
+"dur": 1.12,
+"take": 0
+},
+"tallulahh_f459de": {
+"n": "tallulahh",
+"t": "Why does the king keep logging off?",
+"heard": "kokoro",
+"err": 0,
+"dur": 1.81,
+"take": 0
+},
+"lilminnow_13d258": {
+"n": "LilMinnoww",
+"t": "Anyone selling mending?",
+"heard": "kokoro",
+"err": 0,
+"dur": 1.5,
+"take": 0
+},
+"grubthegr_6b36e8": {
+"n": "GrubTheGrub",
+"t": "I caught forty cod today.",
+"heard": "kokoro",
+"err": 0,
+"dur": 1.52,
+"take": 0
+},
+"harrowgat_643183": {
+"n": "Harrowgatee",
+"t": "Who put a boat on my roof?",
+"heard": "kokoro",
+"err": 0,
+"dur": 1.59,
+"take": 0
+},
+"cobblesto_064e2b": {
+"n": "cobblestonn",
+"t": "Pie! Get your pie!",
+"heard": "kokoro",
+"err": 0,
+"dur": 1.4,
+"take": 0
+},
+"zevoncaff_0fd526": {
+"n": "ZevOnCaffeine",
+"t": "I haven't slept in six days.",
+"heard": "kokoro",
+"err": 0,
+"dur": 1.12,
+"take": 0
+},
+"juniperrr_f4f1f9": {
+"n": "Juniperrrr",
+"t": "The library is open, by the way.",
+"heard": "kokoro",
+"err": 0,
+"dur": 1.77,
+"take": 0
+},
+"fenwickk_34f78d": {
+"n": "Fenwickk",
+"t": "My pickaxe broke. Again.",
+"heard": "kokoro",
+"err": 0,
+"dur": 1.66,
+"take": 0
+},
+"mossyjoee_43a07f": {
+"n": "MossyJoee",
+"t": "Don't go in the woods tonight.",
+"heard": "kokoro",
+"err": 0,
+"dur": 1.54,
+"take": 0
+},
+"quillonn_92af17": {
+"n": "Quillonn",
+"t": "Is Ashen actually getting banned?",
+"heard": "kokoro",
+"err": 0,
+"dur": 1.89,
+"take": 0
+},
+"a_f71602": {
+"n": "A",
+"t": "...No.",
+"heard": "No.",
+"err": 0.0,
+"dur": 0.9,
+"take": 0
+},
+"a_601e0d": {
+"n": "A",
+"t": "Bye.",
+"heard": "Bye.",
+"err": 0.0,
+"dur": 0.76,
+"take": 0
+},
+"a_f47c7f": {
+"n": "A",
+"t": "No promises.",
+"heard": "NO PROMISES!",
+"err": 0.0,
+"dur": 1.65,
+"take": 0
+},
+"a_7ee922": {
+"n": "A",
+"t": "I was saying goodbye.",
+"heard": "I was saying goodbye.",
+"err": 0.0,
+"dur": 1.88,
+"take": 0
+},
+"a_557047": {
+"n": "A",
+"t": "I know. It's kind of exciting.",
+"heard": "I know. It's kind of exciting.",
+"err": 0.0,
+"dur": 2.62,
+"take": 0
+},
+"a_0911b8": {
+"n": "A",
+"t": "All at once?",
+"heard": "All at once.",
+"err": 0.0,
+"dur": 0.92,
+"take": 0
+},
+"a_add58f": {
+"n": "A",
+"t": "I wasn't gonna hit you.",
+"heard": "I wasn't gonna hit you.",
+"err": 0.0,
+"dur": 1.3,
+"take": 0
+},
+"a_aa863a": {
+"n": "A",
+"t": "I was thinking about it.",
+"heard": "I was thinking about it.",
+"err": 0.0,
+"dur": 2.0,
+"take": 0
+},
+"a_adce80": {
+"n": "A",
+"t": "Your name tag says notpip.",
+"heard": "Your name tag says, not pip.",
+"err": 0.4,
+"dur": 2.46,
+"take": 0
+},
+"a_5950c8": {
+"n": "A",
+"t": "Did anyone else come through here?",
+"heard": "Did anyone else come through here?",
+"err": 0.0,
+"dur": 1.67,
+"take": 0
+},
+"a_f28123": {
+"n": "A",
+"t": "Okay. Cool.",
+"heard": "Okay, cool.",
+"err": 0.0,
+"dur": 1.94,
+"take": 1
+},
+"a_523a22": {
+"n": "A",
+"t": "Is the bed mine?",
+"heard": "Is the bed mine?",
+"err": 0.0,
+"dur": 1.0,
+"take": 0
+},
+"a_328f20": {
+"n": "A",
+"t": "I'm flattered, honestly.",
+"heard": "I'm flattered, honestly.",
+"err": 0.0,
+"dur": 1.94,
+"take": 0
+},
+"a_71e88f": {
+"n": "A",
+"t": "That's his name?",
+"heard": "That's his name",
+"err": 0.0,
+"dur": 1.25,
+"take": 1
+},
+"a_3aeb54": {
+"n": "A",
+"t": "That's so annoying.",
+"heard": "That's so annoying.",
+"err": 0.0,
+"dur": 1.96,
+"take": 0
+},
+"a_d73f19": {
+"n": "A",
+"t": "I think he likes me.",
+"heard": "I think he likes me.",
+"err": 0.0,
+"dur": 1.46,
+"take": 0
+},
+"a_c9575e": {
+"n": "A",
+"t": "I know! Make him stop!",
+"heard": "I know. Make him stop.",
+"err": 0.0,
+"dur": 2.31,
+"take": 0
+},
+"a_b71f8a": {
+"n": "A",
+"t": "Am I bait?",
+"heard": "Am I bait?",
+"err": 0.0,
+"dur": 1.16,
+"take": 0
+},
+"a_d1ef03": {
+"n": "A",
+"t": "Don't tell him that!",
+"heard": "Don't tell him that.",
+"err": 0.0,
+"dur": 1.42,
+"take": 0
+},
+"a_bb3dc9": {
+"n": "A",
+"t": "It says your name is Myth.",
+"heard": "It says your name is Myth.",
+"err": 0.0,
+"dur": 1.97,
+"take": 0
+},
+"a_f112b8": {
+"n": "A",
+"t": "It's shy.",
+"heard": "It's shy.",
+"err": 0.0,
+"dur": 0.92,
+"take": 0
+},
+"a_53969f": {
+"n": "A",
+"t": "This looks bad.",
+"heard": "This looks bad.",
+"err": 0.0,
+"dur": 2.69,
+"take": 0
+},
+"a_1355d9": {
+"n": "A",
+"t": "It wasn't! It was Nobody!",
+"heard": "It wasn't. It was nobody.",
+"err": 0.0,
+"dur": 3.0,
+"take": 0
+},
+"a_7266ee": {
+"n": "A",
+"t": "Yes!",
+"heard": "Yes!",
+"err": 0.0,
+"dur": 0.99,
+"take": 0
+},
+"a_24c6f2": {
+"n": "A",
+"t": "Okay, Myth. Be nice.",
+"heard": "Okay Myth, be nice.",
+"err": 0.0,
+"dur": 2.15,
+"take": 0
+},
+"a_eb4880": {
+"n": "A",
+"t": "Good job.",
+"heard": "Good job.",
+"err": 0.0,
+"dur": 1.61,
+"take": 0
+},
+"a_1d670a": {
+"n": "A",
+"t": "Don't listen to them.",
+"heard": "Don't listen to them.",
+"err": 0.0,
+"dur": 1.75,
+"take": 0
+},
+"a_640335": {
+"n": "A",
+"t": "They just don't get you.",
+"heard": "They just don't get you.",
+"err": 0.0,
+"dur": 1.12,
+"take": 0
+},
+"a_ada5cb": {
+"n": "A",
+"t": "Nobody left. Not him. I mean nobody is left.",
+"heard": "nobody left. Not him. I mean, nobody is left.",
+"err": 0.0,
+"dur": 4.05,
+"take": 0
+},
+"a_70db1b": {
+"n": "A",
+"t": "Pip said the hut. Come on, Myth.",
+"heard": "Pip said the hut.  Come on, myth.",
+"err": 0.0,
+"dur": 2.27,
+"take": 1
+},
+"a_67ed1a": {
+"n": "A",
+"t": "It had a long day.",
+"heard": "It had a long day.",
+"err": 0.0,
+"dur": 1.75,
+"take": 0
+},
+"a_1276e0": {
+"n": "A",
+"t": "Don't listen to him, Myth.",
+"heard": "Don't listen to him, myth.",
+"err": 0.0,
+"dur": 1.54,
+"take": 0
+},
+"a_01ed29": {
+"n": "A",
+"t": "Myth has siblings?",
+"heard": "Myth has siblings.",
+"err": 0.0,
+"dur": 1.73,
+"take": 0
+},
+"a_7ae15f": {
+"n": "A",
+"t": "He called me a freak.",
+"heard": "He called me a freak.",
+"err": 0.0,
+"dur": 1.44,
+"take": 0
+},
+"a_bce73d": {
+"n": "A",
+"t": "Mine now.",
+"heard": "Mine now.",
+"err": 0.0,
+"dur": 1.75,
+"take": 0
+},
+"a_5f3677": {
+"n": "A",
+"t": "Finders keepers.",
+"heard": "Finders, Keepers.",
+"err": 0.0,
+"dur": 1.88,
+"take": 0
+},
+"a_74310d": {
+"n": "A",
+"t": "That sentence is really annoying.",
+"heard": "That sentence is really annoying.",
+"err": 0.0,
+"dur": 2.35,
+"take": 0
+},
+"a_f4479e": {
+"n": "A",
+"t": "Nobody.",
+"heard": "Nobody.",
+"err": 0.0,
+"dur": 0.94,
+"take": 0
+},
+"a_2b19c6": {
+"n": "A",
+"t": "The floor.",
+"heard": "The floor.",
+"err": 0.0,
+"dur": 0.96,
+"take": 0
+},
+"a_126827": {
+"n": "A",
+"t": "Yeah.",
+"heard": "Yeah.",
+"err": 0.0,
+"dur": 0.65,
+"take": 0
+},
+"notpip_baa10b": {
+"n": "notpip",
+"t": "Don't hit me! I'm friendly!",
+"heard": "Don't hit me.  I'm friendly.",
+"err": 0.0,
+"dur": 2.04,
+"take": 0
+},
+"notpip_7516cb": {
+"n": "notpip",
+"t": "I'm Pip. I've been stuck down here for three days.",
+"heard": "I'm Pip, I've been stuck down here for three days.",
+"err": 0.0,
+"dur": 2.48,
+"take": 0
+},
+"notpip_848002": {
+"n": "notpip",
+"t": "It's a disguise.",
+"heard": "It's a disguise.",
+"err": 0.0,
+"dur": 1.04,
+"take": 1
+},
+"notpip_d26882": {
+"n": "notpip",
+"t": "Nah. Nobody has been here.",
+"heard": "Nah, nobody has been here.",
+"err": 0.0,
+"dur": 2.1,
+"take": 0
+},
+"notpip_3d3cfd": {
+"n": "notpip",
+"t": "Here, take this. I got it from a vault, and I'm too scared to use it.",
+"heard": "Here, take this. I got it from a vault and I'm too scared to use it.",
+"err": 0.0,
+"dur": 3.75,
+"take": 0
+},
+"notpip_7e70df": {
+"n": "notpip",
+"t": "The good loot is in the ominous vaults. Get what you want, and then can we please go up?",
+"heard": "The good loot is in the ominous vaults.  Get what you want, and then can we please go up?",
+"err": 0.0,
+"dur": 4.03,
+"take": 1
+},
+"notpip_048920": {
+"n": "notpip",
+"t": "I have a hut across the west bridge. Get me home, and the chest is yours.",
+"heard": "I have a hut across the west bridge, get me home and the chest is yours.",
+"err": 0.0,
+"dur": 4.72,
+"take": 0
+},
+"notpip_3dfbf4": {
+"n": "notpip",
+"t": "Home. Oh my god. Home.",
+"heard": "Home. Oh my God. Home.",
+"err": 0.0,
+"dur": 2.67,
+"take": 0
+},
+"notpip_4c3ce9": {
+"n": "notpip",
+"t": "Chest is yours. Take everything. There's books and an anvil too.",
+"heard": "Chest is yours. Take everything. There's books in an anvil too.",
+"err": 0.09,
+"dur": 4.09,
+"take": 1
+},
+"notpip_369abf": {
+"n": "notpip",
+"t": "No.",
+"heard": "No, that one is mine.",
+"err": 0.0,
+"dur": 0.71,
+"take": 9
+},
+"notpip_6bb56e": {
+"n": "notpip",
+"t": "So they think you killed that guard.",
+"heard": "So they think you killed that guard.",
+"err": 0.0,
+"dur": 2.42,
+"take": 0
+},
+"notpip_b84415": {
+"n": "notpip",
+"t": "With a mace nobody has ever seen.",
+"heard": "with a mace nobody has ever seen.",
+"err": 0.0,
+"dur": 1.96,
+"take": 0
+},
+"notpip_ce036b": {
+"n": "notpip",
+"t": "Wait.",
+"heard": "Wait, wait, I just remembered something.",
+"err": 0.0,
+"dur": 0.37,
+"take": 9
+},
+"notpip_bb9f9b": {
+"n": "notpip",
+"t": "When I said nobody has been down there.",
+"heard": "When I said nobody has been down there?",
+"err": 0.0,
+"dur": 1.72,
+"take": 0
+},
+"notpip_da6b66": {
+"n": "notpip",
+"t": "I meant Nobody. That's his name.",
+"heard": "I meant nobody, that's his name.",
+"err": 0.0,
+"dur": 3.31,
+"take": 0
+},
+"notpip_62467a": {
+"n": "notpip",
+"t": "Why did he stop?",
+"heard": "Why did he stop?",
+"err": 0.0,
+"dur": 0.92,
+"take": 0
+},
+"notpip_b98a5a": {
+"n": "notpip",
+"t": "He had you. He had you like four times.",
+"heard": "He had you. He had you like four times.",
+"err": 0.0,
+"dur": 3.1,
+"take": 0
+},
+"notpip_0c139e": {
+"n": "notpip",
+"t": "He only ever comes from above. So we fight him somewhere with nothing over our heads.",
+"heard": "He only ever comes from above, so we fight him somewhere with nothing over our heads.",
+"err": 0.0,
+"dur": 4.47,
+"take": 0
+},
+"notpip_eebf49": {
+"n": "notpip",
+"t": "The Pit. The old arena, past the east gate. Come on.",
+"heard": "the pit, the old arena, past the east gate. Come on.",
+"err": 0.0,
+"dur": 3.96,
+"take": 0
+},
+"notpip_0b0e60": {
+"n": "notpip",
+"t": "Above you!",
+"heard": "Love you!",
+"err": 0.5,
+"dur": 0.79,
+"take": 0
+},
+"notpip_0c2de2": {
+"n": "notpip",
+"t": "He's not even trying! He's playing with you!",
+"heard": "He's not even trying. He's playing with you.",
+"err": 0.0,
+"dur": 2.88,
+"take": 0
+},
+"notpip_913a13": {
+"n": "notpip",
+"t": "Stand in the middle. Watch the sky.",
+"heard": "Stand in the middle, watch the sky.",
+"err": 0.0,
+"dur": 2.67,
+"take": 0
+},
+"notpip_4587f5": {
+"n": "notpip",
+"t": "You're... yes.",
+"heard": "You're, yes.",
+"err": 0.0,
+"dur": 1.25,
+"take": 0
+},
+"notpip_4b76d8": {
+"n": "notpip",
+"t": "Hey! Nobody!",
+"heard": "Hey, nobody!",
+"err": 0.0,
+"dur": 1.31,
+"take": 0
+},
+"notpip_688eaf": {
+"n": "notpip",
+"t": "You forgot to finish him!",
+"heard": "You forgot to finish him.",
+"err": 0.0,
+"dur": 1.41,
+"take": 0
+},
+"notpip_646938": {
+"n": "notpip",
+"t": "We got him.",
+"heard": "We got him.",
+"err": 0.0,
+"dur": 0.77,
+"take": 0
+},
+"notpip_dc28e5": {
+"n": "notpip",
+"t": "WE GOT HIM!",
+"heard": "We got him!",
+"err": 0.0,
+"dur": 1.44,
+"take": 0
+},
+"notpip_dd4f68": {
+"n": "notpip",
+"t": "That's it. That's the mace. Pick it up!",
+"heard": "That's it. That's the mace. Pick it up!",
+"err": 0.0,
+"dur": 2.42,
+"take": 0
+},
+"notpip_1b3036": {
+"n": "notpip",
+"t": "Why are you petting it?",
+"heard": "Why are you petting it?",
+"err": 0.0,
+"dur": 1.66,
+"take": 0
+},
+"notpip_bd5f57": {
+"n": "notpip",
+"t": "Go! My hut! I'll hold them off!",
+"heard": "Go, my hut, I'll hold them off.",
+"err": 0.0,
+"dur": 1.9,
+"take": 0
+},
+"notpip_4e59a7": {
+"n": "notpip",
+"t": "I got you! Drink the floor!",
+"heard": "I got you! Drink the floor!",
+"err": 0.0,
+"dur": 2.75,
+"take": 0
+},
+"notpip_14f213": {
+"n": "notpip",
+"t": "You put it in my bed.",
+"heard": "You put it in my bed.",
+"err": 0.0,
+"dur": 1.53,
+"take": 0
+},
+"notpip_b840dd": {
+"n": "notpip",
+"t": "You tucked it in.",
+"heard": "you tucked it in.",
+"err": 0.0,
+"dur": 1.06,
+"take": 0
+},
+"notpip_021bba": {
+"n": "notpip",
+"t": "Okay. Let me see it.",
+"heard": "Okay, let me see it",
+"err": 0.0,
+"dur": 1.6,
+"take": 0
+},
+"notpip_90fee0": {
+"n": "notpip",
+"t": "Sharpness ten? On a mace?",
+"heard": "Sharpness 10 on a mace",
+"err": 0.0,
+"dur": 2.38,
+"take": 0
+},
+"notpip_2bcdd0": {
+"n": "notpip",
+"t": "And breach five. Breach stops at four.",
+"heard": "and breach 5, breach dubs at 4",
+"err": 0.14,
+"dur": 2.81,
+"take": 0
+},
+"notpip_1dbc4a": {
+"n": "notpip",
+"t": "And it has density too. You only get one of those.",
+"heard": "And it has density too. You only get one of those.",
+"err": 0.0,
+"dur": 3.62,
+"take": 0
+},
+"notpip_3e6d1d": {
+"n": "notpip",
+"t": "Try it. Density book, breach book. They're in the barrel, and the anvil is right there.",
+"heard": "Riot, density book, breach book, they're in the barrel and the anvil is right there.",
+"err": 0.12,
+"dur": 5.67,
+"take": 0
+},
+"notpip_490e69": {
+"n": "notpip",
+"t": "It won't let you. See?",
+"heard": "It won't let you. See?",
+"err": 0.0,
+"dur": 1.54,
+"take": 0
+},
+"notpip_4da8f3": {
+"n": "notpip",
+"t": "So how does that thing exist?",
+"heard": "So how does that thing exist?",
+"err": 0.0,
+"dur": 1.71,
+"take": 0
+},
+"notpip_3574f6": {
+"n": "notpip",
+"t": "Oddly keeps the server logs. She can check. Stay here, I'll be quick.",
+"heard": "Oddly keeps the server logs.  She can check.  Stay here.  I'll be quick.",
+"err": 0.0,
+"dur": 4.07,
+"take": 0
+},
+"notpip_7dc82e": {
+"n": "notpip",
+"t": "Ashen.",
+"heard": "Ashin, please listen to me.",
+"err": 0.2,
+"dur": 0.5,
+"take": 9
+},
+"notpip_7d3ca9": {
+"n": "notpip",
+"t": "Check the chat.",
+"heard": "Check the chat.",
+"err": 0.0,
+"dur": 0.9,
+"take": 0
+},
+"sableknig_f175d0": {
+"n": "SableKnight",
+"t": "Step away from him.",
+"heard": "Step away from him.",
+"err": 0.0,
+"dur": 0.97,
+"take": 0
+},
+"sableknig_e44a13": {
+"n": "SableKnight",
+"t": "What happened?",
+"heard": "What happened?",
+"err": 0.0,
+"dur": 0.73,
+"take": 0
+},
+"sableknig_192066": {
+"n": "SableKnight",
+"t": "He had full netherite. That was one hit.",
+"heard": "He had full never eye, that was one hit.",
+"err": 0.25,
+"dur": 2.04,
+"take": 0
+},
+"sableknig_75f18a": {
+"n": "SableKnight",
+"t": "And the chat says nobody killed him. Very funny.",
+"heard": "and the chat says nobody killed him, very funny.",
+"err": 0.0,
+"dur": 2.5,
+"take": 0
+},
+"sableknig_374e03": {
+"n": "SableKnight",
+"t": "Only a mace hits like that. And there is only one mace.",
+"heard": "Only a mace hits like that, and there was only one mace.",
+"err": 0.08,
+"dur": 2.73,
+"take": 0
+},
+"sableknig_f8ef84": {
+"n": "SableKnight",
+"t": "Go check the king's vault. North gate, up the stairs, behind the throne.",
+"heard": "Go check the King's Vault, Northgate up the stairs behind the throne.",
+"err": 0.15,
+"dur": 3.81,
+"take": 1
+},
+"sableknig_675b8b": {
+"n": "SableKnight",
+"t": "Because I'm asking nicely.",
+"heard": "because I'm asking nicely.",
+"err": 0.0,
+"dur": 1.4,
+"take": 0
+},
+"sableknig_2e2c85": {
+"n": "SableKnight",
+"t": "And I'm keeping his armor safe. From you.",
+"heard": "and I'm keeping his armor safe from you.",
+"err": 0.0,
+"dur": 2.1,
+"take": 0
+},
+"sableknig_457f88": {
+"n": "SableKnight",
+"t": "Ashen was standing over the body.",
+"heard": "Ashen we're standing over the body.",
+"err": 0.17,
+"dur": 1.55,
+"take": 1
+},
+"sableknig_d526be": {
+"n": "SableKnight",
+"t": "You told me it wasn't you.",
+"heard": "You told me it wasn't you.",
+"err": 0.0,
+"dur": 1.38,
+"take": 0
+},
+"sableknig_3c1e21": {
+"n": "SableKnight",
+"t": "Nobody?",
+"heard": "Nobody.",
+"err": 0.0,
+"dur": 0.67,
+"take": 1
+},
+"sableknig_e670e4": {
+"n": "SableKnight",
+"t": "Let him through.",
+"heard": "Let him through.",
+"err": 0.0,
+"dur": 0.78,
+"take": 0
+},
+"sableknig_709786": {
+"n": "SableKnight",
+"t": "That mace can't be made. So how did you get it?",
+"heard": "that mace can't be made, so how did you get it?",
+"err": 0.0,
+"dur": 2.4,
+"take": 1
+},
+"sableknig_73e2f0": {
+"n": "SableKnight",
+"t": "Everyone out! South gate! Go!",
+"heard": "Everyone out, Southgate, go!",
+"err": 0.4,
+"dur": 1.95,
+"take": 0
+},
+"sableknig_3355c0": {
+"n": "SableKnight",
+"t": "He was the king. He was Nobody. The whole time.",
+"heard": "He was the king, he was nobody, the whole time.",
+"err": 0.0,
+"dur": 2.58,
+"take": 0
+},
+"sableknig_1cbd60": {
+"n": "SableKnight",
+"t": "Garrick was my best friend. This was his. He'd want you to wear it.",
+"heard": "Garrett was my best friend. This was his. He'd want you to wear it.",
+"err": 0.07,
+"dur": 3.23,
+"take": 0
+},
+"sableknig_c78373": {
+"n": "SableKnight",
+"t": "He called everyone a freak.",
+"heard": "He called everyone a freak.",
+"err": 0.0,
+"dur": 1.45,
+"take": 0
+},
+"sableknig_c8b9d8": {
+"n": "SableKnight",
+"t": "Then we go now. Up the stairs. All of us.",
+"heard": "Then we go now, up the stairs, all of us.",
+"err": 0.0,
+"dur": 3.0,
+"take": 0
+},
+"sableknig_e557ab": {
+"n": "SableKnight",
+"t": "Wait. He's not here.",
+"heard": "Wait, he's not here.",
+"err": 0.0,
+"dur": 1.29,
+"take": 0
+},
+"sableknig_122cdb": {
+"n": "SableKnight",
+"t": "His elytra. It's on the throne. Take it.",
+"heard": "his elytra, it's on the phone, take it.",
+"err": 0.12,
+"dur": 2.25,
+"take": 1
+},
+"sableknig_fae1ad": {
+"n": "SableKnight",
+"t": "The old tower, across the river. Fly!",
+"heard": "the old tower across the river. Fly!",
+"err": 0.0,
+"dur": 2.81,
+"take": 0
+},
+"sableknig_2d5a22": {
+"n": "SableKnight",
+"t": "For Pip!",
+"heard": "for PIP.",
+"err": 0.0,
+"dur": 0.61,
+"take": 0
+},
+"sableknig_ab05b8": {
+"n": "SableKnight",
+"t": "Who killed him?",
+"heard": "Who killed him?",
+"err": 0.0,
+"dur": 0.69,
+"take": 1
+},
+"sableknig_68a757": {
+"n": "SableKnight",
+"t": "...Who killed Nobody?",
+"heard": "who killed nobody.",
+"err": 0.0,
+"dur": 0.88,
+"take": 0
+},
+"sableknig_43e422": {
+"n": "SableKnight",
+"t": "No more maces. Burn it.",
+"heard": "No more maces, burn it.",
+"err": 0.0,
+"dur": 1.71,
+"take": 0
+},
+"sableknig_d1fd63": {
+"n": "SableKnight",
+"t": "That was the last one, right?",
+"heard": "That was the last one, right?",
+"err": 0.0,
+"dur": 1.24,
+"take": 0
+},
+"kingvarro_3ef327": {
+"n": "KingVarro",
+"t": "Are you talking to my mace?",
+"heard": "Are you talking to my mace?",
+"err": 0.0,
+"dur": 1.88,
+"take": 1
+},
+"kingvarro_30acc1": {
+"n": "KingVarro",
+"t": "The Crown never left this room.",
+"heard": "The crown never left this room.",
+"err": 0.0,
+"dur": 2.17,
+"take": 0
+},
+"kingvarro_f249df": {
+"n": "KingVarro",
+"t": "So somebody has a second one.",
+"heard": "So somebody has a second one.",
+"err": 0.0,
+"dur": 1.69,
+"take": 0
+},
+"kingvarro_f54521": {
+"n": "KingVarro",
+"t": "Everyone in the square. Sunrise.",
+"heard": "Everyone in the square, sunroys.",
+"err": 0.2,
+"dur": 3.29,
+"take": 0
+},
+"kingvarro_b2b00e": {
+"n": "KingVarro",
+"t": "One of my guards is dead. Full netherite. One hit.",
+"heard": "One of my guards is dead, full meteorite, one hit.",
+"err": 0.1,
+"dur": 3.54,
+"take": 1
+},
+"kingvarro_29794c": {
+"n": "KingVarro",
+"t": "My mace never left the vault. So one of you made another one.",
+"heard": "My mace never lift the vault, so one of you made another one.",
+"err": 0.08,
+"dur": 3.96,
+"take": 0
+},
+"kingvarro_be1a68": {
+"n": "KingVarro",
+"t": "Three days, Ashen. Bring me that mace, or you're banned.",
+"heard": "three days ashen, bring me that mace or your band.",
+"err": 0.2,
+"dur": 4.49,
+"take": 0
+},
+"kingvarro_f80b08": {
+"n": "KingVarro",
+"t": "A second mace. In your hands.",
+"heard": "a second mace in your hands.",
+"err": 0.0,
+"dur": 2.58,
+"take": 0
+},
+"kingvarro_e9369b": {
+"n": "KingVarro",
+"t": "Take him.",
+"heard": "Take him, take him right now.",
+"err": 0.0,
+"dur": 0.9,
+"take": 9
+},
+"kingvarro_6373bd": {
+"n": "KingVarro",
+"t": "Yes. Let him watch.",
+"heard": "Yes, let him watch",
+"err": 0.0,
+"dur": 2.25,
+"take": 0
+},
+"kingvarro_7f0d49": {
+"n": "KingVarro",
+"t": "This one hid the outlaw.",
+"heard": "This one hit the outlaw.",
+"err": 0.2,
+"dur": 1.72,
+"take": 0
+},
+"kingvarro_2175e8": {
+"n": "KingVarro",
+"t": "One mace. One king. One law.",
+"heard": "one mace, one king, one law",
+"err": 0.0,
+"dur": 3.21,
+"take": 0
+},
+"kingvarro_02e030": {
+"n": "KingVarro",
+"t": "Careful.",
+"heard": "Careful. Think about what you say next.",
+"err": 0.0,
+"dur": 0.62,
+"take": 9
+},
+"kingvarro_148c93": {
+"n": "KingVarro",
+"t": "I didn't make it.",
+"heard": "I didn't make it.",
+"err": 0.0,
+"dur": 1.25,
+"take": 1
+},
+"kingvarro_d7ded3": {
+"n": "KingVarro",
+"t": "I typed it.",
+"heard": "I typed it. I sat down and typed it.",
+"err": 0.0,
+"dur": 0.76,
+"take": 9
+},
+"notpip_3a4bb3": {
+"n": "notpip",
+"t": "Look up! He's above you!",
+"heard": "Look up! He's above you!",
+"err": 0.0,
+"dur": 1.72,
+"take": 0
+},
+"oddly_dba2ba": {
+"n": "Oddly",
+"t": "Bro. You are so cooked.",
+"heard": "Bro, you are so cooked.",
+"err": 0.0,
+"dur": 2.31,
+"take": 1
+},
+"oddly_8ce954": {
+"n": "Oddly",
+"t": "Okay, listen. You need a heavy core to make a mace. And those only drop in the trial chamber.",
+"heard": "Okay, listen, you need a heavy core to make a mace, and those only drop in the trial chamber.",
+"err": 0.0,
+"dur": 5.79,
+"take": 0
+},
+"oddly_bcaaca": {
+"n": "Oddly",
+"t": "If somebody made one, they were down there.",
+"heard": "If somebody made one, they were down there.",
+"err": 0.0,
+"dur": 2.17,
+"take": 1
+},
+"oddly_b5a909": {
+"n": "Oddly",
+"t": "West gate. Then follow the lanterns north.",
+"heard": "Westgate, then follow the lanterns north.",
+"err": 0.29,
+"dur": 2.38,
+"take": 0
+},
+"oddly_5a638e": {
+"n": "Oddly",
+"t": "Take these. Don't die. And don't drink them all at once.",
+"heard": "Take these, don't die, and don't drink them all at once.",
+"err": 0.0,
+"dur": 2.88,
+"take": 0
+},
+"oddly_7a5a67": {
+"n": "Oddly",
+"t": "Don't.",
+"heard": "Don't, I mean it.",
+"err": 0.0,
+"dur": 0.39,
+"take": 9
+},
+"oddly_82bfc7": {
+"n": "Oddly",
+"t": "Ashen! Ashen, they got Pip.",
+"heard": "Ashin! Ashin! They got PIP!",
+"err": 0.4,
+"dur": 2.0,
+"take": 1
+},
+"oddly_22cf47": {
+"n": "Oddly",
+"t": "The king wants everyone in the square at sunrise. Hurry!",
+"heard": "The king wants everyone in the square at sunrise, hurry!",
+"err": 0.0,
+"dur": 3.15,
+"take": 0
+},
+"oddly_a22816": {
+"n": "Oddly",
+"t": "Wait.",
+"heard": "Wait, hold on, look at this.",
+"err": 0.0,
+"dur": 0.4,
+"take": 9
+},
+"oddly_b89da7": {
+"n": "Oddly",
+"t": "I scrolled up.",
+"heard": "I scrolled up, I read all of it.",
+"err": 0.0,
+"dur": 0.86,
+"take": 9
+},
+"oddly_6d0031": {
+"n": "Oddly",
+"t": "The night Garrick died. The king left. Then Nobody joined.",
+"heard": "the night Garak died, the king last, then nobody joined.",
+"err": 0.2,
+"dur": 3.62,
+"take": 0
+},
+"oddly_9f6e6b": {
+"n": "Oddly",
+"t": "At the hut. Same thing.",
+"heard": "at the hut. Same thing.",
+"err": 0.0,
+"dur": 1.68,
+"take": 0
+},
+"oddly_217541": {
+"n": "Oddly",
+"t": "The Pit. Same thing.",
+"heard": "the pit, same thing.",
+"err": 0.0,
+"dur": 1.75,
+"take": 1
+},
+"oddly_21c877": {
+"n": "Oddly",
+"t": "I emptied my whole shop. Take it.",
+"heard": "I emptied my whole shock, take it.",
+"err": 0.14,
+"dur": 2.23,
+"take": 0
+},
+"oddly_f7abe2": {
+"n": "Oddly!",
+"t": "Who just died?!",
+"heard": "Who just died?",
+"err": 0.0,
+"dur": 1.2,
+"take": 9
+},
+"nobody_8a5f89": {
+"n": "Nobody",
+"t": "Not yet.",
+"heard": "Not yet.",
+"err": 0.0,
+"dur": 0.64,
+"take": 0
+},
+"nobody_d47b3c": {
+"n": "Nobody",
+"t": "There was never one mace.",
+"heard": "There was never one mace.",
+"err": 0.0,
+"dur": 1.75,
+"take": 0
+},
+"nobody_77d1c0": {
+"n": "Nobody",
+"t": "There are as many as I want.",
+"heard": "There are as many as I want.",
+"err": 0.0,
+"dur": 1.79,
+"take": 0
+},
+"nobody_967dcb": {
+"n": "Nobody",
+"t": "Run.",
+"heard": "Run.",
+"err": 0.0,
+"dur": 0.54,
+"take": 0
+},
+"nobody_64ec6b": {
+"n": "Nobody",
+"t": "Those wings are mine.",
+"heard": "Those wings are mine.",
+"err": 0.0,
+"dur": 2.08,
+"take": 0
+},
+"nobody_123d77": {
+"n": "Nobody",
+"t": "Garrick saw me type it. That's why.",
+"heard": "Eric saw me type it, that's why.",
+"err": 0.14,
+"dur": 2.13,
+"take": 9
+},
+"nobody_a43705": {
+"n": "Nobody",
+"t": "You can't kill Nobody.",
+"heard": "You can't kill nobody.",
+"err": 0.0,
+"dur": 1.59,
+"take": 0
+},
+"nobody_3011c5": {
+"n": "Nobody",
+"t": "Cute.",
+"heard": "Cute. Try that again.",
+"err": 0.0,
+"dur": 0.33,
+"take": 9
+},
+"nobody_ea5d55": {
+"n": "Nobody",
+"t": "I can type more of these.",
+"heard": "I can type more of these.",
+"err": 0.0,
+"dur": 1.55,
+"take": 0
+},
+"nobody_73d1dd": {
+"n": "Nobody!",
+"t": "Up here.",
+"heard": "up here.",
+"err": 0.0,
+"dur": 0.54,
+"take": 0
+},
+"nobody_814778": {
+"n": "Nobody!",
+"t": "I'm still up here.",
+"heard": "I'm still up here.",
+"err": 0.0,
+"dur": 1.0,
+"take": 0
+},
+"garrick_68e574": {
+"n": "Garrick",
+"t": "Ashen. Why are you awake?",
+"heard": "Ashen, why are you awake?",
+"err": 0.0,
+"dur": 2.4,
+"take": 0
+},
+"garrick_28dcec": {
+"n": "Garrick",
+"t": "You're in the street.",
+"heard": "You're in the street.",
+"err": 0.0,
+"dur": 0.99,
+"take": 0
+},
+"garrick_45915a": {
+"n": "Garrick",
+"t": "Go to bed, freak.",
+"heard": "Go to bed, freak.",
+"err": 0.0,
+"dur": 0.9,
+"take": 0
+},
+"garrick_5f0b7d": {
+"n": "Garrick",
+"t": "Who?",
+"heard": "Who? Who is that?",
+"err": 0.0,
+"dur": 0.39,
+"take": 9
+},
+"oddly_9d0b1f": {
+"n": "Oddly",
+"t": "Go out the west gate, then follow the lanterns north.",
+"heard": "go out the West Gate, then follow the Lanceron's North.",
+"err": 0.1,
+"dur": 2.73,
+"take": 3
+},
+"oddly_7b4258": {
+"n": "Oddly",
+"t": "The night Garrick died, the king left the game. And then Nobody joined.",
+"heard": "the night Garrett died, the king left the game, and then, nobody joined.",
+"err": 0.08,
+"dur": 3.85,
+"take": 2
+}
+}

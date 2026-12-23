@@ -1,0 +1,106 @@
+== 5
+= 1797936758501
+= undefined
+CHAT [3.0] <notpip> he always dives. so we make him dive HERE
+CHAT [5.5] KingVarro left the game
+T [6.0] me (-442, 66, 91) hp20 | notpip -437.5,65.0,97.5 iron_sword | Nobody none | KingVarro none | Halricc none
+CHAT [6.5] Nobody joined the game
+T [12.0] me (-442, 66, 91) hp20 | notpip -421.0,65.0,98.6 iron_sword | Nobody -420.5,73.2,99.0 golden_apple | KingVarro none | Halricc none
+T [18.0] me (-442, 66, 91) hp20 | notpip -435.7,66.0,93.7 iron_sword | Nobody -438.7,65.5,92.5 mace | KingVarro none | Halricc none
+T [24.0] me (-457, 69, 83) hp20 | notpip -441.4,65.8,92.2 iron_sword | Nobody -450.4,77.5,86.2 mace | KingVarro none | Halricc none
+T [30.0] me (-457, 69, 82) hp20 | notpip -442.7,66.0,94.9 iron_sword | Nobody -452.2,81.0,84.5 mace | KingVarro none | Halricc none
+T [36.0] me (-457, 69, 82) hp20 | notpip -458.0,65.7,89.3 iron_sword | Nobody -456.8,70.5,81.0 mace | KingVarro none | Halricc none
+T [42.0] me (-457, 69, 82) hp20 | notpip -458.5,68.9,78.5 iron_sword | Nobody -453.8,76.1,77.2 mace | KingVarro none | Halricc none
+T [48.0] me (-457, 69, 82) hp20 | notpip -456.5,67.8,78.7 iron_sword | Nobody -454.0,66.2,77.3 mace | KingVarro none | Halricc none
+T [54.0] me (-457, 69, 82) hp20 | notpip -460.7,68.0,80.6 cooked_beef | Nobody -459.2,68.5,79.1 mace | KingVarro none | Halricc none
+T [60.0] me (-457, 69, 82) hp20 | notpip -459.3,67.0,82.6 iron_sword | Nobody -458.7,66.1,84.7 mace | KingVarro none | Halricc none
+T [66.0] me (-457, 69, 82) hp20 | notpip -460.5,68.2,86.1 iron_sword | Nobody -460.0,68.4,82.8 mace | KingVarro none | Halricc none
+T [72.0] me (-457, 69, 82) hp20 | notpip -459.1,69.0,79.5 iron_sword | Nobody -457.6,67.0,78.7 mace | KingVarro none | Halricc none
+T [78.0] me (-457, 69, 82) hp20 | notpip -455.3,66.1,79.1 iron_sword | Nobody -454.4,67.2,78.1 mace | KingVarro none | Halricc none
+T [84.0] me (-457, 69, 82) hp20 | notpip -449.8,66.0,76.7 iron_sword | Nobody -449.9,65.0,75.9 mace | KingVarro none | Halricc none
+CHAT [88.7] Nobody was slain by notpip
+CHAT [88.7] Nobody left the game
+T [90.0] me (-457, 69, 82) hp20 | notpip -448.4,65.0,79.0 iron_sword | Nobody none | KingVarro none | Halricc none
+CHAT [91.7] <notpip> we got him. ASHEN WE GOT HIM
+CHAT [95.7] KingVarro joined the game
+T [96.0] me (-457, 69, 82) hp20 | notpip -448.4,65.0,79.0 iron_sword | Nobody none | KingVarro -451.5,65.0,97.5 - | Halricc -454.5,65.0,95.5 -
+CHAT [101.7] <KingVarro> a second mace. in YOUR hands
+T [102.0] me (-457, 69, 82) hp20 | notpip -448.4,65.0,79.0 iron_sword | Nobody none | KingVarro -440.7,65.0,97.5 mace | Halricc -442.5,65.0,98.4 iron_sword
+CHAT [105.2] <KingVarro> take him
+CHAT [107.7] <notpip> GO. I will hold the gate
+T [108.0] me (-457, 69, 82) hp20 | notpip -448.4,65.0,79.0 iron_sword | Nobody none | KingVarro -439.6,65.0,99.7 mace | Halricc -443.4,65.0,96.1 iron_sword
+== 6
+= 1797936873512
+= undefined
+T [8.0] me (-606, 68, 44) hp20 | Halricc -600.7,68.0,79.3 iron_sword | Osmund77 -600.0,68.0,80.5 iron_sword | Dorrinn none | TheGrimsby none
+T [16.0] me (-608, 68, 32) hp20 | Halricc -607.6,69.0,38.0 iron_sword | Osmund77 -607.9,68.0,42.3 iron_sword | Dorrinn none | TheGrimsby none
+T [24.0] me (-608, 68, 32) hp19.11872100830078 | Halricc -606.5,68.0,33.9 iron_sword | Osmund77 -608.4,68.0,35.1 iron_sword | Dorrinn none | TheGrimsby none
+T [32.0] me (-608, 68, 32) hp13.710911750793457 | Halricc -606.0,69.1,34.0 iron_sword | Osmund77 -608.1,69.2,34.1 iron_sword | Dorrinn none | TheGrimsby none
+T [40.0] me (-608, 68, 32) hp7.152508735656738 | Halricc -606.6,68.0,32.6 iron_sword | Osmund77 -607.7,68.0,34.4 iron_sword | Dorrinn none | TheGrimsby none
+CHAT [41.3] Halricc was slain by AshenTheFox using [Myth]
+CHAT [41.4] Halricc left the game
+CHAT [47.5] AshenTheFox was slain by WulfWasHere
+DEATH
+SPAWN (-481.5, 68.1, 90.5)
+T [48.1] me (-482, 68, 90) hp20 | Halricc none | Osmund77 none | Dorrinn none | TheGrimsby none
+T [56.1] me (-512, 68, 73) hp20 | Halricc none | Osmund77 -605.3,69.2,39.7 iron_sword | Dorrinn -586.3,69.2,44.7 iron_sword | TheGrimsby -584.5,66.0,44.3 iron_sword
+T [64.1] me (-530, 69, 63) hp20 | Halricc none | Osmund77 -605.1,69.0,40.1 iron_sword | Dorrinn -557.7,62.3,56.0 iron_sword | TheGrimsby -554.5,62.3,56.4 iron_sword
+T [72.1] me (-530, 68, 63) hp20 | Halricc none | Osmund77 -604.3,69.0,38.7 iron_sword | Dorrinn -534.3,68.8,62.4 iron_sword | TheGrimsby -534.9,68.8,63.0 iron_sword
+T [80.1] me (-530, 68, 63) hp20 | Halricc none | Osmund77 -604.4,68.9,39.5 iron_sword | Dorrinn -534.3,68.5,62.4 iron_sword | TheGrimsby -534.9,68.0,63.0 iron_sword
+T [88.1] me (-530, 69, 63) hp20 | Halricc none | Osmund77 -604.5,69.0,39.4 iron_sword | Dorrinn -534.3,69.2,62.3 iron_sword | TheGrimsby -536.4,68.0,63.0 iron_sword
+T [96.1] me (-530, 68, 63) hp20 | Halricc none | Osmund77 -604.3,69.0,38.6 iron_sword | Dorrinn -534.3,69.2,63.0 iron_sword | TheGrimsby -534.3,69.3,62.4 iron_sword
+T [104.1] me (-530, 69, 63) hp20 | Halricc none | Osmund77 -604.3,69.0,40.7 iron_sword | Dorrinn -534.3,68.1,63.0 iron_sword | TheGrimsby -534.3,69.2,62.4 iron_sword
+T [112.1] me (-530, 69, 63) hp20 | Halricc none | Osmund77 -604.3,69.1,40.7 iron_sword | Dorrinn -534.3,69.0,63.0 iron_sword | TheGrimsby -534.3,69.2,62.3 iron_sword
+T [120.1] me (-530, 68, 63) hp20 | Halricc none | Osmund77 -604.4,69.2,33.5 iron_sword | Dorrinn -534.3,68.0,63.0 iron_sword | TheGrimsby -534.3,69.0,62.3 iron_sword
+CHAT [125.0] <Kestrel99x> he has not repaired it once. how
+T [128.1] me (-530, 69, 63) hp20 | Halricc none | Osmund77 -604.3,69.0,40.7 iron_sword | Dorrinn -534.3,68.8,63.0 iron_sword | TheGrimsby -534.3,69.2,62.3 iron_sword
+== 7
+= 1797937008530
+= undefined
+CHAT [3.0] <notpip> put breach on it. go on
+CHAT [15.0] <notpip> see. the GAME says no
+CHAT [21.0] <notpip> so how does that thing exist
+= totem_of_undying,totem_of_undying,totem_of_undying,mace,netherite_axe,ender_pearl,wind_charge,oak_planks,golden_apple,cooked_beef
+== 8
+= 1797937033550
+= undefined
+T [4.0] me (-500, 68, 70) hp20 | notpip -481.5,70.0,46.5 iron_sword | KingVarro -481.5,70.0,43.5 mace | SableKnight -476.5,70.0,45.5 netherite_sword
+CHAT [8.0] <KingVarro> this one helped the outlaw
+T [8.0] me (-521, 68, 62) hp20 | notpip -481.5,70.0,46.5 iron_sword | KingVarro -481.5,70.0,43.5 mace | SableKnight -476.5,70.0,45.5 netherite_sword
+CHAT [11.5] <KingVarro> one mace. one king. one law
+T [12.0] me (-529, 68, 55) hp19.11872100830078 | notpip -481.5,70.0,46.5 iron_sword | KingVarro -481.5,70.0,43.5 mace | SableKnight -476.5,70.0,45.5 netherite_sword
+CHAT [15.5] <notpip> ashen if youre watching
+T [16.0] me (-529, 68, 55) hp18.768720626831055 | notpip -481.5,70.0,46.5 iron_sword | KingVarro -481.5,70.0,43.5 mace | SableKnight -476.5,70.0,45.5 netherite_sword
+CHAT [18.5] <notpip> check the chat
+T [20.0] me (-529, 69, 55) hp17.75205421447754 | notpip -481.5,70.0,46.5 iron_sword | KingVarro -481.5,70.0,43.5 mace | SableKnight -476.5,70.0,45.5 netherite_sword
+CHAT [23.3] notpip was smashed by KingVarro with [The Crown]
+CHAT [23.3] notpip left the game
+T [24.0] me (-529, 68, 55) hp12.741546630859375 | notpip none | KingVarro -481.5,70.0,45.4 mace | SableKnight -476.5,70.0,45.5 netherite_sword
+CHAT [28.0] <SableKnight> ...
+T [28.0] me (-529, 69, 55) hp9.278985977172852 | notpip none | KingVarro -481.5,70.0,45.4 mace | SableKnight -476.5,70.0,45.5 netherite_sword
+T [32.0] me (-529, 68, 55) hp5.816425323486328 | notpip none | KingVarro -481.5,70.0,45.4 mace | SableKnight -476.5,70.0,45.5 netherite_sword
+= KingVarro@(-482, 70, 45) SableKnight@(-477, 70, 45) Halricc@(-529, 69, 55) xBrannoc@(-487, 68, 51) Osmund77@(-484, 68, 51) WulfWasHere@(-478, 68, 51) Dorrinn@(-475, 68, 51) TheGrimsby@(-472, 68, 51)
+== 9
+= 1797937070572
+= undefined
+T [6.0] me (-505, 68, 76) hp20 | KingVarro -481.5,70.0,46.5 mace | Nobody none | SableKnight -477.5,70.0,47.5 netherite_sword | Halricc -493.5,68.0,51.5 diamond_sword
+T [12.0] me (-536, 69, 63) hp20 | KingVarro -481.5,70.0,46.5 mace | Nobody none | SableKnight -477.5,70.0,47.5 netherite_sword | Halricc -493.5,68.0,51.5 diamond_sword
+T [18.0] me (-537, 69, 63) hp20 | KingVarro -481.5,70.0,46.5 mace | Nobody none | SableKnight -477.5,70.0,47.5 netherite_sword | Halricc -493.5,68.0,51.5 diamond_sword
+CHAT [20.0] <Oddly> every time Nobody joins. the king leaves
+CHAT [24.0] <SableKnight> what
+T [24.0] me (-537, 69, 63) hp20 | KingVarro -481.5,70.0,46.5 mace | Nobody none | SableKnight -477.5,70.0,47.5 netherite_sword | Halricc -493.5,68.0,51.5 diamond_sword
+CHAT [28.0] <Oddly> check the log. EVERY time
+T [30.0] me (-537, 69, 63) hp20 | KingVarro -481.5,70.0,46.5 mace | Nobody none | SableKnight -477.5,70.0,47.5 netherite_sword | Halricc -493.5,68.0,51.5 diamond_sword
+CHAT [33.0] <KingVarro> careful
+T [36.0] me (-537, 69, 63) hp20 | KingVarro -481.5,70.0,46.5 mace | Nobody none | SableKnight -477.5,70.0,47.5 netherite_sword | Halricc -493.5,68.0,51.5 diamond_sword
+CHAT [38.0] <SableKnight> that mace cant be crafted. how did you get it
+T [42.0] me (-537, 69, 63) hp20 | KingVarro -481.5,70.0,46.5 mace | Nobody none | SableKnight -477.5,70.0,47.5 netherite_sword | Halricc -493.5,68.0,51.5 diamond_sword
+CHAT [43.0] <KingVarro> i didnt craft it
+CHAT [47.0] <KingVarro> i typed it
+T [48.0] me (-537, 69, 63) hp20 | KingVarro -481.5,70.0,46.5 mace | Nobody none | SableKnight -477.5,70.0,47.5 netherite_sword | Halricc -493.5,68.0,51.5 diamond_sword
+CHAT [50.0] KingVarro left the game
+CHAT [52.0] Nobody joined the game
+T [54.0] me (-537, 69, 63) hp20 | KingVarro none | Nobody -473.0,68.0,50.4 mace | SableKnight -477.5,70.0,47.5 netherite_sword | Halricc -493.5,68.0,51.5 mace
+CHAT [54.5] <SableKnight> he gave me one too. count them
+CHAT [58.0] <SableKnight> everyone out. NOW
+T [60.0] me (-537, 69, 63) hp20 | KingVarro none | Nobody -470.6,68.0,50.5 mace | SableKnight -477.5,70.0,47.5 netherite_sword | Halricc -493.5,68.0,51.5 mace

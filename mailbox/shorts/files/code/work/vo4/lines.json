@@ -1,0 +1,9 @@
+[
+ {"id":"hook","text":"That colored cap on a fire hydrant is a secret code.","gap":0.30},
+ {"id":"back","text":"You see, firefighters need to know how much water is nearby.","gap":0.30},
+ {"id":"blue","text":"Under a common US code, blue means over fifteen hundred gallons a minute.","gap":0.25},
+ {"id":"gor","text":"Green, a thousand. Orange, five hundred.","gap":0.25},
+ {"id":"red","text":"But red? Under five hundred. Barely a trickle.","gap":0.45},
+ {"id":"turn","text":"So crews skip the red one, and run for the blue.","gap":0.50},
+ {"id":"twist","text":"The answer was painted on the street, long before the fire.","gap":0.30}
+]

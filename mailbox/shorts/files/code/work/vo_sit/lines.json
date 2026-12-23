@@ -1,0 +1,230 @@
+[
+ {
+  "id": "hook",
+  "text": "In this town, nobody has sat down in 100 years.",
+  "gap": 0.38,
+  "phrases": [
+   "In this town,",
+   "nobody has sat down",
+   "in 100 years."
+  ]
+ },
+ {
+  "id": "g1",
+  "text": "Lunch is eaten standing.",
+  "gap": 0.38,
+  "phrases": [
+   "Lunch is eaten standing."
+  ]
+ },
+ {
+  "id": "g2",
+  "text": "Class is taught standing.",
+  "gap": 0.38,
+  "phrases": [
+   "Class is taught standing."
+  ]
+ },
+ {
+  "id": "g3",
+  "text": "Weddings are four hours of standing.",
+  "gap": 0.38,
+  "phrases": [
+   "Weddings are four hours of standing."
+  ]
+ },
+ {
+  "id": "g4",
+  "text": "Benches are just for decoration.",
+  "gap": 0.38,
+  "phrases": [
+   "Benches are just for decoration."
+  ]
+ },
+ {
+  "id": "g5",
+  "text": "Grandma knits on one leg.",
+  "gap": 0.38,
+  "phrases": [
+   "Grandma knits on one leg."
+  ]
+ },
+ {
+  "id": "g6",
+  "text": "The mayor's throne is a standing desk.",
+  "gap": 0.38,
+  "phrases": [
+   "The mayor's throne is a standing desk."
+  ]
+ },
+ {
+  "id": "g7",
+  "text": "Chairs are sold as art.",
+  "gap": 0.38,
+  "phrases": [
+   "Chairs are sold as art."
+  ]
+ },
+ {
+  "id": "they",
+  "text": "They say if you sit, something enormous sits down next to you.",
+  "gap": 0.38,
+  "phrases": [
+   "They say if you sit,",
+   "something enormous sits down next to you."
+  ]
+ },
+ {
+  "id": "moved",
+  "text": "We moved in on a Monday and nobody told us the rule.",
+  "gap": 0.38,
+  "phrases": [
+   "We moved in on a Monday",
+   "and nobody told us the rule."
+  ]
+ },
+ {
+  "id": "broke",
+  "text": "I got tired and sat on a bench.",
+  "gap": 0.38,
+  "phrases": [
+   "I got tired",
+   "and sat on a bench."
+  ]
+ },
+ {
+  "id": "crowd",
+  "text": "Nothing happened. But a man fainted. A woman covered her baby's eyes.",
+  "gap": 0.38,
+  "phrases": [
+   "Nothing happened.",
+   "But a man fainted.",
+   "A woman covered her baby's eyes."
+  ]
+ },
+ {
+  "id": "school",
+  "text": "At school, they put my desk in the hallway. Alone. They called me Sitty.",
+  "gap": 0.38,
+  "phrases": [
+   "At school,",
+   "they put my desk in the hallway.",
+   "Alone.",
+   "They called me Sitty."
+  ]
+ },
+ {
+  "id": "night",
+  "text": "Something felt off. At night, the whole town sighed, super low.",
+  "gap": 0.38,
+  "phrases": [
+   "Something felt off.",
+   "At night, the whole town sighed, super low."
+  ]
+ },
+ {
+  "id": "thu",
+  "text": "On Thursday, Gus the farmer sat on his hay.",
+  "gap": 0.38,
+  "phrases": [
+   "On Thursday, Gus the farmer",
+   "sat on his hay."
+  ]
+ },
+ {
+  "id": "lock",
+  "text": "He ran into his barn and locked the door. For good.",
+  "gap": 0.38,
+  "phrases": [
+   "He ran into his barn",
+   "and locked the door. For good."
+  ]
+ },
+ {
+  "id": "ult",
+  "text": "The town surrounded me. Since you came, the ground is angry. Tonight, sit in the square. Alone.",
+  "gap": 0.38,
+  "phrases": [
+   "The town surrounded me.",
+   "Since you came, the ground is angry.",
+   "Tonight, sit in the square.",
+   "Alone."
+  ]
+ },
+ {
+  "id": "mid",
+  "text": "At midnight, the ground shook, and the iron house opened.",
+  "gap": 0.38,
+  "phrases": [
+   "At midnight, the ground shook,",
+   "and the iron house opened."
+  ]
+ },
+ {
+  "id": "real",
+  "text": "It was the Iron Golem. Taller than the town hall. He looked at me, then at the bench.",
+  "gap": 0.38,
+  "phrases": [
+   "It was the Iron Golem.",
+   "Taller than the town hall.",
+   "He looked at me,",
+   "then at the bench."
+  ]
+ },
+ {
+  "id": "reveal",
+  "text": "Then I got it. He had been standing for 100 years. Waiting for someone to sit first.",
+  "gap": 0.38,
+  "phrases": [
+   "Then I got it.",
+   "He had been standing for 100 years.",
+   "Waiting for someone to sit first."
+  ]
+ },
+ {
+  "id": "sat",
+  "text": "So I sat. He sat. The whole town felt it.",
+  "gap": 0.38,
+  "phrases": [
+   "So I sat. He sat.",
+   "The whole town felt it."
+  ]
+ },
+ {
+  "id": "open",
+  "text": "And the town sighed for the first time in a century. Gus came out of his barn, crying.",
+  "gap": 0.38,
+  "phrases": [
+   "And the town sighed for the first time in a century.",
+   "Gus came out of his barn,",
+   "crying."
+  ]
+ },
+ {
+  "id": "end1",
+  "text": "Kids learned chairs exist. Grandma learned she hated standing.",
+  "gap": 0.38,
+  "phrases": [
+   "Kids learned chairs exist.",
+   "Grandma learned she hated standing."
+  ]
+ },
+ {
+  "id": "mayor",
+  "text": "And the mayor? He'd had a secret recliner the whole time.",
+  "gap": 0.38,
+  "phrases": [
+   "And the mayor?",
+   "He'd had a secret recliner",
+   "the whole time."
+  ]
+ },
+ {
+  "id": "cta",
+  "text": "Like and subscribe. Or stand there.",
+  "gap": 0.38,
+  "phrases": [
+   "Like and subscribe. Or stand there."
+  ]
+ }
+]

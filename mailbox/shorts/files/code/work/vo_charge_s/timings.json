@@ -1,0 +1,227 @@
+[
+ {
+  "id": "hook",
+  "text": "In this town, nobody can say anything but skibidi.",
+  "start": 0.057,
+  "end": 2.014,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 5.29
+ },
+ {
+  "id": "g1",
+  "text": "Hello is skibidi. So is goodbye.",
+  "start": 2.531,
+  "end": 3.836,
+  "attempts": 1,
+  "wer": 0.167,
+  "rate": 5.28
+ },
+ {
+  "id": "g2",
+  "text": "Even arguments are just skibidi.",
+  "start": 4.181,
+  "end": 5.284,
+  "attempts": 1,
+  "wer": 0.2,
+  "rate": 5.22
+ },
+ {
+  "id": "g3",
+  "text": "A scoreboard counts the days since the last real word.",
+  "start": 5.629,
+  "end": 7.797,
+  "attempts": 1,
+  "wer": 0.1,
+  "rate": 5.31
+ },
+ {
+  "id": "g4",
+  "text": "Even the dog barks skibidi.",
+  "start": 8.142,
+  "end": 9.24,
+  "attempts": 3,
+  "wer": 0.4,
+  "rate": 5.23
+ },
+ {
+  "id": "g5",
+  "text": "The dictionary has security guards.",
+  "start": 9.585,
+  "end": 10.704,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 5.14
+ },
+ {
+  "id": "g6",
+  "text": "Speaking needs a permit.",
+  "start": 11.049,
+  "end": 12.039,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.65
+ },
+ {
+  "id": "they",
+  "text": "They say if anyone says a real word, the Shusher wakes up.",
+  "start": 12.384,
+  "end": 14.984,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 5.31
+ },
+ {
+  "id": "moved",
+  "text": "We moved in on a Monday and nobody told us the rule.",
+  "start": 15.559,
+  "end": 18.161,
+  "attempts": 2,
+  "wer": 0.0,
+  "rate": 5.31
+ },
+ {
+  "id": "broke",
+  "text": "I stubbed my toe and said a real word.",
+  "start": 18.563,
+  "end": 20.523,
+  "attempts": 2,
+  "wer": 0.0,
+  "rate": 5.28
+ },
+ {
+  "id": "crowd",
+  "text": "Nothing happened. But a man fainted. A woman covered her baby's ears.",
+  "start": 20.983,
+  "end": 23.603,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 5.27
+ },
+ {
+  "id": "school",
+  "text": "At school, nobody sat near me. They called me Dictionary.",
+  "start": 24.063,
+  "end": 26.234,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 5.3
+ },
+ {
+  "id": "omen",
+  "text": "Something felt off. Every night, something whispered under my floor. And every morning, the whispers were louder.",
+  "start": 26.751,
+  "end": 30.439,
+  "attempts": 1,
+  "wer": 0.059,
+  "rate": 5.3
+ },
+ {
+  "id": "thu",
+  "text": "On Thursday, Pip the baker said bread.",
+  "start": 31.014,
+  "end": 32.757,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.62
+ },
+ {
+  "id": "step",
+  "text": "The ground shook. A giant hand burst out and grabbed him.",
+  "start": 33.159,
+  "end": 35.552,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 5.29
+ },
+ {
+  "id": "ult",
+  "text": "The town surrounded me. Since you spoke, the whispers are louder. Tonight, come to the square. Alone.",
+  "start": 36.012,
+  "end": 39.705,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 5.29
+ },
+ {
+  "id": "mid",
+  "text": "At midnight, the square split open.",
+  "start": 40.28,
+  "end": 41.88,
+  "attempts": 2,
+  "wer": 0.167,
+  "rate": 4.32
+ },
+ {
+  "id": "real",
+  "text": "It was huge. Taller than the town hall. It reached for me. I flinched.",
+  "start": 42.512,
+  "end": 45.55,
+  "attempts": 2,
+  "wer": 0.0,
+  "rate": 5.3
+ },
+ {
+  "id": "reveal",
+  "text": "Then I got it. The whispers were a cry for help. It was never angry. It was just lonely.",
+  "start": 45.953,
+  "end": 50.07,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 5.31
+ },
+ {
+  "id": "fix",
+  "text": "So I said hello. Everyone said hello. Together.",
+  "start": 50.702,
+  "end": 52.94,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.11
+ },
+ {
+  "id": "plop",
+  "text": "And the giant said hello back.",
+  "start": 53.343,
+  "end": 54.653,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 5.27
+ },
+ {
+  "id": "fin",
+  "text": "The Shusher smiled, put Pip down, and waved.",
+  "start": 55.17,
+  "end": 56.905,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 5.3
+ },
+ {
+  "id": "epi",
+  "text": "Everyone could talk again. Nobody had anything to say.",
+  "start": 57.25,
+  "end": 59.202,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 5.3
+ },
+ {
+  "id": "mayor",
+  "text": "And the mayor? He said no comment the whole time.",
+  "start": 59.547,
+  "end": 61.718,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 5.3
+ },
+ {
+  "id": "cta",
+  "text": "Like and subscribe. Or skibidi.",
+  "start": 62.293,
+  "end": 63.983,
+  "attempts": 1,
+  "wer": 0.2,
+  "rate": 3.4
+ }
+]

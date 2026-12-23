@@ -1,0 +1,149 @@
+GELO YOUTUBE RESEARCH — CONSOLIDATED FINAL RECORD
+Collection date: 2026-12-12. Source: public YouTube pages and public player/comment metadata read through Chrome.
+This file consolidates the original audit and all continuation results. Ranks are those of the originally captured channel lists; metrics were measured at different times.
+
+TABLE A — CHANNEL FACTS
+FIELD | VALUE
+Channel | SoyGelo
+Handle | @Gelo2MC
+Channel URL | https://www.youtube.com/@Gelo2MC
+Subscribers | 5.49m
+Videos (initial About) | 529
+Videos (later header) | 530
+Total views | 3,140,807,317
+Joined | 30 Aug 2022
+Country shown | Argentina
+Instagram | instagram.com/gelominecraft
+TikTok | tiktok.com/@geloshorts
+Twitter | twitter.com/minecraft_gelo
+Discord | discord.com/invite/dFHEDGRx5q
+
+TABLE B — 40 SHORTS: ORIGINAL METADATA AND FINAL COMMENT AUDIT
+LIST | RANK | VIDEO ID | URL | ORIGINAL SPANISH TITLE | ENGLISH AUTO-DUB DISPLAY TITLE | INITIAL VIEW LABEL/ACCESSIBLE COUNT | EXACT LATER METADATA VIEWS | INITIAL LIKES | INITIAL TOTAL COMMENT LABEL | INITIAL VISIBLE DATE | SOURCE UPLOAD TIMESTAMP | DURATION SECONDS | DURATION MM:SS (CONVERTED) | HASHTAGS IN RECOVERED PLAYER DESCRIPTION | TOP PAGES | NEWEST PAGES | UNIQUE TOP-LEVEL COMMENTS | PINNED COMMENT (FIRST 200) | PINNED LIKES | TOP COMMENT (FIRST 140) | LIKES | SECOND COMMENT (FIRST 140) | LIKES | STATUS
+POPULAR | 1 | EtPPpRbCl9g | https://www.youtube.com/shorts/EtPPpRbCl9g | NADIE PISA EL SUELO! | NO ONE STEPS ON THE GROUND! | 50,270,453 | 50272680 | 1m | 3,202 | 14 Oct 2026 | 2026-10-13T13:00:01-07:00 | 124 | 2:04 | NONE RETURNED | 49 | 147 | 2927 | NONE | NONE | Contexto:Y NADIE NOS CONTO LA REGLA🗣️🔥 | 7.3k | CONTEXTO: DESDE QUE LLEGASTE 🗣️🔥🔥🔥 | 4k | BOTH SORTS EXHAUSTED
+POPULAR | 2 | qJ_nWRrtr5s | https://www.youtube.com/shorts/qJ_nWRrtr5s | NADIE USA LAS MANOS!!! | NOBODY USES THEIR HANDS!!! | 44,080,261 | 44096565 | 1m | 4,288 | 15 Oct 2026 | 2026-10-14T15:30:27-07:00 | 118 | 1:58 | NONE RETURNED | 49 | 198 | 3957 | NONE | NONE | Y nunca falta"nadie nos contó la regla"🤑.                                                   Edith=weyes ya por favor no puedo dormir por sus | 4k | Nunca falla el "Desde que llegaste"🗣️🔥🔥 | 1.2k | BOTH SORTS EXHAUSTED
+POPULAR | 3 | jeM6FG3Zwxc | https://www.youtube.com/shorts/jeM6FG3Zwxc | NADIE DICE SU NOMBRE!!! | NO ONE SAYS HIS NAME!!! | 43m | 43475871 | 1m | 3,965 | 13 Oct 2026 | 2026-10-12T13:00:21-07:00 | 138 | 2:18 | NONE RETURNED | 50 | 177 | 3524 | NONE | NONE | Lietralmente en estos videos el ciclo es: gelo rompe la regla,todos se asustan,alguien se muere,lo mandan para que muera,termina haciendose | 7.2k | El pelirrojo:veo un digno rival | 2.3k | BOTH SORTS EXHAUSTED
+POPULAR | 4 | ULsAvt8uPEg | https://www.youtube.com/shorts/ULsAvt8uPEg | EN ESTE MUNDO TU HIJO NACE MALDITO!!! | IN THIS WORLD YOUR CHILD IS BORN CURSED!!! | 40,484,042 | 40485131 | 1.1m | 3,972 | 12 Oct 2026 | 2026-10-11T14:30:13-07:00 | 125 | 2:05 | NONE RETURNED | 50 | 182 | 3624 | NONE | NONE | El pelirrojo: ¡ESTA BATALLA SERA LEGENDARIA! 🗣🔥🔥🔥 | 9.7k | Se me ocurrió algo si unos amigos pasan toda su vida y cuando tengan 40-60 años que un amigo mate al otro amigo entonces renaceria y luego e | 5.9k | BOTH SORTS EXHAUSTED
+POPULAR | 5 | gAbKCWzabok | https://www.youtube.com/shorts/gAbKCWzabok | NADIE HACE POPO!!! | NOBODY POOPS!!! | 38,893,278 | 38901581 | 782k | 3,502 | 17 Oct 2026 | 2026-10-16T11:00:22-07:00 | 114 | 1:54 | NONE RETURNED | 47 | 161 | 3201 | NONE | NONE | "y nadie nos contó la regla" 🗣️🔥✨ | 7k | Vegetariano ❎ / Kakatariano ✅ | 3.4k | BOTH SORTS EXHAUSTED
+POPULAR | 6 | DrEQtMmXDbw | https://www.youtube.com/shorts/DrEQtMmXDbw | AQUI NADIE TIENE SOMBRERO!!! | NOBODY HERE WEARS A HAT!!! | 38m | 38088012 | 834k | 2,491 | 17 Oct 2026 | 2026-10-16T19:00:43-07:00 | 107 | 1:47 | NONE RETURNED | 50 | 108 | 2152 | NONE | NONE | “ese sombrero no se me sale ni para dormir” JAJAJAJAJ | 3.3k | Estos videos son: / 1. Hay una regla extraña en un pueblo. / 2. Hay un monstruo o algo que acaba con las personas que rompen esa regla. / 3. Ll | 1.9k | BOTH SORTS EXHAUSTED
+POPULAR | 7 | Grpt6YCvZqI | https://www.youtube.com/shorts/Grpt6YCvZqI | AQUI NADIE DICE QUE NO!!! | NOBODY HERE SAYS NO!!! | 36m | 36621973 | 938k | 5,367 | NOT VISIBLE | 2026-10-15T13:00:22-07:00 | 114 | 1:54 | NONE RETURNED | 51 | 248 | 4960 | NONE | NONE | Nunca puede faltar alcalde adelante 🗣🗣🗣 | 3.9k | Sus vídeos: / 1. Hay un pueblo con una regla rara / 2.Nadie le cuenta la regla al prota / 3.El prota rompe la regla pero no le pasa nada / 4.Alguien | 3.4k | BOTH SORTS EXHAUSTED
+POPULAR | 8 | TCsSR7uTWTY | https://www.youtube.com/shorts/TCsSR7uTWTY | AQUI NADIE PARPADEA!!! | NO ONE BLINKS HERE!!! | 32m | 32040937 | 1m | 3,160 | 16 Oct 2026 | 2026-10-15T15:30:37-07:00 | 118 | 1:58 | NONE RETURNED | 49 | 122 | 2434 | NONE | NONE | NOT VISIBLE | 8k | Trama del vídeo / 1:en este pueblo esta prohibido tal / 2:llega al pueblo / 3:nadie le dice la regla / 4:rompe la regla / 5:personas desaparecen / 6:el | 6.1k | BOTH SORTS EXHAUSTED
+POPULAR | 9 | FL4XrIosV2g | https://www.youtube.com/shorts/FL4XrIosV2g | TIENEN UN RELOJ EN EL PECHO!!! | THEY HAVE A CLOCK ON THEIR CHEST!!! | 30,732,883 | 30733827 | 850k | 1,430 | 13 Oct 2026 | 2026-10-12T15:30:24-07:00 | 137 | 2:17 | NONE RETURNED | 50 | 64 | 1277 | NONE | NONE | Como no va a ser raro si nació con lentes y todo | 2.3k | El pelirojo:no / El sombrero rojo:si xddd / Edit nunca había llegado a los 1k likes gracias💕🔥🎊 | 1.8k | BOTH SORTS EXHAUSTED
+POPULAR | 10 | 1klR6ZAp18c | https://www.youtube.com/shorts/1klR6ZAp18c | EN ESTE PUEBLO SI TE RIES PIERDES... | IN THIS TOWN, IF YOU LAUGH, YOU LOSE... | 30,628,075 | 30628291 | 894k | 3,319 | 14 Oct 2026 | 2026-10-13T15:30:38-07:00 | 122 | 2:02 | NONE RETURNED | 50 | 129 | 2578 | NONE | NONE | NOT VISIBLE | 8.5k | En todos los shorts son "si se quiere llevar a alguien, que seas tú" | 2.3k | BOTH SORTS EXHAUSTED
+POPULAR | 11 | rOLGKsOubGI | https://www.youtube.com/shorts/rOLGKsOubGI | EN EL PUEBLO HAY UN MILLON!!! | THERE'S A MILLION PEOPLE IN TOWN!!! | 29,613,748 | 29614744 | 880k | 3,412 | 15 Oct 2026 | 2026-10-14T11:00:06-07:00 | 113 | 1:53 | NONE RETURNED | 49 | 157 | 3139 | NONE | NONE | LOS PUEBLOS SE UNIERON | 12k | Si quiero ir y no me esperaba que todas las historias se JUNTARAN | 6.4k | BOTH SORTS EXHAUSTED
+POPULAR | 12 | bhWUMpZ4iy8 | https://www.youtube.com/shorts/bhWUMpZ4iy8 | AQUI EL ROJO ESTA PROHIBIDO!!! | RED IS FORBIDDEN HERE!!! | 28m | 28336181 | 748k | 2,477 | 15 Oct 2026 | 2026-10-14T17:30:19-07:00 | 116 | 1:56 | NONE RETURNED | 49 | 111 | 2204 | NONE | NONE | Siempre el alcalde: si quiere a alguien que seas tu | 3k | Contexto: nadie nos contó la regla | 1.9k | BOTH SORTS EXHAUSTED
+POPULAR | 13 | 7BS4ftpNEE0 | https://www.youtube.com/shorts/7BS4ftpNEE0 | AQUI NADIE PUEDE DIBUJAR!!! | NOBODY CAN DRAW HERE!!! | 25m | 25998767 | 532k | 1,780 | 17 Oct 2026 | 2026-10-17T09:00:20-07:00 | 121 | 2:01 | NONE RETURNED | 50 | 80 | 1590 | NONE | NONE | Por que aunque sus videos son muuy repetitivos siguen siendo adictivos 🥀 | 2.1k | Nunca falta: el alcalde desde que llegaste ahora todos quieren hacerlo | 1.6k | BOTH SORTS EXHAUSTED
+POPULAR | 14 | Mce8KdeZdn8 | https://www.youtube.com/shorts/Mce8KdeZdn8 | SI PASAS UN AÑO SIN NOVIA, TE VUELVES ESTATUA!!! | IF YOU SPEND A YEAR WITHOUT A GIRLFRIEND, YOU TURN INTO A STATUE!!! | 25m | 25910982 | 532k | 5,532 | 25 Nov 2026 | 2026-11-24T14:30:07-08:00 | 132 | 2:12 | NONE RETURNED | 52 | 251 | 5011 | NONE | NONE | Como se sintio gelo: | 20k | Ni mi ex me iluciono tanto | 19k | BOTH SORTS EXHAUSTED
+POPULAR | 15 | J3tThnzlaZo | https://www.youtube.com/shorts/J3tThnzlaZo | NADIE PUEDE DECIR "TE AMO" | NO ONE CAN SAY "I LOVE YOU" | 25m | 25436357 | 662k | 4,033 | 1 Nov 2026 | 2026-11-01T07:30:37-08:00 | 121 | 2:01 | NONE RETURNED | 50 | 182 | 3625 | NONE | NONE | Nunca falta: "EN ESTE PUEBLO"🗣️🔥🔥🔥🔥 | 7.5k | Gela y Gelo omg 🥹💗 que lindo | 5.1k | BOTH SORTS EXHAUSTED
+POPULAR | 16 | J3o8P1P9WPQ | https://www.youtube.com/shorts/J3o8P1P9WPQ | EN ESTE MUNDO TODOS DUERMEN AFUERA!!! | IN THIS TOWN EVERYONE SLEEPS OUTSIDE!!! | 24m | 24680351 | 736k | 1,659 | 12 Oct 2026 | 2026-10-11T16:30:12-07:00 | 158 | 2:38 | NONE RETURNED | 51 | 69 | 1360 | Habia subido otro de comer afuera, este es de dormir, pero vendran videos aun mejores!!! | 2.2k | El pelirrojo: No me vas a quitar la chamba | 2.4k | Habia subido otro de comer afuera, este es de dormir, pero vendran videos aun mejores!!! | 2.2k | BOTH SORTS EXHAUSTED
+POPULAR | 17 | pbHpgYzxxB0 | https://www.youtube.com/shorts/pbHpgYzxxB0 | SI MIENTES, CRECES!!! | IF YOU LIE, YOU GROW!!! | 23,743,217 | 23743478 | 606k | 1,352 | 23 Oct 2026 | 2026-10-22T19:00:07-07:00 | 126 | 2:06 | NONE RETURNED | 49 | 51 | 1006 | NONE | NONE | El don Ramón ? | 4.3k | ¿Y es para java o bedrock? | 930 | BOTH SORTS EXHAUSTED
+POPULAR | 18 | zrKql-y9uWc | https://www.youtube.com/shorts/zrKql-y9uWc | AQUI NADIE RESPIRA!!! | NOBODY BREATHES HERE!!! | 23m | 23428248 | 621k | 2,540 | 17 Oct 2026 | 2026-10-16T17:00:35-07:00 | 117 | 1:57 | NONE RETURNED | 51 | 109 | 2165 | NONE | NONE | No importa donde vaya el BL siempre me persigue 🤫🧏🗣️🔥XD | 2k | Se hizo realidad... (antes decían "el proximo: EN ESTE PUEBLO NO SE PUEDE RESPIRAR") | 1.8k | BOTH SORTS EXHAUSTED
+POPULAR | 19 | rvfjtatNpHA | https://www.youtube.com/shorts/rvfjtatNpHA | SOY UN LÁPIZ Y ME ENAMORÉ DE LA GOMA!!! | I'M A PENCIL AND I FELL IN LOVE WITH THE ERASER!!! | 23m | 23285844 | 342k | 1,868 | 30 Nov 2026 | 2026-11-30T08:30:16-08:00 | 117 | 1:57 | NONE RETURNED | 48 | 77 | 1539 | NONE | NONE | Llega el corrector. / El alcalde: | 4.7k | Creo q es la historia mas random de gelo :v | 4.2k | BOTH SORTS EXHAUSTED
+POPULAR | 20 | A7wKOhfJlhQ | https://www.youtube.com/shorts/A7wKOhfJlhQ | AQUI NADIE TIENE MASCOTA!!! | NO ONE HERE HAS A PET!!! | 22m | 22617201 | 584k | 6,917 | 16 Oct 2026 | 2026-10-15T17:30:05-07:00 | 113 | 1:53 | NONE RETURNED | 50 | 299 | 5965 | NONE | NONE | El cerdo con corona me recordó a tegnoblade | 8.3k | Todos los videos son / 1-en este pueblo no se puede..... / 2-llegaste al pueblo y nadie te dice la regla / 3-rompes la regla / 4desaparece gente / 5- | 3.2k | BOTH SORTS EXHAUSTED
+LATEST | 1 | oold4yfcOPA | https://www.youtube.com/shorts/oold4yfcOPA | MITAD DEL MUNDO VIVE AYER Y MITAD VIVE MAÑANA!!! | HALF THE WORLD LIVES YESTERDAY AND HALF LIVES TOMORROW!!! | 176k | 324494 | 9.8k | 165 | 1h Ago | 2026-12-11T16:30:26-08:00 | 112 | 1:52 | NONE RETURNED | 7 | 9 | 179 | NONE | NONE | El alcalde abraso a Gelo por primera vez 😮❤❤❤ QUE BONITOOOOO | 360 | Frases del alcalde: "Desde que llegaste.... " 👽🫰💜 | 102 | BOTH SORTS EXHAUSTED
+LATEST | 2 | uRXT6z3AJEQ | https://www.youtube.com/shorts/uRXT6z3AJEQ | SOY LA ESTRELLA DE LA PUNTA DEL ÁRBOL Y ME DAN MIEDO LAS ALTURAS!!! | I'M THE STAR ON TOP OF THE TREE AND I'M AFRAID OF HEIGHTS!!! | 634k | 828978 | 17k | 261 | 3h Ago | 2026-12-11T15:01:53-08:00 | 122 | 2:02 | NONE RETURNED | 12 | 13 | 259 | NONE | NONE | geloo que pasó con el "EN ESTE PUEBLO 🗣️🔥🔥"? | 164 | Mientras tanto el camarógrafo: | 125 | BOTH SORTS EXHAUSTED
+LATEST | 3 | FbJGnCLDr9A | https://www.youtube.com/shorts/FbJGnCLDr9A | SI TE DUERMES PENSANDO EN ALGUIEN, TE DESPIERTAS EN SU CUERPO!!! | IF YOU FALL ASLEEP THINKING OF SOMEONE, YOU WAKE UP IN THEIR BODY!!! | 789k | 941285 | 27k | 299 | 6h Ago | 2026-12-11T12:00:32-08:00 | 114 | 1:54 | NONE RETURNED | 10 | 14 | 263 | NONE | NONE | En este pueblo todos pueden enviar GIFs, menos yo, US US US🗣️🔥🔥🔥 | 249 | Gelo: en este pueblo el alcalde: desde cuándo llegaste | 139 | BOTH SORTS EXHAUSTED
+LATEST | 4 | eUbi-Yslh7U | https://www.youtube.com/shorts/eUbi-Yslh7U | EN ESTE PUEBLO, EL QUE LLEGA ARRIBA DEL MURO NUNCA MÁS TRABAJA!!! | IN THIS TOWN, THE ONE WHO REACHES THE TOP OF THE WALL NEVER WORKS AGAIN!!! | 2m | 2382399 | 50k | 270 | 7h Ago | 2026-12-11T10:30:31-08:00 | 125 | 2:05 | NONE RETURNED | 11 | 14 | 270 | NONE | NONE | Ni dejan descansar a Gela | 443 | Gelo:Que / El alcalde:DESDE QUE LLEGASTE TODOS DICEN QUE- | 305 | BOTH SORTS EXHAUSTED
+LATEST | 5 | Q1WnaVhGZ10 | https://www.youtube.com/shorts/Q1WnaVhGZ10 | LLUEVE LO QUE EL PUEBLO COMIÓ AYER!!! | IT RAINS WHAT THE TOWN ATE YESTERDAY!!! | 2,148,867 | 2331790 | 53k | 824 | 9h Ago | 2026-12-11T09:15:15-08:00 | 116 | 1:56 | NONE RETURNED | 30 | 41 | 813 | NONE | NONE | Gelo habla / El alcalde:desde que llegaste | 440 | uuf referencia 🗣️📢💥💥💥💥 | 410 | BOTH SORTS EXHAUSTED
+LATEST | 6 | tpiNJbCnSlE | https://www.youtube.com/shorts/tpiNJbCnSlE | CADA ESCALÓN TE HACE UN AÑO MÁS GRANDE!!! | EVERY STEP MAKES YOU A YEAR OLDER!!! | 5.9m | 6079119 | 150k | 621 | 11 Dec 2026 | 2026-12-10T16:30:23-08:00 | 123 | 2:03 | NONE RETURNED | 24 | 30 | 590 | NONE | NONE | Gelo y el alcalde volviendo a llevarse bien 🥹 | 1.4k | GELO cuándo dominó YouTube con estos videos | 683 | BOTH SORTS EXHAUSTED
+LATEST | 7 | Jukdkr21WCc | https://www.youtube.com/shorts/Jukdkr21WCc | SI SE TE PONE LA PIEL DE GALLINA, NO TE DES VUELTA!!! | IF YOU GET GOOSEBUMPS, DON'T TURN AROUND!!! | 587k | 595653 | 22k | 302 | 11 Dec 2026 | 2026-12-10T15:30:07-08:00 | 141 | 2:21 | NONE RETURNED | 10 | 13 | 244 | NONE | NONE | ¿Para cuándo un ship del alcalde y Gelo🗣️🔥? / Edit 1: Yaya gente solo es un ship💀 ni siquiera se sabe si es canon no me tiren Hate👺 | 255 | Desde que llegastes 🗣️🔥 | 145 | BOTH SORTS EXHAUSTED
+LATEST | 8 | kj2gHhjih6I | https://www.youtube.com/shorts/kj2gHhjih6I | TODOS PUEDEN VER A LOS MONSTRUOS… MENOS YO!!! | EVERYONE CAN SEE THE MONSTERS… EXCEPT ME!!! | 511k | 517368 | 14k | 279 | 11 Dec 2026 | 2026-12-10T12:00:38-08:00 | 107 | 1:47 | NONE RETURNED | 12 | 14 | 267 | NONE | NONE | Anoten, muchachos: ahora sabemos cómo son los ojos de gelo | 122 | Se iba a proyectar al inicio 🗣️🔥 | 114 | BOTH SORTS EXHAUSTED
+LATEST | 9 | zOeR7DChAFY | https://www.youtube.com/shorts/zOeR7DChAFY | MITAD DEL MUNDO TIENE 10 AÑOS Y MITAD TIENE 80!!! | HALF THE WORLD IS 10 YEARS OLD AND HALF IS 80!!! | 3m | 3091158 | 81k | 497 | 11 Dec 2026 | 2026-12-10T10:30:15-08:00 | 121 | 2:01 | NONE RETURNED | 18 | 22 | 437 | NONE | NONE | Se hizo canon de golpe el gelo respira y el Alcalde le dice desde que llegaste 🗣️🔥 | 1.5k | Se nota que leyó los comentarios y hizo canon a 50 cosas en el mismo vídeo xd | 572 | BOTH SORTS EXHAUSTED
+LATEST | 10 | G4fh27txc8I | https://www.youtube.com/shorts/G4fh27txc8I | ARRIBA DE CADA UNO SE VE CUÁNTAS MENTIRAS DIJO!!! | ABOVE EVERYONE'S HEAD YOU CAN SEE HOW MANY LIES THEY'VE TOLD!!! | 1.3m | 1398917 | 44k | 309 | 11 Dec 2026 | 2026-12-10T09:15:17-08:00 | 120 | 2:00 | NONE RETURNED | 11 | 14 | 271 | NONE | NONE | Esos pendejos le dicen mentiroso y ellos tienen hasta 40 mientras y Gelo  solo una XDDDDDDDDDD | 451 | Amor yo estoy peor que el alcalde | 224 | BOTH SORTS EXHAUSTED
+LATEST | 11 | LG2SUMch4bs | https://www.youtube.com/shorts/LG2SUMch4bs | SI LA MAESTRA TE DICE QUÉDATE DESPUÉS DE CLASE, NO TE QUEDES!!! | IF THE TEACHER TELLS YOU TO STAY AFTER CLASS, DON'T STAY!!! | 844k | 847748 | 24k | 404 | 10 Dec 2026 | 2026-12-09T16:30:04-08:00 | 124 | 2:04 | NONE RETURNED | 15 | 19 | 369 | NONE | NONE | Este hombre no descansa 🥀 | 166 | Me eché agua a la profesora y me mandó a la dirección | 115 | BOTH SORTS EXHAUSTED
+LATEST | 12 | XEa_cfDg3J0 | https://www.youtube.com/shorts/XEa_cfDg3J0 | EN ESTA PECERA, SOY EL PEZ ROJO!!! | IN THIS FISH TANK, I AM THE GOLDFISH!!! | 1.9m | 1947238 | 37k | 621 | 10 Dec 2026 | 2026-12-09T15:33:42-08:00 | 122 | 2:02 | NONE RETURNED | 22 | 27 | 533 | NONE | NONE | Día 1 pidiendo que haya un pueblo donde se proyecten | 330 | En cada video si intento ser veloz,ya hay un NPC diciendo "primero❤"(y son varios) | 140 | BOTH SORTS EXHAUSTED
+LATEST | 13 | Uv61ok45xS4 | https://www.youtube.com/shorts/Uv61ok45xS4 | EN ESTE PUEBLO, PUEDES CAMBIAR DE MEJOR AMIGO!!! | IN THIS TOWN, YOU CAN CHANGE YOUR BEST FRIEND!!! | 9.3m | 9437958 | 171k | 1,011 | 10 Dec 2026 | 2026-12-09T12:30:31-08:00 | 126 | 2:06 | NONE RETURNED | 36 | 45 | 893 | NONE | NONE | El alcalde ya no tiene más presupuestos para "desde que llegastes este puente es el ma sfeo del pueblo" | 645 | Felicidades encontraste a tinki winqui te faltan 89/100 | 566 | BOTH SORTS EXHAUSTED
+LATEST | 14 | mne1KGH2ts4 | https://www.youtube.com/shorts/mne1KGH2ts4 | UNA VEZ AL AÑO, PUEDES CAMBIAR DE VIDA POR TRES DÍAS!!! | ONCE A YEAR, YOU CAN SWAP LIVES FOR THREE DAYS!!! | 1.3m | 1327538 | 37k | 357 | 10 Dec 2026 | 2026-12-09T11:00:31-08:00 | 122 | 2:02 | NONE RETURNED | 12 | 17 | 321 | NONE | NONE | Entonces Benja y gelo son primos 🗣️🔥 | 401 | "Desde que llegastes" y "en este pueblo son dos palabras eternas | 159 | BOTH SORTS EXHAUSTED
+LATEST | 15 | 8DEUVU7tKaA | https://www.youtube.com/shorts/8DEUVU7tKaA | SOY UNA ALCANCÍA… Y PARA CUMPLIR SU SUEÑO, EL NENE ME TIENE QUE ROMPER!!! | NOT CAPTURED | 2.1m | 2134698 | 54k | 429 | 10 Dec 2026 | 2026-12-09T09:30:25-08:00 | 126 | 2:06 | NONE RETURNED | 16 | 20 | 385 | NONE | NONE | En este pueblo soy un horno, y siempre me prenden 🗣️🔥🔥 | 247 | Gelo respira * / El alcalde : desde que llegaste ... | 214 | BOTH SORTS EXHAUSTED
+LATEST | 16 | 6h1AJjmk6Z8 | https://www.youtube.com/shorts/6h1AJjmk6Z8 | SI TE GUSTA ALGUIEN, TE PONES VERDE!!! | IF YOU LIKE SOMEONE, YOU TURN GREEN!!! | 5m | 5055932 | 133k | 3,817 | 9 Dec 2026 | 2026-12-08T18:15:23-08:00 | 109 | 1:49 | NONE RETURNED | 48 | 181 | 3612 | NONE | NONE | Ya no hay un gelo para una gela | 5.9k | Gelo ilusionandose y viendo que nuevamente lo cambiaron: | 5.5k | BOTH SORTS EXHAUSTED
+LATEST | 17 | Ki2o3moCfyA | https://www.youtube.com/shorts/Ki2o3moCfyA | SOY UNA PELOTA QUE QUEDÓ ARRIBA DE UN TECHO HACE VEINTE AÑOS!!! | I'M A BALL THAT'S BEEN STUCK ON A ROOF FOR TWENTY YEARS!!! | 7.1m | 7188656 | 115k | 1,594 | 9 Dec 2026 | 2026-12-08T14:00:35-08:00 | 122 | 2:02 | NONE RETURNED | 45 | 71 | 1405 | NONE | NONE | Gelo viendo que martín hacia cualquier cosa menos bajarlo del techo: | 1.3k | Soy la única que esperó que nombre a Gela???? | 708 | BOTH SORTS EXHAUSTED
+LATEST | 18 | ExnlcU-kfCQ | https://www.youtube.com/shorts/ExnlcU-kfCQ | NACES SABIENDO CUÁNTOS AMIGOS VAS A TENER… Y YO TENGO UNO SOLO!!! | YOU'RE BORN KNOWING HOW MANY FRIENDS YOU'RE GOING TO HAVE... AND I ONLY HAVE ONE!!! | 1.8m | 1819113 | 60k | 889 | 9 Dec 2026 | 2026-12-08T12:30:12-08:00 | 101 | 1:41 | NONE RETURNED | 33 | 40 | 785 | NONE | NONE | Gelo sin sombrero 🗣️🗣️🔥🔥 | 2k | Gelo con pelo🔥🔥 | 807 | BOTH SORTS EXHAUSTED
+LATEST | 19 | dxEJpVAbTAc | https://www.youtube.com/shorts/dxEJpVAbTAc | SI PERDONAS A ALGUIEN DE VERDAD, TE OLVIDAS DE LO QUE TE HIZO!!! | If you truly forgive someone, you forget what they did to you! | 1.1m | 1189307 | 43k | 470 | 9 Dec 2026 | 2026-12-08T11:00:23-08:00 | 113 | 1:53 | NONE RETURNED | 17 | 22 | 437 | NONE | NONE | Los pozos representan mi colonia🗣🔥🔥 | 403 | La voz de alcalde de 1900 😂 | 186 | BOTH SORTS EXHAUSTED
+LATEST | 20 | giJLvirlw2o | https://www.youtube.com/shorts/giJLvirlw2o | EN ESTE PUEBLO, LOS SUEÑOS SE VEN ARRIBA DE LA CABEZA!!! | IN THIS TOWN, DREAMS APPEAR ABOVE YOUR HEAD!!! | 2.9m | 2951947 | 77k | 816 | 9 Dec 2026 | 2026-12-08T09:30:27-08:00 | 124 | 2:04 | NONE RETURNED | 28 | 36 | 708 | NONE | NONE | Primera ves que Gela no es importante / Edit: no pense que este comentario llegaria tanto xd | 1.4k | 2 billones de pueblos, y en ninguna me ama 😭 | 482 | BOTH SORTS EXHAUSTED
+
+TABLE C — LONG VIDEOS: LATEST 15 AND POPULAR 10
+LIST | RANK | VIDEO ID | URL | DISPLAY TITLE | EXACT VIEWS | DURATION | UPLOAD DATE
+LATEST | 1 | raLEl8y34jo | https://www.youtube.com/watch?v=raLEl8y34jo | If You See My Eyes, I'll FREEZE You! | 1,021,349 | 30:07 | 10 Dec 2026
+LATEST | 2 | L_AhFMhV1oY | https://www.youtube.com/watch?v=L_AhFMhV1oY | No One Can Look Up, Except ME!!! | 1,924,953 | 29:36 | 9 Dec 2026
+LATEST | 3 | hEWYRiWzpbc | https://www.youtube.com/watch?v=hEWYRiWzpbc | IN THIS TOWN, EVERYONE FALLS IN LOVE WITH ME… EXCEPT HER!!! | 1,140,338 | 28:19 | 8 Dec 2026
+LATEST | 4 | LCz1Tr9SGLo | https://www.youtube.com/watch?v=LCz1Tr9SGLo | I Drew My Girlfriend... And She Became REAL! | 741,538 | 25:19 | 7 Dec 2026
+LATEST | 5 | C9f1W7l8XZU | https://www.youtube.com/watch?v=C9f1W7l8XZU | No One Can Touch The Ground, Except ME!!! | 2,960,916 | 25:47 | 6 Dec 2026
+LATEST | 6 | nuOmH-f-YY4 | https://www.youtube.com/watch?v=nuOmH-f-YY4 | NO ONE Has COLOR... Except ME! | 1,514,580 | 26:45 | 5 Dec 2026
+LATEST | 7 | y7nm4dnXwWE | https://www.youtube.com/watch?v=y7nm4dnXwWE | En Este Pueblo, Hay MUCHOS Pueblos... #3 (Compilación) | 455,684 | 3:54:48 | 4 Dec 2026
+LATEST | 8 | 0emszRdltOM | https://www.youtube.com/watch?v=0emszRdltOM | Everyone Is Getting YOUNGER... Except ME!!! | 1,804,992 | 26:35 | 3 Dec 2026
+LATEST | 9 | -bUTudxL2_4 | https://www.youtube.com/watch?v=-bUTudxL2_4 | If I Go A Year Without A Girlfriend, I Turn Into A STATUE... | 4,688,302 | 30:38 | 2 Dec 2026
+LATEST | 10 | fIyVT60sTgw | https://www.youtube.com/watch?v=fIyVT60sTgw | In This Town, You Can Sell Years of Your Life... | 892,662 | 25:26 | 1 Dec 2026
+LATEST | 11 | UYICrrEfm_c | https://www.youtube.com/watch?v=UYICrrEfm_c | In This Town, Everyone FORGETS Every Night... Except ME!!! | 3,171,249 | 26:07 | 28 Nov 2026
+LATEST | 12 | Hh1ljzmAQi0 | https://www.youtube.com/watch?v=Hh1ljzmAQi0 | IN THIS TOWN, YOU CAN BUY YOUR CRUSH | 2,695,677 | 28:06 | 27 Nov 2026
+LATEST | 13 | EI8gAr0Vgmw | https://www.youtube.com/watch?v=EI8gAr0Vgmw | In This Town, No Bunker Means Death... | 2,069,981 | 24:24 | 25 Nov 2026
+LATEST | 14 | GrWoiVe7jtw | https://www.youtube.com/watch?v=GrWoiVe7jtw | In This Town, If They Hear You, YOU DIE... | 1,742,783 | 24:51 | 22 Nov 2026
+LATEST | 15 | uTazBdWMHQo | https://www.youtube.com/watch?v=uTazBdWMHQo | In This Town, You Can Trade Parts Of Your Body... | 3,526,685 | 24:33 | 20 Nov 2026
+POPULAR | 1 | thrEGAcEvEY | https://www.youtube.com/watch?v=thrEGAcEvEY | En Este Pueblo, Hay MUCHOS Pueblos... (Compilación) | 6,334,752 | 3:53:04 | 1 Nov 2026
+POPULAR | 2 | MLl_j28kEeU | https://www.youtube.com/watch?v=MLl_j28kEeU | In This Town, Everyone Is a MONSTER... Except ME!!! \| Roblox Animation | 5,437,531 | 16:41 | 15 Nov 2026
+POPULAR | 3 | cnF7XLXdSXg | https://www.youtube.com/watch?v=cnF7XLXdSXg | Pasé 24 Horas En El Juego Más Fácil… (TODOS LOS FINALES) | 4,885,663 | 24:57 | 24 Apr 2024
+POPULAR | 4 | -bUTudxL2_4 | https://www.youtube.com/watch?v=-bUTudxL2_4 | If I Go A Year Without A Girlfriend, I Turn Into A STATUE... | 4,688,302 | 30:38 | 2 Dec 2026
+POPULAR | 5 | IPSAOjU4qr8 | https://www.youtube.com/watch?v=IPSAOjU4qr8 | The Roblox Game With A Terrifying Song... | 4,257,906 | 11:48 | 16 Apr 2025
+POPULAR | 6 | tFYseVcwK9E | https://www.youtube.com/watch?v=tFYseVcwK9E | I Tried Real Scary Mysteries From Roblox... | 4,111,944 | 24:28 | 9 Oct 2024
+POPULAR | 7 | uTazBdWMHQo | https://www.youtube.com/watch?v=uTazBdWMHQo | In This Town, You Can Trade Parts Of Your Body... | 3,526,685 | 24:33 | 20 Nov 2026
+POPULAR | 8 | UYICrrEfm_c | https://www.youtube.com/watch?v=UYICrrEfm_c | In This Town, Everyone FORGETS Every Night... Except ME!!! | 3,171,249 | 26:07 | 28 Nov 2026
+POPULAR | 9 | w2Quri5jjXg | https://www.youtube.com/watch?v=w2Quri5jjXg | Las Peores Cosas Que Hicieron NIÑOS Por VIDEOJUEGOS... | 3,143,845 | 20:47 | 3 May 2026
+POPULAR | 10 | EIAHOnegxHc | https://www.youtube.com/watch?v=EIAHOnegxHc | En Este Pueblo, Hay MUCHOS Más Pueblos... #2 (Compilación) | 2,989,773 | 2:17:40 | 13 Nov 2026
+
+TABLE D — ENGLISH CHANNEL COUNTERPARTS FOR TOP 10 SPANISH SHORTS
+English channel | Gelo Stories | @GeloStories98 | https://www.youtube.com/@GeloStories98/shorts
+Channel header | 787k subscribers | 363 videos
+Public Shorts grid | 344 entries | terminal pagination reached
+RANK | SPANISH VIDEO ID | SPANISH TITLE | ENGLISH VIDEO ID | ENGLISH TITLE | SOURCE UPLOAD TIMESTAMP | ENGLISH DURATION SECONDS | ENGLISH URL | MATCH NOTES
+1 | EtPPpRbCl9g | NADIE PISA EL SUELO! | VTJLSVSIfkQ | In This Town Nobody Steps on the Ground… 😧 #roblox #robloxshorts #sad | 2026-10-14T15:30:09-07:00 | 118 | https://www.youtube.com/shorts/VTJLSVSIfkQ | Matching title/premise; frame-by-frame identity not verified
+2 | qJ_nWRrtr5s | NADIE USA LAS MANOS!!! | 3pJy5whdcvk | In This Town Nobody Nobody Uses Their Hands… 😧 #roblox #robloxshorts #sad | 2026-10-16T09:00:29-07:00 | 112 | https://www.youtube.com/shorts/3pJy5whdcvk | Matching title/premise; frame-by-frame identity not verified
+3 | jeM6FG3Zwxc | NADIE DICE SU NOMBRE!!! | OqJT7oC14KM | In This Town Nobody Says Their Name… 😧 #roblox #robloxshorts #sad | 2026-10-12T20:19:01-07:00 | 136 | https://www.youtube.com/shorts/OqJT7oC14KM | Matching title/premise; frame-by-frame identity not verified
+4 | ULsAvt8uPEg | EN ESTE MUNDO TU HIJO NACE MALDITO!!! | j1vrfEnEiI8 | In This World, Your Son Is Haunted!!!😭 #roblox #robloxshorts #sad | 2026-10-12T16:00:10-07:00 | 120 | https://www.youtube.com/shorts/j1vrfEnEiI8 | Matching title/premise; frame-by-frame identity not verified
+5 | gAbKCWzabok | NADIE HACE POPO!!! | Q2VNv0yGQ_c | Nobody Can Poop... 💩 #roblox #roblostories | 2026-10-19T15:06:09-07:00 | 108 | https://www.youtube.com/shorts/Q2VNv0yGQ_c | Matching title/premise; frame-by-frame identity not verified
+6 | DrEQtMmXDbw | AQUI NADIE TIENE SOMBRERO!!! | vOQIpeyQvlo | In This Town Nobody Can Wear A Hat 🧢... #roblox #robloxstories | 2026-10-19T17:07:26-07:00 | 103 | https://www.youtube.com/shorts/vOQIpeyQvlo | Matching title/premise; frame-by-frame identity not verified
+7 | Grpt6YCvZqI | AQUI NADIE DICE QUE NO!!! | ZbyYXQt_2_M | In This Town Saying NO Is Bad😔… #robloxshorts  #roblox | 2026-10-18T17:19:17-07:00 | 111 | https://www.youtube.com/shorts/ZbyYXQt_2_M | Matching title/premise; frame-by-frame identity not verified
+8 | TCsSR7uTWTY | AQUI NADIE PARPADEA!!! | NOT FOUND | NOT FOUND | NOT FOUND | NOT FOUND | NOT FOUND | No matching title after full grid and supplementary searches
+9 | FL4XrIosV2g | TIENEN UN RELOJ EN EL PECHO!!! | SvHAAs5BGJI | Everyone Has A Clock… 😧 #roblox #robloxshorts #sad | 2026-10-18T09:00:15-07:00 | 132 | https://www.youtube.com/shorts/SvHAAs5BGJI | Matching title/premise; frame-by-frame identity not verified
+10 | 1klR6ZAp18c | EN ESTE PUEBLO SI TE RIES PIERDES... | ddyuV_Xl3NQ | In This Town If You Laught You Lose #robloxshorts #sad | 2026-10-13T20:33:03-07:00 | 116 | https://www.youtube.com/shorts/ddyuV_Xl3NQ | Matching title/premise; frame-by-frame identity not verified
+
+TABLE E — UPLOAD FREQUENCY AND FINAL VERIFICATION
+DATE (YOUTUBE SOURCE TIMESTAMP UTC-08:00) | LATEST SHORTS UPLOADED
+2026-12-08 | 5
+2026-12-09 | 5
+2026-12-10 | 5
+2026-12-11 | 5
+TOTAL | 20
+
+LIST | VIDEOS | UNIQUE PUBLIC TOP-LEVEL COMMENTS
+POPULAR | 20 | 58238
+LATEST | 20 | 13041
+TOTAL | 40 | 71279
+
+REQUIREMENT | RESULT
+Shorts metadata | 40/40
+Top comment streams exhausted | 40/40
+Newest comment streams exhausted | 40/40
+Long-video list records | 25/25 (22 unique IDs)
+English grid entries inspected | 344
+English matches by title/premise | 9
+English counterpart not found | 1
+Outstanding public comment continuation tokens | 0
+Recorded scanner requests | At least 5675
+Final continuation scanner | Stopped
+Caffeinate final continuation | COMPLETED (reported evidence, not independent verification)
+Final continuation elapsed | 676.121 seconds
+
+SOURCE AND LIMITATION NOTES
+- The 71,279 count is the sum of per-video deduplicated public top-level comment IDs from both available sorts, not a count of all replies or deleted/private comments. The file contains the requested top two excerpts per video, not all 71,279 comment bodies.
+- Rankings use displayed like counts, which may be rounded by YouTube. Hidden precision and ties within the same displayed value cannot be resolved from these data.
+- Two top-ranked comments returned empty text: TCsSR7uTWTY and 1klR6ZAp18c. They are retained as NOT VISIBLE with their observed likes.
+- Comment excerpt line breaks were represented by / in earlier output. Some excerpts were truncated at 140 characters before that formatting.
+- Initial UI counts and later exact player metadata counts are separate observations; the latter are not replacements for the original visible labels.
+- The original visible date can differ from the timestamp calendar date due to timezone presentation. The five relative dates are preserved, with exact source timestamps separately supplied. Table E groups by the timestamp offset shown by YouTube.
+- Recovered player shortDescription extraction returned no hashtags for all 40 Shorts. This does not independently establish that the visible description panel contains no hashtags. Earlier individual description-panel hashtag strings are not available in the retained record; do not infer them.
+- English auto-dub display title for 8DEUVU7tKaA was not retained; the original Spanish title is present.
+- English counterpart results are title/premise matches, not frame-by-frame verification. The blinking story had no matching title in the full 344-entry public Shorts grid or supplementary searches.
+- Long video title containing an actual pipe uses \| to avoid ambiguity.
+- Original Chrome tab disappeared during final continuation; three remaining videos were reconstructed in a separate YouTube tab and fully exhausted. Earlier completed per-video results were retained.
+- No claim of independent Caffeinate certification of source accuracy is made. Browser results and accepted progress receipts supported the audit.
+
+DONE — both public top-level comment sorting streams exhausted for all 40 Shorts; limitations above retained.

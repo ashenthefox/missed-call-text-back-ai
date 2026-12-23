@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:notice",
+ "title": "13. The ending",
+ "pause": false,
+ "body": [
+  {
+   "type": "minecraft:plain_message",
+   "contents": "Go down to where he fell. Pick up The Crown, the king's own mace, and throw it in the lava with Q. You keep Myth.",
+   "width": 320
+  }
+ ],
+ "action": {
+  "label": "OK",
+  "width": 150
+ }
+}

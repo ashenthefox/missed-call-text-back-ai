@@ -1,0 +1,236 @@
+[
+ {
+  "id": "hook",
+  "text": "In this town, nobody can say anything but skibidi.",
+  "gap": 0.45,
+  "phrases": [
+   "In this town,",
+   "nobody can say anything but skibidi."
+  ]
+ },
+ {
+  "id": "g1",
+  "text": "Hello is skibidi. So is goodbye.",
+  "gap": 0.3,
+  "phrases": [
+   "Hello is skibidi. So is goodbye."
+  ]
+ },
+ {
+  "id": "g2",
+  "text": "Even arguments are just skibidi.",
+  "gap": 0.3,
+  "phrases": [
+   "Even arguments are just skibidi."
+  ]
+ },
+ {
+  "id": "g3",
+  "text": "A scoreboard counts the days since the last real word.",
+  "gap": 0.3,
+  "phrases": [
+   "A scoreboard counts the days since the last real word."
+  ]
+ },
+ {
+  "id": "g4",
+  "text": "Even the dog barks skibidi.",
+  "gap": 0.3,
+  "phrases": [
+   "Even the dog barks skibidi."
+  ]
+ },
+ {
+  "id": "g5",
+  "text": "The dictionary has security guards.",
+  "gap": 0.3,
+  "phrases": [
+   "The dictionary has security guards."
+  ]
+ },
+ {
+  "id": "g6",
+  "text": "Speaking needs a permit.",
+  "gap": 0.3,
+  "phrases": [
+   "Speaking needs a permit."
+  ]
+ },
+ {
+  "id": "they",
+  "text": "They say if anyone says a real word, the Shusher wakes up.",
+  "gap": 0.5,
+  "phrases": [
+   "They say if anyone says a real word,",
+   "the Shusher wakes up."
+  ]
+ },
+ {
+  "id": "moved",
+  "text": "We moved in on a Monday and nobody told us the rule.",
+  "gap": 0.35,
+  "phrases": [
+   "We moved in on a Monday",
+   "and nobody told us the rule."
+  ]
+ },
+ {
+  "id": "broke",
+  "text": "I stubbed my toe and said a real word.",
+  "gap": 0.4,
+  "phrases": [
+   "I stubbed my toe",
+   "and said a real word."
+  ]
+ },
+ {
+  "id": "crowd",
+  "text": "Nothing happened. But a man fainted. A woman covered her baby's ears.",
+  "gap": 0.4,
+  "phrases": [
+   "Nothing happened.",
+   "But a man fainted.",
+   "A woman covered her baby's ears."
+  ]
+ },
+ {
+  "id": "school",
+  "text": "At school, nobody sat near me. They called me Dictionary.",
+  "gap": 0.45,
+  "phrases": [
+   "At school,",
+   "nobody sat near me.",
+   "They called me Dictionary."
+  ]
+ },
+ {
+  "id": "omen",
+  "text": "Something felt off. Every night, something whispered under my floor. And every morning, the whispers were louder.",
+  "gap": 0.5,
+  "phrases": [
+   "Something felt off.",
+   "Every night, something whispered under my floor.",
+   "And every morning, the whispers were louder."
+  ]
+ },
+ {
+  "id": "thu",
+  "text": "On Thursday, Pip the baker said bread.",
+  "gap": 0.35,
+  "phrases": [
+   "On Thursday,",
+   "Pip the baker",
+   "said bread."
+  ]
+ },
+ {
+  "id": "step",
+  "text": "The ground shook. A giant hand burst out and grabbed him.",
+  "gap": 0.4,
+  "phrases": [
+   "The ground shook.",
+   "A giant hand burst out",
+   "and grabbed him."
+  ]
+ },
+ {
+  "id": "ult",
+  "text": "The town surrounded me. Since you spoke, the whispers are louder. Tonight, come to the square. Alone.",
+  "gap": 0.5,
+  "phrases": [
+   "The town surrounded me.",
+   "Since you spoke,",
+   "the whispers are louder.",
+   "Tonight, come to the square.",
+   "Alone."
+  ]
+ },
+ {
+  "id": "mid",
+  "text": "At midnight, the square split open.",
+  "gap": 0.55,
+  "phrases": [
+   "At midnight,",
+   "the square split open."
+  ]
+ },
+ {
+  "id": "real",
+  "text": "It was huge. Taller than the town hall. It reached for me. I flinched.",
+  "gap": 0.35,
+  "phrases": [
+   "It was huge.",
+   "Taller than the town hall.",
+   "It reached for me.",
+   "I flinched."
+  ]
+ },
+ {
+  "id": "reveal",
+  "text": "Then I got it. The whispers were a cry for help. It was never angry. It was just lonely.",
+  "gap": 0.55,
+  "phrases": [
+   "Then I got it.",
+   "The whispers were a cry for help.",
+   "It was never angry.",
+   "It was just lonely."
+  ]
+ },
+ {
+  "id": "fix",
+  "text": "So I said hello. Everyone said hello. Together.",
+  "gap": 0.35,
+  "phrases": [
+   "So I said hello.",
+   "Everyone said hello.",
+   "Together."
+  ]
+ },
+ {
+  "id": "plop",
+  "text": "And the giant said hello back.",
+  "gap": 0.45,
+  "phrases": [
+   "And the giant",
+   "said hello back."
+  ]
+ },
+ {
+  "id": "fin",
+  "text": "The Shusher smiled, put Pip down, and waved.",
+  "gap": 0.3,
+  "phrases": [
+   "The Shusher smiled,",
+   "put Pip down,",
+   "and waved."
+  ]
+ },
+ {
+  "id": "epi",
+  "text": "Everyone could talk again. Nobody had anything to say.",
+  "gap": 0.3,
+  "phrases": [
+   "Everyone could talk again.",
+   "Nobody had anything to say."
+  ]
+ },
+ {
+  "id": "mayor",
+  "text": "And the mayor? He said no comment the whole time.",
+  "gap": 0.5,
+  "phrases": [
+   "And the mayor?",
+   "He said no comment",
+   "the whole time."
+  ]
+ },
+ {
+  "id": "cta",
+  "text": "Like and subscribe. Or skibidi.",
+  "gap": 0.2,
+  "phrases": [
+   "Like and subscribe.",
+   "Or skibidi."
+  ]
+ }
+]

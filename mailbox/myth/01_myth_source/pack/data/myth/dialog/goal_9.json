@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:notice",
+ "title": "9. Sunrise",
+ "pause": false,
+ "body": [
+  {
+   "type": "minecraft:plain_message",
+   "contents": "They have Pip. Go to the square.",
+   "width": 320
+  }
+ ],
+ "action": {
+  "label": "OK",
+  "width": 150
+ }
+}

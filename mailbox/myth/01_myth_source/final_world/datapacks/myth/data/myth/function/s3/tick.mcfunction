@@ -1,0 +1,19 @@
+execute if score #ph myth matches 0 as @a[tag=ashen,limit=1] at @s positioned -482 68 60 if entity @s[distance=..14] run function myth:s3/go
+execute if score #ph myth matches 1 if score #t myth matches 40 run function myth:s3/t40
+execute if score #ph myth matches 1 if score #t myth matches 121 run function myth:s3/t121
+execute if score #ph myth matches 1 if score #t myth matches 210 run function myth:s3/t210
+execute if score #ph myth matches 1 if score #t myth matches 250 run function myth:s3/t250
+execute if score #ph myth matches 1 if score #t myth matches 285 run function myth:s3/t285
+execute if score #ph myth matches 1 if score #t myth matches 348 run function myth:s3/t348
+execute if score #ph myth matches 1 if score #t myth matches 465 run function myth:s3/t465
+execute if score #ph myth matches 1 if score #t myth matches 485 run function myth:s3/t485
+execute if score #ph myth matches 1 if score #t myth matches 580 run function myth:s3/t580
+execute if score #ph myth matches 1 if score #t myth matches 585 run function myth:s3/t585
+execute if score #ph myth matches 1 if score #t myth matches 640 run function myth:s3/t640
+execute if score #ph myth matches 1 if score #t myth matches 702 run function myth:s3/t702
+execute if score #ph myth matches 1 if score #t myth matches 827 run function myth:s3/t827
+execute if score #ph myth matches 1 if score #t myth matches 879 run function myth:s3/t879
+execute if score #ph myth matches 1 if score #t myth matches 943 run function myth:s3/t943
+execute if score #ph myth matches 1 if score #t myth matches 1010 run function myth:s3/t1010
+execute if score #ph myth matches 1 if score #t myth matches 1037 run function myth:s3/t1037
+execute if score #ph myth matches 1 if score #t myth matches 1074 run function myth:s3/t1074

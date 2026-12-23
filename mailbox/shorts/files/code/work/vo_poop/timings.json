@@ -1,0 +1,218 @@
+[
+ {
+  "id": "hook",
+  "text": "In this town, nobody can poop.",
+  "start": 0.05,
+  "end": 1.419,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.38
+ },
+ {
+  "id": "g1",
+  "text": "Toilets are museum exhibits.",
+  "start": 1.799,
+  "end": 2.825,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.9
+ },
+ {
+  "id": "g2",
+  "text": "Everyone walks with crossed legs.",
+  "start": 3.205,
+  "end": 4.341,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.4
+ },
+ {
+  "id": "g3",
+  "text": "A scoreboard counts the days since the last flush.",
+  "start": 4.721,
+  "end": 6.774,
+  "attempts": 1,
+  "wer": 0.111,
+  "rate": 4.38
+ },
+ {
+  "id": "g4",
+  "text": "Even the dog holds it.",
+  "start": 7.154,
+  "end": 8.29,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.4
+ },
+ {
+  "id": "g5",
+  "text": "Bushes have security guards.",
+  "start": 8.67,
+  "end": 9.644,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.11
+ },
+ {
+  "id": "g6",
+  "text": "Flushing needs a permit.",
+  "start": 10.024,
+  "end": 10.997,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.11
+ },
+ {
+  "id": "they",
+  "text": "They say if anyone poops, the Gurgler wakes up.",
+  "start": 11.377,
+  "end": 13.434,
+  "attempts": 1,
+  "wer": 0.111,
+  "rate": 4.38
+ },
+ {
+  "id": "moved",
+  "text": "We moved in on a Monday and nobody told us the rule.",
+  "start": 13.814,
+  "end": 16.435,
+  "attempts": 2,
+  "wer": 0.0,
+  "rate": 4.58
+ },
+ {
+  "id": "broke",
+  "text": "I ate a bad taco and I went.",
+  "start": 16.815,
+  "end": 18.6,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.48
+ },
+ {
+  "id": "crowd",
+  "text": "Nothing happened. But a man fainted. A woman covered her baby's nose.",
+  "start": 18.98,
+  "end": 21.711,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.39
+ },
+ {
+  "id": "school",
+  "text": "At school, nobody sat near me. They called me Stinky.",
+  "start": 22.091,
+  "end": 24.376,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.38
+ },
+ {
+  "id": "omen",
+  "text": "Something felt off. Every night, something gurgled under my floor. And every morning, the pipes were louder.",
+  "start": 24.756,
+  "end": 28.617,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.4
+ },
+ {
+  "id": "thu",
+  "text": "On Thursday, Pip the baker laughed too hard.",
+  "start": 28.997,
+  "end": 30.819,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.39
+ },
+ {
+  "id": "step",
+  "text": "The ground shook. A giant hand burst out and grabbed him.",
+  "start": 31.199,
+  "end": 33.714,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.37
+ },
+ {
+  "id": "ult",
+  "text": "The town surrounded me. Since you came, the pipes are louder. Tonight, come to the square. Alone.",
+  "start": 34.094,
+  "end": 37.955,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.4
+ },
+ {
+  "id": "mid",
+  "text": "At midnight, the square split open.",
+  "start": 38.335,
+  "end": 39.7,
+  "attempts": 1,
+  "wer": 0.167,
+  "rate": 4.4
+ },
+ {
+  "id": "real",
+  "text": "It was huge. Taller than the town hall. It reached for me. I flinched.",
+  "start": 40.08,
+  "end": 43.269,
+  "attempts": 1,
+  "wer": 0.071,
+  "rate": 4.39
+ },
+ {
+  "id": "reveal",
+  "text": "Then I got it. The gurgling was a cry for help. It was never angry. It was constipated too.",
+  "start": 43.649,
+  "end": 47.967,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.4
+ },
+ {
+  "id": "fix",
+  "text": "So I told the town to help. Everyone pushed. Together.",
+  "start": 48.347,
+  "end": 50.625,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.39
+ },
+ {
+  "id": "fin",
+  "text": "The Gurgler sighed, put Pip down, and waved.",
+  "start": 51.005,
+  "end": 52.839,
+  "attempts": 3,
+  "wer": 0.125,
+  "rate": 4.36
+ },
+ {
+  "id": "epi",
+  "text": "Toilets became public. Grandma still prefers bushes.",
+  "start": 53.219,
+  "end": 55.274,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.41
+ },
+ {
+  "id": "mayor",
+  "text": "And the mayor? He had a private bathroom the whole time.",
+  "start": 55.654,
+  "end": 58.159,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.39
+ },
+ {
+  "id": "cta",
+  "text": "Like and subscribe. Or hold it.",
+  "start": 58.539,
+  "end": 59.973,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.18
+ }
+]

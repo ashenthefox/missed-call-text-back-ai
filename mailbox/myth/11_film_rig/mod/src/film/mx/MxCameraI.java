@@ -1,0 +1,2 @@
+package film.mx; import film.Cam; import net.minecraft.client.Camera; import net.minecraft.world.entity.Entity; import net.minecraft.world.level.Level; import org.spongepowered.asm.mixin.Mixin; import org.spongepowered.asm.mixin.injection.*; import org.spongepowered.asm.mixin.injection.callback.*;
+@Mixin(value=Camera.class,remap=false) public class MxCameraI { @Inject(method="method_19321",at=@At("TAIL"),remap=false) private void f(Level l,Entity e,boolean a,boolean b,float pt,CallbackInfo c){ Cam.camera((Camera)(Object)this,pt); } }

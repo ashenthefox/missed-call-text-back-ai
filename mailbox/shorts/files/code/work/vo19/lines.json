@@ -1,0 +1,47 @@
+[
+ {
+  "id": "hook",
+  "text": "How is a soda can even made?",
+  "gap": 0.7
+ },
+ {
+  "id": "answer",
+  "text": "It starts as a flat aluminum disc, three tenths of a millimeter thick.",
+  "gap": 4.5
+ },
+ {
+  "id": "punch",
+  "text": "A punch slams it into a cup.",
+  "gap": 4.0
+ },
+ {
+  "id": "iron",
+  "text": "Rings iron the wall down to a tenth of a millimeter.",
+  "gap": 8.0
+ },
+ {
+  "id": "dome",
+  "text": "The bottom gets pressed into a dome.",
+  "gap": 4.0
+ },
+ {
+  "id": "neck",
+  "text": "Trim the top, narrow the neck, and it's ready.",
+  "gap": 5.0
+ },
+ {
+  "id": "flat",
+  "text": "But empty, one tiny poke flattens it.",
+  "gap": 3.0
+ },
+ {
+  "id": "seal",
+  "text": "Fill it, seal the lid, and the pressure inside holds the walls up.",
+  "gap": 3.0
+ },
+ {
+  "id": "twist",
+  "text": "That paper-thin wall is held up by the fizz.",
+  "gap": 0
+ }
+]

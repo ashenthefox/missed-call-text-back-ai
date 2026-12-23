@@ -1,0 +1,151 @@
+{
+ "settings": {
+  "exaggeration": 0.35,
+  "cfg": 0.5,
+  "temperature": 0.7,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 4.0,
+  "verify": true,
+  "tries": 3,
+  "ref": null
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "The inventor is buried in the can.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.67,
+     "rate": 4.19,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.954
+  },
+  {
+   "id": "answer",
+   "text": "Fredric Baur designed the Pringles tube, and he asked to be buried in one.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.143,
+     "dur": 3.96,
+     "rate": 3.54,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.143,
+   "tempo": 1.12
+  },
+  {
+   "id": "stack",
+   "text": "In nineteen sixty-six, a Procter and Gamble chemist found a way to stack chips unbroken.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.071,
+     "dur": 4.43,
+     "rate": 3.38,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.071,
+   "tempo": 1.12
+  },
+  {
+   "id": "patent",
+   "text": "He won the patent in nineteen seventy.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.02,
+     "rate": 3.46,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.12
+  },
+  {
+   "id": "died",
+   "text": "When he died in two thousand eight, his children honored that request.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.79,
+     "rate": 4.3,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "urn",
+   "text": "Part of his ashes went into a can.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.0,
+     "rate": 4.0,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "twist",
+   "text": "They bought it at a drugstore on the way to the funeral home.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.154,
+     "dur": 2.52,
+     "rate": 5.17,
+     "tail_cut": false,
+     "rejected": [
+      "rate 5.17 w/s"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.154,
+     "dur": 2.4,
+     "rate": 5.43,
+     "tail_cut": false,
+     "rejected": [
+      "rate 5.43 w/s"
+     ]
+    },
+    {
+     "attempt": 2,
+     "wer": 0.154,
+     "dur": 2.6,
+     "rate": 5.0,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.154,
+   "tempo": 0.93
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.93",
+  "TP": "0.50",
+  "LRA": "1.30"
+ }
+}

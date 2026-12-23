@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:notice",
+ "title": "3. The square",
+ "pause": false,
+ "body": [
+  {
+   "type": "minecraft:plain_message",
+   "contents": "The king called everyone. Go back down to the square and stand in front of the stage.",
+   "width": 320
+  }
+ ],
+ "action": {
+  "label": "OK",
+  "width": 150
+ }
+}

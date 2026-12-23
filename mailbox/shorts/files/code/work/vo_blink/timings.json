@@ -1,0 +1,218 @@
+[
+ {
+  "id": "hook",
+  "text": "In this town, nobody has blinked in 100 years.",
+  "start": 0.05,
+  "end": 2.098,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.4
+ },
+ {
+  "id": "g1",
+  "text": "Everyone sleeps with their eyes open.",
+  "start": 2.478,
+  "end": 3.843,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.39
+ },
+ {
+  "id": "g2",
+  "text": "Eye drop fountains on every corner.",
+  "start": 4.223,
+  "end": 5.587,
+  "attempts": 2,
+  "wer": 0.167,
+  "rate": 4.4
+ },
+ {
+  "id": "g3",
+  "text": "The town clock counts the days.",
+  "start": 5.967,
+  "end": 7.331,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.4
+ },
+ {
+  "id": "g4",
+  "text": "Even the dog stares at the wall.",
+  "start": 7.711,
+  "end": 9.301,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.4
+ },
+ {
+  "id": "g5",
+  "text": "Weddings are staring contests.",
+  "start": 9.681,
+  "end": 10.624,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.24
+ },
+ {
+  "id": "g6",
+  "text": "Sunglasses need a permit.",
+  "start": 11.004,
+  "end": 11.982,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.09
+ },
+ {
+  "id": "they",
+  "text": "They say if anyone blinks, the Statue takes a step.",
+  "start": 12.361,
+  "end": 14.634,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.4
+ },
+ {
+  "id": "moved",
+  "text": "We moved in on a Monday and nobody told us the rule.",
+  "start": 15.014,
+  "end": 17.635,
+  "attempts": 2,
+  "wer": 0.0,
+  "rate": 4.58
+ },
+ {
+  "id": "broke",
+  "text": "I got something in my eye and blinked.",
+  "start": 18.015,
+  "end": 19.82,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.43
+ },
+ {
+  "id": "crowd",
+  "text": "Nothing happened. But a man fainted. A woman held her baby's eyes open.",
+  "start": 20.2,
+  "end": 23.158,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.39
+ },
+ {
+  "id": "school",
+  "text": "At school, nobody sat near me. They called me Blinky.",
+  "start": 23.538,
+  "end": 25.821,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.38
+ },
+ {
+  "id": "omen",
+  "text": "Something felt off. Every night, someone sniffled on the hill. And every morning, the Statue was closer.",
+  "start": 26.201,
+  "end": 30.073,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.39
+ },
+ {
+  "id": "thu",
+  "text": "On Thursday, Pip the baker sneezed. And blinked.",
+  "start": 30.453,
+  "end": 32.553,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.81
+ },
+ {
+  "id": "step",
+  "text": "The ground shook. A giant foot came down right on him.",
+  "start": 32.933,
+  "end": 35.443,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.38
+ },
+ {
+  "id": "ult",
+  "text": "The town surrounded me. Since you came, the Statue is closer. Tonight, blink in the square. Alone.",
+  "start": 35.823,
+  "end": 39.684,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.4
+ },
+ {
+  "id": "mid",
+  "text": "At midnight, the hill stood up.",
+  "start": 40.064,
+  "end": 41.44,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.36
+ },
+ {
+  "id": "real",
+  "text": "It was huge. Taller than the town hall. It reached for me. I blinked.",
+  "start": 41.82,
+  "end": 45.002,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.4
+ },
+ {
+  "id": "reveal",
+  "text": "Then I got it. It only moved when nobody looked. It was never hunting us. It was shy.",
+  "start": 45.382,
+  "end": 49.469,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.4
+ },
+ {
+  "id": "fix",
+  "text": "So I told the town to blink. All at once. A hundred years of tears.",
+  "start": 49.849,
+  "end": 53.194,
+  "attempts": 1,
+  "wer": 0.067,
+  "rate": 4.48
+ },
+ {
+  "id": "fin",
+  "text": "The Statue stepped in, set Pip down, and waved.",
+  "start": 53.574,
+  "end": 55.622,
+  "attempts": 1,
+  "wer": 0.111,
+  "rate": 4.39
+ },
+ {
+  "id": "epi",
+  "text": "Kids learned eyelids exist. Grandma learned she hated eye drops.",
+  "start": 56.002,
+  "end": 58.54,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.94
+ },
+ {
+  "id": "mayor",
+  "text": "And the mayor? He blinked the whole time, behind his sunglasses.",
+  "start": 58.92,
+  "end": 61.437,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.37
+ },
+ {
+  "id": "cta",
+  "text": "Like and subscribe. Or blink.",
+  "start": 61.817,
+  "end": 63.347,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.27
+ }
+]

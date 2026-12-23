@@ -1,0 +1,80 @@
+{
+ "type": "minecraft:multi_action",
+ "title": "MYTH",
+ "pause": false,
+ "columns": 1,
+ "after_action": "close",
+ "body": [
+  {
+   "type": "minecraft:plain_message",
+   "contents": "Start once. After that the story runs by itself, just play.",
+   "width": 320
+  }
+ ],
+ "actions": [
+  {
+   "label": "Start the story",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 1"
+   }
+  },
+  {
+   "label": "What do I do now?",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 2"
+   }
+  },
+  {
+   "label": "Retake this chapter",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 3"
+   }
+  },
+  {
+   "label": "Skip to the next chapter",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 4"
+   }
+  },
+  {
+   "label": "Show the lines as text: on or off",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 5"
+   }
+  },
+  {
+   "label": "My own voice: on or off",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 6"
+   }
+  },
+  {
+   "label": "Chapters",
+   "width": 200,
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "myth:chapters"
+   }
+  },
+  {
+   "label": "Tools",
+   "width": 200,
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "myth:tools"
+   }
+  }
+ ]
+}

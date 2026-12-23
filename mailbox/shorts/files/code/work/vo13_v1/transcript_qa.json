@@ -1,0 +1,107 @@
+{
+ "expected_words": 76,
+ "raw_words": 79,
+ "lines": [
+  {
+   "line": "hook",
+   "matched_expected_words": 7,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "answer",
+   "matched_expected_words": 14,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "stack",
+   "matched_expected_words": 15,
+   "unexpected_raw_words": 1
+  },
+  {
+   "line": "patent",
+   "matched_expected_words": 7,
+   "unexpected_raw_words": 1
+  },
+  {
+   "line": "died",
+   "matched_expected_words": 12,
+   "unexpected_raw_words": 1
+  },
+  {
+   "line": "urn",
+   "matched_expected_words": 8,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "twist",
+   "matched_expected_words": 13,
+   "unexpected_raw_words": 0
+  }
+ ],
+ "unexpected_words": [
+  {
+   "word": "and",
+   "start": 10.342,
+   "end": 10.502,
+   "probability": 0.07066445797681808,
+   "line": "stack"
+  },
+  {
+   "word": "and",
+   "start": 12.773,
+   "end": 13.084,
+   "probability": 0.02356330119073391,
+   "line": "patent"
+  },
+  {
+   "word": "us.",
+   "start": 16.324,
+   "end": 16.484,
+   "probability": 0.08633100241422653,
+   "line": "died"
+  }
+ ],
+ "low_confidence_matches": [
+  {
+   "script_text": "Fredric",
+   "probability": 0.08150329906493425,
+   "start": 2.696,
+   "end": 3.006,
+   "line": "answer"
+  },
+  {
+   "script_text": "Baur",
+   "probability": 0.16514413291588426,
+   "start": 3.006,
+   "end": 3.246,
+   "line": "answer"
+  },
+  {
+   "script_text": "nineteen",
+   "probability": 0.002032898599281907,
+   "start": 6.862,
+   "end": 7.002,
+   "line": "stack"
+  },
+  {
+   "script_text": "nineteen",
+   "probability": 0.000464997865492478,
+   "start": 12.173,
+   "end": 12.333,
+   "line": "patent"
+  },
+  {
+   "script_text": "two",
+   "probability": 0.00024971290258690715,
+   "start": 14.224,
+   "end": 14.364,
+   "line": "died"
+  }
+ ],
+ "requires_listener_review": true,
+ "timings_invented": false,
+ "caption_intervals": 76,
+ "matched_expected_words": 76,
+ "all_script_words_matched": true,
+ "high_confidence_unexpected": []
+}

@@ -1,0 +1,55 @@
+== 11
+= 1797937189168
+= undefined
+T [3.0] me (-640, 137, 59) hp20 | Nobody -628.3,157.2,66.8 mace
+CHAT [3.2] Nobody joined the game
+CHAT [3.5] <Nobody> you cant kill a king
+CHAT [4.8] AshenTheFox fell from a high place
+DEATH
+SPAWN (-481.5, 68.1, 90.5)
+T [6.0] me (-482, 68, 90) hp20 | Nobody none
+T [9.0] me (-490, 68, 83) hp20 | Nobody none
+CHAT [9.6] Nobody was doomed to fall by AshenTheFox
+CHAT [9.6] Nobody left the game
+T [12.0] me (-505, 68, 76) hp20 | Nobody none
+CHAT [14.6] <SableKnight> who killed the king??
+T [15.0] me (-519, 69, 69) hp20 | Nobody none
+CHAT [17.5] <AshenTheFox> nobody
+T [18.0] me (-530, 68, 63) hp20 | Nobody none
+T [21.0] me (-530, 68, 63) hp20 | Nobody none
+T [24.0] me (-530, 68, 63) hp20 | Nobody none
+T [27.0] me (-530, 68, 63) hp20 | Nobody none
+T [30.0] me (-530, 68, 63) hp20 | Nobody none
+T [33.0] me (-530, 68, 63) hp20 | Nobody none
+T [36.0] me (-530, 68, 63) hp20 | Nobody none
+T [39.0] me (-530, 68, 63) hp20 | Nobody none
+T [42.0] me (-530, 68, 63) hp20 | Nobody none
+T [45.0] me (-530, 68, 63) hp20 | Nobody none
+T [48.0] me (-530, 68, 63) hp20 | Nobody none
+T [51.0] me (-530, 68, 63) hp20 | Nobody none
+T [54.0] me (-530, 68, 63) hp20 | Nobody none
+T [57.0] me (-530, 68, 63) hp20 | Nobody none
+T [60.0] me (-530, 68, 63) hp20 | Nobody none
+T [63.0] me (-530, 68, 63) hp20 | Nobody none
+T [66.0] me (-530, 68, 63) hp20 | Nobody none
+T [69.0] me (-530, 68, 63) hp20 | Nobody none
+T [72.0] me (-530, 68, 63) hp20 | Nobody none
+T [75.0] me (-530, 68, 63) hp20 | Nobody none
+T [78.0] me (-530, 68, 63) hp20 | Nobody none
+T [81.0] me (-530, 68, 63) hp20 | Nobody none
+T [84.0] me (-530, 68, 63) hp20 | Nobody none
+T [87.0] me (-530, 68, 63) hp20 | Nobody none
+T [90.0] me (-530, 68, 63) hp20 | Nobody none
+T [93.0] me (-530, 68, 63) hp20 | Nobody none
+T [96.0] me (-530, 68, 63) hp20 | Nobody none
+T [99.0] me (-530, 68, 63) hp20 | Nobody none
+== 12
+= 1797937293193
+= undefined
+== 10
+= 1797937395383
+! bot.chat() called before the client entered the play state; wait for the "login" or "spawn" event
+SPAWN (-608.3465110277596, 69.17675927506424, 42.3)
+= 
+[10:52:38] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4635ms or 92 ticks behind
+[10:59:48] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4389ms or 87 ticks behind

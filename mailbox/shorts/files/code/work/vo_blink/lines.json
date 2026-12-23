@@ -1,0 +1,228 @@
+[
+ {
+  "id": "hook",
+  "text": "In this town, nobody has blinked in 100 years.",
+  "gap": 0.38,
+  "phrases": [
+   "In this town,",
+   "nobody has blinked",
+   "in 100 years."
+  ]
+ },
+ {
+  "id": "g1",
+  "text": "Everyone sleeps with their eyes open.",
+  "gap": 0.38,
+  "phrases": [
+   "Everyone sleeps with their eyes open."
+  ]
+ },
+ {
+  "id": "g2",
+  "text": "Eye drop fountains on every corner.",
+  "gap": 0.38,
+  "phrases": [
+   "Eye drop fountains on every corner."
+  ]
+ },
+ {
+  "id": "g3",
+  "text": "The town clock counts the days.",
+  "gap": 0.38,
+  "phrases": [
+   "The town clock counts the days."
+  ]
+ },
+ {
+  "id": "g4",
+  "text": "Even the dog stares at the wall.",
+  "gap": 0.38,
+  "phrases": [
+   "Even the dog stares at the wall."
+  ]
+ },
+ {
+  "id": "g5",
+  "text": "Weddings are staring contests.",
+  "gap": 0.38,
+  "phrases": [
+   "Weddings are staring contests."
+  ]
+ },
+ {
+  "id": "g6",
+  "text": "Sunglasses need a permit.",
+  "gap": 0.38,
+  "phrases": [
+   "Sunglasses need a permit."
+  ]
+ },
+ {
+  "id": "they",
+  "text": "They say if anyone blinks, the Statue takes a step.",
+  "gap": 0.38,
+  "phrases": [
+   "They say if anyone blinks,",
+   "the Statue takes a step."
+  ]
+ },
+ {
+  "id": "moved",
+  "text": "We moved in on a Monday and nobody told us the rule.",
+  "gap": 0.38,
+  "phrases": [
+   "We moved in on a Monday",
+   "and nobody told us the rule."
+  ]
+ },
+ {
+  "id": "broke",
+  "text": "I got something in my eye and blinked.",
+  "gap": 0.38,
+  "phrases": [
+   "I got something in my eye",
+   "and blinked."
+  ]
+ },
+ {
+  "id": "crowd",
+  "text": "Nothing happened. But a man fainted. A woman held her baby's eyes open.",
+  "gap": 0.38,
+  "phrases": [
+   "Nothing happened.",
+   "But a man fainted.",
+   "A woman held her baby's eyes open."
+  ]
+ },
+ {
+  "id": "school",
+  "text": "At school, nobody sat near me. They called me Blinky.",
+  "gap": 0.38,
+  "phrases": [
+   "At school,",
+   "nobody sat near me.",
+   "They called me Blinky."
+  ]
+ },
+ {
+  "id": "omen",
+  "text": "Something felt off. Every night, someone sniffled on the hill. And every morning, the Statue was closer.",
+  "gap": 0.38,
+  "phrases": [
+   "Something felt off.",
+   "Every night, someone sniffled on the hill.",
+   "And every morning, the Statue was closer."
+  ]
+ },
+ {
+  "id": "thu",
+  "text": "On Thursday, Pip the baker sneezed. And blinked.",
+  "gap": 0.38,
+  "phrases": [
+   "On Thursday,",
+   "Pip the baker sneezed.",
+   "And blinked."
+  ]
+ },
+ {
+  "id": "step",
+  "text": "The ground shook. A giant foot came down right on him.",
+  "gap": 0.38,
+  "phrases": [
+   "The ground shook.",
+   "A giant foot came down",
+   "right on him."
+  ]
+ },
+ {
+  "id": "ult",
+  "text": "The town surrounded me. Since you came, the Statue is closer. Tonight, blink in the square. Alone.",
+  "gap": 0.38,
+  "phrases": [
+   "The town surrounded me.",
+   "Since you came,",
+   "the Statue is closer.",
+   "Tonight, blink in the square.",
+   "Alone."
+  ]
+ },
+ {
+  "id": "mid",
+  "text": "At midnight, the hill stood up.",
+  "gap": 0.38,
+  "phrases": [
+   "At midnight,",
+   "the hill stood up."
+  ]
+ },
+ {
+  "id": "real",
+  "text": "It was huge. Taller than the town hall. It reached for me. I blinked.",
+  "gap": 0.38,
+  "phrases": [
+   "It was huge.",
+   "Taller than the town hall.",
+   "It reached for me.",
+   "I blinked."
+  ]
+ },
+ {
+  "id": "reveal",
+  "text": "Then I got it. It only moved when nobody looked. It was never hunting us. It was shy.",
+  "gap": 0.38,
+  "phrases": [
+   "Then I got it.",
+   "It only moved when nobody looked.",
+   "It was never hunting us.",
+   "It was shy."
+  ]
+ },
+ {
+  "id": "fix",
+  "text": "So I told the town to blink. All at once. A hundred years of tears.",
+  "gap": 0.38,
+  "phrases": [
+   "So I told the town to blink.",
+   "All at once.",
+   "A hundred years of tears."
+  ]
+ },
+ {
+  "id": "fin",
+  "text": "The Statue stepped in, set Pip down, and waved.",
+  "gap": 0.38,
+  "phrases": [
+   "The Statue stepped in,",
+   "set Pip down,",
+   "and waved."
+  ]
+ },
+ {
+  "id": "epi",
+  "text": "Kids learned eyelids exist. Grandma learned she hated eye drops.",
+  "gap": 0.38,
+  "phrases": [
+   "Kids learned eyelids exist.",
+   "Grandma learned she hated eye drops."
+  ]
+ },
+ {
+  "id": "mayor",
+  "text": "And the mayor? He blinked the whole time, behind his sunglasses.",
+  "gap": 0.38,
+  "phrases": [
+   "And the mayor?",
+   "He blinked the whole time,",
+   "behind his sunglasses."
+  ]
+ },
+ {
+  "id": "cta",
+  "text": "Like and subscribe. Or blink.",
+  "gap": 0.38,
+  "phrases": [
+   "Like and subscribe.",
+   "Or blink."
+  ]
+ }
+]

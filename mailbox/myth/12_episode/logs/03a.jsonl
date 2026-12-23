@@ -1,0 +1,195 @@
+{"f": 800, "snd": null, "hp": 20.0, "p": [-482.538, 89.0, -20.882], "r": [0.24, 3.42], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 800, "snd": null, "hp": 20.0, "p": [-482.539, 89.0, -20.837], "r": [0.09, 3.45], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 2, "snd": null, "hp": 20.0, "p": [-482.539, 89.0, -20.812], "r": [-0.21, 3.51], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 3, "snd": null, "hp": 20.0, "p": [-482.539, 89.0, -20.671], "r": [-0.3, 3.57], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 5, "snd": null, "hp": 20.0, "p": [-482.538, 89.0, -20.466], "r": [-0.39, 3.78], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 6, "snd": ["5 block.stone.step -483 89 -20", "5 block.trial_spawner.ambient -587 5 -63", "5 block.trial_spawner.ambient -594 -24 -63"], "hp": 20.0, "p": [-482.537, 89.0, -20.227], "r": [-0.36, 3.93], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 8, "snd": null, "hp": 20.0, "p": [-482.535, 89.0, -19.97], "r": [-0.24, 4.23], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 9, "snd": ["8 block.trial_spawner.ambient -587 5 -63", "8 block.trial_spawner.ambient -582 5 -63"], "hp": 20.0, "p": [-482.534, 89.0, -19.701], "r": [-0.15, 4.35], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 11, "snd": ["9 block.trial_spawner.ambient -371 -22 111"], "hp": 20.0, "p": [-482.533, 89.0, -19.428], "r": [0.12, 4.59], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 12, "snd": null, "hp": 20.0, "p": [-482.533, 89.0, -19.151], "r": [0.27, 4.71], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 14, "snd": null, "hp": 20.0, "p": [-482.533, 89.0, -18.872], "r": [0.63, 4.89], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 15, "snd": ["14 block.stone.step -483 89 -19"], "hp": 20.0, "p": [-482.535, 89.0, -18.593], "r": [0.81, 4.98], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 17, "snd": null, "hp": 20.0, "p": [-482.537, 89.0, -18.313], "r": [1.23, 5.16], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 18, "snd": null, "hp": 20.0, "p": [-482.542, 89.0, -18.032], "r": [1.44, 5.22], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 20, "snd": null, "hp": 20.0, "p": [-482.547, 89.0, -17.752], "r": [1.86, 5.34], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 21, "snd": null, "hp": 20.0, "p": [-482.554, 89.0, -17.471], "r": [2.07, 5.4], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 23, "snd": null, "hp": 20.0, "p": [-482.563, 89.0, -17.191], "r": [2.43, 5.52], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 24, "snd": ["23 block.stone.step -483 89 -17"], "hp": 20.0, "p": [-482.573, 89.0, -16.911], "r": [2.61, 5.58], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 26, "snd": null, "hp": 20.0, "p": [-482.584, 89.0, -16.63], "r": [2.91, 5.7], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 27, "snd": null, "hp": 20.0, "p": [-482.597, 89.0, -16.35], "r": [3.03, 5.73], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 29, "snd": null, "hp": 20.0, "p": [-482.61, 89.0, -16.07], "r": [3.24, 5.79], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 30, "snd": null, "hp": 20.0, "p": [-482.625, 89.0, -15.789], "r": [3.33, 5.82], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 32, "snd": null, "hp": 20.0, "p": [-482.64, 89.0, -15.509], "r": [3.15, 5.58], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 33, "snd": ["32 block.stone.step -483 89 -15"], "hp": 20.0, "p": [-482.656, 89.0, -15.229], "r": [2.94, 5.34], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 35, "snd": ["33 block.trial_spawner.ambient -568 -12 -82"], "hp": 20.0, "p": [-482.671, 89.0, -14.949], "r": [2.43, 4.74], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 36, "snd": null, "hp": 20.0, "p": [-482.684, 89.0, -14.669], "r": [2.16, 4.44], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 38, "snd": ["36 block.trial_spawner.ambient -337 -29 111"], "hp": 20.0, "p": [-482.696, 89.0, -14.388], "r": [1.68, 3.9], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 39, "snd": null, "hp": 20.0, "p": [-482.707, 89.0, -14.108], "r": [1.47, 3.66], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 41, "snd": null, "hp": 20.0, "p": [-482.716, 89.0, -13.827], "r": [1.11, 3.27], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 42, "snd": ["41 block.stone.step -483 89 -14"], "hp": 20.0, "p": [-482.723, 89.0, -13.547], "r": [0.96, 3.09], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 44, "snd": null, "hp": 20.0, "p": [-482.729, 89.0, -13.266], "r": [0.66, 2.82], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 45, "snd": null, "hp": 20.0, "p": [-482.734, 89.0, -12.986], "r": [0.54, 2.73], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 47, "snd": null, "hp": 20.0, "p": [-482.738, 89.0, -12.705], "r": [0.3, 2.58], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 48, "snd": null, "hp": 20.0, "p": [-482.74, 89.0, -12.425], "r": [0.18, 2.52], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 50, "snd": ["48 block.trial_spawner.ambient -568 -12 -77"], "hp": 20.0, "p": [-482.742, 89.0, -12.144], "r": [0.0, 2.46], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 51, "snd": ["50 block.polished_deepslate.step -483 89 -12"], "hp": 20.0, "p": [-482.743, 89.0, -11.863], "r": [-0.09, 2.43], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 53, "snd": null, "hp": 20.0, "p": [-482.744, 89.0, -11.583], "r": [-0.24, 2.37], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 54, "snd": null, "hp": 20.0, "p": [-482.743, 89.0, -11.302], "r": [-0.3, 2.37], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 56, "snd": ["54 block.trial_spawner.ambient -568 -12 -87"], "hp": 20.0, "p": [-482.743, 89.0, -11.022], "r": [-0.42, 2.37], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 57, "snd": null, "hp": 20.0, "p": [-482.741, 89.0, -10.741], "r": [-0.48, 2.37], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 59, "snd": ["57 block.trial_spawner.ambient -337 -29 111"], "hp": 20.0, "p": [-482.739, 89.0, -10.46], "r": [-0.54, 2.37], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 60, "snd": ["59 block.polished_deepslate.step -483 89 -10"], "hp": 20.0, "p": [-482.737, 89.0, -10.18], "r": [-0.57, 2.37], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 62, "snd": null, "hp": 20.0, "p": [-482.735, 89.0, -9.899], "r": [-0.63, 2.37], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 63, "snd": ["62 block.trial_spawner.ambient -587 5 -50"], "hp": 20.0, "p": [-482.732, 89.0, -9.618], "r": [-0.66, 2.37], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 65, "snd": null, "hp": 20.0, "p": [-482.729, 89.0, -9.338], "r": [-0.72, 2.37], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 66, "snd": ["65 block.trial_spawner.ambient -587 10 -63"], "hp": 20.0, "p": [-482.726, 89.0, -9.057], "r": [-0.75, 2.37], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 68, "snd": null, "hp": 20.0, "p": [-482.722, 89.0, -8.777], "r": [-0.81, 2.37], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 69, "snd": ["68 block.polished_deepslate.step -483 89 -8"], "hp": 20.0, "p": [-482.719, 89.0, -8.496], "r": [-0.81, 2.37], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 71, "snd": null, "hp": 20.0, "p": [-482.715, 89.0, -8.216], "r": [-0.81, 2.37], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 72, "snd": null, "hp": 20.0, "p": [-482.711, 89.0, -7.935], "r": [-0.81, 2.37], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 74, "snd": null, "hp": 20.0, "p": [-482.707, 89.0, -7.654], "r": [-0.81, 2.37], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 75, "snd": null, "hp": 20.0, "p": [-482.703, 89.0, -7.374], "r": [-0.81, 2.37], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 77, "snd": null, "hp": 20.0, "p": [-482.699, 89.0, -7.093], "r": [-0.81, 2.37], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 78, "snd": ["77 block.stone.step -483 89 -7"], "hp": 20.0, "p": [-482.695, 89.0, -6.813], "r": [-0.81, 2.37], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 80, "snd": null, "hp": 20.0, "p": [-482.691, 89.0, -6.532], "r": [-0.78, 2.31], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 81, "snd": null, "hp": 20.0, "p": [-482.687, 89.0, -6.251], "r": [-0.75, 2.28], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 83, "snd": null, "hp": 20.0, "p": [-482.684, 89.0, -5.971], "r": [-0.75, 2.22], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 84, "snd": null, "hp": 20.0, "p": [-482.68, 88.922, -5.69], "r": [-0.75, 2.19], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 86, "snd": null, "hp": 20.0, "p": [-482.678, 88.766, -5.512], "r": [-0.75, 2.13], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 87, "snd": ["86 block.trial_spawner.ambient -568 -12 -87"], "hp": 20.0, "p": [-482.675, 88.536, -5.323], "r": [-0.75, 2.1], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 89, "snd": null, "hp": 20.0, "p": [-482.673, 88.232, -5.127], "r": [-0.78, 2.01], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 90, "snd": null, "hp": 20.0, "p": [-482.67, 87.855, -4.948], "r": [-0.81, 1.95], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 92, "snd": ["90 block.stone.step -483 88 -5"], "hp": 20.0, "p": [-482.668, 87.5, -4.785], "r": [-0.96, 2.22], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 93, "snd": null, "hp": 20.0, "p": [-482.666, 87.5, -4.637], "r": [-1.08, 2.55], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 95, "snd": null, "hp": 20.0, "p": [-482.665, 87.422, -4.556], "r": [-1.35, 3.39], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 96, "snd": ["95 block.trial_spawner.ambient -587 0 -44"], "hp": 20.0, "p": [-482.664, 87.266, -4.512], "r": [-1.5, 3.9], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 98, "snd": null, "hp": 20.0, "p": [-482.664, 87.036, -4.472], "r": [-1.8, 4.92], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 99, "snd": ["98 block.trial_spawner.ambient -361 -27 121"], "hp": 20.0, "p": [-482.663, 87.0, -4.435], "r": [-1.95, 5.43], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 101, "snd": null, "hp": 20.0, "p": [-482.663, 87.0, -4.402], "r": [-2.25, 6.42], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 102, "snd": null, "hp": 20.0, "p": [-482.663, 87.0, -4.384], "r": [-2.37, 6.87], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 104, "snd": ["102 block.trial_spawner.ambient -568 -12 -77", "102 block.trial_spawner.ambient -337 -29 111"], "hp": 20.0, "p": [-482.663, 87.0, -4.374], "r": [-2.61, 7.71], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 105, "snd": ["104 block.trial_spawner.ambient -568 -7 -82"], "hp": 20.0, "p": [-482.663, 87.0, -4.368], "r": [-2.7, 8.1], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 107, "snd": ["105 block.trial_spawner.ambient -587 5 -50"], "hp": 20.0, "p": [-482.663, 87.0, -4.368], "r": [-2.88, 8.79], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 108, "snd": ["107 block.trial_spawner.ambient -587 5 -63"], "hp": 20.0, "p": [-482.663, 87.0, -4.368], "r": [-2.97, 9.09], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 110, "snd": null, "hp": 20.0, "p": [-482.663, 87.0, -4.368], "r": [-3.09, 9.66], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 111, "snd": null, "hp": 20.0, "p": [-482.663, 87.0, -4.368], "r": [-3.15, 9.9], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 113, "snd": null, "hp": 20.0, "p": [-482.663, 87.0, -4.368], "r": [-3.24, 10.35], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 114, "snd": null, "hp": 20.0, "p": [-482.663, 87.0, -4.368], "r": [-3.27, 10.56], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 116, "snd": null, "hp": 20.0, "p": [-482.663, 87.0, -4.368], "r": [-3.33, 10.92], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 117, "snd": null, "hp": 20.0, "p": [-482.663, 87.0, -4.368], "r": [-3.33, 11.07], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 119, "snd": null, "hp": 20.0, "p": [-482.663, 87.0, -4.368], "r": [-3.33, 11.34], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 120, "snd": null, "hp": 20.0, "p": [-482.663, 87.0, -4.368], "r": [-3.33, 11.46], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 122, "snd": ["120 block.trial_spawner.ambient -594 -24 -63", "120 block.trial_spawner.ambient -568 -12 -82"], "hp": 20.0, "p": [-482.663, 87.0, -4.368], "r": [-3.33, 11.67], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 123, "snd": null, "hp": 20.0, "p": [-482.663, 87.0, -4.368], "r": [-3.33, 11.76], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 125, "snd": null, "hp": 20.0, "p": [-482.663, 87.0, -4.368], "r": [-3.27, 11.91], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 126, "snd": null, "hp": 20.0, "p": [-482.663, 87.0, -4.368], "r": [-3.24, 11.97], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 128, "snd": ["126 block.trial_spawner.ambient -361 -27 121"], "hp": 20.0, "p": [-482.663, 87.0, -4.368], "r": [-3.24, 12.09], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 129, "snd": ["128 block.trial_spawner.ambient -594 -24 -63"], "hp": 20.0, "p": [-482.655, 87.0, -4.241], "r": [-3.18, 12.81], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 131, "snd": null, "hp": 20.0, "p": [-482.644, 87.0, -4.044], "r": [-2.85, 16.47], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 132, "snd": null, "hp": 20.0, "p": [-482.632, 86.922, -3.81], "r": [-2.64, 18.81], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 134, "snd": null, "hp": 20.0, "p": [-482.624, 86.766, -3.656], "r": [-2.13, 23.67], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 135, "snd": null, "hp": 20.0, "p": [-482.616, 86.536, -3.491], "r": [-1.86, 26.01], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 137, "snd": null, "hp": 20.0, "p": [-482.608, 86.232, -3.315], "r": [-1.32, 30.15], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 138, "snd": ["137 block.stone.step -483 86 -3"], "hp": 20.0, "p": [-482.6, 86.0, -3.13], "r": [-1.02, 31.92], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 140, "snd": null, "hp": 20.0, "p": [-482.59, 85.922, -2.834], "r": [-0.42, 34.83], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 141, "snd": ["140 block.trial_spawner.ambient -584 -19 -73"], "hp": 20.0, "p": [-482.585, 85.766, -2.646], "r": [-0.15, 36.03], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 143, "snd": null, "hp": 20.0, "p": [-482.58, 85.536, -2.451], "r": [0.39, 38.07], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 144, "snd": null, "hp": 20.0, "p": [-482.575, 85.232, -2.247], "r": [0.63, 38.91], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 146, "snd": null, "hp": 20.0, "p": [-482.572, 85.0, -2.036], "r": [1.11, 40.23], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 147, "snd": null, "hp": 20.0, "p": [-482.571, 84.922, -1.717], "r": [1.35, 40.74], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 149, "snd": null, "hp": 20.0, "p": [-482.571, 84.766, -1.517], "r": [1.77, 41.61], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 150, "snd": null, "hp": 20.0, "p": [-482.572, 84.536, -1.31], "r": [1.95, 41.97], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 152, "snd": null, "hp": 20.0, "p": [-482.573, 84.232, -1.096], "r": [2.28, 42.6], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 153, "snd": null, "hp": 20.0, "p": [-482.576, 83.855, -0.876], "r": [2.43, 42.87], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 155, "snd": ["153 block.stone.step -483 84 -1", "153 block.trial_spawner.ambient -592 10 -44", "153 block.trial_spawner.ambient -584 -19 -73"], "hp": 20.0, "p": [-482.577, 83.5, -0.695], "r": [2.7, 43.26], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 156, "snd": null, "hp": 20.0, "p": [-482.585, 83.422, -0.403], "r": [2.82, 43.38], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 158, "snd": null, "hp": 20.0, "p": [-482.59, 83.266, -0.218], "r": [3.03, 43.56], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 159, "snd": null, "hp": 20.0, "p": [-482.596, 83.036, -0.025], "r": [3.12, 43.65], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 161, "snd": ["159 block.trial_spawner.ambient -568 -19 -128"], "hp": 20.0, "p": [-482.603, 82.732, 0.177], "r": [3.24, 43.8], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 162, "snd": ["161 block.stone.step -483 83 0", "161 block.trial_spawner.ambient -582 5 -63"], "hp": 20.0, "p": [-482.611, 82.5, 0.386], "r": [3.3, 43.86], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 164, "snd": null, "hp": 20.0, "p": [-482.625, 82.422, 0.703], "r": [3.36, 43.92], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 165, "snd": null, "hp": 20.0, "p": [-482.634, 82.266, 0.902], "r": [3.36, 43.95], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 167, "snd": null, "hp": 20.0, "p": [-482.644, 82.036, 1.108], "r": [3.3, 44.1], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 168, "snd": ["167 block.trial_spawner.ambient -337 -22 116"], "hp": 20.0, "p": [-482.655, 81.732, 1.321], "r": [3.24, 44.19], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 170, "snd": null, "hp": 20.0, "p": [-482.666, 81.355, 1.541], "r": [3.06, 44.37], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 171, "snd": ["170 block.stone.step -483 81 2"], "hp": 20.0, "p": [-482.677, 81.0, 1.766], "r": [2.94, 44.43], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 173, "snd": ["171 block.trial_spawner.ambient -578 -14 -138"], "hp": 20.0, "p": [-482.694, 81.0, 2.098], "r": [2.7, 44.4], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 174, "snd": null, "hp": 20.0, "p": [-482.71, 80.922, 2.406], "r": [2.55, 44.37], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 176, "snd": null, "hp": 20.0, "p": [-482.719, 80.766, 2.6], "r": [2.19, 44.49], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 177, "snd": null, "hp": 20.0, "p": [-482.729, 80.536, 2.802], "r": [2.01, 44.58], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 179, "snd": ["177 block.trial_spawner.ambient -371 -22 111"], "hp": 20.0, "p": [-482.738, 80.232, 3.011], "r": [1.65, 44.82], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 180, "snd": ["179 block.trial_spawner.ambient -578 -14 -138"], "hp": 20.0, "p": [-482.748, 79.855, 3.227], "r": [1.47, 44.91], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 182, "snd": ["180 block.stone.step -483 80 3"], "hp": 20.0, "p": [-482.757, 79.5, 3.449], "r": [1.05, 45.03], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 183, "snd": null, "hp": 20.0, "p": [-482.768, 79.422, 3.779], "r": [0.87, 45.03], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 185, "snd": ["183 block.trial_spawner.ambient -587 0 -44"], "hp": 20.0, "p": [-482.774, 79.266, 3.984], "r": [0.51, 45.03], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 186, "snd": null, "hp": 20.0, "p": [-482.78, 79.036, 4.196], "r": [0.33, 45.06], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 188, "snd": ["186 block.trial_spawner.ambient -587 10 -63"], "hp": 20.0, "p": [-482.785, 78.732, 4.415], "r": [-0.09, 45.12], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 189, "snd": null, "hp": 20.0, "p": [-482.79, 78.355, 4.639], "r": [-0.3, 45.15], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 191, "snd": ["189 block.stone.step -483 78 5"], "hp": 20.0, "p": [-482.795, 78.0, 4.869], "r": [-0.66, 45.12], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 192, "snd": ["191 block.trial_spawner.ambient -582 5 -63"], "hp": 20.0, "p": [-482.797, 77.922, 5.205], "r": [-0.81, 45.06], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 194, "snd": null, "hp": 20.0, "p": [-482.798, 77.766, 5.415], "r": [-1.11, 44.97], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 195, "snd": null, "hp": 20.0, "p": [-482.799, 77.536, 5.63], "r": [-1.26, 44.94], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 197, "snd": null, "hp": 20.0, "p": [-482.799, 77.232, 5.852], "r": [-1.53, 44.94], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 198, "snd": ["197 block.trial_spawner.ambient -337 -22 116"], "hp": 20.0, "p": [-482.798, 76.855, 6.08], "r": [-1.62, 44.94], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 200, "snd": null, "hp": 20.0, "p": [-482.783, 76.5, 6.272], "r": [-1.77, 44.85], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 201, "snd": ["200 block.stone.step -483 77 7"], "hp": 20.0, "p": [-482.766, 76.5, 6.574], "r": [-1.8, 44.79], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 203, "snd": ["201 block.trial_spawner.ambient -592 10 -44", "201 block.trial_spawner.ambient -361 -24 141"], "hp": 20.0, "p": [-482.753, 76.422, 6.867], "r": [-1.8, 44.67], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 204, "snd": null, "hp": 20.0, "p": [-482.745, 76.266, 7.052], "r": [-1.77, 44.67], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 206, "snd": null, "hp": 20.0, "p": [-482.737, 76.036, 7.246], "r": [-1.68, 44.76], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 207, "snd": null, "hp": 20.0, "p": [-482.729, 75.732, 7.448], "r": [-1.62, 44.85], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 209, "snd": ["207 block.trial_spawner.ambient -587 5 -50"], "hp": 20.0, "p": [-482.721, 75.355, 7.657], "r": [-1.5, 44.97], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 210, "snd": null, "hp": 20.0, "p": [-482.712, 75.0, 7.873], "r": [-1.41, 45.0], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 212, "snd": null, "hp": 20.0, "p": [-482.702, 74.922, 8.197], "r": [-1.23, 44.91], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 213, "snd": ["212 block.trial_spawner.ambient -582 10 -44", "212 block.trial_spawner.ambient -592 10 -44"], "hp": 20.0, "p": [-482.696, 74.766, 8.399], "r": [-1.14, 44.88], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 215, "snd": null, "hp": 20.0, "p": [-482.69, 74.536, 8.609], "r": [-1.02, 44.85], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 216, "snd": null, "hp": 20.0, "p": [-482.683, 74.232, 8.825], "r": [-0.96, 44.85], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 218, "snd": null, "hp": 20.0, "p": [-482.677, 73.855, 9.047], "r": [-0.78, 44.82], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 219, "snd": ["218 block.stone.step -483 74 9", "218 block.trial_spawner.ambient -592 10 -44", "218 block.trial_spawner.ambient -568 -12 -87"], "hp": 20.0, "p": [-482.672, 73.5, 9.23], "r": [-0.69, 44.79], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 221, "snd": null, "hp": 20.0, "p": [-482.666, 73.5, 9.523], "r": [-0.51, 44.34], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 222, "snd": null, "hp": 20.0, "p": [-482.662, 73.422, 9.811], "r": [-0.42, 43.98], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 224, "snd": null, "hp": 20.0, "p": [-482.659, 73.266, 9.994], "r": [-0.24, 43.29], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 225, "snd": ["224 block.trial_spawner.ambient -594 -24 -63", "224 block.trial_spawner.ambient -584 -19 -73"], "hp": 20.0, "p": [-482.656, 73.036, 10.185], "r": [-0.15, 42.99], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 227, "snd": null, "hp": 20.0, "p": [-482.654, 72.732, 10.385], "r": [0.03, 42.48], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 228, "snd": null, "hp": 20.0, "p": [-482.652, 72.355, 10.592], "r": [0.09, 42.15], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 230, "snd": ["228 block.stone.step -483 72 11"], "hp": 20.0, "p": [-482.65, 72.0, 10.806], "r": [0.21, 41.16], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 231, "snd": null, "hp": 20.0, "p": [-482.649, 71.922, 11.129], "r": [0.27, 40.56], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 233, "snd": null, "hp": 20.0, "p": [-482.648, 71.766, 11.33], "r": [0.33, 39.33], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 234, "snd": null, "hp": 20.0, "p": [-482.648, 71.536, 11.539], "r": [0.36, 38.76], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 236, "snd": ["234 block.trial_spawner.ambient -568 -19 -128"], "hp": 20.0, "p": [-482.648, 71.232, 11.754], "r": [0.39, 37.44], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 237, "snd": ["236 block.stone.step -483 71 12"], "hp": 20.0, "p": [-482.648, 71.0, 11.976], "r": [0.39, 36.69], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 239, "snd": null, "hp": 20.0, "p": [-482.648, 70.922, 12.305], "r": [0.39, 35.1], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 240, "snd": ["239 block.trial_spawner.ambient -361 -27 121"], "hp": 20.0, "p": [-482.649, 70.766, 12.51], "r": [0.39, 34.35], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 242, "snd": ["240 block.trial_spawner.ambient -568 -7 -82", "240 block.trial_spawner.ambient -351 -22 111"], "hp": 20.0, "p": [-482.65, 70.536, 12.722], "r": [0.39, 32.76], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 243, "snd": ["242 block.trial_spawner.ambient -584 -19 -73", "242 block.trial_spawner.ambient -337 -22 116"], "hp": 20.0, "p": [-482.651, 70.232, 12.941], "r": [0.39, 31.92], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 245, "snd": ["243 block.trial_spawner.ambient -361 -24 141"], "hp": 20.0, "p": [-482.652, 69.855, 13.165], "r": [0.33, 30.18], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 246, "snd": ["245 block.stone.step -483 70 13", "245 block.trial_spawner.ambient -351 -22 111"], "hp": 20.0, "p": [-482.653, 69.5, 13.395], "r": [0.3, 29.28], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 248, "snd": ["246 block.trial_spawner.ambient -568 -7 -82"], "hp": 20.0, "p": [-482.654, 69.422, 13.731], "r": [0.18, 27.18], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 249, "snd": ["248 block.trial_spawner.ambient -568 -19 -128"], "hp": 20.0, "p": [-482.655, 69.266, 13.94], "r": [0.12, 26.07], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 251, "snd": null, "hp": 20.0, "p": [-482.656, 69.036, 14.156], "r": [-0.06, 23.88], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 252, "snd": null, "hp": 20.0, "p": [-482.657, 68.732, 14.378], "r": [-0.18, 22.86], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 254, "snd": null, "hp": 20.0, "p": [-482.657, 68.355, 14.605], "r": [-0.45, 20.76], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 255, "snd": ["254 block.stone.step -483 68 15", "254 block.trial_spawner.ambient -568 -12 -87"], "hp": 20.0, "p": [-482.658, 68.0, 14.838], "r": [-0.6, 19.65], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 257, "snd": null, "hp": 20.0, "p": [-482.657, 68.0, 15.177], "r": [-0.93, 17.13], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 258, "snd": null, "hp": 20.0, "p": [-482.654, 68.0, 15.489], "r": [-1.11, 15.84], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 260, "snd": null, "hp": 20.0, "p": [-482.65, 68.0, 15.787], "r": [-1.47, 13.47], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 261, "snd": ["260 block.trial_spawner.ambient -568 -12 -82"], "hp": 20.0, "p": [-482.645, 68.0, 16.077], "r": [-1.65, 12.42], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 263, "snd": ["261 block.stone.step -483 68 16"], "hp": 20.0, "p": [-482.638, 68.0, 16.363], "r": [-2.04, 10.62], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 264, "snd": null, "hp": 20.0, "p": [-482.63, 68.0, 16.646], "r": [-2.25, 9.87], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 266, "snd": ["264 block.trial_spawner.ambient -587 5 -63"], "hp": 20.0, "p": [-482.621, 68.0, 16.928], "r": [-2.67, 8.64], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 267, "snd": null, "hp": 20.0, "p": [-482.61, 68.0, 17.209], "r": [-2.88, 8.13], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 269, "snd": null, "hp": 20.0, "p": [-482.597, 68.0, 17.49], "r": [-3.3, 7.29], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 270, "snd": ["269 block.trial_spawner.ambient -361 -27 121"], "hp": 20.0, "p": [-482.583, 68.0, 17.77], "r": [-3.51, 6.96], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 272, "snd": ["270 block.stone.step -483 68 18", "270 block.trial_spawner.ambient -587 5 -50", "270 block.trial_spawner.ambient -584 -19 -73", "270 block.trial_spawner.ambient -568 -12 -82", "270 block.trial_spawner.ambient -351 -22 111"], "hp": 20.0, "p": [-482.568, 68.0, 18.051], "r": [-3.93, 6.45], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 273, "snd": null, "hp": 20.0, "p": [-482.55, 68.0, 18.331], "r": [-4.14, 6.24], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 275, "snd": null, "hp": 20.0, "p": [-482.532, 68.0, 18.611], "r": [-4.53, 5.91], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 276, "snd": ["275 block.trial_spawner.ambient -371 -22 111"], "hp": 20.0, "p": [-482.512, 68.0, 18.891], "r": [-4.71, 5.79], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 278, "snd": null, "hp": 20.0, "p": [-482.49, 68.0, 19.171], "r": [-4.98, 5.58], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 279, "snd": ["278 block.trial_spawner.ambient -568 -7 -82"], "hp": 20.0, "p": [-482.467, 68.0, 19.45], "r": [-5.07, 5.49], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 281, "snd": ["279 block.stone.step -482 68 20", "279 block.trial_spawner.ambient -568 -7 -82"], "hp": 20.0, "p": [-482.444, 68.0, 19.73], "r": [-5.16, 5.34], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 282, "snd": null, "hp": 20.0, "p": [-482.419, 68.0, 20.01], "r": [-5.13, 5.28], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 284, "snd": null, "hp": 20.0, "p": [-482.395, 68.0, 20.289], "r": [-4.89, 5.16], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 285, "snd": null, "hp": 20.0, "p": [-482.37, 68.0, 20.569], "r": [-4.65, 5.1], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 287, "snd": null, "hp": 20.0, "p": [-482.347, 68.0, 20.848], "r": [-3.81, 4.98], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 288, "snd": ["287 block.trial_spawner.ambient -351 -22 111"], "hp": 20.0, "p": [-482.334, 68.0, 21.001], "r": [-3.27, 4.92], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}
+{"f": 288, "snd": ["288 block.trial_spawner.ambient -371 -22 111"], "hp": 20.0, "p": [-482.327, 68.0, 21.084], "r": [-2.13, 4.83], "sc": {"st": 3, "ph": 0, "t": 0, "k": 0, "fight": 0, "boss": 0, "b": null}, "scr": null}

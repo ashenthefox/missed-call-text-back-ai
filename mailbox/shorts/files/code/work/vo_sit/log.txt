@@ -1,0 +1,39 @@
+Your IP address has downloaded a large amount without being logged in over the last 30 days. To protect our platform health, once it reaches the max quota for anonymous downloads, downloads will be throttled or blocked. Log in to use your account's own allowance.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/home/claude/work/venv_tts/lib/python3.12/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+loaded PerthNet (Implicit) at step 250,000
+/usr/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+/usr/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+LINE hook 2.28 attempts 1 wer 0.0
+LINE g1 0.91 attempts 1 wer 0.0
+LINE g2 1.05 attempts 1 wer 0.0
+LINE g3 1.36 attempts 1 wer 0.0
+LINE g4 1.14 attempts 1 wer 0.0
+LINE g5 1.14 attempts 1 wer 0.0
+LINE g6 1.59 attempts 1 wer 0.0
+LINE g7 1.15 attempts 1 wer 0.0
+LINE they 2.73 attempts 1 wer 0.0
+LINE moved 2.68 attempts 1 wer 0.0
+LINE broke 1.82 attempts 1 wer 0.0
+LINE crowd 2.74 attempts 1 wer 0.0
+LINE school 3.18 attempts 1 wer 0.143
+LINE night 2.51 attempts 1 wer 0.182
+LINE thu 2.05 attempts 1 wer 0.0
+LINE lock 2.5 attempts 1 wer 0.0
+LINE ult 3.86 attempts 1 wer 0.0
+LINE mid 2.28 attempts 1 wer 0.0
+LINE real 4.1 attempts 1 wer 0.0
+LINE reveal 3.86 attempts 1 wer 0.0
+LINE sat 2.64 attempts 1 wer 0.0
+LINE open 4.1 attempts 1 wer 0.056
+LINE end1 2.3 attempts 1 wer 0.0
+LINE mayor 2.48 attempts 1 wer 0.0
+LINE cta 1.7 attempts 1 wer 0.0
+align_words.py failed, using the plain transcript: r}; observed={' '.join(w['word'] for w in raw)!r}")
+ValueError: Line night cannot be matched to every scripted token using observed intervals: expected='Something felt off. At night, the whole town sighed, super low.'; observed='Something felled off. At night, the whole town sighed, super low. No.'
+
+WORDS 254 END 67.7

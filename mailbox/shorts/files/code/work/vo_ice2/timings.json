@@ -1,0 +1,83 @@
+[
+ {
+  "id": "hook",
+  "text": "Blue. Real ice caves glow blue, and nobody painted them.",
+  "start": 0.05,
+  "end": 2.83,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.6
+ },
+ {
+  "id": "b1",
+  "text": "Minecraft just added ice caves, but the real ones have a better secret.",
+  "start": 3.18,
+  "end": 6.801,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.59
+ },
+ {
+  "id": "b2",
+  "text": "Snow is white because it is full of tiny air bubbles that bounce every color back at you.",
+  "start": 7.101,
+  "end": 11.773,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.85
+ },
+ {
+  "id": "b3",
+  "text": "In a glacier, the weight of new snow squeezes those bubbles out.",
+  "start": 12.073,
+  "end": 15.406,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.6
+ },
+ {
+  "id": "b4",
+  "text": "Now light travels deep into the ice, and the ice soaks up the red end of the rainbow.",
+  "start": 15.706,
+  "end": 20.196,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.01
+ },
+ {
+  "id": "b5",
+  "text": "Only blue makes it back to your eyes.",
+  "start": 20.496,
+  "end": 22.657,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.7
+ },
+ {
+  "id": "b6",
+  "text": "The biggest ice cave on Earth, in Austria, stretches forty two kilometers, but only the first kilometer is ice.",
+  "start": 22.957,
+  "end": 28.251,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.59
+ },
+ {
+  "id": "b7",
+  "text": "And in Iceland, glacier caves usually last just one winter.",
+  "start": 28.551,
+  "end": 31.339,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.59
+ },
+ {
+  "id": "end",
+  "text": "That is why real ice caves glow",
+  "start": 31.639,
+  "end": 33.576,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.61
+ }
+]

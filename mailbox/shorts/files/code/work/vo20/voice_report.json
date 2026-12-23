@@ -1,0 +1,162 @@
+{
+ "settings": {
+  "exaggeration": 0.35,
+  "cfg": 0.5,
+  "temperature": 0.7,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 2.79,
+  "verify": true,
+  "tries": 3,
+  "ref": null
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "If a skyscraper could fall, you'd think everyone would know.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.11,
+     "rate": 3.22,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "flaw",
+   "text": "But in nineteen seventy-eight, Citicorp Center's own engineer found a flaw.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 4.36,
+     "rate": 2.53,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.105
+  },
+  {
+   "id": "wind",
+   "text": "Corner winds strained its bolted joints.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.167,
+     "dur": 2.15,
+     "rate": 2.79,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.167
+  },
+  {
+   "id": "power",
+   "text": "Without power, a sixteen-year storm could topple it.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.03,
+     "rate": 2.64,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.057
+  },
+  {
+   "id": "fix",
+   "text": "So welders plated two hundred joints in two-inch steel.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.52,
+     "rate": 2.56,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.091
+  },
+  {
+   "id": "night",
+   "text": "They welded all night, stopping before workers returned.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.08,
+     "rate": 2.59,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.076
+  },
+  {
+   "id": "storm",
+   "text": "A hurricane raced north, then veered out to sea.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.17,
+     "rate": 2.84,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "secret",
+   "text": "Nobody told the public for almost twenty years.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.6,
+     "rate": 3.08,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "twist",
+   "text": "That is how a skyscraper was secretly fixed at night.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.63,
+     "rate": 3.8,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.81",
+  "TP": "0.57",
+  "LRA": "1.60"
+ }
+}

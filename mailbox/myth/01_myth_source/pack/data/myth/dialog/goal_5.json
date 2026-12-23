@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:notice",
+ "title": "5. Pip's hut",
+ "pause": false,
+ "body": [
+  {
+   "type": "minecraft:plain_message",
+   "contents": "Take Pip home. Cross the west bridge, the hut is up the path on the right.",
+   "width": 320
+  }
+ ],
+ "action": {
+  "label": "OK",
+  "width": 150
+ }
+}

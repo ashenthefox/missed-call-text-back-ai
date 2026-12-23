@@ -1,0 +1,22 @@
+# captions: key -> chunks -> (text, spoken words it covers, colour or None)
+R,G,Y,N,O,T,W='#ff3b3b','#39f07a','#ffd91a',None,'#ff9a2e','#3fe0e8','#b9c0cc'
+CW=dict(
+h1=[[("ok",1,N),("so",1,N),("there's",1,N),("40",1,R),("people",1,N)],[("on",1,N),("my",1,N),("head",1,Y),("right",1,N),("now",1,N)]],
+h2=[[("and",1,N),("i",1,N),("did",1,N),("this",1,N),("to",1,N),("myself",1,R)]],
+g1=[[("it",1,N),("started",1,N),("with",1,N),("one",1,Y),("guy",1,N)]],
+g2=[[("one",1,N),("bot",1,N),("named",1,N),("wemmbu",1,T)]],
+g3=[[("i",1,N),("had",1,N),("83",2,Y),("totems",1,Y)],[("how",1,N),("bad",1,R),("could",1,N),("it",1,N),("be",1,N)]],
+r1=[[("yeah",1,N),("i'm",1,N),("leaving",1,Y)]],
+r2=[[("so",1,N),("i",1,N),("called",1,N),("somebody",1,G)]],
+w1=[[("who",1,N),("is",1,N),("this",1,N),("guy",1,R)]],
+w2=[[("oh",1,Y)]],
+s1=[[("so",1,N),("obviously",1,Y)],[("i",1,N),("spawned",1,N),("40",1,R),("more",1,R)]],
+s2=[[("why",1,R),("did",1,N),("i",1,N),("do",1,N),("that",1,N)]],
+t1=[[("ok",1,N),("they've",1,N),("all",1,N),("got",1,N),("totems",1,Y)]],
+t2=[[("not",1,N),("anymore",1,R)]],
+k1=[[("he's",1,N),("not",1,N),("even",1,Y),("trying",1,N)]],
+k2=[[("i'm",1,N),("in",1,N),("creative",1,G),("by",1,N),("the",1,N),("way",1,N)],[("ignore",1,Y),("that",1,N)]],
+k3=[[("he",1,N),("got",1,N),("garfield",1,O)]],
+e1=[[("40",1,R),("kills",1,R)],[("i",1,N),("got",1,N),("zero",1,W)]],
+e2=[[("anyway",1,N)],[("i'm",1,N),("minecraft's",1,G),("tuffest",1,Y),("player",1,Y)]],
+e3=[[("why",1,N),("is",1,N),("he",1,N),("looking",1,R),("at",1,N),("me",1,R)]])

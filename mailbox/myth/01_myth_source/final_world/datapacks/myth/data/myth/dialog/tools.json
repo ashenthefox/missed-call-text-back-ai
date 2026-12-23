@@ -1,0 +1,113 @@
+{
+ "type": "minecraft:multi_action",
+ "title": "Tools",
+ "pause": false,
+ "columns": 2,
+ "after_action": "close",
+ "actions": [
+  {
+   "label": "Heal me",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 11"
+   }
+  },
+  {
+   "label": "Backup gear for this chapter",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 12"
+   }
+  },
+  {
+   "label": "Everyone calm down",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 13"
+   }
+  },
+  {
+   "label": "Clear sky",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 14"
+   }
+  },
+  {
+   "label": "Storm",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 15"
+   }
+  },
+  {
+   "label": "Fix castle",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 16"
+   }
+  },
+  {
+   "label": "Fix town",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 17"
+   }
+  },
+  {
+   "label": "Fix arena",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 18"
+   }
+  },
+  {
+   "label": "Fix tower",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 19"
+   }
+  },
+  {
+   "label": "Fewer people (more fps)",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 22"
+   }
+  },
+  {
+   "label": "Spectator",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 20"
+   }
+  },
+  {
+   "label": "Survival",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 21"
+   }
+  },
+  {
+   "label": "Back",
+   "width": 200,
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "myth:director"
+   }
+  }
+ ]
+}

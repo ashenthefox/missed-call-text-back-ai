@@ -1,0 +1,70 @@
+[
+ {
+  "id": "hook",
+  "text": "Every Christmas, Sweden builds a giant straw goat, and people keep burning it down.",
+  "gap": 0.3,
+  "phrases": [
+   "Every Christmas, Sweden builds a giant straw goat,",
+   "and people keep burning it down."
+  ]
+ },
+ {
+  "id": "b1",
+  "text": "One got hit by a car.",
+  "gap": 0.3,
+  "phrases": [
+   "One got hit by a car."
+  ]
+ },
+ {
+  "id": "b2",
+  "text": "One took a flaming arrow, from a fake Santa, and a gingerbread man.",
+  "gap": 0.3,
+  "phrases": [
+   "One took a flaming arrow,",
+   "from a fake Santa, and a gingerbread man."
+  ]
+ },
+ {
+  "id": "b3",
+  "text": "Somebody even planned to steal one, by helicopter.",
+  "gap": 0.35,
+  "phrases": [
+   "Somebody even planned to steal one,",
+   "by helicopter."
+  ]
+ },
+ {
+  "id": "b4",
+  "text": "Then birds ate one.",
+  "gap": 0.35,
+  "phrases": [
+   "Then birds ate one."
+  ]
+ },
+ {
+  "id": "b5",
+  "text": "Thirty goats burned, in sixty years.",
+  "gap": 0.4,
+  "phrases": [
+   "Thirty goats burned, in sixty years."
+  ]
+ },
+ {
+  "id": "b6",
+  "text": "Now he has guards, two fences, and a live camera.",
+  "gap": 0.45,
+  "phrases": [
+   "Now he has guards, two fences,",
+   "and a live camera."
+  ]
+ },
+ {
+  "id": "end",
+  "text": "Good luck, buddy.",
+  "gap": 0.2,
+  "phrases": [
+   "Good luck, buddy."
+  ]
+ }
+]

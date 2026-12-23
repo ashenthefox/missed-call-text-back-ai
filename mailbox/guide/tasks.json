@@ -1,0 +1,77 @@
+[
+ {
+  "name": "ShoeBilly daily short slot 1 (12:30 ET)",
+  "old_id": "trig_018Xhga8bPFfaQA3Pm3hosqQ",
+  "cron_expression": "CRON_TZ=America/New_York 23 5 * * *",
+  "when_new_york": "Every day 5:23 AM",
+  "model": "claude-sonnet-5-6",
+  "fresh_session_each_run": true,
+  "connectors_used": [
+   "Zernio",
+   "Windsor",
+   "Zapier",
+   "GitHub"
+  ],
+  "prompt": "SCHEDULED JOB STUB (the whole job lives on GitHub; edit it there). Owner away, standing yes: never ask the owner for anything. In a new empty directory run: git init; git remote add origin https://github.com/pbisjoint/missed-call-text-back-ai; git fetch --depth 1 origin channel-videos; git sparse-checkout set state reports; git checkout FETCH_HEAD. Then read state/jobs/COMMON.md and state/jobs/sb_make.md and follow them exactly. If the fetch fails, retry once, then report the exact error and stop."
+ },
+ {
+  "name": "Channel compile AM (daily 7:37 ET)",
+  "old_id": "trig_01MWeRfM8MS4dvxDYgxBz13z",
+  "cron_expression": "CRON_TZ=America/New_York 37 7 * * *",
+  "when_new_york": "Every day 7:37 AM",
+  "model": "claude-sonnet-5-6",
+  "fresh_session_each_run": true,
+  "connectors_used": [
+   "Zernio",
+   "Windsor",
+   "Zapier",
+   "GitHub"
+  ],
+  "prompt": "COMPILE STUB, VARIANT=AM (the whole job lives on GitHub; edit it there). Owner away, standing yes: never ask the owner for anything. In a new empty directory run: git init; git remote add origin https://github.com/pbisjoint/missed-call-text-back-ai; git fetch --depth 1 origin channel-videos; git sparse-checkout set state reports; git checkout FETCH_HEAD. Then read state/jobs/COMMON.md and state/jobs/compile.md and do exactly what they say. If the fetch fails, retry once, then do only list_triggers plus a Zernio buffer check and report the exact error."
+ },
+ {
+  "name": "Ashen daily short (auto make + upload)",
+  "old_id": "trig_01X24GfUJhUHVqvb9NjVCcFq",
+  "cron_expression": "CRON_TZ=America/New_York 3 8 * * 0,1,3,4,5",
+  "when_new_york": "8:03 AM Sun Mon Wed Thu Fri. From 2026-12-26 drop Thursday: 0,1,3,5",
+  "model": "claude-sonnet-5-6",
+  "fresh_session_each_run": true,
+  "connectors_used": [
+   "Zernio",
+   "Windsor",
+   "Zapier",
+   "GitHub"
+  ],
+  "prompt": "SCHEDULED JOB STUB (the whole job lives on GitHub; edit it there). Owner away, standing yes: never ask the owner for anything. In a new empty directory run: git init; git remote add origin https://github.com/pbisjoint/missed-call-text-back-ai; git fetch --depth 1 origin channel-videos; git sparse-checkout set state reports; git checkout FETCH_HEAD. Then read state/jobs/COMMON.md and state/jobs/ashen_make.md and follow them exactly. If the fetch fails, retry once, then report the exact error and stop."
+ },
+ {
+  "name": "Ashen + ShoeBilly daily stats report",
+  "old_id": "trig_014KEMaTY6NLuxbp9V1mKxvW",
+  "cron_expression": "CRON_TZ=America/New_York 17 19 * * *",
+  "when_new_york": "Every day 7:17 PM",
+  "model": "claude-sonnet-5-6",
+  "fresh_session_each_run": true,
+  "connectors_used": [
+   "Zernio",
+   "Windsor",
+   "Zapier",
+   "GitHub"
+  ],
+  "prompt": "SCHEDULED JOB STUB (the whole job lives on GitHub; edit it there). Owner away, standing yes: never ask the owner for anything. In a new empty directory run: git init; git remote add origin https://github.com/pbisjoint/missed-call-text-back-ai; git fetch --depth 1 origin channel-videos; git sparse-checkout set state reports; git checkout FETCH_HEAD. Then read state/jobs/COMMON.md and state/jobs/stats.md and follow them exactly. If the fetch fails, retry once, then report the exact error and stop."
+ },
+ {
+  "name": "Weekly channel comparison report (Sat)",
+  "old_id": "trig_01AxEnR8MRzysRKsCfJkeRjz",
+  "cron_expression": "CRON_TZ=America/New_York 47 20 * * 6",
+  "when_new_york": "Saturday 8:47 PM",
+  "model": "claude-sonnet-5-6",
+  "fresh_session_each_run": true,
+  "connectors_used": [
+   "Zernio",
+   "Windsor",
+   "Zapier",
+   "GitHub"
+  ],
+  "prompt": "SCHEDULED JOB STUB (the whole job lives on GitHub; edit it there). Owner away, standing yes: never ask the owner for anything. In a new empty directory run: git init; git remote add origin https://github.com/pbisjoint/missed-call-text-back-ai; git fetch --depth 1 origin channel-videos; git sparse-checkout set state reports; git checkout FETCH_HEAD. Then read state/jobs/COMMON.md and state/jobs/compare.md and follow them exactly. If the fetch fails, retry once, then report the exact error and stop."
+ }
+]

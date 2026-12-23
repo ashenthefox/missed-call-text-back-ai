@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "text": "A square peg, a round hole.",
+  "start": 0.4,
+  "end": 2.245,
+  "attempts": 3,
+  "wer": 0.333,
+  "rate": 3.25
+ },
+ {
+  "id": "answer",
+  "text": "Mission Control fixed it with plastic bags, cardboard, and duct tape.",
+  "start": 2.795,
+  "end": 6.585,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 2.9
+ },
+ {
+  "id": "crisis",
+  "text": "After the explosion, three astronauts crowded into the lunar module, and carbon dioxide began building.",
+  "start": 7.135,
+  "end": 12.154,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 2.99
+ },
+ {
+  "id": "fit",
+  "text": "Their spare filters from the command module were square, but the lander's sockets were round.",
+  "start": 12.704,
+  "end": 17.309,
+  "attempts": 1,
+  "wer": 0.062,
+  "rate": 3.26
+ },
+ {
+  "id": "build",
+  "text": "Engineers on the ground designed an adapter, and the crew built it from items already aboard.",
+  "start": 17.859,
+  "end": 22.869,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.19
+ },
+ {
+  "id": "name",
+  "text": "They called it the mailbox.",
+  "start": 23.419,
+  "end": 24.854,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.48
+ },
+ {
+  "id": "twist",
+  "text": "It kept three astronauts breathing all the way home.",
+  "start": 25.404,
+  "end": 28.007,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.46
+ }
+]

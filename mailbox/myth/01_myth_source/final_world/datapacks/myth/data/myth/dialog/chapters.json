@@ -1,0 +1,128 @@
+{
+ "type": "minecraft:multi_action",
+ "title": "Chapters",
+ "pause": false,
+ "columns": 2,
+ "after_action": "close",
+ "body": [
+  {
+   "type": "minecraft:plain_message",
+   "contents": "This moves you to that chapter. It does not touch your items.",
+   "width": 320
+  }
+ ],
+ "actions": [
+  {
+   "label": "1. A guard dies",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 101"
+   }
+  },
+  {
+   "label": "2. The vault",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 102"
+   }
+  },
+  {
+   "label": "3. The square",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 103"
+   }
+  },
+  {
+   "label": "4. The trial chamber",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 104"
+   }
+  },
+  {
+   "label": "5. Pip's hut",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 105"
+   }
+  },
+  {
+   "label": "6. The Pit",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 106"
+   }
+  },
+  {
+   "label": "7. Outlaw",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 107"
+   }
+  },
+  {
+   "label": "8. The anvil",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 108"
+   }
+  },
+  {
+   "label": "9. Sunrise",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 109"
+   }
+  },
+  {
+   "label": "10. Check the chat",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 110"
+   }
+  },
+  {
+   "label": "11. For Pip",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 111"
+   }
+  },
+  {
+   "label": "12. The Fall",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 112"
+   }
+  },
+  {
+   "label": "13. The ending",
+   "width": 200,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger director set 113"
+   }
+  },
+  {
+   "label": "Back",
+   "width": 200,
+   "action": {
+    "type": "minecraft:show_dialog",
+    "dialog": "myth:director"
+   }
+  }
+ ]
+}

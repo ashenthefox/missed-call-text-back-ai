@@ -1,0 +1,22 @@
+execute if score #ph myth matches 0 as @a[tag=ashen,limit=1] at @s positioned -482 69 50 if entity @s[distance=..8] run function myth:s10/go
+execute if score #ph myth matches 1 if score #t myth matches 1 run function myth:s10/t1
+execute if score #ph myth matches 1 if score #t myth matches 20 run function myth:s10/t20
+execute if score #ph myth matches 1 if score #t myth matches 37 run function myth:s10/t37
+execute if score #ph myth matches 1 if score #t myth matches 78 run function myth:s10/t78
+execute if score #ph myth matches 1 if score #t myth matches 164 run function myth:s10/t164
+execute if score #ph myth matches 1 if score #t myth matches 206 run function myth:s10/t206
+execute if score #ph myth matches 1 if score #t myth matches 262 run function myth:s10/t262
+execute if score #ph myth matches 1 if score #t myth matches 285 run function myth:s10/t285
+execute if score #ph myth matches 1 if score #t myth matches 376 run function myth:s10/t376
+execute if score #ph myth matches 1 if score #t myth matches 429 run function myth:s10/t429
+execute if score #ph myth matches 1 if score #t myth matches 479 run function myth:s10/t479
+execute if score #ph myth matches 1 if score #t myth matches 483 run function myth:s10/t483
+execute if score #ph myth matches 1 if score #t myth matches 513 run function myth:s10/t513
+execute if score #ph myth matches 1 if score #t myth matches 559 run function myth:s10/t559
+execute if score #ph myth matches 1 if score #t myth matches 598 run function myth:s10/t598
+execute if score #ph myth matches 1 if score #t myth matches 638 run function myth:s10/t638
+execute if score #ph myth matches 1 if score #t myth matches 696 run function myth:s10/t696
+execute if score #ph myth matches 1 if score #t myth matches 716 run function myth:s10/t716
+execute if score #ph myth matches 1 if score #t myth matches 742 run function myth:s10/t742
+execute if score #ph myth matches 1 if score #t myth matches 754 run function myth:s10/t754
+execute if score #ph myth matches 1 if score #t myth matches 809 run function myth:s10/t809

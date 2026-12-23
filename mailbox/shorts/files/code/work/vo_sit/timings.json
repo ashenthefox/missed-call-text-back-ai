@@ -1,0 +1,227 @@
+[
+ {
+  "id": "hook",
+  "text": "In this town, nobody has sat down in 100 years.",
+  "start": 0.05,
+  "end": 2.328,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.39
+ },
+ {
+  "id": "g1",
+  "text": "Lunch is eaten standing.",
+  "start": 2.708,
+  "end": 3.622,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.37
+ },
+ {
+  "id": "g2",
+  "text": "Class is taught standing.",
+  "start": 4.002,
+  "end": 5.048,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.82
+ },
+ {
+  "id": "g3",
+  "text": "Weddings are four hours of standing.",
+  "start": 5.428,
+  "end": 6.788,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.41
+ },
+ {
+  "id": "g4",
+  "text": "Benches are just for decoration.",
+  "start": 7.168,
+  "end": 8.309,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.38
+ },
+ {
+  "id": "g5",
+  "text": "Grandma knits on one leg.",
+  "start": 8.688,
+  "end": 9.824,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.4
+ },
+ {
+  "id": "g6",
+  "text": "The mayor's throne is a standing desk.",
+  "start": 10.204,
+  "end": 11.795,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.4
+ },
+ {
+  "id": "g7",
+  "text": "Chairs are sold as art.",
+  "start": 12.175,
+  "end": 13.324,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.35
+ },
+ {
+  "id": "they",
+  "text": "They say if you sit, something enormous sits down next to you.",
+  "start": 13.704,
+  "end": 16.437,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.39
+ },
+ {
+  "id": "moved",
+  "text": "We moved in on a Monday and nobody told us the rule.",
+  "start": 16.817,
+  "end": 19.497,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.48
+ },
+ {
+  "id": "broke",
+  "text": "I got tired and sat on a bench.",
+  "start": 19.877,
+  "end": 21.697,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.4
+ },
+ {
+  "id": "crowd",
+  "text": "Nothing happened. But a man fainted. A woman covered her baby's eyes.",
+  "start": 22.077,
+  "end": 24.813,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.39
+ },
+ {
+  "id": "school",
+  "text": "At school, they put my desk in the hallway. Alone. They called me Sitty.",
+  "start": 25.193,
+  "end": 28.372,
+  "attempts": 1,
+  "wer": 0.143,
+  "rate": 4.4
+ },
+ {
+  "id": "night",
+  "text": "Something felt off. At night, the whole town sighed, super low.",
+  "start": 28.752,
+  "end": 31.262,
+  "attempts": 1,
+  "wer": 0.182,
+  "rate": 4.38
+ },
+ {
+  "id": "thu",
+  "text": "On Thursday, Gus the farmer sat on his hay.",
+  "start": 31.642,
+  "end": 33.689,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.4
+ },
+ {
+  "id": "lock",
+  "text": "He ran into his barn and locked the door. For good.",
+  "start": 34.069,
+  "end": 36.569,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.4
+ },
+ {
+  "id": "ult",
+  "text": "The town surrounded me. Since you came, the ground is angry. Tonight, sit in the square. Alone.",
+  "start": 36.949,
+  "end": 40.812,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.4
+ },
+ {
+  "id": "mid",
+  "text": "At midnight, the ground shook, and the iron house opened.",
+  "start": 41.192,
+  "end": 43.467,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.39
+ },
+ {
+  "id": "real",
+  "text": "It was the Iron Golem. Taller than the town hall. He looked at me, then at the bench.",
+  "start": 43.847,
+  "end": 47.95,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.39
+ },
+ {
+  "id": "reveal",
+  "text": "Then I got it. He had been standing for 100 years. Waiting for someone to sit first.",
+  "start": 48.33,
+  "end": 52.193,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.4
+ },
+ {
+  "id": "sat",
+  "text": "So I sat. He sat. The whole town felt it.",
+  "start": 52.573,
+  "end": 55.216,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.78
+ },
+ {
+  "id": "open",
+  "text": "And the town sighed for the first time in a century. Gus came out of his barn, crying.",
+  "start": 55.596,
+  "end": 59.691,
+  "attempts": 1,
+  "wer": 0.056,
+  "rate": 4.4
+ },
+ {
+  "id": "end1",
+  "text": "Kids learned chairs exist. Grandma learned she hated standing.",
+  "start": 60.071,
+  "end": 62.372,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.91
+ },
+ {
+  "id": "mayor",
+  "text": "And the mayor? He'd had a secret recliner the whole time.",
+  "start": 62.752,
+  "end": 65.232,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.44
+ },
+ {
+  "id": "cta",
+  "text": "Like and subscribe. Or stand there.",
+  "start": 65.612,
+  "end": 67.315,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.52
+ }
+]

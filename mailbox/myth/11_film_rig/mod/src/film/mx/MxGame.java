@@ -1,0 +1,2 @@
+package film.mx; import film.Cam; import net.minecraft.client.*; import net.minecraft.client.renderer.GameRenderer; import org.spongepowered.asm.mixin.Mixin; import org.spongepowered.asm.mixin.injection.*; import org.spongepowered.asm.mixin.injection.callback.*;
+@Mixin(value=GameRenderer.class,remap=false) public class MxGame { @Inject(method="method_3192",at=@At("HEAD"),remap=false) private void f(DeltaTracker d,boolean b,CallbackInfo c){ Cam.preRender(Minecraft.getInstance(),d.getGameTimeDeltaPartialTick(true)); } }

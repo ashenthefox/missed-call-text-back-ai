@@ -1,0 +1,216 @@
+[
+ {
+  "id": "hook",
+  "text": "In this town, every lie makes you smaller.",
+  "gap": 0.45,
+  "phrases": [
+   "In this town,",
+   "every lie makes you smaller."
+  ]
+ },
+ {
+  "id": "g1",
+  "text": "Say I'm fine, lose an inch.",
+  "gap": 0.25,
+  "phrases": [
+   "Say I'm fine,",
+   "lose an inch."
+  ]
+ },
+ {
+  "id": "g3",
+  "text": "The mayor lied once in 1998. Now he fits in a carrot.",
+  "gap": 0.3,
+  "phrases": [
+   "The mayor lied once in 1998.",
+   "Now he fits in a carrot."
+  ]
+ },
+ {
+  "id": "g4",
+  "text": "Even the dog lied about the cake. Now he is a pebble with ears.",
+  "gap": 0.3,
+  "phrases": [
+   "Even the dog lied about the cake.",
+   "Now he is a pebble with ears."
+  ]
+ },
+ {
+  "id": "g5",
+  "text": "Weddings are the tiniest events.",
+  "gap": 0.3,
+  "phrases": [
+   "Weddings are the tiniest events."
+  ]
+ },
+ {
+  "id": "g6",
+  "text": "Nobody has said nice haircut since 2009.",
+  "gap": 0.3,
+  "phrases": [
+   "Nobody has said nice haircut since 2009."
+  ]
+ },
+ {
+  "id": "they",
+  "text": "They say if anyone shrinks to nothing, the Big Honest wakes up.",
+  "gap": 0.45,
+  "phrases": [
+   "They say if anyone shrinks to nothing,",
+   "the Big Honest wakes up."
+  ]
+ },
+ {
+  "id": "moved",
+  "text": "We moved in on a Monday and nobody told us the rule.",
+  "gap": 0.35,
+  "phrases": [
+   "We moved in on a Monday",
+   "and nobody told us the rule."
+  ]
+ },
+ {
+  "id": "broke",
+  "text": "A neighbor made casserole. I said I loved it.",
+  "gap": 0.4,
+  "phrases": [
+   "A neighbor made casserole.",
+   "I said I loved it."
+  ]
+ },
+ {
+  "id": "crowd",
+  "text": "I shrank to knee height. A kid called me Shorty.",
+  "gap": 0.35,
+  "phrases": [
+   "I shrank to knee height.",
+   "A kid called me Shorty."
+  ]
+ },
+ {
+  "id": "school",
+  "text": "At school, I needed a ladder to reach my desk.",
+  "gap": 0.35,
+  "phrases": [
+   "At school, I needed a ladder to reach my desk."
+  ]
+ },
+ {
+  "id": "omen",
+  "text": "Then the whispers started. Tell the truth.",
+  "gap": 0.45,
+  "phrases": [
+   "Then the whispers started.",
+   "Tell the truth."
+  ]
+ },
+ {
+  "id": "thu",
+  "text": "Pip the baker said he was not hungry.",
+  "gap": 0.35,
+  "phrases": [
+   "Pip the baker",
+   "said he was not hungry."
+  ]
+ },
+ {
+  "id": "step",
+  "text": "The ground shook. A giant hand grabbed him.",
+  "gap": 0.35,
+  "phrases": [
+   "The ground shook.",
+   "A giant hand grabbed him."
+  ]
+ },
+ {
+  "id": "ult",
+  "text": "You woke it up. Fix it. Tonight.",
+  "gap": 0.4,
+  "phrases": [
+   "You woke it up.",
+   "Fix it. Tonight."
+  ]
+ },
+ {
+  "id": "mid",
+  "text": "At midnight, the sand split open.",
+  "gap": 0.5,
+  "phrases": [
+   "At midnight,",
+   "the sand split open."
+  ]
+ },
+ {
+  "id": "real",
+  "text": "It was gigantic. It reached for me.",
+  "gap": 0.3,
+  "phrases": [
+   "It was gigantic.",
+   "It reached for me."
+  ]
+ },
+ {
+  "id": "reveal",
+  "text": "Then I got it. It was never angry. It just wanted honesty.",
+  "gap": 0.35,
+  "phrases": [
+   "Then I got it.",
+   "It was never angry.",
+   "It just wanted honesty."
+  ]
+ },
+ {
+  "id": "fix",
+  "text": "So I said it. The casserole was disgusting.",
+  "gap": 0.4,
+  "phrases": [
+   "So I said it.",
+   "The casserole was disgusting."
+  ]
+ },
+ {
+  "id": "plop",
+  "text": "Then everyone confessed.",
+  "gap": 0.3,
+  "phrases": [
+   "Then everyone confessed."
+  ]
+ },
+ {
+  "id": "fin",
+  "text": "The Big Honest smiled and gave me a thumbs up.",
+  "gap": 0.3,
+  "phrases": [
+   "The Big Honest smiled",
+   "and gave me a thumbs up."
+  ]
+ },
+ {
+  "id": "epi",
+  "text": "Everyone grew back. Then someone said nice haircut.",
+  "gap": 0.35,
+  "phrases": [
+   "Everyone grew back.",
+   "Then someone said nice haircut."
+  ]
+ },
+ {
+  "id": "mayor",
+  "text": "And the mayor? He said he was fine. And shrank again.",
+  "gap": 0.35,
+  "phrases": [
+   "And the mayor?",
+   "He said he was fine.",
+   "And shrank again."
+  ]
+ },
+ {
+  "id": "cta",
+  "text": "Like and subscribe. I promise this is not a lie.",
+  "gap": 0.34,
+  "phrases": [
+   "Like and subscribe.",
+   "I promise this is not a lie."
+  ]
+ }
+]

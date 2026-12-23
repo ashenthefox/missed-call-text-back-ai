@@ -1,0 +1,43 @@
+vexbot crowd clear
+execute unless score #few once matches 1 run vexbot crowdspawn 20 -482 68 66
+execute unless entity bricklayerr run scoreboard players set bricklayerr fresh 1
+execute unless entity MossyJoee run scoreboard players set MossyJoee fresh 1
+execute unless entity Fenwickk run scoreboard players set Fenwickk fresh 1
+execute unless entity oatmealboyy run scoreboard players set oatmealboyy fresh 1
+execute unless entity Juniperrrr run scoreboard players set Juniperrrr fresh 1
+execute unless entity tallulahh run scoreboard players set tallulahh fresh 1
+execute unless entity GrubTheGrub run scoreboard players set GrubTheGrub fresh 1
+execute unless entity LilMinnoww run scoreboard players set LilMinnoww fresh 1
+execute unless entity Harrowgatee run scoreboard players set Harrowgatee fresh 1
+execute unless entity ZevOnCaffeine run scoreboard players set ZevOnCaffeine fresh 1
+execute unless entity Quillonn run scoreboard players set Quillonn fresh 1
+execute unless entity cobblestonn run scoreboard players set cobblestonn fresh 1
+execute unless entity turnipfarmer9 run scoreboard players set turnipfarmer9 fresh 1
+execute unless entity Marigoldd run scoreboard players set Marigoldd fresh 1
+execute unless entity OldTamm run scoreboard players set OldTamm fresh 1
+execute unless entity bertthebaker run scoreboard players set bertthebaker fresh 1
+execute unless entity Saffyy run scoreboard players set Saffyy fresh 1
+execute unless entity pickleboat run scoreboard players set pickleboat fresh 1
+execute unless entity Hobnobb run scoreboard players set Hobnobb fresh 1
+execute unless entity Wrennly run scoreboard players set Wrennly fresh 1
+execute unless entity bricklayerr run vexbot spawn bricklayerr -503 68 63
+execute unless entity MossyJoee run vexbot spawn MossyJoee -527 68 63
+execute unless entity Fenwickk run vexbot spawn Fenwickk -483 68 108
+execute unless entity oatmealboyy run vexbot spawn oatmealboyy -463 68 68
+execute unless entity Juniperrrr run vexbot spawn Juniperrrr -490 68 58
+execute unless entity tallulahh run vexbot spawn tallulahh -526 68 64
+execute unless entity GrubTheGrub run vexbot spawn GrubTheGrub -438 68 69
+execute unless entity LilMinnoww run vexbot spawn LilMinnoww -484 68 85
+execute unless entity Harrowgatee run vexbot spawn Harrowgatee -469 68 79
+execute unless entity ZevOnCaffeine run vexbot spawn ZevOnCaffeine -481 68 108
+execute unless entity Quillonn run vexbot spawn Quillonn -474 68 57
+execute unless entity cobblestonn run vexbot spawn cobblestonn -489 68 57
+execute unless entity turnipfarmer9 run vexbot spawn turnipfarmer9 -463 68 64
+execute unless entity Marigoldd run vexbot spawn Marigoldd -494 68 78
+execute unless entity OldTamm run vexbot spawn OldTamm -481 68 84
+execute unless entity bertthebaker run vexbot spawn bertthebaker -463 68 69
+execute unless entity Saffyy run vexbot spawn Saffyy -480 68 85
+execute unless entity pickleboat run vexbot spawn pickleboat -473 68 59
+execute unless entity Hobnobb run vexbot spawn Hobnobb -485 68 108
+execute unless entity Wrennly run vexbot spawn Wrennly -498 68 65
+schedule function myth:town/dress 40t replace

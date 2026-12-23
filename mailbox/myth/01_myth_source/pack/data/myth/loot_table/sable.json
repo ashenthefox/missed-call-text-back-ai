@@ -1,0 +1,37 @@
+{
+ "type": "minecraft:generic",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:netherite_chestplate",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:enchantments": {
+         "minecraft:protection": 4,
+         "minecraft:unbreaking": 3,
+         "minecraft:mending": 1
+        },
+        "minecraft:trim": {
+         "material": "minecraft:gold",
+         "pattern": "minecraft:silence"
+        },
+        "minecraft:lore": [
+         {
+          "text": "Garrick's",
+          "italic": true,
+          "color": "gray"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

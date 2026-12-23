@@ -1,0 +1,1037 @@
+[
+ {
+  "word": "Why",
+  "start": 0.4,
+  "end": 0.63,
+  "probability": 0.7317696213722229,
+  "line": "hook",
+  "script_text": "Why",
+  "observed": [
+   "Why"
+  ],
+  "expected_tokens": 1,
+  "w": "Why",
+  "s": 0.4,
+  "e": 0.63
+ },
+ {
+  "word": "are",
+  "start": 0.63,
+  "end": 0.75,
+  "probability": 0.9942960143089294,
+  "line": "hook",
+  "script_text": "are",
+  "observed": [
+   "are"
+  ],
+  "expected_tokens": 1,
+  "w": "are",
+  "s": 0.63,
+  "e": 0.75
+ },
+ {
+  "word": "some",
+  "start": 0.75,
+  "end": 0.93,
+  "probability": 0.995554506778717,
+  "line": "hook",
+  "script_text": "some",
+  "observed": [
+   "some"
+  ],
+  "expected_tokens": 1,
+  "w": "some",
+  "s": 0.75,
+  "e": 0.93
+ },
+ {
+  "word": "streetlights",
+  "start": 0.93,
+  "end": 1.39,
+  "probability": 0.7216445207595825,
+  "line": "hook",
+  "script_text": "streetlights",
+  "observed": [
+   "streetlights"
+  ],
+  "expected_tokens": 1,
+  "w": "streetlights",
+  "s": 0.93,
+  "e": 1.39
+ },
+ {
+  "word": "orange?",
+  "start": 1.39,
+  "end": 1.71,
+  "probability": 0.9861477017402649,
+  "line": "hook",
+  "script_text": "orange?",
+  "observed": [
+   "orange?"
+  ],
+  "expected_tokens": 1,
+  "w": "orange?",
+  "s": 1.39,
+  "e": 1.71
+ },
+ {
+  "word": "They",
+  "start": 3.07,
+  "end": 3.2,
+  "probability": 0.869801938533783,
+  "line": "answer",
+  "script_text": "They",
+  "observed": [
+   "They"
+  ],
+  "expected_tokens": 1,
+  "w": "They",
+  "s": 3.07,
+  "e": 3.2
+ },
+ {
+  "word": "burn",
+  "start": 3.2,
+  "end": 3.36,
+  "probability": 0.8727023601531982,
+  "line": "answer",
+  "script_text": "burn",
+  "observed": [
+   "burn"
+  ],
+  "expected_tokens": 1,
+  "w": "burn",
+  "s": 3.2,
+  "e": 3.36
+ },
+ {
+  "word": "sodium,",
+  "start": 3.36,
+  "end": 3.7,
+  "probability": 0.9844663143157959,
+  "line": "answer",
+  "script_text": "sodium,",
+  "observed": [
+   "sodium,"
+  ],
+  "expected_tokens": 1,
+  "w": "sodium,",
+  "s": 3.36,
+  "e": 3.7
+ },
+ {
+  "word": "and",
+  "start": 4.24,
+  "end": 4.36,
+  "probability": 0.9958325028419495,
+  "line": "answer",
+  "script_text": "and",
+  "observed": [
+   "and"
+  ],
+  "expected_tokens": 1,
+  "w": "and",
+  "s": 4.24,
+  "e": 4.36
+ },
+ {
+  "word": "sodium",
+  "start": 4.36,
+  "end": 4.6,
+  "probability": 0.9951967597007751,
+  "line": "answer",
+  "script_text": "sodium",
+  "observed": [
+   "sodium"
+  ],
+  "expected_tokens": 1,
+  "w": "sodium",
+  "s": 4.36,
+  "e": 4.6
+ },
+ {
+  "word": "glows",
+  "start": 4.6,
+  "end": 5.02,
+  "probability": 0.9803811609745026,
+  "line": "answer",
+  "script_text": "glows",
+  "observed": [
+   "glows"
+  ],
+  "expected_tokens": 1,
+  "w": "glows",
+  "s": 4.6,
+  "e": 5.02
+ },
+ {
+  "word": "orange.",
+  "start": 5.02,
+  "end": 5.3,
+  "probability": 0.9391664862632751,
+  "line": "answer",
+  "script_text": "orange.",
+  "observed": [
+   "orange."
+  ],
+  "expected_tokens": 1,
+  "w": "orange.",
+  "s": 5.02,
+  "e": 5.3
+ },
+ {
+  "word": "In",
+  "start": 6.623,
+  "end": 6.713,
+  "probability": 0.9282103180885315,
+  "line": "one",
+  "script_text": "In",
+  "observed": [
+   "In"
+  ],
+  "expected_tokens": 1,
+  "w": "In",
+  "s": 6.623,
+  "e": 6.713
+ },
+ {
+  "word": "the",
+  "start": 6.713,
+  "end": 6.813,
+  "probability": 0.9804830551147461,
+  "line": "one",
+  "script_text": "the",
+  "observed": [
+   "the"
+  ],
+  "expected_tokens": 1,
+  "w": "the",
+  "s": 6.713,
+  "e": 6.813
+ },
+ {
+  "word": "low-pressure",
+  "start": 6.813,
+  "end": 7.193,
+  "probability": 0.8579546809196472,
+  "line": "one",
+  "script_text": "low-pressure",
+  "observed": [
+   "low-pressure"
+  ],
+  "expected_tokens": 1,
+  "w": "low-pressure",
+  "s": 6.813,
+  "e": 7.193
+ },
+ {
+  "word": "kind,",
+  "start": 7.193,
+  "end": 7.613,
+  "probability": 0.9807919859886169,
+  "line": "one",
+  "script_text": "kind,",
+  "observed": [
+   "kind,"
+  ],
+  "expected_tokens": 1,
+  "w": "kind,",
+  "s": 7.193,
+  "e": 7.613
+ },
+ {
+  "word": "the",
+  "start": 7.993,
+  "end": 8.053,
+  "probability": 0.9982819557189941,
+  "line": "one",
+  "script_text": "the",
+  "observed": [
+   "the"
+  ],
+  "expected_tokens": 1,
+  "w": "the",
+  "s": 7.993,
+  "e": 8.053
+ },
+ {
+  "word": "glow",
+  "start": 8.053,
+  "end": 8.193,
+  "probability": 0.9631479382514954,
+  "line": "one",
+  "script_text": "glow",
+  "observed": [
+   "glow"
+  ],
+  "expected_tokens": 1,
+  "w": "glow",
+  "s": 8.053,
+  "e": 8.193
+ },
+ {
+  "word": "is",
+  "start": 8.193,
+  "end": 8.393,
+  "probability": 0.9974414110183716,
+  "line": "one",
+  "script_text": "is",
+  "observed": [
+   "is"
+  ],
+  "expected_tokens": 1,
+  "w": "is",
+  "s": 8.193,
+  "e": 8.393
+ },
+ {
+  "word": "almost",
+  "start": 8.393,
+  "end": 8.573,
+  "probability": 0.9988223910331726,
+  "line": "one",
+  "script_text": "almost",
+  "observed": [
+   "almost"
+  ],
+  "expected_tokens": 1,
+  "w": "almost",
+  "s": 8.393,
+  "e": 8.573
+ },
+ {
+  "word": "one",
+  "start": 8.573,
+  "end": 8.873,
+  "probability": 0.9756504893302917,
+  "line": "one",
+  "script_text": "one",
+  "observed": [
+   "one"
+  ],
+  "expected_tokens": 1,
+  "w": "one",
+  "s": 8.573,
+  "e": 8.873
+ },
+ {
+  "word": "color.",
+  "start": 8.873,
+  "end": 9.133,
+  "probability": 0.9739329218864441,
+  "line": "one",
+  "script_text": "color.",
+  "observed": [
+   "color."
+  ],
+  "expected_tokens": 1,
+  "w": "color.",
+  "s": 8.873,
+  "e": 9.133
+ },
+ {
+  "word": "Under",
+  "start": 10.557,
+  "end": 10.727,
+  "probability": 0.7400832176208496,
+  "line": "vanish",
+  "script_text": "Under",
+  "observed": [
+   "Under"
+  ],
+  "expected_tokens": 1,
+  "w": "Under",
+  "s": 10.557,
+  "e": 10.727
+ },
+ {
+  "word": "that",
+  "start": 10.727,
+  "end": 10.907,
+  "probability": 0.9984214305877686,
+  "line": "vanish",
+  "script_text": "that",
+  "observed": [
+   "that"
+  ],
+  "expected_tokens": 1,
+  "w": "that",
+  "s": 10.727,
+  "e": 10.907
+ },
+ {
+  "word": "light,",
+  "start": 10.907,
+  "end": 11.127,
+  "probability": 0.9941072463989258,
+  "line": "vanish",
+  "script_text": "light,",
+  "observed": [
+   "light,"
+  ],
+  "expected_tokens": 1,
+  "w": "light,",
+  "s": 10.907,
+  "e": 11.127
+ },
+ {
+  "word": "nearly",
+  "start": 11.407,
+  "end": 11.607,
+  "probability": 0.9978809952735901,
+  "line": "vanish",
+  "script_text": "nearly",
+  "observed": [
+   "nearly"
+  ],
+  "expected_tokens": 1,
+  "w": "nearly",
+  "s": 11.407,
+  "e": 11.607
+ },
+ {
+  "word": "every",
+  "start": 11.607,
+  "end": 11.927,
+  "probability": 0.9954085946083069,
+  "line": "vanish",
+  "script_text": "every",
+  "observed": [
+   "every"
+  ],
+  "expected_tokens": 1,
+  "w": "every",
+  "s": 11.607,
+  "e": 11.927
+ },
+ {
+  "word": "color",
+  "start": 11.927,
+  "end": 12.167,
+  "probability": 0.9462971091270447,
+  "line": "vanish",
+  "script_text": "color",
+  "observed": [
+   "color"
+  ],
+  "expected_tokens": 1,
+  "w": "color",
+  "s": 11.927,
+  "e": 12.167
+ },
+ {
+  "word": "vanishes.",
+  "start": 12.167,
+  "end": 12.587,
+  "probability": 0.9979448020458221,
+  "line": "vanish",
+  "script_text": "vanishes.",
+  "observed": [
+   "vanishes."
+  ],
+  "expected_tokens": 1,
+  "w": "vanishes.",
+  "s": 12.167,
+  "e": 12.587
+ },
+ {
+  "word": "That",
+  "start": 13.909,
+  "end": 14.059,
+  "probability": 0.9424803853034973,
+  "line": "eff",
+  "script_text": "That",
+  "observed": [
+   "That"
+  ],
+  "expected_tokens": 1,
+  "w": "That",
+  "s": 13.909,
+  "e": 14.059
+ },
+ {
+  "word": "sounds",
+  "start": 14.059,
+  "end": 14.359,
+  "probability": 0.9974085688591003,
+  "line": "eff",
+  "script_text": "sounds",
+  "observed": [
+   "sounds"
+  ],
+  "expected_tokens": 1,
+  "w": "sounds",
+  "s": 14.059,
+  "e": 14.359
+ },
+ {
+  "word": "bad,",
+  "start": 14.359,
+  "end": 14.719,
+  "probability": 0.9975817203521729,
+  "line": "eff",
+  "script_text": "bad,",
+  "observed": [
+   "bad,"
+  ],
+  "expected_tokens": 1,
+  "w": "bad,",
+  "s": 14.359,
+  "e": 14.719
+ },
+ {
+  "word": "but",
+  "start": 15.039,
+  "end": 15.199,
+  "probability": 0.9975618124008179,
+  "line": "eff",
+  "script_text": "but",
+  "observed": [
+   "but"
+  ],
+  "expected_tokens": 1,
+  "w": "but",
+  "s": 15.039,
+  "e": 15.199
+ },
+ {
+  "word": "the",
+  "start": 15.199,
+  "end": 15.299,
+  "probability": 0.9970332384109497,
+  "line": "eff",
+  "script_text": "the",
+  "observed": [
+   "the"
+  ],
+  "expected_tokens": 1,
+  "w": "the",
+  "s": 15.199,
+  "e": 15.299
+ },
+ {
+  "word": "lamps",
+  "start": 15.299,
+  "end": 15.479,
+  "probability": 0.9462319016456604,
+  "line": "eff",
+  "script_text": "lamps",
+  "observed": [
+   "lamps"
+  ],
+  "expected_tokens": 1,
+  "w": "lamps",
+  "s": 15.299,
+  "e": 15.479
+ },
+ {
+  "word": "are",
+  "start": 15.479,
+  "end": 15.699,
+  "probability": 0.9982022047042847,
+  "line": "eff",
+  "script_text": "are",
+  "observed": [
+   "are"
+  ],
+  "expected_tokens": 1,
+  "w": "are",
+  "s": 15.479,
+  "e": 15.699
+ },
+ {
+  "word": "very",
+  "start": 15.699,
+  "end": 15.879,
+  "probability": 0.9896251559257507,
+  "line": "eff",
+  "script_text": "very",
+  "observed": [
+   "very"
+  ],
+  "expected_tokens": 1,
+  "w": "very",
+  "s": 15.699,
+  "e": 15.879
+ },
+ {
+  "word": "efficient.",
+  "start": 15.879,
+  "end": 16.179,
+  "probability": 0.9981495141983032,
+  "line": "eff",
+  "script_text": "efficient.",
+  "observed": [
+   "efficient."
+  ],
+  "expected_tokens": 1,
+  "w": "efficient.",
+  "s": 15.879,
+  "e": 16.179
+ },
+ {
+  "word": "Astronomers",
+  "start": 17.747,
+  "end": 18.177,
+  "probability": 0.9681335687637329,
+  "line": "astro",
+  "script_text": "Astronomers",
+  "observed": [
+   "Astronomers"
+  ],
+  "expected_tokens": 1,
+  "w": "Astronomers",
+  "s": 17.747,
+  "e": 18.177
+ },
+ {
+  "word": "like",
+  "start": 18.177,
+  "end": 18.397,
+  "probability": 0.9964558482170105,
+  "line": "astro",
+  "script_text": "like",
+  "observed": [
+   "like"
+  ],
+  "expected_tokens": 1,
+  "w": "like",
+  "s": 18.177,
+  "e": 18.397
+ },
+ {
+  "word": "them,",
+  "start": 18.397,
+  "end": 18.617,
+  "probability": 0.9978764057159424,
+  "line": "astro",
+  "script_text": "them,",
+  "observed": [
+   "them,"
+  ],
+  "expected_tokens": 1,
+  "w": "them,",
+  "s": 18.397,
+  "e": 18.617
+ },
+ {
+  "word": "because",
+  "start": 19.037,
+  "end": 19.337,
+  "probability": 0.9969474673271179,
+  "line": "astro",
+  "script_text": "because",
+  "observed": [
+   "because"
+  ],
+  "expected_tokens": 1,
+  "w": "because",
+  "s": 19.037,
+  "e": 19.337
+ },
+ {
+  "word": "one",
+  "start": 19.337,
+  "end": 19.557,
+  "probability": 0.9826723337173462,
+  "line": "astro",
+  "script_text": "one",
+  "observed": [
+   "one"
+  ],
+  "expected_tokens": 1,
+  "w": "one",
+  "s": 19.337,
+  "e": 19.557
+ },
+ {
+  "word": "color",
+  "start": 19.557,
+  "end": 19.817,
+  "probability": 0.925946831703186,
+  "line": "astro",
+  "script_text": "color",
+  "observed": [
+   "color"
+  ],
+  "expected_tokens": 1,
+  "w": "color",
+  "s": 19.557,
+  "e": 19.817
+ },
+ {
+  "word": "is",
+  "start": 19.817,
+  "end": 20.077,
+  "probability": 0.9982611536979675,
+  "line": "astro",
+  "script_text": "is",
+  "observed": [
+   "is"
+  ],
+  "expected_tokens": 1,
+  "w": "is",
+  "s": 19.817,
+  "e": 20.077
+ },
+ {
+  "word": "easy",
+  "start": 20.077,
+  "end": 20.257,
+  "probability": 0.9970977306365967,
+  "line": "astro",
+  "script_text": "easy",
+  "observed": [
+   "easy"
+  ],
+  "expected_tokens": 1,
+  "w": "easy",
+  "s": 20.077,
+  "e": 20.257
+ },
+ {
+  "word": "to",
+  "start": 20.257,
+  "end": 20.437,
+  "probability": 0.9988518953323364,
+  "line": "astro",
+  "script_text": "to",
+  "observed": [
+   "to"
+  ],
+  "expected_tokens": 1,
+  "w": "to",
+  "s": 20.257,
+  "e": 20.437
+ },
+ {
+  "word": "filter",
+  "start": 20.437,
+  "end": 20.597,
+  "probability": 0.9987917542457581,
+  "line": "astro",
+  "script_text": "filter",
+  "observed": [
+   "filter"
+  ],
+  "expected_tokens": 1,
+  "w": "filter",
+  "s": 20.437,
+  "e": 20.597
+ },
+ {
+  "word": "out.",
+  "start": 20.597,
+  "end": 20.897,
+  "probability": 0.9984954595565796,
+  "line": "astro",
+  "script_text": "out.",
+  "observed": [
+   "out."
+  ],
+  "expected_tokens": 1,
+  "w": "out.",
+  "s": 20.597,
+  "e": 20.897
+ },
+ {
+  "word": "Flagstaff,",
+  "start": 22.282,
+  "end": 22.672,
+  "probability": 0.987358421087265,
+  "line": "flag",
+  "script_text": "Flagstaff,",
+  "observed": [
+   "Flagstaff,"
+  ],
+  "expected_tokens": 1,
+  "w": "Flagstaff,",
+  "s": 22.282,
+  "e": 22.672
+ },
+ {
+  "word": "Arizona",
+  "start": 22.832,
+  "end": 23.252,
+  "probability": 0.9731572866439819,
+  "line": "flag",
+  "script_text": "Arizona",
+  "observed": [
+   "Arizona"
+  ],
+  "expected_tokens": 1,
+  "w": "Arizona",
+  "s": 22.832,
+  "e": 23.252
+ },
+ {
+  "word": "used",
+  "start": 23.252,
+  "end": 23.592,
+  "probability": 0.5748089551925659,
+  "line": "flag",
+  "script_text": "used",
+  "observed": [
+   "used"
+  ],
+  "expected_tokens": 1,
+  "w": "used",
+  "s": 23.252,
+  "e": 23.592
+ },
+ {
+  "word": "them",
+  "start": 23.592,
+  "end": 23.812,
+  "probability": 0.9958661794662476,
+  "line": "flag",
+  "script_text": "them",
+  "observed": [
+   "them"
+  ],
+  "expected_tokens": 1,
+  "w": "them",
+  "s": 23.592,
+  "e": 23.812
+ },
+ {
+  "word": "to",
+  "start": 23.812,
+  "end": 23.952,
+  "probability": 0.9985961318016052,
+  "line": "flag",
+  "script_text": "to",
+  "observed": [
+   "to"
+  ],
+  "expected_tokens": 1,
+  "w": "to",
+  "s": 23.812,
+  "e": 23.952
+ },
+ {
+  "word": "keep",
+  "start": 23.952,
+  "end": 24.092,
+  "probability": 0.9991094470024109,
+  "line": "flag",
+  "script_text": "keep",
+  "observed": [
+   "keep"
+  ],
+  "expected_tokens": 1,
+  "w": "keep",
+  "s": 23.952,
+  "e": 24.092
+ },
+ {
+  "word": "its",
+  "start": 24.092,
+  "end": 24.212,
+  "probability": 0.1185162365436554,
+  "line": "flag",
+  "script_text": "its",
+  "observed": [
+   "its"
+  ],
+  "expected_tokens": 1,
+  "w": "its",
+  "s": 24.092,
+  "e": 24.212
+ },
+ {
+  "word": "sky",
+  "start": 24.212,
+  "end": 24.452,
+  "probability": 0.7724116444587708,
+  "line": "flag",
+  "script_text": "sky",
+  "observed": [
+   "sky"
+  ],
+  "expected_tokens": 1,
+  "w": "sky",
+  "s": 24.212,
+  "e": 24.452
+ },
+ {
+  "word": "dark.",
+  "start": 24.452,
+  "end": 24.692,
+  "probability": 0.9091781973838806,
+  "line": "flag",
+  "script_text": "dark.",
+  "observed": [
+   "dark."
+  ],
+  "expected_tokens": 1,
+  "w": "dark.",
+  "s": 24.452,
+  "e": 24.692
+ },
+ {
+  "word": "So",
+  "start": 26.177,
+  "end": 26.407,
+  "probability": 0.930850088596344,
+  "line": "twist",
+  "script_text": "So",
+  "observed": [
+   "So"
+  ],
+  "expected_tokens": 1,
+  "w": "So",
+  "s": 26.177,
+  "e": 26.407
+ },
+ {
+  "word": "a",
+  "start": 26.407,
+  "end": 26.807,
+  "probability": 0.2125895768404007,
+  "line": "twist",
+  "script_text": "a",
+  "observed": [
+   "a"
+  ],
+  "expected_tokens": 1,
+  "w": "a",
+  "s": 26.407,
+  "e": 26.807
+ },
+ {
+  "word": "light",
+  "start": 26.807,
+  "end": 27.007,
+  "probability": 0.996673583984375,
+  "line": "twist",
+  "script_text": "light",
+  "observed": [
+   "light"
+  ],
+  "expected_tokens": 1,
+  "w": "light",
+  "s": 26.807,
+  "e": 27.007
+ },
+ {
+  "word": "that",
+  "start": 27.007,
+  "end": 27.347,
+  "probability": 0.9923022985458374,
+  "line": "twist",
+  "script_text": "that",
+  "observed": [
+   "that"
+  ],
+  "expected_tokens": 1,
+  "w": "that",
+  "s": 27.007,
+  "e": 27.347
+ },
+ {
+  "word": "erases",
+  "start": 27.347,
+  "end": 27.647,
+  "probability": 0.9731756448745728,
+  "line": "twist",
+  "script_text": "erases",
+  "observed": [
+   "erases"
+  ],
+  "expected_tokens": 1,
+  "w": "erases",
+  "s": 27.347,
+  "e": 27.647
+ },
+ {
+  "word": "color",
+  "start": 27.647,
+  "end": 28.067,
+  "probability": 0.940305769443512,
+  "line": "twist",
+  "script_text": "color",
+  "observed": [
+   "color"
+  ],
+  "expected_tokens": 1,
+  "w": "color",
+  "s": 27.647,
+  "e": 28.067
+ },
+ {
+  "word": "helps",
+  "start": 28.067,
+  "end": 28.507,
+  "probability": 0.9458487033843994,
+  "line": "twist",
+  "script_text": "helps",
+  "observed": [
+   "helps"
+  ],
+  "expected_tokens": 1,
+  "w": "helps",
+  "s": 28.067,
+  "e": 28.507
+ },
+ {
+  "word": "us",
+  "start": 28.507,
+  "end": 28.727,
+  "probability": 0.997763991355896,
+  "line": "twist",
+  "script_text": "us",
+  "observed": [
+   "us"
+  ],
+  "expected_tokens": 1,
+  "w": "us",
+  "s": 28.507,
+  "e": 28.727
+ },
+ {
+  "word": "see",
+  "start": 28.727,
+  "end": 28.927,
+  "probability": 0.9854573607444763,
+  "line": "twist",
+  "script_text": "see",
+  "observed": [
+   "see"
+  ],
+  "expected_tokens": 1,
+  "w": "see",
+  "s": 28.727,
+  "e": 28.927
+ },
+ {
+  "word": "the",
+  "start": 28.927,
+  "end": 29.067,
+  "probability": 0.991837203502655,
+  "line": "twist",
+  "script_text": "the",
+  "observed": [
+   "the"
+  ],
+  "expected_tokens": 1,
+  "w": "the",
+  "s": 28.927,
+  "e": 29.067
+ },
+ {
+  "word": "stars.",
+  "start": 29.067,
+  "end": 29.327,
+  "probability": 0.9962835907936096,
+  "line": "twist",
+  "script_text": "stars.",
+  "observed": [
+   "stars."
+  ],
+  "expected_tokens": 1,
+  "w": "stars.",
+  "s": 29.067,
+  "e": 29.327
+ }
+]

@@ -1,0 +1,197 @@
+> vexbot settings list
+    thread/INFO]: Loading 0 persistent chunks...
+Preparing spawn area: 100%
+Time elapsed: 78 ms
+Done (0.642s)! For help, type "help"
+Starting remote control listener
+Thread RCON Listener started
+RCON running on 127.0.0.1:25575
+[VexBot] Settings loaded from vexbot_settings.json
+[VexBot] loaded 0 path(s)
+[VexBot] No voice line clips yet. Put .ogg files in vexbot_voicelines/spawn, fight, kill, death, totem_pop or heal, then /vexbot voicelines reload.
+[VexBot] Settings (global):
+  riptideanywhere = off — Riptide without rain/water (Trident Mace on dry ground)
+  equiparmor = on — Auto-equip better armour from inventory
+  revengemode = on — Retaliate when a player hits the bot
+  bunnyhop = on — Sprint-jump: off, on, smart
+  retreat = off — Flee combat to eat when HP is low
+  retreattohealthreshold = 4 — Hearts left at which the bot retreats to heal (0.5–10, default 4)
+  targetplayers = on — Auto-target includes real players
+  autotarget = off — Hunt automatically when no team directive
+  targetbots = off — Auto-target includes other VexBots
+  targetmobs = off — Auto-target includes hostile mobs
+  usepotions = on — Pot up, re-pot, splash heal when low
+  carting = on — TNT minecart PvP when items are available
+  stats = off — Anonymous usage stats for the public VexBot stats page (mods.icondice.org/vexbot/stats): bots online, kills, deaths, damage, blocks, armour, totems, teams, command and add-on names, the most-used bot names. Never player names, UUIDs, IPs, coordinates or chat. Global, ON by default
+  attackrange = 3.00 (vanilla) — Melee reach in blocks (1.0–6.0, default 3.0 = vanilla; "default" resets it)
+  bridgemode = ninja — How bots bridge a gap: ninja (crouch backwards, safest), god (sprint forwards, fast), moonwalk (sideways)
+  wander = off — Idle bots live within 10 blocks of where they started: stroll, visit beds, crafting tables and chests, go into houses and stand around in groups. /vexbot wander <bot> <radius> gives a bot its own area
+  ignorecreative = on — Do not attack creative-mode players
+  gamelogs = brief — How much VexBot writes to the server log: detailed (the play-by-play — every step of a regear, a status line per bot every 5s), brief (one line per thing that actually happens — the default), simple (warnings and errors only). Warnings and errors always show, whatever this is set to (GLOBAL)
+  botdontleave = off — Bots survive a world restart — gear, position and health are saved on exit and restored on the next start (GLOBAL, applies to every bot)
+  botadvancements = off — Bots earn advancements like players (GLOBAL). Default OFF: each bot item swap re-checked ~1,300 advancement criteria — a big share of the server tick with many bots
+  lagminimizer = on — Lag Minimizer (GLOBAL). Always on: when VexBot is lagging the server, bots that no player is fighting or watching think less often, so your own fights stay smooth. Does nothing while the server keeps up
+  botlocatorbar = off — Bots show on players' locator bars (GLOBAL). Default OFF: a crowd of bots fills the bar and their waypoint updates are the biggest share of what a player near bots is sent
+  botspawnmobs = on — Mobs spawn around bots like around players (GLOBAL, default ON — bots keep mob farms running). OFF = only real players make mobs spawn: much cheaper with many bots
+  deathsound = off — Sound every player hears when anyone dies, bot or human (GLOBAL, default OFF): any Minecraft sound, e.g. entity.wither.spawn (the wither roar, also 'on'), entity.ender_dragon.death, entity.lightning_bolt.thunder. Sounds from a resource pack work with their own namespace. Heard in every dimension; a mass kill plays it once, not once a bot
+  crowdnametags = on — Crowd members show their names above their heads (GLOBAL, default ON). OFF = no names over crowds; real VexBots keep theirs (see tags)
+  deathsoundpitch = 0.10 (pitch 0.90 to 1.10) — How much the death sound's pitch changes at random each time (GLOBAL, 0-1, default 0.1 = a slight change; 0 = always the same)
+  botsimulationdistance = 4 chunks — How many chunks around each bot keep ticking (GLOBAL, default 4; real players keep the server's simulation distance). Lower = much cheaper with many bots, most of all spread-out ones. 0 = the server's distance
+  spawnspertick = 0 (automatic) — How many bots a mass spawn puts into the world per tick (GLOBAL, default 0 = automatic). Placing a bot is the expensive half of a join, so this is what decides whether a big wave arrives smoothly or as one lag spike. 0 = start at 3 a tick (1000 bots in about 17s) and follow the server's tick time up or down; pin a number to override that
+  enderpearl = off — Pearl away instead of retreating on foot when low HP
+  pearlchasing = on — Pearl toward the target to close distance (pearl chasing)
+  botleaveondeath = on — Bot disconnects when killed (off = it respawns and keeps playing)
+  kitpotiondosplash = off — Throw Kit Potions as splashes — everyone in range gets the kit (off = right-click restocks you)
+  gotomining = on — /vexbot goto and team goto mine through blocks in the way (off = walk, climb and swim only)
+  advancedspawn = off — Enable /vexbot spawn <name> <pos> <kit> and /vexbot team <team> massspawn <amount> <kit|randomgear>
+  silent = off — Suppress VexBot command confirmation messages, and the joined the game line when a bot joins (a mass spawn no longer buries chat). Players are unaffected
+  orbitalstrike = off — VERY DESTRUCTIVE — bots FIRE an Orbital Strike Cannon rod if their kit has one. Works with both OSC datapacks (Stepan1411's, and Orbital Strike Cannon Datapack & Mod: Nuke, Stab, Law-Nuke, Wither Nuke, Arrow Shot, Wolf Rod). Nukes are fired from 32+ blocks and the bot runs from the strike
+  buildup = off — Bots build to elevated targets that built/flew up (never to wind-charge launches)
+  nametagcolour = none — Colour of the floating nametag: a colour name (red, teal, crimson, lavender …) or none
+  mainhand = right — Which hand bots hold their weapon in: right, left, or random (each bot left-handed at the lefthandpercent chance, and it keeps that hand). A team set to default follows the global setting
+  lefthandpercent = 50% — With mainhand random: the share of bots that are left-handed (0–100%)
+  pearlcatchtype = smart — Which pearl catch the bot does. smart is the default and picking anything else is NOT RECOMMENDED — smart chooses per situation and will beat a fixed choice: right on top of you and grounded it uses standard, far out it uses angle and hands the descent to the spear dash, and the rest of the time it uses higher for the most height. The fixed ones: standard = straight up, pearl then charge. higher = charge its own feet first, then throw at the PEAK of that launch. instant = charge in the offhand, both throws back to back, for finishing someone low. angle = aim at them instead of straight up, landing out over them. Wall catches are automatic in all of them
+  chorusescape = on — Bots trapped in a cobweb and boxed in eat a chorus fruit (if they have one) to teleport out
+  fireescape = off — Burning bots with no Fire Resistance water-bucket their own feet to douse, then take the water back (default off)
+  enderchestregear = on — Regear out of the ENDER CHEST, the way it is done on an SMP: pearl away, put the chest down beside itself, take the shulker out, restock from it, put the shulker back and take the chest with it. It waits for room before opening anything and breaks off if the opponent closes in. Needs an ender chest in the bag and a useful shulker inside it. Default ON
+  shulkersteal = on — Bots mine an opponent's placed shulker box mid-resupply and take the drop
+  webescape = on — Webbed bots escape: water bucket first, then ender pearl, then mining (head-only webs pearl out)
+  waterbucketclutch = on — Falling bots do a water-bucket MLG clutch to negate fall damage (difficulty 'clutch' sets the success rate)
+  usebows = on — Bot may bow/crossbow a FAR target instead of chasing (cart PvP flame-bow unaffected)
+  cartdoctrine = relentless — How the bot decides WHEN to cart. relentless (default) carts whenever the cooldown is up — the long-standing behaviour. Every cart TECHNIQUE (block cart, offhand cart, distance-scaled insta-cart, arrow-miss recovery, two-crossbow chains) runs in both modes. guide adds expert cart DOCTRINE on top: melee is the primary weapon and carts open a health gap or take the kill — it will not cart from sword range with no HP lead, leaves an exchange at 7 hearts, and keeps a wider self-blast distance as its health falls
+  healing = advanced — How a bot heals under pressure. advanced (default) BUYS the gap first: a short 10-12 block pearl, or a web on the opponent, or a knockback hit to shove them off — then eats. old is the long-standing behaviour: break off and run to eat, which hands the opponent a free window
+  offhand = auto — What the bot keeps in its off-hand. auto (default) is the old kit-dependent rule — a pure-sword bot shields while healthy and totems low down, every other kit totems always — which is why the off-hand looked inconsistent as gear changed. totem and shield are explicit and ignore the kit; shield still swaps to a totem at offhandtotemhearts (default 4 hearts)
+  offhandtotemhearts = 4 — Health, in HEARTS, at which an explicit shield off-hand preference gives way to a totem. Ignored under auto and totem
+  strafeincombo = on — Keep strafing while comboing instead of standing square to the target. Realism — a human never stops moving mid-combo. Default ON
+  buildupminheight = 4.0 — How far ABOVE the bot a target must be before buildup towers at it (1-32, default 4). Lower it and bots tower at someone standing on a single block
+  botping = 0 ms — The ping bots show in the tab list, in milliseconds (0-5000, default 0). Only what the tab list shows - the bots do not play any slower
+  placeblocksmoving = off — On a long run to its target (over 20 blocks) the bot sprint-jumps and places a block where each jump lands, lands on it and jumps off it — until it is 7 blocks away. Uses ordinary building blocks, never obsidian, anchors or glowstone. Default OFF
+  chasespread = on — Bots running in on the same target spread out side by side instead of one clump — about 2 blocks apart from 17 blocks out, closing up by 7 blocks so the fight itself is unchanged. Default ON
+  macetotem = on — When someone is about to land on the bot with a mace (elytra mace, wind charge drop, a fall) and its offhand has no totem, it holds a totem in its main hand until they land. A totem already in the offhand needs nothing. Default ON
+  speednojump = on — Bots with Speed II or higher run instead of sprint-jumping while chasing or following: at that speed a sprint is faster than a sprint-jump. Jumps over blocks, crits and jump resets still happen. Default ON
+  doblockexplosion = on — Whether explosions someone sets off break blocks: end crystals, respawn anchors, beds and TNT. Off = they still hurt, but no block breaks and no fire. The global setting covers every real player and bot NOT on a team; a team's own setting covers its members. Default ON
+  explosionplayerdamage = on — Whether explosions hurt players and bots: TNT, creepers, end crystals, beds, respawn anchors and wither skulls. Off = no damage, but they are still knocked back exactly as before (firework rockets still hurt: they are a weapon). The global setting covers every real player and bot NOT on a team; a team's own setting covers its members. Default ON
+  lootpackradius = 100.0 — How far around itself a bot must see NO enemy before it packs surplus loot into an empty shulker box instead of dropping it (0-256, default 100). 0 turns the packing off
+  shootghasts = on — Bots with a bow or crossbow shoot at happy ghasts, horses and boats that carry an enemy team (a team goto by ghast, horse or boat, or players riding one). Default ON
+  pickuploot = on — Bots pick items up off the ground: FFA loot runs, kill-drop hoovering, walking to a better dropped armour piece, and plain walk-over pickup. Turn it OFF and a bot takes nothing off the floor — it will not eat the items you dropped. Default ON
+  hitweb = off — When webbing, 50% chance to KNOCKBACK-hit the opponent then place the web where they'll land (instead of a normal web)
+  panicweb = off — Panic webbing: a low-health bot backing off to heal webs whoever chases it within 8 blocks, about once a second, and keeps running. Needs cobwebs and usecobwebs on. Default OFF
+  riptidechase = on — A bot with a Riptide trident launches itself after a target running away, chaining launches in rain (needs rain, water or riptideanywhere). Default ON
+  riptideunderwater = on — Riptide Underwater: a bot in water with a Riptide trident in its hotbar riptides again and again toward where it is going (goto, follow, chasing) instead of swimming. Default ON
+  voicelines = off — Bots play your audio clips when things happen (spawn, fight, kill, death, totem pop, heal). Put .ogg files in the vexbot_voicelines folder, then /vexbot voicelines reload. Default OFF
+  voicelinedistance = 48 blocks — How far away players hear a bot's voice lines (GLOBAL, default 48)
+  voicelinevolume = 100% — How loud bots' voice lines are (GLOBAL, 0–100%, default 100%)
+  vexnav = on — VexNav pathfinding: when the straight line is blocked, bots (chasing, walking, goto) route round walls, lava, webs and drops, through doors, up ladders and vines, across gaps and through water, from shared maps built on their own CPU core. Aerial mode: an elytra bot flying in to a far target routes around what blocks the straight line. Close-range fighting is untouched. Wandering and goto always use it. Default ON
+  fastshield = off — Shield disable cooldown 2.5s instead of 5s
+  shieldcooldown = default — How many seconds a shield stays down after an axe (or any shield-breaking hit) disables it (0-60). 0 = the shield comes straight back up. Default = the weapon's own time (5s for an axe, 2.5s with fastshield on). Applies to bots and players
+  speardash = on — Horizontal spear dash at wind-charge apex
+  backstab = off — Beat a raised shield by getting BEHIND it instead of stunning it: spear-dash past the target, turn 180° and mace their back. The easier answer to a shield. Turning this ON turns stunslam OFF — they are alternatives, and a bot cannot commit to both
+  stunslam = on — Axe-disable a raised shield, then smash through it, on the ground and from an elytra dive. Turning this ON turns backstab OFF — they are alternatives
+  stunslamchance = 100% — Stun slam attempt chance (0–100%) when stun slam is enabled
+  webdrain = on — Scoop a webbed target's escape water with an empty bucket
+  webdrainchance = 100% — Web drain chance (0–100%) per opportunity when web drain is enabled
+  jumpresetchance = 50% — Jump-reset chance (0–100%): jump before the opponent's hit to cut knockback taken
+  counterstunchance = 30% — Counter-stun chance (0–100%): fly out (jump + S) of a hard incoming hit
+  shieldmacedive = on — Raise shield against incoming fall attacks
+  pearlcatch = on — Wind charge + pearl stack for bigger mace falls
+  usecobwebs = on — Place cobwebs to slow targets
+  elytramace = on — Elytra + wind charge mace dive combo
+  elytraspear = on — Elytra + rocket spear charge-attack fly-through
+  shulker-regear = on — Break off and regear from a shulker box the bot is CARRYING: retreat, place the box, take what it needs, mine the box back up. Also fires when the box holds a straight upgrade - a better armour piece than the one worn, or a totem when the bot has none - not only when a supply has run low. Off leaves the bot to fight with what it is holding, and disables the ender-chest regear with it. Default ON
+  tags = off — Bold prefix tags on floating nametags: light-blue BOT on every bot, yellow DEV on the developers. Also toggled with /vexbot tag on|off. Default OFF
+  spread-out = off — With more than 100 bots on a team, the team forms up in a rectangle behind its target while CHASING instead of collapsing into one pile. Drops the formation and fights normally the moment anyone is in contact. Per team: /vexbot team <team> spread-out true|false. Default OFF
+  mace-swap = on — Build a sword's charge, deliver a mace hit on that cadence (stale-attribute swap)
+  spearmaceswap = on — SpearMaceSwap: falling onto someone the mace won't reach, hold the spear out (no lunge), then switch to the mace at spear reach
+  breach-swap = off — Sword charge into a Breach mace vs heavy armour
+  spear-reach-swap = off — Engage from spear range (3.0-4.3) and deliver with the sword
+  hotbar-shield-tracking = off — Keep a shield in the hotbar (totem stays in the offhand) and block with it
+  dash-chain = on — Chain dashes airborne instead of one per approach
+  spear-macing = on — The whole spear-mace combo (master switch for the controller)
+  diagonalpearlcatch = on — Close the gap to a far target with a pearl catch thrown at an angle toward them, then glide or spear-dash the rest
+  pearl-grapple = on — Far pearl onto an airborne or distant target, then mace for height
+  dive-bomb = on — Unequip the elytra mid-flight and mace on the way down
+  ground-backstab = off — Orbit behind a turtling target and hit past the shield arc. Turning this on turns stun slam off
+  elytra-backstab = off — Bend the dive path to arrive behind a blocking target. Turning this on turns stun slam off
+  stun-slam-style = optimal — Which version of stun-slam the bot uses
+  spear-stun-slam = off — Stun slam that finishes with the spear's falling hit instead of the mace
+  detap-spear-mace = off — Jab-mode spear pops the totem, mace kills
+  detap-breach = off — Breach mace pops a low target, dive finishes
+  spear-double-pop = on — Hold the spear while falling — momentum damage pops twice
+  double-pop = on — Falling onto someone with a spear and a mace: charge the spear into them, then hit with the mace
+Use /vexbot settings <setting> <value> to change.
+> vexbot voicelines
+    to change.
+[VexBot] Voice lines are off globally (teams have their own: /vexbot team <team> settings voicelines on). No clips yet: put .ogg files in vexbot_voicelines/<spawn|fight|kill|death|totem_pop|heal>. Heard up to 48 blocks away at 100%. After adding or removing clips, /vexbot voicelines reload.
+> help vexbot
+   /vexbot spawn [<pos>|<name>]
+/vexbot voicelines [reload]
+/vexbot spawnarea [show|clear|off|here|set]
+/vexbot kill [<name>]
+/vexbot version
+/vexbot discord
+/vexbot extensions [list|pull|unload|update]
+/vexbot list
+/vexbot view (inventory|enderchest)
+/vexbot tag [on|off]
+/vexbot prefer [<mode>]
+/vexbot language [<lang>]
+/vexbot settings [language|list|bot|stun|<setting>]
+/vexbot restock (list|defaults|clear|set)
+/vexbot pickuploot [<value>]
+/vexbot difficulty (preset|list|player|<knob>)
+/vexbot skins
+/vexbot mass_spawn <count> [randomgear|<pos>]
+/vexbot gradientmassspawn <block> <count> [<team>]
+/vexbot createkit <name> [enderchest]
+/vexbot kitsettings <kit> [removeenderchest|addenderchest]
+/vexbot updatekit <name>
+/vexbot deletekit [list|<kit>]
+/vexbot givekit [list|<kit>]
+/vexbot givekitrestock <kit> [<player>]
+/vexbot givekitall [<kit>]
+/vexbot randomkit <player> <kits>
+/vexbot kiticon
+/vexbot getkitid [<kit>]
+/vexbot givekitid (<target>|<kitId>)
+/vexbot givekitallid <kitId>
+/vexbot path (list|create|add|info|show|delete|removepoint|mode|walk|assign|spread|stop)
+/vexbot attack (stop|<playerName>)
+/vexbot follow <botName> (stop|<playerName>)
+/vexbot when [list|clear|remove|<event>]
+/vexbot hide [<botName>]
+/vexbot namepool (list|getid|import|none|<pool>)
+/vexbot control <bot> (move|look|turn|jump|use|attack|drop|dropstack|swaphands|swing|hotbar|sneak|unsneak|sprint|unsprint|stop|release)
+/vexbot move <bot> (forward|backward|left|right|stop)
+/vexbot goto <bot> (stop|<pos>|<targetName>)
+/vexbot moveto <bot> (stop|<pos>|<targetName>)
+/vexbot dimensiongoto <bot> (stop|<dimension>)
+/vexbot forcerestock <bot> [<source>]
+/vexbot usepotion <bot> <effect>
+/vexbot bodyguard <bot> (stop|<player>)
+/vexbot crowdspawn <count> [kit|<pos>]
+/vexbot crowd (planner|shape|pos1|pos2|fill|list|promote|clear|gpu|renderall|maxvisible|<crowd>)
+/vexbot say <bot> <message>
+/vexbot controlpanel [home|bots|spawn|kits|teams|map|<count>]
+/vexbot recordpov <bot>
+/vexbot recordpovstop
+/vexbot recordpovlist
+/vexbot record (start|stop)
+/vexbot ffa (start|stop|config)
+/vexbot stunslampractice [<name>]
+/vexbot cpvppractice [<name>]
+/vexbot nick <player> (stop|<nickname>)
+/vexbot null (config|portalspawn|totemofnull|pearlorbitalrod|pearlcannonrod|nullportalrod|grief)
+/vexbot randomgear <targets>
+/vexbot randomchestloot [replace|<targets>]
+/vexbot randomchestlootconfig (list|allowfood|<key>)
+/vexbot randomgearconfig (list|allowfood|<key>)
+/vexbot playstyle (list|<style>)
+/vexbot randomplaystyle (all|<targets>)
+/vexbot randomplaystylechances [list|reset|<style>]
+/vexbot renamekit <kit> <newName>
+/vexbot look <botName> (stop|pitch|yaw|<pos>|<targetName>)
+/vexbot lookat <botName> (stop|pitch|yaw|<pos>|<targetName>)
+/vexbot wander <botName> (stop|show|<radius>)
+/vexbot mocap (record|stop|play|list|delete)
+/vexbot movement (freeze|unfreeze)
+/vexbot team (list|deleteall|create|delete|skin|join|leave|<teamName>)

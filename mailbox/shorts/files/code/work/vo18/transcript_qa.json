@@ -1,0 +1,105 @@
+{
+ "expected_words": 76,
+ "raw_words": 81,
+ "lines": [
+  {
+   "line": "hook",
+   "matched_expected_words": 4,
+   "unexpected_raw_words": 1
+  },
+  {
+   "line": "answer",
+   "matched_expected_words": 9,
+   "unexpected_raw_words": 1
+  },
+  {
+   "line": "pale",
+   "matched_expected_words": 10,
+   "unexpected_raw_words": 2
+  },
+  {
+   "line": "miles",
+   "matched_expected_words": 8,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "mix",
+   "matched_expected_words": 8,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "heat",
+   "matched_expected_words": 11,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "share",
+   "matched_expected_words": 11,
+   "unexpected_raw_words": 1
+  },
+  {
+   "line": "twist",
+   "matched_expected_words": 15,
+   "unexpected_raw_words": 0
+  }
+ ],
+ "unexpected_words": [
+  {
+   "word": "Black.",
+   "start": 1.39,
+   "end": 1.57,
+   "probability": 0.2332839071750641,
+   "line": "hook"
+  },
+  {
+   "word": "of",
+   "start": 5.208,
+   "end": 5.348,
+   "probability": 0.02825903706252575,
+   "line": "answer"
+  },
+  {
+   "word": "You.",
+   "start": 9.029,
+   "end": 9.169,
+   "probability": 0.08465319871902466,
+   "line": "pale"
+  },
+  {
+   "word": ".",
+   "start": 9.369,
+   "end": 9.414,
+   "probability": 0.0024365459103137255,
+   "line": "pale"
+  },
+  {
+   "word": "Black.",
+   "start": 22.4,
+   "end": 22.62,
+   "probability": 0.07945575565099716,
+   "line": "share"
+  }
+ ],
+ "low_confidence_matches": [
+  {
+   "script_text": "five",
+   "probability": 0.08663105964660645,
+   "start": 11.314,
+   "end": 11.734,
+   "line": "miles"
+  },
+  {
+   "script_text": "thirty",
+   "probability": 0.039408423006534576,
+   "start": 20.42,
+   "end": 20.62,
+   "line": "share"
+  }
+ ],
+ "requires_listener_review": true,
+ "timings_invented": false,
+ "caption_intervals": 76,
+ "matched_expected_words": 76,
+ "all_script_words_matched": true,
+ "high_confidence_unexpected": []
+}

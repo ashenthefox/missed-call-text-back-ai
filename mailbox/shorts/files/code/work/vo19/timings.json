@@ -1,0 +1,83 @@
+[
+ {
+  "id": "hook",
+  "text": "How is a soda can even made?",
+  "start": 0.05,
+  "end": 2.013,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.57
+ },
+ {
+  "id": "answer",
+  "text": "It starts as a flat aluminum disc, three tenths of a millimeter thick.",
+  "start": 2.713,
+  "end": 6.354,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.57
+ },
+ {
+  "id": "punch",
+  "text": "A punch slams it into a cup.",
+  "start": 10.854,
+  "end": 12.494,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.27
+ },
+ {
+  "id": "iron",
+  "text": "Rings iron the wall down to a tenth of a millimeter.",
+  "start": 16.494,
+  "end": 19.379,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.81
+ },
+ {
+  "id": "dome",
+  "text": "The bottom gets pressed into a dome.",
+  "start": 27.379,
+  "end": 29.211,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.82
+ },
+ {
+  "id": "neck",
+  "text": "Trim the top, narrow the neck, and it's ready.",
+  "start": 33.211,
+  "end": 35.747,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.55
+ },
+ {
+  "id": "flat",
+  "text": "But empty, one tiny poke flattens it.",
+  "start": 40.747,
+  "end": 43.079,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.0
+ },
+ {
+  "id": "seal",
+  "text": "Fill it, seal the lid, and the pressure inside holds the walls up.",
+  "start": 46.079,
+  "end": 49.734,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.56
+ },
+ {
+  "id": "twist",
+  "text": "That paper-thin wall is held up by the fizz.",
+  "start": 52.734,
+  "end": 55.284,
+  "attempts": 1,
+  "wer": 0.1,
+  "rate": 3.53
+ }
+]

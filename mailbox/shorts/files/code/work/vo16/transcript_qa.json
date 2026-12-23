@@ -1,0 +1,113 @@
+{
+ "expected_words": 74,
+ "raw_words": 78,
+ "lines": [
+  {
+   "line": "hook",
+   "matched_expected_words": 6,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "answer",
+   "matched_expected_words": 9,
+   "unexpected_raw_words": 1
+  },
+  {
+   "line": "half",
+   "matched_expected_words": 7,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "cook",
+   "matched_expected_words": 8,
+   "unexpected_raw_words": 2
+  },
+  {
+   "line": "lead",
+   "matched_expected_words": 13,
+   "unexpected_raw_words": 1
+  },
+  {
+   "line": "waiver",
+   "matched_expected_words": 9,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "pocket",
+   "matched_expected_words": 10,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "twist",
+   "matched_expected_words": 12,
+   "unexpected_raw_words": 0
+  }
+ ],
+ "unexpected_words": [
+  {
+   "word": "Early.",
+   "start": 5.58,
+   "end": 5.74,
+   "probability": 0.015538131818175316,
+   "line": "answer"
+  },
+  {
+   "word": "You'll",
+   "start": 12.162,
+   "end": 12.262,
+   "probability": 0.37844328582286835,
+   "line": "cook"
+  },
+  {
+   "word": "act.",
+   "start": 12.262,
+   "end": 12.342,
+   "probability": 0.8981252908706665,
+   "line": "cook"
+  },
+  {
+   "word": "us.",
+   "start": 17.032,
+   "end": 17.192,
+   "probability": 0.27340492606163025,
+   "line": "lead"
+  }
+ ],
+ "low_confidence_matches": [
+  {
+   "script_text": "Her",
+   "probability": 0.09927970170974731,
+   "start": 3.27,
+   "end": 3.34,
+   "line": "answer"
+  },
+  {
+   "script_text": "sixteen",
+   "probability": 0.013965020887553692,
+   "start": 7.976,
+   "end": 8.276,
+   "line": "half"
+  },
+  {
+   "script_text": "national",
+   "probability": 0.015912773087620735,
+   "start": 15.752,
+   "end": 15.972,
+   "line": "lead"
+  }
+ ],
+ "requires_listener_review": true,
+ "timings_invented": false,
+ "caption_intervals": 74,
+ "matched_expected_words": 74,
+ "all_script_words_matched": true,
+ "high_confidence_unexpected": [
+  {
+   "word": "act.",
+   "start": 12.262,
+   "end": 12.342,
+   "probability": 0.8981252908706665,
+   "line": "cook"
+  }
+ ]
+}

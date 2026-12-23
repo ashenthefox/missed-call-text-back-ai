@@ -1,0 +1,172 @@
+{
+ "settings": {
+  "exaggeration": 0.35,
+  "cfg": 0.5,
+  "temperature": 0.7,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 3.27,
+  "verify": true,
+  "tries": 3,
+  "ref": null
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Every New Year's Eve, people hide under a table, and eat twelve grapes.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.21,
+     "rate": 4.05,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b1",
+   "text": "One grape for every bell.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.59,
+     "rate": 3.13,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.042
+  },
+  {
+   "id": "b2",
+   "text": "In Spain, it's for good luck.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.82,
+     "rate": 3.29,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "b3",
+   "text": "Farmers with way too many grapes helped it spread.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.46,
+     "rate": 3.65,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b4",
+   "text": "The table part? That's for love.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.38,
+     "rate": 2.52,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.12
+  },
+  {
+   "id": "b5",
+   "text": "The Philippines does twelve round fruits.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.91,
+     "rate": 3.14,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.04
+  },
+  {
+   "id": "b6",
+   "text": "Colombians run around with a suitcase.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.333,
+     "dur": 1.75,
+     "rate": 3.43,
+     "tail_cut": true,
+     "rejected": [
+      "wer 0.33"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.167,
+     "dur": 1.77,
+     "rate": 3.39,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.167,
+   "tempo": 0.964
+  },
+  {
+   "id": "b7",
+   "text": "And Danes jump off chairs.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.53,
+     "rate": 3.27,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "end",
+   "text": "So this year, just do everything.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.39,
+     "rate": 2.51,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.12
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.65",
+  "TP": "0.66",
+  "LRA": "2.00"
+ }
+}

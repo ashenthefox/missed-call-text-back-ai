@@ -1,0 +1,218 @@
+[
+ {
+  "id": "hook",
+  "text": "In this town, every lie makes you smaller.",
+  "start": 0.05,
+  "end": 2.27,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.6
+ },
+ {
+  "id": "g1",
+  "text": "Say I'm fine, lose an inch.",
+  "start": 2.72,
+  "end": 4.394,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.58
+ },
+ {
+  "id": "g3",
+  "text": "The mayor lied once in 1998. Now he fits in a carrot.",
+  "start": 4.644,
+  "end": 7.993,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.58
+ },
+ {
+  "id": "g4",
+  "text": "Even the dog lied about the cake. Now he is a pebble with ears.",
+  "start": 8.293,
+  "end": 12.203,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.58
+ },
+ {
+  "id": "g5",
+  "text": "Weddings are the tiniest events.",
+  "start": 12.503,
+  "end": 14.104,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.12
+ },
+ {
+  "id": "g6",
+  "text": "Nobody has said nice haircut since 2009.",
+  "start": 14.404,
+  "end": 16.494,
+  "attempts": 2,
+  "wer": 0.143,
+  "rate": 3.35
+ },
+ {
+  "id": "they",
+  "text": "They say if anyone shrinks to nothing, the Big Honest wakes up.",
+  "start": 16.794,
+  "end": 19.973,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.78
+ },
+ {
+  "id": "moved",
+  "text": "We moved in on a Monday and nobody told us the rule.",
+  "start": 20.423,
+  "end": 23.365,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.08
+ },
+ {
+  "id": "broke",
+  "text": "A neighbor made casserole. I said I loved it.",
+  "start": 23.715,
+  "end": 26.226,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.58
+ },
+ {
+  "id": "crowd",
+  "text": "I shrank to knee height. A kid called me Shorty.",
+  "start": 26.626,
+  "end": 29.36,
+  "attempts": 1,
+  "wer": 0.2,
+  "rate": 3.66
+ },
+ {
+  "id": "school",
+  "text": "At school, I needed a ladder to reach my desk.",
+  "start": 29.71,
+  "end": 32.384,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.74
+ },
+ {
+  "id": "omen",
+  "text": "Then the whispers started. Tell the truth.",
+  "start": 32.734,
+  "end": 34.898,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.23
+ },
+ {
+  "id": "thu",
+  "text": "Pip the baker said he was not hungry.",
+  "start": 35.348,
+  "end": 37.331,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.04
+ },
+ {
+  "id": "step",
+  "text": "The ground shook. A giant hand grabbed him.",
+  "start": 37.68,
+  "end": 39.92,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.57
+ },
+ {
+  "id": "ult",
+  "text": "You woke it up. Fix it. Tonight.",
+  "start": 40.27,
+  "end": 42.22,
+  "attempts": 3,
+  "wer": 0.0,
+  "rate": 3.59
+ },
+ {
+  "id": "mid",
+  "text": "At midnight, the sand split open.",
+  "start": 42.62,
+  "end": 44.293,
+  "attempts": 2,
+  "wer": 0.0,
+  "rate": 3.59
+ },
+ {
+  "id": "real",
+  "text": "It was gigantic. It reached for me.",
+  "start": 44.793,
+  "end": 46.749,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.58
+ },
+ {
+  "id": "reveal",
+  "text": "Then I got it. It was never angry. It just wanted honesty.",
+  "start": 47.049,
+  "end": 50.399,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.58
+ },
+ {
+  "id": "fix",
+  "text": "So I said it. The casserole was disgusting.",
+  "start": 50.749,
+  "end": 53.115,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.38
+ },
+ {
+  "id": "plop",
+  "text": "Then everyone confessed.",
+  "start": 53.515,
+  "end": 54.542,
+  "attempts": 3,
+  "wer": 0.667,
+  "rate": 2.92
+ },
+ {
+  "id": "fin",
+  "text": "The Big Honest smiled and gave me a thumbs up.",
+  "start": 54.842,
+  "end": 57.604,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.62
+ },
+ {
+  "id": "epi",
+  "text": "Everyone grew back. Then someone said nice haircut.",
+  "start": 57.904,
+  "end": 60.146,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.57
+ },
+ {
+  "id": "mayor",
+  "text": "And the mayor? He said he was fine. And shrank again.",
+  "start": 60.496,
+  "end": 63.553,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.6
+ },
+ {
+  "id": "cta",
+  "text": "Like and subscribe. I promise this is not a lie.",
+  "start": 63.903,
+  "end": 66.694,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.58
+ }
+]

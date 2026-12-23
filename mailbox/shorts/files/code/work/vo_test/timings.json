@@ -1,0 +1,47 @@
+[
+ {
+  "id": "t1",
+  "text": "In this town, nobody can say anything but skibidi.",
+  "start": 0.05,
+  "end": 2.567,
+  "attempts": 2,
+  "wer": 0.111,
+  "rate": 3.58
+ },
+ {
+  "id": "t2",
+  "text": "Every night, something whispered under my floor.",
+  "start": 2.967,
+  "end": 4.906,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.61
+ },
+ {
+  "id": "t3",
+  "text": "A giant hand burst out of the square and grabbed him!",
+  "start": 5.306,
+  "end": 8.168,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.84
+ },
+ {
+  "id": "t4",
+  "text": "Marcus paid six dollars and seventy-five cents. The code was seven, three, nine, two.",
+  "start": 8.468,
+  "end": 12.356,
+  "attempts": 3,
+  "wer": 0.364,
+  "rate": 3.6
+ },
+ {
+  "id": "t5",
+  "text": "So I said hello. The giant said hello back. Like and subscribe. Or skibidi.",
+  "start": 12.656,
+  "end": 16.753,
+  "attempts": 1,
+  "wer": 0.143,
+  "rate": 3.42
+ }
+]

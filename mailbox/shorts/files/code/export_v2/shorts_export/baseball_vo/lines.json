@@ -1,0 +1,58 @@
+[
+ {
+  "id": "hook",
+  "text": "Why does a major league baseball have exactly one hundred eight red stitches on its cover?",
+  "gap": 0.35,
+  "phrases": [
+   "Why does a major league baseball",
+   "have exactly one hundred eight red stitches",
+   "on its cover?"
+  ]
+ },
+ {
+  "id": "b1",
+  "text": "Well, the cover is just two leather pieces shaped like figure eights, wrapped around the core.",
+  "gap": 0.3,
+  "phrases": [
+   "Well, the cover is just two leather pieces",
+   "shaped like figure eights,",
+   "wrapped around the core."
+  ]
+ },
+ {
+  "id": "b2",
+  "text": "No machine can handle that round shape, so workers stitch each ball by hand.",
+  "gap": 0.3,
+  "phrases": [
+   "No machine can handle that round shape,",
+   "so workers stitch each ball by hand."
+  ]
+ },
+ {
+  "id": "b3",
+  "text": "Each ball gets one hundred eight double stitches, which makes two hundred sixteen in total.",
+  "gap": 0.3,
+  "phrases": [
+   "Each ball gets one hundred eight double stitches,",
+   "which makes two hundred sixteen in total."
+  ]
+ },
+ {
+  "id": "b4",
+  "text": "The raised seams also catch the air, which changes how the ball flies.",
+  "gap": 0.3,
+  "phrases": [
+   "The raised seams also catch the air,",
+   "which changes how the ball flies."
+  ]
+ },
+ {
+  "id": "end",
+  "text": "So those stitches hold the cover together and shape its flight.",
+  "gap": 0.3,
+  "phrases": [
+   "So those stitches hold the cover together",
+   "and shape its flight."
+  ]
+ }
+]

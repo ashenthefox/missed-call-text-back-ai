@@ -1,0 +1,1681 @@
+[
+  {
+    "id": "ttuKeS5k4Uo",
+    "duration": 31.041,
+    "frameCount": 871,
+    "audioCount": 1330,
+    "frameNonMonotonic": 0,
+    "audioNonMonotonic": 0,
+    "mediaGapsOver70ms": 19,
+    "estimatedMissingMediaSeconds": 3.3496,
+    "zeroBandWindows": 5,
+    "nonzeroBandInvalid": 0,
+    "hook": {
+      "frames": 31,
+      "medianMotion": 2.3169,
+      "p90Motion": 4.2097,
+      "medianEdge": 5.2311,
+      "medianLuma": 162.707,
+      "medianSat": 69.2325,
+      "medianAudio": -16.0805,
+      "audioN": 48
+    },
+    "early": {
+      "frames": 60,
+      "medianMotion": 2.9591,
+      "p90Motion": 3.8222,
+      "medianEdge": 5.8527,
+      "medianLuma": 146.5068,
+      "medianSat": 76.2787,
+      "medianAudio": -18.3361,
+      "audioN": 81
+    },
+    "setup": {
+      "frames": 31,
+      "medianMotion": 2.5191,
+      "p90Motion": 2.9706,
+      "medianEdge": 7.1132,
+      "medianLuma": 132.3045,
+      "medianSat": 76.933,
+      "medianAudio": -16.494,
+      "audioN": 46
+    },
+    "body": {
+      "frames": 697,
+      "medianMotion": 2.1498,
+      "p90Motion": 6.2813,
+      "medianEdge": 7.1879,
+      "medianLuma": 124.2699,
+      "medianSat": 73.0664,
+      "medianAudio": -17.9155,
+      "audioN": 1111
+    },
+    "ending": {
+      "frames": 27,
+      "medianMotion": 0.9513,
+      "p90Motion": 1.6091,
+      "medianEdge": 4.7941,
+      "medianLuma": 179.451,
+      "medianSat": 74.3841,
+      "medianAudio": -34.4091,
+      "audioN": 44
+    },
+    "thresholds": [
+      [
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        18,
+        0,
+        0,
+        0
+      ],
+      [
+        24,
+        0,
+        0,
+        0
+      ],
+      [
+        30,
+        0,
+        0,
+        0
+      ],
+      [
+        36,
+        0,
+        0,
+        0
+      ]
+    ],
+    "candidateStarts": [],
+    "first3CandidateCount": 0,
+    "first5CandidateCount": 0,
+    "lagZero": 0.0399,
+    "lagBest": {
+      "lagMs": 100,
+      "r": 0.0604
+    },
+    "shiftNullAbsP95": 0.1206,
+    "descriptiveShiftP": 0.5109,
+    "note": "Frame/audio feature correlations are not verified semantic sync or stem-level SFX alignment; lag search exploratory."
+  },
+  {
+    "id": "rRAmNz6G3Tk",
+    "duration": 23.441,
+    "frameCount": 638,
+    "audioCount": 1005,
+    "frameNonMonotonic": 0,
+    "audioNonMonotonic": 0,
+    "mediaGapsOver70ms": 17,
+    "estimatedMissingMediaSeconds": 3.1018,
+    "zeroBandWindows": 4,
+    "nonzeroBandInvalid": 0,
+    "hook": {
+      "frames": 14,
+      "medianMotion": 3.0464,
+      "p90Motion": 6.1493,
+      "medianEdge": 4.4714,
+      "medianLuma": 71.8939,
+      "medianSat": 41.3818,
+      "medianAudio": -14.1646,
+      "audioN": 24
+    },
+    "early": {
+      "frames": 33,
+      "medianMotion": 2.9897,
+      "p90Motion": 4.3887,
+      "medianEdge": 5.8873,
+      "medianLuma": 102.2442,
+      "medianSat": 34.4702,
+      "medianAudio": -17.7858,
+      "audioN": 47
+    },
+    "setup": {
+      "frames": 50,
+      "medianMotion": 6.6633,
+      "p90Motion": 15.8777,
+      "medianEdge": 7.6392,
+      "medianLuma": 124.3588,
+      "medianSat": 25.2148,
+      "medianAudio": -18.1524,
+      "audioN": 83
+    },
+    "body": {
+      "frames": 502,
+      "medianMotion": 2.9382,
+      "p90Motion": 16.594,
+      "medianEdge": 7.2036,
+      "medianLuma": 107.12,
+      "medianSat": 29.714,
+      "medianAudio": -18.0421,
+      "audioN": 814
+    },
+    "ending": {
+      "frames": 22,
+      "medianMotion": 6.8738,
+      "p90Motion": 21.8039,
+      "medianEdge": 8.1961,
+      "medianLuma": 109.194,
+      "medianSat": 28.7605,
+      "medianAudio": -18.3589,
+      "audioN": 37
+    },
+    "thresholds": [
+      [
+        12,
+        8,
+        7,
+        4
+      ],
+      [
+        18,
+        7,
+        6,
+        4
+      ],
+      [
+        24,
+        6,
+        6,
+        4
+      ],
+      [
+        30,
+        6,
+        6,
+        4
+      ],
+      [
+        36,
+        4,
+        4,
+        3
+      ]
+    ],
+    "candidateStarts": [
+      3.487,
+      6.923,
+      12.523,
+      14.803,
+      19.043,
+      23.087
+    ],
+    "first3CandidateCount": 0,
+    "first5CandidateCount": 1,
+    "lagZero": 0.0149,
+    "lagBest": {
+      "lagMs": -500,
+      "r": -0.1273
+    },
+    "shiftNullAbsP95": 0.1185,
+    "descriptiveShiftP": 0.7879,
+    "note": "Frame/audio feature correlations are not verified semantic sync or stem-level SFX alignment; lag search exploratory."
+  },
+  {
+    "id": "9AXOjHwur_w",
+    "duration": 59.281,
+    "frameCount": 1775,
+    "audioCount": 2917,
+    "frameNonMonotonic": 0,
+    "audioNonMonotonic": 0,
+    "mediaGapsOver70ms": 10,
+    "estimatedMissingMediaSeconds": 2.1786,
+    "zeroBandWindows": 3,
+    "nonzeroBandInvalid": 0,
+    "hook": {
+      "frames": 26,
+      "medianMotion": 30.3062,
+      "p90Motion": 52.2738,
+      "medianEdge": 9.8473,
+      "medianLuma": 134.9718,
+      "medianSat": 26.9422,
+      "medianAudio": -17.0938,
+      "audioN": 45
+    },
+    "early": {
+      "frames": 55,
+      "medianMotion": 22.8699,
+      "p90Motion": 48.5373,
+      "medianEdge": 12.6682,
+      "medianLuma": 130.9713,
+      "medianSat": 23.3107,
+      "medianAudio": -15.7607,
+      "audioN": 91
+    },
+    "setup": {
+      "frames": 61,
+      "medianMotion": 16.2536,
+      "p90Motion": 36.2426,
+      "medianEdge": 11.9869,
+      "medianLuma": 115.1388,
+      "medianSat": 36.7884,
+      "medianAudio": -16.4697,
+      "audioN": 100
+    },
+    "body": {
+      "frames": 1594,
+      "medianMotion": 13.8203,
+      "p90Motion": 33.3272,
+      "medianEdge": 12.0806,
+      "medianLuma": 117.8686,
+      "medianSat": 33.339,
+      "medianAudio": -18.0652,
+      "audioN": 2634
+    },
+    "ending": {
+      "frames": 28,
+      "medianMotion": 9.0081,
+      "p90Motion": 22.7595,
+      "medianEdge": 12.9759,
+      "medianLuma": 138.1208,
+      "medianSat": 27.404,
+      "medianAudio": -31.1601,
+      "audioN": 47
+    },
+    "thresholds": [
+      [
+        12,
+        27,
+        15,
+        6
+      ],
+      [
+        18,
+        27,
+        15,
+        6
+      ],
+      [
+        24,
+        27,
+        15,
+        6
+      ],
+      [
+        30,
+        27,
+        13,
+        6
+      ],
+      [
+        36,
+        23,
+        12,
+        5
+      ]
+    ],
+    "candidateStarts": [
+      0.581,
+      2.696,
+      12.218,
+      21.856,
+      22.117,
+      25.457,
+      26.742,
+      29.817,
+      37.242,
+      39.156,
+      41.168,
+      42.257,
+      42.756,
+      57.167,
+      58.878
+    ],
+    "first3CandidateCount": 2,
+    "first5CandidateCount": 2,
+    "lagZero": 0.0432,
+    "lagBest": {
+      "lagMs": -100,
+      "r": 0.0517
+    },
+    "shiftNullAbsP95": 0.0822,
+    "descriptiveShiftP": 0.3118,
+    "note": "Frame/audio feature correlations are not verified semantic sync or stem-level SFX alignment; lag search exploratory."
+  },
+  {
+    "id": "vHE_9gQSU1U",
+    "duration": 37.221,
+    "frameCount": 1118,
+    "audioCount": 1832,
+    "frameNonMonotonic": 0,
+    "audioNonMonotonic": 0,
+    "mediaGapsOver70ms": 6,
+    "estimatedMissingMediaSeconds": 1.3537,
+    "zeroBandWindows": 5,
+    "nonzeroBandInvalid": 0,
+    "hook": {
+      "frames": 29,
+      "medianMotion": 3.4681,
+      "p90Motion": 9.6811,
+      "medianEdge": 4.5766,
+      "medianLuma": 142.9331,
+      "medianSat": 123.21,
+      "medianAudio": -15.7247,
+      "audioN": 48
+    },
+    "early": {
+      "frames": 61,
+      "medianMotion": 2.6763,
+      "p90Motion": 4.3911,
+      "medianEdge": 4.9493,
+      "medianLuma": 160.2364,
+      "medianSat": 139.6502,
+      "medianAudio": -17.0203,
+      "audioN": 98
+    },
+    "setup": {
+      "frames": 60,
+      "medianMotion": 1.1692,
+      "p90Motion": 3.095,
+      "medianEdge": 3.9415,
+      "medianLuma": 160.4507,
+      "medianSat": 140.8532,
+      "medianAudio": -19.0201,
+      "audioN": 99
+    },
+    "body": {
+      "frames": 933,
+      "medianMotion": 1.3719,
+      "p90Motion": 4.0077,
+      "medianEdge": 4.4116,
+      "medianLuma": 158.4338,
+      "medianSat": 134.7012,
+      "medianAudio": -17.7996,
+      "audioN": 1539
+    },
+    "ending": {
+      "frames": 29,
+      "medianMotion": 0.3055,
+      "p90Motion": 0.8626,
+      "medianEdge": 3.4035,
+      "medianLuma": 160.5145,
+      "medianSat": 141.2504,
+      "medianAudio": -25.7003,
+      "audioN": 48
+    },
+    "thresholds": [
+      [
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        18,
+        0,
+        0,
+        0
+      ],
+      [
+        24,
+        0,
+        0,
+        0
+      ],
+      [
+        30,
+        0,
+        0,
+        0
+      ],
+      [
+        36,
+        0,
+        0,
+        0
+      ]
+    ],
+    "candidateStarts": [],
+    "first3CandidateCount": 0,
+    "first5CandidateCount": 0,
+    "lagZero": 0.0324,
+    "lagBest": {
+      "lagMs": -100,
+      "r": 0.1251
+    },
+    "shiftNullAbsP95": 0.1013,
+    "descriptiveShiftP": 0.5536,
+    "note": "Frame/audio feature correlations are not verified semantic sync or stem-level SFX alignment; lag search exploratory."
+  },
+  {
+    "id": "eNvwXCSCi3k",
+    "duration": 30.521,
+    "frameCount": 849,
+    "audioCount": 1386,
+    "frameNonMonotonic": 0,
+    "audioNonMonotonic": 0,
+    "mediaGapsOver70ms": 12,
+    "estimatedMissingMediaSeconds": 3.1164,
+    "zeroBandWindows": 4,
+    "nonzeroBandInvalid": 0,
+    "hook": {
+      "frames": 28,
+      "medianMotion": 8.4936,
+      "p90Motion": 21.3277,
+      "medianEdge": 6.802,
+      "medianLuma": 121.5443,
+      "medianSat": 47.6155,
+      "medianAudio": -15.095,
+      "audioN": 47
+    },
+    "early": {
+      "frames": 61,
+      "medianMotion": 20.726,
+      "p90Motion": 34.8003,
+      "medianEdge": 6.6439,
+      "medianLuma": 121.2681,
+      "medianSat": 55.7115,
+      "medianAudio": -16.773,
+      "audioN": 99
+    },
+    "setup": {
+      "frames": 58,
+      "medianMotion": 6.343,
+      "p90Motion": 18.4713,
+      "medianEdge": 5.836,
+      "medianLuma": 99.1743,
+      "medianSat": 60.9509,
+      "medianAudio": -18.4495,
+      "audioN": 95
+    },
+    "body": {
+      "frames": 689,
+      "medianMotion": 7.3893,
+      "p90Motion": 22.4866,
+      "medianEdge": 8.0306,
+      "medianLuma": 87.86,
+      "medianSat": 48.4916,
+      "medianAudio": -17.9536,
+      "audioN": 1144
+    },
+    "ending": {
+      "frames": 1,
+      "medianMotion": 11.7155,
+      "p90Motion": 11.7155,
+      "medianEdge": 5.4887,
+      "medianLuma": 100.2839,
+      "medianSat": 54.1494,
+      "medianAudio": -15.6929,
+      "audioN": 1
+    },
+    "thresholds": [
+      [
+        12,
+        12,
+        10,
+        7
+      ],
+      [
+        18,
+        12,
+        9,
+        5
+      ],
+      [
+        24,
+        10,
+        9,
+        5
+      ],
+      [
+        30,
+        6,
+        4,
+        2
+      ],
+      [
+        36,
+        3,
+        3,
+        2
+      ]
+    ],
+    "candidateStarts": [
+      1.115,
+      1.938,
+      2.563,
+      3.02,
+      4.115,
+      7.356,
+      13.721,
+      21.67,
+      27.964
+    ],
+    "first3CandidateCount": 3,
+    "first5CandidateCount": 5,
+    "lagZero": -0.0296,
+    "lagBest": {
+      "lagMs": 1000,
+      "r": -0.1173
+    },
+    "shiftNullAbsP95": 0.1145,
+    "descriptiveShiftP": 0.6444,
+    "note": "Frame/audio feature correlations are not verified semantic sync or stem-level SFX alignment; lag search exploratory."
+  },
+  {
+    "id": "PBNaDVsJzbI",
+    "duration": 29.921,
+    "frameCount": 885,
+    "audioCount": 1447,
+    "frameNonMonotonic": 0,
+    "audioNonMonotonic": 0,
+    "mediaGapsOver70ms": 9,
+    "estimatedMissingMediaSeconds": 1.2313,
+    "zeroBandWindows": 4,
+    "nonzeroBandInvalid": 0,
+    "hook": {
+      "frames": 28,
+      "medianMotion": 8.0012,
+      "p90Motion": 26.2993,
+      "medianEdge": 8.0134,
+      "medianLuma": 142.3106,
+      "medianSat": 68.7193,
+      "medianAudio": -17.7116,
+      "audioN": 48
+    },
+    "early": {
+      "frames": 51,
+      "medianMotion": 8.8903,
+      "p90Motion": 20.134,
+      "medianEdge": 8.0222,
+      "medianLuma": 157.1471,
+      "medianSat": 85.8158,
+      "medianAudio": -20.4797,
+      "audioN": 86
+    },
+    "setup": {
+      "frames": 60,
+      "medianMotion": 5.1724,
+      "p90Motion": 13.7233,
+      "medianEdge": 18.726,
+      "medianLuma": 144.1886,
+      "medianSat": 70.3095,
+      "medianAudio": -16.1731,
+      "audioN": 98
+    },
+    "body": {
+      "frames": 709,
+      "medianMotion": 11.2821,
+      "p90Motion": 22.646,
+      "medianEdge": 7.1354,
+      "medianLuma": 139.9114,
+      "medianSat": 42.524,
+      "medianAudio": -17.8078,
+      "audioN": 1168
+    },
+    "ending": {
+      "frames": 28,
+      "medianMotion": 3.5328,
+      "p90Motion": 17.3436,
+      "medianEdge": 16.3786,
+      "medianLuma": 117.6044,
+      "medianSat": 56.0721,
+      "medianAudio": -25.6159,
+      "audioN": 47
+    },
+    "thresholds": [
+      [
+        12,
+        22,
+        15,
+        13
+      ],
+      [
+        18,
+        17,
+        11,
+        9
+      ],
+      [
+        24,
+        14,
+        10,
+        7
+      ],
+      [
+        30,
+        12,
+        9,
+        4
+      ],
+      [
+        36,
+        3,
+        1,
+        1
+      ]
+    ],
+    "candidateStarts": [
+      7.697,
+      8.844,
+      9.144,
+      9.719,
+      13.416,
+      20.47,
+      20.919,
+      24.244,
+      26.716,
+      27.477
+    ],
+    "first3CandidateCount": 0,
+    "first5CandidateCount": 0,
+    "lagZero": 0.0401,
+    "lagBest": {
+      "lagMs": 1000,
+      "r": 0.0955
+    },
+    "shiftNullAbsP95": 0.1223,
+    "descriptiveShiftP": 0.5682,
+    "note": "Frame/audio feature correlations are not verified semantic sync or stem-level SFX alignment; lag search exploratory."
+  },
+  {
+    "id": "8DpEELuHZXQ",
+    "duration": 73.701,
+    "frameCount": 2210,
+    "audioCount": 3630,
+    "frameNonMonotonic": 0,
+    "audioNonMonotonic": 0,
+    "mediaGapsOver70ms": 12,
+    "estimatedMissingMediaSeconds": 1.4021,
+    "zeroBandWindows": 4,
+    "nonzeroBandInvalid": 0,
+    "hook": {
+      "frames": 25,
+      "medianMotion": 16.4673,
+      "p90Motion": 21.5732,
+      "medianEdge": 8.9862,
+      "medianLuma": 82.1662,
+      "medianSat": 16.674,
+      "medianAudio": -17.5027,
+      "audioN": 43
+    },
+    "early": {
+      "frames": 53,
+      "medianMotion": 10.0164,
+      "p90Motion": 14.5346,
+      "medianEdge": 9.1446,
+      "medianLuma": 73.2479,
+      "medianSat": 15.5414,
+      "medianAudio": -16.2511,
+      "audioN": 89
+    },
+    "setup": {
+      "frames": 53,
+      "medianMotion": 9.7393,
+      "p90Motion": 14.9596,
+      "medianEdge": 7.5165,
+      "medianLuma": 108.5569,
+      "medianSat": 61.2051,
+      "medianAudio": -20.3634,
+      "audioN": 87
+    },
+    "body": {
+      "frames": 2038,
+      "medianMotion": 9.6968,
+      "p90Motion": 22.3747,
+      "medianEdge": 9.7759,
+      "medianLuma": 81.7564,
+      "medianSat": 41.4977,
+      "medianAudio": -18.3736,
+      "audioN": 3365
+    },
+    "ending": {
+      "frames": 27,
+      "medianMotion": 3.6413,
+      "p90Motion": 10.2555,
+      "medianEdge": 8.6129,
+      "medianLuma": 75.6634,
+      "medianSat": 35.9064,
+      "medianAudio": -24.7932,
+      "audioN": 46
+    },
+    "thresholds": [
+      [
+        12,
+        25,
+        14,
+        9
+      ],
+      [
+        18,
+        22,
+        12,
+        8
+      ],
+      [
+        24,
+        20,
+        11,
+        8
+      ],
+      [
+        30,
+        13,
+        9,
+        6
+      ],
+      [
+        36,
+        7,
+        6,
+        4
+      ]
+    ],
+    "candidateStarts": [
+      3.676,
+      7.035,
+      8.426,
+      9.911,
+      13.31,
+      33.706,
+      34.75,
+      38.25,
+      42.01,
+      66.166,
+      67.35
+    ],
+    "first3CandidateCount": 0,
+    "first5CandidateCount": 1,
+    "lagZero": 0.0347,
+    "lagBest": {
+      "lagMs": 900,
+      "r": -0.0541
+    },
+    "shiftNullAbsP95": 0.0664,
+    "descriptiveShiftP": 0.2863,
+    "note": "Frame/audio feature correlations are not verified semantic sync or stem-level SFX alignment; lag search exploratory."
+  },
+  {
+    "id": "zi__hgwsAhU",
+    "duration": 30.421,
+    "frameCount": 888,
+    "audioCount": 1435,
+    "frameNonMonotonic": 0,
+    "audioNonMonotonic": 0,
+    "mediaGapsOver70ms": 10,
+    "estimatedMissingMediaSeconds": 1.9471,
+    "zeroBandWindows": 4,
+    "nonzeroBandInvalid": 0,
+    "hook": {
+      "frames": 28,
+      "medianMotion": 17.255,
+      "p90Motion": 18.9856,
+      "medianEdge": 12.6104,
+      "medianLuma": 129.8528,
+      "medianSat": 39.861,
+      "medianAudio": -15.9456,
+      "audioN": 45
+    },
+    "early": {
+      "frames": 51,
+      "medianMotion": 16.8028,
+      "p90Motion": 23.554,
+      "medianEdge": 10.0397,
+      "medianLuma": 138.8193,
+      "medianSat": 50.5564,
+      "medianAudio": -17.7934,
+      "audioN": 83
+    },
+    "setup": {
+      "frames": 60,
+      "medianMotion": 9.9064,
+      "p90Motion": 24.4958,
+      "medianEdge": 9.6701,
+      "medianLuma": 145.5209,
+      "medianSat": 56.323,
+      "medianAudio": -19.1223,
+      "audioN": 96
+    },
+    "body": {
+      "frames": 711,
+      "medianMotion": 11.8767,
+      "p90Motion": 24.3373,
+      "medianEdge": 10.7259,
+      "medianLuma": 112.6809,
+      "medianSat": 53.6074,
+      "medianAudio": -17.4638,
+      "audioN": 1164
+    },
+    "ending": {
+      "frames": 28,
+      "medianMotion": 5.8506,
+      "p90Motion": 7.093,
+      "medianEdge": 10.6857,
+      "medianLuma": 128.2842,
+      "medianSat": 57.3322,
+      "medianAudio": -25.7442,
+      "audioN": 47
+    },
+    "thresholds": [
+      [
+        12,
+        10,
+        7,
+        4
+      ],
+      [
+        18,
+        8,
+        6,
+        4
+      ],
+      [
+        24,
+        7,
+        5,
+        3
+      ],
+      [
+        30,
+        7,
+        4,
+        3
+      ],
+      [
+        36,
+        6,
+        4,
+        3
+      ]
+    ],
+    "candidateStarts": [
+      12.818,
+      14.014,
+      18.237,
+      20.621,
+      24.769
+    ],
+    "first3CandidateCount": 0,
+    "first5CandidateCount": 0,
+    "lagZero": 0.049,
+    "lagBest": {
+      "lagMs": -600,
+      "r": -0.0861
+    },
+    "shiftNullAbsP95": 0.1109,
+    "descriptiveShiftP": 0.4222,
+    "note": "Frame/audio feature correlations are not verified semantic sync or stem-level SFX alignment; lag search exploratory."
+  },
+  {
+    "id": "qKP5dQVvCfA",
+    "duration": 28.141,
+    "frameCount": 812,
+    "audioCount": 1312,
+    "frameNonMonotonic": 0,
+    "audioNonMonotonic": 0,
+    "mediaGapsOver70ms": 15,
+    "estimatedMissingMediaSeconds": 1.9095,
+    "zeroBandWindows": 6,
+    "nonzeroBandInvalid": 0,
+    "hook": {
+      "frames": 30,
+      "medianMotion": 8.6629,
+      "p90Motion": 9.5964,
+      "medianEdge": 6.8786,
+      "medianLuma": 205.3504,
+      "medianSat": 23.36,
+      "medianAudio": -14.8704,
+      "audioN": 45
+    },
+    "early": {
+      "frames": 49,
+      "medianMotion": 1.9412,
+      "p90Motion": 4.997,
+      "medianEdge": 8.2877,
+      "medianLuma": 195.5342,
+      "medianSat": 22.1931,
+      "medianAudio": -30.8607,
+      "audioN": 78
+    },
+    "setup": {
+      "frames": 54,
+      "medianMotion": 1.0191,
+      "p90Motion": 3.0561,
+      "medianEdge": 9.4256,
+      "medianLuma": 198.4719,
+      "medianSat": 21.4148,
+      "medianAudio": -19.8621,
+      "audioN": 90
+    },
+    "body": {
+      "frames": 636,
+      "medianMotion": 1.351,
+      "p90Motion": 7.1561,
+      "medianEdge": 10.2695,
+      "medianLuma": 185.0032,
+      "medianSat": 24.515,
+      "medianAudio": -20.7811,
+      "audioN": 1052
+    },
+    "ending": {
+      "frames": 29,
+      "medianMotion": 0.0319,
+      "p90Motion": 0.0659,
+      "medianEdge": 9.1976,
+      "medianLuma": 199.1074,
+      "medianSat": 21.212,
+      "medianAudio": -20.9214,
+      "audioN": 47
+    },
+    "thresholds": [
+      [
+        12,
+        4,
+        1,
+        0
+      ],
+      [
+        18,
+        2,
+        1,
+        0
+      ],
+      [
+        24,
+        1,
+        1,
+        0
+      ],
+      [
+        30,
+        1,
+        1,
+        0
+      ],
+      [
+        36,
+        0,
+        0,
+        0
+      ]
+    ],
+    "candidateStarts": [
+      12.457
+    ],
+    "first3CandidateCount": 0,
+    "first5CandidateCount": 0,
+    "lagZero": 0.087,
+    "lagBest": {
+      "lagMs": -100,
+      "r": 0.1858
+    },
+    "shiftNullAbsP95": 0.1191,
+    "descriptiveShiftP": 0.1585,
+    "note": "Frame/audio feature correlations are not verified semantic sync or stem-level SFX alignment; lag search exploratory."
+  },
+  {
+    "id": "f5q30_MaYpg",
+    "duration": 25.861,
+    "frameCount": 762,
+    "audioCount": 1244,
+    "frameNonMonotonic": 0,
+    "audioNonMonotonic": 0,
+    "mediaGapsOver70ms": 8,
+    "estimatedMissingMediaSeconds": 1.4792,
+    "zeroBandWindows": 8,
+    "nonzeroBandInvalid": 0,
+    "hook": {
+      "frames": 31,
+      "medianMotion": 11.482,
+      "p90Motion": 13.0961,
+      "medianEdge": 10.3755,
+      "medianLuma": 132.4557,
+      "medianSat": 73.9236,
+      "medianAudio": -21.8327,
+      "audioN": 50
+    },
+    "early": {
+      "frames": 52,
+      "medianMotion": 7.1272,
+      "p90Motion": 10.9461,
+      "medianEdge": 6.3214,
+      "medianLuma": 150.0205,
+      "medianSat": 73.7956,
+      "medianAudio": -18.8862,
+      "audioN": 86
+    },
+    "setup": {
+      "frames": 51,
+      "medianMotion": 7.0417,
+      "p90Motion": 11.4034,
+      "medianEdge": 6.8713,
+      "medianLuma": 116.0559,
+      "medianSat": 45.8964,
+      "medianAudio": -18.6714,
+      "audioN": 85
+    },
+    "body": {
+      "frames": 591,
+      "medianMotion": 4.9646,
+      "p90Motion": 10.5398,
+      "medianEdge": 7.1791,
+      "medianLuma": 150.2248,
+      "medianSat": 91.8485,
+      "medianAudio": -17.4317,
+      "audioN": 975
+    },
+    "ending": {
+      "frames": 29,
+      "medianMotion": 4.1158,
+      "p90Motion": 6.0565,
+      "medianEdge": 9.4376,
+      "medianLuma": 162.3825,
+      "medianSat": 90.0532,
+      "medianAudio": -23.2072,
+      "audioN": 48
+    },
+    "thresholds": [
+      [
+        12,
+        2,
+        0,
+        0
+      ],
+      [
+        18,
+        0,
+        0,
+        0
+      ],
+      [
+        24,
+        0,
+        0,
+        0
+      ],
+      [
+        30,
+        0,
+        0,
+        0
+      ],
+      [
+        36,
+        0,
+        0,
+        0
+      ]
+    ],
+    "candidateStarts": [],
+    "first3CandidateCount": 0,
+    "first5CandidateCount": 0,
+    "lagZero": -0.0308,
+    "lagBest": {
+      "lagMs": -900,
+      "r": 0.0873
+    },
+    "shiftNullAbsP95": 0.0918,
+    "descriptiveShiftP": 0.5541,
+    "note": "Frame/audio feature correlations are not verified semantic sync or stem-level SFX alignment; lag search exploratory."
+  },
+  {
+    "id": "ukYLHNo0_mM",
+    "duration": 23.861,
+    "frameCount": 617,
+    "audioCount": 983,
+    "frameNonMonotonic": 0,
+    "audioNonMonotonic": 0,
+    "mediaGapsOver70ms": 28,
+    "estimatedMissingMediaSeconds": 3.8291,
+    "zeroBandWindows": 2,
+    "nonzeroBandInvalid": 0,
+    "hook": {
+      "frames": 18,
+      "medianMotion": 7.8661,
+      "p90Motion": 8.6219,
+      "medianEdge": 9.2631,
+      "medianLuma": 194.307,
+      "medianSat": 63.3268,
+      "medianAudio": -16.4725,
+      "audioN": 31
+    },
+    "early": {
+      "frames": 48,
+      "medianMotion": 7.043,
+      "p90Motion": 7.7646,
+      "medianEdge": 9.0177,
+      "medianLuma": 190.6138,
+      "medianSat": 64.9153,
+      "medianAudio": -17.8862,
+      "audioN": 80
+    },
+    "setup": {
+      "frames": 55,
+      "medianMotion": 3.8842,
+      "p90Motion": 6.1016,
+      "medianEdge": 9.5857,
+      "medianLuma": 186.6825,
+      "medianSat": 68.9612,
+      "medianAudio": -18.4747,
+      "audioN": 93
+    },
+    "body": {
+      "frames": 439,
+      "medianMotion": 4.8061,
+      "p90Motion": 16.1657,
+      "medianEdge": 7.6784,
+      "medianLuma": 173.1879,
+      "medianSat": 57.5928,
+      "medianAudio": -17.1953,
+      "audioN": 732
+    },
+    "ending": {
+      "frames": 29,
+      "medianMotion": 0.7703,
+      "p90Motion": 3.9284,
+      "medianEdge": 8.1578,
+      "medianLuma": 159.5255,
+      "medianSat": 23.0958,
+      "medianAudio": -20.9075,
+      "audioN": 47
+    },
+    "thresholds": [
+      [
+        12,
+        6,
+        4,
+        4
+      ],
+      [
+        18,
+        6,
+        4,
+        4
+      ],
+      [
+        24,
+        6,
+        4,
+        4
+      ],
+      [
+        30,
+        5,
+        3,
+        3
+      ],
+      [
+        36,
+        4,
+        3,
+        3
+      ]
+    ],
+    "candidateStarts": [
+      11.833,
+      16.394,
+      19.098,
+      23.633
+    ],
+    "first3CandidateCount": 0,
+    "first5CandidateCount": 0,
+    "lagZero": -0.0206,
+    "lagBest": {
+      "lagMs": 1000,
+      "r": -0.1396
+    },
+    "shiftNullAbsP95": 0.1092,
+    "descriptiveShiftP": 0.6471,
+    "note": "Frame/audio feature correlations are not verified semantic sync or stem-level SFX alignment; lag search exploratory."
+  },
+  {
+    "id": "l1zhga0fi6g",
+    "duration": 30.521,
+    "frameCount": 881,
+    "audioCount": 1417,
+    "frameNonMonotonic": 0,
+    "audioNonMonotonic": 0,
+    "mediaGapsOver70ms": 14,
+    "estimatedMissingMediaSeconds": 1.907,
+    "zeroBandWindows": 3,
+    "nonzeroBandInvalid": 0,
+    "hook": {
+      "frames": 14,
+      "medianMotion": 9.9618,
+      "p90Motion": 13.5803,
+      "medianEdge": 11.8066,
+      "medianLuma": 90.0454,
+      "medianSat": 34.6953,
+      "medianAudio": -17.1414,
+      "audioN": 20
+    },
+    "early": {
+      "frames": 54,
+      "medianMotion": 11.7774,
+      "p90Motion": 13.7496,
+      "medianEdge": 11.9717,
+      "medianLuma": 109.6915,
+      "medianSat": 35.6843,
+      "medianAudio": -18.4929,
+      "audioN": 92
+    },
+    "setup": {
+      "frames": 59,
+      "medianMotion": 11.7659,
+      "p90Motion": 14.6718,
+      "medianEdge": 12.5046,
+      "medianLuma": 114.1026,
+      "medianSat": 29.6153,
+      "medianAudio": -19.433,
+      "audioN": 97
+    },
+    "body": {
+      "frames": 712,
+      "medianMotion": 10.1518,
+      "p90Motion": 21.1811,
+      "medianEdge": 12.7883,
+      "medianLuma": 101.9528,
+      "medianSat": 24.9938,
+      "medianAudio": -17.2011,
+      "audioN": 1166
+    },
+    "ending": {
+      "frames": 25,
+      "medianMotion": 8.2497,
+      "p90Motion": 13.798,
+      "medianEdge": 16.1209,
+      "medianLuma": 138.3162,
+      "medianSat": 48.5215,
+      "medianAudio": -23.6106,
+      "audioN": 42
+    },
+    "thresholds": [
+      [
+        12,
+        8,
+        6,
+        5
+      ],
+      [
+        18,
+        9,
+        8,
+        7
+      ],
+      [
+        24,
+        6,
+        5,
+        5
+      ],
+      [
+        30,
+        5,
+        4,
+        4
+      ],
+      [
+        36,
+        4,
+        4,
+        4
+      ]
+    ],
+    "candidateStarts": [
+      15.697,
+      16.455,
+      17.315,
+      17.775,
+      24.476
+    ],
+    "first3CandidateCount": 0,
+    "first5CandidateCount": 0,
+    "lagZero": -0.0175,
+    "lagBest": {
+      "lagMs": 900,
+      "r": -0.1626
+    },
+    "shiftNullAbsP95": 0.1465,
+    "descriptiveShiftP": 0.7444,
+    "note": "Frame/audio feature correlations are not verified semantic sync or stem-level SFX alignment; lag search exploratory."
+  },
+  {
+    "id": "mol_p2ook_I",
+    "duration": 29.381,
+    "frameCount": 869,
+    "audioCount": 1421,
+    "frameNonMonotonic": 0,
+    "audioNonMonotonic": 0,
+    "mediaGapsOver70ms": 9,
+    "estimatedMissingMediaSeconds": 1.6204,
+    "zeroBandWindows": 2,
+    "nonzeroBandInvalid": 0,
+    "hook": {
+      "frames": 24,
+      "medianMotion": 9.7603,
+      "p90Motion": 23.0469,
+      "medianEdge": 10.7415,
+      "medianLuma": 163.577,
+      "medianSat": 10.6927,
+      "medianAudio": -18.9602,
+      "audioN": 40
+    },
+    "early": {
+      "frames": 57,
+      "medianMotion": 5.9127,
+      "p90Motion": 18.8562,
+      "medianEdge": 13.4269,
+      "medianLuma": 148.4722,
+      "medianSat": 15.9984,
+      "medianAudio": -15.4111,
+      "audioN": 95
+    },
+    "setup": {
+      "frames": 59,
+      "medianMotion": 15.3739,
+      "p90Motion": 40.8526,
+      "medianEdge": 11.8372,
+      "medianLuma": 124.4841,
+      "medianSat": 24.6225,
+      "medianAudio": -20.0268,
+      "audioN": 98
+    },
+    "body": {
+      "frames": 690,
+      "medianMotion": 4.8894,
+      "p90Motion": 17.5503,
+      "medianEdge": 6.9706,
+      "medianLuma": 177.9713,
+      "medianSat": 13.289,
+      "medianAudio": -17.7246,
+      "audioN": 1141
+    },
+    "ending": {
+      "frames": 28,
+      "medianMotion": 6.5787,
+      "p90Motion": 23.3314,
+      "medianEdge": 8.7512,
+      "medianLuma": 123.8456,
+      "medianSat": 70.7497,
+      "medianAudio": -34.7982,
+      "audioN": 47
+    },
+    "thresholds": [
+      [
+        12,
+        10,
+        7,
+        4
+      ],
+      [
+        18,
+        10,
+        7,
+        4
+      ],
+      [
+        24,
+        9,
+        7,
+        4
+      ],
+      [
+        30,
+        7,
+        6,
+        4
+      ],
+      [
+        36,
+        5,
+        4,
+        3
+      ]
+    ],
+    "candidateStarts": [
+      0.291,
+      4.811,
+      6.172,
+      8.211,
+      19.772,
+      25.832,
+      27.018
+    ],
+    "first3CandidateCount": 1,
+    "first5CandidateCount": 2,
+    "lagZero": -0.0241,
+    "lagBest": {
+      "lagMs": -200,
+      "r": 0.0973
+    },
+    "shiftNullAbsP95": 0.1128,
+    "descriptiveShiftP": 0.686,
+    "note": "Frame/audio feature correlations are not verified semantic sync or stem-level SFX alignment; lag search exploratory."
+  },
+  {
+    "id": "IrsHFsVhL8o",
+    "duration": 45.021,
+    "frameCount": 1350,
+    "audioCount": 2212,
+    "frameNonMonotonic": 0,
+    "audioNonMonotonic": 0,
+    "mediaGapsOver70ms": 8,
+    "estimatedMissingMediaSeconds": 0.9283,
+    "zeroBandWindows": 5,
+    "nonzeroBandInvalid": 0,
+    "hook": {
+      "frames": 31,
+      "medianMotion": 14.7253,
+      "p90Motion": 17.3491,
+      "medianEdge": 11.6144,
+      "medianLuma": 124.2695,
+      "medianSat": 48.4004,
+      "medianAudio": -17.0676,
+      "audioN": 51
+    },
+    "early": {
+      "frames": 55,
+      "medianMotion": 14.2611,
+      "p90Motion": 22.1928,
+      "medianEdge": 14.1291,
+      "medianLuma": 128.3635,
+      "medianSat": 51.3906,
+      "medianAudio": -15.9691,
+      "audioN": 91
+    },
+    "setup": {
+      "frames": 61,
+      "medianMotion": 16.6483,
+      "p90Motion": 29.2045,
+      "medianEdge": 13.2382,
+      "medianLuma": 112.1625,
+      "medianSat": 45.6767,
+      "medianAudio": -15.9879,
+      "audioN": 99
+    },
+    "body": {
+      "frames": 1166,
+      "medianMotion": 18.0006,
+      "p90Motion": 30.6286,
+      "medianEdge": 16.2152,
+      "medianLuma": 86.3081,
+      "medianSat": 36.1842,
+      "medianAudio": -17.4172,
+      "audioN": 1924
+    },
+    "ending": {
+      "frames": 29,
+      "medianMotion": 9.1589,
+      "p90Motion": 10.8566,
+      "medianEdge": 9.5929,
+      "medianLuma": 85.2368,
+      "medianSat": 32.4708,
+      "medianAudio": -24.6152,
+      "audioN": 47
+    },
+    "thresholds": [
+      [
+        12,
+        9,
+        3,
+        2
+      ],
+      [
+        18,
+        9,
+        3,
+        2
+      ],
+      [
+        24,
+        9,
+        3,
+        2
+      ],
+      [
+        30,
+        8,
+        3,
+        2
+      ],
+      [
+        36,
+        6,
+        2,
+        2
+      ]
+    ],
+    "candidateStarts": [
+      2.18,
+      13.482,
+      16.599
+    ],
+    "first3CandidateCount": 1,
+    "first5CandidateCount": 1,
+    "lagZero": -0.0288,
+    "lagBest": {
+      "lagMs": 1000,
+      "r": 0.0731
+    },
+    "shiftNullAbsP95": 0.0969,
+    "descriptiveShiftP": 0.4565,
+    "note": "Frame/audio feature correlations are not verified semantic sync or stem-level SFX alignment; lag search exploratory."
+  },
+  {
+    "id": "fYGQZhhMTF4",
+    "duration": 31.521,
+    "frameCount": 874,
+    "audioCount": 1419,
+    "frameNonMonotonic": 0,
+    "audioNonMonotonic": 0,
+    "mediaGapsOver70ms": 8,
+    "estimatedMissingMediaSeconds": 3.5716,
+    "zeroBandWindows": 3,
+    "nonzeroBandInvalid": 0,
+    "hook": {
+      "frames": 27,
+      "medianMotion": 7.8611,
+      "p90Motion": 17.3343,
+      "medianEdge": 11.3627,
+      "medianLuma": 84.7373,
+      "medianSat": 40.1535,
+      "medianAudio": -14.1408,
+      "audioN": 45
+    },
+    "early": {
+      "frames": 60,
+      "medianMotion": 9.8378,
+      "p90Motion": 15.1942,
+      "medianEdge": 12.49,
+      "medianLuma": 90.7361,
+      "medianSat": 47.4526,
+      "medianAudio": -19.2203,
+      "audioN": 98
+    },
+    "setup": {
+      "frames": 59,
+      "medianMotion": 11.7267,
+      "p90Motion": 28.0797,
+      "medianEdge": 12.5684,
+      "medianLuma": 85.1376,
+      "medianSat": 31.7627,
+      "medianAudio": -17.9889,
+      "audioN": 97
+    },
+    "body": {
+      "frames": 693,
+      "medianMotion": 9.9642,
+      "p90Motion": 27.4464,
+      "medianEdge": 8.384,
+      "medianLuma": 112.4987,
+      "medianSat": 46.7433,
+      "medianAudio": -18.0761,
+      "audioN": 1139
+    },
+    "ending": {
+      "frames": 26,
+      "medianMotion": 6.5162,
+      "p90Motion": 22.3051,
+      "medianEdge": 10.0546,
+      "medianLuma": 103.2523,
+      "medianSat": 51.9733,
+      "medianAudio": -31.541,
+      "audioN": 40
+    },
+    "thresholds": [
+      [
+        12,
+        27,
+        16,
+        8
+      ],
+      [
+        18,
+        25,
+        16,
+        8
+      ],
+      [
+        24,
+        24,
+        16,
+        7
+      ],
+      [
+        30,
+        19,
+        11,
+        6
+      ],
+      [
+        36,
+        13,
+        9,
+        6
+      ]
+    ],
+    "candidateStarts": [
+      2.885,
+      4.42,
+      7.028,
+      8.122,
+      9.271,
+      10.561,
+      14.297,
+      14.86,
+      15.751,
+      17.74,
+      19.027,
+      19.723,
+      20.94,
+      22.526,
+      24.077,
+      25.701
+    ],
+    "first3CandidateCount": 1,
+    "first5CandidateCount": 2,
+    "lagZero": -0.0389,
+    "lagBest": {
+      "lagMs": 700,
+      "r": 0.1421
+    },
+    "shiftNullAbsP95": 0.1021,
+    "descriptiveShiftP": 0.5161,
+    "note": "Frame/audio feature correlations are not verified semantic sync or stem-level SFX alignment; lag search exploratory."
+  }
+]

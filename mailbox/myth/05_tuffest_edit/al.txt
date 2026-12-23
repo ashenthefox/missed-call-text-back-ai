@@ -1,0 +1,16 @@
+a1 | SCRIPT This is forty people. All of them want me dead. | HEARD This is 40 people, all of them want me dead.
+a2 | SCRIPT And I'm not even scared. Because I am Minecraft's tuffest player. | HEARD and I'm not even scared because I am Minecraft's toughest player.
+b1 | SCRIPT One minute ago, I was just some guy. Full netherite. Eighty three totems. Zero skill. | HEARD One minute ago I was just some guy, full netherite, 83 totems, zero skill.
+b2 | SCRIPT First opponent: Wembu. Well, a bot named Wembu. Please don't tell him. | HEARD First opponent, Wemboo, well -abot named Wemboo, please don't tell him.
+n1 | SCRIPT One! | HEARD 1
+n4 | SCRIPT Four! | HEARD 4
+n6 | SCRIPT Six! | HEARD Let go.
+b8 | SCRIPT So, I did what every tuff player does. I ran away. | HEARD So I did what every tough player does. I ran away.
+d1 | SCRIPT Now, a normal person would stop here. I typed the command for forty more. | HEARD Now a normal person would stop here. I typed the command for 40 more.
+d5 | SCRIPT Forty maces. One head. Mine. | HEARD 40 maces one -head mine.
+d6b | SCRIPT They relocated too. | HEARD They were located too.
+d7b | SCRIPT One hundred and eighty totems. Gone. That's not cheating. That's admin abuse. | HEARD 180 totems, gone, that's not cheating, that's admin abuse.
+e7 | SCRIPT One of them was even named Ashen. No relation. | HEARD One of them was even named Ashan, no relation.
+f1 | SCRIPT Forty kills. And not a single one was mine. | HEARD 40 kills and not a single one was mine.
+f2 | SCRIPT So, how do you become Minecraft's tuffest player? Easy. | HEARD So how do you become Minecraft's toughest player? Easy.
+f3 | SCRIPT You stand next to him. | HEARD You stand next to him. You stand next to him.

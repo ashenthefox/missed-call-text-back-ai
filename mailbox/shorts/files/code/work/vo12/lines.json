@@ -1,0 +1,9 @@
+[
+ {"id":"hook","text":"A square peg, a round hole.","gap":0.55},
+ {"id":"answer","text":"Mission Control fixed it with plastic bags, cardboard, and duct tape.","gap":0.55},
+ {"id":"crisis","text":"After the explosion, three astronauts crowded into the lunar module, and carbon dioxide began building.","gap":0.55},
+ {"id":"fit","text":"Their spare filters from the command module were square, but the lander's sockets were round.","gap":0.55},
+ {"id":"build","text":"Engineers on the ground designed an adapter, and the crew built it from items already aboard.","gap":0.55},
+ {"id":"name","text":"They called it the mailbox.","gap":0.55},
+ {"id":"twist","text":"It kept three astronauts breathing all the way home.","gap":0}
+]

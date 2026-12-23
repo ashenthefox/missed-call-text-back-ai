@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:notice",
+ "title": "7. Outlaw",
+ "pause": false,
+ "body": [
+  {
+   "type": "minecraft:plain_message",
+   "contents": "Get back to Pip's hut over the west bridge. Guards will hunt you on the way. They drop good stuff.",
+   "width": 320
+  }
+ ],
+ "action": {
+  "label": "OK",
+  "width": 150
+ }
+}

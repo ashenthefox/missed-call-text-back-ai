@@ -1,0 +1,9 @@
+vexbot crowd clear
+vexbot kill turnipfarmer9
+vexbot kill Marigoldd
+vexbot kill OldTamm
+vexbot kill bertthebaker
+vexbot kill Saffyy
+vexbot kill pickleboat
+vexbot kill Hobnobb
+vexbot kill Wrennly

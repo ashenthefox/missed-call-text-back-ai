@@ -1,0 +1,1128 @@
+{
+ "type": "minecraft:entity",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond_leggings",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:enchantments": {
+         "minecraft:protection": 3,
+         "minecraft:unbreaking": 3
+        },
+        "minecraft:trim": {
+         "material": "minecraft:gold",
+         "pattern": "minecraft:silence"
+        },
+        "minecraft:damage": 170
+       }
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 1
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:cooked_beef",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 6
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 1
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:golden_apple",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 3
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 2
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:splash_potion",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:max_stack_size": 16,
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_healing"
+        }
+       }
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 2
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 2
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:potion",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:max_stack_size": 16,
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_strength"
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 3
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:arrow",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 12
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 3
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:golden_apple",
+     "functions": []
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 3
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond_boots",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:enchantments": {
+         "minecraft:protection": 3,
+         "minecraft:unbreaking": 3,
+         "minecraft:feather_falling": 4,
+         "minecraft:depth_strider": 3
+        },
+        "minecraft:trim": {
+         "material": "minecraft:gold",
+         "pattern": "minecraft:silence"
+        },
+        "minecraft:damage": 90
+       }
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 4
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:experience_bottle",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 10
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 4
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:splash_potion",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:max_stack_size": 16,
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_healing"
+        }
+       }
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 3
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 5
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:golden_apple",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 2
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 5
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:ender_pearl",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 6
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 6
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:potion",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:max_stack_size": 16,
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_swiftness"
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 6
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:totem_of_undying",
+     "functions": []
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 7
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:golden_apple",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 3
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 7
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:splash_potion",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:max_stack_size": 16,
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_healing"
+        }
+       }
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 3
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 8
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:potion",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:max_stack_size": 16,
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_strength"
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 8
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:wind_charge",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 16
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 8
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:ender_pearl",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 4
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 9
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:experience_bottle",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 16
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 9
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:golden_apple",
+     "functions": [],
+     "conditions": [
+      {
+       "condition": "minecraft:random_chance",
+       "chance": 0.6
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 20
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:splash_potion",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:max_stack_size": 16,
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_healing"
+        }
+       }
+      }
+     ],
+     "conditions": [
+      {
+       "condition": "minecraft:random_chance",
+       "chance": 0.6
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 20
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:experience_bottle",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 4
+      }
+     ],
+     "conditions": [
+      {
+       "condition": "minecraft:random_chance",
+       "chance": 0.5
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 20
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:ender_pearl",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 2
+      }
+     ],
+     "conditions": [
+      {
+       "condition": "minecraft:random_chance",
+       "chance": 0.2
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 20
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:wind_charge",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 8
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 21
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:splash_potion",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:max_stack_size": 16,
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_healing"
+        }
+       }
+      }
+     ],
+     "conditions": [
+      {
+       "condition": "minecraft:random_chance",
+       "chance": 0.7
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 21
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:golden_apple",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 2
+      }
+     ],
+     "conditions": [
+      {
+       "condition": "minecraft:random_chance",
+       "chance": 0.7
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 21
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:totem_of_undying",
+     "functions": [],
+     "conditions": [
+      {
+       "condition": "minecraft:random_chance",
+       "chance": 0.5
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 22
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:golden_apple",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 2
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 22
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:splash_potion",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:max_stack_size": 16,
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_healing"
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 22
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:bread",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 2
+      }
+     ],
+     "conditions": [
+      {
+       "condition": "minecraft:random_chance",
+       "chance": 0.5
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 30
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:golden_apple",
+     "functions": [],
+     "conditions": [
+      {
+       "condition": "minecraft:random_chance",
+       "chance": 0.4
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 30
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:shield",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:base_color": "yellow",
+        "minecraft:banner_patterns": [
+         {
+          "pattern": "minecraft:rhombus",
+          "color": "orange"
+         },
+         {
+          "pattern": "minecraft:stripe_bottom",
+          "color": "light_blue"
+         }
+        ],
+        "minecraft:custom_name": {
+         "text": "Pip's shield",
+         "italic": false,
+         "color": "yellow"
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 40
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:bread",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 3
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 40
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:wind_charge",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 40
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 50
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:ender_pearl",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 8
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 50
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:totem_of_undying",
+     "functions": []
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 50
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:golden_apple",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 4
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 50
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:splash_potion",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:max_stack_size": 16,
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_healing"
+        }
+       }
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 4
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 50
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:potion",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:max_stack_size": 16,
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_strength"
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 50
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:potion",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:max_stack_size": 16,
+        "minecraft:potion_contents": {
+         "potion": "minecraft:strong_swiftness"
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_scores",
+     "entity": "this",
+     "scores": {
+      "lt": 50
+     }
+    }
+   ]
+  }
+ ]
+}

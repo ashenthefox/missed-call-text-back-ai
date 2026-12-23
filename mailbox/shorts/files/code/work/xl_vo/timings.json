@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "text": "Why does a whole string of Christmas lights stay lit when one bulb burns out?",
+  "start": 0.05,
+  "end": 4.072,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.73
+ },
+ {
+  "id": "b1",
+  "text": "Well, every bulb hides a tiny extra wire.",
+  "start": 4.422,
+  "end": 7.052,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.04
+ },
+ {
+  "id": "b2",
+  "text": "Each bulb only needs two point five volts, so about fifty of them share the wall's one hundred twenty.",
+  "start": 7.352,
+  "end": 11.782,
+  "attempts": 3,
+  "wer": 0.222,
+  "rate": 4.29
+ },
+ {
+  "id": "b3",
+  "text": "When a filament snaps, the full voltage jumps the gap.",
+  "start": 12.082,
+  "end": 15.153,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.26
+ },
+ {
+  "id": "b4",
+  "text": "That burns the coating off a shunt wire, and the current takes the detour.",
+  "start": 15.453,
+  "end": 19.655,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.33
+ },
+ {
+  "id": "b5",
+  "text": "But now every other bulb gets more power, so they burn hotter and die sooner.",
+  "start": 19.955,
+  "end": 24.647,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.2
+ },
+ {
+  "id": "end",
+  "text": "Pull one out of its socket, though, and the whole string goes dark.",
+  "start": 24.947,
+  "end": 28.103,
+  "attempts": 1,
+  "wer": 0.077,
+  "rate": 4.12
+ }
+]

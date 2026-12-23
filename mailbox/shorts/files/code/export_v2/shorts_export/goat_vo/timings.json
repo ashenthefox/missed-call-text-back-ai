@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hook",
+  "text": "Every Christmas, Sweden builds a giant straw goat, and people keep burning it down.",
+  "start": 0.05,
+  "end": 4.178,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.39
+ },
+ {
+  "id": "b1",
+  "text": "One got hit by a car.",
+  "start": 4.478,
+  "end": 5.855,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.36
+ },
+ {
+  "id": "b2",
+  "text": "One took a flaming arrow, from a fake Santa, and a gingerbread man.",
+  "start": 6.155,
+  "end": 9.638,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.73
+ },
+ {
+  "id": "b3",
+  "text": "Somebody even planned to steal one, by helicopter.",
+  "start": 9.938,
+  "end": 12.381,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.27
+ },
+ {
+  "id": "b4",
+  "text": "Then birds ate one.",
+  "start": 12.731,
+  "end": 13.953,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.27
+ },
+ {
+  "id": "b5",
+  "text": "Thirty goats burned, in sixty years.",
+  "start": 14.303,
+  "end": 16.308,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 2.99
+ },
+ {
+  "id": "b6",
+  "text": "Now he has guards, two fences, and a live camera.",
+  "start": 16.708,
+  "end": 19.651,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.4
+ },
+ {
+  "id": "end",
+  "text": "Good luck, buddy.",
+  "start": 20.101,
+  "end": 20.961,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.49
+ }
+]

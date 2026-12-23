@@ -1,0 +1,119 @@
+{
+ "expected_words": 69,
+ "raw_words": 76,
+ "lines": [
+  {
+   "line": "hook",
+   "matched_expected_words": 5,
+   "unexpected_raw_words": 2
+  },
+  {
+   "line": "answer",
+   "matched_expected_words": 7,
+   "unexpected_raw_words": 4
+  },
+  {
+   "line": "one",
+   "matched_expected_words": 10,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "vanish",
+   "matched_expected_words": 7,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "eff",
+   "matched_expected_words": 9,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "astro",
+   "matched_expected_words": 11,
+   "unexpected_raw_words": 1
+  },
+  {
+   "line": "flag",
+   "matched_expected_words": 9,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "twist",
+   "matched_expected_words": 11,
+   "unexpected_raw_words": 0
+  }
+ ],
+ "unexpected_words": [
+  {
+   "word": "13",
+   "start": 1.71,
+   "end": 1.87,
+   "probability": 0.048853203654289246,
+   "line": "hook"
+  },
+  {
+   "word": "12",
+   "start": 1.87,
+   "end": 1.97,
+   "probability": 0.03525089845061302,
+   "line": "hook"
+  },
+  {
+   "word": "Sorry,",
+   "start": 5.3,
+   "end": 5.3,
+   "probability": 0.004355018492788076,
+   "line": "answer"
+  },
+  {
+   "word": "I'm",
+   "start": 5.3,
+   "end": 5.38,
+   "probability": 0.36278439313173294,
+   "line": "answer"
+  },
+  {
+   "word": "sorry.",
+   "start": 5.38,
+   "end": 5.38,
+   "probability": 0.3412194848060608,
+   "line": "answer"
+  },
+  {
+   "word": "And",
+   "start": 5.38,
+   "end": 5.48,
+   "probability": 0.045067574828863144,
+   "line": "answer"
+  },
+  {
+   "word": "out.",
+   "start": 20.897,
+   "end": 21.057,
+   "probability": 0.2929728329181671,
+   "line": "astro"
+  }
+ ],
+ "low_confidence_matches": [
+  {
+   "script_text": "its",
+   "probability": 0.1185162365436554,
+   "start": 24.092,
+   "end": 24.212,
+   "line": "flag"
+  },
+  {
+   "script_text": "a",
+   "probability": 0.2125895768404007,
+   "start": 26.407,
+   "end": 26.807,
+   "line": "twist"
+  }
+ ],
+ "requires_listener_review": true,
+ "timings_invented": false,
+ "caption_intervals": 69,
+ "matched_expected_words": 69,
+ "all_script_words_matched": true,
+ "high_confidence_unexpected": []
+}

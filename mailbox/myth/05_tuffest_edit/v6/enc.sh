@@ -1,0 +1,2 @@
+O="/home/claude/out/I Became Minecrafts Tuffest Player FINAL 4.mp4"
+nice -n 12 ffmpeg -v error -stats_period 60 -progress enc.prog -y -i "$O" -vf "scale=2560:1440:flags=lanczos+accurate_rnd+full_chroma_int,unsharp=5:5:0.35:5:5:0" -c:v libsvtav1 -preset 9 -b:v 5600k -g 120 -pix_fmt yuv420p10le -svtav1-params tune=0 -color_primaries bt709 -color_trc bt709 -colorspace bt709 -c:a aac -b:a 320k -movflags +faststart up1440.mp4 && echo ENCODED

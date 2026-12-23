@@ -1,0 +1,9 @@
+vexbot kill notpip
+vexbot kill KingVarro
+vexbot kill SableKnight
+vexbot kill Hollisgray
+vexbot kill BramTheThird
+vexbot kill Marrowbyy
+vexbot kill Ulricc
+vexbot kill Fennimor3
+vexbot kill GlennOfTheGate

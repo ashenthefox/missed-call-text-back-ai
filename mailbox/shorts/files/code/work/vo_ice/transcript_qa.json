@@ -1,0 +1,139 @@
+{
+ "expected_words": 115,
+ "raw_words": 123,
+ "lines": [
+  {
+   "line": "hook",
+   "matched_expected_words": 10,
+   "unexpected_raw_words": 3
+  },
+  {
+   "line": "b1",
+   "matched_expected_words": 13,
+   "unexpected_raw_words": 1
+  },
+  {
+   "line": "b2",
+   "matched_expected_words": 18,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "b3",
+   "matched_expected_words": 12,
+   "unexpected_raw_words": 1
+  },
+  {
+   "line": "b4",
+   "matched_expected_words": 18,
+   "unexpected_raw_words": 1
+  },
+  {
+   "line": "b5",
+   "matched_expected_words": 8,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "b6",
+   "matched_expected_words": 19,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "b7",
+   "matched_expected_words": 10,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "end",
+   "matched_expected_words": 7,
+   "unexpected_raw_words": 2
+  }
+ ],
+ "unexpected_words": [
+  {
+   "word": "and",
+   "start": 2.82,
+   "end": 2.94,
+   "probability": 0.020912909880280495,
+   "line": "hook"
+  },
+  {
+   "word": ".",
+   "start": 2.94,
+   "end": 3.08,
+   "probability": 0.008616139180958271,
+   "line": "hook"
+  },
+  {
+   "word": ".",
+   "start": 3.08,
+   "end": 3.08,
+   "probability": 0.821083128452301,
+   "line": "hook"
+  },
+  {
+   "word": "Grant.",
+   "start": 6.62,
+   "end": 6.78,
+   "probability": 0.07723765075206757,
+   "line": "b1"
+  },
+  {
+   "word": "out.",
+   "start": 15.454,
+   "end": 15.554,
+   "probability": 0.30966916680336,
+   "line": "b3"
+  },
+  {
+   "word": "back.",
+   "start": 19.956,
+   "end": 20.156,
+   "probability": 0.043033942580223083,
+   "line": "b4"
+  },
+  {
+   "word": "Oh,",
+   "start": 33.12,
+   "end": 33.2,
+   "probability": 0.03182316944003105,
+   "line": "end"
+  },
+  {
+   "word": "no.",
+   "start": 33.2,
+   "end": 33.2,
+   "probability": 0.19730502367019653,
+   "line": "end"
+  }
+ ],
+ "low_confidence_matches": [
+  {
+   "script_text": "forty",
+   "probability": 0.0029651913791894913,
+   "start": 25.044,
+   "end": 25.264,
+   "line": "b6"
+  },
+  {
+   "script_text": "two",
+   "probability": 0.2623491883277893,
+   "start": 25.264,
+   "end": 25.524,
+   "line": "b6"
+  }
+ ],
+ "requires_listener_review": true,
+ "timings_invented": false,
+ "caption_intervals": 115,
+ "matched_expected_words": 115,
+ "all_script_words_matched": true,
+ "high_confidence_unexpected": [
+  {
+   "word": ".",
+   "start": 3.08,
+   "end": 3.08,
+   "probability": 0.821083128452301,
+   "line": "hook"
+  }
+ ]
+}

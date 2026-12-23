@@ -1,0 +1,421 @@
+{
+ "settings": {
+  "exaggeration": 0.5,
+  "cfg": 0.4,
+  "temperature": 0.75,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 4.4,
+  "verify": true,
+  "tries": 3,
+  "ref": null
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this town, nobody has blinked in 100 years.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.56,
+     "rate": 3.52,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.252
+  },
+  {
+   "id": "g1",
+   "text": "Everyone sleeps with their eyes open.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.89,
+     "rate": 3.18,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.382
+  },
+  {
+   "id": "g2",
+   "text": "Eye drop fountains on every corner.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.333,
+     "dur": 1.61,
+     "rate": 3.72,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.33"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.167,
+     "dur": 1.65,
+     "rate": 3.64,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.167,
+   "tempo": 1.21
+  },
+  {
+   "id": "g3",
+   "text": "The town clock counts the days.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.58,
+     "rate": 3.8,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.159
+  },
+  {
+   "id": "g4",
+   "text": "Even the dog stares at the wall.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.59,
+     "rate": 4.4,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "g5",
+   "text": "Weddings are staring contests.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.41,
+     "rate": 2.84,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.5
+  },
+  {
+   "id": "g6",
+   "text": "Sunglasses need a permit.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.47,
+     "rate": 2.73,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.5
+  },
+  {
+   "id": "they",
+   "text": "They say if anyone blinks, the Statue takes a step.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.81,
+     "rate": 3.57,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.234
+  },
+  {
+   "id": "moved",
+   "text": "We moved in on a Monday and nobody told us the rule.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.31,
+     "rate": 5.18,
+     "tail_cut": false,
+     "rejected": [
+      "rate 5.18 w/s"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.0,
+     "dur": 2.44,
+     "rate": 4.91,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "broke",
+   "text": "I got something in my eye and blinked.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.8,
+     "rate": 4.43,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "crowd",
+   "text": "Nothing happened. But a man fainted. A woman held her baby's eyes open.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.77,
+     "rate": 3.44,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.278
+  },
+  {
+   "id": "school",
+   "text": "At school, nobody sat near me. They called me Blinky.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.06,
+     "rate": 3.27,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.346
+  },
+  {
+   "id": "omen",
+   "text": "Something felt off. Every night, someone sniffled on the hill. And every morning, the Statue was closer.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 4.96,
+     "rate": 3.43,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.284
+  },
+  {
+   "id": "thu",
+   "text": "On Thursday, Pip the baker sneezed. And blinked.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.15,
+     "rate": 2.54,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.5
+  },
+  {
+   "id": "step",
+   "text": "The ground shook. A giant foot came down right on him.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.25,
+     "rate": 3.38,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.302
+  },
+  {
+   "id": "ult",
+   "text": "The town surrounded me. Since you came, the Statue is closer. Tonight, blink in the square. Alone.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 5.15,
+     "rate": 3.3,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.333
+  },
+  {
+   "id": "mid",
+   "text": "At midnight, the hill stood up.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.56,
+     "rate": 3.83,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.148
+  },
+  {
+   "id": "real",
+   "text": "It was huge. Taller than the town hall. It reached for me. I blinked.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.79,
+     "rate": 3.7,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.19
+  },
+  {
+   "id": "reveal",
+   "text": "Then I got it. It only moved when nobody looked. It was never hunting us. It was shy.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 4.55,
+     "rate": 3.96,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.112
+  },
+  {
+   "id": "fix",
+   "text": "So I told the town to blink. All at once. A hundred years of tears.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.067,
+     "dur": 3.35,
+     "rate": 4.48,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.067
+  },
+  {
+   "id": "fin",
+   "text": "The Statue stepped in, set Pip down, and waved.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.111,
+     "dur": 2.81,
+     "rate": 3.21,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.111,
+   "tempo": 1.371
+  },
+  {
+   "id": "epi",
+   "text": "Kids learned eyelids exist. Grandma learned she hated eye drops.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.79,
+     "rate": 2.64,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.5
+  },
+  {
+   "id": "mayor",
+   "text": "And the mayor? He blinked the whole time, behind his sunglasses.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.91,
+     "rate": 3.78,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.164
+  },
+  {
+   "id": "cta",
+   "text": "Like and subscribe. Or blink.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.29,
+     "rate": 2.19,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.5
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.74",
+  "TP": "0.72",
+  "LRA": "2.70"
+ }
+}

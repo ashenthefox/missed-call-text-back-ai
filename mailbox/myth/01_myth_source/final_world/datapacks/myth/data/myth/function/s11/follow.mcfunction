@@ -1,0 +1,13 @@
+execute as @a[tag=ashen,limit=1] run vexbot follow bricklayerr @s
+execute as @a[tag=ashen,limit=1] run vexbot follow MossyJoee @s
+execute as @a[tag=ashen,limit=1] run vexbot follow Fenwickk @s
+execute as @a[tag=ashen,limit=1] run vexbot follow oatmealboyy @s
+execute as @a[tag=ashen,limit=1] run vexbot follow Juniperrrr @s
+execute as @a[tag=ashen,limit=1] run vexbot follow tallulahh @s
+execute as @a[tag=ashen,limit=1] run vexbot follow GrubTheGrub @s
+execute as @a[tag=ashen,limit=1] run vexbot follow LilMinnoww @s
+execute as @a[tag=ashen,limit=1] run vexbot follow Harrowgatee @s
+execute as @a[tag=ashen,limit=1] run vexbot follow ZevOnCaffeine @s
+execute as @a[tag=ashen,limit=1] run vexbot follow Quillonn @s
+execute as @a[tag=ashen,limit=1] run vexbot follow cobblestonn @s
+execute as @a[tag=ashen,limit=1] run vexbot follow SableKnight @s

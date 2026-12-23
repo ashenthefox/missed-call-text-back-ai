@@ -1,0 +1,105 @@
+{
+ "expected_words": 74,
+ "raw_words": 79,
+ "lines": [
+  {
+   "line": "hook",
+   "matched_expected_words": 5,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "answer",
+   "matched_expected_words": 10,
+   "unexpected_raw_words": 1
+  },
+  {
+   "line": "stress",
+   "matched_expected_words": 10,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "tested",
+   "matched_expected_words": 11,
+   "unexpected_raw_words": 1
+  },
+  {
+   "line": "putrid",
+   "matched_expected_words": 10,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "scope",
+   "matched_expected_words": 11,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "cure",
+   "matched_expected_words": 5,
+   "unexpected_raw_words": 1
+  },
+  {
+   "line": "twist",
+   "matched_expected_words": 12,
+   "unexpected_raw_words": 1
+  }
+ ],
+ "unexpected_words": [
+  {
+   "word": "Sorry.",
+   "start": 5.808,
+   "end": 5.928,
+   "probability": 0.3351975381374359,
+   "line": "answer"
+  },
+  {
+   "word": "itself.",
+   "start": 14.696,
+   "end": 14.856,
+   "probability": 0.08590753376483917,
+   "line": "tested"
+  },
+  {
+   "word": "out.",
+   "start": 26.047,
+   "end": 26.107,
+   "probability": 0.16578008234500885,
+   "line": "cure"
+  },
+  {
+   "word": "eyes.",
+   "start": 30.861,
+   "end": 31.101,
+   "probability": 0.06907497346401215,
+   "line": "twist"
+  }
+ ],
+ "low_confidence_matches": [
+  {
+   "script_text": "Doctor",
+   "probability": 0.00954461470246315,
+   "start": 3.038,
+   "end": 3.268,
+   "line": "answer"
+  },
+  {
+   "script_text": "stomach",
+   "probability": 0.02046249434351921,
+   "start": 9.483,
+   "end": 9.803,
+   "line": "stress"
+  },
+  {
+   "script_text": "ulcers.",
+   "probability": 0.035274919122457504,
+   "start": 9.803,
+   "end": 10.443,
+   "line": "stress"
+  }
+ ],
+ "requires_listener_review": true,
+ "timings_invented": false,
+ "caption_intervals": 74,
+ "matched_expected_words": 74,
+ "all_script_words_matched": true,
+ "high_confidence_unexpected": []
+}

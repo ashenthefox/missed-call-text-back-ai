@@ -1,0 +1,7 @@
+You are taking over my Minecraft videos for the channel AshenTheFox. I attached the mace rescue zips. Keep everything private: nothing on GitHub, no public links, never share or publish my cloned voice files.
+
+1. Unzip all parts into /home/claude/rescue. Check every zip against SHA256.txt.
+2. Read 00_READ_FIRST.md, MACE_DEEP_HANDOFF.md, FIXES_TO_ESCAPE_PACK.md, RISKS.md and OWNER_WORDS.md completely.
+3. Tell me in under 10 short lines: what state the Myth episode is in, what is missing, and what you do next. Do not change or publish anything yet.
+4. If the finished episode is not in the zips, rebuild the film rig (MACE_DEEP_HANDOFF section 4) and continue at the first chapter that has no footage. Do it all in one go. Do not send me small steps.
+5. dXON4bNTdmc (Tuffest Player) is finished and scheduled. Never touch it.

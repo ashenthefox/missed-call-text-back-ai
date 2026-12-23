@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hook",
+  "text": "Why are tires black?",
+  "start": 0.4,
+  "end": 1.838,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 2.78
+ },
+ {
+  "id": "answer",
+  "text": "Carbon black, basically soot, makes tires black and tough.",
+  "start": 2.138,
+  "end": 5.429,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 2.73
+ },
+ {
+  "id": "pale",
+  "text": "Natural rubber is off-white, so early tires were white too.",
+  "start": 5.779,
+  "end": 9.414,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 2.75
+ },
+ {
+  "id": "miles",
+  "text": "But pale tires lasted about five thousand miles.",
+  "start": 9.764,
+  "end": 12.639,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 2.78
+ },
+ {
+  "id": "mix",
+  "text": "Mixing in soot boosted wear resistance about tenfold.",
+  "start": 12.989,
+  "end": 15.939,
+  "attempts": 3,
+  "wer": 0.25,
+  "rate": 2.71
+ },
+ {
+  "id": "heat",
+  "text": "It also pulls heat from the tread and blocks sunlight damage.",
+  "start": 16.289,
+  "end": 19.4,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.54
+ },
+ {
+  "id": "share",
+  "text": "Today up to thirty percent of a tire is carbon black.",
+  "start": 19.75,
+  "end": 22.859,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.54
+ },
+ {
+  "id": "twist",
+  "text": "Whitewalls keep a white stripe with no soot in it. Would you drive on white?",
+  "start": 23.209,
+  "end": 27.765,
+  "attempts": 1,
+  "wer": 0.2,
+  "rate": 3.29
+ }
+]

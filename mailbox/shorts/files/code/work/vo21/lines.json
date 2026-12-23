@@ -1,0 +1,62 @@
+[
+ {
+  "id": "hook",
+  "text": "In this town, every time you say sorry, you shrink one inch.",
+  "gap": 0.35
+ },
+ {
+  "id": "rule",
+  "text": "So nobody ever apologizes.",
+  "gap": 0.3
+ },
+ {
+  "id": "tail",
+  "text": "Yesterday, Biscuit stepped on my tail.",
+  "gap": 0.3
+ },
+ {
+  "id": "silent",
+  "text": "I said nothing. He said nothing.",
+  "gap": 0.3
+ },
+ {
+  "id": "juice",
+  "text": "Then I spilled my juice all over him.",
+  "gap": 0.3
+ },
+ {
+  "id": "panic",
+  "text": "I panicked. I whispered, sorry.",
+  "gap": 0.25
+ },
+ {
+  "id": "pop1",
+  "text": "Pop. One inch.",
+  "gap": 0.25
+ },
+ {
+  "id": "his",
+  "text": "He gasped. No, I am so sorry!",
+  "gap": 0.2
+ },
+ {
+  "id": "spiral",
+  "text": "Pop. Pop. Sorry. Pop. Sorry. Pop.",
+  "gap": 0.3
+ },
+ {
+  "id": "tiny",
+  "text": "Now we are the size of a juice box.",
+  "gap": 0.3
+ },
+ {
+  "id": "mayor",
+  "text": "And the mayor? He said sorry four hundred times.",
+  "gap": 0.35
+ },
+ {
+  "id": "pea",
+  "text": "He lives in a peanut shell.",
+  "gap": 0.2
+ }
+]

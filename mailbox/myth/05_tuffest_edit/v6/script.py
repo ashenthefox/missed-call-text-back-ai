@@ -1,0 +1,21 @@
+# caption chunks: key -> [(spoken words in chunk, caption)]
+C=dict(
+h1=[(5,"ok so there's 40 people"),(5,"on my head right now")],
+h2=[(6,"and i did this to myself")],
+g1=[(5,"it started with one guy")],
+g2=[(4,"one bot, named wemmbu")],
+g3=[(5,"i had 83 totems"),(5,"how bad could it be")],
+r1=[(3,"yeah i'm leaving")],
+r2=[(4,"so i called somebody")],
+w1=[(4,"who is this guy")],
+w2=[(1,"oh")],
+s1=[(2,"so obviously"),(4,"i spawned 40 more")],
+s2=[(5,"why did i do that")],
+t1=[(5,"ok they've all got totems")],
+t2=[(2,"not anymore")],
+k1=[(4,"he's not even trying")],
+k2=[(6,"i'm in creative by the way"),(2,"ignore that")],
+k3=[(3,"he got garfield")],
+e1=[(2,"40 kills"),(3,"i got zero")],
+e2=[(1,"anyway"),(4,"i'm minecraft's tuffest player")],
+e3=[(6,"why is he looking at me")])

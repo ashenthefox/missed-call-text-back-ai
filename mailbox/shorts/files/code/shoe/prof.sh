@@ -1,0 +1,1 @@
+cd /home/claude/shoe; for cfg in "540 960 4" "720 1280 3" "720 1280 4"; do /home/claude/work/venv/bin/python -I shoefox.py stills $cfg S5b:.30,.32,.34 S3b:.5,.53,.56 2>&1 | grep STILL | awk -v c="$cfg" '{print c, $2, $3, $NF}'; for x in S5b_032 S3b_053; do cp st/$x.jpg "st/P_$(echo $cfg|tr ' ' '_')_$x.jpg"; done; done

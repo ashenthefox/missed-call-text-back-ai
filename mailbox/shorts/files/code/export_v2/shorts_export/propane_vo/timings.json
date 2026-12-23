@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hook",
+  "text": "Why does a tank of propane smell like rotten eggs when propane itself has no smell at all?",
+  "start": 0.05,
+  "end": 4.887,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.72
+ },
+ {
+  "id": "b1",
+  "text": "Well, the smell is not natural, because propane companies add one sulfur chemical called ethyl mercaptan.",
+  "start": 5.237,
+  "end": 10.507,
+  "attempts": 1,
+  "wer": 0.125,
+  "rate": 3.04
+ },
+ {
+  "id": "b2",
+  "text": "Without it, a leaking tank would fill a room with a gas you could never notice.",
+  "start": 10.807,
+  "end": 14.44,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.4
+ },
+ {
+  "id": "b3",
+  "text": "People describe the added smell as rotten eggs, rotten cabbage, or even skunk.",
+  "start": 14.74,
+  "end": 19.11,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 2.97
+ },
+ {
+  "id": "b4",
+  "text": "That strong smell is a warning, so you can catch a leak before it becomes dangerous.",
+  "start": 19.41,
+  "end": 23.557,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.86
+ },
+ {
+  "id": "end",
+  "text": "So the stink is not a flaw, it is a safety feature.",
+  "start": 23.857,
+  "end": 26.977,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.85
+ }
+]

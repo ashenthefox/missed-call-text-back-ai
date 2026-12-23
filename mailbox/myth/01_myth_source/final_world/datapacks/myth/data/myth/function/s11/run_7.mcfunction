@@ -1,0 +1,3 @@
+execute at Tibaltt run particle minecraft:large_smoke ~ ~1 ~ 0.4 0.8 0.4 0.02 80
+vexbot kill Tibaltt
+tellraw @a {translate:"multiplayer.player.left",with:["Tibaltt"],color:"yellow"}

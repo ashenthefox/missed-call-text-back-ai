@@ -1,0 +1,92 @@
+[
+ {
+  "id": "hook",
+  "text": "Blue. Real ice caves glow blue, and nobody painted them.",
+  "gap": 0.35,
+  "phrases": [
+   "Blue.",
+   "Real ice caves glow blue,",
+   "and nobody painted them."
+  ]
+ },
+ {
+  "id": "b1",
+  "text": "Minecraft just added ice caves, but the real ones have a better secret.",
+  "gap": 0.3,
+  "phrases": [
+   "Minecraft just added ice caves,",
+   "but the real ones",
+   "have a better secret."
+  ]
+ },
+ {
+  "id": "b2",
+  "text": "Snow is white because it is full of tiny air bubbles that bounce every color back at you.",
+  "gap": 0.3,
+  "phrases": [
+   "Snow is white",
+   "because it is full of tiny air bubbles",
+   "that bounce every color back at you."
+  ]
+ },
+ {
+  "id": "b3",
+  "text": "In a glacier, the weight of new snow squeezes those bubbles out.",
+  "gap": 0.3,
+  "phrases": [
+   "In a glacier,",
+   "the weight of new snow",
+   "squeezes those bubbles out."
+  ]
+ },
+ {
+  "id": "b4",
+  "text": "Now light travels deep into the ice, and the ice soaks up the red end of the rainbow.",
+  "gap": 0.3,
+  "phrases": [
+   "Now light travels deep into the ice,",
+   "and the ice soaks up",
+   "the red end of the rainbow."
+  ]
+ },
+ {
+  "id": "b5",
+  "text": "Only blue makes it back to your eyes.",
+  "gap": 0.3,
+  "phrases": [
+   "Only blue",
+   "makes it back to your eyes."
+  ]
+ },
+ {
+  "id": "b6",
+  "text": "The biggest ice cave on Earth, in Austria, stretches forty two kilometers, but only the first kilometer is ice.",
+  "gap": 0.3,
+  "phrases": [
+   "The biggest ice cave on Earth,",
+   "in Austria,",
+   "stretches forty two kilometers,",
+   "but only the first kilometer is ice."
+  ]
+ },
+ {
+  "id": "b7",
+  "text": "And in Iceland, glacier caves usually last just one winter.",
+  "gap": 0.3,
+  "phrases": [
+   "And in Iceland,",
+   "glacier caves usually last",
+   "just one winter."
+  ]
+ },
+ {
+  "id": "end",
+  "text": "That is why real ice caves glow",
+  "gap": 0.3,
+  "phrases": [
+   "That is why",
+   "real ice caves",
+   "glow"
+  ]
+ }
+]

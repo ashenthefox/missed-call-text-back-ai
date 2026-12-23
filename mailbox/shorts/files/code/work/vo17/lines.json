@@ -1,0 +1,42 @@
+[
+ {
+  "id": "hook",
+  "text": "He drank bacteria on purpose.",
+  "gap": 1.1
+ },
+ {
+  "id": "answer",
+  "text": "Doctor Barry Marshall swallowed a broth full of Helicobacter pylori.",
+  "gap": 1.1
+ },
+ {
+  "id": "stress",
+  "text": "Doctors then believed stress and bad diet caused stomach ulcers.",
+  "gap": 1.1
+ },
+ {
+  "id": "tested",
+  "text": "Nobody believed his bacteria theory, so he tested it on himself.",
+  "gap": 1.1
+ },
+ {
+  "id": "putrid",
+  "text": "Within days his breath turned putrid, and he started vomiting.",
+  "gap": 1.1
+ },
+ {
+  "id": "scope",
+  "text": "Then a scope showed his stomach was badly inflamed with gastritis.",
+  "gap": 1.1
+ },
+ {
+  "id": "cure",
+  "text": "He cured himself with antibiotics.",
+  "gap": 1.1
+ },
+ {
+  "id": "twist",
+  "text": "He never asked permission. Two decades later, he won a Nobel Prize.",
+  "gap": 0
+ }
+]

@@ -1,0 +1,22 @@
+function myth:peace
+execute if entity Halricc run function myth:s11/run_0
+execute if entity xBrannoc run function myth:s11/run_1
+execute if entity Osmund77 run function myth:s11/run_2
+execute if entity WulfWasHere run function myth:s11/run_3
+execute if entity Dorrinn run function myth:s11/run_4
+execute if entity TheGrimsby run function myth:s11/run_5
+execute if entity Cadocc run function myth:s11/run_6
+execute if entity Tibaltt run function myth:s11/run_7
+execute if entity Kestrel99x run function myth:s11/run_8
+execute if entity Morwickk run function myth:s11/run_9
+execute if entity EdricPvPs run function myth:s11/run_10
+execute if entity Rookseyy run function myth:s11/run_11
+execute if entity Oswinn run function myth:s11/run_12
+execute if entity Beorhtt run function myth:s11/run_13
+execute if entity TallGarth run function myth:s11/run_14
+execute if entity WickedWill run function myth:s11/run_15
+execute if entity Harkness_ run function myth:s11/run_16
+execute if entity Dunstann run function myth:s11/run_17
+execute if entity Emerricc run function myth:s11/run_18
+execute if entity Percivull run function myth:s11/run_19
+loot spawn -481.5 92.2 -50.5 loot myth:wings

@@ -1,0 +1,77 @@
+[
+ {
+  "id": "hook",
+  "text": "Every New Year's Eve, people hide under a table, and eat twelve grapes.",
+  "gap": 0.3,
+  "phrases": [
+   "Every New Year's Eve, people hide under a table,",
+   "and eat twelve grapes."
+  ]
+ },
+ {
+  "id": "b1",
+  "text": "One grape for every bell.",
+  "gap": 0.35,
+  "phrases": [
+   "One grape for every bell."
+  ]
+ },
+ {
+  "id": "b2",
+  "text": "In Spain, it's for good luck.",
+  "gap": 0.25,
+  "phrases": [
+   "In Spain, it's for good luck."
+  ]
+ },
+ {
+  "id": "b3",
+  "text": "Farmers with way too many grapes helped it spread.",
+  "gap": 0.3,
+  "phrases": [
+   "Farmers with way too many grapes",
+   "helped it spread."
+  ]
+ },
+ {
+  "id": "b4",
+  "text": "The table part? That's for love.",
+  "gap": 0.35,
+  "phrases": [
+   "The table part? That's for love."
+  ]
+ },
+ {
+  "id": "b5",
+  "text": "The Philippines does twelve round fruits.",
+  "gap": 0.25,
+  "phrases": [
+   "The Philippines does twelve round fruits."
+  ]
+ },
+ {
+  "id": "b6",
+  "text": "Colombians run around with a suitcase.",
+  "gap": 0.25,
+  "phrases": [
+   "Colombians run around with a suitcase."
+  ]
+ },
+ {
+  "id": "b7",
+  "text": "And Danes jump off chairs.",
+  "gap": 0.4,
+  "phrases": [
+   "And Danes jump off chairs."
+  ]
+ },
+ {
+  "id": "end",
+  "text": "So this year, just do everything.",
+  "gap": 0.2,
+  "phrases": [
+   "So this year,",
+   "just do everything."
+  ]
+ }
+]

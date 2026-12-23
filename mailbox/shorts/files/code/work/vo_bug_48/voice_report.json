@@ -1,0 +1,204 @@
+{
+ "settings": {
+  "exaggeration": 0.55,
+  "cfg": 0.5,
+  "temperature": 0.75,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 3.6,
+  "verify": true,
+  "tries": 3,
+  "ref": "/home/claude/work/voice/ashen_ref.wav"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "The first computer bug was a real bug.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.37,
+     "rate": 3.38,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.067
+  },
+  {
+   "id": "a1",
+   "text": "September, nineteen forty-seven. Harvard's giant Mark Two computer kept failing.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.1,
+     "dur": 4.35,
+     "rate": 2.3,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.1,
+   "tempo": 1.4
+  },
+  {
+   "id": "a2",
+   "text": "Engineers traced the fault to relay seventy.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.286,
+     "dur": 2.27,
+     "rate": 3.08,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.29"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.143,
+     "dur": 2.52,
+     "rate": 2.78,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.143,
+   "tempo": 1.296
+  },
+  {
+   "id": "a3",
+   "text": "Inside the relay: a moth.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.73,
+     "rate": 2.89,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.246
+  },
+  {
+   "id": "a4",
+   "text": "They pulled it out and taped it into the logbook.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.17,
+     "rate": 4.62,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "a5",
+   "text": "Then they wrote, first actual case of bug being found.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.1,
+     "dur": 3.07,
+     "rate": 3.26,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.1,
+   "tempo": 1.105
+  },
+  {
+   "id": "a6",
+   "text": "Actual? Because engineers already called faults bugs.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.143,
+     "dur": 3.27,
+     "rate": 2.14,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.143,
+   "tempo": 1.4
+  },
+  {
+   "id": "a7",
+   "text": "Thomas Edison used the word back in eighteen seventy-eight.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.77,
+     "rate": 3.25,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.108
+  },
+  {
+   "id": "a8",
+   "text": "So the moth didn't invent the word. It made the joke real.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.37,
+     "rate": 3.56,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "a9",
+   "text": "The page is now kept by the Smithsonian.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.125,
+     "dur": 1.71,
+     "rate": 4.68,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.125,
+   "tempo": 0.93
+  },
+  {
+   "id": "end",
+   "text": "So next time your code breaks, at least it probably isn't a moth.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.071,
+     "dur": 3.67,
+     "rate": 3.55,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.071
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.62",
+  "TP": "0.32",
+  "LRA": "1.40"
+ }
+}

@@ -1,0 +1,1113 @@
+## 3.3.44+mc1.21.11 2026-12-21
+VEXBOT 3.3.44
+
+NEW
+Added /vexbot settings deathsound <sound> - The Death Sound Can Be Any Minecraft Sound (It Was Only The Wither Sound)
+Added /vexbot settings deathsoundpitch <0-1> - Each Death Sound Gets A Slightly Random Pitch
+Added /vexbot settings crowdnametags on|off - Turns The Names Over Crowd Members On And Off
+Added /vexbot crowd renderall on|off - Sends You Every Crowd Member At Any Distance Instead Of Just The Ones Around You
+Added /vexbot givekitrestock <kit> [player] [amount] - Gives The Kit Restock Potion Of A Kit
+
+BOTS
+Bots Break Enemy TNT Minecarts Before They Go Off
+Bots No Longer Crit While They Have Slow Falling
+
+PAPER
+Bots Work With Login Plugins Like AuthMe, LoginSecurity And LibreLogin, VexAuthFix Is No Longer Needed (They Were Invulnerable And Could Not Deal Damage)
+
+FIXES
+Fixed Crowd Members Not Falling When You Break The Blocks Under Them
+Fixed Crowd Members Floating Over The Void (They Fall Into It Now)
+Fixed Crowd Members Falling Slowly (They Fall At Normal Speed Now)
+## 3.3.37+mc1.21.11 2026-12-20
+VEXBOT 3.3.37
+
+FIXES
+Fixed Crowd Emotes Kicking Players On 26.3 And 26.4 (Cheer, Punch, Wave, Salute And Crowd Members Swinging All Caused A Packet Error)
+Fixed /vexbot when Numbers - A New Trigger Takes The Lowest Free Number, So It Starts At #1 Again After /vexbot when clear (It Kept Counting Up)
+Fixed Bots In The End Jumping Into The Void To Reach A Target In Another Dimension (They Ignore Targets In Other Dimensions Now)
+
+NAMES
+Added GHOSTDA9IL To The Bot Name Pool
+## 3.3.36+mc1.21.11 2026-12-19
+VEXBOT 3.3.36
+
+GRADIENT MASS SPAWN
+/vexbot gradientmassspawn <block> <count> [team|none] [kit|randomgear|none] [radius]
+Spawns Fighting VexBots On Every Loaded Block Of The Type You Pick
+One Bot Per Block, Spread Over The Whole Area
+Only On Blocks With Room Above Them
+Searches 128 Blocks Around You By Default (8 To 512)
+Uses The Team's Name Pool When It Has One
+## 3.3.35+mc1.21.11 2026-12-19
+VEXBOT 3.3.35
+
+SWORD PVP REWRITE
+Bots Now Fight With Every Technique From The Melee Guide
+Nothing Is A Chance Roll Anymore, Bots Read The Fight
+Sprint Works Like A Real Player (A Sprint Hit Spends It, A W Tap Or S Tap Brings It Back)
+W Tapping, S Tapping, Jump Crits, Lunge Crits And Sprint Crits
+Deflections, S Tap Deflections And Reverse Deflections
+Punish Crits, Chained Punish Crits, Double Crits And Passthroughs
+Jump Resets On Hits They Can Predict
+Flyouts, Momentum Before A Trade And Baits
+Uppercuts, Lunges, Hops And Hop Crits
+Delayed Sprint Hits Against Jump Resetters
+Sprint Sweeps, Weak Hits And High Ping Play
+Never Knocks Back A Falling Target
+jumpresetchance And counterstunchance Are On Or Off Now (0 Is Off)
+
+DIFFICULTY
+Difficulty Now Decides Which Techniques A Bot Knows
+Easy Holds W And Swings Late
+Medium W Taps And Crits
+Hard Spaces, Deflects, Punish Crits, Lunges And Flies Out
+Expert Jump Resets, Double Crits, Baits And Sprint Crits
+Perfect Adds Sprint Sweeps, Weak Hits, Hop Crits And No Reaction Time
+
+SMP SHIELD AND AXE
+Bots Time Their Shield Instead Of Raising It After Being Hit
+Long Shield When You Wait For It To Drop
+Shield Bait When You Hold Your Swing
+Shield, Jump, Late Crit To Open A Trade
+Opens Trades With The Axe When It Hits Harder Than The Sword
+Cooldown Trick Into A Stun, Then A Crit
+Hits You Before Your Shield Is Fully Up
+Side Steps A Held Shield When It Has No Axe
+Axe Bait After Three Blocked Hits
+
+MENDING AND POTIONS
+Bots Mend To A Number And Take Each Piece Off When It Gets There
+Armor Goes Back On When You Come Close
+Mends The Shield When It Is Low
+Double Pot When Low
+Leaves The Trade When You Pot Up
+No Ground Webs On Players With Weaving
+
+WHEN TRIGGERS
+/vexbot when list Now Shows How Often Each Trigger Ran, Failed And Its Last Error
+A Trigger
+## 3.3.29+mc1.21.11 2026-12-18
+VEXBOT 3.3.29
+CROWDS
+/vexbot crowdspawn <count> [pos] [radius] [kit <kit>]
+Crowds Of Millions That Barely Cost A Tick
+No Size Cap, They Grow Until The Server's Memory Is Full (59.6 Million In Testing)
+Crowd Members Are Not Real Bots, They Cannot Fight
+/vexbot crowd <crowd> goto | follow | path | wander | stop | tp
+/vexbot crowd list
+/vexbot crowd clear
+You See The Whole Crowd Now, Not A Small Circle Around You
+/vexbot crowd maxvisible <n> (Default 4000)
+CROWD PLANNER
+/vexbot crowd planner
+Solid Lines Instead Of Particles, Only You See Them
+A White Marker Shows Where Your Next Click Lands
+Shapes: Box, Circle, Polygon And Line
+Sneak And Right Click To Switch Shape
+/vexbot crowd shape <box|circle|polygon|line> [width]
+/vexbot crowd shape undo
+/vexbot crowd shape clear
+Width Makes Hollow Squares And Rings
+/vexbot crowd fill [spacing] [kit]
+Fills Stands, Stairs And Slabs Row By Row
+CROWD LOOKS
+/vexbot crowd <crowd> kit <kit>
+/vexbot crowd <crowd> armor <none|leather|chainmail|copper|iron|golden|diamond|netherite>
+/vexbot crowd <crowd> hold <item>
+/vexbot crowd <crowd> offhand <item>
+/vexbot crowd <crowd> skin <names|online|default>
+Crowd Members Are Named After Their Skin
+No Skin Set Gives Them Steve, Alex, Zuri, Ari, Efe, Kai, Makena, Noor Or Sunny
+Spawn A Crowd With No Kit And They Wear Nothing (It Was Iron Armor And A Sword)
+/vexbot crowd <crowd> speed <blocks per second>
+CROWD ORDERS
+/vexbot crowd <crowd> formation <blob|square|line|wall|column|wedge|circle|ring> [spacing]
+/vexbot crowd <crowd> march <pos> [formation]
+/vexbot crowd <crowd> charge <player>
+/vexbot crowd <crowd> holdline [north|south|east|west|<player>]
+/vexbot crowd <crowd> shields up|down
+/vexbot crowd <crowd> look <player> | here | north | south | east | west | random | walking
+CROWD EMOTES
+Hop, Sneak, 
+## 3.3.16+mc1.21.11 2026-12-12
+VEXBOT 3.3.16
+
+UPDATE FROM INSIDE THE GAME
+A Notification Shows up in the Bottom Right Corner when a New VexBot Version is out
+Click Download, and Restart your game
+View What's new in the settings page and if there is a new version
+
+NEW SETTINGS SCREEN
+Same Dark Design As The Control Panel
+Every Setting Is A Card With A Switch, Plus And Minus Or Back And Next
+Search Bar
+Hover over a setting and it will  give a Mini Description
+Smooth Rounded Corners On Every Switch And Button
+The Control Panel Is The Same Size As The Settings
+Buttons Click Like Minecraft's Own Menus
+
+GOAT HORNS
+One Team Can Answer Several Goat Horns, Each With Its Own Formation
+Ponder Can Call Them Into A Square And Sing Into A Circle
+Blow The Same Horn Again To Stand Them Down
+
+FIXES
+Control Panel Buttons Work Again On 26.3 And 26.4
+Typing Works In The Control Panel And Settings On 26.2, 26.3 And 26.4
+Bots No Longer Join With A BOT Tag When Tags Are Off
+New VexBot 3.3 Logo instead of v3
+## 3.3.0+mc1.21.11 2026-12-11
+VEXBOT 3.3
+
+THE COMBAT REWORK
+
+SUPPORT FOR 26.4 AND 1.21.10
+Fabric And Paper On 1.21.10, 1.21.11, 26.1.2, 26.2, 26.3 And 26.4
+
+MACE PVP
+Mace Bots Spend Much Less Time On The Ground (21% Of The Fight, It Was 32%)
+Bots Go Up With You Instead Of Waiting On The Floor
+Wind Charges Stay On The Hotbar
+Faster Wind Charge Mace Combos
+No More Standing Still Waiting For A Pearl Catch
+New Technique: Double Pop (Spear Then Mace On The Way Down)
+New Technique: SpearMaceSwap (Spear Reach, Mace Damage)
+Diagonal Pearl Catch (/vexbot settings diagonalpearlcatch)
+
+SWORD PVP
+Full Vanilla Reach On Every Difficulty
+Bots Go For Crits First
+Bots No Longer Walk Up To You With A Golden Apple Out
+Eat In Their Reach And They Hit You
+Bots No Longer Hit You With Their Golden Apple
+
+RIPTIDE UNDERWATER
+/vexbot settings riptideunderwater (On By Default)
+Bots Riptide Through Water Instead Of Swimming
+70 Block Lake Crossed In 1.8s (It Was 20.6s)
+
+RESTOCKING
+Restocking Happens In Front Of You, No More Magic Shulkers
+Bots Break The Shulker And Ender Chest Like A Player And Pick Them Up
+Knock A Bot Away Mid Restock And It Has To Walk Back
+Bots Bridge Across The Void To Whoever They Chase
+/vexbot forcerestock <bot> [shulker|echest]
+
+NEW CONTROL PANEL
+/vexbot controlpanel Opens A Full Screen When You Have VexBot Installed
+Home, Spawn, Bots, Kits, Teams And Commands Tabs
+Everything Is A Click
+Send A Team Anywhere, Pick The Spot On A Map
+
+ARMIES
+Happy Ghast Airlift
+Boat Convoys
+Horse Cavalry (Bots Put On Their Horse Armor)
+Archers Shoot Down Ghasts And Mounts
+/vexbot team <team> raid <from> <to> [tnt]
+/vexbot bodyguard <bot> <player>
+/vexbot team <team> usepotion <effect>
+/vexbot team <team> dimensiongoto nether|overworld|end (They Build The Portal If They Have To)
+/vexbot team <team> shoot <player|x y z> (Firi
+## 3.2.34+mc1.21.11 2026-12-05
+@Pre-Releases
+
+VEXBOT 3.2.34
+
+@Pre-Releases
+
+VEXBOT 3.2.34
+
+PERFORMANCE
+Big Performance Update For Huge Armies And FFAs
+Bots Fight Exactly The Same
+Faster Mace Dive Prediction In Big Fights
+Bots No Longer Get Sent Sounds And Particles They Can't See
+Faster Team Lookups For Big Armies
+
+20tps
+
+APPLY TO TEST VEXBOT
+mods.icondice.org/tierlab/apply
+Put Your Minecraft Name, Discord Name And Proof Of Your Tier
+Get Approved And You're Added To The Testers Discord Channel
+
+NO-LAG
+Time for the ht1 pvp era 
+## 3.2.31+mc1.21.11 2026-12-04
+@Pre-Releases 
+
+VEXBOT 3.2.31
+
+Bug fixes for tier test map
+## 3.2.30+mc1.21.11 2026-12-04
+@Pre-Releases
+
+VEXBOT 3.2.30
+
+20 TPS WITH 1000 BOTS
+1000 Bot Army On One Player Now Runs At 20 TPS (It Was 10)
+1000 Bots On 4 Players Runs At 19-20 TPS (It Was 7.5)
+1000 Bot FFA Runs At 19-20 TPS
+
+NEW LAG MINIMIZER
+When The Server Lags, Bots Nobody Is Fighting Think Less Often
+Bots In A Fight Are Never Slowed
+Always On, Does Nothing While The Server Keeps Up
+/vexbot settings lagminimizer shows what it is doing
+
+MASSIVE CART PVP OVERHAUL
+X-Bow Carts More Than Twice As Fast
+Double X-Bow Carts
+Bow Carts Don't Miss Anymore
+Smart Is Now The Only Cart Mode, Your Gear Picks The Cart
+/vexbot difficulty instacart (New Difficulty Knob)
+Bots Move Or Stay After An Insta-Cart Depending On Health
+Cart Bots Loot Their Kills And Restock From Them
+
+MACE IMPROVEMENTS
+Mace Bots Now Go In The Air First
+Bots Stop Eating Mid-Air To Smash You (A Hit Beats A Bite)
+Much Better Mace Dive Prediction (Shield Blocks 88% Of Mace Hits, It Was 77%)
+Bots Stand And Block A Mace Dive Instead Of Running
+No Shield? They Hold Their Spear Out At You
+Ground Spear Dash
+The Spear Now Shows In The Spear Mace Dash
+
+SWORD PVP
+More Sword Combos
+SMP Bots Stay Out Of Lava
+
+OTHER NEW STUFF
+Every Bot Gets Its Skin, Even In A Mass Spawn
+Maps Can Bring Their Own Team Skins (vexbot_teamskins in the world folder)
+Bots Are Hidden From The Locator Bar By Default
+/vexbot settings botlocatorbar on to show them again
+VexBot Tells You When A New Version Is On Modrinth
+Mass Spawn Works On Hills (No More Suffocating Bots)
+
+FIXES
+Shields Now Show Raised In The Main Hand
+No More Double "Left The Game" Messages
+Control Panel Can Lower Numbers Again
+/vexbot randomgearconfig Now Works For Teams
+botdontleave Now Saves Bots In Singleplayer
+Team Hide And Surround Fixes
+## 3.2.5+mc1.21.11 2026-11-18
+
+VEXBOT 3.2.5 ON MODRINTH 
+
+
+MASSIVE SPEAR MACE IMPROVEMENTS
+
+More Spear Dashing
+Stun Slams 2-5 Tick (difficulty)
+Much Better Spear Mace Logic
+
+FIXED A GENRATIONAL BUG
+Golden Apple Eating Would Not Work And Would Force Eat After 2s
+
+Fixed /vexbot settings disconnection linked to the gui 
+
+## 3.2.0+mc1.21.11 2026-11-14
+NEW PATHFINDING (VEXNAV)
+/vexbot settings vexnav (On By Default)
+Bots Route Around Walls, Webs, Lava And Fire Instead Of Running Into Them
+Climbs Ladders, Vines And Scaffolding, Any Height
+Jumps 1-3 Block Gaps And Crouches On Ledges Over Lava
+Opens Doors And Fence Gates, Iron Doors With Their Button, Lever Or Plate
+Chasing Bots No Longer Sprint-Jump Into Lava
+
+NEW SETTINGS SCREEN
+/vexbot settings
+Categories, Search And Switches Instead Of A Wall Of Panes
+Full Screen With VexBot Installed, A Built-In Form For Players Without It
+/vexbot settings chest for the old menu
+
+VOICE LINES (YOUR OWN AUDIO)
+/vexbot settings voicelines on
+Drop .ogg Files In The vexbot_voicelines Folder (spawn, fight, kill, death, totem_pop, heal)
+Bots Play Them From Where They Stand, Quieter As You Walk Away
+Players Need No Mod, They Get The Clips As A Resource Pack
+/vexbot voicelines reload after adding clips
+/vexbot settings voicelinedistance <blocks> / voicelinevolume <percent>
+
+NEW TEAM COMMANDS
+/vexbot team <team> mine <x1 y1 z1> <x2 y2 z2> to dig out an area
+/vexbot team <team> spawn [name] [x y z] [kit] to spawn a bot straight onto a team
+/vexbot team <team> effect <effect> <seconds> [level] to give the whole team a potion effect
+/vexbot team <team> randomkit <kit> <kit> ... to give everyone one of the kits at random
+/vexbot randomkit <player> <kit> <kit> ... for a single player or bot
+Team Goto Now Works While The Team Is Following Someone
+Teams Marching Into A Formation Stand In It Instead Of Jumping
+
+NULL SYSTEM REWORK
+Everything Null Is Now Under /vexbot null
+/vexbot null portalspawn <pos> <count> sends soldiers out of one portal, one at a time
+Big Waves No Longer Freeze The Server
+
+NEW SETTINGS & COMMANDS
+/vexbot settings riptidechase (On By Default): Riptide Trident Bots Launch After Yo
+## 3.1.15+mc1.21.11 2026-10-25
+RANDOM KITS
+/vexbot team <team> randomkit <kits...>
+/vexbot randomkit <player> <kits...>
+
+SUPPORT FOR ORBITAL STRIKE
+
+FIXES
+Better Performance
+Fixed water bucket cluch - bots now pick back up the water
+Mass spawned bots die instantly on the ground
+/vexbot team <team> spawn <name> <pos> <kit> now spawn straight into a team instead of spawning then joins
+## 3.1.8+mc1.21.11 2026-10-24
+NEW CRYSTAL PVP PRACTICE BOT
+/vexbot cpvppractice [name]
+Stands Still, No Shield, Never Runs Out Of Totems
+Blast Knockback Can't Move It
+
+PANIC WEBBING (Simmilar Stepan's PvP Bot)
+/vexbot settings panicweb on
+Low Bots Web Whoever Chases Them While They Back Off To Heal
+Works Per Team And In The Team Settings Screen Under Traps
+
+KIT UPDATES
+Orbital Strike Rods Now Work After Going Through A Kit
+Bots Fire The New Two-Click Orbital Strike Rods
+Kits No Longer Reset Everyone's Ender Chest
+/vexbot createkit <name> enderchest to save your ender chest with the kit
+/vexbot kitsettings <kit> addenderchest / removeenderchest
+
+SHIELD & HEALING FIXES
+Bot Shields Take 0.25s To Start Blocking, Like A Real Player's
+Bots No Longer Eat With Their Shield Up
+Bots No Longer Mine Cobwebs With Their Shield Up
+Bots Eat Food From Their Offhand
+
+OTHER FIXES
+No More Pearl Catches While The Wind Charge Is On Cooldown
+/vexbot extensions pull works again (new permanent address)
+Stats Use Far Fewer Connections
+## 3.1.0+mc1.21.11 2026-10-19
+VEXBOT 3.1
+
+SUPPORT FOR 26.3
+
+More Accurate Pearl Throws
+/vexbot extensions now works on Paper servers
+/vexbot namepool getid and
+/vexbot namepool import
+/vexbot stunslampractice [name]
+Mass_Spawn With Random Gear
+/vexbot team <team> surround <player> [radius]
+/vexbot language English, Spanish, Portuguese, French, German, Russian, Chinese and Hindi
+Massive Ely-Mace Imporvements
+New Difficluty Knob For Elytra Mace
+Better Elytra Mace Difficulty Scalling
+
+MASSIVE CPVP OVERHAUL (beta)
+Anchor Chains 
+D-Tapping
+New Cpvp Movement System
+Massive Cpvp Logic Overhaul
+/vexbot difficulty crystalpvp
+Mods like ColoredGlowLib no longer kick bots
+Bots no longer pearl onto you while falling
+Bot names keep your capitals
+“Riptide anywhere” stays on its own server
+Bots stay on the locator bar
+Banned bot names stay banned
+Silent also hides horn and kit messages
+No more server freeze when bots spawn.
+A name used before spawns in about 0.03 s instead of 0.6 s.
+60 bots now take 6–7 s with new names, or 0.7 s with names used before (it was 17 s)
+About 40% less work per tick with 250 bots, and the lag spikes are gone.
+VexSim, VexTrial, VexPull and VexShop have 26.3 builds.
+
+NEW VEXBOT CONTROL PANEL
+Control panel (3.0.46): /vexbot controlpanel gives you maps that turn item frames into a screen.
+Frames placed side by side join into one bigger screen.
+Aim to point, left-click to click, mouse wheel to scroll.
+Pages: Bots, Teams, Difficulty, Settings and Live fights.
+## 3.0.14+mc1.21.11 2026-10-05
+
+VEXBOT V3.0.14
+
+Fixed Spawning Issues For Certain Names
+Manual bot control, like Carpet/HeroBot: /vexbot control <bot> uses left right interact etc(beta)
+/vexbot team <name> givekit [kit] and givekitid <kitId>
+/vexbot settings gotomining on|off Stops bots from mining when goto is on
+Smarter Mace-landing totem (holds totem in the main hand when someone is about to mace them)
+Smarter defence against mace dives
+Team target split improvements
+Old team commands work again but are hidden
+/vexbot path and other walking now handle water
+Updates to the telemtry now showing total vexbot ram usage across all servers 
+## 3.0.4+mc1.21.11 2026-10-04
+VEXBOT 3.0.4
+
+MORE FIXES
+
+Updated Bot Accuracy with Carting
+
+Added back horn feature (got accidentally removed)
+## 3.0.3+mc1.21.11 2026-10-03
+VEXBOT 3.0.3
+
+Some More Fixes 
+
+Fixed @The Macers bug 
+## 3.0.1+mc1.21.11 2026-10-03
+VEXBOT 3.0.1
+
+Hotfix For the telemtry
+## 3.0.0+mc1.21.11 2026-10-03
+VEXBOT V3
+
+SO MUCH STUFF WAS ADDED SO HERE ARE THE HIGLIGHTS
+
+20% Percent More Optimised
+Full Live Stats Page 
+Fixed All Extensions
+
+Massive Team System OverHaul
+Massive Cart Overhaul (BETA)
+The bots now predict when someone is landing a mace hit on them and hold out their totem
+Super Smart Reager Algorythm
+Much Better Web Logic
+Better PvP In Water
+Goto crosses lakes and rivers
+Orbital Strike Cannon and Orbital+ support
+Bounty Sim V3: no more random hunters, bounties after killing bots, or hunters returning after a reset.
+Doblockexplosion makes explosions hurt without breaking blocks.
+/vexbot discord
+Null portal: new soldier, captain and commander names and kits, and spoke can lead
+
+BETTER NAME POOLS
+
+MASSIVE PVP OVERHAUL ALL-ROUND
+
+TRAILER AND YOUTUBE CHANNEL COMING SOON
+## 2.2.24+mc1.21.11 2026-09-05
+VEXBOT 2.2.24
+
+Fixed Masspawn Enderchest Issues
+/vexbot spawnarea here 20
+/vexbot spawnarea set 202 80 202 238 82 238
+/vexbot spawnarea show
+/vexbot spawnarea clear
+
+Sqaure, Circle, Heaxagon and wall Formations
+
+Shop System ON VEXSHOP NEW EXTENSION
+
+TeamGoto Fixes Etc
+/vexbot look + /vexbot teamlook 
+## 2.2.18+mc1.21.11 2026-08-29
+VEXBOT 2.2.18
+
+/vexbot teamgoto <team> <x y z|player>
+/vexbot goto
+/vexbot nullportalconfig — rank chances + per-rank kit codes
+/vexbot settings gamelogs <detailed|brief|simple>
+
+THE GOTO MINES TO THE TARGETS IF NEEDED
+
+/vexbot teamskin <team> <skin> add skin files in vexbot_teamskins
+/vexbot namepool and teamnamepool add name pools in vexbot_namepools
+GUIDE ON HOW TO CREATE NAME POOLS coming in 5mins on the wiki
+
+
+The 50 Bot Issue Fixed
+Name Pre-Checking
+Bots Stop Spinning In Circles When Being Maced
+Sword PvP Chase Logic Imporved
+Massive Regear Improvement
+Null OverHaul
+Elytra Spear Flying Improvement 
+## 2.2.7+mc1.21.11 2026-08-27
+
+VEXBOT 2.2.7
+
+Path System Fixes
+Bot Respawn Fixes
+
+PAPER SERVER VERSION COMING SOON 
+
+## 2.2.4+mc1.21.11 2026-08-24
+VEXBOT 2.2.4
+
+MASSIVE OPTIMISATION IMPROVEMENT
+
+LESS LAG
+
+A FULL PATH SYSTEM LIKE PVPBOT
+
+LESS BOT GHOSTING
+
+MORE ORGANISED COMBAT SCHEDULER 
+
+## 2.2.1+mc1.21.11 2026-08-20
+VEXBOT 2.2.1
+
+MASSIVE PVP OVERHAUL IN MOST GAME MODES
+
+SWORD PVP:
+Much Better Combos
+Much Better Crit Chains
+More Realistic Movemensts
+No Shielding In Combos
+Dosent Only Mirror The Opponent 
+Strafes More
+
+
+CART PVP: (more soon)
+Better Cart Placement
+SMART cart mode improvements
+Cart Defense
+
+
+CRYSTAL PVP: (MUCH MORE IN THE COMING DAYS)
+Smarter Crystal Placement
+Totem Issues Fixed
+Better Cadence
+Better D-Tapping
+Better Hole Fights
+Starts All Fights With An Anchor
+(Crystal is still a bit slow but will be fixed very soon)
+
+INTERNAL:
+
+Combo Detector
+Encounter Detecor
+More Difficulty Knobs 
+
+/vexbot settings botdontleave Makes Bots Not Leave When You Leave (Saves the bots state) 
+## 2.2+mc1.21.11 2026-08-13
+VEXBOT 2.2
+
+ONE MOD, THREE MINECRAFTS - 1.21.11, 26.1.2 AND 26.2
+A JAR PER VERSION - PICK YOURS ABOVE
+
+THE MACE AND SPEAR-MACE GAME, REBUILT
+PEARL CATCHES THAT ACTUALLY LAND
+27 SWITCHABLE TECHNIQUES
+ENDER CHEST REGEARING
+PER-BOT DIFFICULTY AND PLAYSTYLES
+
+AN OPENING THAT LOOKS HUMAN
+NO MORE GRINDING INTO CORNERS
+
+EVERYTHING FROM THE 2.1 PRE-RELEASES, OFFICIAL
+
+FIX
+
+Fixed #280 - Random Chest Loot Issue - cooked beef now respects allowfood, and the new allowarrows turns arrows off
+
+Fixed #287 - Bots do not mend their armour during a fight
+
+Fixed #288 - A bot that wants to mend stands in your face instead of backing off
+
+Fixed #289 - /vexbot nick <realname> stop cannot find a nicked player
+
+Fixed #300 - The settings chest is missing most of the settings
+
+Fixed #301 - Restocking bots empty the shulker and come back with less
+
+Fixed #302 - Bots with their shield up take no damage, no armour wear and no knockback
+
+Fixed #303 - Running out of blocks or XP bottles never sends a bot to restock
+
+Fixed #304 - The head web swings before the weapon is charged
+
+Fixed #305 - Web controllers are not cleared when the bot loses its target
+
+Fixed #318 - Armour breaks mid-fight instead of the bot mending it
+
+Fixed #319 - Mending stops after about 32 bottles with stacks still in the bag
+
+Fixed #320 - Bots never pot up when the potions arrive after the fight started
+
+Fixed #321 - Bots stand still in crystal PvP instead of hitting you at point blank
+
+Fixed #322 - Bots do not glide with the elytra after a pearl catch
+
+Fixed #324 - Wind charges should be a real right-click, cooldown and all
+
+Fixed #330 - The spear dash should be positioning only, never damage
+
+Fixed #331 - Bots throw wind charges into you by accident
+
+Fixed #335 - The windcharge pearl catch only ever threw one charge
+
+Fixed #33
+## 2.1.54+mc1.21.11 2026-08-10
+VEXBOT 2.1.54
+
+First Port To Version 26.1.2 and 26.2
+
+Bots Have Enderchests Now
+
+/vexbot give/getkitid fixes
+/vexbot difficulty player <bot> (specific bot difficltes) @jacobizyt
+/vexbot view <inventory|enderchest> <player> Ender Chest Is Eidtable Here So Thats How You Edit It
+Ender Chests Now Save In Kits And Kit Ids
+/vexbot settings backstab
+
+New Teqniques (More Improvements Soon)
+## 2.1.33 2026-08-08
+VEXBOT 2.1.33
+
+Elytra Spear Fixes Kinda Broken
+More Imporvements To Telemtry 
+## 2.1.31 2026-08-08
+VEXBOT 2.1.31
+
+Restock Fixes And Improvements
+The Vexbot Telemetry System Is Now Being Worked On Again
+Head Web
+/vexbot randomplaystylechances <playstyle> <weight>
+/vexbot randomplaystyle <targets|all>
+/vexbot renamekit <kit> <new name> 
+
+## 2.1.23 2026-08-06
+VEXBOT 2.1.23
+
+Bot (somtimes) Has Reach Issuses Fixed
+/vexbot difficulty elytramace <easy|medium|hard|expert|professional>
+/vexbot settings attackrange <blocks> (Defalts to Vanilla Attack Range)
+/vexbot nick <realname> stop FIXED NICKNAME ISSUES
+
+More Mending Fixes
+
+REDESIGN ON THE WEBISTE
+
+## 2.1.16 2026-08-04
+VEXBOT 2.1.16
+
+### MASSIVE MACE PVP OVERHAUL
+
+/vexbot settings attackrange <blocks>
+/vexbot settings bridgemode <ninja|god|moonwalk> (buggy)
+/vexbot settings nametagcolour <colour>
+/vexbot settings pearlcatchtype <standard|windcharge> (buggy)
+/vexbot givekitid <target> <kitId> now using @selectors 
+/vexbot teamgivekitid <team> <kitId> now using @selectors 
+
+
+
+
+
+## 2.1.0 2026-07-31
+More Improvements
+
+Fixed Bot Attacking With Golden Apple (and others)
+
+First VexBot Addons
+
+Using /vexbot extensions pull <extension-name> (Also You can get the extensions form MODRINTH Buy Normally Downloading It)
+
+
+FIX
+
+Fixed #83 - Better pathfind
+
+Fixed #90 - retreat with elytra and wind charge
+
+Fixed #92 - more difficulty (with editing bots to give them difficulties)
+
+Fixed #104 - /vexbot edit player82 difficulties (edit-settings difficultie)
+
+Fixed #120 - crossbow and bows
+
+Fixed #125 - add smart mending
+
+Fixed #154 - some suggestions
+
+Fixed #156 - more realistic movement
+
+Fixed #160 - being able to edit a bots settings with multiple bots without them being in a team and editing all of them
+
+Fixed #180 - make teamjoin command better
+
+Fixed #182 - /vexbot teamjoin <team> <player/bot's name>
+
+Fixed #200 - XP Bottles/Mending
+
+Fixed #219 - make the bots utilize more items for movement like wind charges and blocks
+
+Fixed #223 - Utilize Wind Charges
+
+Fixed #225 - Make the bot be able to mace properly
+
+Fixed #226 - walking off edges
+
+Fixed #229 - bubble web
+
+Fixed #232 - Bots don't try to avoid cobwebs
+
+Fixed #234 - Bot loses track of sword midfight
+
+Fixed #236 - bots dont swing back or gap
+
+Fixed #237 - whenever they eat they just hold the food and run up to you and stand there
+
+Fixed #239 - /vexbot settings opendoors on/off
+
+Fixed #240 - Massive Sword OverHaul
+
+Fixed #241 - Massive Healing OverHaul
+
+Fixed #242 - Massive Mending OverHaul
+
+Fixed #243 - Bots raid an opponent's placed shulker box
+
+Fixed #244 - /vexbot randomchestloot replace
+
+Fixed #245 - /vexbot ffa - server-wide free-for-all mode
+
+Fixed #246 - /vexbot nullportalspawn
+
+Fixed #247 - /vexbot randomgear and teamrandomgear
+
+Fixed #248 - Kit potions can splash the kit to everyone nearby
+
+Fixed #249 - Bots use t
+## 2.0.2-HOTFIX 2026-07-11
+Fixed All Telemtery Data
+## 2.0.0 2026-07-11
+### **ALL THIS AND SO MUCH MORE**
+
+Fixed #6 - BOT Easy difficulty
+
+Fixed #20 - bot does not know how to swim
+
+Fixed #42 - Diamond smp/smp kit
+
+Fixed #50 - make bots able to rush using their pearl
+
+Fixed #52 - adding a delay setting when the bot switching totems
+
+Fixed #55 - bot targetting system
+
+Fixed #61 - make bot able to do team vs team fight
+
+Fixed #62 - Bow's
+
+Fixed #64 - make the bot mainhand totem when they're anchoring like both totems on both hands when anchoring
+
+Fixed #71 - players dont pick up water
+
+Fixed #72 - no way to edit kits other than deleting them
+
+Fixed #76 - suggestion: add a command to make the bot forcibly look at another player instead of looking to closest
+
+Fixed #78 - kits
+
+Fixed #87 - bots regear with shulker boxes if they have one
+
+Fixed #88 - Easy bot stun slaming
+
+Fixed #94 - swimming
+
+Fixed #96 - Custom Difficulty
+
+Fixed #97 - Shield Combat System (toggeable and judges the difficulty)
+
+Fixed #101 - Major Cart Logic Improvement
+
+Fixed #108 - the bot can spear way farther than usual
+
+Fixed #110 - Bot deals damage via spear lunging even when player is very high in the air.
+
+Fixed #113 - spear
+
+Fixed #117 - hitcrystal and dtap
+
+Fixed #119 - Bot stands still in elytra mace
+
+Fixed #123 - elytra windcharge
+
+Fixed #126 - Shield Combat System
+
+Fixed #127 - cornered
+
+Fixed #130 - bots dont use pearls in cpvp
+
+Fixed #131 - more vexbot commands
+
+Fixed #132 - Bot is sprinting while eating
+
+Fixed #135 - the bots dont really know how to counter against a macer
+
+Fixed #142 - bot trying to shoot a bow/crossbow when he has no arrows
+
+Fixed #150 - Jumping off cliffs and dying.
+
+Fixed #151 - /vexbot mass_spawn doesnt work entered via a command block
+
+Fixed #152 - rarely uses shield and doesnt attack when you hold shield for 1 sec nor does it disable
+
+Fixed
+## 1.8.0 2026-06-08
+More Improvements
+
+X-BOW CARTING
+
+BETTER SWORD PVP
+
+REACTIVE PATHFINDING
+
+LESS LAG
+
+FASTER REACTION
+
+BETTER PERFORMANCE
+
+FIX
+Fixed #12 - Being able to give multiple bot kits without them being in Factions
+
+Fixed #86 - teamtarget system
+
+Fixed #99 - Autotaregt isn't clever.
+
+Fixed #118 - The bot stands still if I stand still.
+
+Fixed #121 - add vexbot givekitall
+
+Fixed #124 - lag when 10+ bots target a player jumping 5-8 blocks up with a wind charge even on latest version
+
+Fixed #136 - bot isnt good at chasing ppl
+
+Fixed #141 - pathfind issue
+
+Fixed #143 - /vexbot difficulty
+
+Fixed #144 - /vexbot should work when entered via a command block
+
+Fixed #146 - Reactive Pathfinding
+
+Fixed #147 - Setting for stun slam
+
+
+## 1.7.0 2026-05-31
+
+Splitbrain is our own in-house design system that moves some of VEXBOT's processes onto a separate thread for much higher efficiency.
+
+As VEXBOT does a large number of calculations every tick, it can be quite heavy on the CPU — Splitbrain makes it significantly less so.
+
+The result: you can now spawn roughly 100 bots simultaneously without lag.
+
+
+More improvements Stability and consistency.
+
+FIX
+
+Fixed #57 - the bot is too ignorant to use the crystals correctly even on the highest difficulty
+
+Fixed #79 - faster stuns
+
+Fixed #81 - cant set team targets
+
+Fixed #91 - Bot target lag
+
+Fixed #93 - Command Block Bot Spawn Failure
+
+Fixed #102 - Bots Are super laggy
+
+Fixed #103 - Bots dont know xbow cart
+
+Fixed #111 - the bot has trouble carting xbow
+
+Fixed #112 - cant have over 50 bots on a single team
+
+Fixed #115 - Improvements and problems \\ CPvP
+
+Fixed #122 - stun slam
+
+Fixed #129 - bot place obsidian through walls
+
+Fixed #133 - more aggressive elytra macing
+
+Fixed #134 - Bot places obsidian though the walls
+
+Fixed #139 - Sheild Disable (Changes-Per difficulty)
+## 1.6.1 2026-05-23
+Fixed the /vexbot givekit command not working
+## 1.6.0 2026-05-22
+VexBot 1.6 (finaly) - 1.7 coming soon
+
+Crystal PvP - Cart PvP
+
+This update will include major improvements to crystal pvp and cart pvp.
+
+FIX
+
+Fixed #40 - Crystal PvP needs to be improved all around
+
+Fixed #53 - cpvp kit bugs
+
+Fixed #74 - Make Pearl catch more accurate
+
+Fixed #75 - low ground pathfinding (Crystal PvP)
+
+Fixed #81 - players on team
+
+Fixed #83 - when alot of bots target a player if the player goes too high up or too low the bot would freezes
+
+Fixed #85 - the bot can mace you through slow falling
+
+Fixed #86 - actual issue now besides open sourcing the project but macing/hitting thru walls
+
+Fixed #102 - Difficulties don't mean anything.
+
+Fixed #107 - Internal Exception: io.netty.handler.codec.EncoderException: Failed to encode packet 'clientbound/minecraft:level_particles'
+
+Fixed #108 - when the bot runns at me, it randomly does a 360, canceling its momentum (it is no way near me and messes my mace hits up)
+
+Fixed #111 - Make pathfinding look more natural
+
+Fixed #116 - hitting through walls
+
+## 1.5 2026-05-11
+VexBot 1.5 Mega PvP!
+
+Team system overhaul.
+
+Our aim for this update is to refine the algorithms driving VexBot. And improve its performance all round.
+
+Massive improvements to Crystal PvP
+
+Massive improvements to Spear Mace
+Massive improvements to Elytra Mace
+
+Also made the mod compatible with Bukkit servers with Fabric installed
+
+FIX
+
+Fixed #8 - Bots sometimes dont spawn with bot ai
+
+Fixed #38 - Elytra Mace needs to be improved
+
+Fixed #39 - Spear mace needs to be improved
+
+Fixed #41 - shielding
+
+Fixed #43 - bot freezes when you use wind charge
+
+Fixed #44 - Spear Dash Toggle
+
+Fixed #45 - Gliding with an elytra
+
+Fixed #47 - Bots when they use elytra mace they only fly up and doesnt it the mace
+
+Fixed #48 - bots remove items when they wanna use it
+
+Fixed #49 - classic pearl catch
+
+Fixed #51 - everytime i try to do /settings it goes on abt player is null and cant invoke org.bukkit.craftbukkit.entity.crafthumanentity.getinventory
+
+Fixed #54 - switching
+
+Fixed #59 - add real players to bot teams
+
+Fixed #65 - Buttons dont work
+
+Fixed #66 - why cant i spawn clownpierce the bot only just stays there and doesnt do anything
+
+Fixed #67 - About the teams
+
+Fixed #68 - Other players not being able to go on teams fix that
+
+Fixed #70 - better team system
+
+Fixed #71 - Can't select all bots to a team
+## 1.4.0 2026-05-04
+VexBot 1.4 Ultimate Update!
+
+Apologies for the delay in this release. Implementing the spear mace and elytra mace is proving particularly challenging.
+
+Spear Mace PvP Is coming in this release
+Elytra Mace PvP Is coming in this release
+
+FIX
+
+Fixed #4 - Fast Shield Cooldown
+
+Fixed #14 - Bots cannot use the spear properly
+
+Fixed #21 - crystal pvp should not include run away to heal feature
+
+Fixed #29 - Spear Mace PvP
+
+Fixed #31 - Elytra Mace
+
+Fixed #32 - Spear Mace
+
+Fixed #33 - it says a bot already exists with that name when theres no bot with the name
+
+Fixed #34 - Stun Slamming
+
+Fixed #35 - the bots do 360 spins while staring at me they stare directly at me like unrealisticly staring at me and there body is doing 360s
+
+Fixed #36 - bad totem switching
+
+
+## 1.3 2026-04-20
+Improved bots mace aim
+
+New PvP Methods
+
+Elytra Mace
+
+Loads of other Quality of life changes and minor fixes
+
+FIX
+
+Fixed #18 - Glitching the algorithm where the bot switches between totem and shield.
+
+Fixed #28 - Bots can place cobwebs in impossible locations
+
+Fixed #29 - Bots are super laggy when the bot amount is above 50
+
+Fixed #30 - Bot throws 2 bottle of enchanting a tick
+## 1.2 2026-04-01
+
+Algorithm Improvements
+
+Bots now pathfind to lower ground during crystal pvp to minimise damage from crystals.
+
+Bots Pearl Away on low hp (toggleable)
+
+Fixed #1 - Bots Hit Through Walls
+
+Fixed #2 - Bots Place Webs through walls
+
+Fixed #3 - Bots have reach for placing blocks
+
+Fixed #5 - Bot Anchors Instantly
+
+Fixed #8 - Bots dont hold potion before throwing it and don't look down
+
+Fixed #11 - it does not hold the water bucket out before placing water
+
+Fixed #12 - Totem issues.
+
+Fixed #13 - Retreat functionality does not work.
+
+Fixed #17 - Bots look at the nearest entity
+
+Fixed #18 - Glitching the algorithm where the bot switches between totem and shield.
+
+Fixed #19 - double carts being missed the most
+
+Fixed #20 - for crystal it does not know the difference between low and high ground
+
+Fixed #24 - bot places crystals behind itself sometimes
+
+Fixed #25 - bots try to attack creative players
+
+Fixed #26 - crystals to fast
+## 1.1 2026-03-24
+The First Version of VexBot🎉

@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "text": "Why do we drop a giant glowing ball at midnight to start the new year?",
+  "start": 0.05,
+  "end": 3.967,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.83
+ },
+ {
+  "id": "b1",
+  "text": "Well, it started as a clock for sailors.",
+  "start": 4.317,
+  "end": 6.474,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.71
+ },
+ {
+  "id": "b2",
+  "text": "In eighteen thirty-three, a red ball on a roof fell at one o'clock daily.",
+  "start": 6.774,
+  "end": 11.069,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.26
+ },
+ {
+  "id": "b3",
+  "text": "Captains on the river watched it fall, then set their clocks to match.",
+  "start": 11.369,
+  "end": 15.04,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.54
+ },
+ {
+  "id": "b4",
+  "text": "In nineteen oh seven, New York banned fireworks, so a newspaper owner needed a show.",
+  "start": 15.34,
+  "end": 19.872,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.31
+ },
+ {
+  "id": "b5",
+  "text": "He copied the sailors: a seven hundred pound ball with a hundred light bulbs.",
+  "start": 20.172,
+  "end": 24.017,
+  "attempts": 1,
+  "wer": 0.077,
+  "rate": 3.64
+ },
+ {
+  "id": "end",
+  "text": "Today it weighs about twelve thousand pounds, but it is still just a clock.",
+  "start": 24.317,
+  "end": 28.402,
+  "attempts": 1,
+  "wer": 0.077,
+  "rate": 3.43
+ }
+]

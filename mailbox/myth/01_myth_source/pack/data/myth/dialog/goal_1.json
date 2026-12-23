@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:notice",
+ "title": "1. A guard dies",
+ "pause": false,
+ "body": [
+  {
+   "type": "minecraft:plain_message",
+   "contents": "Walk up to Garrick at the south gate.",
+   "width": 320
+  }
+ ],
+ "action": {
+  "label": "OK",
+  "width": 150
+ }
+}

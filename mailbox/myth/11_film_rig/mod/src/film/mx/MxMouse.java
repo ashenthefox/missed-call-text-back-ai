@@ -1,0 +1,2 @@
+package film.mx; import net.minecraft.client.MouseHandler; import net.minecraft.client.input.MouseButtonInfo; import org.spongepowered.asm.mixin.Mixin; import org.spongepowered.asm.mixin.gen.*;
+@Mixin(value=MouseHandler.class,remap=false) public interface MxMouse { @Accessor("field_1795") double filmX(); @Accessor("field_1794") double filmY(); @Accessor("field_1795") void filmX(double v); @Accessor("field_1794") void filmY(double v); @Accessor("field_1783") void filmGrab(boolean v); @Invoker("method_1601") void filmButton(long w,MouseButtonInfo b,int a); }

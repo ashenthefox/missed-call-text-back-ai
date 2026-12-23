@@ -1,0 +1,1 @@
+cd /home/claude/myth/srv; pkill -f src/me; sleep .5; rm -f me.log; [ -p mein ] || mkfifo mein; pgrep -f "sleep 9999" >/dev/null || (sleep 9999 > mein &); (nohup node ../src/me2.js > menode.txt 2>&1 &); sleep 8; tail -3 me.log

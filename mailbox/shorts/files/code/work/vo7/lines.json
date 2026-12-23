@@ -1,0 +1,6 @@
+[{"id":"hook","text":"Why do airplane windows have a tiny hole?","gap":0.35},
+ {"id":"layers","text":"Each window is three panes: outer, middle, and inner.","gap":0.35},
+ {"id":"push","text":"Up at cruising altitude, cabin air pushes outward on the window.","gap":0.40},
+ {"id":"hole","text":"The hole is in the middle pane, and it lets cabin air reach the gap behind it.","gap":0.45},
+ {"id":"outer","text":"So the outer pane takes the full pressure, and the others don't have to.","gap":0.45},
+ {"id":"fog","text":"It also lets moisture escape, so the window doesn't fog up.","gap":0.0}]

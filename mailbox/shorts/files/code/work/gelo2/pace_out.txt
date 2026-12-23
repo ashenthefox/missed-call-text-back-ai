@@ -1,0 +1,20 @@
+raw 531 merged 482
+S1 Nobody steps on the ground {'dur': 116.1, 'cuts': 77, 'cuts_per_s': 0.663, 'mean_shot': np.float64(1.49), 'median_shot': 1.4, 'p10': 0.8, 'p90': 2.26, 'max_shot': 5.0}
+S2 Nobody says their name {'dur': 134.5, 'cuts': 97, 'cuts_per_s': 0.721, 'mean_shot': np.float64(1.37), 'median_shot': 1.4, 'p10': 0.6, 'p90': 2.4, 'max_shot': 3.2}
+S3 Haunted son (In this world) {'dur': 119.4, 'cuts': 93, 'cuts_per_s': 0.779, 'mean_shot': np.float64(1.27), 'median_shot': 1.2, 'p10': 0.6, 'p90': 2.0, 'max_shot': 4.4}
+S4 Nobody can poop {'dur': 109.1, 'cuts': 89, 'cuts_per_s': 0.816, 'mean_shot': np.float64(1.21), 'median_shot': 1.2, 'p10': 0.6, 'p90': 1.81, 'max_shot': 2.8}
+S5 Nobody uses their hands {'dur': 113.0, 'cuts': 92, 'cuts_per_s': 0.814, 'mean_shot': np.float64(1.22), 'median_shot': 1.2, 'p10': 0.6, 'p90': 1.8, 'max_shot': 3.4}
+S6 Red is forbidden {'dur': 40.7, 'cuts': 23, 'cuts_per_s': 0.565, 'mean_shot': np.float64(1.7), 'median_shot': 1.7, 'p10': 1.06, 'p90': 2.34, 'max_shot': 3.0}
+S7 Fridge (partial) {'dur': 3.9, 'cuts': 1, 'cuts_per_s': 0.256, 'mean_shot': np.float64(1.95), 'median_shot': 1.95, 'p10': 1.67, 'p90': 2.23, 'max_shot': 2.3}
+ALL shots 479 mean 1.33 median 1.20 cuts/s over stories 0.752
+shot length hist [('0-0.5', 26, np.float64(5.4)), ('0.5-1', 118, np.float64(24.6)), ('1-1.5', 172, np.float64(35.9)), ('1.5-2', 90, np.float64(18.8)), ('2-3', 61, np.float64(12.7)), ('3-4', 10, np.float64(2.1)), ('4-6', 2, np.float64(0.4)), ('6-100', 0, np.float64(0.0))]
+cuts within 0.25 s of segment(phrase) starts: 70% (random baseline 37%)
+cuts within 0.25 s of caption chunk starts: 74% (random baseline 70%)
+cut minus nearest phrase start (s): median -0.09 within +-0.1: 30 %
+phrase starts with a cut within 0.3 s: 76 %
+shots with camera estimate 427 / 479
+{'pull-out (zoom out)': (46, 10.8), 'push-in (zoom in)': (264, 61.8), 'pan/tilt/track': (78, 18.3), 'static / locked': (39, 9.1)}
+zoom pct/s abs: median 4.14 p90 24.47 ; push-in median rate 5.42 ; pull-out median -5.88
+pan/tilt speed pct/s of content width/height: median 2.79 p90 30.76 ; |rot| deg/s median 0.88 p90 6.76
+pan shots: L/R share 60 % horizontal; rightward 47 pct of horizontal pans move image right (camera pans left)
+total zoom across shot pct: median 0.1 p90 0.4

@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "text": "Why does a tape measure wobble?",
+  "start": 0.4,
+  "end": 2.05,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.64
+ },
+ {
+  "id": "answer",
+  "text": "That loose hook is built to slide exactly its own thickness.",
+  "start": 2.6,
+  "end": 5.61,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.65
+ },
+ {
+  "id": "out",
+  "text": "Hook it over an edge and pull, and it slides out.",
+  "start": 6.16,
+  "end": 8.713,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 4.31
+ },
+ {
+  "id": "in",
+  "text": "Push it against a wall, and it slides in.",
+  "start": 9.263,
+  "end": 11.753,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.61
+ },
+ {
+  "id": "gap",
+  "text": "That slide is about one sixteenth of an inch, and the first inch mark starts that short.",
+  "start": 12.303,
+  "end": 17.006,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.61
+ },
+ {
+  "id": "bend",
+  "text": "Drop the tape and bend the hook, and true zero is gone.",
+  "start": 17.556,
+  "end": 20.89,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.6
+ },
+ {
+  "id": "twist",
+  "text": "So the wobble that looks like a flaw is why it measures right.",
+  "start": 21.44,
+  "end": 25.097,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.56
+ }
+]

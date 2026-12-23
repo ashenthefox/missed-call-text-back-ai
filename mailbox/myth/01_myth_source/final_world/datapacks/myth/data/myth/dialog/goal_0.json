@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:notice",
+ "title": "MYTH",
+ "pause": false,
+ "body": [
+  {
+   "type": "minecraft:plain_message",
+   "contents": "Press G, then Start the story.",
+   "width": 320
+  }
+ ],
+ "action": {
+  "label": "OK",
+  "width": 150
+ }
+}

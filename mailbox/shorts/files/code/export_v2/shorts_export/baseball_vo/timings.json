@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hook",
+  "text": "Why does a major league baseball have exactly one hundred eight red stitches on its cover?",
+  "start": 0.05,
+  "end": 4.098,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.95
+ },
+ {
+  "id": "b1",
+  "text": "Well, the cover is just two leather pieces shaped like figure eights, wrapped around the core.",
+  "start": 4.448,
+  "end": 9.288,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.31
+ },
+ {
+  "id": "b2",
+  "text": "No machine can handle that round shape, so workers stitch each ball by hand.",
+  "start": 9.588,
+  "end": 13.76,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.36
+ },
+ {
+  "id": "b3",
+  "text": "Each ball gets one hundred eight double stitches, which makes two hundred sixteen in total.",
+  "start": 14.06,
+  "end": 18.982,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.05
+ },
+ {
+  "id": "b4",
+  "text": "The raised seams also catch the air, which changes how the ball flies.",
+  "start": 19.282,
+  "end": 22.878,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 3.62
+ },
+ {
+  "id": "end",
+  "text": "So those stitches hold the cover together and shape its flight.",
+  "start": 23.178,
+  "end": 26.853,
+  "attempts": 1,
+  "wer": 0.0,
+  "rate": 2.99
+ }
+]

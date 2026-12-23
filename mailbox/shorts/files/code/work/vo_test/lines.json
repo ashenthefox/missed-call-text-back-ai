@@ -1,0 +1,42 @@
+[
+ {
+  "id": "t1",
+  "text": "In this town, nobody can say anything but skibidi.",
+  "gap": 0.4,
+  "phrases": [
+   "In this town, nobody can say anything but skibidi."
+  ]
+ },
+ {
+  "id": "t2",
+  "text": "Every night, something whispered under my floor.",
+  "gap": 0.4,
+  "phrases": [
+   "Every night, something whispered under my floor."
+  ]
+ },
+ {
+  "id": "t3",
+  "text": "A giant hand burst out of the square and grabbed him!",
+  "gap": 0.3,
+  "phrases": [
+   "A giant hand burst out of the square and grabbed him!"
+  ]
+ },
+ {
+  "id": "t4",
+  "text": "Marcus paid six dollars and seventy-five cents. The code was seven, three, nine, two.",
+  "gap": 0.3,
+  "phrases": [
+   "Marcus paid six dollars and seventy-five cents. The code was seven, three, nine, two."
+  ]
+ },
+ {
+  "id": "t5",
+  "text": "So I said hello. The giant said hello back. Like and subscribe. Or skibidi.",
+  "gap": 0.3,
+  "phrases": [
+   "So I said hello. The giant said hello back. Like and subscribe. Or skibidi."
+  ]
+ }
+]

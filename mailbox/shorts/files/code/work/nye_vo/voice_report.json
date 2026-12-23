@@ -1,0 +1,132 @@
+{
+ "settings": {
+  "exaggeration": 0.35,
+  "cfg": 0.5,
+  "temperature": 0.7,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 3.0,
+  "verify": true,
+  "tries": 3,
+  "ref": null
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Why do we drop a giant glowing ball at midnight to start the new year?",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.65,
+     "rate": 4.11,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b1",
+   "text": "Well, it started as a clock for sailors.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.01,
+     "rate": 3.98,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b2",
+   "text": "In eighteen thirty-three, a red ball on a roof fell at one o'clock daily.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 4.0,
+     "rate": 3.5,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b3",
+   "text": "Captains on the river watched it fall, then set their clocks to match.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.42,
+     "rate": 3.8,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b4",
+   "text": "In nineteen oh seven, New York banned fireworks, so a newspaper owner needed a show.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 4.22,
+     "rate": 3.55,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "b5",
+   "text": "He copied the sailors: a seven hundred pound ball with a hundred light bulbs.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.077,
+     "dur": 3.59,
+     "rate": 3.9,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.077,
+   "tempo": 0.93
+  },
+  {
+   "id": "end",
+   "text": "Today it weighs about twelve thousand pounds, but it is still just a clock.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.077,
+     "dur": 3.81,
+     "rate": 3.68,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.077,
+   "tempo": 0.93
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.83",
+  "TP": "1.12",
+  "LRA": "1.80"
+ }
+}

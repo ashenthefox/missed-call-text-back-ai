@@ -1,0 +1,597 @@
+{
+  "n": 4323,
+  "unparsed": [],
+  "all": {
+    "n": 4323,
+    "mean": 19338838.76937312,
+    "median": 14000000,
+    "p10": 5500000,
+    "p90": 40000000,
+    "max": 256000000,
+    "min": 1000000,
+    "sum": 83601800000,
+    "over1m": 4323,
+    "over10m": 2909,
+    "over50m": 268,
+    "over100m": 24,
+    "emoji": 4316,
+    "question": 459,
+    "hash": 4,
+    "how": 1235,
+    "why": 500,
+    "what": 218,
+    "explained": 208,
+    "medianWords": 6
+  },
+  "bins": [
+    {
+      "rankFrom": 1,
+      "rankTo": 432,
+      "n": 432,
+      "mean": 21818518.51851852,
+      "median": 16000000,
+      "p10": 5300000,
+      "p90": 44000000,
+      "max": 167000000,
+      "min": 1800000,
+      "sum": 9425600000,
+      "over1m": 432,
+      "over10m": 301,
+      "over50m": 34,
+      "over100m": 5,
+      "emoji": 426,
+      "question": 38,
+      "hash": 4,
+      "how": 27,
+      "why": 141,
+      "what": 10,
+      "explained": 135,
+      "medianWords": 6
+    },
+    {
+      "rankFrom": 433,
+      "rankTo": 864,
+      "n": 432,
+      "mean": 33250231.48148148,
+      "median": 24000000,
+      "p10": 9800000,
+      "p90": 68000000,
+      "max": 256000000,
+      "min": 3000000,
+      "sum": 14364100000,
+      "over1m": 432,
+      "over10m": 386,
+      "over50m": 78,
+      "over100m": 12,
+      "emoji": 432,
+      "question": 103,
+      "hash": 0,
+      "how": 175,
+      "why": 59,
+      "what": 41,
+      "explained": 34,
+      "medianWords": 5
+    },
+    {
+      "rankFrom": 865,
+      "rankTo": 1296,
+      "n": 432,
+      "mean": 21836342.592592593,
+      "median": 16000000,
+      "p10": 6900000,
+      "p90": 44000000,
+      "max": 125000000,
+      "min": 3500000,
+      "sum": 9433300000,
+      "over1m": 432,
+      "over10m": 326,
+      "over50m": 34,
+      "over100m": 2,
+      "emoji": 432,
+      "question": 61,
+      "hash": 0,
+      "how": 147,
+      "why": 22,
+      "what": 13,
+      "explained": 21,
+      "medianWords": 5
+    },
+    {
+      "rankFrom": 1297,
+      "rankTo": 1729,
+      "n": 433,
+      "mean": 17021247.113163974,
+      "median": 13000000,
+      "p10": 6100000,
+      "p90": 32000000,
+      "max": 105000000,
+      "min": 3300000,
+      "sum": 7370200000,
+      "over1m": 433,
+      "over10m": 286,
+      "over50m": 17,
+      "over100m": 1,
+      "emoji": 433,
+      "question": 71,
+      "hash": 0,
+      "how": 92,
+      "why": 25,
+      "what": 27,
+      "explained": 4,
+      "medianWords": 5
+    },
+    {
+      "rankFrom": 1730,
+      "rankTo": 2161,
+      "n": 432,
+      "mean": 25612037.037037037,
+      "median": 19000000,
+      "p10": 8500000,
+      "p90": 53000000,
+      "max": 141000000,
+      "min": 3800000,
+      "sum": 11064400000,
+      "over1m": 432,
+      "over10m": 370,
+      "over50m": 52,
+      "over100m": 4,
+      "emoji": 432,
+      "question": 83,
+      "hash": 0,
+      "how": 107,
+      "why": 28,
+      "what": 32,
+      "explained": 8,
+      "medianWords": 6
+    },
+    {
+      "rankFrom": 2162,
+      "rankTo": 2593,
+      "n": 432,
+      "mean": 20973611.111111112,
+      "median": 17000000,
+      "p10": 7900000,
+      "p90": 38000000,
+      "max": 94000000,
+      "min": 3600000,
+      "sum": 9060600000,
+      "over1m": 432,
+      "over10m": 349,
+      "over50m": 27,
+      "over100m": 0,
+      "emoji": 432,
+      "question": 23,
+      "hash": 0,
+      "how": 114,
+      "why": 29,
+      "what": 20,
+      "explained": 3,
+      "medianWords": 6
+    },
+    {
+      "rankFrom": 2594,
+      "rankTo": 3026,
+      "n": 433,
+      "mean": 15940415.70438799,
+      "median": 11000000,
+      "p10": 6000000,
+      "p90": 33000000,
+      "max": 84000000,
+      "min": 2700000,
+      "sum": 6902200000,
+      "over1m": 433,
+      "over10m": 267,
+      "over50m": 12,
+      "over100m": 0,
+      "emoji": 433,
+      "question": 16,
+      "hash": 0,
+      "how": 148,
+      "why": 43,
+      "what": 22,
+      "explained": 0,
+      "medianWords": 7
+    },
+    {
+      "rankFrom": 3027,
+      "rankTo": 3458,
+      "n": 432,
+      "mean": 12871296.296296297,
+      "median": 10000000,
+      "p10": 4300000,
+      "p90": 26000000,
+      "max": 59000000,
+      "min": 1800000,
+      "sum": 5560400000,
+      "over1m": 432,
+      "over10m": 218,
+      "over50m": 2,
+      "over100m": 0,
+      "emoji": 432,
+      "question": 6,
+      "hash": 0,
+      "how": 150,
+      "why": 55,
+      "what": 23,
+      "explained": 1,
+      "medianWords": 7
+    },
+    {
+      "rankFrom": 3459,
+      "rankTo": 3890,
+      "n": 432,
+      "mean": 12479398.148148147,
+      "median": 9900000,
+      "p10": 3900000,
+      "p90": 25000000,
+      "max": 73000000,
+      "min": 1200000,
+      "sum": 5391100000,
+      "over1m": 432,
+      "over10m": 213,
+      "over50m": 6,
+      "over100m": 0,
+      "emoji": 431,
+      "question": 35,
+      "hash": 0,
+      "how": 138,
+      "why": 44,
+      "what": 17,
+      "explained": 2,
+      "medianWords": 7
+    },
+    {
+      "rankFrom": 3891,
+      "rankTo": 4323,
+      "n": 433,
+      "mean": 11616397.228637414,
+      "median": 9100000,
+      "p10": 3600000,
+      "p90": 21000000,
+      "max": 79000000,
+      "min": 1000000,
+      "sum": 5029900000,
+      "over1m": 433,
+      "over10m": 193,
+      "over50m": 6,
+      "over100m": 0,
+      "emoji": 433,
+      "question": 23,
+      "hash": 0,
+      "how": 137,
+      "why": 54,
+      "what": 13,
+      "explained": 0,
+      "medianWords": 7
+    }
+  ],
+  "initialWords": [
+    [
+      "how",
+      1235
+    ],
+    [
+      "the",
+      711
+    ],
+    [
+      "why",
+      500
+    ],
+    [
+      "what",
+      218
+    ],
+    [
+      "he",
+      158
+    ],
+    [
+      "can",
+      91
+    ],
+    [
+      "this",
+      78
+    ],
+    [
+      "she",
+      67
+    ],
+    [
+      "could",
+      66
+    ],
+    [
+      "a",
+      48
+    ],
+    [
+      "they",
+      37
+    ],
+    [
+      "man",
+      31
+    ],
+    [
+      "woman",
+      24
+    ],
+    [
+      "turning",
+      23
+    ],
+    [
+      "trapped",
+      17
+    ],
+    [
+      "his",
+      14
+    ],
+    [
+      "creepy",
+      12
+    ],
+    [
+      "do",
+      12
+    ],
+    [
+      "would",
+      12
+    ],
+    [
+      "dog",
+      11
+    ],
+    [
+      "is",
+      10
+    ],
+    [
+      "when",
+      10
+    ],
+    [
+      "surviving",
+      10
+    ],
+    [
+      "making",
+      10
+    ],
+    [
+      "does",
+      9
+    ],
+    [
+      "should",
+      9
+    ],
+    [
+      "shooting",
+      9
+    ],
+    [
+      "these",
+      8
+    ],
+    [
+      "did",
+      8
+    ],
+    [
+      "baby",
+      8
+    ]
+  ],
+  "emojiTop": [
+    [
+      "🤔",
+      968
+    ],
+    [
+      "😮",
+      831
+    ],
+    [
+      "😨",
+      706
+    ],
+    [
+      "😱",
+      441
+    ],
+    [
+      "🤨",
+      193
+    ],
+    [
+      "😳",
+      133
+    ],
+    [
+      "😬",
+      125
+    ],
+    [
+      "🤯",
+      111
+    ],
+    [
+      "😢",
+      110
+    ],
+    [
+      "😵",
+      84
+    ],
+    [
+      "🤢",
+      54
+    ],
+    [
+      "😏",
+      36
+    ],
+    [
+      "😯",
+      31
+    ],
+    [
+      "😰",
+      31
+    ],
+    [
+      "😧",
+      30
+    ],
+    [
+      "😲",
+      30
+    ],
+    [
+      "😟",
+      27
+    ],
+    [
+      "🤤",
+      23
+    ],
+    [
+      "🧐",
+      18
+    ],
+    [
+      "😷",
+      18
+    ],
+    [
+      "😥",
+      18
+    ],
+    [
+      "🥲",
+      16
+    ],
+    [
+      "😔",
+      13
+    ],
+    [
+      "😦",
+      11
+    ],
+    [
+      "🥶",
+      10
+    ]
+  ],
+  "buckets": [
+    [
+      "10–<25m",
+      1877
+    ],
+    [
+      "5–<10m",
+      1080
+    ],
+    [
+      "25–<50m",
+      764
+    ],
+    [
+      "1–<5m",
+      334
+    ],
+    [
+      "50–<100m",
+      244
+    ],
+    [
+      "100m+",
+      24
+    ]
+  ],
+  "top": [
+    {
+      "id": "ttuKeS5k4Uo",
+      "title": "How Stitches Work 😯",
+      "views": "256m views",
+      "rank": 515,
+      "v": 256000000
+    },
+    {
+      "id": "yGw0nhlUtkQ",
+      "title": "How Splinters Get Unstuck 😲",
+      "views": "217m views",
+      "rank": 526,
+      "v": 217000000
+    },
+    {
+      "id": "rRAmNz6G3Tk",
+      "title": "The Reason The McFlurry Spoon Looks Weird 😮",
+      "views": "167m views",
+      "rank": 179,
+      "v": 167000000
+    },
+    {
+      "id": "c5G_25dhoeU",
+      "title": "How Long Are Your Blood Vessels? 🤔",
+      "views": "158m views",
+      "rank": 566,
+      "v": 158000000
+    },
+    {
+      "id": "ciIAcD4eXsI",
+      "title": "Could Ancient Armor Stop Bullets? 🤔",
+      "views": "157m views",
+      "rank": 741,
+      "v": 157000000
+    },
+    {
+      "id": "GYZ1JGPDsa8",
+      "title": "An Island Of Toenail Clippings? 🤮",
+      "views": "141m views",
+      "rank": 1999,
+      "v": 141000000
+    },
+    {
+      "id": "J9t9XfHG1lc",
+      "title": "Blown Veins 😟 (explained)",
+      "views": "139m views",
+      "rank": 519,
+      "v": 139000000
+    },
+    {
+      "id": "wUWuhmvibfs",
+      "title": "Why One Shooter Gets A Blank Round 😧",
+      "views": "139m views",
+      "rank": 1745,
+      "v": 139000000
+    },
+    {
+      "id": "IeuTYc8j3eE",
+      "title": "This Magic Trick EXPLAINED 😱 (America's Got Talent)",
+      "views": "129m views",
+      "rank": 62,
+      "v": 129000000
+    },
+    {
+      "id": "dOn3rgeW1Jg",
+      "title": "Tootsie Rolls Used In War? 🤨",
+      "views": "125m views",
+      "rank": 1162,
+      "v": 125000000
+    }
+  ],
+  "exported": {
+    "filename": "ZDF_OPERATION_20261214_FULL_PUBLIC_SHORTS.csv",
+    "bytes": 326278,
+    "sha256": "1a850ee6d235a6ab59b8179540a9d77b2bc005e6fdea4e4cf85cee21dcf0df83",
+    "rankOrder": "Oldest sort, full visible continuation list",
+    "countsAreRounded": true
+  }
+}

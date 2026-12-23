@@ -1,0 +1,42 @@
+[
+ {
+  "id": "hook",
+  "text": "Why are some streetlights orange?",
+  "gap": 1.1
+ },
+ {
+  "id": "answer",
+  "text": "They burn sodium, and sodium glows orange.",
+  "gap": 1.1
+ },
+ {
+  "id": "one",
+  "text": "In the low-pressure kind, the glow is almost one color.",
+  "gap": 1.1
+ },
+ {
+  "id": "vanish",
+  "text": "Under that light, nearly every color vanishes.",
+  "gap": 1.1
+ },
+ {
+  "id": "eff",
+  "text": "That sounds bad, but the lamps are very efficient.",
+  "gap": 1.1
+ },
+ {
+  "id": "astro",
+  "text": "Astronomers like them, because one color is easy to filter out.",
+  "gap": 1.1
+ },
+ {
+  "id": "flag",
+  "text": "Flagstaff, Arizona used them to keep its sky dark.",
+  "gap": 1.1
+ },
+ {
+  "id": "twist",
+  "text": "So a light that erases color helps us see the stars.",
+  "gap": 0
+ }
+]

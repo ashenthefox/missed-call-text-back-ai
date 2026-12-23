@@ -1,0 +1,12 @@
+execute if score #st myth matches 1 run return run function myth:s2/prep
+execute if score #st myth matches 2 run return run function myth:s3/prep
+execute if score #st myth matches 3 run return run function myth:s4/prep
+execute if score #st myth matches 4 run return run function myth:s5/prep
+execute if score #st myth matches 5 run return run function myth:s6/prep
+execute if score #st myth matches 6 run return run function myth:s7/prep
+execute if score #st myth matches 7 run return run function myth:s8/prep
+execute if score #st myth matches 8 run return run function myth:s9/prep
+execute if score #st myth matches 9 run return run function myth:s10/prep
+execute if score #st myth matches 10 run return run function myth:s11/prep
+execute if score #st myth matches 11 run return run function myth:s12/prep
+execute if score #st myth matches 12 run return run function myth:s13/prep

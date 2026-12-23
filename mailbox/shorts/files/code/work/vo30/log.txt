@@ -1,0 +1,40 @@
+Your IP address has downloaded a large amount without being logged in over the last 30 days. To protect our platform health, once it reaches the max quota for anonymous downloads, downloads will be throttled or blocked. Log in to use your account's own allowance.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/home/claude/work/venv_tts/lib/python3.12/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+loaded PerthNet (Implicit) at step 250,000
+/usr/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+/usr/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+LINE hook 3.6 attempts 1 wer 0.0
+LINE joke 0.8 attempts 1 wer 0.0
+LINE g1 2.21 attempts 1 wer 0.125
+LINE g2 1.94 attempts 2 wer 0.429
+LINE g3 1.93 attempts 1 wer 0.0
+LINE g4 3.04 attempts 1 wer 0.0
+LINE g5 2.21 attempts 1 wer 0.0
+LINE they 1.68 attempts 1 wer 0.0
+LINE moved 3.09 attempts 1 wer 0.0
+LINE broke 2.44 attempts 2 wer 0.0
+LINE crowd 2.78 attempts 1 wer 0.1
+LINE school 3.06 attempts 1 wer 0.0
+LINE night 2.79 attempts 1 wer 0.0
+LINE thu 3.32 attempts 1 wer 0.0
+LINE lock 2.52 attempts 1 wer 0.0
+LINE ult 4.16 attempts 1 wer 0.0
+LINE mid 3.2 attempts 1 wer 0.0
+LINE real 2.79 attempts 1 wer 0.0
+LINE hello 1.94 attempts 1 wer 0.0
+LINE do 2.77 attempts 1 wer 0.0
+LINE open 3.32 attempts 1 wer 0.0
+LINE end1 1.93 attempts 1 wer 0.0
+LINE mayor 3.94 attempts 1 wer 0.0
+LINE cta 3.34 attempts 1 wer 0.0
+align_words.py failed, using the plain transcript:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/work/scripts/reconcile_words.py", line 86, in reconcile_line
+    raise ValueError(f"Invalid measured word interval in line {line}")
+ValueError: Invalid measured word interval in line g1
+
+WORDS 244 END 72.07

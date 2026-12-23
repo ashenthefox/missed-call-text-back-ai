@@ -1,0 +1,71 @@
+{
+ "expected_words": 77,
+ "raw_words": 80,
+ "lines": [
+  {
+   "line": "hook",
+   "matched_expected_words": 6,
+   "unexpected_raw_words": 1
+  },
+  {
+   "line": "answer",
+   "matched_expected_words": 11,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "crisis",
+   "matched_expected_words": 15,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "fit",
+   "matched_expected_words": 15,
+   "unexpected_raw_words": 1
+  },
+  {
+   "line": "build",
+   "matched_expected_words": 16,
+   "unexpected_raw_words": 1
+  },
+  {
+   "line": "name",
+   "matched_expected_words": 5,
+   "unexpected_raw_words": 0
+  },
+  {
+   "line": "twist",
+   "matched_expected_words": 9,
+   "unexpected_raw_words": 0
+  }
+ ],
+ "unexpected_words": [
+  {
+   "word": "Hello?",
+   "start": 1.91,
+   "end": 2.01,
+   "probability": 0.06723418086767197,
+   "line": "hook"
+  },
+  {
+   "word": "On",
+   "start": 16.914,
+   "end": 17.074,
+   "probability": 0.0032249917276203632,
+   "line": "fit"
+  },
+  {
+   "word": "4.",
+   "start": 22.609,
+   "end": 22.709,
+   "probability": 0.032109685242176056,
+   "line": "build"
+  }
+ ],
+ "low_confidence_matches": [],
+ "requires_listener_review": true,
+ "timings_invented": false,
+ "caption_intervals": 77,
+ "matched_expected_words": 77,
+ "all_script_words_matched": true,
+ "high_confidence_unexpected": []
+}

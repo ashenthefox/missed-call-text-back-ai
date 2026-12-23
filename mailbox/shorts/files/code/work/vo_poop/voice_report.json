@@ -1,0 +1,432 @@
+{
+ "settings": {
+  "exaggeration": 0.5,
+  "cfg": 0.4,
+  "temperature": 0.75,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 4.4,
+  "verify": true,
+  "tries": 3,
+  "ref": null
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this town, nobody can poop.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.55,
+     "rate": 3.86,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.14
+  },
+  {
+   "id": "g1",
+   "text": "Toilets are museum exhibits.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.53,
+     "rate": 2.61,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.5
+  },
+  {
+   "id": "g2",
+   "text": "Everyone walks with crossed legs.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.71,
+     "rate": 2.93,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.5
+  },
+  {
+   "id": "g3",
+   "text": "A scoreboard counts the days since the last flush.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.111,
+     "dur": 2.21,
+     "rate": 4.08,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.111,
+   "tempo": 1.078
+  },
+  {
+   "id": "g4",
+   "text": "Even the dog holds it.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.3,
+     "rate": 3.85,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.144
+  },
+  {
+   "id": "g5",
+   "text": "Bushes have security guards.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.45,
+     "rate": 2.76,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.5
+  },
+  {
+   "id": "g6",
+   "text": "Flushing needs a permit.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.46,
+     "rate": 2.74,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.5
+  },
+  {
+   "id": "they",
+   "text": "They say if anyone poops, the Gurgler wakes up.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.111,
+     "dur": 2.38,
+     "rate": 3.77,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.111,
+   "tempo": 1.166
+  },
+  {
+   "id": "moved",
+   "text": "We moved in on a Monday and nobody told us the rule.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.31,
+     "rate": 5.18,
+     "tail_cut": false,
+     "rejected": [
+      "rate 5.18 w/s"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.0,
+     "dur": 2.44,
+     "rate": 4.91,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "broke",
+   "text": "I ate a bad taco and I went.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.78,
+     "rate": 4.48,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "crowd",
+   "text": "Nothing happened. But a man fainted. A woman covered her baby's nose.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.85,
+     "rate": 3.12,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.41
+  },
+  {
+   "id": "school",
+   "text": "At school, nobody sat near me. They called me Stinky.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.08,
+     "rate": 3.25,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.353
+  },
+  {
+   "id": "omen",
+   "text": "Something felt off. Every night, something gurgled under my floor. And every morning, the pipes were louder.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 5.29,
+     "rate": 3.22,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.368
+  },
+  {
+   "id": "thu",
+   "text": "On Thursday, Pip the baker laughed too hard.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.45,
+     "rate": 3.27,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.348
+  },
+  {
+   "id": "step",
+   "text": "The ground shook. A giant hand burst out and grabbed him.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.22,
+     "rate": 3.42,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.288
+  },
+  {
+   "id": "ult",
+   "text": "The town surrounded me. Since you came, the pipes are louder. Tonight, come to the square. Alone.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 4.87,
+     "rate": 3.49,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.26
+  },
+  {
+   "id": "mid",
+   "text": "At midnight, the square split open.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.167,
+     "dur": 1.95,
+     "rate": 3.08,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.167,
+   "tempo": 1.426
+  },
+  {
+   "id": "real",
+   "text": "It was huge. Taller than the town hall. It reached for me. I flinched.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.071,
+     "dur": 3.98,
+     "rate": 3.52,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.071,
+   "tempo": 1.249
+  },
+  {
+   "id": "reveal",
+   "text": "Then I got it. The gurgling was a cry for help. It was never angry. It was constipated too.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 4.84,
+     "rate": 3.93,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.121
+  },
+  {
+   "id": "fix",
+   "text": "So I told the town to help. Everyone pushed. Together.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.37,
+     "rate": 2.97,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.483
+  },
+  {
+   "id": "fin",
+   "text": "The Gurgler sighed, put Pip down, and waved.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.25,
+     "dur": 2.81,
+     "rate": 2.85,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.25"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.25,
+     "dur": 2.45,
+     "rate": 3.27,
+     "tail_cut": true,
+     "rejected": [
+      "wer 0.25"
+     ]
+    },
+    {
+     "attempt": 2,
+     "wer": 0.125,
+     "dur": 2.31,
+     "rate": 3.47,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.125,
+   "tempo": 1.268
+  },
+  {
+   "id": "epi",
+   "text": "Toilets became public. Grandma still prefers bushes.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.09,
+     "rate": 2.27,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.5
+  },
+  {
+   "id": "mayor",
+   "text": "And the mayor? He had a private bathroom the whole time.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.5,
+     "rate": 4.39,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "cta",
+   "text": "Like and subscribe. Or hold it.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.17,
+     "rate": 2.77,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.5
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.67",
+  "TP": "0.52",
+  "LRA": "2.00"
+ }
+}

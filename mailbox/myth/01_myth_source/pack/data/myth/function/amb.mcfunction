@@ -1,0 +1,10 @@
+execute unless score #a0 once matches 1 at @a[tag=ashen,limit=1] if entity @a[name=tallulahh,distance=..11] run return run function myth:amb/0
+execute unless score #a1 once matches 1 at @a[tag=ashen,limit=1] if entity @a[name=LilMinnoww,distance=..11] run return run function myth:amb/1
+execute unless score #a2 once matches 1 at @a[tag=ashen,limit=1] if entity @a[name=GrubTheGrub,distance=..11] run return run function myth:amb/2
+execute unless score #a3 once matches 1 at @a[tag=ashen,limit=1] if entity @a[name=Harrowgatee,distance=..11] run return run function myth:amb/3
+execute unless score #a4 once matches 1 at @a[tag=ashen,limit=1] if entity @a[name=cobblestonn,distance=..11] run return run function myth:amb/4
+execute unless score #a5 once matches 1 at @a[tag=ashen,limit=1] if entity @a[name=ZevOnCaffeine,distance=..11] run return run function myth:amb/5
+execute unless score #a6 once matches 1 at @a[tag=ashen,limit=1] if entity @a[name=Juniperrrr,distance=..11] run return run function myth:amb/6
+execute unless score #a7 once matches 1 at @a[tag=ashen,limit=1] if entity @a[name=Fenwickk,distance=..11] run return run function myth:amb/7
+execute unless score #a8 once matches 1 at @a[tag=ashen,limit=1] if entity @a[name=MossyJoee,distance=..11] run return run function myth:amb/8
+execute unless score #a9 once matches 1 at @a[tag=ashen,limit=1] if entity @a[name=Quillonn,distance=..11] run return run function myth:amb/9

@@ -1,0 +1,15 @@
+{
+ "note": "One row per published Ashen short plus scan failures. Weekly scan fills metrics.",
+ "rows": [
+  {
+   "slug": "first-computer-bug",
+   "video_id": "fuYXOeDrsuI",
+   "publish": "2026-12-14",
+   "trend_type": "evergreen_fact",
+   "length_s": 32.7,
+   "hook": "payoff-first fact",
+   "structure": "timeline",
+   "metrics": null
+  }
+ ]
+}

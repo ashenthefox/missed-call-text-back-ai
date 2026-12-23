@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:notice",
+ "title": "12. The Fall",
+ "pause": false,
+ "body": [
+  {
+   "type": "minecraft:plain_message",
+   "contents": "Put on the elytra and fly west to the tall tower with the broken bridge. Land on the deck.",
+   "width": 320
+  }
+ ],
+ "action": {
+  "label": "OK",
+  "width": 150
+ }
+}

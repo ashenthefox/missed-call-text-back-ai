@@ -1,0 +1,44 @@
+[
+ {
+  "id": "hook",
+  "text": "A melted candy bar invented microwaves.",
+  "start": 0.4,
+  "end": 2.866
+ },
+ {
+  "id": "spencer",
+  "text": "In nineteen forty-five, Raytheon engineer Percy Spencer stood beside a radar magnetron, and the candy in his pocket melted.",
+  "start": 3.216,
+  "end": 9.903
+ },
+ {
+  "id": "pop",
+  "text": "Curious, he held popcorn kernels near the tube, and they popped across the lab.",
+  "start": 10.203,
+  "end": 14.034
+ },
+ {
+  "id": "waves",
+  "text": "Its invisible microwaves were cooking food.",
+  "start": 14.334,
+  "end": 16.575
+ },
+ {
+  "id": "patent",
+  "text": "That October, Raytheon filed a patent for cooking with microwaves.",
+  "start": 16.875,
+  "end": 20.168
+ },
+ {
+  "id": "big",
+  "text": "The first ovens were as big as refrigerators.",
+  "start": 20.468,
+  "end": 22.773
+ },
+ {
+  "id": "twist",
+  "text": "Now about ninety percent of American homes have one, all thanks to a melted snack.",
+  "start": 23.073,
+  "end": 28.085
+ }
+]

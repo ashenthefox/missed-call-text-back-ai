@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:notice",
+ "title": "4. The trial chamber",
+ "pause": false,
+ "body": [
+  {
+   "type": "minecraft:plain_message",
+   "contents": "West gate, then follow the lanterns north. Go down the shaft, find who is there and loot the place. Climb out when you are done.",
+   "width": 320
+  }
+ ],
+ "action": {
+  "label": "OK",
+  "width": 150
+ }
+}

@@ -1,0 +1,463 @@
+{
+ "settings": {
+  "exaggeration": 0.55,
+  "cfg": 0.5,
+  "temperature": 0.75,
+  "seed": 7,
+  "preset": "calm",
+  "target_wps": 3.6,
+  "verify": true,
+  "tries": 3,
+  "ref": "/home/claude/work/voice/ashen_ref.wav"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In this town, every lie makes you smaller.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.48,
+     "rate": 3.22,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.118
+  },
+  {
+   "id": "g1",
+   "text": "Say I'm fine, lose an inch.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.08,
+     "rate": 2.88,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.248
+  },
+  {
+   "id": "g3",
+   "text": "The mayor lied once in 1998. Now he fits in a carrot.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.71,
+     "rate": 3.23,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.113
+  },
+  {
+   "id": "g4",
+   "text": "Even the dog lied about the cake. Now he is a pebble with ears.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.91,
+     "rate": 3.58,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "g5",
+   "text": "Weddings are the tiniest events.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.23,
+     "rate": 2.24,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.4
+  },
+  {
+   "id": "g6",
+   "text": "Nobody has said nice haircut since 2009.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.286,
+     "dur": 2.63,
+     "rate": 2.66,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.29"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.143,
+     "dur": 2.92,
+     "rate": 2.4,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.143,
+   "tempo": 1.4
+  },
+  {
+   "id": "they",
+   "text": "They say if anyone shrinks to nothing, the Big Honest wakes up.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.97,
+     "rate": 4.04,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "moved",
+   "text": "We moved in on a Monday and nobody told us the rule.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.75,
+     "rate": 4.37,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "broke",
+   "text": "A neighbor made casserole. I said I loved it.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.04,
+     "rate": 2.97,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.214
+  },
+  {
+   "id": "crowd",
+   "text": "I shrank to knee height. A kid called me Shorty.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.2,
+     "dur": 2.56,
+     "rate": 3.91,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.2,
+   "tempo": 0.93
+  },
+  {
+   "id": "school",
+   "text": "At school, I needed a ladder to reach my desk.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.5,
+     "rate": 4.0,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "omen",
+   "text": "Then the whispers started. Tell the truth.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.02,
+     "rate": 2.32,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.4
+  },
+  {
+   "id": "thu",
+   "text": "Pip the baker said he was not hungry.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 1.86,
+     "rate": 4.3,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "step",
+   "text": "The ground shook. A giant hand grabbed him.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.9,
+     "rate": 2.76,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.303
+  },
+  {
+   "id": "ult",
+   "text": "You woke it up. Fix it. Tonight.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.286,
+     "dur": 2.19,
+     "rate": 3.2,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.29"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.286,
+     "dur": 2.33,
+     "rate": 3.0,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.29"
+     ]
+    },
+    {
+     "attempt": 2,
+     "wer": 0.0,
+     "dur": 1.95,
+     "rate": 3.59,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "mid",
+   "text": "At midnight, the sand split open.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.333,
+     "dur": 2.05,
+     "rate": 2.93,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.33"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.0,
+     "dur": 2.17,
+     "rate": 2.76,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.305
+  },
+  {
+   "id": "real",
+   "text": "It was gigantic. It reached for me.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.56,
+     "rate": 2.74,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.314
+  },
+  {
+   "id": "reveal",
+   "text": "Then I got it. It was never angry. It just wanted honesty.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.35,
+     "rate": 3.58,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0
+  },
+  {
+   "id": "fix",
+   "text": "So I said it. The casserole was disgusting.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.31,
+     "rate": 2.42,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.4
+  },
+  {
+   "id": "plop",
+   "text": "Then everyone confessed.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.667,
+     "dur": 1.43,
+     "rate": 2.1,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.67"
+     ]
+    },
+    {
+     "attempt": 1,
+     "wer": 0.667,
+     "dur": 1.8,
+     "rate": 1.66,
+     "tail_cut": false,
+     "rejected": [
+      "wer 0.67"
+     ]
+    },
+    {
+     "attempt": 2,
+     "wer": 0.667,
+     "dur": 1.59,
+     "rate": 1.89,
+     "tail_cut": true,
+     "rejected": [
+      "wer 0.67"
+     ]
+    }
+   ],
+   "chosen_wer": 0.667,
+   "tempo": 1.4
+  },
+  {
+   "id": "fin",
+   "text": "The Big Honest smiled and gave me a thumbs up.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 2.58,
+     "rate": 3.88,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 0.93
+  },
+  {
+   "id": "epi",
+   "text": "Everyone grew back. Then someone said nice haircut.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.13,
+     "rate": 2.56,
+     "tail_cut": true,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.4
+  },
+  {
+   "id": "mayor",
+   "text": "And the mayor? He said he was fine. And shrank again.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.15,
+     "rate": 3.49,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.031
+  },
+  {
+   "id": "cta",
+   "text": "Like and subscribe. I promise this is not a lie.",
+   "attempts": [
+    {
+     "attempt": 0,
+     "wer": 0.0,
+     "dur": 3.82,
+     "rate": 2.62,
+     "tail_cut": false,
+     "rejected": []
+    }
+   ],
+   "chosen_wer": 0.0,
+   "tempo": 1.375
+  }
+ ],
+ "loudnorm_in": {
+  "I": "-13.76",
+  "TP": "0.37",
+  "LRA": "2.40"
+ }
+}

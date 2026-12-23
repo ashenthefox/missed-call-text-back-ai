@@ -1,0 +1,42 @@
+[
+ {
+  "id": "hook",
+  "text": "Marie Curie's notebooks are still radioactive.",
+  "gap": 1.1
+ },
+ {
+  "id": "answer",
+  "text": "Her papers carry radium, and radium fades very slowly.",
+  "gap": 1.1
+ },
+ {
+  "id": "half",
+  "text": "Its half-life is about sixteen hundred years.",
+  "gap": 1.1
+ },
+ {
+  "id": "cook",
+  "text": "Even her furniture and cookbooks are still radioactive.",
+  "gap": 1.1
+ },
+ {
+  "id": "lead",
+  "text": "Her notes now sit in lead-lined boxes at the national library in Paris.",
+  "gap": 1.1
+ },
+ {
+  "id": "waiver",
+  "text": "Anyone who opens them must sign a waiver first.",
+  "gap": 1.1
+ },
+ {
+  "id": "pocket",
+  "text": "She used to carry radium bottles in her coat pocket.",
+  "gap": 1.1
+ },
+ {
+  "id": "twist",
+  "text": "She studied radioactivity so well that her notebooks are still doing it.",
+  "gap": 0
+ }
+]

@@ -1,0 +1,5 @@
+houses 22
+stair bottom y 67 town 67
+vault y 77 stair ends y 77 z -47 corridor z -48
+{'stage': (-482, 70, 46), 'gate': (-482, 89, -6), 'throne': (-482, 91, -52), 'tower_top': (-501, 135, -52), 'vault': (-482, 80, -48), 'hut': (-608, 68, 36), 'tunnel_exit': (-625, np.int64(67), 33), 'deck': (-648, 156, 66), 'edge': (-626, 156, 66), 'court': (-624, np.int64(69), 66), 'arena': (-428, 65, 97), 'shaft': (-551, 71, -53)}
+changed 0

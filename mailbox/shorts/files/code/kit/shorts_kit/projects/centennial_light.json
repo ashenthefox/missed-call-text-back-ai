@@ -1,0 +1,69 @@
+{
+ "id": "centennial-light",
+ "title": "The Lightbulb That Never Died",
+ "fiction": false,
+ "asset_license": "CC0",
+ "script": "centennial_light.lines.json",
+ "hero_model": "lightbulb_01",
+ "wall_tex": "brick_wall_001",
+ "floor_tex": "asphalt_02",
+ "hdri": "abandoned_parking",
+ "accent": [
+  1.0,
+  0.42,
+  0.05
+ ],
+ "scene": "scripts/scene_skeleton.py",
+ "meta": "out/centennial-light_meta.json",
+ "vo_dir": "vo8",
+ "cues": [
+  {
+   "line": "hook",
+   "word": "nineteen",
+   "text": "1901",
+   "kind": "number"
+  },
+  {
+   "line": "made",
+   "word": "handblown",
+   "text": "HANDBLOWN",
+   "kind": "number"
+  },
+  {
+   "line": "dim",
+   "word": "four",
+   "text": "4 WATTS",
+   "kind": "number"
+  },
+  {
+   "line": "off",
+   "word": "off",
+   "text": "24/7",
+   "kind": "number"
+  },
+  {
+   "line": "record",
+   "word": "guinness",
+   "text": "WORLD RECORD",
+   "kind": "number"
+  },
+  {
+   "line": "cartel",
+   "word": "thousand",
+   "text": "1,000 HOURS",
+   "kind": "number"
+  },
+  {
+   "line": "twist",
+   "word": "planned",
+   "text": "PLANNED OBSOLESCENCE",
+   "kind": "number"
+  }
+ ],
+ "sources": [
+  "https://www.guinnessworldrecords.com (longest-burning light bulb)",
+  "https://spectrum.ieee.org (Phoebus cartel, 1924, 1,000 hour cap)",
+  "https://www.livescience.com (Centennial Light)",
+  "https://www.mentalfloss.com (Centennial Light, carbon filament)"
+ ]
+}
