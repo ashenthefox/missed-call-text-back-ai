@@ -6,7 +6,7 @@ Run and paste:
 2. `python3 --version; which python3.13 ffmpeg git; ffmpeg -version | head -1`
 3. `pip download bpy==5.3.0 --no-deps -d /tmp/x` (can you reach PyPI?)
 4. `curl -sI https://zernio.com https://mint.gg https://huggingface.co https://api.polyhaven.com | grep HTTP`
-5. Push a file `mailbox/loop/gpt/hello.md` to branch `mailbox`. Paste the commit hash. (This proves GitHub write.)
+5. Send a file `mailbox/loop/gpt/hello.md`: push to branch `mailbox`, or without write access open a pull request into `mailbox` (see LOOP.md). Paste the commit hash or PR link.
 6. List every connector / app / MCP tool you really have. List your scheduler (name, max tasks, max run time, can it run shell commands).
 7. Do files survive to your next session? Test and say how you know.
 PASS: all 7 answered with output. A "no" is a fine answer; an unproven "yes" is a FAIL.

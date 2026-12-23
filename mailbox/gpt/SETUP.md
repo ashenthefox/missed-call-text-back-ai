@@ -1,6 +1,6 @@
 # CONNECTIONS. The owner does the sign-ins. Keys are typed into ChatGPT's own settings, never into chat or GitHub.
 
-1. **GitHub write**: connect GitHub in ChatGPT/Codex and give it the repo `pbisjoint/missed-call-text-back-ai`. Plain ChatGPT chat may be read-only; use the Codex cloud environment if so. Prove with R1 item 5.
+1. **GitHub write**: connect GitHub in ChatGPT/Codex and give it the repo `pbisjoint/missed-call-text-back-ai`. Plain ChatGPT chat may be read-only; use the Codex cloud environment if so. No write access is needed for the handoff: a fork + pull request into `mailbox` is enough (LOOP.md). Writing `state/` after SWITCH does need write access or a PR the owner merges. Prove with R1 item 5.
 2. **Internet for the cloud computer**: turn agent internet access ON. If it uses an allow list add: github.com, raw.githubusercontent.com, pypi.org, files.pythonhosted.org, download.pytorch.org, huggingface.co, mint.gg, api.polyhaven.com, dl.polyhaven.org, zernio.com, mcp.zernio.com.
 3. **Zernio** (most important): add custom MCP server `https://mcp.zernio.com/v2/mcp`, sign in with the Zernio login. Tool names may differ from the old job files; search tools first.
 4. **Windsor.ai**: add it from ChatGPT apps/plugins (docs at mcp.windsor.ai), sign in.

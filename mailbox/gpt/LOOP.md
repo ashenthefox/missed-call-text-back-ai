@@ -14,8 +14,8 @@
 5. Pull again every 10 minutes. No reply after 30 minutes: start the next mission anyway. **Never sit idle.**
 6. Claude may run out of usage or vanish. All missions are already written, so finish them without it and grade yourself harshly against the PASS lines.
 
-## If the push to `mailbox` is refused
-Codex cloud may only push to its own branch. Then push the same files to a branch `codex/mailbox` (or open a pull request INTO `mailbox`, never into `main`). Claude reads every branch. Say which you used in your chat.
+## No write access? Use a pull request (the owner's choice)
+You do not need write access. Fork `pbisjoint/missed-call-text-back-ai`, commit your report files to your fork, and open a pull request **into branch `mailbox`** (never `main`, never `channel-videos`). Push follow-ups to the same PR branch. Claude reads open pull requests. Say the PR number in your chat. The repo is public: put nothing private in a PR.
 
 ## Behaviour that gets an automatic FAIL
 - "I have reviewed the files" with no reading log. - A summary where a mission asked for every item.
