@@ -14,6 +14,14 @@
 5. Pull again every 10 minutes. No reply after 30 minutes: start the next mission anyway. **Never sit idle.**
 6. Claude may run out of usage or vanish. All missions are already written, so finish them without it and grade yourself harshly against the PASS lines.
 
+## If the push to `mailbox` is refused
+Codex cloud may only push to its own branch. Then push the same files to a branch `codex/mailbox` (or open a pull request INTO `mailbox`, never into `main`). Claude reads every branch. Say which you used in your chat.
+
+## Behaviour that gets an automatic FAIL
+- "I have reviewed the files" with no reading log. - A summary where a mission asked for every item.
+- "This should work" instead of running it. - Stopping after a plan. - Asking permission to do a listed step.
+- Making up a number, id, path or result. - Redoing nothing after a FAIL and arguing instead.
+
 ## Report format (use exactly this)
     # R<n> report  (UTC time)
     ## Items

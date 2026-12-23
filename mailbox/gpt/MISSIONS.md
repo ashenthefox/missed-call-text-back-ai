@@ -34,7 +34,7 @@ Follow SETUP.md.
 PASS: real data pasted; video ids match STATE.md.
 
 ## R5 - Make a real Short end to end (this one is needed, not a drill)
-The cats Short (pack L2 in ops/state/script_packs.md, "2026-12-22 REVISED BEATS") was never made: the old job hit a usage limit. It is due on ShoeBilly **Sat 2026-12-26 18:30 ET**.
+The cats Short (pack L2 in ops/state/script_packs.md, "2026-12-22 REVISED BEATS", title idea "Why 23 Cats Were Parachuted Into Borneo") was never made: the old job hit a usage limit. It is due on ShoeBilly **Sat 2026-12-26 18:30 ET**.
 1. Follow ops/state/jobs/ashen_make.md step 0a + checklist + safe area, with the fox kit.
 2. Stills first. Push a 12-frame sheet to R5/ BEFORE the final render.
 3. Final 1080x1920 mp4 to R5/ (under 45 MB), plus title, description, sources.
