@@ -1,12 +1,12 @@
 # SCHEDULE (desired state; edit this file to change timing, the next job reconciles it, see COMMON.md rule 3)
 | job | trigger id | desired cron | enabled |
 | ShoeBilly make+schedule (12:30 ET slot) | trig_018Xhga8bPFfaQA3Pm3hosqQ | CRON_TZ=America/New_York 23 5 * * * | yes |
-| Fox stories make+upload (Mon, Wed, Fri, Sun; 12-23 and 12-25 publish on ShoeBilly 18:30 ET, see ashen_make.md 0a) | trig_01X24GfUJhUHVqvb9NjVCcFq | through 2026-12-25: CRON_TZ=America/New_York 3 8 * * 0,1,3,4,5 (extra Thu 12-24 run: L9 Inky with the fox kit, publishes on Ashen Sun 12-27 23:30Z); from 2026-12-26 on set it back to CRON_TZ=America/New_York 3 8 * * 0,1,3,5 | yes |
+| Fox stories make+upload (Mon, Wed, Fri, Sun; the cats MADE 12-23 publish on ShoeBilly Sat 12-26 18:30 ET, the emus MADE 12-25 publish on ShoeBilly Mon 12-28 18:30 ET, see ashen_make.md 0a) | trig_01X24GfUJhUHVqvb9NjVCcFq | through 2026-12-25: CRON_TZ=America/New_York 3 8 * * 0,1,3,4,5 (extra Thu 12-24 run: L9 Inky with the fox kit, publishes on Ashen Sun 12-27 23:30Z); from 2026-12-26 on set it back to CRON_TZ=America/New_York 3 8 * * 0,1,3,5 | yes |
 | Daily stats report | trig_014KEMaTY6NLuxbp9V1mKxvW | CRON_TZ=America/New_York 17 19 * * * | yes |
 | Weekly comparison report (Sat, feeds the Sunday weekly review; was daily until 2026-12-22) | trig_01AxEnR8MRzysRKsCfJkeRjz | CRON_TZ=America/New_York 47 20 * * 6 | yes |
 | Daily compile (AM) | trig_01MWeRfM8MS4dvxDYgxBz13z | CRON_TZ=America/New_York 37 7 * * * | yes |
 Old in-chat compile chain: retired; the last 3 leftover one-shots were turned OFF on 2026-12-22 (owner let Claude set the schedules). There is no PM compile. Do not re-enable or recreate them.
-All recurring jobs run on claude-sonnet-5-6 (owner request 2026-12-22). Publish times and Shorts per week stay frozen until the bet reads (SB-1 about 2027-01-03, A-1 about 2027-01-02).
+All recurring jobs run on claude-sonnet-5-6 (owner request 2026-12-22). Publish times and Shorts per week stay frozen until the bet reads (SB-1 about 2027-01-03, A-1 on 2027-01-05, see compile.md 3e).
 
 ## Owner long-form on Ashen (owner request 2026-12-22; HE films and uploads, the jobs never do)
 FIRST ONE IS ALREADY UPLOADED: Sat 2026-12-26 09:10 America/New_York (14:10Z; moved from 14:00 ET on 2026-12-23), 'I Became Minecraft's Tuffest Player' (2:03, video dXON4bNTdmc, private + publish_at, notify subscribers on, custom thumbnail). Jobs only read its numbers; never move, hide, retitle or repost it.

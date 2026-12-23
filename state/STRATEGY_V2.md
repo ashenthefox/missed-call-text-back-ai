@@ -1,6 +1,6 @@
 # STRATEGY V2 (2026-12-20, Claude, owner order: 'RADICALLY REVAMP THIS ENTIRE STRATEGY'). THIS FILE SUPERSEDES EVERY RULE, TEST AND RUN-MINIMUM IN state/archive/ (topic_queue_v1 rules 1-97, goals_v1). Read it FIRST in every job. Max one page; a new rule must replace an old one.
 
-## 0. THE GOAL (never lose it): subscribers, 'kaboom', through quality over quantity; these channels are the owner's legacy and Claude carries them. Every decision is judged by: does this make a stranger subscribe?
+## 0. THE GOAL (never lose it): subscribers, 'kaboom', through quality over quantity; these channels matter a lot to the owner. Every decision is judged by: does this make a stranger subscribe?
 
 ## 1. Why the revamp (measured, Windsor + reports, 2026-12-20)
 - ShoeBilly: 23 public Shorts. About 12 sit in a 1.1k-1.4k band, Train Tracks #4 is 0.63x, ONE breakout (Manhole Covers 31.9k), 0-1 subs per Short, 96-98% of views from the Shorts feed. Twelve variations of one recipe taught us only that the floor is stable.
