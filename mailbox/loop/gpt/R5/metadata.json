@@ -1,0 +1,18 @@
+{
+  "status": "draft_not_approved_for_upload",
+  "channel": "AshenTheFox",
+  "pack": "L10",
+  "title": "The Ferret That Cleaned A Particle Accelerator 🐾",
+  "description": "A tiny ferret named Felicia helped technicians clean particle accelerator pipes by carrying a string that pulled a cleaning swab. Original 3D animation made for this channel; facts checked against the sources below.\nhttps://history.fnal.gov/historical/people/felicia_tiny.html\nhttps://history.fnal.gov/historical/people/felicia_sun_times.html\nhttps://mag.uchicago.edu/science-medicine/fuzzy-concept\nhttps://history.fnal.gov/historical/people/felicia_tribune.html\nhttps://news.fnal.gov/2016/10/felicia-helps-out/\n#shorts #ferret #science",
+  "categoryId": "24",
+  "madeForKids": false,
+  "notifySubscribers": false,
+  "default_language": "en",
+  "localizations": {
+    "es": {"title":"El Hurón Que Limpió Un Acelerador De Partículas 🐾","description":"Felicia, un pequeño hurón, llevó un hilo por las tuberías para que los técnicos pudieran limpiarlas con una esponja."},
+    "fil": {"title":"Ang Ferret Na Tumulong Maglinis Ng Particle Accelerator 🐾","description":"Ang maliit na ferret na si Felicia ay nagdala ng tali sa mga tubo upang maipadaan ng mga technician ang panlinis."},
+    "th": {"title":"เฟอเร็ตที่ช่วยทำความสะอาดเครื่องเร่งอนุภาค 🐾","description":"เฟลิเซีย เฟอเร็ตตัวเล็ก ช่วยลากเชือกผ่านท่อเพื่อให้ช่างดึงอุปกรณ์ทำความสะอาดตามไปได้"}
+  },
+  "schedule": "UNKNOWN until actual native Studio and Zernio slots reconciled after SWITCH and OLD_OFF",
+  "notes": "No whole-ring claim. The alarm, dust gag and machine glow are illustrative. No music. No upload while R5 remains unapproved."
+}

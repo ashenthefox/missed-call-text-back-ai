@@ -1,0 +1,66 @@
+{
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": "60/1",
+  "duration_s": 21.666667,
+  "size_bytes": 22892445,
+  "frames_decoded": 1300,
+  "lufs": -15.8,
+  "peak_dbfs": -3.1,
+  "black_frames": 0,
+  "frozen_runs": 0,
+  "silences": [
+    "silence_start: 3.938229",
+    "silence_end: 4.439146 | silence_duration: 0.500917",
+    "silence_start: 6.952396",
+    "silence_end: 7.41475 | silence_duration: 0.462354",
+    "silence_start: 9.874354",
+    "silence_end: 10.316979 | silence_duration: 0.442625",
+    "silence_start: 13.272458",
+    "silence_end: 13.705021 | silence_duration: 0.432562",
+    "silence_start: 15.813875",
+    "silence_end: 16.162667 | silence_duration: 0.348792",
+    "silence_start: 18.864625",
+    "silence_end: 19.209167 | silence_duration: 0.344542",
+    "silence_start: 21.400958",
+    "silence_end: 21.674667 | silence_duration: 0.273708"
+  ],
+  "saturation_6": [
+    0.6002195477485657,
+    0.6598936319351196,
+    0.631070613861084,
+    0.5815316438674927,
+    0.5346202850341797,
+    0.6010680794715881
+  ],
+  "brightness": 103.13119506835938,
+  "per_shot_mean_diff": {
+    "S00": 0.906,
+    "S01": 3.295,
+    "S02": 2.491,
+    "S03": 6.477,
+    "S04": 9.497,
+    "S05": 8.094,
+    "S06": 3.944,
+    "S07": 1.758,
+    "S08": 4.156,
+    "S09": 2.412,
+    "S10": 1.893,
+    "S11": 3.891,
+    "S12": 0.664
+  },
+  "sha256": "43f79c9c3d1127c525c77925bab3d89b0519356f97c0f0798662e9878cff0e1b",
+  "checks": {
+    "size": true,
+    "fps": true,
+    "duration": true,
+    "under_45mb": true,
+    "lufs": true,
+    "peak": true,
+    "no_black": true,
+    "no_freeze": true,
+    "saturation": true
+  }
+}

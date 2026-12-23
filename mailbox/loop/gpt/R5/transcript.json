@@ -1,0 +1,420 @@
+{
+  "expected": "A ferret helped clean a particle accelerator by running through a giant metal pipe. Now watch her drag this string through the metal pipe. She squeezed through three hundred feet of narrow tubing. Workers tied a cleaning swab to the string and pulled it. The swab dragged out dust and scraps. One account says she wore a diaper to avoid a mess. Then a mechanical cleaner took her job.",
+  "transcript": "A ferret helped clean a particle accelerator by running through a giant metal pipe. Now watch her drag this string through the metal pipe. She squeezed through 300 feet of narrow tubing. Workers tied a cleaning swab to the string and pulled it. The swab dragged out dust and scraps. One account says she wore a diaper to avoid a mess. Then a mechanical cleaner took her job.",
+  "expected_words": 69,
+  "observed_words": 69,
+  "diff": [
+    "  a",
+    "  ferret",
+    "  helped",
+    "  clean",
+    "  a",
+    "  particle",
+    "  accelerator",
+    "  by",
+    "  running",
+    "  through",
+    "  a",
+    "  giant",
+    "  metal",
+    "  pipe",
+    "  now",
+    "  watch",
+    "  her",
+    "  drag",
+    "  this",
+    "  string",
+    "  through",
+    "  the",
+    "  metal",
+    "  pipe",
+    "  she",
+    "  squeezed",
+    "  through",
+    "  three",
+    "  hundred",
+    "  feet",
+    "  of",
+    "  narrow",
+    "  tubing",
+    "  workers",
+    "  tied",
+    "  a",
+    "  cleaning",
+    "  swab",
+    "  to",
+    "  the",
+    "  string",
+    "  and",
+    "  pulled",
+    "  it",
+    "  the",
+    "  swab",
+    "  dragged",
+    "  out",
+    "  dust",
+    "  and",
+    "  scraps",
+    "  one",
+    "  account",
+    "  says",
+    "  she",
+    "  wore",
+    "  a",
+    "  diaper",
+    "  to",
+    "  avoid",
+    "  a",
+    "  mess",
+    "  then",
+    "  a",
+    "  mechanical",
+    "  cleaner",
+    "  took",
+    "  her",
+    "  job"
+  ],
+  "exact_normalized": true,
+  "word_timestamps": [
+    {
+      "word": " A",
+      "start": 0.0,
+      "end": 0.14
+    },
+    {
+      "word": " ferret",
+      "start": 0.14,
+      "end": 0.46
+    },
+    {
+      "word": " helped",
+      "start": 0.46,
+      "end": 0.62
+    },
+    {
+      "word": " clean",
+      "start": 0.62,
+      "end": 0.88
+    },
+    {
+      "word": " a",
+      "start": 0.88,
+      "end": 1.06
+    },
+    {
+      "word": " particle",
+      "start": 1.06,
+      "end": 1.26
+    },
+    {
+      "word": " accelerator",
+      "start": 1.26,
+      "end": 1.58
+    },
+    {
+      "word": " by",
+      "start": 1.58,
+      "end": 2.22
+    },
+    {
+      "word": " running",
+      "start": 2.22,
+      "end": 2.48
+    },
+    {
+      "word": " through",
+      "start": 2.48,
+      "end": 2.7
+    },
+    {
+      "word": " a",
+      "start": 2.7,
+      "end": 2.8
+    },
+    {
+      "word": " giant",
+      "start": 2.8,
+      "end": 3.04
+    },
+    {
+      "word": " metal",
+      "start": 3.04,
+      "end": 3.38
+    },
+    {
+      "word": " pipe.",
+      "start": 3.38,
+      "end": 3.62
+    },
+    {
+      "word": " Now",
+      "start": 4.46,
+      "end": 4.58
+    },
+    {
+      "word": " watch",
+      "start": 4.58,
+      "end": 4.92
+    },
+    {
+      "word": " her",
+      "start": 4.92,
+      "end": 5.1
+    },
+    {
+      "word": " drag",
+      "start": 5.1,
+      "end": 5.32
+    },
+    {
+      "word": " this",
+      "start": 5.32,
+      "end": 5.54
+    },
+    {
+      "word": " string",
+      "start": 5.54,
+      "end": 5.84
+    },
+    {
+      "word": " through",
+      "start": 5.84,
+      "end": 6.12
+    },
+    {
+      "word": " the",
+      "start": 6.12,
+      "end": 6.22
+    },
+    {
+      "word": " metal",
+      "start": 6.22,
+      "end": 6.42
+    },
+    {
+      "word": " pipe.",
+      "start": 6.42,
+      "end": 6.66
+    },
+    {
+      "word": " She",
+      "start": 7.46,
+      "end": 7.54
+    },
+    {
+      "word": " squeezed",
+      "start": 7.54,
+      "end": 7.7
+    },
+    {
+      "word": " through",
+      "start": 7.7,
+      "end": 8.14
+    },
+    {
+      "word": " 300",
+      "start": 8.14,
+      "end": 8.54
+    },
+    {
+      "word": " feet",
+      "start": 8.54,
+      "end": 8.9
+    },
+    {
+      "word": " of",
+      "start": 8.9,
+      "end": 9.06
+    },
+    {
+      "word": " narrow",
+      "start": 9.06,
+      "end": 9.26
+    },
+    {
+      "word": " tubing.",
+      "start": 9.26,
+      "end": 9.56
+    },
+    {
+      "word": " Workers",
+      "start": 10.46,
+      "end": 10.46
+    },
+    {
+      "word": " tied",
+      "start": 10.46,
+      "end": 10.82
+    },
+    {
+      "word": " a",
+      "start": 10.82,
+      "end": 10.94
+    },
+    {
+      "word": " cleaning",
+      "start": 10.94,
+      "end": 11.18
+    },
+    {
+      "word": " swab",
+      "start": 11.18,
+      "end": 11.64
+    },
+    {
+      "word": " to",
+      "start": 11.64,
+      "end": 11.78
+    },
+    {
+      "word": " the",
+      "start": 11.78,
+      "end": 11.9
+    },
+    {
+      "word": " string",
+      "start": 11.9,
+      "end": 12.18
+    },
+    {
+      "word": " and",
+      "start": 12.18,
+      "end": 12.6
+    },
+    {
+      "word": " pulled",
+      "start": 12.6,
+      "end": 12.8
+    },
+    {
+      "word": " it.",
+      "start": 12.8,
+      "end": 13.04
+    },
+    {
+      "word": " The",
+      "start": 13.9,
+      "end": 14.0
+    },
+    {
+      "word": " swab",
+      "start": 14.0,
+      "end": 14.28
+    },
+    {
+      "word": " dragged",
+      "start": 14.28,
+      "end": 14.44
+    },
+    {
+      "word": " out",
+      "start": 14.44,
+      "end": 14.76
+    },
+    {
+      "word": " dust",
+      "start": 14.76,
+      "end": 14.94
+    },
+    {
+      "word": " and",
+      "start": 14.94,
+      "end": 15.28
+    },
+    {
+      "word": " scraps.",
+      "start": 15.28,
+      "end": 15.54
+    },
+    {
+      "word": " One",
+      "start": 16.24,
+      "end": 16.26
+    },
+    {
+      "word": " account",
+      "start": 16.26,
+      "end": 16.44
+    },
+    {
+      "word": " says",
+      "start": 16.44,
+      "end": 16.82
+    },
+    {
+      "word": " she",
+      "start": 16.82,
+      "end": 17.22
+    },
+    {
+      "word": " wore",
+      "start": 17.22,
+      "end": 17.38
+    },
+    {
+      "word": " a",
+      "start": 17.38,
+      "end": 17.5
+    },
+    {
+      "word": " diaper",
+      "start": 17.5,
+      "end": 17.68
+    },
+    {
+      "word": " to",
+      "start": 17.68,
+      "end": 18.02
+    },
+    {
+      "word": " avoid",
+      "start": 18.02,
+      "end": 18.26
+    },
+    {
+      "word": " a",
+      "start": 18.26,
+      "end": 18.42
+    },
+    {
+      "word": " mess.",
+      "start": 18.42,
+      "end": 18.62
+    },
+    {
+      "word": " Then",
+      "start": 19.48,
+      "end": 19.48
+    },
+    {
+      "word": " a",
+      "start": 19.48,
+      "end": 19.74
+    },
+    {
+      "word": " mechanical",
+      "start": 19.74,
+      "end": 19.98
+    },
+    {
+      "word": " cleaner",
+      "start": 19.98,
+      "end": 20.44
+    },
+    {
+      "word": " took",
+      "start": 20.44,
+      "end": 20.78
+    },
+    {
+      "word": " her",
+      "start": 20.78,
+      "end": 20.86
+    },
+    {
+      "word": " job.",
+      "start": 20.86,
+      "end": 21.1
+    }
+  ]
+}
