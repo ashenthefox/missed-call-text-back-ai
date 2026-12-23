@@ -1,0 +1,4 @@
+# Owner's on-demand operating instruction
+Owner's words in this chat, 2026-12-23 20:19 ICT: "instead of scheduled tasks like Claude, I will tell you “make video long” or “make edit” or “make short”, and you do and set schedule incrementally instead of a schedule."
+Owner repeated 22:50 ICT: "ChatGPT will have no scheduled tasks its incremental add next videos on demand autonomously but not on schedule."
+This is explicit owner instruction, not my inference. No B/C recurring production tasks. Separate requested one-shot R1 test was just a test. After SWITCH and OLD_OFF, production requested by owner, QA then schedule each individual approved video to a reconciled slot; no new content, stats or feed checks automatically unless owner explicitly requests a schedule. Do not enable old jobs. No channel change today.
