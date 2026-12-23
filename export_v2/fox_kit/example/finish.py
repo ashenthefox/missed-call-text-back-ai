@@ -70,7 +70,7 @@ def caption(im, t):
             st = cc[(k, act)]; q = t - s; paste(im, st, 540, CAPY(t), 1 + .16 * math.exp(-q / .035)); return
 YS = dict(S1=1545, S8=1595, S2a=1500, S2b=1500, S2c=1500, S2d=1440, S3=1235, S3b=1400, S4b=1330, S5b=1500, S6=1500, S7b=1500)
 def CAPY(t):
-    n = [k for k in ORD if t_of[k] <= t + 1e-6][-1]; return YS.get(n, 1420)
+    n = [k for k in ORD if t_of[k] <= t + 1e-6][-1]; return min(YS.get(n, 1400), 1400)  # SAFE AREA: YouTube covers everything below y 1498 with the channel name and title
 # ---- 3) sound (all synthesised here; no music)
 SR = 48000; A = np.zeros(int((D + .5) * SR)); rnd = np.random.default_rng(3)
 def add(x, t, g): i = max(0, int(t * SR)); m = min(len(x), len(A) - i); A[i:i + m] += x[:m] * g
