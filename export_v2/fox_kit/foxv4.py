@@ -41,6 +41,7 @@ class Fox:
         s.hips.location = hips; s.hips.rotation_euler = [D2R(a) for a in lean]; s.hips.scale = (1 / math.sqrt(sq), 1 / math.sqrt(sq), sq); K(s.hips, "location", "rotation_euler", "scale")
         def bone(k, r): s.pb[k].rotation_quaternion = _q(*r); s.pb[k].keyframe_insert("rotation_quaternion", frame=f)
         bone("head", head); s.neck.rotation_euler = [D2R(a) for a in head]; K(s.neck, "rotation_euler")
+        ears = min(ears, .30)   # more than this pulls the top of his head into two bumps
         for k, sx in (("earL", -1), ("earR", 1)): bone(k, (-14 * ears, sx * 16 * ears, 0))
         l, sw, cu = tail; bone("tail1", (0, (l - 40) * .22, sw * .55)); bone("tail2", (cu * .3, 0, sw * .75))
         for k, sx in (("pawL", -1), ("pawR", 1)): bone(k, ((feet or {}).get(sx, (0, 0, 0, 0))[3] if feet and len(feet.get(sx, ())) > 3 else 0, 0, 0))

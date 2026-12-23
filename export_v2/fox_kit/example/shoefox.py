@@ -158,7 +158,7 @@ def S5b():
     sh, O = night_pile(1.75, 3.4, 260, .62); fx = Fox(); F_ = flips(sh, fx); rim(1.3); light("AREA", (-.5, -2.7, 1.5), 92, (1., .88, .64), .45, (0, 0, 1.0))
     for f, t, u, s_ in frames("S5b"):
         g = 0 if s_ < .35 else (-34 if s_ < .75 else (34 if s_ < 1.12 else 0)); g = g * 1.0; sm = seg(t, 13.62, 13.85); hop = math.exp(-((t - 12.80) / .05) ** 2) + math.exp(-((t - 13.20) / .05) ** 2)
-        fx.pose(f, head=(5 * sm, 13 * sm, .8 * sin(t * 46) * (1 - sm)), eye=("shock" if s_ < .35 else "left" if g < 0 else "right" if g > 0 else "blink" if abs(t - 13.70) < .07 else "open"), ears=.10 + .55 * sm, tail=(48, 10 * sin(t * 6), 14), sq=1 + .03 * hop)
+        fx.pose(f, head=(5 * sm, 13 * sm, .8 * sin(t * 46) * (1 - sm)), eye=("shock" if s_ < .35 else "left" if g < 0 else "right" if g > 0 else "blink" if abs(t - 13.70) < .07 else "open"), ears=.10, tail=(48, 10 * sin(t * 6), 14), sq=1 + .03 * hop)
         for i, o in enumerate(F_): o.rotation_euler = (D2R(97 + 9 * sin(t * 7 + i)), D2R((14 + 5 * sin(t * 6)) * (1 if i else -1)), D2R(10 * (1 if i else -1))); key(o, f, "rotation_euler")
     cam_track("S5b", lambda t, u: ((.0, -2.30 + .34 * ease(u), 1.02), (0, 0, .92)), 34, lambda t: (0, -.3, 1.05), 2.6)
 def S6():
