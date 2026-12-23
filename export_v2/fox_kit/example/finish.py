@@ -53,7 +53,7 @@ def hud(im, t):
     if t_of["S2a"] <= t < t_of["S4a"]:
         c = [x for x in CNT if x[0] <= t]
         if c: q = t - c[-1][0]; paste(im, chip(c[-1][1]), 540, 215, 1 + .24 * math.exp(-q / .05) + (.25 if c[-1][1] == "100+" else 0))
-    if t_of["S4b"] + .30 <= t < t_of["S4c"]: q = t - t_of["S4b"] - .30; paste(im, Q, 800, 480, pop(q, .16) * .8, 8 * math.sin(q * 14))
+    if t_of["S4b"] + .30 <= t < t_of["S4c"]: q = t - t_of["S4b"] - .30; paste(im, Q, 800, 640, pop(q, .16) * .8, 8 * math.sin(q * 14))
     if 15.75 <= t < 16.0 and False: pass
     if t_of["S6"] + .75 <= t < t_of["S6b"]: paste(im, BIG, 540, 260, pop(t - t_of["S6"] - .75, .18))
     if t_of["S7"] + .22 <= t < t_of["S7b"] - .04: q = t - t_of["S7"] - .22; paste(im, BUB, 560, 420, pop(q, .18), 2.5 * math.sin(q * 8))

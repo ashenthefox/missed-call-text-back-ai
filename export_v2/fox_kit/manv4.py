@@ -22,9 +22,10 @@ class OldMan:
         bm = bmesh.new(); bm.from_mesh(me); bm.verts.ensure_lookup_table(); dead = [q for q in bm.faces if max(arm[w.index] for w in q.verts) - min(arm[w.index] for w in q.verts) > .45 and max(z[w.index] for w in q.verts) < .565]; vs = {w for q in dead for w in q.verts}; bmesh.ops.delete(bm, geom=dead, context="FACES_ONLY"); ul = bm.loops.layers.uv.active; bm.edges.ensure_lookup_table(); fr = bmesh.ops.holes_fill(bm, edges=[e for e in bm.edges if e.is_boundary and (e.verts[0] in vs or e.verts[1] in vs)], sides=0); nf = set(fr["faces"])
         for q in nf:
             q.smooth = True
-            for l in q.loops:
-                o_ = [k for k in l.vert.link_loops if k.face not in nf]
-                if o_: l[ul].uv = o_[0][ul].uv
+            cand = [k[ul].uv.copy() for l in q.loops for k in l.vert.link_loops if k.face not in nf]
+            if cand:   # one plain shirt colour per patch: mixed corners smear the whole texture over it (looked like cracks)
+                best = max(cand, key=lambda u: float(T[min(h - 1, max(0, int(u[1] * h))), min(w - 1, max(0, int(u[0] * w)))].min()))
+                for l in q.loops: l[ul].uv = best
         print("filled", len(nf)); bm.to_mesh(me); bm.free(); assert len(me.vertices) == n
         W = dict(armL=arm * (1 - fo) * (x < 0), armR=arm * (1 - fo) * (x >= 0), foreL=arm * fo * (x < 0), foreR=arm * fo * (x >= 0), head=hd * (1 - br), brow=hd * br, legL=leg * (x < 0), legR=leg * (x >= 0)); W["body"] = np.clip(1 - sum(W.values()), 0, 1)
         for k, w_ in W.items():
@@ -32,8 +33,11 @@ class OldMan:
             for i in np.where(w_ > .003)[0]: g.add([int(i)], float(w_[i]), "REPLACE")
         o.parent = A; md = o.modifiers.new("arm", "ARMATURE"); md.object = A; s.pb = {k: A.pose.bones[k] for k in PV}
         for b in s.pb.values(): b.rotation_mode = "QUATERNION"
-        m = bpy.data.materials.new("oldman"); m.use_nodes = True; nt = m.node_tree; b = nt.nodes["Principled BSDF"]; b.inputs["Roughness"].default_value = .68; b.inputs["Sheen Weight"].default_value = .2; t = [nt.nodes.new("ShaderNodeTexImage") for _ in range(2)]; [setattr(q, "image", bpy.data.images.load(TEXD + "man_%s.png" % k, check_existing=True)) for q, k in zip(t, ("norm", "shock"))]; mx = nt.nodes.new("ShaderNodeMix"); mx.data_type = "RGBA"; nt.links.new(t[0].outputs[0], mx.inputs[6]); nt.links.new(t[1].outputs[0], mx.inputs[7]); nt.links.new(mx.outputs[2], b.inputs["Base Color"]); s.fac = mx.inputs[0]; s.fac.default_value = 0; me.materials.clear(); me.materials.append(m)
+        m = bpy.data.materials.new("oldman"); m.use_nodes = True; nt = m.node_tree; b = nt.nodes["Principled BSDF"]; b.inputs["Roughness"].default_value = .68; b.inputs["Sheen Weight"].default_value = .2; t = [nt.nodes.new("ShaderNodeTexImage") for _ in range(2)]; [setattr(q, "image", bpy.data.images.load(TEXD + "man_%s.png" % k, check_existing=True)) for q, k in zip(t, ("norm", "shock"))]; mx = nt.nodes.new("ShaderNodeMix"); mx.data_type = "RGBA"; nt.links.new(t[0].outputs[0], mx.inputs[6]); nt.links.new(t[1].outputs[0], mx.inputs[7]); nt.links.new(mx.outputs[2], b.inputs["Base Color"]); gm = nt.nodes.new("ShaderNodeNewGeometry"); ml = nt.nodes.new("ShaderNodeMath"); ml.operation = "MULTIPLY"; ml.inputs[1].default_value = .16; nt.links.new(gm.outputs["Backfacing"], ml.inputs[0]); nt.links.new(ml.outputs[0], b.inputs["Emission Strength"]); b.inputs["Emission Color"].default_value = (.75, .78, .80, 1); s.fac = mx.inputs[0]; s.fac.default_value = 0; me.materials.clear(); me.materials.append(m)
         s.sneak = shoes.add("sneaker", (.80, .002, .012), (0, 0, 0), (0, 0, 0), 1.52); s.attach(s.sneak, "legL", (-.093 * MS, -.045 * MS, 0.0), Matrix.Identity(3), 1.52)
+        lin = mat("lining", (.72, .75, .76), .7)   # a plain sleeve inside each arm, only seen through the slits where arm and vest were one piece
+        for k, sx in (("L", -1), ("R", 1)):
+            for bn, r_, pts in (("arm" + k, .027, [(.196, .03, .560), (.208, .035, .52), (.226, .035, .465)]), ("fore" + k, .030, [(.226, .035, .465), (.238, .03, .44), (.246, .02, .415)]), ("fore" + k, .057, [(.231, .045, .412), (.234, .045, .395), (.237, .045, .380)])): s.attach(tube([(sx * p[0] * MS, p[1] * MS, p[2] * MS) for p in pts], r_ * MS, lin), bn, (0, 0, 0), Matrix.Identity(3))
         s.torch = empty("torch"); DK = mat("fl", (.03, .03, .04), .3, .6); s.lens = emat("flens", (1., .93, .72), 14.); cyl((0, -.10, 0), .042, .24, DK, s.torch, (D2R(90), 0, 0)); cyl((0, -.245, 0), .064, .08, DK, s.torch, (D2R(90), 0, 0), r2=.046); cyl((0, -.287, 0), .055, .008, s.lens, s.torch, (D2R(90), 0, 0)); s.torch.parent = s.hips; s.torch.rotation_mode = "QUATERNION"
     def attach(s, o, bone, P, R, sc=1.):
         o.parent = s.A; o.parent_type = "BONE"; o.parent_bone = bone; tail = s.PV[bone] + Vector((0, 0, .1)); o.location = BB.transposed() @ (Vector(P) - tail); o.rotation_mode = "QUATERNION"; o.rotation_quaternion = (BB.transposed() @ R).to_quaternion(); o.scale = (sc,) * 3

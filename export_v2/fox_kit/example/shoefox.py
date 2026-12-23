@@ -102,12 +102,28 @@ def growth(name, H0, H1, t0, t1, camfn, heroes=(), n=300, lens=30):
     cam_track(name, camfn, lens)
 def S3(): growth("S3", .22, .95, 5.27, 6.93, lambda t, u: ((-.12 + .24 * u, -4.7, .62 + .10 * u), (0, 0, .90 + .22 * u)), [("slipper", (1., .30, .62), (-.56, -2.35, .02), 150, 5.46), ("sandal", (.02, .62, .72), (.02, -2.55, .02), 185, 6.0), ("sneaker", (.95, .90, .82), (.60, -2.35, .02), 215, 6.36)], 210)
 def S3b(): growth("S3b", .85, 2.15, 6.93, 7.62, lambda t, u: ((.5 - .9 * u, -5.0 - 1.1 * ease(u), .55 + .25 * u), (0, 0, 1.30 + .42 * ease(u))), (), 430, 28)
+def hollow():
+    """a real doorway: cut the wall, the frame and the flat glow panel, put a warm hall behind them"""
+    for o in list(bpy.data.objects):
+        if o.type not in ("MESH", "CURVE") or not o.data.materials: continue
+        n = o.data.materials[0].name; bpy.context.view_layer.update(); c = sum((o.matrix_world @ Vector(b) for b in o.bound_box), Vector()) / 8; d = o.dimensions
+        if n.startswith("inside"): o.location.y += 2.3; o.scale = [q * k for q, k in zip(o.scale, (3.2, 1, 1.5))]
+        elif n.startswith("wall") and d.x > 5 and c.z - .1 < 2.15:
+            m = o.data.materials[0]; bpy.data.objects.remove(o)
+            for sx in (-1, 1): box((sx * 1.83, 1.30, c.z), (2.56, .06, .205), m, rot=(D2R(5), 0, 0))
+        elif n.startswith(("plant", "pot")) and c.x < 0: o.location.x -= .34
+        elif n.startswith("trim") and abs(c.x) < .01 and 1.1 < d.x < 1.3 and d.z > 2:
+            m = o.data.materials[0]; bpy.data.objects.remove(o); box((0, 1.24, 2.225), (1.22, .10, .11), m, bev=.01)
+            for sx in (-1, 1): box((sx * .555, 1.24, 1.18), (.11, .10, 2.04), m, bev=.01)
+    H = mat("hall", (.85, .52, .24), .8); FL = mat("hallf", (.42, .20, .08), .6); box((0, 2.3, .15), (3.2, 2.2, .06), FL)
+    for sx in (-1, 1): box((sx * 1.5, 2.4, 1.3), (.06, 2.2, 2.6), H)
+    light("AREA", (0, 2.6, 2.3), 70, (1., .72, .40), .9, (0, 1.6, .9))
 def S4a():
-    """door opens: warm light, man in pajamas, squinting"""
-    night_world(k=.8); ground(); dr = porch((.10, .20, .70), (.80, .30, .22), (.95, .62, .06), 1.1, True, 4); sh = Shoes(); mn = OldMan((0, .52, .18), 0, sh); rim(.7); light("AREA", (-1.4, -3.2, 2.6), 210, (1., .80, .58), 1.2, (0, .5, 1.4)); light("AREA", (0, 1.05, 1.2), 60, (1., .55, .18), .8, (0, -2, .4)); grass((-3, 3, -2.6, -.9))
+    """door swings open, warm light, the old man marches out and stops, squinting"""
+    night_world(k=.8); ground(); dr = porch((.10, .20, .70), (.80, .30, .22), (.95, .62, .06), 1.1, True, 4); hollow(); sh = Shoes(); mn = OldMan((0, 2.2, .18), 0, sh); rim(.7); light("AREA", (-1.4, -3.2, 2.6), 210, (1., .80, .58), 1.2, (0, .5, 1.4)); light("AREA", (0, 1.05, 1.2), 60, (1., .55, .18), .8, (0, -2, .4)); grass((-3, 3, -2.6, -.9))
     for f, t, u, s_ in frames("S4a"):
-        op = seg(s_, .02, .26); dr.rotation_euler = (0, 0, D2R(-112 * op + 7 * sin(s_ * 30) * math.exp(-s_ * 7) * (s_ > .2))); key(dr, f, "rotation_euler"); st = seg(s_, .10, .34); lk = seg(s_, .55, .75)
-        mn.pose(f, loc=(0, 1.10 - .56 * st, .18), hips=(0, 0, .05 * abs(sin(s_ * 16)) * (1 - st)), bend=(7 * lk, 2.5 * sin(s_ * 16) * (1 - st), 0), head=(13 * lk, 0, 7 * sin(s_ * 9) * (1 - lk)), arm={-1: (-16, 6, 0), 1: (8 * sin(s_ * 16) * (1 - st), -5, 0)}, fore={-1: (-22, 0, 0)}, leg={-1: (18 * sin(s_ * 16) * (1 - st), 0, 0), 1: (-18 * sin(s_ * 16) * (1 - st), 0, 0)}, brow=-.35, sq=1 + .015 * sin(s_ * 14), torch=(35, -18))
+        op = seg(s_, .0, .20); dr.rotation_euler = (0, 0, D2R(-116 * op + 6 * sin(s_ * 30) * math.exp(-s_ * 7) * (s_ > .2))); key(dr, f, "rotation_euler"); st = seg(s_, .06, .58); g = 1 - st; w = s_ * 17; mv = math.sin(pi * min(1, max(0, (s_ - .06) / .52))); lk = seg(s_, .68, .84); tw = 26 * mv
+        mn.pose(f, loc=(.04 * mv, 2.15 - 1.61 * st, .18), yaw=tw, hips=(0, 0, .055 * abs(sin(w)) * min(1, mv * 2)), bend=(7 * lk + 5 * mv, 3 * sin(w) * mv, 0), head=(13 * lk, 0, -tw * .8 + 6 * sin(s_ * 9) * (1 - lk) * st), arm={-1: (-16, 6 - 12 * mv, 0), 1: (14 * sin(w) * mv, -5 + 10 * mv, 0)}, fore={-1: (-22, 0, 0)}, leg={-1: (22 * sin(w) * mv, 0, 0), 1: (-22 * sin(w) * mv, 0, 0)}, brow=-.35, sq=1 + .015 * sin(s_ * 14), torch=(35, -18))
     cam_track("S4a", lambda t, u: ((-.15 + .1 * u, -2.75 + .42 * ease(u), 1.30), (0, .6, 1.42 - .06 * seg(u, .5, 1))), 30)
 def S4b():
     """one shoe, one sock, wiggling toes"""
@@ -155,7 +171,7 @@ def S6b():
     """his jaw drops"""
     night_world(k=.8); ground(); hedge(-5, 5, 2.6, 1.5); tree(-2.8, 4.6, 4., 1.4, (.03, .13, .24), 3); tree(2.7, 5.2, 4.2, 1.4, (.03, .13, .24), 4); sh = Shoes(); mn = OldMan((0, 0, 0), 0, sh); rim(1.5); light("AREA", (.8, -2.4, 1.2), 90, (1., .72, .40), .8, (0, 0, 1.8)); light("AREA", (-1.6, -2.0, 2.4), 60, (1., .85, .70), 1., (0, 0, 1.8))
     for f, t, u, s_ in frames("S6b"):
-        d = seg(s_, .10, .28); w = 1 + .10 * sin(s_ * 24) * math.exp(-max(0, s_ - .25) * 5); mn.pose(f, hips=(0, 0, .16 * math.exp(-((s_ - .2) / .06) ** 2)), bend=(-4 * d, 3 * sin(s_ * 22) * d * math.exp(-s_ * 2), 0), head=(-7 * d, 5 * d * sin(s_ * 5), 0), arm={-1: (-128 * d - 10, 26 * d, 0), 1: (-128 * d - 10, -26 * d, 0)}, fore={-1: (-34 * d, 0, -20 * d), 1: (-34 * d, 0, 20 * d)}, brow=-.3 + 1.3 * d * w, shock=1. if s_ > .14 else 0., sq=1 + .10 * math.exp(-((s_ - .2) / .07) ** 2) - .05 * math.exp(-((s_ - .08) / .04) ** 2)); mn.torch.scale = (.001,) * 3; key(mn.torch, f, "scale")
+        d = seg(s_, .10, .28); w = 1 + .10 * sin(s_ * 24) * math.exp(-max(0, s_ - .25) * 5); mn.pose(f, hips=(0, 0, .16 * math.exp(-((s_ - .2) / .06) ** 2)), bend=(-4 * d, 3 * sin(s_ * 22) * d * math.exp(-s_ * 2), 0), head=(-7 * d, 5 * d * sin(s_ * 5), 0), arm={-1: (-75 * d - 10, 8 * d, 0), 1: (-75 * d - 10, -8 * d, 0)}, fore={-1: (-62 * d, 0, 16 * d), 1: (-62 * d, 0, -16 * d)}, brow=-.3 + 1.3 * d * w, shock=1. if s_ > .14 else 0., sq=1 + .10 * math.exp(-((s_ - .2) / .07) ** 2) - .05 * math.exp(-((s_ - .08) / .04) ** 2)); mn.torch.scale = (.001,) * 3; key(mn.torch, f, "scale")
     cam_track("S6b", lambda t, u: ((.10, -2.55 + .34 * ease(u), 1.62), (0, 0, 1.62)), 32)
 def digging(name, mx=0., K=1.):
     sh, O = night_pile(2.2, 2.35, 480, .8, (mx, .92)); mn = OldMan((mx, .42, .0), 180, sh); rim(1.5); light("AREA", (-1.8, -3.6, 3.2), 380 * K, (1., .78, .48), 1.4, (0, 1.2, 1.)); light("AREA", (2.4, -2.8, 1.2), 90, (.95, .30, .62), 1.4, (0, .6, .6)); moon((2.7, 13, 6.6), 1.5, 1.6); rnd = random.Random(5); FL = []; a, b = SHOT[name]; t0 = (a - 1) / FPS

@@ -16,3 +16,8 @@ Fix the bpy python path in run_all.py ($PY_BPY from setup.py) and the script nam
 7. finish.py final out.mp4 = 1080x1920, 60 fps, captions, HUD, sound. Rewrite hud(), CNT, YS, WHIP, SMASH and the add(...) sounds per story. Captions never cover the hero object.
 ## Rules
 Works with the sound off. One hero object with one unique colour. Last frame = first frame, and the first frame only makes full sense after the ending. If a character looks even a little creepy, swap the model; do not repair it.
+## Mistakes already made once (do not repeat)
+- A character stood in front of a closed door and the door swung through him. If someone comes out of a house use hollow() from example/shoefox.py (real doorway, warm hall) and start him 1 m behind the door.
+- Arms raised above about 85 degrees tear the old man's sleeves. Shock pose that works: arm pitch -85, fore pitch -62 (hands beside his cheeks).
+- Zoom to 200 % on every face, armpit, elbow, cuff and foot in the stills. Small dark cracks and blocky leftovers over the eyes are what reads as creepy.
+- Ready-made models are one solid mesh: arms are often glued to the body. Prefer models with the arms already away from the body, or keep the arm still and move the whole character.
