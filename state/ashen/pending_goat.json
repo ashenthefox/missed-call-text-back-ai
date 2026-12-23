@@ -1,0 +1,44 @@
+{
+ "status": "RENDERING",
+ "why": "Christmas story with live search demand (autocomplete 2026-12-23: gavle goat live / burning / 2026 / fire / history)",
+ "route": "Decided at the 22:35Z feed gate on 12-23 by the owner chat. ShoeBilly canary ALIVE -> ShoeBilly today 23:30Z (its evening slot is free, cats moved). DEAD -> Ashen 2026-12-24T15:00Z (search plays, not feed). Never on both channels. Reel on @ashenthefoxy right after it is public.",
+ "title": "Sweden's Christmas Goat Keeps Getting Burned 🐐",
+ "description": "The Gävle Goat is a giant straw goat that Gävle, Sweden, has put up every Christmas since 1966. About 30 of them have been burned. Others were hit by a car (1976), shot with a flaming arrow by people dressed as Santa and a gingerbread man (2005) and pecked apart by birds (2023). In 2010 somebody reportedly planned to steal it by helicopter.\n\nSources:\nVisit Gävle: https://visitgavle.se/en/gavlebockens-ode\nWikipedia: https://en.wikipedia.org/wiki/G%C3%A4vle_goat\nGävle Goat tracker: https://gavlegoat.com/\nThe Register: https://www.theregister.com/2021/12/29/yule_goat_arson/\n\nOriginal 3D animation made for this channel. Burning the goat is a crime; the fox is only here for the marshmallow.\n\n#gavlegoat #christmas #sweden",
+ "tags": [
+  "gavle goat",
+  "gävle goat",
+  "gävlebocken",
+  "gavle goat 2026",
+  "christmas goat",
+  "sweden christmas goat",
+  "yule goat",
+  "true story"
+ ],
+ "category_id": "24",
+ "privacy_status": "private",
+ "made_for_kids": false,
+ "notify_subscribers": false,
+ "default_language": "en",
+ "default_audio_language": "en",
+ "localizations": [
+  {
+   "language_code": "sv",
+   "localized_title": "Gävlebocken: halmbocken som alltid brinner 🐐",
+   "localized_description": "Gävlebocken har byggts varje jul sedan 1966. Ungefär 30 av dem har brunnit, en blev påkörd av en bil och en blev uppäten av fåglar."
+  },
+  {
+   "language_code": "es",
+   "localized_title": "La cabra navideña de Suecia que siempre queman 🐐",
+   "localized_description": "Historia real: cada Navidad, Gävle (Suecia) construye una cabra gigante de paja. Unas 30 han sido quemadas, una fue atropellada por un coche y otra se la comieron los pájaros."
+  },
+  {
+   "language_code": "fil",
+   "localized_title": "Ang Higanteng Kambing ng Sweden na Laging Sinusunog 🐐",
+   "localized_description": "Totoong kuwento: tuwing Pasko, gumagawa ang Gävle, Sweden ng higanteng kambing na dayami. Mga 30 na ang nasunog."
+  }
+ ],
+ "reel_caption": "Sweden's Christmas goat keeps getting burned 🐐\n\nThe Gävle Goat goes up every Christmas. About 30 have burned.\nOne got hit by a car. One got eaten by birds.\n\n#gavlegoat #christmas #sweden #truestory #animation",
+ "length_s": 22.2,
+ "script": "mc/goat_script.py",
+ "facts_checked": "2026-12-23"
+}

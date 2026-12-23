@@ -21,3 +21,5 @@ Works with the sound off. One hero object with one unique colour. Last frame = f
 - Arms raised above about 85 degrees tear the old man's sleeves. Shock pose that works: arm pitch -85, fore pitch -62 (hands beside his cheeks).
 - Zoom to 200 % on every face, armpit, elbow, cuff and foot in the stills. Small dark cracks and blocky leftovers over the eyes are what reads as creepy.
 - Ready-made models are one solid mesh: arms are often glued to the body. Prefer models with the arms already away from the body, or keep the arm still and move the whole character.
+## Second worked example: example/goatfilm.py + example/finish_goat.py + goatlib.py (2026-12-23, better than shoefox.py, copy this one)
+goatlib.py: Fire(points, parent) = cartoon flames that light up, Snowfall, snowground, town() = snowy Swedish street, Goat = a ready-made model re-covered in straw. goatfilm.py: 13 shots in 22 s, 30 linked copies with a rising counter, helicopter with a spinning rotor cut out of the model, a prop held in the mouth. Whole film was directed in stills (2 rounds), then STEP=3 at 216x384 (3 min) and only then rendered.
