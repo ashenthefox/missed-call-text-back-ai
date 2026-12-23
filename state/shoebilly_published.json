@@ -690,5 +690,30 @@
    "peak_dbfs": -1.9,
    "dup_ratio": 0.0
   }
+ },
+ {
+  "date": "2026-12-23",
+  "slug": "soda-can-bottom",
+  "title": "Why Do Soda Cans Have A Concave Bottom? | Everyday Object Secrets #4 🥤",
+  "topic": "Soda can concave bottom: a dome that holds the fizz pressure (up to 90 psi) and needs less metal than a flat bottom",
+  "video_id": "zernio:6b2bbb04c6f1c93e8d7e99d8",
+  "slot": "2026-12-23 12:30 America/New_York",
+  "status": "scheduled",
+  "gate": "PASS (GATE_V9=1; 22.55 s, -16.1 LUFS, -1.6 dBFS)",
+  "note": "SB-1 n=4 of 10; kitchen class; Everyday Object Secrets #4",
+  "lane": "object",
+  "file": "shorts/2026-12-23_soda-can-bottom.mp4",
+  "series": "Everyday Object Secrets #4",
+  "script_words": 69,
+  "hook_words": 11,
+  "zernio_post_id": "6b2bbb04c6f1c93e8d7e99d8",
+  "search_phrase": "why do soda cans have a concave bottom",
+  "object_class": "kitchen",
+  "gate_detail": {
+   "duration_s": 22.55,
+   "lufs": -16.1,
+   "peak_dbfs": -1.6,
+   "dup_ratio": 0.0
+  }
  }
 ]
