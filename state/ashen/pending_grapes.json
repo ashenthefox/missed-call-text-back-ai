@@ -1,0 +1,39 @@
+{
+ "status": "RENDERING",
+ "publish_at": "2026-12-28T12:00:00Z",
+ "why": "Autocomplete 2026-12-23: Google US 'eating 12 grapes under the table (meaning / on new year's eve)', 'grapes under the table origin / theory / ritual'; YouTube MX '12 uvas', 'rituales para año nuevo 2027'; YouTube PH 'pampaswerte sa bagong taon 2027'. Ashen's viewers: PH 46%, MX 31%. 12:00Z = 8 pm Manila, 6 am Mexico City; the 12:37Z compile posts the Reel.",
+ "title": "Why People Eat 12 Grapes Under The Table 🍇",
+ "description": "Every New Year's Eve, people hide under a table and eat 12 grapes. Here is where it comes from, and three more ways to get lucky at midnight.\n\nSpain eats one grape for each of the 12 bells. Growers in Alicante with too many grapes helped spread it in 1909, although Madrid was already doing it in the 1880s and 1890s. Hiding under the table is a newer twist from social media, and it is for finding love. In the Philippines it is 12 round fruits, in Colombia you go round the block with an empty suitcase, and in Denmark you jump off a chair.\n\nPlease chew: whole grapes are a choking risk for small children.\n\nSources:\nWikipedia: https://en.wikipedia.org/wiki/Twelve_Grapes\nNPR: https://www.npr.org/sections/thesalt/2012/12/26/168092673/green-grapes-and-red-underwear-a-spanish-new-years-eve\nCBS News: https://www.cbsnews.com/news/new-years-grapes-tradition-spain-under-table/\nTIME: https://time.com/6550868/new-years-traditions-around-the-world\nSunset: https://sunset.com/lifestyle/culture/new-years-traditions-around-the-world\nCathay Pacific: https://www.cathaypacific.com/cx/en_AU/inspiration/travel/coolest-new-year-celebrations-around-the-world.html\n\nOriginal 3D animation made for this channel.\n\n#newyear #12grapes #añonuevo",
+ "tags": [
+  "12 grapes under the table",
+  "eating 12 grapes on new year's eve",
+  "grapes under the table meaning",
+  "12 uvas",
+  "rituales año nuevo 2027",
+  "pampaswerte sa bagong taon 2027",
+  "new year traditions around the world",
+  "12 round fruits"
+ ],
+ "category_id": "24",
+ "privacy_status": "private",
+ "made_for_kids": false,
+ "notify_subscribers": false,
+ "default_language": "en",
+ "default_audio_language": "en",
+ "localizations": [
+  {
+   "language_code": "es",
+   "localized_title": "Por Qué Comemos 12 Uvas Debajo De La Mesa 🍇",
+   "localized_description": "Rituales para Año Nuevo 2027: las 12 uvas, una por cada campanada. ¿Y debajo de la mesa? Es para encontrar el amor. También: 12 frutas redondas en Filipinas, la maleta en Colombia y saltar de una silla en Dinamarca."
+  },
+  {
+   "language_code": "fil",
+   "localized_title": "Pampaswerte Sa Bagong Taon 2027: 12 Ubas At 12 Bilog Na Prutas 🍇",
+   "localized_description": "Bakit may 12 bilog na prutas tuwing Bagong Taon? Sa Spain, 12 ubas ang kinakain, isa sa bawat tunog ng kampana. Sa ilalim ng mesa naman, para sa pag-ibig."
+  }
+ ],
+ "reel_caption": "Why people eat 12 grapes under the table 🍇\n\nOne grape for every bell. The table part? That's for love.\nWhich one are you doing this year?\n\n#newyear #12grapes #12uvas #bagongtaon #animation",
+ "length_s": 22.5,
+ "script": "mc/grape_script.py",
+ "route": "Zapier first (it can set the Spanish and Filipino titles, which matter here); Windsor only if Zapier still refuses on 12-27."
+}
