@@ -86,3 +86,4 @@ Compile 12-26 or 12-27: confirm it went public. If Windsor shows it still privat
 - Description: first line now carries the real searches ('yara yara minecraft', 'vexbot', PvP bots). Hashtags #minecraft #yarayara #vexbot. Tags are only misspellings and names (YouTube Help: minimal role).
 - Thumbnail: letters raised to about 10% of the picture height (CollabPals: 9%+ counts as big words, 66 of 100 wins), fox lifted from the dark background.
 - Autocomplete evidence 2026-12-23 (ds=yt, US): 'yara yara minecraft' + 9 variants, 'vexbot minecraft', 'vexbot maps', 'tuff yara yara', 'minecraft mace pvp / smp / guide' (useful for Myth's title and description).
+2026-12-23 | OWNER ORDER | Characters are complete ready-made models only, never sculpted or assembled by Claude ('it looks creepy'). Reversal trigger: only the owner.
