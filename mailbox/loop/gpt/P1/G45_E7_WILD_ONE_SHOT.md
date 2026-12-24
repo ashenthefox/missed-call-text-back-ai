@@ -1,0 +1,6 @@
+# Grade45 E7 wild one-shot — actual, rejected by eye
+- 15.000s continuous source440–455s, 360×360 at native60fps, 900 decoded frames, zero cuts, 12 actual onset zoom pulses max6%; untouched E7 Reader, no minterpolate, no synthetic flash/shake. Existing reference bed −3dB, no new SFX.
+- 0 black, 0 freeze, stutter1.69% PASS; −14.1LUFS/−4.6dBTP, last/first motion0.667, loop diff42.28. SHA ee61642ec6ee13dc8dd596862152e1e52df9e1f43a97c7a3871ecaa9ba83934b.
+- Personally viewed30 final frames: 0–2.5 clear duel,3–4 tiny,5 close,6.5 particles occlude,7–8.5 distant,9 close at left,11.5–14 mostly ceiling and tiny flying hero. Is it boring? YES once opponent shrinks; no story payout. Reject despite no ghosting/stutter. Keep native fast-action policy, not this composition.
+- E6b masked residual text and full-body framing still failed visual. New real user-local Wemmbu Identity source, 52:04.477 and313/313 actual samples. 216.6–224.6 creator animation shows purple head→anonymous armor continuity (not literal crown), 22.8–25.6 full side full-body armor→same POV trident+sword. Actual 0.2s source samples independently reviewed. Local video-only excerpt transfer underway, no external fetch or fabricated identity. Rebuild opening from this rather than blurred nametags.
+- Windows source snapshot exact verified, no channel changes.
