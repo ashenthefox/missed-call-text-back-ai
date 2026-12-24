@@ -1,0 +1,50 @@
+Command: python -u candidate/2 Tools/test_kit.py
+Exit status: 1.
+Expected deliberate incompatibility: old test constructs one-character dummy engine files and expects KIT OK; new candidate refuses placeholders. Legacy suite aborts when no manifest was created. This candidate has not passed legacy suite and is not merge-ready without adapting positive fixtures to real engine controls; 17/17 new fixture regression tests still passed. Exact stdout/stderr:
+ok    a kit without engines never says KIT OK
+FAIL  unsaved kit says so   e/export_v2/shorts_export/setup.py
+    3 Engines/Shorts engine/export_v2/fox_kit/README.md
+    3 Engines/Meowzzz engine/UNSTABLE_SMP_EDIT_ENGINE_ALL_IN_ONE.txt
+    6 History/Guides/08_OWNER_ORDERS.md
+
+FAIL  save works     !! MISSING OR PLACEHOLDER ENGINE: 3 Engines/Shorts engine/export_v2/shorts_export/setup.py
+  !! MISSING OR PLACEHOLDER ENGINE: 3 Engines/Shorts engine/export_v2/fox_kit/README.md
+  !! MISSING OR PLACEHOLDER ENGINE: 3 Engines/Meowzzz engine/UNSTABLE_SMP_EDIT_ENGINE_ALL_IN_ONE.txt
+  !! MISSING OR PLACEHOLDER ENGINE: 6 History/Guides/08_OWNER_ORDERS.md
+NOT SAVED. Fix these first.
+
+FAIL  saved kit says KIT OK   No backup in this folder yet.
+36 files, 0 MB
+RULES AND TOOLS ONLY. This is not the full kit, it cannot make a video. Missing:
+    3 Engines/Shorts engine/export_v2/shorts_export/setup.py
+    3 Engines/Shorts engine/export_v2/fox_kit/README.md
+    3 Engines/Meowzzz engine/UNSTABLE_SMP_EDIT_ENGINE_ALL_IN_ONE.txt
+    6 History/Guides/08_OWNER_ORDERS.md
+
+FAIL  a changed rule is noticed   No backup in this folder yet.
+36 files, 0 MB
+RULES AND TOOLS ONLY. This is not the full kit, it cannot make a video. Missing:
+    3 Engines/Shorts engine/export_v2/shorts_export/setup.py
+    3 Engines/Shorts engine/export_v2/fox_kit/README.md
+    3 Engines/Meowzzz engine/UNSTABLE_SMP_EDIT_ENGINE_ALL_IN_ONE.txt
+    6 History/Guides/08_OWNER_ORDERS.md
+
+FAIL  a lost file is a problem   No backup in this folder yet.
+35 files, 0 MB
+RULES AND TOOLS ONLY. This is not the full kit, it cannot make a video. Missing:
+    3 Engines/Shorts engine/export_v2/shorts_export/setup.py
+    3 Engines/Shorts engine/export_v2/fox_kit/README.md
+    3 Engines/Meowzzz engine/UNSTABLE_SMP_EDIT_ENGINE_ALL_IN_ONE.txt
+    6 History/Guides/08_OWNER_ORDERS.md
+
+Traceback (most recent call last):
+  File "/workspace/scratch/3d0461054125/KIT_AUDIT_G18/candidate/2 Tools/test_kit.py", line 22, in <module>
+    m0 = (K / "2 Tools/MANIFEST.json").read_bytes(); c, o = run("save", "try to save with loss"); ok("save refuses when a file is lost", c != 0 and (K / "2 Tools/MANIFEST.json").read_bytes() == m0, o)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/kit test u_7a3bk6/Channel Kit/2 Tools/MANIFEST.json'
