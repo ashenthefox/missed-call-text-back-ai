@@ -1,4 +1,4 @@
-# Direct native catalog reconciliation (09:15 ICT)
+# Direct native catalog reconciliation (2026-12-24 ICT)
 Recomputed from full catalog saved earlier, not Windsor: 113 public entries = 103 Shorts +10 long-form; 61 case-insensitive title matches "Spizee". Their displayed cumulative views total 880,564 of 1,080,170 (81.521%). Confirms Claude's 61/113 and ~82% rounded. Title match is a review candidate, not rights determination.
 Native Studio ICT dates grouped Monday–Sunday, Shorts only:
 | Week Monday | n | median displayed lifetime views | sum |
