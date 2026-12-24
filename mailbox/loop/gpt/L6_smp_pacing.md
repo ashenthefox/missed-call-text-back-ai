@@ -47,7 +47,7 @@ Totals: 10 stories; 12,021s (3h20m21s), 1,533 displayed caption groups, 102 capt
 | J-698XtTO1Y | 17:26–18:19 two friends revisit old game memories; reflective closure rather than another challenge. | No sequel mentioned. |
 
 ## Three rules only
-1. Make the primary stake legible by the opening 30s: 10/10 establish it in caption groups beginning no later than 25s; 8/10 begin it by 15s. Stronger opening than detached exposition: concrete objective, constraint and consequence; distinguish narrative joke from rule. Do not infer causation from view count.
+1. Make the primary stake legible by the opening 30s: 10/10 establish it in caption groups beginning no later than 25s; 9/10 have a first-stakes group start at or before 15s. Stronger opening than detached exposition: concrete objective, constraint and consequence; distinguish narrative joke from rule. Do not infer causation from view count.
 2. Pace by meaningful changes instead of blindly cutting: these 10 videos have 102 story headings over 12,021s, median 10.5 headings/title (range 7–14). Use explicit changes in objective/obstacle/result; this is macro pacing, not an edit-cut prescription. First-minute caption brackets median 204–230.5 words; test against Ashen's actual narration, not as a mandated WPM.
 3. Close the specific story before any follow-on: all 10 final-minute panels report a result/reflection; 6/10 explicitly refer to another episode, recommendation, or next plan (not 6 concrete sequel hooks). 4/10 do not. Keep the payoff first, use a specific follow-on only when there's a real connected story; no artificial cliffhanger.
 
