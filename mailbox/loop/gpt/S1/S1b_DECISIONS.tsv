@@ -1,0 +1,42 @@
+id	level	decision	selected	alternatives	proof
+D01	nano	frame times	0/.7/1.6/3.2/4.2/6	more samples	exact grade10 times
+D02	nano	fps reference	30	60	canonical frame positions
+D03	nano	resolution	540x960	1080x1920	canonical
+D04	nano	samples	8	4,12	diagnostic only
+D05	nano	denoise	FAST RGB	albedo normal	canonical
+D06	nano	render path	stills only	anim	assert blocks any anim
+D07	nano	voice	none	reuse V5	grade10 forbids
+D08	nano	caption	none	karaoke	grade10 forbids
+D09	nano	wide material	.92/.18/.035	brass,bright red	wide visibly distinguished
+D10	nano	narrow material	unchanged brass	tint both	only wide tinted
+D11	nano	wide blade	.52	enlarge	existing geometry retained
+D12	nano	narrow blade	.30	reduce	existing geometry retained
+D13	nano	wide slot	.64	larger	existing retained
+D14	nano	narrow slot	.40	smaller	existing retained
+D15	nano	wrong contact y	-.60	-.64	tip .79999995 touches plane .8
+D16	nano	bounce y	-1.18	-1.62	gap .58
+D17	nano	turn angle	86.4°	90°	actual halfway turn sample
+D18	nano	turn translation	-1.66	-.6	tip -.26 clear
+D19	nano	correct approach	-.70	-.60	tip .70, before contact
+D20	nano	seat y	.34	larger	tip1.74<cavity1.96
+D21	nano	first pose roll	180°	0°	wrong already
+D22	nano	last pose roll	0°	180°	correct
+D23	nano	angry mouth	roll-compensated shape	prior inverted grin	visible sad arc
+D24	nano	brow amplitude	.55 radians	prior .23	actual upset face
+D25	nano	side cam angle	8.2,-4.1,3.0 before fit	higher; level	wide side visible
+D26	nano	wide cam	x.7,-6.7,7.6 before fit	x2.9	both sockets face viewer
+D27	nano	phone boundary	x0..475 y75..749	full 540x960	BAR
+D28	nano	union fit	445x620px target	hero center	all visible meshes safe
+D29	nano	fixed camera	same per shot	recentering each pose	V1 masked rebound
+D30	nano	section housing	hide8 meshes side only	intact casing	side hero34.39 vs24.33
+D31	nano	near trim removal	one right vertical lip	retain	rim obscured contact
+D32	micro	shot arrangement	hit/rebound side contact turn side approach fit	1 camera	4 distinct actual shots
+D33	micro	first angle wider	frontward high	oblique	V3 readable two slots
+D34	micro	V1 reject	crop upper/right socket	accept hero only	actual visible clipping
+D35	micro	V2 reject	hero24.33 side	accept safe	too small
+D36	micro	V3 review	6/6 safe	render	grade required
+D37	micro	contact proof	side cutaway	animation or text	still visually demonstrates
+D38	micro	ledger scope	report all measured failures	only pass	honesty
+D39	mid	safety framing	inert schematic	real electrical guidance	generic geometry only
+D40	mid	production scope	only 18 diagnostic stills total	video/audio	no animation
+D41	massive	publication	none	channel upload	no SWITCH

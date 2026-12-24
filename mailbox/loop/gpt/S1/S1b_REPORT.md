@@ -1,0 +1,17 @@
+# S1b CLOUD — six uncaptioned stills, formative diagnostics only
+Grade10 requested times 0.0, 0.7, 1.6, 3.2, 4.2, 6.0 s; frames 1,22,49,97,127,181 at proposed 30 fps. Three sets of exactly six stills created, all inspected. No video/audio produced, no publishing. Canonical zshorts reset/look, Cycles CPU, 540×960, 8 spp, denoiser RGB FAST.
+## Results
+V1 6/6 hero safe, socket visibly cropped top/right, camera recentered each pose and concealed bounce. Rejected. V2 fixed camera per shot, 6/6 full visible assembly safe, but side shot hero 24.33% height; too small. V3 removes nonessential socket housing only for contact side cutaway (8 objects hidden, front contact slabs unchanged), near vertical lip no longer obscures aperture. Fixed cameras, 4 distinct shots; wide camera frontward for visible socket and face. All six assembly and hero projected AABBs fit x0–475, y75–749 (540×960 native). No cropped visible mesh.
+|t s|frame|shot|hero bbox px|assembly bbox px|height %|safe|tip y scene units|
+|---|---|---|---|---|---|---|---|
+|0.0|1|HIT_WIDE|[61.35, 343.59, 363.58, 653.34]|[15.0, 104.97, 460.0, 653.34]|32.27|True|0.800000|
+|0.7|22|HIT_WIDE|[54.09, 409.29, 356.32, 719.03]|[15.0, 104.97, 460.0, 719.03]|32.26|True|0.220000|
+|1.6|49|CONTACT_SIDE|[29.19, 286.35, 405.42, 616.45]|[29.19, 204.93, 460.0, 616.45]|34.39|True|0.800000|
+|3.2|97|TURN_WIDE|[80.48, 393.6, 301.77, 722.0]|[36.5, 102.0, 438.5, 722.0]|34.21|True|-0.260000|
+|4.2|127|CONTACT_SIDE|[15.0, 288.97, 391.23, 619.07]|[15.0, 204.93, 460.0, 619.07]|34.39|True|0.700000|
+|6.0|181|FIT_WIDE|[73.22, 315.04, 375.46, 632.67]|[15.0, 191.33, 460.0, 632.67]|33.09|True|1.740000|
+## Actual six views
+0: blue inverted sad plug already touches socket, both slots visible; tinted wide blade at narrow cyan rim. 0.7: same fixed camera, plug rebounded (y −.60→−1.18 scene units, projected bbox center moves −7.26 px X / +65.69 px Y); gap visible. 1.6: side cutaway, orange wide tip touches narrow slot face; wide blade visibly covers upper/lower slot boundary, far gold narrow blade top clearance visible in wide slot. Its lower clearance is obscured. 3.2: plug visibly sideways and withdrawn, gap visible, socket intact. 4.2: same cutaway camera, gold narrow tip now aligned with narrow cavity, visible upper/lower space, orange blade aligned wide slot. 6.0: upright smile, shell appears seated on whole socket.
+## Geometry and limitations
+All values arbitrary teaching scene units, not real electrical dimensions. Wide blade height .52 and narrow .30, wide slot .64 and narrow .40; wrong mismatch .12, correct clearances .12/.10 in height. At wrong contact tip .79999995 vs panel front .80, no penetration; at rebound tip .22, at turn -.26, at correct approach .70, seated 1.74 vs cavity back1.96. Tint only wide blade material RGB(.92,.18,.035), narrow remains brass. Side close stills 34.39% hero height, others32.26–34.21%; below aspirational 40–60% because whole socket and phone-safe bounds maintained. Empty lower part of image persists; face upside-down brows read as distress rather than unambiguous anger; wide blade edge close but partial far clearance hidden. Static six pictures cannot prove actual motion timing or lack of holds; do not render animation until graded. Six frame schedule has no rendered voice or captions.
+S1b verdict: diagnostic stills READY FOR REVIEW only; still needs better scale/contact clarity and subsequent timing validation.
