@@ -1,0 +1,100 @@
+opcode	R7_index	R7_word	R8_index	R8_word	reason
+CUT_OR_REPHRASE	1	This			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			1	Why	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			2	put	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			3	a	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+KEEP	2	ferret	4	ferret	literal token retained
+CUT_OR_REPHRASE	3	cost			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	4	thirty-five			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	5	dollars.			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			5	in	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			6	a	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			7	pipe?	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+KEEP	6	She	8	She	literal token retained
+CUT_OR_REPHRASE	7	pulls			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			9	carried	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+KEEP	8	string	10	string	literal token retained
+KEEP	9	through	11	through	literal token retained
+CUT_OR_REPHRASE	10	a			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	11	dirty			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	12	pipe.			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			12	it.	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+KEEP	13	A	13	A	literal token retained
+KEEP	14	worker	14	worker	literal token retained
+CUT_OR_REPHRASE	15	pulls			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	16	the			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			15	pulled	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			16	a	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+KEEP	17	swab.	17	swab.	literal token retained
+CUT_OR_REPHRASE	18	The			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	19	dirt			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	20	comes			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			18	Dust	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			19	and	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			20	steel	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			21	came	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+KEEP	21	out.	22	out.	literal token retained
+CUT_OR_REPHRASE	22	Felicia			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	23	was			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	24	only			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	25	fifteen			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	26	inches			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	27	long.			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	28	At			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	29	a			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	30	particle			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	31	physics			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	32	lab,			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	33	she			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	34	ran			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	35	three			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	36	hundred			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	37	feet			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	38	through			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	39	one			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	40	pipe.			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	41	Steel			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	42	fragments			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			23	Those	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			24	scraps	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+KEEP	43	could	25	could	literal token retained
+KEEP	44	interfere	26	interfere	literal token retained
+KEEP	45	with	27	with	literal token retained
+KEEP	46	the	28	the	literal token retained
+CUT_OR_REPHRASE	47	particle			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+KEEP	48	beam.	29	beam.	literal token retained
+CUT_OR_REPHRASE	49	When			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	50	longer			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	51	sections			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	52	were			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	53	joined,			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	54	they			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	55	exceeded			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	56	her			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	57	reach.			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	58	A			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			30	Felicia	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			31	was	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			32	fifteen	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			33	inches	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			34	long.	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			35	She	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			36	cost	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			37	thirty-five	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			38	dollars.	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			39	Longer	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			40	pipes	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			41	needed	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			42	a	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+KEEP	59	mechanical	43	mechanical	literal token retained
+ADD_OR_REPOSITION			44	ferret.	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			45	The	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			46	next	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+KEEP	60	ferret	47	ferret	literal token retained
+CUT_OR_REPHRASE	61	took			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	62	her			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+CUT_OR_REPHRASE	63	job.			word not retained at aligned location; semantic rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			48	was	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			49	made	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			50	of	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
+ADD_OR_REPOSITION			51	metal.	new/reordered token; structure and rationale in R8_SCRIPT_CUTS.md
