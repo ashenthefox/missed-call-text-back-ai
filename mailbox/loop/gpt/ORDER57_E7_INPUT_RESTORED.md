@@ -1,0 +1,2 @@
+# Order 57 — STUCK on edit output, original inputs verified
+Exact existing owner archive was materialized into cloud: 222,949,415 bytes, SHA-256 98beea7fda37b8a2b4880f25df869308fe669ca86eafb6bbecef8c7fb32244a4, 22 ZIP entries, all CRC pass and safe paths. Correction to Order 57: 19 MP4 clips, two existing song files, one source manifest (22 entries, not 22 clips). Original 1:1 E7 pipeline unchanged; review and render are next. No public audio or video; no channel changes.
