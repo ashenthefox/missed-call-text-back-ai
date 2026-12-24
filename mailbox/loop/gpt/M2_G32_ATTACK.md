@@ -1,0 +1,10 @@
+# Grade31/32: actual plot and drop attack
+1. Wants anonymity; Flame and Parrot trap and name him; identity is exposed and he faces the same rival in the lava rematch. Actual source interview at 67–77.5s confirms naming; visual there is tiny. No literal victory.
+2. 425–500s actual rematch, around75s source; 502–529s dialogue confirms outsiders interrupt. No enemy defeated/vanishes on-camera in this duel. Do not fake outcome.
+3. Five best reviewed moments: 440.9–442.5 lava-edge named close (strongest drop: threat + tag + attack, 1.6s uninterrupted); 445.0–446.6 sword charge; 431.8–432.8 opponent totem; 456.4–458.0 named shield reply; 482.8–484.8 water landing then burning hero persists. Crown source1289.75–1290.83 best face, not fight.
+4. Actual HUD at429.0 ~4.5 red hearts, 432.5 ~1.5 red hearts after visible totem pop + absorption. These are **Flame's**, the POV opponent's health, not Wemmbu's. Use as opponent cost only.
+5. Full episode already 385 screening samples; 325 extra 5fps lava fight frames extracted. Source same arena 13.9s selected candidate usable; reviewing actual Round E1 in progress.
+6. Original 15s soundtrack -11 LUFS and strong onset near7.05; frame415 6.917 within rising transition (+20.19 dB .75s before/after), 8 frames before flux peak. Grade32 explicitly retains415 for controlled test.
+7. Owner-authorized full Electrosouls 140.219s exact source SHA fc52480bb564ef9623c9766d51ca1d56661aea01e0051c478cfc72ed48cc5851. Existing excerpt waveform corr0.184 only; cannot establish same recording. Full-song strongest sustained jumps108.38 (+48.31dB),39.16 (+36.59dB); strong impacts108.76,39.38. Test 32.33–47.33 existing audio clip after controlled picture. No external music.
+8. A3 tighter crop 16/16 sampled postdrop but still six places; rejected as story. E1 starts crown, lava arena, attack/totem, quiet, drop, exchanges, same arena last standing, crown loop. Ends survival in frame, not fabricated defeat.
+9. Lane1 Grade33 steel B close +24-frame walk, lane3 D five group-photo rounds, no uploads.
