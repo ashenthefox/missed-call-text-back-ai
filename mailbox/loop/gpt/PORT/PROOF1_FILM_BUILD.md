@@ -1,0 +1,11 @@
+# Port proof 1 — recovered film mod (not runtime proof)
+- Original 15 Java21 major65 classes recovered from owner-provided Port20 archive (CRC PASS; archive SHA256 d4256a4c7d9e5bcf1f809e2b2d7b4df77aa8ca46a0f6be2bccf94b1bc6600456), all bytes preserved before remapping; no new code or javac claim.
+- Exact source pin 3ef1d03b72fdeb6f698758988fe5c68dc4ff3d06, fabric.mod.json and film.mixins.json byte-exact, 12 mixins.
+- Named input 26,592 B SHA256 48704b1c14bd5e4884cd9336415fa67772abae450c6f603d62c4779a86ddba70.
+- Official mapping SHA1 031a68bebf55d824f66d6573d8c752f0e1bf232a; mapping table 105,159 rows, missing 0, SHA256 f7e64fe820009cce98ae02267139748408217f7cd5797c7ae2bfac3886236fa7.
+- TinyRemapper 0.15.0, two CPU threads, 1.2GB heap, client named remap exit 0 at 97.073 s; named→intermediary film remap exit 0 at 44.465 s.
+- Output film_remapped.jar 26,859 B SHA256 df0222caebca59817852f23ff9b9b757c28e3b1ebbea298a659ed22e2bcc1197; 21 entries, 15 classes, resource JSON exact, CRC PASS; 29 explicit intermediary IDs resolve, missing 0; Cam Minecraft descriptor class_310, named descriptor absent.
+- Public secret/credential/link pattern scan across class and JSON bytes: 0 matches; source reviewed; loopback-only film control.
+- 60/60 official client Linux x86_64 runtime libraries exact SHA1 and byte counts; original VexBot 3.3.55 and Fabric API 0.141.7 exact.
+- Actual graphics failure: Xorg dummy exit 1, cannot establish any listening socket; xrandr cannot open display :38. Xvfb absent; no workaround to restricted display.
+- Real gameplay: 0 s, 0 frames. Build artifact ONLY, not installed or launched; no Minecraft license/auth bypass and no channel action.
