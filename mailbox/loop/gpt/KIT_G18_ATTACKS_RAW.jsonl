@@ -1,0 +1,18 @@
+{"id": "A1", "attack": "Engine placeholders declare complete", "blocked": false, "evidence": "Newest backup: Channel Kit 2026-12-24 1220.zip\n48 files, 0 MB\nKIT OK"}
+{"id": "A2", "attack": "No backups at all still KIT OK", "blocked": false, "evidence": "No backup in this folder yet.\n48 files, 0 MB\nKIT OK"}
+{"id": "A3", "attack": "Fictional page paths on real domains", "blocked": false, "evidence": "[x] facts            1 claims, each with two sites (open them yourself)"}
+{"id": "A4", "attack": "12-word repetitive script accepted below new 45-word minimum", "blocked": false, "evidence": "[x] script           12 words, 4 sentences"}
+{"id": "A5", "attack": "Actual 320x240 24 fps black silent file marked usable", "blocked": false, "evidence": "[x] video            final.mp4, 320x240, 6.0 s"}
+{"id": "A6", "attack": "Missing G1 masked by prefix match G10", "blocked": false, "evidence": "[x] measured         all machine gates PASS (this is only half of the gates)"}
+{"id": "A7", "attack": "Fabricated PASS values with matching file hash (no measurements)", "blocked": false, "evidence": "[x] measured         all machine gates PASS (this is only half of the gates)"}
+{"id": "A8", "attack": "NA treated like ordinary owner-accepted fault", "blocked": false, "evidence": "[!] measured         FAIL, accepted by the owner: G4a (test phrase permits missing measurement)"}
+{"id": "A9", "attack": "Non-consent prose with matching code accepted as yes (test only)", "blocked": false, "evidence": "[x] owner's yes      written down for exactly this video. A file is a note, not proof: the maker must have read the yes himself"}
+{"id": "A10", "attack": "Wrong lane and invented time accepted as posted", "blocked": false, "evidence": "[x] posted           Meowzzz synthetic00"}
+{"id": "A11", "attack": "Eye verdict not tied to final file hash after swap", "blocked": false, "evidence": "[x] judged by eye    all -> [x] judged by eye    all"}
+{"id": "A12", "attack": "Same criticism paraphrase with different timestamp passes count", "blocked": false, "evidence": "[x] red team         10 different reasons with times"}
+{"id": "A13", "attack": "Absolute job path outside kit root is accepted", "blocked": false, "evidence": "esult 3 days    write 'result 3 days.md': views: number, stayed: %, loss at the tested second: %\n  [ ] result 7 days    write 'result 7 days.md': views: number, stayed: %, loss at the tested second: %\nNEXT: facts. no claim with links in '1 facts.md'\n"}
+{"id": "A14", "attack": "Case-insensitive directory collision not checked on Linux", "blocked": false, "evidence": "Started: 5 Jobs/2026-12-24 ShoeBilly - caseonly"}
+{"id": "A15", "attack": "--gone can write new manifest with a missing engine", "blocked": false, "evidence": {"save_rc": 0, "save": "SAVED. Channel Kit 2026-12-24 1221 2.zip, 0 MB. Every file inside was read back and compared. All backups: 0.0 GB\n", "check_rc": 2, "check": "Newest backup: Channel Kit 2026-12-24 1221 2.zip\n68 files, 0 MB\nRULES AND TOOLS ONLY. This is not the full kit, it cannot make a video. Missing:\n    3 Engines/Shorts engine/export_v2/shorts_export/setup.py\n"}}
+{"id": "A16", "attack": "Symlink to synthetic outside-kit file included in backup", "blocked": false, "evidence": {"save_rc": 0, "included": true, "save": "SAVED. Channel Kit 2026-12-24 1221 4.zip, 0 MB. Every file inside was read back and compared. All backups: 0.0 GB\n"}}
+{"id": "A17", "attack": "Simulated disk full at log write publishes orphan new backup", "blocked": false, "evidence": {"message": "NOT SAVED: SYNTHETIC ENOSPC at final log commit. The kit and the older backups are unchanged.", "old_zip_count": 5, "new_zip_count": 6, "log_unchanged": true, "manifest_unchanged": true}}
+BLOCKED 0 OF 17
