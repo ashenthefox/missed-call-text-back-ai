@@ -1,0 +1,21 @@
+POSITIVE_INVENTORY 0 Newest backup: Channel Kit 2026-12-24 1223.zip | 48 files, 0 MB | KIT INVENTORY OK. Runtime needs its own smoke test.
+FORGED_FULL_RECEIPT 3 
+2026-12-24 ShoeBilly - raw test
+  [ ] facts            no claim with links in '1 facts.md'
+  [ ] script           '2 script.txt' is empty
+  [ ] joke named       write the joke in NOTES.md
+  [ ] voice            save the finished voice as 'voice.wav'
+  [ ] still sheet      save the sheet as 'stills.jpg', 6 or more moments, no captions
+  [ ] stills approved  the reviewer (not the maker) writes the faults in 'REVIEW stills.md' and, when it is good, the line: APPROVED <code>
+  [x] video            final.mp4, 540x960, 60.000 fps, 20.0 s
+  [ ] measured         independent raw media failed: {'valid': True, 'lufs': -70.0, 'true_peak_db': None, 'black': 1200, 'frozen': 1}
+  [ ] judged by eye    'eyes.md': one line per gate, for example 'G13 PASS 3.9 s the blade hits the edge, readable without text'. Missing or failed: G5, G6, G7, G8, G11, G12, G13, G14
+  [ ] red team         'red team.md' needs 10 different numbered reasons to swipe, each a full sentence with a time (now 0)
+  [ ] owner's yes      'OWNER YES.txt': his exact words, the date, the channel, and the code of this video (eec0093b85). Words like no, wait, not = no yes
+  [ ] posted           after posting: posted.json = {"id": "...", "channel": "...", "when": "...", "video": "eec0093b85"}
+  [ ] result 3 days    write 'result 3 days.md': views: number, stayed: %, loss at the tested second: %
+  [ ] result 7 days    write 'result 7 days.md': views: number, stayed: %, loss at the tested second: %
+  Careful, done before its turn: video
+NEXT: facts. no claim with links in '1 facts.md'
+
+PASS correct format alone is insufficient; fake full metric payload rejected by independent decode.

@@ -1,0 +1,6 @@
+SAVED. Channel Kit 2026-12-24 1224.zip, 0 MB. Every file inside was read back and compared. All backups: 0.0 GB
+failure locked_manifest NOT SAVED: SYNTHETIC WINDOWS SHARING VIOLATION. Recheck live manifest against the previous backup.
+ROLLBACK locked_manifest same log True same manifest True same ZIP listing True injected True remaining parts []
+failure late_zip_failure NOT SAVED: SYNTHETIC LATE ZIP RENAME ERROR. Recheck live manifest against the previous backup.
+ROLLBACK late_zip_failure same log True same manifest True same ZIP listing True injected True remaining parts []
+2/2 SIMULATED RENAME-FAILURE ROLLBACKS PASS; not native Windows test.

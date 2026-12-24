@@ -1,0 +1,268 @@
+--- a/2 Tools/kit.py
++++ b/2 Tools/kit.py
+@@ -10,7 +10,7 @@
+ 
+ It never deletes anything and never goes online.
+ It checks files, not people: it cannot know who wrote a review or a yes. Whoever posts must have read the owner's yes himself."""
+-import datetime, hashlib, json, os, py_compile, re, subprocess, sys, tempfile, zipfile
++import datetime, hashlib, json, math, os, py_compile, re, subprocess, sys, tempfile, zipfile
+ from pathlib import Path
+ if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+ KIT = Path(__file__).resolve().parent.parent
+@@ -53,6 +53,11 @@
+ 
+ def problems():
+     bad = [f"MISSING: {m}" for m in MUST if not (KIT / m).is_file()]
++    for root, dirs, names in os.walk(KIT, followlinks=False):
++        for name in dirs + names:
++            p = Path(root) / name
++            if p.is_symlink(): bad.append(f"UNSAFE LINK: {key(p)}")
++    if bad: return bad
+     for p in files():
+         if p.suffix == ".py" and "2 Tools" in p.parts:
+             with tempfile.TemporaryDirectory() as t:
+@@ -64,14 +69,25 @@
+ def compare():
+     old = load_manifest().get("files", {}); now, changed, new = {}, [], []
+     for p in files():
++        if p.is_symlink(): continue
+         k = key(p); now[k] = [p.stat().st_size, sha(p)]
+         if k not in old: new.append(k)
+         elif old[k] != now[k]: changed.append(k)
+     return old, now, changed, new, [k for k in old if k not in now]
+ 
++def engine_gaps():
++    # Inventory is NOT runtime acceptance. Reject missing/trivial placeholders;
++    # a real engine still needs its own smoke test.
++    gaps = []
++    for e in ENGINE:
++        p = KIT / e
++        if not p.is_file() or p.is_symlink() or p.stat().st_size < 128:
++            gaps.append(e)
++    return gaps
++
+ def check():
+     """exit codes: 0 = complete and saved, 1 = broken, 2 = rules and tools only (engines missing), 3 = fine but not saved yet"""
+-    bad = problems(); old, now, changed, new, lost = compare(); half = [e for e in ENGINE if not (KIT / e).is_file()]
++    bad = problems(); old, now, changed, new, lost = compare(); half = engine_gaps()
+     if load_manifest().get("broken"): bad.append("The list of files (MANIFEST.json) cannot be read. Restore it from the newest backup")
+     bad += [f"LOST since the last save: {k}" for k in lost]
+     for title, L in (("changed since the last save", changed), ("new since the last save", new if old else [])):
+@@ -89,11 +105,20 @@
+     if half:
+         print("RULES AND TOOLS ONLY. This is not the full kit, it cannot make a video. Missing:"); [print("   ", e) for e in half]; return 2
+     if changed or new or not old: print('NOT SAVED YET. Everything is here. Finish with: kit.py save "what changed"'); return 3
+-    print("KIT OK"); return 0
++    if not b:
++        print("INVENTORY MATCHES, BUT NO BACKUP. Save and verify a recoverable copy."); return 3
++    try:
++        with zipfile.ZipFile(b[-1]) as f:
++            if f.read("Channel Kit/2 Tools/MANIFEST.json") != MAN.read_bytes():
++                print("BACKUP MANIFEST MISMATCH"); return 3
++    except (OSError, KeyError, zipfile.BadZipFile):
++        print("BACKUP UNREADABLE"); return 3
++    print("KIT INVENTORY OK. Runtime needs its own smoke test."); return 0
+ 
+ def save(why, gone=False):
+     if len(why.split()) < 3: sys.exit('Say what changed in at least three words: kit.py save "plug Short finished and posted"')
+     bad = problems(); old, now, changed, new, lost = compare()
++    if engine_gaps(): bad += ["MISSING OR PLACEHOLDER ENGINE: " + e for e in engine_gaps()]
+     if bad: [print("  !!", x) for x in bad]; sys.exit("NOT SAVED. Fix these first.")
+     if lost and not gone:
+         print(f"{len(lost)} file(s) from the last save are gone:"); [print("   ", k) for k in lost[:20]]
+@@ -117,8 +142,30 @@
+                 with f.open("Channel Kit/" + k) as q:
+                     for c in iter(lambda: q.read(1 << 20), b""): x.update(c)
+                 if x.hexdigest() != h: raise OSError(f"{k} is different inside the zip")
+-        part.replace(z); tmp = KIT / "2 Tools" / "MANIFEST.new"; tmp.write_bytes(man); log.write_bytes(raw); tmp.replace(MAN)
+-    except (OSError, zipfile.BadZipFile, KeyError) as e: sys.exit(f"NOT SAVED: {e}. The kit and the older backups are unchanged.")
++        # Stage all bytes before exposing the ZIP; save prior bytes and restore
++        # if a later rename fails. This is rollback, not multi-file atomicity.
++        tmp = KIT / "2 Tools" / "MANIFEST.new"
++        ltmp = KIT / "LOG.new"
++        previous_log = log.read_bytes()
++        previous_man = MAN.read_bytes() if MAN.exists() else None
++        tmp.write_bytes(man); ltmp.write_bytes(raw)
++        renamed_log = renamed_man = False
++        try:
++            ltmp.replace(log); renamed_log = True
++            tmp.replace(MAN); renamed_man = True
++            part.replace(z)
++        except OSError:
++            if renamed_log:
++                ltmp.write_bytes(previous_log); ltmp.replace(log)
++            if renamed_man:
++                if previous_man is None: MAN.unlink()
++                else: tmp.write_bytes(previous_man); tmp.replace(MAN)
++            raise
++    except (OSError, zipfile.BadZipFile, KeyError) as e:
++        for own in (part, KIT / "2 Tools" / "MANIFEST.new", KIT / "LOG.new"):
++            try: own.unlink(missing_ok=True)
++            except OSError: pass
++        sys.exit(f"NOT SAVED: {e}. Recheck live manifest against the previous backup.")
+     total = sum(p.stat().st_size for p in d.glob("*.zip")) / 1e9
+     print(f"SAVED. {z.name}, {z.stat().st_size / 1e6:.0f} MB. Every file inside was read back and compared. All backups: {total:.1f} GB")
+     if total > 20: print("The Backups folder is over 20 GB. Ask the owner which old zips may go. Do not delete them yourself.")
+@@ -130,7 +177,9 @@
+     if lane not in LANES: sys.exit("Lanes: " + ", ".join(LANES))
+     safe = re.sub(r"[^\w .-]", "", name, flags=re.U).strip() or sys.exit("Give it a name with letters.")
+     d = KIT / "5 Jobs" / f"{datetime.date.today()} {LANES[lane]} - {safe}"
+-    if d.exists(): sys.exit(f"Already there: {d.name}")
++    siblings = d.parent.glob("*") if d.parent.exists() else []
++    if d.exists() or any(x.name.rstrip(" .").casefold() == d.name.rstrip(" .").casefold() for x in siblings):
++        sys.exit(f"Already there (portable name): {d.name}")
+     d.mkdir(parents=True); w = lambda n, t: (d / n).write_text(t, encoding="utf-8")
+     w("job.json", json.dumps({"lane": lane, "name": name, "started": str(datetime.date.today())}, indent=1))
+     w("1 facts.md", f"# Facts: {name}\nOne line per claim. Two links each, one of them an original record. If sources disagree, write how.\n\n| Claim | Link 1 | Link 2 | Checked on |\n|---|---|---|---|\n")
+@@ -141,7 +190,10 @@
+ 
+ def find_job(s):
+     p = Path(s)
+-    if p.is_dir() and (p / "job.json").is_file(): return p
++    if p.is_dir() and (p / "job.json").is_file():
++        root = (KIT / "5 Jobs").resolve(); resolved = p.resolve()
++        if resolved.parent != root: sys.exit("Job must be inside 5 Jobs.")
++        return resolved
+     m = [d for d in (KIT / "5 Jobs").iterdir() if d.is_dir() and s.lower() in d.name.lower() and (d / "job.json").is_file()]
+     if len(m) == 1: return m[0]
+     sys.exit("No such job." if not m else "Which one? " + " | ".join(d.name for d in m))
+@@ -153,22 +205,44 @@
+ NO = re.compile(r"\b(no|not|don'?t|do not|never|stop|wait|later|cancel|nope)\b", re.I)
+ def probe(p):
+     """what is really inside a media file. None = ffprobe is not installed, {} = not a media file"""
+-    try: r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type,width,height", "-of", "json", str(p)], capture_output=True, text=True, timeout=60)
++    try: r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type,width,height,r_frame_rate", "-of", "json", str(p)], capture_output=True, text=True, timeout=60)
+     except (OSError, subprocess.TimeoutExpired): return None
+     try: j = json.loads(r.stdout or "{}"); st = j.get("streams", [])
+     except ValueError: return {}
+     v = next((x for x in st if x.get("codec_type") == "video"), {})
+     try: sec = float(j.get("format", {}).get("duration", 0))
+     except (TypeError, ValueError): sec = 0.0
+-    return {"video": bool(v), "audio": any(x.get("codec_type") == "audio" for x in st), "w": v.get("width", 0), "h": v.get("height", 0), "sec": sec} if st else {}
+-def real(p, kind):
++    try:
++        a,b = v.get("r_frame_rate","0/1").split("/"); fps = int(a)/int(b)
++    except (ValueError, ZeroDivisionError): fps = 0
++    return {"video": bool(v), "audio": any(x.get("codec_type") == "audio" for x in st), "w": v.get("width", 0), "h": v.get("height", 0), "sec": sec, "fps":fps} if st else {}
++def real(p, kind, short=False):
+     """(is it what it says it is, words)"""
+     i = probe(p)
+     if i is None: return False, f"{p.name}: install ffmpeg first, a file name proves nothing"
+     if not i: return False, f"{p.name} is not a real media file"
+     if kind == "voice": return i["audio"] and i["sec"] > 2, f"{p.name}, {i['sec']:.1f} s"
+     if kind == "sheet": return i["video"] and i["w"] >= 600, f"{p.name}, {i['w']}x{i['h']}"
+-    return i["video"] and i["audio"] and i["sec"] > 5, f"{p.name}, {i['w']}x{i['h']}, {i['sec']:.1f} s"
++    ok = i["video"] and i["audio"] and i["sec"] > 5
++    if short: ok = ok and i["w"] >= 540 and abs(i["h"]/max(i["w"],1)-16/9)<.02 and abs(i["fps"]-60)<.001 and 20 <= i["sec"] <= 24
++    return ok, f"{p.name}, {i['w']}x{i['h']}, {i['fps']:.3f} fps, {i['sec']:.1f} s"
++def raw_media(path):
++    """Independent local decode of every frame and PCM. No publishing or network."""
++    cmd = ["ffmpeg","-hide_banner","-nostats","-xerror","-i",str(path),
++           "-vf","blackframe=amount=40:threshold=20,freezedetect=n=0.003:d=0.3",
++           "-af","ebur128=peak=true,silencedetect=n=-40dB:d=0.25","-f","null","-"]
++    try:
++        r=subprocess.run(cmd,capture_output=True,text=True,timeout=180)
++    except (OSError,subprocess.TimeoutExpired) as e: return {"valid":False,"error":str(e)}
++    log=r.stderr; summary=log[log.rfind("Summary:"):]
++    def number(pat):
++        m=re.search(pat,summary)
++        return float(m.group(1)) if m else None
++    I=number(r"I:\s+(-?[\d.]+) LUFS")
++    tp=number(r"Peak:\s+(-?[\d.]+) dBFS")
++    black=len(re.findall(r"\bpblack:",log))
++    frozen=len(re.findall(r"\bfreeze_start:",log))
++    return {"valid":r.returncode==0,"lufs":I,"true_peak_db":tp,"black":black,"frozen":frozen}
+ def site(u):
+     q = u.lower().split(":")[0].split("."); return ".".join(q[-3:] if len(q) > 2 and len(q[-2]) <= 3 and len(q[-1]) == 2 else q[-2:])
+ NEED = ["G0", "G1", "G2", "G3", "G4a", "G4b", "G9a", "G9b", "G10 loudness", "G10 peak", "G15"]
+@@ -178,14 +252,15 @@
+     lane = json.loads(read(d / "job.json"))["lane"]; short = lane in ("shoebilly", "ashen"); S = []; notes = read(d / "NOTES.md"); script = d / "2 script.txt"
+     if lane != "meowzzz":
+         rows = [r for r in read(d / "1 facts.md").splitlines() if r.count("|") >= 4 and "http" in r]
+-        thin = [r for r in rows if len({site(x) for x in re.findall(r"https?://([^/\s|)]+)", r) if "example" not in x and not x.endswith((".invalid", ".test"))}) < 2]
++        thin = [r for r in rows if len({site(x) for x in re.findall(r"https?://([^/\s|)]+)", r) if "example" not in x and not x.endswith((".invalid", ".test"))}) < 2 or not re.search(r"\b20\d{2}-\d{2}-\d{2}\b",r)]
+         S.append(("facts", bool(rows) and not thin, f"{len(rows)} claims" + (f", {len(thin)} without two different sources" if thin else ", each with two sites (open them yourself)") if rows else "no claim with links in '1 facts.md'"))
+         t = read(script).strip(); L = [x.strip() for x in re.split(r"(?<=[.!?])\s+|\n+", t) if x.strip()]; n = len(t.split()); why = []
+         if not t: why.append("'2 script.txt' is empty")
+         elif short:
+             c = [len(x.split()) for x in L]
+             if c[0] > 8: why.append(f"first sentence has {c[0]} words, limit 8")
+-            if n > 75: why.append(f"{n} words, too long for 25 s")
++            if not 45 <= n <= 70: why.append(f"{n} words, required 45–70")
++            if any(x > 12 for x in c): why.append("sentence exceeds 12 words")
+             if len(L) > 1 and re.search(BANNED[0], L[1], re.I): why.append("second sentence starts with Well / You see")
+             if re.search(BANNED[1], L[-1], re.I): why.append("last sentence is 'that is why...'")
+             if any(x.endswith("?") for x in L[1:]): why.append("only the first sentence may be a question")
+@@ -208,32 +283,63 @@
+     S.append(("stills approved", ok, f"for exactly this sheet and script ({c})" if ok else f"the reviewer (not the maker) writes the faults in 'REVIEW stills.md' and, when it is good, the line: APPROVED {c or '<code>'}" + (". An older approval does not count, the sheet or script changed" if re.search(r"^\s*APPROVED", r, re.M) and c else "")))
+     v = pick(d, "final*.mp4"); vc = None
+     if not v: S.append(("video", False, "save it as 'final.mp4'"))
+-    else: ok, w = real(v[-1], "film"); vc = code(v[-1]); S.append(("video", ok, w))
++    else: ok, w = real(v[-1], "film", short=short); vc = code(v[-1]); S.append(("video", ok, w))
+     j = pick(d, "judge*.json"); st, why = False, "run judge.py on the final and save 'judge.json'"
+     if j and v:
+         try: o = json.loads(read(j[-1])); o = o[-1] if isinstance(o, list) else o; g = o.get("gates") or {}
+         except (ValueError, IndexError, AttributeError): o, g = {}, {}
+-        miss = [k for k in NEED if not any(x.startswith(k) for x in g)]; f = [k for k, x in g.items() if x != "PASS" and not (x == "LOOK" and re.search(r"^\s*LOOKED G15:\s*\S+", notes, re.M))]
++        def gate_id(x):
++            m = re.match(r"^(G\d+[ab]?)(?:\s|$)",x)
++            if not m: return None
++            tag=m.group(1)
++            if tag=="G10":
++                return "G10 loudness" if x=="G10 loudness" else "G10 peak" if x=="G10 peak" else None
++            return tag
++        ids=[gate_id(x) for x in g] if isinstance(g,dict) else []
++        miss=[k for k in NEED if ids.count(k)!=1]
++        f=[k for k,x in g.items() if x!="PASS"] if isinstance(g,dict) else ["malformed gates"]
++        must_metrics = ("seconds","width","height","fps","lufs","true_peak_db","first_change_s","hook_words","hook_end_s","words_per_s","max_pause_s","longest_still_s","black_share","tail_s")
++        metrics_ok=all(isinstance(o.get(k),(int,float)) and not isinstance(o.get(k),bool) and math.isfinite(o[k]) for k in must_metrics)
++        physical=probe(v[-1])
++        receipt_ok=metrics_ok and physical and abs(o["seconds"]-physical["sec"])<.03 and o["width"]==physical["w"] and o["height"]==physical["h"] and abs(o["fps"]-physical["fps"])<.001
++        floor_ok=receipt_ok and 20<=o["seconds"]<=24 and o["width"]>=540 and abs(o["height"]/max(1,o["width"])-16/9)<.02 and abs(o["fps"]-60)<.001 and -17<=o["lufs"]<=-15 and o["true_peak_db"]<=-1.5 and o["black_share"]==0 and o["longest_still_s"]<=.3 and o["tail_s"]<=.3 and o["hook_words"]<=8 and o["hook_end_s"]<=2 and o["first_change_s"]<=2 and o["words_per_s"]>=2.9 and o["max_pause_s"]<=1
+         if not o: why = "judge.json cannot be read"
+         elif o.get("video_sha256") != sha(v[-1]): why = "judge.json belongs to another file, measure this final"
+         elif miss: why = "judge.json is incomplete: " + ", ".join(miss)
+-        elif not short: st, why = True, "measured. Short gates do not apply: " + (", ".join(f) or "none failed")
+-        elif not f: st, why = True, "all machine gates PASS (this is only half of the gates)"
++        elif not receipt_ok: why = "missing or inconsistent actual measurement fields"
++        elif not short: st, why = True, "measurement receipt present; lane-specific checks required"
++        elif not floor_ok: why = "numeric floors failed; do not override"
++        elif any(x in ("NA","LOOK") for x in g.values()): why = "missing measurement or unresolved visual gate; never count as accepted"
++        elif not f:
++            q=raw_media(v[-1])
++            consistent=q.get("valid") and q.get("black")==0 and q.get("frozen")==0 and q.get("lufs") is not None and q.get("true_peak_db") is not None and -17<=q["lufs"]<=-15 and q["true_peak_db"]<=-1.5 and abs(q["lufs"]-o["lufs"])<=.3 and abs(q["true_peak_db"]-o["true_peak_db"])<=.3
++            st=bool(consistent)
++            why=("independent byte decode and audio ranges PASS; speech and eyes still need independent check" if st else "independent raw media failed: "+str(q))
+         else:
+             w = {m.group(1): m.group(2) for m in re.finditer(r"^\s*OWNER ACCEPTS (G\d+[ab]?):\s*(.{4,})", notes, re.M) if not NO.search(m.group(2))}
+-            left = [x for x in f if x.split()[0] not in w]; st = "!" if not left else False
++            left = [x for x in f if x.split()[0] not in w or x.split()[0]!="G3"]
++            st = "!" if not left else False
+             why = ("FAIL " + ", ".join(left)) if left else "FAIL, accepted by the owner: " + "; ".join(f"{x.split()[0]} ({w[x.split()[0]]})" for x in f)
+     S.append(("measured", st, why))
+     e = read(d / "eyes.md"); G = ["G5", "G6", "G7", "G8", "G11", "G12", "G13", "G14"] if short else ["G5", "G6", "G7", "G11", "G12"]
+-    miss = [x for x in G if not re.search(rf"^\W*{x}\W+PASS\b.{{12,}}", e, re.M)]
++    bound = bool(v) and bool(re.search(r"^VIDEO_SHA256:\s*"+sha(v[-1])+r"\s*$",e,re.M))
++    miss = [x for x in G if not bound or not re.search(rf"^\W*{x}\W+PASS\b.{{12,}}", e, re.M)]
+     S.append(("judged by eye", not miss, "all" if not miss else f"'eyes.md': one line per gate, for example 'G13 PASS 3.9 s the blade hits the edge, readable without text'. Missing or failed: {', '.join(miss)}"))
+-    L = {re.sub(r"\W+", " ", x).strip().lower() for x in re.findall(r"^\s*\d+[.)]\s+(.{25,})", read(d / "red team.md"), re.M) if re.search(r"\d+[.:]\d+|\d+\s*s\b", x)}
++    L = {re.sub(r"\W+", " ", re.sub(r"\d+(?:[.:]\d+)?\s*s?\b","<time>",x)).strip().lower() for x in re.findall(r"^\s*\d+[.)]\s+(.{25,})", read(d / "red team.md"), re.M) if re.search(r"\d+[.:]\d+|\d+\s*s\b", x)}
+     S.append(("red team", len(L) >= 10, f"{len(L)} different reasons with times" if len(L) >= 10 else f"'red team.md' needs 10 different numbered reasons to swipe, each a full sentence with a time (now {len(L)})"))
+-    y = read(d / "OWNER YES.txt").strip(); words = re.sub(rf"\b{vc}\b", "", y).strip() if vc else ""; ok = bool(vc) and vc in y and len(words) > 8 and not NO.search(words)
++    y = read(d / "OWNER YES.txt").strip()
++    # This is a recorded note ONLY. It cannot authorize an action or replace
++    # checking the real owner message / SWITCH outside this filesystem.
++    words = re.sub(rf"\b{vc}\b", "", y).strip() if vc else ""
++    ok = bool(vc) and vc in y and bool(re.search(r'(?im)^OWNER_WORDS:\s*(?:SWITCH|yes post it)\s*$',y)) and bool(re.search(r'(?m)^OWNER_MESSAGE_REF:\s*\S+\s*$',y)) and not NO.search(words)
+     S.append(("owner's yes", ok, "written down for exactly this video. A file is a note, not proof: the maker must have read the yes himself" if ok else f"'OWNER YES.txt': his exact words, the date, the channel, and the code of this video ({vc or 'after the final'}). Words like no, wait, not = no yes"))
+     try: p = json.loads(read(d / "posted.json") or "{}")
+     except ValueError: p = {}
+-    p = p if isinstance(p, dict) else {}; ok = all(str(p.get(k, "")).strip() for k in ("id", "channel", "when")) and p.get("video") == vc and len(str(p.get("id"))) >= 8
++    p = p if isinstance(p, dict) else {}
++    try: dt=datetime.datetime.fromisoformat(str(p.get("when","")).replace("Z","+00:00")); dated=dt.tzinfo is not None
++    except ValueError: dated=False
++    expected="Ashen" if lane=="long" else LANES[lane]
++    ok = bool(re.fullmatch(r"[A-Za-z0-9_-]{11}",str(p.get("id","")))) and p.get("channel")==expected and dated and p.get("video")==vc
+     S.append(("posted", ok, f"{p.get('channel')} {p.get('id')}" if ok else f'after posting: posted.json = {{"id": "...", "channel": "...", "when": "...", "video": "{vc or "<code>"}"}}'))
+     for n_ in ("3 days", "7 days"):
+         r = read(d / f"result {n_}.md"); ok = bool(re.search(r"views\D{0,12}\d", r, re.I)) and bool(re.search(r"\d+(\.\d+)?\s*%", r)) and len(r) > 60
