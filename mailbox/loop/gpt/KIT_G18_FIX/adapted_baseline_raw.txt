@@ -1,0 +1,44 @@
+Command: python -u candidate/2 Tools/test_kit_candidate.py
+Updated positive fixture expectations for inventory-only and actual floor; no production engine assertion. Original upstream suite remains unchanged, and its actual incompatible result preserved in legacy_against_candidate.txt. Raw:
+38
+ok    a kit without engines never says KIT OK
+ok    unsaved kit says so
+ok    save works
+ok    saved structural fixture says KIT INVENTORY OK (not runtime readiness)
+ok    a changed rule is noticed
+ok    a lost file is a problem
+ok    save refuses when a file is lost
+ok    save --gone works and is logged
+ok    a failed backup changes nothing
+ok    a key blocks saving
+ok    unzipped backup reports inventory and requests new backup
+ok    invented links are not facts
+ok    two pages of one site are one source
+ok    two distinct domains with a dated note pass syntax only
+ok    script fault found: Well
+ok    script fault found: secret
+ok    script fault found: second question
+ok    script fault found: long hook
+ok    script fault found: that is why
+ok    a good script passes
+ok    text files are not media
+ok    real media structure passes only, no publish verdict
+ok    an approval without the code does not count
+ok    an approval with the code counts
+ok    a changed script cancels the approval
+ok    invented gates do not count
+ok    numbers from another film do not count
+ok    a FAIL stays open
+ok    a refusal is not an acceptance
+ok    owner note cannot waive missing numeric evidence
+ok    one reason ten times is one reason
+ok    a no is not a yes
+ok    a yes without the video's code does not count
+ok    structured owner note matches video syntactically (not authorization)
+ok    a broken posted note does not count
+ok    posted note of another film does not count
+ok    a result needs numbers
+ok    an unfinished job ends with an error code
+ALL ATTACKS STOPPED
+27726f567f2f57024eb0ac7608c3c267a11e54d0fc66bcdfd99d64f1088b6d75  KIT_AUDIT_G18/candidate/2 Tools/kit.py
+461c2e6b6f71275ec405c654e30e937446e5a7855814f906d91de8b392bb32cb  KIT_AUDIT_G18/candidate/2 Tools/test_kit_candidate.py
