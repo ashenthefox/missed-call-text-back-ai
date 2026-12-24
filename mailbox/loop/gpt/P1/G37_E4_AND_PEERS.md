@@ -1,0 +1,7 @@
+# G37 E4 and peer evidence — no release
+- E4 900/900 decoded, zero black/freeze, corrected f180, f360/390, f443, f560, bigger actual Flame POV HUD at f270. f692 still clipped and HUD visible at f560/594; fail visual.
+- Existing 100ms source transient at 445.1953s, filtered peak aligned exactly sample448000/f560; −12.00dB relative to reference bed. No ASR speech in source region but isolation not listened, so not claiming game-only. Mixed −14.1 LUFS, −4.8 dBTP.
+- Canonical E7 QA metrics E4 motion1.227<1.50, stutter33.60%>8%, event-rate ratio0.096<1.6, loop diff43.57<45. FAIL. E5 now uses untouched E7 Reader minterpolate, not repeated-frame slowdown, adjusted crops; no threshold changes.
+- Three fresh muted actual visual watches, 369 samples at 5/s: https://youtube.com/watch?v=aa_iolrnEaU 118/23.601s, rain hold→11.38 explosion→armor/portraits; https://youtube.com/watch?v=gBTkhARsOyI 197/39.381s, portraits→30.8–31 action; https://youtube.com/watch?v=0BxCHGlKQjg 54/10.801s, dark→4.18 armor reveal→crown. No protected audio captured, no inference of audio drops from mute.
+- Borrow delayed identity transformation and strong action contrast; reject peer inventory/obstructed ending, CTA, long static intro. Actual callback timestamps and private decisions retained.
+- Grade38 staple 405/405 source PNGs, 405 geometry rows, exact 810 face rows; 17m50.932s, 0 geometry clipping, one zero-MAD adjacency flagged. Canonical top CAP_Y=.10 preflight printed no word touches a face; finish now running. Grade40 acting stills separate; no channel changes.
