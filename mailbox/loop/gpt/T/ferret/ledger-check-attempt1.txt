@@ -1,0 +1,5 @@
+N25: proves_wrong has no number
+N26: proves_wrong has no number
+M06: proves_wrong has no number
+L01: proves_wrong has no number
+FAIL: 55 decisions, 9 sources, 4 problems

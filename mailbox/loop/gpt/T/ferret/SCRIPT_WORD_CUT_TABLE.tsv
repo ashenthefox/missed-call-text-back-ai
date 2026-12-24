@@ -1,0 +1,64 @@
+sentence	word_index	word	meaning_survives_cut	cut_test	decision
+1	1	This	YES, but grammatical or emphasis cost	Without this word: Deictic points to animal visible on frame zero	KEEP for proposed recording; retest after ASR
+1	2	ferret	NO, loses syntax, specific fact, or causal link	Without this word: Names the story subject; omission loses identity	KEEP for proposed recording; retest after ASR
+1	3	cost	NO, loses syntax, specific fact, or causal link	Without this word: Links amount to purchase price, not salary	KEEP for proposed recording; retest after ASR
+1	4	thirty-five	NO, loses syntax, specific fact, or causal link	Without this word: Numeric price is the unusual factual hook	KEEP for proposed recording; retest after ASR
+1	5	dollars.	NO, loses syntax, specific fact, or causal link	Without this word: Specifies currency rather than an unexplained number	KEEP for proposed recording; retest after ASR
+2	6	A	YES, but grammatical or emphasis cost	Without this word: Indefinite article introduces location naturally	KEEP for proposed recording; retest after ASR
+2	7	physics	NO, loses syntax, specific fact, or causal link	Without this word: Identifies scientific discipline/setting	KEEP for proposed recording; retest after ASR
+2	8	lab	NO, loses syntax, specific fact, or causal link	Without this word: Names institutional buyer; physics alone is abstract	KEEP for proposed recording; retest after ASR
+2	9	needed	NO, loses syntax, specific fact, or causal link	Without this word: Connects problem to subsequent need	KEEP for proposed recording; retest after ASR
+2	10	its	YES, but grammatical or emphasis cost	Without this word: Links pipes to the lab rather than generic plumbing	KEEP for proposed recording; retest after ASR
+2	11	pipes	NO, loses syntax, specific fact, or causal link	Without this word: Makes the cleaning target concrete	KEEP for proposed recording; retest after ASR
+2	12	spotless.	NO, loses syntax, specific fact, or causal link	Without this word: States necessary condition, not just ordinary cleaning	KEEP for proposed recording; retest after ASR
+3	13	Felicia	NO, loses syntax, specific fact, or causal link	Without this word: Proper name anchors historical animal	KEEP for proposed recording; retest after ASR
+3	14	was	NO, loses syntax, specific fact, or causal link	Without this word: Copula links identity to physical measurement	KEEP for proposed recording; retest after ASR
+3	15	only	YES, but grammatical or emphasis cost	Without this word: Emphasizes unusual small size relative to pipe	KEEP for proposed recording; retest after ASR
+3	16	fifteen	NO, loses syntax, specific fact, or causal link	Without this word: Exact verified size number	KEEP for proposed recording; retest after ASR
+3	17	inches	NO, loses syntax, specific fact, or causal link	Without this word: Specifies units; fifteen alone meaningless	KEEP for proposed recording; retest after ASR
+3	18	long.	NO, loses syntax, specific fact, or causal link	Without this word: Clarifies measured dimension rather than age or weight	KEEP for proposed recording; retest after ASR
+4	19	She	NO, loses syntax, specific fact, or causal link	Without this word: Pronoun preserves continuity from Felicia	KEEP for proposed recording; retest after ASR
+4	20	ran	NO, loses syntax, specific fact, or causal link	Without this word: Physical locomotion rather than static pose	KEEP for proposed recording; retest after ASR
+4	21	through	NO, loses syntax, specific fact, or causal link	Without this word: Describes passage along interior	KEEP for proposed recording; retest after ASR
+4	22	three	NO, loses syntax, specific fact, or causal link	Without this word: Part of verified distance number	KEEP for proposed recording; retest after ASR
+4	23	hundred	NO, loses syntax, specific fact, or causal link	Without this word: Part of verified distance number	KEEP for proposed recording; retest after ASR
+4	24	feet	NO, loses syntax, specific fact, or causal link	Without this word: Unit of travel distance	KEEP for proposed recording; retest after ASR
+4	25	of	NO, loses syntax, specific fact, or causal link	Without this word: Connects measure to object	KEEP for proposed recording; retest after ASR
+4	26	pipe,	NO, loses syntax, specific fact, or causal link	Without this word: Names traversed object; no whole ring claim	KEEP for proposed recording; retest after ASR
+4	27	trailing	NO, loses syntax, specific fact, or causal link	Without this word: Continuous action links string to travel	KEEP for proposed recording; retest after ASR
+4	28	a	YES, but grammatical or emphasis cost	Without this word: Indefinite article introduces one line	KEEP for proposed recording; retest after ASR
+4	29	string.	NO, loses syntax, specific fact, or causal link	Without this word: Physical tether, critical mechanism	KEEP for proposed recording; retest after ASR
+5	30	A	YES, but grammatical or emphasis cost	Without this word: Introduces representative human technician	KEEP for proposed recording; retest after ASR
+5	31	worker	NO, loses syntax, specific fact, or causal link	Without this word: Human performs different role from animal	KEEP for proposed recording; retest after ASR
+5	32	tied	NO, loses syntax, specific fact, or causal link	Without this word: Shows causal attachment action	KEEP for proposed recording; retest after ASR
+5	33	a	YES, but grammatical or emphasis cost	Without this word: Introduces cleaning tool	KEEP for proposed recording; retest after ASR
+5	34	swab	NO, loses syntax, specific fact, or causal link	Without this word: Names cleaning tool used by workers	KEEP for proposed recording; retest after ASR
+5	35	to	NO, loses syntax, specific fact, or causal link	Without this word: Connects attachment to line	KEEP for proposed recording; retest after ASR
+5	36	it	NO, loses syntax, specific fact, or causal link	Without this word: Refers to the previously visible string	KEEP for proposed recording; retest after ASR
+5	37	and	NO, loses syntax, specific fact, or causal link	Without this word: Joins sequential actions	KEEP for proposed recording; retest after ASR
+5	38	pulled	NO, loses syntax, specific fact, or causal link	Without this word: Explains reverse movement	KEEP for proposed recording; retest after ASR
+5	39	it	NO, loses syntax, specific fact, or causal link	Without this word: Refers to attached swab or line visually clarified	KEEP for proposed recording; retest after ASR
+5	40	back.	NO, loses syntax, specific fact, or causal link	Without this word: Specifies return direction	KEEP for proposed recording; retest after ASR
+6	41	The	YES, but grammatical or emphasis cost	Without this word: Definite article recalls prior tool	KEEP for proposed recording; retest after ASR
+6	42	swab	NO, loses syntax, specific fact, or causal link	Without this word: Names tool as causal debris carrier	KEEP for proposed recording; retest after ASR
+6	43	came	NO, loses syntax, specific fact, or causal link	Without this word: Verb indicates emergence rather than teleportation	KEEP for proposed recording; retest after ASR
+6	44	out	NO, loses syntax, specific fact, or causal link	Without this word: Direction makes before/after result visible	KEEP for proposed recording; retest after ASR
+6	45	covered	NO, loses syntax, specific fact, or causal link	Without this word: Describes debris adhering rather than explosion	KEEP for proposed recording; retest after ASR
+6	46	in	NO, loses syntax, specific fact, or causal link	Without this word: Grammatical connector to substance	KEEP for proposed recording; retest after ASR
+6	47	dust	NO, loses syntax, specific fact, or causal link	Without this word: Verified debris type one	KEEP for proposed recording; retest after ASR
+6	48	and	NO, loses syntax, specific fact, or causal link	Without this word: Connects two material types	KEEP for proposed recording; retest after ASR
+6	49	steel	NO, loses syntax, specific fact, or causal link	Without this word: Verified material of second debris	KEEP for proposed recording; retest after ASR
+6	50	scraps.	NO, loses syntax, specific fact, or causal link	Without this word: Specific physical debris; avoid brown fecal-like lumps	KEEP for proposed recording; retest after ASR
+7	51	Then	YES, but grammatical or emphasis cost	Without this word: Signals later construction change	KEEP for proposed recording; retest after ASR
+7	52	the	YES, but grammatical or emphasis cost	Without this word: Definite article refers to same system	KEEP for proposed recording; retest after ASR
+7	53	pipe	NO, loses syntax, specific fact, or causal link	Without this word: Identifies growing object rather than animal	KEEP for proposed recording; retest after ASR
+7	54	sections	NO, loses syntax, specific fact, or causal link	Without this word: Sections explain construction joining	KEEP for proposed recording; retest after ASR
+7	55	became	NO, loses syntax, specific fact, or causal link	Without this word: Indicates changed state not static limit	KEEP for proposed recording; retest after ASR
+7	56	too	NO, loses syntax, specific fact, or causal link	Without this word: States exceeded useful range	KEEP for proposed recording; retest after ASR
+7	57	long.	NO, loses syntax, specific fact, or causal link	Without this word: Identifies why machine needed	KEEP for proposed recording; retest after ASR
+8	58	A	YES, but grammatical or emphasis cost	Without this word: Introduces replacement device	KEEP for proposed recording; retest after ASR
+8	59	mechanical	NO, loses syntax, specific fact, or causal link	Without this word: Specifies mechanical not real second animal	KEEP for proposed recording; retest after ASR
+8	60	ferret	NO, loses syntax, specific fact, or causal link	Without this word: Historical device name echoes same animal	KEEP for proposed recording; retest after ASR
+8	61	took	NO, loses syntax, specific fact, or causal link	Without this word: Explains replacement action	KEEP for proposed recording; retest after ASR
+8	62	her	YES, but grammatical or emphasis cost	Without this word: Refers back to original animal	KEEP for proposed recording; retest after ASR
+8	63	job.	NO, loses syntax, specific fact, or causal link	Without this word: Final payoff is role, not death	KEEP for proposed recording; retest after ASR
