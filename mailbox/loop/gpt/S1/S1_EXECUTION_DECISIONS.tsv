@@ -1,0 +1,57 @@
+id	level	decision	selected	alternatives considered	evidence / critique	next falsifier
+N01	nano	hook prong	word prong V1	blade; pin	V1 blind pronged wrong	ASR18/18
+N02	nano	hook blade	V4 blade	prong; contact	V4 strict6/6, final hook exact	ASR6/6
+N03	nano	hook Why	Why	One; This	V3 Y wrong,V4 Why exact	ASR exact
+N04	nano	hook six words	6	wordier11; concise5	judge6/1.64s pass	<=8,<=2
+N05	nano	oops punctuation	comma	period; no punctuation	V1 period2.63s,V2 comma1.28s	blind timing
+N06	nano	oops phrase	too wide	wide blade narrow slot; wrong hole	V2 shorter natural	ASR exact
+N07	nano	fit phrase	Flip him back, he fits.	Flip him. In he goes.; full V1	V2 WER.2; V3 source WER0; output17/18 still fails	final ASR
+N08	nano	Seed	7 then108/209	one try; manual voice	hook retries3, fit retries3	WER0
+N09	nano	voice exaggeration	.35	.25; .6	canonical settings, no comparison claimed	ASR
+N10	nano	cfg weight	.5	.35; .75	canonical requested, no comparison	ASR
+N11	nano	temperature	.7	.5; .9	canonical requested, no comparison	ASR
+N12	nano	sentence gap	.10 V1; .25 V2	0; .35	V1 overlength,V4 pause1.1	max pause<=1
+N13	nano	OOPS shift	+.15s	shift fit earlier; speed-up	V5 exact PCM, max .90	<=1
+N14	nano	tail	.34s actual	.68; cut speech	V5 last6.66	.08-.4
+N15	nano	speech pace	2.70 formative	>=2.9; speed-up disallowed	BAR fails	>=2.9 fresh script
+N16	nano	output peak	raw−.7	gain; limit	−.9 remux to−1.7	<=−1.5
+N17	nano	AAC padding	atrim/t7	accept7.012; truncate video	exact7s same video SHA	7.000
+N18	nano	blade transverse width	.14	scene .18; .23	actual slot .23 clearance .09	no crossing
+N19	nano	wide blade height	.52	.40; .64	actual wrong slot.40 interference.12	wide>.40
+N20	nano	narrow blade height	.30	.40; .50	slot .40 clearance.10	narrow<.40
+N21	nano	wide slot height	.64	.52; .76	clearance.12	wide<.64
+N22	nano	wrong stop clearance	.04	0; .12	actual .03999995	must not penetrate
+N23	nano	correct body clearance	.04	0; .10	actual root.34+body depth half .42	<front .8
+N24	nano	cavity back	1.96	1.74; 2.2	actual final tip1.74	tip<back
+N25	nano	roll angle	180°	90°; static camera cheat	actual transform180	rotation completes before approach
+N26	nano	first cut	blade@0.93s	turn2.23; no cut	judge0 cuts aesthetic fail	G2 detect
+N27	nano	whip	no whip	mirror; black crop	previous Soda mirrored duplicates	0 duplicate fragments
+N28	nano	output source	30fps native	60 native;24	canonical 210 source→420	60 output
+N29	nano	source samples	4	6;12	canonical 4spp, 4m37	render time, visible noise
+N30	nano	still sample	6spp	4;12	15 stills ×4, actual viewed	no crop
+N31	nano	camera opening scale	5.15	5;4.5	V1 crop rejected,V4 whole at sampled pose	AABB clip0
+N32	nano	seat zoom	last delayed4.75→3.90	3.12 early; no zoom	V3 cropped, V4 final whole	AABB clip0
+N33	nano	cap text	80–98px normalized	smaller; larger	actual connected components pass≥64	safe y, no face overlay
+N34	nano	safe bottom y	749 native	ignore; reposition	projection195/210 exceeds	G11 fail
+N35	nano	frame motion	0.073 immediate	linear start; faster ease	weak first motion	>noise floor
+N36	nano	wrong pose hold	~1.7s	0.8; dynamic push	freeze proxy0.8 fail	still≤.6
+MI01	micro	opening shot	full actor+socket	face close; cross section	voice exact but repetitive	visible contrast both blades
+MI02	micro	correct vs wrong	roll misfit then seat	split twin; diagram	one hero face	physical clearance visual
+MI03	micro	visual joke	Oops confused brows	voice joke; no gag	face visible but ambiguous	recognizable mood
+MI04	micro	crop V1	reject	accept; pan crop	observed actor off left	whole actor
+MI05	micro	V2 camera high	accept for preview	oblique V1; lower V3	both slots visible	height contrast
+MI06	micro	V3 angle reject	revert	keep; crop	contact blade hidden	whole slots/actor
+MI07	micro	V4 final push	delay after seat	earlier push; fixed	V3 clipped	V4 transient rolls still clip
+MI08	micro	voice repair	existing PCM cuts	revoice all; speed	up to 4 variants, no speed	blind exact
+MI09	micro	ASR strict	no fallback	generic robust; manual caption	strict18/18 before render	output transcript fails
+MI10	micro	SFX	canonical boom/ding	silent; alternate SFX	peak overshoot and output ASR error	audio gain only not enough
+MI11	micro	final QA	judge+ffprobe+views	count frames only; claim pass	raw judge4 gates fail plus facts visual	redo only user-approved
+MI12	micro	archive	three private Library refs	local only; public repo	scratch reset risk	verified upload receipts
+MD01	mid	production	single 7s preview	full new short; storyboard only	Claude grade7 requested physical artifact	real file exists
+MD02	mid	hero object	one plug	clone; diagram	owner instruction face	one visible actor
+MD03	mid	factual framing	geometry only	electrical safety; all plugs	root sources support polarized geometry	2 primary source agreement
+MD04	mid	demo structure	rotate stop correction	cross-section; explainer	real geometry no penetration	contact clarity
+MD05	mid	quality verdict	NOT RELEASE	pass numerical; hide faults	4 judge fail raw, ASR fail	do not upload
+MD06	mid	repair scope	single gain+padding	renormalize video; ignore	identical SHA and exact7s	peak<=−1.5
+MA01	massive	publishing	none	private upload; schedule	owner SWITCH absent	no channel mutation
+MA02	massive	workflow	CLOUD canonical localized	Windows unavailable; custom pipeline	actual restore and engine proof	cloud result only
