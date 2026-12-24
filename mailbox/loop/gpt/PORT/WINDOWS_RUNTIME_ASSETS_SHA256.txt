@@ -1,0 +1,8 @@
+Physical Windows owner Juno staged runtime assets; 6 files 20,730,060 bytes. Every size/hash measured; no game installation or capture claimed.
+7634689 f38527d770d2e5aa72d06b25603359962b6a67ac462213fed75c345c9611e7a6 MYTH Map Pack v3.zip
+26859 df0222caebca59817852f23ff9b9b757c28e3b1ebbea298a659ed22e2bcc1197 film_remapped.jar
+6738144 174969496d925668f9d893e84d85fff932db63fc0c24ebd93c875a3f2e37a1f0 vexbot-3.3.55+mc1.21.11.jar
+2426111 63bcf20cf433fd6eade427be0303827b0b84c2bc48669a40037276c5e339c6be fabric-api-0.141.7+1.21.11.jar
+1915377 ebacdddfc49336bfceea2ce09b8993a4d35708b0d3a1acd409d2fc2d44070026 sodium-fabric-0.8.15+mc1.21.11.jar
+1988880 d0c5a082e07410aaff9de7ab196aa6b4236002870f9ba3ad5c1260fcce5110ad fabric-loader-0.20.1.jar
+Map CRC1172/1172; film CRC21/21 with 15 classes and both manifests. Existing installed Lithium0.21.4 and FerriteCore8.2.0 independently SHA1/SHA512 exact; no copies made. User's existing Modded MC profile unchanged. Remaining prerequisites: real supported Java21/Fabric client launcher and graphical display, actual game login and capture. Not a finished video. No private links or user media posted.
