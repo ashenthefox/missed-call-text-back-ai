@@ -1,0 +1,64 @@
+sentence	word_index	word	meaning_survives_cut	reason	selected
+1	1	This	YES but loses grammar/emphasis	Points to the image	KEEP in proposed script; recheck real voice
+1	2	ferret	NO loses fact, relation, or syntax	Names animal, no name/backstory	KEEP in proposed script; recheck real voice
+1	3	cost	NO loses fact, relation, or syntax	Links price to purchase	KEEP in proposed script; recheck real voice
+1	4	thirty-five	NO loses fact, relation, or syntax	Verified number, price promise	KEEP in proposed script; recheck real voice
+1	5	dollars.	NO loses fact, relation, or syntax	Currency makes amount meaningful	KEEP in proposed script; recheck real voice
+2	6	She	YES but loses grammar/emphasis	Continues same subject	KEEP in proposed script; recheck real voice
+2	7	pulls	NO loses fact, relation, or syntax	Physical tether movement	KEEP in proposed script; recheck real voice
+2	8	string	NO loses fact, relation, or syntax	Identifies mechanism	KEEP in proposed script; recheck real voice
+2	9	through	NO loses fact, relation, or syntax	Specifies passage	KEEP in proposed script; recheck real voice
+2	10	a	YES but loses grammar/emphasis	Introduces object	KEEP in proposed script; recheck real voice
+2	11	dirty	NO loses fact, relation, or syntax	Initial contaminated state before proof	KEEP in proposed script; recheck real voice
+2	12	pipe.	NO loses fact, relation, or syntax	Names object being cleaned	KEEP in proposed script; recheck real voice
+3	13	A	YES but loses grammar/emphasis	Introduces representative technician	KEEP in proposed script; recheck real voice
+3	14	worker	NO loses fact, relation, or syntax	Identifies person doing the task	KEEP in proposed script; recheck real voice
+3	15	pulls	NO loses fact, relation, or syntax	Actions shown rather than stated alone	KEEP in proposed script; recheck real voice
+3	16	the	YES but loses grammar/emphasis	Identifies the just-attached tool	KEEP in proposed script; recheck real voice
+3	17	swab.	NO loses fact, relation, or syntax	Names the cleaning device	KEEP in proposed script; recheck real voice
+4	18	The	YES but loses grammar/emphasis	Refers to dirt already seen	KEEP in proposed script; recheck real voice
+4	19	dirt	NO loses fact, relation, or syntax	Defines result from initial dirty state	KEEP in proposed script; recheck real voice
+4	20	comes	NO loses fact, relation, or syntax	Verbal consequence	KEEP in proposed script; recheck real voice
+4	21	out.	NO loses fact, relation, or syntax	Movement out is final proof	KEEP in proposed script; recheck real voice
+5	22	Felicia	NO loses fact, relation, or syntax	Name starts after second7	KEEP in proposed script; recheck real voice
+5	23	was	NO loses fact, relation, or syntax	Connects to historical measurement	KEEP in proposed script; recheck real voice
+5	24	only	YES but loses grammar/emphasis	Emphasizes unusual tiny size	KEEP in proposed script; recheck real voice
+5	25	fifteen	NO loses fact, relation, or syntax	Verified size number	KEEP in proposed script; recheck real voice
+5	26	inches	NO loses fact, relation, or syntax	Units needed	KEEP in proposed script; recheck real voice
+5	27	long.	NO loses fact, relation, or syntax	Measured body dimension	KEEP in proposed script; recheck real voice
+6	28	At	YES but loses grammar/emphasis	Connects context to location after 7s	KEEP in proposed script; recheck real voice
+6	29	a	YES but loses grammar/emphasis	Natural grammar introduces institution	KEEP in proposed script; recheck real voice
+6	30	particle	NO loses fact, relation, or syntax	Specifies accelerator purpose	KEEP in proposed script; recheck real voice
+6	31	physics	NO loses fact, relation, or syntax	Names science discipline	KEEP in proposed script; recheck real voice
+6	32	lab,	NO loses fact, relation, or syntax	Names actual setting	KEEP in proposed script; recheck real voice
+6	33	she	YES but loses grammar/emphasis	Refers to animal	KEEP in proposed script; recheck real voice
+6	34	ran	NO loses fact, relation, or syntax	States real movement	KEEP in proposed script; recheck real voice
+6	35	three	NO loses fact, relation, or syntax	First number word	KEEP in proposed script; recheck real voice
+6	36	hundred	NO loses fact, relation, or syntax	Completes number	KEEP in proposed script; recheck real voice
+6	37	feet	NO loses fact, relation, or syntax	Distance unit	KEEP in proposed script; recheck real voice
+6	38	through	NO loses fact, relation, or syntax	Direction of movement	KEEP in proposed script; recheck real voice
+6	39	one	NO loses fact, relation, or syntax	Limits statement to single section	KEEP in proposed script; recheck real voice
+6	40	pipe.	NO loses fact, relation, or syntax	Object of travel	KEEP in proposed script; recheck real voice
+7	41	Steel	NO loses fact, relation, or syntax	Names measured debris material	KEEP in proposed script; recheck real voice
+7	42	fragments	NO loses fact, relation, or syntax	Describes physical scrap	KEEP in proposed script; recheck real voice
+7	43	could	NO loses fact, relation, or syntax	Hedges possibility consistent with source	KEEP in proposed script; recheck real voice
+7	44	interfere	NO loses fact, relation, or syntax	Defines effect on beam	KEEP in proposed script; recheck real voice
+7	45	with	NO loses fact, relation, or syntax	Connects cause to object	KEEP in proposed script; recheck real voice
+7	46	the	YES but loses grammar/emphasis	Natural grammar defines beam	KEEP in proposed script; recheck real voice
+7	47	particle	NO loses fact, relation, or syntax	Specifies scientific target	KEEP in proposed script; recheck real voice
+7	48	beam.	NO loses fact, relation, or syntax	Names affected system	KEEP in proposed script; recheck real voice
+8	49	When	NO loses fact, relation, or syntax	Chronological causal link	KEEP in proposed script; recheck real voice
+8	50	longer	NO loses fact, relation, or syntax	Explains increased length	KEEP in proposed script; recheck real voice
+8	51	sections	NO loses fact, relation, or syntax	Names individual tube segments	KEEP in proposed script; recheck real voice
+8	52	were	NO loses fact, relation, or syntax	Construction state phrase	KEEP in proposed script; recheck real voice
+8	53	joined,	NO loses fact, relation, or syntax	Physical combining action	KEEP in proposed script; recheck real voice
+8	54	they	YES but loses grammar/emphasis	Refers to pipe sections	KEEP in proposed script; recheck real voice
+8	55	exceeded	NO loses fact, relation, or syntax	Explains limit was surpassed	KEEP in proposed script; recheck real voice
+8	56	her	YES but loses grammar/emphasis	Refers to animal	KEEP in proposed script; recheck real voice
+8	57	reach.	NO loses fact, relation, or syntax	Describes capacity without implying injury	KEEP in proposed script; recheck real voice
+9	58	A	YES but loses grammar/emphasis	Introduces new device	KEEP in proposed script; recheck real voice
+9	59	mechanical	NO loses fact, relation, or syntax	Distinguishes machine from animal	KEEP in proposed script; recheck real voice
+9	60	ferret	NO loses fact, relation, or syntax	Historical replacement name	KEEP in proposed script; recheck real voice
+9	61	took	NO loses fact, relation, or syntax	Shows replacement action	KEEP in proposed script; recheck real voice
+9	62	her	YES but loses grammar/emphasis	Refers to original animal	KEEP in proposed script; recheck real voice
+9	63	job.	NO loses fact, relation, or syntax	Closes with clear role payoff	KEEP in proposed script; recheck real voice
