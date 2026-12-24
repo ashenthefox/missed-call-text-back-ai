@@ -1,0 +1,202 @@
+--- RUN.py
++++ RUN.py
+@@ -1,5 +1,6 @@
+ #!/usr/bin/env python3
+ """One door to every tool in the MASTER. Windows, Mac and Linux. Python 3.10 or newer.
++  python RUN.py readiness <minecraft|ashen|shoebilly|edit>   read-only preflight, not production acceptance
+   python RUN.py check                                   files whole? what can this computer do?
+   python RUN.py read [minecraft|ashen|shoebilly|edit]   what you must read, what is still open
+   python RUN.py read done "<file>" "<what you learned>" tick one off, in your own words
+@@ -67,11 +68,155 @@
+         except Exception: s = "NOT FOUND"
+         print("  " + m.ljust(8), s, " ", why)
+     if platform.system() == "Linux" and not os.environ.get("DISPLAY") and not shutil.which("Xvfb"): print("  no screen: Minecraft runs without one here (RIG_NOSCREEN is set by itself)")
+-    print("\nRESULT:", "OK" if not bad and not ch else "NOT OK"); return 1 if bad or ch else 0
++    print("\nINTEGRITY RESULT:", "OK" if not bad and not ch else "NOT OK"); return 1 if bad or ch else 0
+ def noscreen(): return {"RIG_NOSCREEN": "1"} if platform.system() == "Linux" and "RIG_NOSCREEN" not in os.environ and not os.environ.get("REAL_SCREEN") else {}
++# Isolated edit input staging; no deletion or replacement.
++EDIT_EXT = {"input": {".mp4",".mov",".mkv",".webm"}, "songs": {".mp3",".wav",".m4a",".flac",".ogg",".opus",".aac"}}
++
++def regular_path(p):
++    # Reject every symlink/junction component, including the source root.
++    p = pathlib.Path(os.path.abspath(p))
++    for q in [*reversed(p.parents),p]:
++        if not os.path.lexists(q): continue
++        st=q.lstat()
++        if q.is_symlink() or getattr(st,"st_file_attributes",0)&0x400:
++            die("symlink or reparse point: "+str(q))
++    return p
++
++def source_plan(root, kind):
++    root=regular_path(root)
++    if not root.is_dir(): die("missing source directory: "+kind)
++    rows=[]; chosen={}
++    for p in sorted(root.rglob("*")):
++        regular_path(p)
++        if not p.is_file() or p.suffix.lower() not in EDIT_EXT[kind]: continue
++        digest=sha(p); key=p.name.casefold(); old=chosen.get(key)
++        if old and (old[0].name!=p.name or old[1]!=digest):
++            die("ambiguous duplicate basename: "+p.name)
++        chosen.setdefault(key,(p,digest))
++        rows.append({"relative":p.relative_to(root).as_posix(),"name":p.name,"sha256":digest})
++    if not chosen: die("no usable files: "+kind)
++    return rows,{p.name:(p,digest) for p,digest in chosen.values()}
++
++def staged_files(directory):
++    regular_path(directory)
++    if not directory.exists(): return {}
++    if not directory.is_dir(): die("unexpected input destination")
++    found={}
++    for p in directory.iterdir():
++        regular_path(p)
++        if not p.is_file(): die("nested or nonregular staged input")
++        found[p.name]=sha(p)
++    return found
++
++def expected_files(requested):
++    if set(requested)!=set(EDIT_EXT): die("invalid staged receipt")
++    expected={}
++    for kind,rows in requested.items():
++        found={}
++        if not isinstance(rows,list) or not rows: die("invalid staged receipt")
++        for row in rows:
++            name=row["name"]; digest=row["sha256"]
++            if (not isinstance(name,str) or pathlib.PurePath(name).name!=name or
++                pathlib.PureWindowsPath(name).name!=name or name in (".","..") or
++                not isinstance(digest,str) or len(digest)!=64 or
++                any(c not in "0123456789abcdef" for c in digest)):
++                die("invalid staged receipt")
++            k=name.casefold()
++            if k in found and found[k]!=(name,digest): die("invalid staged receipt collision")
++            found[k]=(name,digest)
++        expected[kind]=dict(found.values())
++    return expected
++
++def input_receipt(E):
++    p=regular_path(E/"INPUT_SOURCE_MANIFEST.json")
++    if not p.is_file(): die("no verified staged input; use edit setup in a fresh job")
++    try:
++        requested=json.loads(p.read_text(encoding="utf-8"))
++        expected=expected_files(requested)
++    except (KeyError,TypeError,ValueError):
++        die("invalid staged receipt")
++    if any(staged_files(E/kind)!=files for kind,files in expected.items()):
++        die("stale or changed staged input; use a fresh EDIT_JOB")
++    return requested
++
++def input_preflight(E, footage, songs):
++    regular_path(E)
++    pairs={kind:source_plan(root,kind) for kind,root in (("input",footage),("songs",songs))}
++    requested={kind:rows for kind,(rows,_) in pairs.items()}
++    actual={kind:staged_files(E/kind) for kind in pairs}
++    receipt=regular_path(E/"INPUT_SOURCE_MANIFEST.json")
++    if receipt.exists():
++        if input_receipt(E)!=requested: die("stale or different input; use a fresh EDIT_JOB")
++        return pairs,requested,True
++    if any(actual.values()): die("unverified existing input; use a fresh EDIT_JOB")
++    return pairs,requested,False
++
++def stage_inputs(E,pairs,requested,reuse):
++    if reuse:
++        input_receipt(E)
++        print("verified staged input reused; zero copies")
++        return
++    expected=expected_files(requested)
++    for kind,(_,chosen) in pairs.items():
++        regular_path(E/kind)
++        (E/kind).mkdir(parents=True,exist_ok=True)
++        for name,(source,digest) in chosen.items():
++            regular_path(source)
++            dst=regular_path(E/kind/name)
++            with source.open("rb") as original,dst.open("xb") as out:
++                shutil.copyfileobj(original,out,1024*1024)
++            if sha(dst)!=digest: die("source changed during copy; use a fresh EDIT_JOB")
++        if staged_files(E/kind)!=expected[kind]: die("staged input changed; use a fresh EDIT_JOB")
++        print(len(chosen),"unique files into",kind,";",len(requested[kind])-len(chosen),"byte-identical duplicates skipped")
++    # Verify both directories again before committing the receipt.
++    if any(staged_files(E/kind)!=files for kind,files in expected.items()):
++        die("staged input changed; use a fresh EDIT_JOB")
++    with regular_path(E/"INPUT_SOURCE_MANIFEST.json").open("x",encoding="utf-8") as out:
++        json.dump(requested,out,sort_keys=True)
++
++def edit_workspace():
++    job=os.environ.get("EDIT_JOB")
++    if not job: return W/"edit"
++    import re
++    if (not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{0,63}",job) or
++        re.fullmatch(r"(?i)(?:CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])",job)):
++        die("invalid EDIT_JOB; choose a simple unique name")
++    return regular_path(W/"edit_jobs"/job)
++
++def readiness(lane):
++    import importlib.util,struct
++    if lane not in GUIDE: die("minecraft, ashen, shoebilly or edit")
++    failures=[]
++    def need(ok,why):
++        print(("OK " if ok else "MISSING ")+why)
++        if not ok: failures.append(why)
++    for cmd in ("ffmpeg","ffprobe"): need(bool(shutil.which(cmd)),cmd)
++    if lane in ("ashen","shoebilly"):
++        need(sys.version_info[:2]==(3,13) and struct.calcsize("P")==8,"64-bit Python 3.13")
++        need(shutil.disk_usage(pathlib.Path.home()).free>=20*2**30,"20 GiB free")
++        modules=("numpy","cv2","PIL","psutil","tzdata","googleapiclient","google_auth_oauthlib")
++        X=W/"shorts"/"shorts_export"
++        for name in ("venv","venv_tts"):
++            need((X/name/("Scripts/python.exe" if os.name=="nt" else "bin/python")).is_file(),name+" interpreter")
++    elif lane=="minecraft":
++        modules=("numpy","cv2","PIL")
++        need(bool(shutil.which("java") or os.environ.get("RIG_JAVA")),"Java candidate (version not verified)")
++        if platform.system()=="Linux" and (noscreen().get("RIG_NOSCREEN")=="1" or os.environ.get("RIG_NOSCREEN")=="1"):
++            need((T/"noscreen/libglfw_noscreen.so").is_file(),"headless library")
++    else: modules=("numpy","cv2","PIL","scipy","soundfile")
++    for module in modules:
++        try: present=importlib.util.find_spec(module) is not None
++        except (ImportError,ValueError): present=False
++        need(present,module)
++    print("READINESS PREFLIGHT:","FAIL" if failures else "PASS (not production acceptance)")
++    return int(bool(failures))
++
++
+ def main(a):
+     if not a: print(__doc__); return 0
+-    c, a = a[0], a[1:]; mc = W / "minecraft"; tf = W / "tuffest"; sh = W / "shorts"; ed = W / "edit"; W.mkdir(parents=True, exist_ok=True)
++    if a[0]=="readiness": return readiness(a[1]) if len(a)==2 else 1
++    c, a = a[0], a[1:]; mc = W / "minecraft"; tf = W / "tuffest"; sh = W / "shorts"; ed = edit_workspace() if c=="edit" else W / "edit"; W.mkdir(parents=True, exist_ok=True)
+     if c == "check": return check()
+     if c == "read": read(a); return 0
+     if c == "minecraft" and a:
+@@ -92,18 +237,25 @@
+     if c == "edit" and a:
+         gate("edit"); E = ed / "unstable_engine"; N = "UNSTABLE_SMP_EDIT_ENGINE_ALL_IN_ONE.txt"
+         if a[0] == "setup" and len(a) == 3:
+-            ed.mkdir(parents=True, exist_ok=True); shutil.copy2(K / "3 Engines/Meowzzz engine" / N, ed / N)
++            pairs,requested,reuse=input_preflight(E,a[1],a[2])
++            ed.mkdir(parents=True,exist_ok=True)
++            pack=K / "3 Engines/Meowzzz engine" / N; local=regular_path(ed/N)
++            if local.exists():
++                if not local.is_file() or sha(local)!=sha(pack): die("different engine source; use a fresh EDIT_JOB")
++            else:
++                with pack.open("rb") as old, local.open("xb") as out: shutil.copyfileobj(old,out,1024*1024)
+             if not (E / "scripts").is_dir():
+-                t = (ed / N).read_text(encoding="utf-8"); (ed / "boot.py").write_text(t.split("#<<" + "BOOTSTRAP>>")[1].split("#<</" + "BOOTSTRAP>>")[0], encoding="utf-8")
++                t = (ed / N).read_text(encoding="utf-8"); boot=regular_path(ed/"boot.py"); code=t.split("#<<" + "BOOTSTRAP>>")[1].split("#<</" + "BOOTSTRAP>>")[0]
++                if boot.exists():
++                    if not boot.is_file() or boot.read_text(encoding="utf-8")!=code: die("different bootstrap; use a fresh EDIT_JOB")
++                else:
++                    with boot.open("x",encoding="utf-8") as out: out.write(code)
+                 if go(PY, "boot.py", N, "unstable_engine", cwd=ed): return 1
+-            for src, dst in ((a[1], "input"), (a[2], "songs")):
+-                (E / dst).mkdir(exist_ok=True); n = 0
+-                for f in pathlib.Path(src).rglob("*"):
+-                    if f.suffix.lower() in ((".mp4", ".mov", ".mkv", ".webm") if dst == "input" else (".mp3", ".wav", ".m4a", ".flac", ".ogg", ".opus", ".aac")): shutil.copy2(f, E / dst / f.name); n += 1
+-                    elif f.is_file(): print("  NOT USED:", f.name)
+-                print(n, "files into", dst); n or die("nothing usable in " + src)
++            stage_inputs(E,pairs,requested,reuse)
+             return go(PY, "scripts/doctor.py", cwd=E)
+-        if a[0] == "go": return go(PY, "scripts/auto.py", *(a[1:] or ["--watermark", "meowzzz"]), cwd=E)
++        if a[0] == "go":
++            input_receipt(E)
++            return go(PY, "scripts/auto.py", *(a[1:] or ["--watermark", "meowzzz"]), cwd=E)
+     if c in ("job", "jobs"): return go(PY, K / "2 Tools/kit.py", *((["new"] + a[1:]) if a[:1] == ["new"] else [c] + a))
+     if c == "where" and a:
+         q = " ".join(a).lower(); D = H / "Port/ALREADY THERE.csv"; [print(p.relative_to(H).as_posix()) for p in sorted(H.rglob("*")) if p.is_file() and q in p.name.lower()]
