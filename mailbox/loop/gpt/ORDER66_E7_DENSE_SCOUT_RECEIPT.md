@@ -1,0 +1,5 @@
+# E7 source scout and verified next step
+
+All 33 existing decoded contact sheets were viewed: Flame Exposing Fake Death 289 frames over 2886.913741s, Wemmbu Faked Death 346 over 3455.082812s, Wemmbu Identity 313 over 3124.477098s. Total 948 actual sample frames, 10s interval. 22 candidate windows mapped, not approved clips. Highest priority named Flame POV at 44:30 gold/brick interior, 27:50 wooden base burning, 25:10 mesa, 40:40 jungle, 45:30–46:20 interactions. Identity episode contains multiple copycats; 43:40 clearly TheobaldTheBird, not the hero. No release claim or fake full video review.
+
+Separate original-source scout tool tested on an existing authorized local 1920x1080 60fps file. 24/24 samples at 8fps produced and reviewed, video-only clip 217 frames / 3.616667s (packet-copy preroll explicitly logged); invalid size exits 1 with no output. Source SHA and geometry checked before processing. Full original source access is still required; current plan failed distinct moments, reuse and overlap. No change to original E7 protected files or channels.
