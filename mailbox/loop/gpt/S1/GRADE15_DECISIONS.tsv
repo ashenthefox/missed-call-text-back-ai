@@ -1,0 +1,79 @@
+id	level	choice	selected	alternative	evidence
+G15-01	nano	duration	8 s /240 source/480 output	7s	Grade15 explicit
+G15-02	nano	script words	25	21	3.125 w/s over8s
+G15-03	nano	opening	Why won't this plug go in?	previous 5-word fit hook	seed7 exact6/6
+G15-04	nano	edge explanation	It hits the edge.	omit	seed7 exact4/4
+G15-05	nano	joke	He's not sad. He's upside down.	prior info only	exact6/6
+G15-06	nano	fit original	Flip him, and he fits.	alternate	three seeds exact but tails fail
+G15-07	nano	fit alternate	Flip him, now he's in.	old fits ending	approved exact5/5, 1.28s raw
+G15-08	nano	seed hook/blade/edge/joke	7	108/209	all exact
+G15-09	nano	old fit seed7	reject	trim audible speech	raw1.72s/ASR lag
+G15-10	nano	old fit seed108	reject	accept exact	retained1.5364/tail.4562
+G15-11	nano	old fit seed209	reject	accept exact	retained1.7448/tail.4505
+G15-12	nano	alt fit seed7	accept	108/209	1.22579s retained/tail.25796
+G15-13	nano	tts model	Chatterbox0.1.7 original English	other voice	same user-approved model
+G15-14	nano	voice parameters	.35/.5/.7 seed7	speed/pitch	unchanged
+G15-15	nano	model restore	official 5 files 3.19GB	external denied artifact	loader exact filenames
+G15-16	nano	CPU torch	2.6.0+cpu	CUDA	same verified engine
+G15-17	nano	remote provider	blind ASR only	bypass401	actual 21/21 but 7.56s fail
+G15-18	nano	local restore	same public official sources	substitute voice	five local raw lines exact
+G15-19	nano	raw waveform checkpoint	lossless FLAC	MP3	private Library/Drive
+G15-20	nano	hook trim	5053:38760 samples	ASR-cut	actual leading/trailing silence
+G15-21	nano	blade trim	1081:33573 samples	ASR-cut	actual silence
+G15-22	nano	edge trim	662:26939 samples	ASR-cut	actual silence
+G15-23	nano	joke trim	1770:54197 samples	ASR-cut	actual silence
+G15-24	nano	alt fit trim	772:30191 samples	ASR-cut	actual silence
+G15-25	nano	silence threshold	−40dB/.06s	manual guessing	ffmpeg actual
+G15-26	nano	speech reassembly	PCM16 exact samples	stretch	source speech unchanged
+G15-27	nano	case1 old	reject 8.164875s	clip	overlength
+G15-28	nano	case2 old	reject 8.064875s	clip	overlength and tail
+G15-29	nano	case3 old	reject 7.984875s	accept blind words	strict tail.5056 fail
+G15-30	nano	alt case1	reject strict invalid interval	invent timestamp	canonical error
+G15-31	nano	align boundary guard	skip out-of-line measured word	robust fallback	upstream localize exact
+G15-32	nano	alt case2	accept8s	relax tail	strict25/25 invalid0 low0, tail.3758
+G15-33	nano	blind ASR	base.en CPU int8	prompt-only	full independently exact
+G15-34	nano	strict ASR	canonical per-line	fallback/interpolation	25 valid
+G15-35	nano	acoustic tail	.212167 normalized	ASR tail only	actual silence separately
+G15-36	nano	loudness normalize	I−16 TP−2.2 LRA5	pitch	output−17.1/−2.2
+G15-37	nano	gain	+.3dB	clip	−16.8/−1.9,192000 samples correlation.9999999984
+G15-38	nano	cord cap	sphere radius.115	open tube	actual f1 cap closed
+G15-39	nano	cord whip	.28 damped sin10Hz	flicker	source object geometry
+G15-40	nano	cord wag	.20 sin3Hz after6.4	static	actual local curve
+G15-41	nano	body shake	.035 damped z pulses	camera shake	object motion at1.7/2.75
+G15-42	nano	camera roll	rejected	inflate size	no roll retained
+G15-43	nano	fit camera scale	5.55	5.25	max hero59.19
+G15-44	nano	side camera	5° profile	yaw plug	retain proven physical aperture
+G15-45	nano	source margin	x13..465 y90..735	bare BAR	postzoom safe bounds
+G15-46	nano	exact cut frames	1,52,126,193,224	fixed cuts	spoken cues0/1.7/4.15/6.4/7.4442
+G15-47	nano	rotation	start actual upside5.34,end6.4	instant flip	real rigid rotation
+G15-48	nano	insert cue	in7.5442	fits absent	approved alternate
+G15-49	nano	wrong tip max	.79999995	penetrate panel	actual geometry
+G15-50	nano	safe projected bounds	240/240	ignore	all visible assembly safe
+G15-51	nano	size proxy fail	14 frames	hide	173–185/193, low20.35
+G15-52	nano	orange palette	more saturated warm	grey blue	actual f1 visible
+G15-53	nano	side floor	hidden	horizon edge	proof profile
+G15-54	nano	source render	540x960 30fps 4spp	60 native	canonical
+G15-55	nano	post60	minterpolate per shot	global interpolation	canonical
+G15-56	nano	grade	standard	vivid	f1 standard V.512 S.826 vs vivid .765/.922
+G15-57	nano	fade	NOFADE=1	fade to black	Grade15
+G15-58	nano	audible SFX	none (boom beyond8)	mask voice	preview dialogue only
+G15-59	nano	caption layout	canonical unchanged	unsupported correction	no config, actual bbox x495
+G15-60	micro	public handoff	V5 stills/text only	private video	approved scope
+G15-61	micro	private storage	owner Drive folder checksum	public sharing	Library quota short24789B
+G15-62	micro	raw backup	each voice as produced	end-only	cloud resets
+G15-63	micro	one render	after voice & geometry	parallel render	actual 240-frame job
+G15-64	micro	review	actual observed f1/f52	intent	cap/aperture proof
+G15-65	mid	verdict scope	formative diagnostic only	release	owner no SWITCH
+G15-66	massive	no channel change	nothing published/scheduled	public upload	explicit user hold
+G15-67	nano	actual render	240/240 PNG decoded	unverified count	143182351B;9m32.355s
+G15-68	nano	actual MP4	480f exact8s	claim from plan	ffprobe H264 AAC
+G15-69	nano	true peak	−1.9dBTP	lower without test	actual ebur128
+G15-70	nano	black/freeze	0/0	ignore	actual FFmpeg
+G15-71	nano	voice encoded strict	25/25 invalid0 low0	source-only ASR	actual final AAC
+G15-72	nano	tail final strict	.3558s	source tail only	actual AAC strict
+G15-73	nano	tail final acoustic	.207167s	blind estimate only	silencedetect
+G15-74	nano	caption actual	100 unsafe/480	state-only estimate	actual generated alpha
+G15-75	nano	final sheet	16+2 actual frames	intended description	personally viewed
+G15-76	micro	judge	8/8 machine PASS	release claim	G11/size/loop still fail
+G15-77	micro	private actual output	checksum owner-only	public MP4	verified custody
+G15-78	mid	final verdict	formative NOT RELEASE	ship	all known visual faults disclosed
