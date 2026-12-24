@@ -1,0 +1,27 @@
+ATTACK 1 synthetic artifacts and NO consent: rc 0
+
+Synthetic audit only
+  [x] facts            1 claims
+  [x] script           20 words, 3 sentences
+  [x] joke named       placeholder
+  [x] voice            voice.wav
+  [x] still sheet      stills.jpg
+  [x] stills approved  yes
+  [x] video            final.mp4
+  [x] measured         all measured gates PASS
+  [x] red team         10 reasons
+  [x] owner's yes      NO: synthetic denial, do not post
+  [x] posted           yes
+  [x] result 3 days    read
+  [x] result 7 days    read
+FINISHED. Is the lesson in '4 State/LESSONS.md' and the row in RESULTS.csv?
+
+ATTACK 2 negated override accepted: ['  [x] measured         FAIL all (owner accepts: no, do not publish)', "  [x] owner's yes      NO: synthetic denial, do not post"]
+ATTACK 3 initial save rc 0 SAVED. Channel Kit 2026-12-24 1142.zip, 0 MB, opened and tested. All backups: 0.0 GB
+ATTACK 3 lost detection rc 1 ['  !! LOST since the last save: SYNTHETIC_DO_NOT_USE.txt', 'KIT HAS 1 PROBLEM(S)']
+ATTACK 3 save despite lost rc 0 SAVED. Channel Kit 2026-12-24 1142 2.zip, 0 MB, opened and tested. All backups: 0.0 GB
+ATTACK 4 failure return code 0 ['NEXT: script. all sentences are the same length']
+ATTACK 5 changed rules check rc 0 ['1 changed since the last save:', 'KIT OK']
+ATTACK 6 stale localizer rerun rc 0 copied 0 files, rewrote paths in 0. engine=/tmp/kit_negative_7y90a3xf/engine | bpy python: /tmp/kit_negative_7y90a3xf/engine/shorts_export/venv/bin/python stale retained True
+ATTACK 7 deliberately wrong technical metadata / gate() {'G1 length<=25s': 'PASS', 'G2 first change<=2.0s': 'PASS', 'G3 hook<=8 words and <=2.0s': 'PASS', 'G4a speech>=2.9 w/s': 'PASS', 'G4b pause<=1.0s': 'PASS', 'G9a frozen<=0.6s': 'PASS', 'G10 loudness': 'PASS', 'G10 peak': 'PASS'}
+ATTACK 8 dummy ledger not real evidence rc 0 FORM PASS: 50 decisions, 8 sources, 0 problems
