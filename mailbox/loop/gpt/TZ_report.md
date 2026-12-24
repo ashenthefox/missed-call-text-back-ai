@@ -1,0 +1,4 @@
+# TZ report (lane C, 2026-12-24 01:34 UTC)
+Z1–Z5 BLOCKED on local native computer: only Chrome online, no local shell/filesystem. Cannot verify current E7 SHA, install Tesseract, access user's authorized local footage/sound files, or claim native engine runtime. No external download of protected songs, no clipping or lossy substitute. Existing local/Library copies may be used with owner authorization after actual bytes and E7 check.
+Z6 Existing user scope Meowzzz Short edits/community posts; latest native dashboard read-only 990 views at 15h06m, 59.8% APV, 9 likes, 1 subscriber; community image poll 0 votes. Account visible; no posting or schedule. Next timing decision only on owner's requested production after applicable gates.
+NEXT: after native desktop access, confirm current user-supplied E7, source/song counts, doctor/selftest, resume test. No new render started.
