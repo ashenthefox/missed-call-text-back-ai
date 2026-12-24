@@ -1,0 +1,223 @@
+[
+  {
+    "material": "plastic",
+    "object": "small plastic container",
+    "old_size1_f0_hz": 310,
+    "old_mode_ratios": [
+      1,
+      1.58,
+      2.31,
+      3.47,
+      4.9,
+      6.3
+    ],
+    "old_dk_s_inverse": 46,
+    "old_t20_s_analytical_single_mode_size1": 0.0501,
+    "observed_t20_s": 0.025,
+    "observed_effective_dk": 92.1,
+    "observed_peaks": [
+      {
+        "hz": 369.1,
+        "ratio_to_lowest": 1.0,
+        "relative_db": -19.6
+      },
+      {
+        "hz": 474.6,
+        "ratio_to_lowest": 1.286,
+        "relative_db": -18.0
+      },
+      {
+        "hz": 585.9,
+        "ratio_to_lowest": 1.587,
+        "relative_db": -18.3
+      },
+      {
+        "hz": 714.8,
+        "ratio_to_lowest": 1.937,
+        "relative_db": 0.0
+      },
+      {
+        "hz": 1212.9,
+        "ratio_to_lowest": 3.286,
+        "relative_db": -13.6
+      }
+    ],
+    "suggestion": "Keep generic MAT; this is a measured object-specific candidate, not a size-normalized material fit. Need independent recordings of same-sized objects and blind sound listening before replacing coefficients."
+  },
+  {
+    "material": "metal",
+    "object": "metal surface",
+    "old_size1_f0_hz": 520,
+    "old_mode_ratios": [
+      1,
+      1.47,
+      2.09,
+      2.56,
+      3.39,
+      4.08,
+      5.3
+    ],
+    "old_dk_s_inverse": 11,
+    "old_t20_s_analytical_single_mode_size1": 0.2093,
+    "observed_t20_s": 0.06,
+    "observed_effective_dk": 38.38,
+    "observed_peaks": [
+      {
+        "hz": 1007.8,
+        "ratio_to_lowest": 1.0,
+        "relative_db": -2.4
+      },
+      {
+        "hz": 1394.5,
+        "ratio_to_lowest": 1.384,
+        "relative_db": -0.3
+      },
+      {
+        "hz": 2068.4,
+        "ratio_to_lowest": 2.052,
+        "relative_db": 0.0
+      },
+      {
+        "hz": 3632.8,
+        "ratio_to_lowest": 3.605,
+        "relative_db": -10.9
+      },
+      {
+        "hz": 4646.5,
+        "ratio_to_lowest": 4.61,
+        "relative_db": -11.2
+      }
+    ],
+    "suggestion": "Keep generic MAT; this is a measured object-specific candidate, not a size-normalized material fit. Need independent recordings of same-sized objects and blind sound listening before replacing coefficients."
+  },
+  {
+    "material": "glass",
+    "object": "single tap on glass",
+    "old_size1_f0_hz": 2100,
+    "old_mode_ratios": [
+      1,
+      2.65,
+      5.04,
+      7.9
+    ],
+    "old_dk_s_inverse": 9,
+    "old_t20_s_analytical_single_mode_size1": 0.2558,
+    "observed_t20_s": 0.065,
+    "observed_effective_dk": 35.42,
+    "observed_peaks": [
+      {
+        "hz": 644.5,
+        "ratio_to_lowest": 1.0,
+        "relative_db": -6.0
+      },
+      {
+        "hz": 726.6,
+        "ratio_to_lowest": 1.127,
+        "relative_db": -21.9
+      },
+      {
+        "hz": 1951.2,
+        "ratio_to_lowest": 3.027,
+        "relative_db": 0.0
+      },
+      {
+        "hz": 5525.4,
+        "ratio_to_lowest": 8.573,
+        "relative_db": -12.2
+      },
+      {
+        "hz": 5689.5,
+        "ratio_to_lowest": 8.827,
+        "relative_db": -20.1
+      }
+    ],
+    "suggestion": "Keep generic MAT; this is a measured object-specific candidate, not a size-normalized material fit. Need independent recordings of same-sized objects and blind sound listening before replacing coefficients."
+  },
+  {
+    "material": "ceramic",
+    "object": "ceramic cup",
+    "old_size1_f0_hz": 640,
+    "old_mode_ratios": [
+      1,
+      1.87,
+      2.93,
+      4.36,
+      6.1
+    ],
+    "old_dk_s_inverse": 15,
+    "old_t20_s_analytical_single_mode_size1": 0.1535,
+    "observed_t20_s": 0.035,
+    "observed_effective_dk": 65.79,
+    "observed_peaks": [
+      {
+        "hz": 3322.3,
+        "ratio_to_lowest": 1.0,
+        "relative_db": 0.0
+      },
+      {
+        "hz": 5179.7,
+        "ratio_to_lowest": 1.559,
+        "relative_db": -20.2
+      },
+      {
+        "hz": 5332.0,
+        "ratio_to_lowest": 1.605,
+        "relative_db": -14.0
+      },
+      {
+        "hz": 7699.2,
+        "ratio_to_lowest": 2.317,
+        "relative_db": -19.6
+      },
+      {
+        "hz": 8168.0,
+        "ratio_to_lowest": 2.459,
+        "relative_db": -11.6
+      }
+    ],
+    "suggestion": "Keep generic MAT; this is a measured object-specific candidate, not a size-normalized material fit. Need independent recordings of same-sized objects and blind sound listening before replacing coefficients."
+  },
+  {
+    "material": "wood",
+    "object": "two stiff wooden pieces",
+    "old_size1_f0_hz": 170,
+    "old_mode_ratios": [
+      1,
+      1.73,
+      2.61,
+      3.8
+    ],
+    "old_dk_s_inverse": 52,
+    "old_t20_s_analytical_single_mode_size1": 0.0443,
+    "observed_t20_s": 0.055,
+    "observed_effective_dk": 41.87,
+    "observed_peaks": [
+      {
+        "hz": 960.9,
+        "ratio_to_lowest": 1.0,
+        "relative_db": -4.9
+      },
+      {
+        "hz": 1429.7,
+        "ratio_to_lowest": 1.488,
+        "relative_db": -3.8
+      },
+      {
+        "hz": 2080.1,
+        "ratio_to_lowest": 2.165,
+        "relative_db": -3.0
+      },
+      {
+        "hz": 2349.6,
+        "ratio_to_lowest": 2.445,
+        "relative_db": -4.1
+      },
+      {
+        "hz": 2736.3,
+        "ratio_to_lowest": 2.848,
+        "relative_db": 0.0
+      }
+    ],
+    "suggestion": "Keep generic MAT; this is a measured object-specific candidate, not a size-normalized material fit. Need independent recordings of same-sized objects and blind sound listening before replacing coefficients."
+  }
+]
