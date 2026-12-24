@@ -1,0 +1,60 @@
+id	level	choice	selected	alternative	evidence
+D01	nano	shell width	1.48	1.92	V2 narrower, pass height
+D02	nano	shell height	2.18	1.42	V2 body expands
+D03	nano	depth	.84	smaller	same geometry
+D04	nano	face inset	1.20×.10×1.82	1.58×.10×1.12	fits taller body
+D05	nano	mouth constant	7 control points	switch expressions	same geometry
+D06	nano	brow angle	.55 rad	prior .23	angry independent
+D07	nano	eye centers	±.32	±.43	narrow body
+D08	nano	eye radius	.18	prior .20	scale
+D09	nano	pupil radius	.095	prior .105	scale
+D10	nano	cord radius	.115	none	recognizable
+D11	nano	cord root	z−.96,y−.18	face overlap	V1 rejected
+D12	nano	cord shape	6 bent points	straight tube	secondary motion
+D13	nano	cord bend x	.15 sin(4t)	static	actual shape varies
+D14	nano	cord bend z	.10 cos(3t)	static	actual shape varies
+D15	nano	plate width	1.99	2.78	generic wall plate
+D16	nano	plate depth	.16	box housing1.2	flat
+D17	nano	plate height	1.42	2.12	generic
+D18	nano	plate fillet	.045/5 segments	sharp	rounded visible
+D19	nano	plate apertures	Boolean	painted hole	actual slots
+D20	nano	wall front	y.96	box	true hole wall
+D21	nano	wide blade h	.52	enlarge	retained
+D22	nano	narrow blade h	.30	reduce	retained
+D23	nano	wide aperture h	.64	wider	retained
+D24	nano	narrow aperture h	.40	smaller	retained
+D25	nano	wide tint	(.92,.18,.035)	both tint	only wide
+D26	nano	wrong contact	y−.60	gap .04	tip .8
+D27	nano	rebound	y−1.18	no motion	tip .22
+D28	nano	withdrawal	y−1.66	rotate inserted	tip−.26
+D29	nano	turn sample	153°	86.4°	body orientation safe
+D30	nano	correct approach	y−.35	−.70	tip1.05 inserted
+D31	nano	seat	y.34	deeper	tip1.74
+D32	nano	cutaway side	connected plate columns	floating blocks	V3 better
+D33	nano	side camera	x8.2,y−.75,z.12	high angle	profile contrast
+D34	nano	side walls	solid warm pink	horizon checker	V4 no black strip
+D35	nano	side stage	hidden only side	finite floor edge	removed stripe
+D36	nano	wrong side camera	separate fixed placement	same union camera	V5 lower free22.71
+D37	nano	side scales	≥5.205338	auto fit	matched profile size
+D38	nano	hero area	40–60%	smaller	all6 pass
+D39	nano	safe x	0..475	540	BAR
+D40	nano	safe y	75..749	full height	BAR
+D41	nano	lower free	22.71–25.29%	15–20% incompatible	safety wins
+D42	nano	background hit	warm orange	grey blue	contrast
+D43	nano	background contact	red pink	grey blue	contrast
+D44	nano	background turn	purple	grey blue	contrast
+D45	nano	background fit	gold yellow	grey blue	contrast
+D46	nano	floor checker	procedural color tiles	flat blue	other shots only
+D47	nano	floor extent	200 units	30	no front crop
+D48	nano	renderer	Cycles CPU 8 spp	animation	stills
+D49	nano	frame times	0/.7/1.6/3.2/4.2/6	ad hoc	Grade13
+D50	micro	V1 reject	cord crossed face, black strip, tiny body	accept	viewed
+D51	micro	V2 reject	fit incl cord69.27%, body turn39.94	accept	measured
+D52	micro	V3 reject	top74.01<75, side stripe	accept	measured
+D53	micro	V4 refine	side free35.3%	accept	V5
+D54	micro	V5 accept	all six safe and heights	long render before voice	must verify voice
+D55	micro	cloud reset	restore from ZIP	pretend retained	fresh scratch empty
+D56	micro	restored V5	same source+Blender version	different version	numeric equality
+D57	mid	voice plan	21-word preserving joke	25-word source too long	measure actual
+D58	mid	no animation yet	stills and exact words first	speculative render	grade order
+D59	massive	publishing	none	upload	owner no SWITCH
