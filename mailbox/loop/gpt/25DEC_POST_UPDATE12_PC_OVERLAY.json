@@ -1,0 +1,116 @@
+{
+  "source_commit": "8fd324471e99074dbc7658b54331d17071ec7f15",
+  "scope": "Owner-PC physical post-UPDATE12 overlay; base ZIP unchanged; Windows execution unavailable. Two markdown files renamed .txt by Chrome, actual bytes exact, map to intended .md when applying.",
+  "entries": [
+    {
+      "upstream_path": "mailbox/master/RUN.py",
+      "intended_master_path": "RUN.py",
+      "actual_staged_path": "RUN.py",
+      "bytes": 27841,
+      "git_blob": "cb6a218c4d6d301f11f47872901521d84147f9bf",
+      "sha256": "64e7444230af284c905756113b5b56fe581d3456bb7e5dc87345435ba4b75112",
+      "expected_blob": "cb6a218c4d6d301f11f47872901521d84147f9bf",
+      "pass": true
+    },
+    {
+      "upstream_path": "mailbox/master/1 ASHEN MINECRAFT VIDEO.md",
+      "intended_master_path": "1 ASHEN MINECRAFT VIDEO.md",
+      "actual_staged_path": "1 ASHEN MINECRAFT VIDEO.txt",
+      "bytes": 6759,
+      "git_blob": "c7a9a20295fb7d93a97b8952b58f0f3f99c3e49d",
+      "sha256": "ca8958aba4f093cc440121e930c2cbb7a92afa2ef0e7ac85d983fb93612e92e6",
+      "expected_blob": "c7a9a20295fb7d93a97b8952b58f0f3f99c3e49d",
+      "pass": true
+    },
+    {
+      "upstream_path": "mailbox/tools/rig.py",
+      "intended_master_path": "mailbox/tools/rig.py",
+      "actual_staged_path": "mailbox/tools/rig.py",
+      "bytes": 26054,
+      "git_blob": "3cc4ec75699cf6e13608182f0e30deaeb1b39f53",
+      "sha256": "e5c6cf4c75a76f08cf9e8f644f9c68fec87d8833f9fb1428576d6dcca8f0a5f9",
+      "expected_blob": "3cc4ec75699cf6e13608182f0e30deaeb1b39f53",
+      "pass": true
+    },
+    {
+      "upstream_path": "mailbox/tools/sound_from_log.py",
+      "intended_master_path": "mailbox/tools/sound_from_log.py",
+      "actual_staged_path": "mailbox/tools/sound_from_log.py",
+      "bytes": 5925,
+      "git_blob": "ee133a173715a2085d28d68dde5b2fac99550767",
+      "sha256": "fde34236fa47e70e7504842117a0e60adcf85a2fb4dacfa7b29045e7f9fbd0b0",
+      "expected_blob": "ee133a173715a2085d28d68dde5b2fac99550767",
+      "pass": true
+    },
+    {
+      "upstream_path": "mailbox/myth/14_newest_24_December/READ FIRST.md",
+      "intended_master_path": "mailbox/myth/14_newest_24_December/READ FIRST.md",
+      "actual_staged_path": "mailbox/myth/14_newest_24_December/READ FIRST.txt",
+      "bytes": 10025,
+      "git_blob": "93b8a02170a0ecb203e9dc66070724c05dd1a5e0",
+      "sha256": "3c67ce9a6848a990c8015ecfa73559c02367168ac9062c905cc9cfc441a4c637",
+      "expected_blob": "93b8a02170a0ecb203e9dc66070724c05dd1a5e0",
+      "pass": true
+    },
+    {
+      "upstream_path": "mailbox/myth/14_newest_24_December/film_rig/grub_wall.py",
+      "intended_master_path": "mailbox/myth/14_newest_24_December/film_rig/grub_wall.py",
+      "actual_staged_path": "mailbox/myth/14_newest_24_December/film_rig/grub_wall.py",
+      "bytes": 3331,
+      "git_blob": "e4e3b7d98180aad889cac7920fb0360515a78cdd",
+      "sha256": "92915df1e7e63af11eb39e9f540f7ddd71c6effe4fa19edc69818b2c20f6a2a0",
+      "expected_blob": "e4e3b7d98180aad889cac7920fb0360515a78cdd",
+      "pass": true
+    },
+    {
+      "upstream_path": "mailbox/myth/14_newest_24_December/film_rig/smash_side.py",
+      "intended_master_path": "mailbox/myth/14_newest_24_December/film_rig/smash_side.py",
+      "actual_staged_path": "mailbox/myth/14_newest_24_December/film_rig/smash_side.py",
+      "bytes": 3493,
+      "git_blob": "7931b69f60dca5a3198cfb48c09bf1f9c014a0d5",
+      "sha256": "3766abe41a026b172ef663fd413ece729cdcdf54fc79a99eeccea475e6232204",
+      "expected_blob": "7931b69f60dca5a3198cfb48c09bf1f9c014a0d5",
+      "pass": true
+    },
+    {
+      "upstream_path": "mailbox/myth/14_newest_24_December/proof/armor line-up.jpg",
+      "intended_master_path": "mailbox/myth/14_newest_24_December/proof/armor line-up.jpg",
+      "actual_staged_path": "mailbox/myth/14_newest_24_December/proof/armor line-up.jpg",
+      "bytes": 156494,
+      "git_blob": "322b235cd951d9c5175a3c41950150a1e21f5163",
+      "sha256": "f54b1405ec07652719117de77f4fa239785e155e8c66af91bad5021b385c8b8e",
+      "expected_blob": "322b235cd951d9c5175a3c41950150a1e21f5163",
+      "pass": true
+    },
+    {
+      "upstream_path": "mailbox/myth/14_newest_24_December/proof/grub_wall.jpg",
+      "intended_master_path": "mailbox/myth/14_newest_24_December/proof/grub_wall.jpg",
+      "actual_staged_path": "mailbox/myth/14_newest_24_December/proof/grub_wall.jpg",
+      "bytes": 131583,
+      "git_blob": "56515ae9b89db92773f9fe17be5522e62bb20f08",
+      "sha256": "85bc410ebfdca4a17570c600418df24caac28037dac5aaae2964fefcf869e2cc",
+      "expected_blob": "56515ae9b89db92773f9fe17be5522e62bb20f08",
+      "pass": true
+    },
+    {
+      "upstream_path": "mailbox/myth/14_newest_24_December/proof/smash_side.jpg",
+      "intended_master_path": "mailbox/myth/14_newest_24_December/proof/smash_side.jpg",
+      "actual_staged_path": "mailbox/myth/14_newest_24_December/proof/smash_side.jpg",
+      "bytes": 158575,
+      "git_blob": "5c3ba8f60985566cf92dd1b3ed1b3132d36b55c5",
+      "sha256": "3f2736ac5e131faf1a9bca449814a4d92f4927813a29c846d398a90f8a4c7744",
+      "expected_blob": "5c3ba8f60985566cf92dd1b3ed1b3132d36b55c5",
+      "pass": true
+    },
+    {
+      "upstream_path": "mailbox/myth/14_newest_24_December/proof/sword fight.jpg",
+      "intended_master_path": "mailbox/myth/14_newest_24_December/proof/sword fight.jpg",
+      "actual_staged_path": "mailbox/myth/14_newest_24_December/proof/sword fight.jpg",
+      "bytes": 135185,
+      "git_blob": "189d5877ec7d49310d67d3f19a2c7253d78d71a5",
+      "sha256": "beff5072f5980520620eb2435b6752925f161f4bdcdc55c88cad5c5b3c726a2e",
+      "expected_blob": "189d5877ec7d49310d67d3f19a2c7253d78d71a5",
+      "pass": true
+    }
+  ]
+}
