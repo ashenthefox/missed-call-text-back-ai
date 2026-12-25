@@ -1,0 +1,1 @@
+The only owner-dependent channel gap is Instagram sign-in when required and the explicit SWITCH before any channel upload, schedule, post, or change; Juno and Claude own the remaining technical work. No SWITCH received, no action on channels.
