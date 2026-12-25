@@ -1,0 +1,2 @@
+# 25 Dec Chrome Bridge source audit
+Actual browser-local ZIP buffer reopened: bytes 1339552, central-directory signature 0x02014b50, CRC 73/73, SHA256 f34633618e3a5797792e1d0e4cd6a89d5d18bc981c22f1c96ccf9f4d3389d3f7. Chrome download 1213 remains in_progress even following bridge reconnection. File input returned 0 bytes; original source intact. HOLD on physical ZIP backup; no retry through other routes and no remote transfer. Original owner source is already on the PC; 72 selected non-credential source/document entries are represented in the verified buffer.
