@@ -1,0 +1,2 @@
+# Owner PC candidate delivery
+6/6 exact Git blob hashes matched after actual Windows disk reopen, 16,414 bytes total. Files in owner Juno/Port-24-Dec/Ashen-Minecraft/GRUB_LOOT_DISTANCE_CANDIDATE, downloads1232–1237. REPORT.md saved by Chrome as REPORT.txt but bytes match e2af237b9ce23dd6f6b14a8900e8d05a88141e3f. Helper/patch/test remain unexecuted on Windows; fixture execution 7/7 on isolated cloud. No current master, existing native fight or owner game installation modified. Actual loot/distance/skin gameplay acceptance pending after Octopus master.
