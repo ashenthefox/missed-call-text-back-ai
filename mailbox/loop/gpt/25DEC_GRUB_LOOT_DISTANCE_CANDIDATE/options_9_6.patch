@@ -1,0 +1,13 @@
+--- a/rig/game/options.txt
++++ b/rig/game/options.txt
+@@ -29,8 +29,8 @@
+ reducedDebugInfo:false
+ renderClouds:"fast"
+ cloudRange:32
+-renderDistance:5
+-simulationDistance:5
++renderDistance:9
++simulationDistance:6
+ screenEffectScale:1.0
+ soundDevice:""
+ vignette:false

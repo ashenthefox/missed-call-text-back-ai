@@ -1,0 +1,7 @@
+01 baseline, expected item, distance, continuous hold PASS {'native_items': [{'item': 'item:iron_sword', 'first': 1, 'last': 32, 'observations': 32, 'run_start': 1, 'longest_contiguous_frames': 32}], 'span_ge_30frames': True, 'confirmed_pickup': [], 'manual_frame_visibility_required': True}
+02 native item + inventory gain + sound PASS
+03 unobserved pickup not claimed PASS
+04 intermittent appearances not called 1s hold PASS
+05 controlled rule/leave variants PASS
+06 unconfirmed gamerule fails PASS
+07 candidate AST and exact two options changes PASS

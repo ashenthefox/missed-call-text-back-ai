@@ -1,0 +1,62 @@
+--- a/rig/longform_trials.py
++++ b/rig/longform_trials.py
+@@ -2,7 +2,8 @@
+ from act import Ashen,yawto,pitchto
+ from armor import armor
+ from terminal import terminal,death_events
+-import pathlib,math,json,time,sys
++import pathlib,math,json,time,sys,os
++from loot_probe import LootProbe,configure
+ R=pathlib.Path('raw'); g=Ashen(seed=11); g.fast()
+ def C(s):
+  r=g.cmd(s);print(s,'=>',r,flush=True);return r
+@@ -10,6 +11,7 @@
+ C('vexbot settings stats off');C('time set 3000');C('weather clear');C('gamerule spawn_mobs false');C('gamerule advance_time false');C('gamemode spectator @a[name=!AshenTheFox]')
+ for t in ('pals','foes','duelhold'):
+  C('team add '+t);C('team modify '+t+' color reset');C('team modify '+t+' friendlyFire false')
++LOOT_CONFIG=configure(C,os.environ.get('LOOT_TEST_BOT_LEAVE','on'))
+ # arena already constructed and terrain checked in clean fixture, do not repeat fill/regen.
+ TRIALS=[
+  ('grub_mace_retry_live','GrubTheGrub','diamond',3,'iron',0,'mace',550,(-430.5,65,97.5),(-426.5,65,97.5))]
+@@ -81,6 +83,7 @@
+  # No commands after recording begins. Team selection/attack mode activates actual enemy before recording.
+  C('team join pals AshenTheFox');C('team join foes '+n);C('vexbot attack AshenTheFox '+n);g.put(hud=True);g.step(1,slot=0)
+  g.rec(tag);T=g.t;rows=[];notes=[];camon=False;heal=False;pearl=False;smashes=0;last_smash_tick=-100;death=False
++ loot=LootProbe(em);loot.update(g.s['f'],g.s,g.me,b,False)
+  log=open('client.log',errors='replace');log.seek(0,2);native_lines=[]; death_seen=False;last_enemy=list(b)
+  def poll_terminal():
+   native_lines.extend(log.read().splitlines());return terminal(native_lines,n)
+@@ -89,7 +92,8 @@
+   if any('entity.player.death' in a for a in q.s.get('snd') or []):death_seen=True
+   e=q.ent(n);
+   if e:last_enemy=list(e[3:6])
+-  rows.append(dict(f=q.s['f'],tick=q.t-T,hero_hp=q.me['hp'],food=q.me['food'],hero_xyz=q.p,hero_vy=q.me['v'][1],fall=q.me['fall'],held=next((x[1] for x in q.me['inv'] if x[0]==q.me['slot']),None),enemy_hp=e[6] if e else None,enemy_xyz=e[3:6] if e else None,camera='side' if camon else 'POV',snd=q.s.get('snd')))
++  lr=loot.update(q.s['f'],q.s,q.me,last_enemy,(not e or e[6]<=0) and (death_seen or poll_terminal()=='WON'))
++  rows.append(dict(f=q.s['f'],tick=q.t-T,hero_hp=q.me['hp'],food=q.me['food'],hero_xyz=q.p,hero_vy=q.me['v'][1],fall=q.me['fall'],held=next((x[1] for x in q.me['inv'] if x[0]==q.me['slot']),None),enemy_hp=e[6] if e else None,enemy_xyz=e[3:6] if e else None,camera='side' if camon else 'POV',snd=q.s.get('snd'),native_loot=lr))
+  def alive():
+   e=g.ent(n);return bool(e and e[6]>0 and not g.me['dead'] and not death_seen and poll_terminal()=='UNFINISHED' and g.t-T<limit)
+  g.hooks.append(tel)
+@@ -130,7 +134,13 @@
+   if death_seen and status_now=='UNFINISHED' and not g.me['dead']:
+    g.step(4,keys='');status_now=poll_terminal()
+   if status_now=='WON' and not g.me['dead']:
+-   g.step(2,slot=1,keys='');g.step(36,keys='',look=[yawto(g.p,last_enemy),max(-20,min(55,pitchto(g.eye,[last_enemy[0],last_enemy[1]+.6,last_enemy[2]])))],om=10);notes.append([g.t-T,'actual_postkill_hold',last_enemy])
++   g.step(2,slot=1,keys='')
++   # Do not command-spawn or command-pickup loot. Look at actual observed drop, or last native enemy location.
++   for _ in range(44):
++    found=loot.frames[-1]['items'] if loot.frames else []
++    point=found[0][3:6] if found else last_enemy
++    g.step(1,keys='',look=[yawto(g.p,point),max(-20,min(80,pitchto(g.eye,[point[0],point[1]+.25,point[2]])))],om=10)
++   notes.append([g.t-T,'actual_postkill_hold',last_enemy])
+   elif not g.me['dead'] and not death_seen and status_now=='UNFINISHED':g.step(4,keys='')
+  finally:
+   g.cut();g.hooks.remove(tel)
+@@ -140,7 +150,7 @@
+  if status!='UNFINISHED' and not events:print('NATIVE_TERMINAL_WITHOUT_SFX',status,flush=True)
+  # Stop and isolate the prior opponent only AFTER the recorded native take is closed.
+  hero_end=g.me['hp'];enemy_end=e[6] if e else None
+- d=dict(tag=tag,enemy=n,status=status,hero_final_hp=hero_end,enemy_final_hp=enemy_end,native_terminal_death_events=events,frames=max((x['f'] for x in rows),default=0),mode=mode,notes=notes,rows=rows,death_log_lines=lines)
++ d=dict(tag=tag,enemy=n,status=status,hero_final_hp=hero_end,enemy_final_hp=enemy_end,native_terminal_death_events=events,frames=max((x['f'] for x in rows),default=0),mode=mode,notes=notes,rows=rows,death_log_lines=lines,loot_config=LOOT_CONFIG,loot_receipt=loot.result())
+  (R/(tag+'.proof.json')).write_text(json.dumps(d,indent=1));quiet_previous(n);previous.append(n);print('TRIAL_END',tag,status,'ticks',g.t-T,'frames',d['frames'],flush=True)
+  return d['frames']
+ 
