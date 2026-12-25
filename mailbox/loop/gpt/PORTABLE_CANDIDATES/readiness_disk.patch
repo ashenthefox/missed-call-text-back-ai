@@ -1,0 +1,26 @@
+Warning: truncated output (original token count: 633)
+Total output lines: 26
+
+--- RUN07.inspect.py	2026-12-25 08:26:47.024265274 +0700
++++ portable_patch_candidate/RUN.py	2026-12-25 08:44:31.121121767 +0700
+@@ -66,7 +66,10 @@
+         print(f"{n} files in the list, {bad} missing, {ch} changed", "" if not ch else "(your own work since the last save is normal, anything else is damage)")
+     else: bad = 1; print("NOT OK: MASTER_LIST.csv is missing, nothing can be checked")
+     v = lambda c: (subprocess.run(c, capture_output=True, text=True, shell=False).stdout or "").splitlines()[:1] if shutil.which(c[0]) else None
+-    print("\nTHIS COMPUTER:", platform.system(), platform.release(), "|", os.cpu_count(), "cores | Python", platform.python_version()); f = shutil.disk_usage(pathlib.Path.home()).free / 2**30; print(f"  free space {f:.0f} GB", "" if f > 20 else "  (Shorts need about 20)")
++    print("\nTHIS COMPUTER:", platform.system(), platform.release(), "|", os.cpu_count(), "cores | Python", platform.python_version())
++    target=W.resolve()
++    while not target.…133 tokens truncated… (("numpy", "all"), ("cv2", "Minecraft cut, Tuffest, edits. pip name: opencv-python"), ("PIL", "pip name: pillow"), ("scipy", "sound"), ("soundfile", "sound"), ("librosa", "beats of the songs, edits only. edit setup installs it")):
+         try: __import__(m); s = "ok"
+@@ -199,7 +202,10 @@
+     for cmd in ("ffmpeg","ffprobe"): need(bool(shutil.which(cmd)),cmd)
+     if lane in ("ashen","shoebilly"):
+         need(sys.version_info[:2]==(3,13) and struct.calcsize("P")==8,"64-bit Python 3.13")
+-        need(shutil.disk_usage(pathlib.Path.home()).free>=20*2**30,"20 GiB free")
++        target=W.resolve()
++        while not target.exists() and target.parent!=target: target=target.parent
++        free=shutil.disk_usage(target).free
++        need(free>=20*2**30,f"20 GiB free at workspace volume ({free/2**30:.1f} GiB)")
+         modules=("numpy","cv2","PIL","psutil","tzdata","googleapiclient","google_auth_oauthlib")
+         X=W/"shorts"/"shorts_export"
+         for name in ("venv","venv_tts"):
