@@ -1,0 +1,64 @@
+{
+  "checks": {
+    "words": {
+      "result": "PASS",
+      "detail": 63
+    },
+    "hook_words": {
+      "result": "PASS",
+      "detail": 7
+    },
+    "structure": {
+      "result": "PASS",
+      "detail": 11
+    },
+    "no_CTA": {
+      "result": "PASS",
+      "detail": null
+    },
+    "hard_number": {
+      "result": "PASS",
+      "detail": [
+        "eight",
+        "one",
+        "fifty"
+      ]
+    },
+    "script_alignment": {
+      "result": "PASS",
+      "detail": {
+        "script": 63,
+        "aligned": 63
+      }
+    },
+    "hook_end": {
+      "result": "PASS",
+      "detail": 1.89
+    },
+    "speech_rate": {
+      "result": "PASS",
+      "detail": 3.0288461538461537
+    },
+    "max_gap": {
+      "result": "PASS",
+      "detail": 0.385
+    },
+    "tail": {
+      "result": "PASS",
+      "detail": 0.17999999999999972
+    },
+    "history_3gram": {
+      "result": "PASS",
+      "detail": {
+        "max_overlap": 0,
+        "worst": "",
+        "peer_scripts": 3
+      }
+    },
+    "visual_pivot": {
+      "result": "MANUAL",
+      "detail": "actual picture and words must show the promised reveal; no mandatory verbal pivot word"
+    }
+  },
+  "scope": "structure+actual supplied timestamps, not release approval"
+}

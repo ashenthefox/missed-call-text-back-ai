@@ -1,0 +1,4 @@
+# Independent tests
+ShoeBilly V6 actual one frame 202 (6.733s) rendered official Blender 4.3.2 via isolated Pillow11.3.0 embedded Python path, CPU1, 270x480 8 spp, 16.3s, 204594B SHA b13cf35683596da6f0d9e7ff03901f64eeedc142088b14136ddbc8d774e7e3d1. Visual same pose/plate geometry as V6 watch frame404, raw low-res noise expected; no full remake. Judge machine exit0, 7 PASS/4 NA. Private proof CRC9/9 SHA b54c5aa2d83faaccc0bc15620f2d28cf03b7f2e7ef37308fc6fdc395f815767b.
+
+New script gate isolated candidate (legacy left unchanged). Actual Ashen 63-word timing: 7 hook words, hook1.89s, 3.028846 w/s, max gap0.385, tail0.18, alignment 63/63. Original CTA substring falsely rejects 'followed the wet trail'; corrected word-boundary phrases, 4/4 regression. 3 eligible peer scripts, zero 3gram overlap; visual reveal remains MANUAL and no production acceptance is claimed. User's full 624-frame master render is running, not approved until full QA.
