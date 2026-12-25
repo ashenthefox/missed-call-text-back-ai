@@ -1,0 +1,27 @@
+sound of clip: PASS -17.0 dBFS; video 0.400000s, PCM 0.400000s
+TEST valid_short PASS
+sound of clip: PASS -19.8 dBFS; video 1.200000s, PCM 1.200000s
+TEST valid_long PASS
+sound of clip: FAIL missing or stale PCM
+TEST missing PASS
+sound of clip: FAIL empty or malformed PCM (must be stereo s16le)
+TEST empty PASS
+sound of clip: FAIL SILENT -240.0 dBFS
+TEST silent_short PASS
+sound of clip: FAIL SILENT -240.0 dBFS
+TEST silent_long PASS
+sound of clip: FAIL empty or malformed PCM (must be stereo s16le)
+TEST odd PASS
+sound of clip: FAIL A/V duration mismatch: 1.200000s video, 0.400000s PCM
+TEST truncated PASS
+sound of clip: FAIL missing or stale PCM
+TEST stale PASS
+sound gate: no new video recording detected
+TEST no_footage PASS
+sound gate: no new video recording detected
+TEST old_footage PASS
+sound of clip: FAIL missing or stale PCM
+CLI_OVERRIDE 0 3 PASS
+sound of clip: FAIL missing or stale PCM
+CLI_OVERRIDE 1 0 PASS
+ALL 13 TESTS PASS

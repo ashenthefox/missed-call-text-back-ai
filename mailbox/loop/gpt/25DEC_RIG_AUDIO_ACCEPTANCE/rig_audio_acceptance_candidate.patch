@@ -1,0 +1,70 @@
+--- a/mailbox/tools/rig.py
++++ b/mailbox/tools/rig.py
+@@ -136,14 +136,59 @@
+     (T / "missing_sounds.txt").write_text("\n".join(f"{h[:2]}/{h} {n} {k}" for k, h, n, p in sorted(F) + sorted(x for x in L if x not in F)), encoding="utf-8")
+     print("sound files still missing:", len(L), " of these a fight needs:", len(F), f"({sum(x[2] for x in F) / 1e6:.1f} MB)  list: {T / 'missing_sounds.txt'}" if L else ""); return F
+ def loud(T, since):
+-    """says how loud every new recording is. A silent one is an error, not a detail"""
+-    import numpy as np; bad = 0
+-    for f in sorted((T / "rig/raw").glob("*.s16")):
+-        if f.stat().st_mtime < since: continue
+-        if f.stat().st_size < 176400: print(f"sound of {f.stem}: under one second, not judged. Listen to it"); continue
+-        a = np.fromfile(f, "<i2").astype(np.float32); d = 20 * np.log10(max(float(np.sqrt((a * a).mean())), 1e-3) / 32768); s = d < -80; bad += s
+-        q = np.abs(a).reshape(-1, 2).max(1); q = np.append(np.flatnonzero(q > 2), len(q)); w = int(np.argmax(np.diff(q, prepend=0))); z = q[w] / 44100; y = (q[w - 1] if w else 0) / 44100      # longest stretch in which nothing at all is heard
+-        print(f"sound of {f.stem}: {d:.0f} dB", "SILENT. rig.py soundfiles, then stop, start and film again" if s else "ok" if z - y < 2 else f"but nothing at all from {y:.1f} to {z:.1f} s. If something happens there: stop, start, film again")
++    """Require one measured, valid game-audio sidecar for each newly recorded MKV."""
++    import math, numpy as np
++    raw = T / "rig/raw"
++    movies = sorted(f for f in raw.glob("*.mkv") if f.stat().st_mtime >= since)
++    if not movies:
++        print("sound gate: no new video recording detected")
++        return 1
++    bad = 0
++    for movie in movies:
++        f = movie.with_suffix(".s16")
++        def fail(reason):
++            print(f"sound of {movie.stem}: FAIL {reason}")
++        try:
++            if not f.is_file() or f.stat().st_mtime < since:
++                raise ValueError("missing or stale PCM")
++            size = f.stat().st_size
++            if not size or size % 4:
++                raise ValueError("empty or malformed PCM (must be stereo s16le)")
++            probe = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0",
++                "-show_entries", "stream=avg_frame_rate,duration:format=duration", "-of", "json", str(movie)],
++                capture_output=True, text=True, check=True, timeout=30)
++            info = json.loads(probe.stdout); v = info["streams"][0]
++            num, den = map(int, v["avg_frame_rate"].split("/")); fps = num / den
++            duration = float(v["duration"] if v.get("duration") not in (None, "N/A", "") else info["format"]["duration"])
++            if not math.isfinite(duration) or not math.isfinite(fps) or duration <= 0 or fps <= 0:
++                raise ValueError("invalid video duration or FPS")
++            samples = size // 4; audio_duration = samples / 44100
++            if abs(audio_duration - duration) > max(.05, 2 / fps):
++                raise ValueError(f"A/V duration mismatch: {duration:.6f}s video, {audio_duration:.6f}s PCM")
++            data = np.memmap(f, dtype="<i2", mode="r").reshape(-1, 2)
++            total = 0.0; prev = -1; longest = 0; gap_start = 0
++            for i in range(0, len(data), 44100 * 10):
++                chunk = np.asarray(data[i:i + 44100 * 10], dtype=np.float64) / 32768
++                total += float(np.sum(chunk * chunk))
++                live = np.flatnonzero(np.max(np.abs(chunk), axis=1) > 2 / 32768) + i
++                if len(live):
++                    edges = np.diff(live, prepend=prev)
++                    k = int(np.argmax(edges))
++                    if edges[k] - 1 > longest:
++                        longest = int(edges[k] - 1); gap_start = int(live[k] - longest)
++                    prev = int(live[-1])
++            if samples - prev - 1 > longest:
++                longest = samples - prev - 1; gap_start = prev + 1
++            del data
++            rms = 20 * math.log10(max(math.sqrt(total / (samples * 2)), 1e-12))
++            if rms < -80:
++                raise ValueError(f"SILENT {rms:.1f} dBFS")
++            print(f"sound of {movie.stem}: PASS {rms:.1f} dBFS; video {duration:.6f}s, PCM {audio_duration:.6f}s")
++            if longest / 44100 >= 2:
++                print(f"  but nothing at all from {gap_start/44100:.1f} to {(gap_start+longest)/44100:.1f} s. If something happens there: stop, start, film again")
++        except (OSError, ValueError, KeyError, IndexError, ZeroDivisionError, subprocess.SubprocessError) as e:
++            bad += 1
++            fail(str(e))
+     return bad
+ def fresh(target):
+     """the story starts from zero: a new copy of his world. Do this before every new take of chapter 1"""
