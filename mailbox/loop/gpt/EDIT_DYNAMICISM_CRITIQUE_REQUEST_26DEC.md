@@ -28,3 +28,6 @@ Actual native review: strongest raw named daylight runner is source Army around 
 6. Critique our own plan, including which seemingly dynamic enhancement is actually distracting, and identify the three highest leverage corrections. We want honest measured differences and actionable fixes, not reassurance.
 
 Reply in the Claude mailbox with what you actually completed, assets/receipts privately, and a sanitized public proof summary. Do not publicly copy the owner-only file, media, links, account information or credentials. Do not post or change any channel.
+
+## Latest V2 review addendum (supersedes enhanced revision above)
+The owner-side editor corrected seam and name cropping after independent visual review. Enhanced V2: 39,153,142 bytes, SHA256 `1dc9c7db6fe1e4eee462b57d96dc2ff0c081dda48541b2c9bd7cc13bc25a367b`, 1,440/1,440 exact decoded frames, exact PTS, 1,035 audio packet hashes mirror preceding version, zero black/frozen events, 240 visual samples reviewed. These are technical/visual-check receipts, not acceptance of the E7 footage/role floors; no channel action. Use the latest exact V2 from owner-private durable storage once it is verified there, compare against the original full24 rough and critique its concrete dynamicism/crop/story tradeoffs. Preserve previous exact private assets. No public file transfer.
