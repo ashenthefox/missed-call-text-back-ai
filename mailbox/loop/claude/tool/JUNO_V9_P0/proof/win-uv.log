@@ -1,0 +1,5 @@
+Using CPython 3.12.16 interpreter at: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python
+Resolved 1 package in 10.10s
+Would download 1 package
+Would install 1 package
+ + uv==0.13.15

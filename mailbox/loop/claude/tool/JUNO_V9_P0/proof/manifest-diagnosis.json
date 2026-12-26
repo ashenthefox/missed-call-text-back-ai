@@ -1,0 +1,23 @@
+{
+  "payload/fix_all_26dec/preflight": {
+    "run_py": "a47de58c52dbff2a8f9df494db325f59bc7c2788464544f92821adeed7e7fbc1",
+    "entries": 50,
+    "has_manifest": false,
+    "check_reads_sibling_manifest": true,
+    "path_derived_from_file": true
+  },
+  "payload/juno_rebuild/CANONICAL_PUBLIC_READSET": {
+    "run_py": "a47de58c52dbff2a8f9df494db325f59bc7c2788464544f92821adeed7e7fbc1",
+    "entries": 44,
+    "has_manifest": false,
+    "check_reads_sibling_manifest": true,
+    "path_derived_from_file": true
+  },
+  "MASTER": {
+    "run_py": "2076416ca56163475f166a6c0677d01beafe3c277dac56e33967bd8b32ab9759",
+    "entries": 7155,
+    "has_manifest": true,
+    "check_reads_sibling_manifest": true,
+    "path_derived_from_file": true
+  }
+}

@@ -1,0 +1,4 @@
+Injected failure in both Shorts readiness calls. dashboard ready = False
+lane map: {'minecraft': {'ready': False, 'reasons': ['RUN.py readiness did not pass. See the lane log.']}, 'ashen': {'ready': False, 'reasons': ['MISSING 20 GiB free where the work goes', 'Voice, Whisper or Cycles proof missing. See _checks.']}, 'shoebilly': {'ready': False, 'reasons': ['MISSING 20 GiB free where the work goes', 'Voice, Whisper or Cycles proof missing. See _checks.']}, 'edit': {'ready': False, 'reasons': ['RUN.py readiness did not pass. See the lane log.']}}
+Simulated 19.6 GiB blocked by job launch guard: True
+Proof stamped with missing evidence: False

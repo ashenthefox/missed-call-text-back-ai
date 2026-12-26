@@ -1,0 +1,329 @@
+Juno native bootstrap started; source originals remain untouched.
+Verifying all 7,841 owner-master ZIP entries before extraction.
+{"owner_master": {}}
+Free bytes before runtime installation: 53687091200
+minecraft BLOCKED RUN.py readiness did not pass. See the lane log.
+ashen BLOCKED RUN.py readiness did not pass. See the lane log. | Voice, Whisper or Cycles proof missing. See _checks.
+shoebilly BLOCKED RUN.py readiness did not pass. See the lane log. | Voice, Whisper or Cycles proof missing. See _checks.
+edit BLOCKED RUN.py readiness did not pass. See the lane log.
+Receipt P0_20261226T181643910102Z.json SHA256 621cafde70e52cde131a0c7d99aa4fbfc3e6ef88e295af3a3d6d04fdb59296bf
+Setup finished with blocked lanes. Review the lane results.
+Juno native bootstrap started; source originals remain untouched.
+Verifying all 7,841 owner-master ZIP entries before extraction.
+{"owner_master": {}}
+Free bytes before runtime installation: 53687091200
+minecraft BLOCKED RUN.py readiness did not pass. See the lane log.
+ashen BLOCKED RUN.py readiness did not pass. See the lane log. | Voice, Whisper or Cycles proof missing. See _checks.
+shoebilly BLOCKED RUN.py readiness did not pass. See the lane log. | Voice, Whisper or Cycles proof missing. See _checks.
+edit BLOCKED RUN.py readiness did not pass. See the lane log.
+Receipt P0_20261226T181643936388Z.json SHA256 621cafde70e52cde131a0c7d99aa4fbfc3e6ef88e295af3a3d6d04fdb59296bf
+Setup finished with blocked lanes. Review the lane results.
+slow tests run: first start 3 | restart 3
+Juno local controller starting. No admin, public ports, publication or spending.
+OK   Windows x64
+OK   Owner master archive at <lab>/tmp.xkb51VkhMg/tmpwnafqal0/m.zip
+OK   50.00 GiB free on the work drive. Shorts require 20 GiB.
+OK   RAM
+FAIL Footage folder
+FAIL Music folder
+OK   Folder path short enough for Windows (63 characters)
+DOCTOR: 2 problem(s) listed above
+Native worker CPU affinity verified: {}
+JOB 321f5094dfac bootstrap
+Dashboard is local-only. Leave this console open while using it. Ctrl+C exits the controller; no scheduled startup was installed.
+Juno native bootstrap started; source originals remain untouched.
+Verifying all 7,841 owner-master ZIP entries before extraction.
+{"owner_master": {}}
+Free bytes before runtime installation: 53687091200
+minecraft BLOCKED RUN.py readiness did not pass. See the lane log.
+ashen BLOCKED RUN.py readiness did not pass. See the lane log. | Voice, Whisper or Cycles proof missing. See _checks.
+shoebilly BLOCKED RUN.py readiness did not pass. See the lane log. | Voice, Whisper or Cycles proof missing. See _checks.
+edit BLOCKED RUN.py readiness did not pass. See the lane log.
+Receipt P0_20261226T181643962486Z.json SHA256 621cafde70e52cde131a0c7d99aa4fbfc3e6ef88e295af3a3d6d04fdb59296bf
+Setup finished with blocked lanes. Review the lane results.
+JOB BLOCKED: Review blocked lanes in the dashboard.
+JOB f2c85b9c1606 devices
+JOB cfb53a0fd408 devices
+JOB dad37aaf79d3 devices
+JOB c77d60e5e3d7 devices
+JOB bb954c09808c devices
+JOB 919097fc73cc devices
+JOB 38da8fd04a5f devices
+JOB 496c78c6d982 devices
+JOB 714603697ab8 devices
+JOB 05bb1924ccf8 devices
+JOB 8d0c25e9b305 devices
+JOB d206dc0d90bb devices
+JOB c256fc7bc3cf devices
+JOB 31d2acab2196 devices
+JOB a54ef05815e3 devices
+JOB ad544cb1fd89 devices
+JOB 14d8b940ba6a devices
+JOB 75b4da4eb0c2 devices
+JOB 0beb8be19a02 devices
+JOB f7a9c3988483 devices
+JOB 8f48506df5eb devices
+JOB c666dabb914c devices
+JOB 44c89f200439 devices
+JOB cfe44470d482 devices
+JOB 3262ec406ec8 devices
+JOB 695fd5f57441 devices
+JOB 11f65a3e1067 devices
+JOB 1389db87d980 devices
+JOB 8f5e7b3bc258 devices
+JOB 0eebaea09c65 devices
+JOB a141f55e879f devices
+JOB 9c60d89788ef devices
+JOB 07eb1d363173 devices
+JOB 6f28d08e00eb devices
+JOB b80de4d271e7 devices
+JOB c94f24df9c28 devices
+JOB 58f467476060 devices
+JOB 1d779eded9d0 devices
+JOB 0e4a9413d783 devices
+JOB a12ff9a85159 devices
+JOB 42478d29b2a8 devices
+JOB 8d3def4fff78 devices
+JOB e9748e52d13e devices
+JOB 42391884587e devices
+JOB b4e88723106c devices
+JOB c461997d6407 devices
+JOB c578ef710b09 devices
+JOB 78b02da9392f devices
+JOB 166301f089af devices
+JOB a5b748cf70cb devices
+JOB 0e8b0bb208e5 devices
+JOB 14c5b096503f devices
+JOB de2dbb1e96d6 devices
+JOB 783ed1d5500c devices
+JOB da9c15f47625 devices
+JOB fd8d31cfd391 devices
+JOB cbc16848091e devices
+JOB efb41b7cb7ca devices
+JOB efbcdac6ab44 devices
+JOB 92ad00e7b48d devices
+JOB 37317e3cb4da devices
+JOB 17f008f46b76 devices
+JOB b9af43fcec0e devices
+JOB 678e7b02b989 devices
+JOB 7a5049b5ccf6 devices
+JOB 0ce1f096c94f devices
+JOB e4be5665ea9b devices
+JOB b48782f35fa6 devices
+JOB b40eafea72af devices
+JOB 0e6480a7fe68 devices
+JOB 77b89577f620 devices
+JOB 2f9c461ede25 devices
+JOB da438cda74ff devices
+JOB c4ddebdd468f devices
+JOB 136b981a7383 devices
+JOB d4be21d99444 devices
+JOB 21e214cad044 devices
+JOB 6c65df2d48c0 devices
+JOB aeca4f10714b devices
+JOB b6aea6471472 devices
+JOB a095d5edd2bb devices
+JOB 594edcc0f1c1 devices
+JOB 72890de2801e devices
+JOB d27e37cc70a9 devices
+JOB b26aeb79ecc3 devices
+JOB 76974c5561f0 devices
+JOB 884df15f910e devices
+JOB edfc63848090 devices
+JOB 43d61599bcc1 devices
+JOB 9dce3dac2fe0 devices
+JOB 32c1801ca9e9 devices
+JOB 205467213e18 devices
+JOB 5ff4663b65b5 devices
+JOB 355cd9e6ed95 devices
+JOB 82b003c78141 devices
+JOB 178ccfbe5f84 devices
+JOB 900984d6c85a devices
+JOB 3a5d200e27d4 devices
+JOB 83553b2640a1 devices
+JOB f3552b043160 devices
+JOB ee32ac457402 devices
+JOB a0c887bddbbc devices
+JOB 0d85200256fd devices
+JOB 12faffff0769 devices
+JOB 0a954761e8e4 devices
+JOB 3ce124ba087f devices
+JOB 96f5509d5e81 devices
+JOB 52be337ee286 devices
+JOB 8a0a00cb5435 devices
+JOB 0a714f9d111d devices
+JOB 1e4c8cc2901b devices
+JOB ddaa294a1ad2 devices
+JOB 7ebcfae3cdbe devices
+JOB 8c9b5390d601 devices
+JOB efdd78bafab3 devices
+JOB a8e63529e23b devices
+JOB 868c0fdd5ca8 devices
+JOB 9f96c0082d06 devices
+JOB bad9f0b80cb1 devices
+JOB 6fade07d63b4 devices
+JOB c4c4020ebed2 devices
+JOB 82df5265e719 devices
+JOB a78841d0a592 devices
+JOB 0e666c051fef devices
+JOB 8382c819855b devices
+JOB 3c55b49547fc devices
+JOB 30f6e63c708b devices
+JOB 48e3fffeb091 devices
+JOB 968291fb043f devices
+JOB 82c3144799e1 devices
+JOB 72720925df58 devices
+JOB b84e8db0eafa devices
+JOB f4cd42938ff0 devices
+JOB 608fa1eda4dd devices
+JOB a6d213f97c0d devices
+JOB e61b5b6232fc devices
+JOB 2c7c5de83d79 devices
+JOB 487d7a9af8da devices
+JOB 4ab42c08d3a2 devices
+JOB 990ee768c05e devices
+JOB c89f1d4f37f4 devices
+JOB 2f092f3476e0 devices
+JOB 9fa43054277c devices
+JOB 0c09ef2de22f devices
+JOB ac34aaa31e25 devices
+JOB 501984cc8a40 devices
+JOB 62aab46c5c72 devices
+JOB c3056a2275c8 devices
+JOB 16e7a9dd2b47 devices
+JOB 9ba72e139100 devices
+JOB 53d8b59dbf65 devices
+JOB 0635018ce3f2 devices
+JOB fe64aa4f8a12 devices
+JOB 51d6d4ff1c52 devices
+JOB 4223c89d9e4a devices
+JOB c270b1337e47 devices
+JOB 2812dda4b84a devices
+JOB 52c9a4b0261a devices
+JOB b9ecb2499dcd devices
+JOB b710adb7440b devices
+JOB 349d7d5c5b99 devices
+JOB faebfbad0e8c devices
+JOB 8ed9b8208260 devices
+JOB 7e1defb8adc1 devices
+JOB f7a2bb62e45f devices
+JOB 7b3e48c05167 devices
+JOB 689951cf9ca6 devices
+JOB 85627cdec6d8 devices
+JOB b49f75a052a2 devices
+JOB 6b9c4b8a6e68 devices
+JOB 2170fa56851b devices
+JOB 0a2def283d9d devices
+JOB e67def1e2581 devices
+JOB c1ed88105a81 devices
+JOB 9582e25cd8d6 devices
+JOB be0fab0bb19c devices
+JOB dec3ca118ffe devices
+JOB d0b4c25d8f87 devices
+JOB d02ec63bfaa0 devices
+JOB 44fbda99d69c devices
+JOB e2aac9f1a5ac devices
+JOB 64df2f44a8de devices
+JOB 308e71f3590c devices
+JOB 71766fbac544 devices
+JOB 2787f0de2b6e devices
+JOB 3a6dbf49a2c3 devices
+JOB 55835990648b devices
+JOB 07b8d42d1b9f devices
+JOB 87d09b6ca5c0 devices
+JOB 9655fd45c6f4 devices
+JOB c20757342854 devices
+JOB ed82a8a2e70c devices
+JOB 08086d657e5f devices
+JOB 4da4bf2981f7 devices
+JOB b6fb7256da11 devices
+JOB f165983bb90d devices
+JOB ee7d4e831a05 devices
+JOB 2687d90e2d44 devices
+JOB 96b8bcb56182 devices
+JOB a90d75723455 devices
+JOB daf17e81fac3 devices
+JOB 0a5108eee011 devices
+JOB 485e527a8391 devices
+JOB 14680da8ba03 devices
+JOB 09a56d15fbb4 devices
+JOB afdb5d8342df devices
+JOB 3c9de2c7c021 devices
+JOB f4d7881159a1 devices
+JOB 1e7f1ea3a263 devices
+JOB f41c22c3ab0f devices
+JOB 91cdcb0313c5 devices
+JOB 6fee63b6a146 devices
+JOB 252b23d61bac devices
+JOB 2c1301ea739e devices
+JOB 8456e133f9e7 devices
+JOB 2c4221fb2601 devices
+JOB 81ca47a888ba devices
+JOB b7123af27f33 devices
+JOB 6c79056bb209 devices
+JOB d50eceff4b2d devices
+JOB 2e47aba68162 devices
+JOB c5c0925df26c devices
+JOB 02ef19a96777 devices
+JOB 256d3c2da817 devices
+JOB 359beb9077b1 devices
+JOB 8f2c89250651 devices
+JOB 1f9be79a2525 devices
+JOB 648b780ab02a devices
+JOB ab11c2bf60f3 devices
+JOB e55b0b04cf3e devices
+JOB 2420d92d965e devices
+JOB d522fffe48a0 devices
+JOB 8627566baef6 devices
+JOB 700750bcc226 devices
+JOB 5a700d59bfef devices
+JOB 0f5fe097fdea devices
+JOB 768a569f7dd1 devices
+JOB 10c49d8aad00 devices
+JOB 587328e73a4d devices
+JOB 480c0e3373d8 devices
+JOB ca2ff8759cdd devices
+JOB cbcddf7c0fb9 devices
+JOB c32b252c43ae devices
+JOB a991d0fe317f devices
+JOB fe58e455ad4b devices
+JOB 4272764628c7 devices
+JOB cc758ed61cfb devices
+JOB 9d005d78862b devices
+JOB a95b01a10f44 devices
+JOB bd2d904f9891 devices
+JOB d2b19c4b27ce devices
+JOB b24f96fa6acb devices
+JOB c805abf61b63 devices
+JOB aa4702641a89 devices
+JOB 9513d6398750 devices
+JOB 2a100a5a420e devices
+JOB 2e498a933acf devices
+JOB 58baa46121ac devices
+JOB 0b66c2ce02a7 devices
+JOB 2dbbf5dab796 devices
+JOB 5054922922b4 devices
+JOB ed4df1386877 devices
+JOB 49d408f2a5f7 devices
+JOB 418d5bd3380d devices
+JOB ceafdab951eb devices
+JOB 37248d5339e9 devices
+JOB de6a0b25c38b devices
+JOB 63d4cbb14504 devices
+JOB 54f29c1ad90a devices
+JOB d3f273b3bb54 devices
+JOB 50a607e4b1fc devices
+JOB ed74ea3c800f devices
+JOB acb63f91140b devices
+JOB 31af458ae282 devices
+JOB e760d9c8a1da devices
+JOB ea236005fff5 devices
+JOB a51b6cfadde6 devices
+JOB 0789fecd30db devices
+JOB c1c1e065296c devices
+JOB 02db1a4f2d5e devices
+JOB a28c1be69c21 devices
+JOB 9c55e3fc990f devices
+JOB 7de164adba34 devices
+JOB 80492ab88bed devices
+3000 requests from 20 at once: {200: 757, 403: 953, 400: 1290} | still answering: 200

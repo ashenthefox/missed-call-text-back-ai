@@ -1,0 +1,11 @@
+{
+  "status": "ACTUAL_SYNTHESIS_PASS",
+  "sample_rate": 24000,
+  "duration": 1.88,
+  "peak": 0.6904218792915344,
+  "rms": 0.10622413456439972,
+  "bytes": 180560,
+  "sha256": "8bfba4e2c36d184726f5bb25682a7127385e42f4a58e83200cfd46ac7bfc3f2d",
+  "load_seconds": 11.181449896999993,
+  "synthesis_seconds": 25.49938373200007
+}

@@ -1,0 +1,16 @@
+NOT OK: MASTER_LIST.csv is missing, nothing can be checked
+
+THIS COMPUTER: Linux 6.18.64 | 9 cores | Python 3.13.5
+  free space 10 GB   (Shorts need about 20)
+  ffmpeg   ok   needed for everything
+  java     ok   Minecraft. His launcher's own Java 21 is found by rig.py on Windows
+  git      ok   only to fetch news from GitHub
+  numpy    ok   all
+  cv2      ok   Minecraft cut, Tuffest, edits. pip name: opencv-python
+  PIL      ok   pip name: pillow
+  scipy    ok   sound
+  soundfile ok   sound
+  librosa  NOT FOUND   beats of the songs, edits only. edit setup installs it
+  no screen: Minecraft runs without one here (RIG_NOSCREEN is set by itself)
+
+INTEGRITY RESULT: NOT OK

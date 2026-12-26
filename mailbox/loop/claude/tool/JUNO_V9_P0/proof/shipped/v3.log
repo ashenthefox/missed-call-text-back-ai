@@ -1,0 +1,16 @@
+RUN <lab>/tmp.xkb51VkhMg/tmp08c4rwru/bin/onlychild 
+hi
+PASS program found on child PATH
+PASS edit fix
+PASS edit flags
+PASS refused edit go a --song ../x
+PASS refused edit go a --cmd x
+PASS refused edit go a; del
+PASS first run crashes
+Resume: voice and planning already done.
+Kept earlier partial output as f_0001.png.old-20261227T011643878622
+INTERNAL EXPORT READY FOR FULL VISUAL QA: <lab>/tmp.xkb51VkhMg/tmp08c4rwru/s_final.mp4 SHA256 862c4ec62defaadafbf7638961214d286015c38ed4ccc7b10d52bdf434e5bee1; not delivered or published.
+PASS voice not redone after crash
+PASS broken frame set aside and redrawn
+Already finished: <lab>/tmp.xkb51VkhMg/tmp08c4rwru/s_final.mp4
+PASS finished job not remade

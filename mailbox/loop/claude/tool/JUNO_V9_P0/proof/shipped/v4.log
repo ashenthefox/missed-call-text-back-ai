@@ -1,0 +1,16 @@
+PASS second copy refused
+PASS lock freed after close
+PASS odd characters on an old Windows console
+PASS gate failure raised
+Kept earlier partial output as s_frames.old-20261227T011643942504
+Kept earlier partial output as s_final.mp4.old-20261227T011643942611
+Only the scene changed: voice kept.
+Resume: voice and planning already done.
+INTERNAL EXPORT READY FOR FULL VISUAL QA: <lab>/tmp.xkb51VkhMg/tmpuulc237n/s_final.mp4 SHA256 4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080; not delivered or published.
+PASS scene edit keeps voice: ['all-pre', 'finish', 'plan', 'finish']
+Kept earlier partial output as s_vo.old-20261227T011643944777
+Kept earlier partial output as s_frames.old-20261227T011643944877
+Kept earlier partial output as s_final.mp4.old-20261227T011643944919
+INTERNAL EXPORT READY FOR FULL VISUAL QA: <lab>/tmp.xkb51VkhMg/tmpuulc237n/s_final.mp4 SHA256 4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080; not delivered or published.
+PASS script edit redoes voice
+FAILURES 0

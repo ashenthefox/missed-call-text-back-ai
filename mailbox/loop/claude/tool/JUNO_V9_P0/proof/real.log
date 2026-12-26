@@ -1,0 +1,16 @@
+Linux, verified subset, no Windows endpoints
+Manifest restored dbe7e81eccd8917068a7814b5fe83a2263b7ae4cd877c570b62cc1a4431fb4a2
+Repeat verified
+Conflicting file preserved
+reference match count 354 of 364
+minecraft required files 32 not in subset 0
+ashen required files 29 not in subset 0
+shoebilly required files 28 not in subset 0
+edit required files 23 not in subset 0
+JUNO_V8.py ms for 29 existing gate docs, 5 trials [792.63, 743.78, 741.54, 754.49, 753.78] median 753.78
+JUNO_V9.py ms for 29 existing gate docs, 5 trials [16.02, 14.98, 15.49, 15.02, 15.7] median 15.49
+Document hashes and unfinished flags identical. No reads ticked.
+Java 21 /usr/bin/java
+RGBA match (180, 320) SHA256 of decoded bytes e3dec2fef27ed789f046f7e3fe0116cceeab8aee81de255c8191a043ee2a87d2
+Controller proof key with Linux interpreters (test fixture only)
+Complete engine attestation paths available.

@@ -1,0 +1,3 @@
+PASS per-lane status actually visible in Chromium with missing simulated evidence
+PASS recheck changed all four simulated lanes to ready
+PASS refused invalid command, no page errors

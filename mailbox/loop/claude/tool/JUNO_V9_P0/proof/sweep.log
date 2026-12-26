@@ -1,0 +1,2 @@
+setup 160 {'terminated then recovered': 118, 'after last tick': 42}
+render 64 {'terminated then recovered': 46, 'after last tick': 18}

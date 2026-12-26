@@ -1,0 +1,22 @@
+{
+  "description": "Synthetic, 60 540x960 frames converted to JPG, FFmpeg H.264 + AAC and intentional rejection by the real quality gate. Other concurrent downloads affect the whole-volume meter. Use only directory deltas for this fixture.",
+  "observations": {
+    "operation": "2s synthetic media, real cycle finish and gate",
+    "seconds": 39.235,
+    "samples": 80,
+    "baseline_free_bytes": 7096446976,
+    "lowest_free_bytes": 6823411712,
+    "sampled_volume_drop_bytes": 273035264,
+    "remaining_bytes": 6823411712,
+    "min_available_ram": null,
+    "error": null,
+    "exception": null,
+    "job_id": null
+  },
+  "sample_period_seconds": 0.25,
+  "fixture_peak_logical_delta_bytes": 15958113,
+  "fixture_peak_allocated_delta_bytes": 16674816,
+  "fixture_end_allocated_delta_bytes": 16678912,
+  "file_bytes": 723152,
+  "sha256": "26f36659871c5a90bf9fb9a3a4dcbd12fe5cd416c55cbe6423551e0286cf0cfb"
+}

@@ -1,0 +1,9 @@
+Injected failure in both Shorts readiness calls. dashboard ready = True
+lane map: None
+Simulated 19.6 GiB blocked by job launch guard: False
+Proof stamped with missing evidence: True
+Traceback (most recent call last):
+  File "<lab>/tests/baseline.py", line 22, in <module>
+    assert not s['ready'] and blocked and not p.exists()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

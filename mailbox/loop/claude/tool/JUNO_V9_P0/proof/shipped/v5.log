@@ -1,0 +1,10 @@
+Engine changed since the old frames; keeping them aside and drawing fresh.
+Kept earlier partial output as s_frames.old-20261227T011643891281
+INTERNAL EXPORT READY FOR FULL VISUAL QA: <lab>/tmp.xkb51VkhMg/tmpyzh319o0/s_final.mp4 SHA256 4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080; not delivered or published.
+PASS stale frames set aside, redrawn once
+Edit sources: <lab>/tmp.xkb51VkhMg/tmpyzh319o0/Footage | <lab>/tmp.xkb51VkhMg/tmpyzh319o0/Music
+Kept earlier partial output as input.old-20261227T011643892710
+PASS half copy set aside, setup runs
+Edit sources: <lab>/tmp.xkb51VkhMg/tmpyzh319o0/Footage | <lab>/tmp.xkb51VkhMg/tmpyzh319o0/Music
+PASS second setup needs no copy space
+FAILURES 0

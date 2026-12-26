@@ -1,0 +1,38 @@
+{"bindings": {"scripts/cb_vo.py": "4ef72237e15de810e2c694bb7b9b8ed1b3586c200843003e5078c98ce323e7fe", "pipeline/cb_vo.py": "16ee043e3840ebc5c4660a17d22bff764933daf26532df08f8d75e8e0c66e23b", "scripts/align_words.py": "f91a2325e1a8065a152b3f8bb21fc4ffc9f9bbf2acd878d39fc522ad53f0392d", "pipeline/align_words.py": "f91a2325e1a8065a152b3f8bb21fc4ffc9f9bbf2acd878d39fc522ad53f0392d", "tools/selftest.py": "64c24c29804d28f4f317022a2b0694d04b3f22ea1aeada36bb60bd3af4de0735", "scripts/zshorts.py": "d653e7ac168bc2509d80a56b30f87503fb5369404fed420a059455c43ed97297"}, "status": "LOCALIZED_AND_BOUND"}
+{"bindings": {"scripts/cb_vo.py": "4ef72237e15de810e2c694bb7b9b8ed1b3586c200843003e5078c98ce323e7fe", "pipeline/cb_vo.py": "16ee043e3840ebc5c4660a17d22bff764933daf26532df08f8d75e8e0c66e23b", "scripts/align_words.py": "f91a2325e1a8065a152b3f8bb21fc4ffc9f9bbf2acd878d39fc522ad53f0392d", "pipeline/align_words.py": "f91a2325e1a8065a152b3f8bb21fc4ffc9f9bbf2acd878d39fc522ad53f0392d", "tools/selftest.py": "64c24c29804d28f4f317022a2b0694d04b3f22ea1aeada36bb60bd3af4de0735", "scripts/zshorts.py": "d653e7ac168bc2509d80a56b30f87503fb5369404fed420a059455c43ed97297"}, "status": "LOCALIZED_AND_BOUND"}
+<lab>/LAB thử 01/shorts/shorts_export/scripts/short_nye.py:58: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True; b = m.node_tree.nodes["Principled BSDF"]
+<lab>/LAB thử 01/shorts/shorts_export/scripts/short_nye.py:54: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear()
+<lab>/LAB thử 01/shorts/shorts_export/scripts/short_nye.py:95: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  tm = bpy.data.materials.new(name + "_tile"); tm.use_nodes = True; nt = tm.node_tree; nt.nodes.clear()
+00:40.561  render           | Saved: '<lab>/CORRECTED/s_0030.png'
+PASS python 3.13 (bpy 5.3.0 wheel is cp313 only)
+PASS import numpy
+PASS import PIL
+PASS import cv2
+PASS import psutil
+PASS tz database (zoneinfo)
+PASS ffmpeg on PATH
+PASS ffmpeg filter minterpolate
+PASS ffmpeg filter anoisesrc
+PASS ffmpeg filter ebur128
+PASS ffmpeg filter alimiter
+PASS ffmpeg filter amix
+PASS ffmpeg filter adelay
+PASS ffmpeg encoder libx264
+PASS caption font loads
+PASS legacy 93-word fixture passes long gate
+PASS current gate correctly rejects obsolete 93-word fixture
+PASS current 59-word synthetic fixture passes
+NOTE no example video in the package, normal: the finished films are too big. The render test below counts
+PASS import bpy in venv
+PASS example voice present (without it the real render test is skipped)
+PASS scene plan (886 frames expected)
+PASS Cycles still rendered (denoise on)
+PASS still not black/blank
+PASS import chatterbox + faster_whisper + torch
+    [1798308329.483351] [d1c2b3f4970d:137  :f]        vfs_fuse.c:413  UCX  ERROR failed to create VFS socket: Operation not permitted
+torch 2.6.0+cpu cuda False mps False
+
+DISK free GB: 10.0 | RESULT: ALL PASS

@@ -1,0 +1,8 @@
+OK ffmpeg
+OK ffprobe
+OK Java candidate (version not verified)
+OK headless library
+OK numpy
+OK cv2
+OK PIL
+READINESS PREFLIGHT: PASS (not production acceptance)

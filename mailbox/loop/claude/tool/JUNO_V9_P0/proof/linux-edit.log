@@ -1,0 +1,9 @@
+OK ffmpeg
+OK ffprobe
+OK numpy
+OK cv2
+OK PIL
+OK scipy
+OK soundfile
+OK librosa
+READINESS PREFLIGHT: PASS (not production acceptance)

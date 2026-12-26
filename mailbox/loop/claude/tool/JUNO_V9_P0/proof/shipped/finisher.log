@@ -1,0 +1,24 @@
+PASS crashed: crash after frames became JPG
+Resume: voice and planning already done.
+Resume: all frames already drawn.
+INFO duration: 2.07
+INFO lufs: -20.0
+INFO peak_dbfs: -7.0
+INFO frames: 124
+INFO dup_ratio: 0.0
+INFO frozen_run_s: 0.0
+INFO hook_move: 12.98
+[vost#0:0/rawvideo @ 0x5556060509c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x55560609efc0] Error muxing a packet
+[out#0/rawvideo @ 0x55560609efc0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55560609efc0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55560609efc0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55560609efc0] Error closing file: Broken pipe
+PASS gate failure blocks: finish failed, exit 1
+PASS not marked done
+PASS frames drawn once
+h264,540,960,60/1
+aac,0/0
+2.066667
+

@@ -1,0 +1,9 @@
+# V8 to V9
+
+* Moved the new launcher and controller into their own folder. Preserved the old entry points. Added a four-launch CMD acceptance command, CPU affinity readback on all allowed cores, per-case logs, hashes and explicit exit status.
+* Identified two partial read sets with a RUN.py and no sibling manifest. Added explicit manifest recovery from the pinned archive, byte verification, conflict refusal and a comparison of the owner engine with 363 reference files and RUN.py. Kept the master untouched by source edits.
+* Made readiness depend on both the process result and explicit positive preflight output. Report individual lane reasons, recheck disk before Shorts and reject a stale all-ready state. Isolate voice and edit dependency failures where the shared environment has started.
+* Resolve FFmpeg and FFprobe together from the pinned portable distribution. Verify nested executable discovery. Locate an existing Java 21 on the launcher paths. Use the correct engine directory and an absolute path for the known night HDR. Added two verified CC0 Poly Haven asphalt_02 1k maps for the setup scene so it can load locally. See https://polyhaven.com/a/asphalt_02.
+* Keep earlier working files when binding known scripts. Reject unrecognized source bytes. Keep the original script and release gate thresholds. Validate the voice WAV, transcript receipt, Whisper files, Cycles output log, executable hashes, package records and setup fingerprint on restart. Retry transient file holds.
+* Read the verified CSV once per document list and compute each document digest once. Added scoped job-size measurements and volume sampling. Increased the local HTTP connection backlog after a concurrent test exposed resets. Set a finite socket timeout. Kept local-only access, origin checks, session checks and the allowed command list.
+* This release contains no production renderer shortcuts, painted shading, publication, channel changes or daily producer.

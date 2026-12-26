@@ -1,0 +1,22 @@
+test_antivirus_transient_lock (__main__.P0.test_antivirus_transient_lock) ... ok
+test_crlf_and_exit (__main__.P0.test_crlf_and_exit) ... ok
+test_damaged_voice_evidence (__main__.P0.test_damaged_voice_evidence) ... ok
+test_disk_ram (__main__.P0.test_disk_ram) ... ok
+test_embedded_locks_and_bindings (__main__.P0.test_embedded_locks_and_bindings) ... ok
+test_fail_closed_and_isolation (__main__.P0.test_fail_closed_and_isolation) ... ok
+test_job_scope (__main__.P0.test_job_scope) ... ok
+test_meter (__main__.P0.test_meter) ... ok
+test_network_down (__main__.P0.test_network_down) ... ok
+test_path_and_launch (__main__.P0.test_path_and_launch) ... 42
+ok
+test_path_casing_and_nested_ffmpeg (__main__.P0.test_path_casing_and_nested_ffmpeg) ... Nested executable verified /usr/bin/ffmpeg
+Nested executable verified /usr/bin/ffprobe
+ok
+test_sleep_wake_volume_change (__main__.P0.test_sleep_wake_volume_change) ... ok
+test_tampered_manifest (__main__.P0.test_tampered_manifest) ... ok
+test_two_launches_and_reopen (__main__.P0.test_two_launches_and_reopen) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.006s
+
+OK

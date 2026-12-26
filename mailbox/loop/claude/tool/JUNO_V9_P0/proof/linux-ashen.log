@@ -1,0 +1,14 @@
+OK ffmpeg
+OK ffprobe
+OK 64-bit Python 3.13
+MISSING 20 GiB free where the work goes (<lab>/LAB thử 01): 6
+OK venv interpreter
+OK venv_tts interpreter
+OK numpy
+OK cv2
+OK PIL
+OK psutil
+OK tzdata
+OK googleapiclient
+OK google_auth_oauthlib
+READINESS PREFLIGHT: FAIL

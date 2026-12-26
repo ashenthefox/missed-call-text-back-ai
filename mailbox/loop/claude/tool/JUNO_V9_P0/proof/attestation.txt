@@ -1,0 +1,2 @@
+Linux only. Real render log, Whisper model hashes, WAV and transcript accepted. {'fingerprint': 'd4628137c75d32f1b8e2efcc4fa852300c77c3ff4592a0e3fb40d5c43fcdf804', 'evidence': ['d005684a95419cd122626067f4aae0f0e9e691bd84e2b9002d0494c18d231051', '55b694c2e8296c36ae3345e93ef1d8daaf23f1bb25d9382b4109ea04dc3f12f1', 'f7356e2e99bbd19206cbb6be2916c39f6558a38df0b4fa47bbb5bcbeea79d6c1']}
+Changed render receipt invalidates proof. Repeat read stable. True

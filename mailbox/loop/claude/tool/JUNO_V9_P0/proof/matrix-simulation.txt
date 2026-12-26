@@ -1,0 +1,6 @@
+1 simulated existing ready True cached False slow probes cumulative 3
+2 simulated existing ready True cached True slow probes cumulative 3
+3 simulated clean ready True cached False slow probes cumulative 3
+4 simulated clean ready True cached True slow probes cumulative 3
+Injected disk ready lanes ['minecraft', 'edit']
+Injected offline ready lanes ['minecraft', 'edit']

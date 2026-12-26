@@ -1,0 +1,8 @@
+copied 487 files, rewrote paths in 30. engine=<lab>/LAB thử 01/shorts
+bpy python: <lab>/v313/bin/python
+  ok      FFmpeg 7 loudness text
+  ok      a stuck shot stops the run
+  ok      wrong Python stops setup
+  ok      no fade, the loop works
+  ok      caption timing
+ENGINE HAS ALL FIXES

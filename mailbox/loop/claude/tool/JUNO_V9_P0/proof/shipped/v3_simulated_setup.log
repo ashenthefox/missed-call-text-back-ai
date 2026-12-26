@@ -1,0 +1,114 @@
+OK   Windows x64
+FAIL Owner master archive at <lab>/MASTER READY/MASTER_25DEC_UPDATE12_COMPLETE.zip
+OK   50.00 GiB free on the work drive. Shorts require 20 GiB.
+OK   RAM
+FAIL Footage folder
+FAIL Music folder
+OK   Folder path short enough for Windows (69 characters)
+DOCTOR: 3 problem(s) listed above
+PASS doctor runs on a fresh folder
+Juno native bootstrap started; source originals remain untouched.
+Verifying all 7,841 owner-master ZIP entries before extraction.
+{"owner_master": {"files": 0}}
+Free bytes before runtime installation: 53687091200
+minecraft BLOCKED RUN.py readiness did not pass. See the lane log.
+ashen BLOCKED RUN.py readiness did not pass. See the lane log. | Voice, Whisper or Cycles proof missing. See _checks.
+shoebilly BLOCKED RUN.py readiness did not pass. See the lane log. | Voice, Whisper or Cycles proof missing. See _checks.
+edit BLOCKED RUN.py readiness did not pass. See the lane log.
+Receipt P0_20261226T181643942454Z.json SHA256 567176cbe2338e4045c409ec13a4d082a8a945cf92a95538d2fc6910dde702e1
+Setup finished with blocked lanes. Review the lane results.
+PASS bootstrap with failure=None -> blocks []
+Juno native bootstrap started; source originals remain untouched.
+Verifying all 7,841 owner-master ZIP entries before extraction.
+{"owner_master": {"files": 0}}
+Free bytes before runtime installation: 53687091200
+minecraft BLOCKED RUN.py readiness did not pass. See the lane log.
+ashen BLOCKED RUN.py readiness did not pass. See the lane log. | Voice, Whisper or Cycles proof missing. See _checks.
+shoebilly BLOCKED RUN.py readiness did not pass. See the lane log. | Voice, Whisper or Cycles proof missing. See _checks.
+edit BLOCKED RUN.py readiness did not pass. See the lane log.
+Receipt P0_20261226T181645066740Z.json SHA256 567176cbe2338e4045c409ec13a4d082a8a945cf92a95538d2fc6910dde702e1
+Setup finished with blocked lanes. Review the lane results.
+PASS bootstrap with failure=None -> blocks []
+Juno native bootstrap started; source originals remain untouched.
+Verifying all 7,841 owner-master ZIP entries before extraction.
+{"owner_master": {"files": 0}}
+Free bytes before runtime installation: 53687091200
+VOICE BLOCKED: boom voice_acceptance
+minecraft BLOCKED RUN.py readiness did not pass. See the lane log.
+ashen BLOCKED RUN.py readiness did not pass. See the lane log. | boom voice_acceptance | Voice, Whisper or Cycles proof missing. See _checks.
+shoebilly BLOCKED RUN.py readiness did not pass. See the lane log. | boom voice_acceptance | Voice, Whisper or Cycles proof missing. See _checks.
+edit BLOCKED RUN.py readiness did not pass. See the lane log.
+Receipt P0_20261226T181646198926Z.json SHA256 c471094782d855c5240e2d7b60291479c878b003f0b23262eb2978989ea1dc4e
+Setup finished with blocked lanes. Review the lane results.
+PASS bootstrap with failure=voice_acceptance -> blocks ['voice']
+Juno native bootstrap started; source originals remain untouched.
+Verifying all 7,841 owner-master ZIP entries before extraction.
+{"owner_master": {"files": 0}}
+Free bytes before runtime installation: 53687091200
+minecraft BLOCKED RUN.py readiness did not pass. See the lane log.
+ashen BLOCKED RUN.py readiness did not pass. See the lane log. | Shorts selftest failed. See _checks/V9_SELFTEST.log. | Voice, Whisper or Cycles proof missing. See _checks.
+shoebilly BLOCKED RUN.py readiness did not pass. See the lane log. | Shorts selftest failed. See _checks/V9_SELFTEST.log. | Voice, Whisper or Cycles proof missing. See _checks.
+edit BLOCKED RUN.py readiness did not pass. See the lane log.
+Receipt P0_20261226T181647338463Z.json SHA256 e578aeb154bc12e523ff8d1541b6427fe5c2ed1abcc2bb444b83e3d6d0d7482d
+Setup finished with blocked lanes. Review the lane results.
+PASS bootstrap with failure=selftest -> blocks ['selftest']
+Juno native bootstrap started; source originals remain untouched.
+Verifying all 7,841 owner-master ZIP entries before extraction.
+{"owner_master": {"files": 0}}
+Free bytes before runtime installation: 53687091200
+SHORTS BINDING BLOCKED: boom native_bindings
+minecraft BLOCKED RUN.py readiness did not pass. See the lane log.
+ashen BLOCKED RUN.py readiness did not pass. See the lane log. | boom native_bindings | Voice, Whisper or Cycles proof missing. See _checks.
+shoebilly BLOCKED RUN.py readiness did not pass. See the lane log. | boom native_bindings | Voice, Whisper or Cycles proof missing. See _checks.
+edit BLOCKED RUN.py readiness did not pass. See the lane log.
+Receipt P0_20261226T181648476862Z.json SHA256 eb1e5e3385826d8122826997e7ecbeb7a98762cbe9bbc9acfa1cd1fd4d9f5163
+Setup finished with blocked lanes. Review the lane results.
+PASS bootstrap with failure=native_bindings -> blocks ['bindings']
+Juno native bootstrap started; source originals remain untouched.
+Verifying all 7,841 owner-master ZIP entries before extraction.
+{"owner_master": {"files": 0}}
+Free bytes before runtime installation: 53687091200
+render packages failed (boom pip sync); trying again 2 of 3
+render packages failed (boom pip sync); trying again 3 of 3
+PASS broken package install stops with a message
+Juno local controller starting. No admin, public ports, publication or spending.
+OK   Windows x64
+OK   Owner master archive at <lab>/tmp.xkb51VkhMg/tmp0qfvny21/m.zip
+OK   50.00 GiB free on the work drive. Shorts require 20 GiB.
+OK   RAM
+FAIL Footage folder
+FAIL Music folder
+OK   Folder path short enough for Windows (69 characters)
+DOCTOR: 2 problem(s) listed above
+Native worker CPU affinity verified: {"allowed_logical_cores": 8}
+JOB 14287ef4d440 bootstrap
+Dashboard is local-only. Leave this console open while using it. Ctrl+C exits the controller; no scheduled startup was installed.
+Juno native bootstrap started; source originals remain untouched.
+Verifying all 7,841 owner-master ZIP entries before extraction.
+{"owner_master": {"files": 0}}
+Free bytes before runtime installation: 53687091200
+minecraft BLOCKED RUN.py readiness did not pass. See the lane log.
+ashen BLOCKED RUN.py readiness did not pass. See the lane log. | Voice, Whisper or Cycles proof missing. See _checks.
+shoebilly BLOCKED RUN.py readiness did not pass. See the lane log. | Voice, Whisper or Cycles proof missing. See _checks.
+edit BLOCKED RUN.py readiness did not pass. See the lane log.
+Receipt P0_20261226T181704628034Z.json SHA256 567176cbe2338e4045c409ec13a4d082a8a945cf92a95538d2fc6910dde702e1
+Setup finished with blocked lanes. Review the lane results.
+JOB BLOCKED: Review blocked lanes in the dashboard.
+FAIL dashboard: bootstrap completes and shows ready
+JOB 3ac894248460 doctor
+PASS queue doctor
+PASS queue devices
+OK   Windows x64
+OK   Owner master archive at <lab>/tmp.xkb51VkhMg/tmp0qfvny21/m.zip
+OK   50.00 GiB free on the work drive. Shorts require 20 GiB.
+OK   RAM
+FAIL Footage folder
+FAIL Music folder
+OK   Folder path short enough for Windows (69 characters)
+DOCTOR: 2 problem(s) listed above
+JOB BLOCKED: Footage folder; Music folder
+JOB 15b1d88d4a01 devices
+PASS devices completes
+PASS dashboard refuses other commands
+PASS no access without session
+FAILURES 1
