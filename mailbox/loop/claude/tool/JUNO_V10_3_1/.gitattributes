@@ -1,0 +1,5 @@
+# Keep release hashes exact under Windows core.autocrlf.
+*.py.template -text
+START_JUNO.cmd -text
+*.py text eol=lf
+*.md text eol=lf
