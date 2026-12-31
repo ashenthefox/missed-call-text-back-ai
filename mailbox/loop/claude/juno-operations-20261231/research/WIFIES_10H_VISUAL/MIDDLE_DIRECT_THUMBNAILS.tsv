@@ -1,0 +1,91 @@
+latest_rank	video_id	series	palette	composition	subject	visible_added_text	emphasis_device
+31	IlOAhDY97Ac	secrets	bright blue+green+gold	two split panels	pot face and purple-gold armored figure	1	two large headline labels
+32	Cm9yAkPqqig	secrets	green+purple+yellow	two split panels	pink-clad figure and nonrectangular purple portal	1	two large headline labels
+33	GMr5Id1IxBw	secrets	green+orange+black	two split panels	unusual end portal configuration and green armor	1	two large headline labels
+34	UfRPFirdlvI	challenge	black+gray+blue	horizontal cross-section	two armored figures above stone boundary, base below	0	spatial concealment diagram
+35	vK7_UvzKFC4	technical mystery	black+purple+orange+neon green	spectrogram with circle inset	colorful signal plot and zoomed region	0	green circle and magnifier geometry
+36	5mnbYTb49_8	secrets	gray+dark background+red	UI screenshot on left with arrow from right	inventory slots highlighted	1	big headline and arrow; actual static thumbnail seen before hover changed
+37	6o7_WQotMrg	challenge	orange+gray+cyan	centered figure with two symmetrical creatures	player on bedrock and Wardens over lava	0	inventory strip defines constraint
+38	eoTEOuZ2Hxo	challenge	black+dark teal+tan	symmetric creature/character group	two central players amid boats and Wardens	1	large central headline
+39	SxgXWiqdE7g	secrets	gray+white+red	arrow points to figure on right	white irregular mob with outlined silhouette	1	large text and red arrow
+40	v8W8OtCDm0Q	technical mystery	dark navy+black+cyan	center creature with additional graphics	warden torso and evidence-style icon elements	1	large headline
+41	zDRjXA8Oqvk	secrets	gray+tan+red	cutaway-ish structure with arrow to treasure	sandstone cross section and chest	1	large headline and arrow; top cropped but visible headline
+42	xL88BdxM34A	challenge	orange+gray+cyan	single central character in angular gray room	player on bedrock over lava	0	no headline; full card subsequently confirmed
+43	uNI8ZRkgpT8	challenge	gray+lava-orange+cyan	bedrock room, central doorway	diamond-block portal shape over lava with constrained hotbar	0	red arrow and inventory strip
+44	aVAMeAyWfHo	challenge	gray+lava-orange	empty room, central tiny opening	bedrock wall opening with constrained hotbar	0	red arrow and inventory strip
+45	QGetF8q2Cag	secrets	dark green+gray+red	enchantment UI and curved arrow	item menu with added enchantment label	1	arrow and selected UI text
+46	usb4QrK2VhU	secrets	blue+green+beige+red	figure to right with large arrow	irregular iron golem	1	large headline and arrow
+47	XgZcEO3JKHk	technical/challenge	brown+orange+green+red	architectural overhead base layout	multilayer defensive square surrounded by lava	1	large headline and red arrow
+48	WMrj90EplYY	secrets	dark green+blue+cyan+red	arrow points right to framed object	glowing crystal inside cube	1	large headline and arrow
+49	lWBQKX71Ke4	lore	brown+tan+white	distant bones and outlined head	archaeological bones and sword/head imagery	1	large headline question
+50	HSnajSNvUOM	secrets	dark green+blue+red	arrow to central-right figure	green turtle-like armor	1	large headline and arrow
+51	w2__eJq5A-Q	lore	dark burgundy+black+white	dim Nether scene with skull	bones and dark skull	1	large white/red headline
+52	7xvwB2keXmI	secrets	teal+green+red	split comparison	two vertical traversal mechanisms	0	green check/red X
+53	89NJ-z1Lv_U	lore	pale tan+black+purple	simple large avatar+headline	Enderman face	1	large headline question
+54	p32SFEmQ6eU	technical	yellow+blue+green+red	split comparison	diamond versus gold pickaxe	0	green check/red X
+55	Rk6GpvyxLpc	secrets	dark green+cyan+red	arrow toward two outlined avatars	creeper-headed player and creeper	1	large headline and arrow
+56	ZHV5EdC2AKk	lore	dark gray+skin tones	centered extreme face	Steve face with analog-style noise background	1	small but prominent question above face
+57	FhaZqDk5-wI	lore	pale yellow+ivory	isometric-looking isolated structure	rib/bone structure on sand	0	no headline or arrow
+58	AbfVDcZwNnU	technical	dark brown+purple+red	armor on left, UI panel on right	enchanted chestplate and custom item detail panel	1	visible added UI-styled message
+59	tPHfekoOWf0	tutorial	dark green+red+tan	arrow points right	TNT and eggs composition	1	large headline and arrow
+60	MD_lxVIwO2Y	secrets	dark green+purple+red	arrow points right	bright end crystal over bedrock	1	large headline and arrow
+61	co16pyBQHzo	tutorial	green+gray+orange	split comparison	campfire versus furnace	0	green check and red X
+62	V0xVDGaML-E	feature	blue+gray+white	split architectural images	castle and temple	1	headline labels
+63	OfZ0kgiousA	technical mystery	black+dark brown	central dark looming figure	white luminous eyes against black	0	negative space
+64	HYx8lQofTIM	technical	black+green+orange	centered floating voxel globe	world cross-section and yellow price tag	1	small prominent price tag
+65	mnZB_ozHwpg	feature	purple+black+gray+white	split comparison	portal-like light and empty equipment UI	1	two headline labels
+66	84N55jsSBWg	tutorial	green+tan	central simple shape in landscape	floating-looking sand or block assembly	0	no headline
+67	gHmWp1efepg	technical	red+blue-green	wide environment	bright fantastical Minecraft terrain	0	no separate headline
+68	1C8PKsAZ4Bw	technical	blue+orange+red	centered small creature on lava	blue patterned wall and speed headline	1	quantified speed
+69	hj1PQzxPzPk	technical mystery	dark olive+gray+black	centered isolated disc	dark disc over distressed interior-looking background	0	no headline
+70	cQMnezYozKw	technical mystery	red+olive+black	wide fractured environment	strange horizontal terrain fragments and red foreground	0	no headline
+71	a0lVCqAVrGw	technical	green+cyan+red	two avatars at close distance	damage number and hearts	1	visible quantified damage graphic
+72	wL29zuHt4CU	technical	blue+green+brown	wide landscape with two tall structures	enlarged vertical pillars over ordinary village	0	relative scale
+73	Dfbsk60KGb0	history	green+purple+orange	split version comparison	crowd versus unusual blocks/portal	1	version labels
+74	_fqjDAR6MNI	history	pale tan+bright pastel	split version comparison	pyramid-style interior versus floating bright items	1	version labels
+75	r2SeZwH7KE4	tutorial	blue+tan+orange	three-panel technique comparison	three airborne players over different bridges	1	technique labels
+76	4D-FF2BQE80	technical mystery	black+green	centered glitch-shaped face	green creeper-like face	0	digital distortion
+77	6A3Tp-O392M	technical	blue+green+yellow	horizontal panorama with small central character	dense field of XP orbs	1	quantified headline
+78	Y225lroIKoY	technical	pastel tan+purple+cyan	central symmetrical assembly	two llama-like mobs in vehicles and armored figures	0	physical crowding demonstrates premise
+79	hc4phBmksms	technical	brown+white+red	overhead schematic	white paths with colored intersections	0	geometric experiment
+80	_HN8b-8403Q	technical	gray+black+purple	inventory UI closeup	small firework and long item detail panel	0	native-looking UI text only
+81	9qr08hhzIfg	technical	blue+red+multicolored	centered isolated assembly	redstone-like mechanism network	0	no headline
+82	C3VKBQxe2do	technical	pink-purple+gray	game death screen	exaggerated long message in UI	0	native-looking UI text only
+83	5uHQmT98gxM	technical	purple+gold+green	centered trophy with flanking avatars	gold cup and stopwatch icon	0	obvious contest/time symbolism
+84	4f5M1fHxRrQ	technical	gray+brown+green	wide spatial environmental view	large unusual vertical terrain formations	0	native-view-like terrain scale
+85	Vip25Tet4tA	technical	black+gray+multicolored	centered outlined block against code	dropper block and blurred syntax	0	code context and object isolation
+86	XUg2u329Uq4	technical	black+white+rainbow	centered quantitative graphic	radiating many lines on perspective axis	0	diagram is primary subject
+87	0rYSehH4k5Q	technical	brown+orange+gray	cross-section	central character above lava between piston-like walls	0	visible mechanism
+88	ua3YotfDqQw	technical	black+tan+pink	vertically repeating objects	pigs/boats at intervals along ladders against black	0	repetition shows height
+89	PQa9Zzr59Ik	technical	blue+green+red	wide plain with centered fallen avatar	falling figure with stopwatch icon	0	symbol rather than headline
+90	836B1J_gkl4	technical mystery	blue+green+gray	two landscape panels	same-looking structure in two views	1	comparison premise as text
+91	FIbgbmE8Ao4	fandom	orange+green+red	three aligned avatars	creator avatars	1	large headline
+92	bgdVbOJNbi8	comedy	red+blue+yellow	radial background	center sponge block	1	large two-line headline
+93	PRp-IS9GPtk	comedy	dark brown+blue	center potion with UI label	potion bottle and small animals	1	added UI-style caption
+94	tZmIi1hC2og	fandom	peach+dark+blue	two foreground figures with floating cards	fandom/social snippets	1	snippet text within collage
+95	5rQW5mKzt0o	technical	green+gray+black	centered silhouetted character	black player silhouette with question mark	0	question-mark symbol
+96	anYT3-9iwEY	technical	gray+black	three minimal panels	climbing stick-figure silhouettes	0	diagrammatic comparison
+97	TsyceMA6KRo	fandom	black+brown+green	center product and floating heads	smart speaker and creator illustrations	1	product-parody branding
+98	VNxEkUzTj84	technical mystery	red-brick+teal+gray	centered isolated cube	unusual outlined cube on pedestal	0	no headline
+99	m9_YEaX7G7A	fandom	blue+multicolored	row of creator avatars	Minecraft YouTuber group with overlay year	1	large title text; thumbnail year differs current title
+100	LHcATLp480s	fandom	gray+cyan+red	three colored panels	three creator avatars	1	large headline
+101	KWDMsohE2wE	tutorial	blue+gray+purple	diagonal inset of gameplay	armored player with sword, visible input/click rate overlay	0	metric/input UI not headline
+102	hFRTtyRGyTk	fandom	green+blue+brown	three colored panels	three creator avatars	1	large headline
+103	iBclUolVLIY	comedy	dark brown+blue	center potion with caption	potion bottle and small bone-like figures	1	added UI-style caption
+104	c65raCmA3yE	technical	gray+black	minimal diagram	jumping stick figure with vertical height bracket	1	quantified unknown height label
+105	kLoqsYSQYw0	interactive	green+black+red+white	centered geometric grid	4x4 colored tiles	0	puzzle itself
+106	dADRa4H1g5Y	challenge	gray+cyan+brown+red	split before and after	inventory full then empty	1	time labels and arrow
+107	W0xce-1o1Xs	fandom	pastel+cyan+white	floating social card collage	creator fan video cards	1	snippet text within collage
+108	zL7qRxllwVk	fandom	black+brown+green	center product and creator logo	smart speaker with avatar and altered brand	1	product-parody branding
+109	NpVBeG2fv8Y	challenge	gray+yellow+cyan	two characters in neighboring stone niches	two posed players	1	headline with arrow
+110	c5-HjAIzGBU	challenge	green+white+black	center die and player	white cubic die with item tooltip panel	0	UI text only
+111	EYTfSCT4NaY	gameplay	blue+green+dark brown	one front-facing player	mustached dark-suit avatar and native-like nametag	0	nametag only
+112	4gi_9AWAOpQ	gameplay	gray+orange+cyan	three material comparison panels	three avatars matching block styles	0	small native-like nametags
+113	_NEgXl4dzb4	challenge	blue+green+brown	two figures on hillside	two players one foreground one smaller behind	0	no headline
+114	SIPXw6rNYqM	technical	gray+black+tan	4 comparison cards	mob loot objects and percent badges	1	quantitative labels
+115	UO1sL66fqoM	fandom memes	red+brown+skin tones	two faces composited in meme scene	creator faces and meme labels	1	meme captions
+116	E3zNzD6Ar2o	challenge	sand+blue+gold	two characters in pursuit	armored hunter and runner	0	no headline
+117	WguZJ2iqzJg	interactive	green+multicolored	centered block tile grid	representative colored blocks	0	puzzle itself
+118	z3Dv3Q2BrO4	fandom memes	white+gray+purple	center meme block	anthropomorphized block illustration	1	meme captions
+119	aDgONXaRFRY	challenge	gray+orange+multicolored	center aligned characters in parallel cells	avatars suspended above lava	1	part-number overlay
+120	NEBxbkFGDIs	fandom memes	white+black+skin tones	two meme faces widely spaced	creator heads and two text groups	1	meme captions

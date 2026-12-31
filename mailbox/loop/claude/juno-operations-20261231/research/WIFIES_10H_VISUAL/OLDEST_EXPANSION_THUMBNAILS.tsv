@@ -1,0 +1,390 @@
+oldest_rank	video_id	series	palette	composition	subject	visible_added_text	emphasis_device
+31	1ihhCwWHvJA	tutorial	blue+green+orange	center logo/head over landscape	Mineplex logo and avatar icon	1	series logo and explanatory bottom line
+32	hkmZg2KDcDE	tutorial	orange+red+black	center logo/head over landscape	Mineplex logo and avatar icon	1	series logo and explanatory bottom line
+33	YNJVcd9w3HA	technical	white+green+gray	wide isolated object row	redstone component arrangements	1	very large center title
+34	AWdNMcVnPe8	tutorial	blue+green+red+gray	large character/object left, stacked words right	TNT cartoon object	1	several stacked headings
+35	dPwbWx-DtHw	gameplay movie	blue+tan+orange	wide floating island architecture	Bedwars landscape with centric titles	1	two large orange headings
+36	3soM5qp3rJY	tutorial	tan+purple+red+white	crowded splash text over block environment	digger tools and game logo	1	stacked top-three headline and logo
+37	arz134aO2cg	milestone	multicolor+white	huge centered text	busy abstract backdrop	1	major milestone headline
+38	GbRYfoYUJH0	ranking	green+red+cyan	text over wooded background	game logo, crossed swords and beds	1	stacked large text
+39	biGxrPQ_7H8	ranking	white+red+blue+orange	large text-only center	redstone ranking topic	1	full-frame text
+40	ug2QkP5de10	ranking	dark blue+green+pink	stacked huge text over scenery	Hypixel/Skywars branding	1	full-frame multicolor text
+41	NTf9mWLp8OA	ranking	green+pink+red+cyan	text over woody background	game logo crossed swords and beds	1	repeated template and stacked headlines
+42	pi3zOiLaT-A	ranking	dark blue+green+purple	stacked text over scenery	Minecraft/Skywars branding	1	full-frame multicolor text
+43	37Fsf3LG7vM	gameplay montage	tan+white+orange	wide island edge with small figure	bridging/falling/clutch scene	1	large number headline
+44	UA9Caoauer8	gameplay	dark blue+red+green	headline over panorama	floating Skywars structures	1	stacked multicolor headline
+45	KBq83gRXN2o	fandom comparison	teal+purple+multicolor	large avatar group and overlaid text	Hermitcraft group	1	group template and franchise/headline
+46	XQSE4jgk6_c	fandom comparison	teal+purple+multicolor	large avatar group with red/green overlay	Hermitcraft group	1	same template, differing popularity question
+47	Tsr1LkdsKDg	fandom comparison	teal+purple+multicolor	large avatar group with green overlay	Hermitcraft group	1	same template, differing most-viewed question
+48	ww3kx4YLf8M	fandom comparison	teal+purple+multicolor	large avatar group with yellow/gold overlay	Hermitcraft group	1	same template, differing wealth question
+49	MEKcxCrbk9M	concept	black+white+purple	center native-like UI diagram	crafting grid with black blocks into purple item	0	crafting label is native UI, not added headline
+50	DG1q8QhLcWo	fandom comparison	teal+purple+multicolor	large avatar group with pink overlay	Hermitcraft group	1	same template, differing age question
+51	9U_hjcm7Jlw	fandom comparison	teal+purple+multicolor	large avatar group with purple/pink overlay	Hermitcraft group	1	same template, differing age question
+52	LhUC6sgdQC4	fandom comparison	teal+purple+multicolor	group with blue overlay	Hermitcraft group	1	same template, differing popularity question
+53	Fp1TAhZCfUQ	fandom comparison	teal+purple+multicolor	group with red overlay	Hermitcraft group	1	same template, differing redstone skill question
+54	ThREqdHdm6E	fandom comparison	teal+purple+multicolor	group with purple overlay	Hermitcraft group	1	same template, differing fame question
+55	FmBxkpKVOaU	gameplay montage	blue+white+green+red	native gameplay frame with red circles and top headline	empty weapon/inventory and distant player	1	large headline plus red circles
+56	xpDb_vFq_oQ	fandom comparison	teal+purple+multicolor	group with cyan overlay	Hermitcraft group	1	same template, differing richest question
+57	kqMw9jkuAPY	fandom comparison	teal+purple+multicolor	group with green overlay	Hermitcraft group	1	same template, differing upload count question
+58	1hwMswSz6YQ	ranking	pale white+black	centered black item silhouette	item with large white question mark and tiny red caption	0	question-mark symbol; tiny low-priority caption not headline
+59	M1jTcYUCZSQ	fandom comparison	teal+purple+multicolor	group with magenta overlay	Hermitcraft group	1	same template, differing build question
+60	YN-AUULEaRk	fandom comparison	teal+purple+multicolor	group with green overlay	Hermitcraft group	1	same template, differing own-comparison question
+61	sgoohJm2qfA	tutorial	tan+green+red	crowded block environment with stacked logo	text and game tools	1	top-five headline and logo
+62	vu06KtUtFaY	tutorial	blue+black+orange	wide bridge scene	very small block figures on parallel paths	1	three headline lines
+63	-GwK6gWTJm4	fandom comparison	teal+purple+multicolor	large avatar group with orange overlay	Hermitcraft group	1	same group template, build question
+64	kaEzCry5eeM	fandom comparison	teal+purple+multicolor	large avatar group with green overlay	Hermitcraft group	1	same group template, upload count question
+65	Rfu0fXhtcqE	ranking	black+gray+green+red+blue	item grid under huge text	redstone items	1	stacked large headline
+66	pOnQ6dhl8Vg	fandom comparison	teal+purple+multicolor	group with pink overlay	Hermitcraft group	1	same group template, season question
+67	_ixvTgFWCag	fandom comparison	teal+purple+multicolor	group with purple overlay	Hermitcraft group	1	same group template, singing question
+68	aIL5hCU5fvk	fandom compilation	teal+black+purple	large illustrated character at right	cartoon music-maker silhouette	1	large magenta headline
+69	i32OWFJf_XY	tutorial	blue+teal+purple	center avatar underwater	underwater terrain and Minecraft branding	1	version-specific headline/logo; title current 1.26 vs card 1.13
+70	iBW5-OtjYYg	fandom comparison	white+black+red+green	two close block structures	two giant block faces	1	thin purple central headline
+71	Cyf5TIOYzTY	fandom comparison	green+dark+orange	group with black question-mark masks	three anonymized-like avatars	1	large but low-contrast text and question marks
+72	mjZjaqmTKnI	marble race	blue+orange+green	flat diagram	segmented race tracks and tiny marbles	1	large series title
+73	F3aeb0QNYm0	fandom comparison	white+green+purple	single centered avatar raining currency	character and green bills	1	large purple headline
+74	orXpxzh_sOM	fandom comparison	dark red+black+white	interior scene behind headline	seated block figures	1	huge top title
+75	cQgdKw1AO20	fandom comparison	tan+blue+cyan	center block figure in crib-like environment	mustached avatar	1	cyan headline
+76	kOrukeLNw9o	tutorial	black+small red/blue	center narrow native-message strip	game kill-feed-like text	0	native message only
+77	BU_GiUXYAi0	fandom comparison	dark teal+black+white	wide dark forest with small central figure	woodland silhouette with large question	1	white top title
+78	Vhpatr9bAY8	fandom history	brown+red+white	split historical comparison	old gameplay room vs character illustration	1	large year and historical labels
+79	RL1b9hr_mic	marble race	blue+green+brown	flat diagram	maze-like race tracks	1	large title
+80	9LeGpY32vDg	technical	gray+green+brown	isolated isometric-like build	large tree on small grass square	1	short white headline
+81	mitZ7BI6ZKA	fandom	blue+pink+orange+green	split identity comparison	block avatar versus hidden-faced human pose	1	name headline and question symbol; no real identity inferred
+82	FBeri7nMn80	fandom	dark blue+green+red	two block figures in dim room	one holding a red block	1	green top headline
+83	I2tMTETxe3A	channel update	brown+cyan+gold	group of block avatars in room	several figures and props	1	top headline
+84	7KnyaHpZCm8	channel update	light gray+black	minimal isolated seated avatar	small avatar and bags/tools	1	black top title
+85	Hp0kN7CsuxE	technical	light blue+gray+red+pink	centered assembly	redstone blocks and mechanical components	1	three colorful headlines
+86	_D665whONqA	technical	blue+white+purple	centered isolated structure	skull-styled block mechanism	1	large black title
+87	hKJVMDm2Yns	fandom comparison	brown+orange+black	wide village architectural composite	figures in roofs/windows/doorways	0	no headline
+88	duqMAjFCfAQ	gameplay montage	gray+purple+pink+green	native game scene centered opponent	PVP player and game sidebar	1	big green title
+89	Ju3s6Q5dK-I	channel update	white+red+black	central browser/form mockup	flanking repeated count labels and visual logo	1	repeated added count captions
+90	o1hCQ47E4RU	channel update	white+green+red	split profile/character graphics	old channel-like logos and text panels	1	green headline
+91	b_7AZG6TBdA	channel update	black+white	centered tiny screenshot	small channel-card-like strip	0	tiny interface text only
+92	KP9zEO0o23k	fandom comparison	blue+gray+green	store interior with avatars	Minecraft checkout setting	1	large green heading
+93	YZQuTu_e6DU	technical	light blue+gray+orange+purple	two isolated mechanisms	piston assembly variants	1	two large labels
+94	6qboYfV6Y_k	fandom comparison	dark green+red+orange	downward view of figure on ground	block figure and skull symbol	1	orange heading
+95	bJJKK1Uze-o	fandom comparison	pale yellow+green+black	close figures among creepers	figures and repeated creeper environment	1	large teal heading
+96	BTP3GJ82nCg	channel update	dark green+orange+white	wide dark campfire scene	group around small luminous fire	1	white top title
+97	OXMmWjh8M3Q	gameplay montage	white+cyan+multicolor	center rendered avatar	figure above faint Skywars environment	1	large gradient headline
+98	dh8tJv06JhE	fandom	white+red+black	three portrait panels	two visible faces, one obscured by question mark	1	name labels; no identity verification
+99	YcZLLCDjByU	technical	light blue+gray+red	center isolated farm mechanism	compact blocks in perspective	1	title and quantified yield
+100	1RMy9LX6sgk	fandom comparison	light blue+gray+black	two characters in boats	watery landscape	1	black top headline
+101	8As4MrSIJLs	fandom comparison	blue+green+white	wide elevated world landscape	build area and water under bright sky	1	two large central labels
+102	avIBDvKUCTw	tutorial	blue+red+gray+gold	wide isolated map and approach	plank bridge to base	1	top tips title and map branding
+103	J2eumVDDx7I	channel update	brown+green+white	two avatars around animal	animal on ground in path setting	0	emoticon only
+104	pGtVEvVSquI	tutorial	black+small red/blue	center narrow native-message strip	game kill-feed-like text	0	native message only
+105	7nuJO9_A_A8	gameplay	red-brown+black+white	game death screen	Lava death interface	1	added short top caption
+106	h31e8aAA3IY	tutorial	blue-purple+green	centered avatar in underwater blocks	water-breathing scenario	1	large two-line headline
+107	dbAedD8rrgY	fandom comparison	brown+white+red	animal photo with tiny game figure	novelty image hybrid	1	large white question
+108	mX4eHGSLeYc	gameplay	dark gray+cyan+gold	POV mining screenshot	diamond ores, gold-face icon	1	huge turquoise heading and smaller label
+109	b8nQTr9Me6M	gameplay	gray+gold+red	left-side avatar and gold piles	wealth-themed game setting	1	red headline
+110	S0zHJWERac0	channel update	cyan+green+red	center cartoon/avatar distortion	fanart on flat backdrop with stars	1	green caption
+111	PiWmCXS6Jrk	gameplay	green+blue+purple	split gameplay and inventory	map and chest contents	1	large purple headline
+112	Za1hQkvz_z8	fandom comparison	dark+red+brown+green	two block figures close	block avatars in dim setting	1	green bottom heading
+113	vghku0RDLME	technical	olive green+multicolor	horizontal lineup of tiny builds	several AFK-pool arrangements	1	thin green heading
+114	GLxZH9ABPwA	gameplay	blue+yellow+green	handdrawn two-region cartoon	avatar, storage props, several turquoise figures	0	no headline
+115	jrKTUmQ9vwo	gameplay	gray+brown+orange	wide downward storage area	many chests and racks	1	headline and red arrow
+116	4qEtXOYq2x0	channel update	cyan+green+purple	split cartoon portraits	two creator-like illustrated figures	1	large green caption and series label
+117	UjXQqCDfSKM	channel history	black+red+small green	center circular targeting motif	ring/crosshair-like graphic with tiny words	0	tiny center words, no large heading
+118	TKv38gLtO4k	fandom comparison	red+yellow+dark gray	center block avatar against curtains	nationality-themed costume/flag design	1	dark text overlay
+119	SvtLw8OWsqI	tutorial	dark+gray+cyan+red+yellow	large inventory screenshot	diamond-filled inventory and pointer	1	quantified short headline and arrow
+120	wMHFAOcktcQ	fandom comparison	cyan+red+brown+black	two large avatars with smaller figures	group of differently skinned characters	1	black top headline and bottom caption
+121	ubc16VBKypA	gameplay	green+black+lime	avatar in vegetation	lone block player with pale held object	1	green headline
+122	lO4S_ms0_rQ	gameplay	brown+blue+purple	isolated building	wooden cabin exterior	1	magenta headline
+123	JkS3Ii0orh4	channel update	dark blue+pink+red	center avatar and animals	grouped block figures on plain backdrop	1	pink heading
+124	SI0kfEh-cVo	gameplay	black+purple+cyan	native boss fight screenshot	dragon/achievement UI and held item	1	huge cyan heading
+125	pXVcLJZKCoo	tutorial	white+gray+green	grid of 18 objects/contraptions	water-bucket experiment arrangements	1	green heading
+126	41hO5CqXbow	gameplay	black+purple+pink	wide upward environment	End-like dark towers/architecture	1	pink headline
+127	lnU7bQBiYBo	gameplay	black+green+white	isolated farm assembly	large headline over dark build	1	quantified death headline
+128	n6IcSVWkyuk	gameplay	green+gray+tan	cartoon scene	view of storage and drawer-like chests	1	large black headline
+129	HHu_Au-EWnY	fandom compilation	cyan+purple+brown	two rendered avatars underwater	two players and aquatic mobs	1	magenta headline
+130	cgBNcJvD9ns	update review	dark red+green+white	row of blocks on ground	actual game scene and item lineup	1	white title
+131	KlbMjMp2BoQ	gameplay	gray+yellow+blue+white	wide interior	room with water, plants and portal	1	white heading
+132	Ivpquzl0o1o	gameplay	gray+blue+orange	narrow corridor POV-like view	figure in passage over lava	1	orange title
+133	hSX6d4H_yFU	gameplay	green+gray+pink	wide overhead square pit	excavated underground build	1	magenta title
+134	6KTXbvPhtVE	update review	blue+brown+cyan	island overview behind branding	game landscape and update logo	1	two large text blocks
+135	TSSefqtz5VA	gameplay	gray+brown+white	symmetrical frontal interior	furnace wall and storage	1	single-word large title
+136	YkoSRuPjSUc	gameplay	blue+gray+white	wide overhead transparent structure	pit/build under translucent blocks	1	short white title
+137	PKDSaUt74e0	channel update	black+red+yellow	emoji and arrow collage	four emoji shapes around central question	1	white question, two arrows
+138	uAxDlevTk_A	gameplay	green+blue+cyan+red	center-left avatar and crossed-out logo	avatar with weapon in bright grass	1	altered game-mode branding
+139	7W8fq3vlTHg	technical	blue+red+white	centered isolated block construction	red-white character-like build on platform	0	no headline; HUD visible
+140	fwSZdnBJu1E	fandom	blue+brown+red	large tilted figure	costumed avatar close up	1	black question text
+141	VGlk7Iu86w8	gameplay drama	blue+black+red	archived webpage/video-grid view	big red accusation overlay	1	huge red heading
+142	Hr6Ivdf7Ssw	milestone	pink+white+black	center square graphic	creator icon	1	year and subscriber heading
+143	F9I3otRqrQg	gameplay commentary	blue+green+cyan+red	center-left avatar with game logo	avatar and weapon, crossed-out branding	1	altered game-mode headline
+144	rXpNYYfxSek	gameplay commentary	blue+green+purple+red	center-left avatar and game logo	avatar and thrown item, crossed-out branding	1	altered game-mode headline
+145	s8CQfEHDj1g	fandom	black+multicolored+white	center small figure against star-like field	costumed avatar and burst lights	1	short white headline
+146	1uzGFoYUi8A	tutorial	blue+red+black	avatar left, blurred mechanism right	black-clad creator avatar	1	large red headline
+147	P3R8jxGBU_s	gameplay	orange+gray+cyan	handdrawn room	scene around bright beacon and game props	0	no headline
+148	OK39MYt9IN8	music cover	white+gray+red	centered isolated block in snowy landscape	note block-like cube with Santa hat	0	no headline
+149	TEQj2dB9ZgQ	gameplay	green+brown+red	two avatars on separated blocks	treasure chest and two players	1	red headline
+150	rhEX9Sc3rJk	technical	dark purple+gray+ivory	centered object/pillar	egg-like object atop narrow pillar	1	white quantified headline
+151	xG6IaWoI6M8	gameplay	gray+green+cyan	wide underground farm room	crops and stone room	1	series logo and title
+152	fYVM_GoPgqs	challenge	blue+green+gold	wide floating islands	bridging game mode setting	1	logo and restriction header
+153	2c4tekuNgA0	gameplay commentary	purple+green+gray	two avatars on purple blocks	character conversation/combat framing	1	green title
+154	1EiEh9lQyJc	technical	blue+tan+gray	isolated mechanism on flat terrain	lectern lock construction	1	orange two-line title
+155	VurdeUJoz2Y	gameplay	gray+blue+green	close overhead path structure	paved room and lamp	1	black humorous heading
+156	7dM0vLwbhJQ	challenge	green+blue+brown	two avatars on island edge	floating grassy island	1	white title
+157	hjCuNYEAdAY	gameplay	blue+green+brown	wide floating island scene	large blurred text in scenery	1	green heading
+158	2Ww4U_wxsUs	technical	tan+purple+green	isolated angled assembly	color-coded lock components	1	green heading
+159	YvAeu9KSSLg	gameplay	gray+blue+cyan	wide farm cross-section	automatic redstone/farm system	1	cyan heading
+160	eC9ZV_dug28	gameplay	green+tan+gray	handdrawn farm scene	creator cartoon, crops and farm room	0	no headline
+161	Vut-hUxRymc	gameplay	blue+green+red	split environment comparison	small versus complex floating islands	1	red NOOB/PRO labels
+162	SpgUFEA682w	technical	tan+orange+white	isolated compact cube assembly	3D mechanism with components	1	dimension label
+163	JMr1n6vX8Yc	gameplay	blue+gray+black	wide overhead pit/tile structure	excavated room with water	1	large black heading
+164	GfAspAnRT0w	gameplay	gray+white+pink	three block figures in sky	scene with light beams	1	black heading
+165	l8zEl13TT94	gameplay vlog	orange+red+white	large white mob and flying avatar	lava scene	1	white bottom title
+166	mEE_Xim9k9c	technical	tan+green+multicolor	overhead compact mechanism	color-coded blocks arranged in square	1	green heading
+167	aihYOMgyLtI	gameplay	blue+gray+purple	wide overhead farm	plants set in translucent structure	1	purple heading
+168	WDWQsQHKjqM	gameplay vlog	white+gray+cyan	center avatar and animals	snow environment	1	cyan bottom title
+169	d3FU65aaJY4	comedy	gray+skin tones	center handdrawn face	plain cartoon head/shoulders	0	no headline
+170	nSzVeCkNDco	gameplay	blue+green+purple	large avatar left and game logo	avatar holding item	1	large game-mode title
+171	Qlb4NrTgdi0	gameplay	green+blue+black	split environment view	tree-filled landscape and flying player	1	black heading
+172	Ts2r0sIcVY4	challenge	dark red+brown+green	center figure with two flanking faces	three figures in low-light area	0	no headline
+173	BlTYGiTaa2g	challenge	warm brown+green	center avatar and small mob	forest/game terrain	0	no headline
+174	tJ4P0KEJu2k	technical	gray+blue+cyan	straight-on door composition	gray block doorway with center peeking face	1	cyan heading
+175	_K_pSygjrC8	gameplay	black+purple+green	tall portal-like structure above forest	night farm build	1	white heading
+176	jiZ9hFUtoAs	gameplay	blue+orange+white	overhead underwater structure	large square farm foundation	1	white heading
+177	5KHtmwwwibg	channel update	blue+white+black	avatar and app symbols	desktop/mobile server interface graphics	1	large announcement and logo
+178	yOa1Wga6ZJg	gameplay commentary	magenta+black+white	2D platform obstacle scene	small avatar amidst spike-like shapes	1	white headline
+179	FVHSJEXOCEo	technical	gray+orange+skin tones	close avatar leaning against block structure	door/fish-tank challenge build	1	orange heading
+180	v4NavezXT4E	gameplay	blue+green+brown	center tall isolated vertical array	multilayer farm over water	1	black quantified heading
+181	GrcskYmeQV8	gameplay	blue+gray+orange	tall isolated structure	villager-related build	1	orange two-line heading
+182	d8tm86FtzSo	fandom memes	gold+red+black	large avatar beside text	creator-like block figure and dark poultry silhouette	1	two captions
+183	HSu4FcMq3s0	gameplay memes	blue+green+white	avatar in grassy scene	block figure with music symbols	1	white bottom title
+184	Ka-7aji-tn4	technical	gray+white+dark red	frontal blurred structure	snowy build with dark doorway	1	black bottom title
+185	V4pzxRWwilM	gameplay	blue+gray+white	wide landscape and tall structure	villager hall and tower	1	white heading
+186	4mfHHbz-VYs	gameplay	green+cyan+white	overhead small bright building	diamond block shop	1	white heading
+187	Nv5k-_RPkRY	gameplay memes	dark blue+red+white	center close action avatar	red figure with weapons and tiny heart symbol	0	emoticon only
+188	JOlezvs2Vdk	technical	gray+white+red	angled mechanism picture	red arrows/lines around contraption	1	white heading
+189	2nM96C12WZw	gameplay	gray+green+red	cross-section pit	three golem-like figures and arrows	1	white title and arrows
+190	epEvZkSVqok	gameplay	dark red+gray+white	cross-section wall and ladder	roof barrier and small character above	1	stacked explanatory title
+191	zZLPKTZ5tdk	channel update	dark gray+white+orange+yellow	chat-box screenshot/emoji	large question and small highlighted question card	1	huge quantified heading
+192	q2TzT6oiP_M	concept	gray+black+white	stone architecture interior	temple-like space	1	white title
+193	l-AmGEWj_TA	gameplay	gray+blue+white	overhead circular structure	farm/build ring and central pit	1	large white heading
+194	fqj-N3wfCZw	gameplay	green+gray+yellow	overlay of score/chat	native-looking game scoreboard and text	0	in-game UI only
+195	vH2JPJEJPpc	tutorial	dark purple+blue+orange+white	blurred game scene with golden icons	resource-pack context	1	large white two-line heading
+196	84u1rkPGrFQ	channel update	green+blue+black	map graphic with avatar pointing	annotated world map	0	map marks rather than headline
+197	ujHOHeI7qzc	gameplay	green+blue+white	high wide view of large structures	community build project	1	white heading
+198	x8Kv1N3qkvU	gameplay commentary	blue+cyan+white	avatar and glowing graphical effect	large stylized game-mode logo	1	game branding text
+199	46TesSfFmnc	channel update	brown+black+white	center anonymous-like outline silhouette	black figure against blurred game scene	1	white question heading
+200	zzEbMTfF3ls	gameplay montage	purple+orange+cyan	blurred POV combat	frame with tips/score UI	1	large two-line title
+201	eCxLvj92wfY	technical	blue+gray+orange	isolated angled farm mechanism	long tray-like construction	1	two-line title and arrow
+202	0CHWVSUtMTQ	gameplay	blue+green+orange	wide raised spherical structure	large blue sphere and base	1	orange heading
+203	MJ0sfUepBYA	gameplay	blue+green+tan	skewed native chat strips	floating congratulatory game-message overlays	0	native-style messages only
+204	eaFItxSP45U	fandom	gray+purple+black	close pixel-like face background	blurred-name effect and title	1	black headline; no hidden content recovered
+205	nM7HTlGSct4	technical	gray+green+white	straight-on recessed rectangle	green-screen setup in gray room	1	white central title
+206	jKY3UpkQEI8	gameplay	dark purple+green+white	wide End-like architecture	avatar and tall structures	1	large white title
+207	fiRLGmuSQpQ	challenge	dark blue+green+white	active gameplay scene	player in third-person with HUD	1	white bottom heading
+208	ajHW8cG8tfw	channel update	blue+tan+white	blurred game landscape	game scene and tool	1	large white centered heading
+209	XmvQ6cT3MPA	gameplay commentary	green+blue+purple+black	large avatar closeup	armored character with creator icon	1	black bottom heading
+210	nSeLHGlVMqk	concept	blue+green+pink+white	split environment	reimagined biome views	1	white number headline
+211	TEJqk5dove0	gameplay	green+blue+white	central avatar and llama	ordinary grass landscape	1	white SMP label
+212	g3cYANVpCBc	challenge	blue+red+white	overhead two-color bridge and grid	tic-tac-toe board on bridge	1	huge white headline
+213	ZB7xk4VIz6Y	technical game exploit	pink+white+red+green	angled snowy floating island	small character and arrow	1	black title and red arrow
+214	cnWrQ45QgUE	concept	green+blue+beige	split/multiple landscape panels	novel biome renders	1	white number label
+215	yfDUD0_CKWc	gameplay	blue+white+green	multi-panel landscape and builds	farm damage setting	1	huge green title
+216	KmneeFqvYK0	channel update	white+gray+blue	center screenshot of message	blurred notification rectangle and tiny caption	0	small interface text only
+217	J03W0E4aBFQ	channel update	blurred green+blue+orange+black	large two-part headings over landscape	game world	1	orange and black title
+218	riQJQMy7uWE	gameplay	green+brown+white	diagonal avatar/photo comparison	game character versus unidentified person image	1	large VS text
+219	8zUnhKIJmMk	technical	light blue+green+orange	isolated farm mechanism	green crops, water and upper moving assembly	1	orange labels
+220	3EawscXweX0	gameplay	sand+blue+white	high overhead farm	farm channels and compact structure	1	large white and black title
+221	yStxmhuGolY	tutorial	dark olive+green+orange	full figure at right	frog-colored avatar	1	two captions and curved arrow
+222	OkTn9fkfWho	gameplay	blue+orange+green	split world views	large spherical structure, building and avatar	1	orange world-tour heading
+223	7pJj0qQo9zk	gameplay	blue+green+red	small side-on floating island	three avatars and central structure	0	red arrow only
+224	ZVquqzvOkog	ranking	pale white+gray+black	center podium with three item icons	three ranked game items	0	rank numerals only
+225	8ZGPRySZLBM	comedy	black+red+blue+yellow	center parrot model	isolated colorful bird	1	white centered short label
+226	TX68NnMUXB8	gameplay	dark gray+green	center horizontal game-stat strip	visible win count	0	native-style metric strip only
+227	-1lz8xRH0QA	technical	black+green+orange+cyan	close chest/tools and question	item loot graphics	1	large orange question
+228	IK5FI1QH-jY	fandom commentary	warm brown+white	low-light interior behind heading	game room	1	large stacked white title
+229	3lDjE8AVAP8	gameplay	bright blue+green+white	avatar under large trees	on floating island, holding tool	1	small prominent mode label
+230	_dCKDti_K3I	ranking	gray+multicolor+blue	tier chart plus two avatars	ranked structure miniatures	1	tier letters and label
+231	UurOvvkfMfw	comedy/music	black+green+red+yellow	center parrot over game interface	pixel sprite and game-control panel	0	UI text only, no added headline
+232	lunYv9uGDY0	fandom commentary	black+green+white	center horizontal chat crop	game-message screenshot	0	native-style chat only
+233	yXFGdKvhfn8	gameplay	blue+orange+black	row of jumping avatars	multiple block characters	1	large title 
+234	q8ZuvVZw2nk	ranking	gray+multicolor+blue	tier chart and avatars	transport item miniatures	1	tier letters and label
+235	nUXryKB8kEc	technical	tan+white+red+black	center compact mechanical build	cube of redstone components	1	yellow dimensions/heading
+236	AtMXkAKnOcU	gameplay	tan+green+blue+white	center avatar among equipment	outdoor base with chests/crops	1	white heading
+237	N2tgS2GqGY0	fandom compilation	black+skin tones	pillarboxed portrait photograph	unidentified person with visual distortion	0	no headline
+238	0RBPI0T1ToQ	gameplay	blue+green+brown+white	avatar and large chicken-photo cutout	comical chicken foreground	1	speech bubble caption and mode logo traces
+239	SeQPTQxM_io	technical	tan+red+green	center prohibition symbol over avatar	zombie and rows of blocks	0	red prohibition symbol only
+240	q6upL78ZLSU	gameplay	green+red+white	triptych gameplay/death screens	central mob/raid scene and flanking UI	1	large RAID label and dashed arrow
+241	CEmLWVe47bs	gameplay commentary	black+yellow+red+white	horizontal timeline behind emoji	video progress bar, emoji and arrow	1	top question and red arrow
+242	u9wdPO2-BTQ	gameplay	blue+green+white	center player underwater	large farm enclosure	1	white version and feature heading
+243	h68WufObOWU	channel update	white+gray+red	message screenshot	YouTube-like notification rectangle	0	document text only
+244	BCTSj2DrBRM	fandom tutorial	gray+brown+red+white	single outlined avatar on game terrain	crowned red-coated figure	1	large white title
+245	ATHn3uQHO8g	gameplay	blue+cyan+gray+red	split build comparisons	transition to tall tower build	1	white headline and arrow
+246	EESJRCLdJUM	channel update	brown+cyan+gray	wide interior group	scene with avatars and props in room	0	no headline
+247	lXndUEw-Rfs	gameplay commentary	tan+green+black	avatar by chest, many incoming arrows	floating-island scene	1	small dark caption
+248	6Hc1NGKTjOM	technical	pale tan+gray+blue	isolated cauldron on plain backdrop	water-filled block	1	white outlined title
+249	0o5I9susADk	gameplay	cyan+blue+white	wide vertical structure	tower and long elevated connections	1	white heading
+250	uck2CdGhHKM	fandom parody	black+brown+white	center smart speaker and cartoon face	product-style parody	1	altered branding
+251	Mgdo3v1qDkc	gameplay	blue+gray+black	double product cutout over island scenery	keyboard, mouse and volume icon	1	white heading
+252	nocWncNKBs0	technical	pale tan+black+red	large text-only layout	fall-damage topic	1	full-frame title
+253	c-ELOs6mrI4	gameplay	tan+brown+white	split object and animal	wood chest with sign and chicken	0	native sign text only
+254	xxcFG6NLjE0	fandom parody	black+brown+white	center smart speaker and pixel head	product-style parody	1	altered branding
+255	KynUj4AYcoU	channel update	dark gray+red+white	chat application screenshot with arrow	highlighted featured post	0	interface text and arrow only
+256	5lM-XSqWYGs	technical	red-brown+gray+black+white	split dimension comparison	trident-like item to left/right of portal	1	white headline
+257	39h_DrWZ1n4	gameplay	blue+green+cyan	close armored figure/animal game shot	large native-message style overlay	0	native-style message only
+258	vqYTCIt7BKQ	fandom parody	black+brown+cyan	center smart speaker and pixel head	product-style parody	1	altered branding
+259	RY7V_joV8eE	fandom analysis	blue+gray+white	two block figures in front of build	creator avatars and architecture	1	white series-part title
+260	0zvTn7FB4Ck	tutorial	green+gray+cyan+white	POV facing armored figure	game sword and HUD	1	large white title
+261	Jmp79q7bQV8	fandom analysis	blue+gray+white	three grouped block figures	creator avatars and backdrop build	1	white series title
+262	_hA1vk6fHzs	technical	olive green+gray+red+white	object transformation arrow	cauldron and armor items	1	white heading and arrow
+263	d4sv-YblCYU	gameplay	blue+brown+white	elevated isolated island build	small mountain cabin and trees	1	series episode text
+264	heallnjvTFQ	gameplay	blue+orange+purple	center cartoon face on comic/anime-like body	stylized figure and dramatic lights	0	no headline
+265	FfgL7GX8DgM	channel update	green+purple+blue+white	two avatars beside chest	bright flower/wood setting	1	white top caption
+266	4gtq9cfXnAk	technical game exploit	gray+brown+cyan+red	action two avatars with bright overlay	combat scene and emoji	0	red arrow and emoji only
+267	_u1manAEmZo	technical	white+black	minimal almost white text-only field	infinity-room title	1	central text
+268	f_GMFE-q_KA	gameplay memes	brown+gray+green+cyan	group of avatars/mob beside note-blocks	scene styled as music-video parody	0	small logo-like corner text only
+269	Fi7eXwBAIn4	gameplay montage	black+green+white	narrow native chat strip	centered message crop	0	native chat only
+270	Nr9nJd-QP90	gameplay	gray+purple+red+multicolor	isolated trader figure and potions	circular arrows between items	0	red arrows only
+271	GI1uHMKE_hk	music cover	brown+gray+cyan+white	grouped avatars beside note blocks	visual arrangement in game scene	1	large cover-format heading
+272	LEYVbDHW20c	gameplay commentary	warm tan+green+white	figures reclining in wooden interior	two block characters in room	1	large white heading
+273	cP5u-Co0gVc	fandom analysis	blue+gray+red+green	two outlined figures	avatars and map-like object	1	white series title
+274	FpuWZZ0vw0Y	fandom comparison	cyan+red+gold+black	row of four outlined avatars	four creator-like game characters	0	no headline
+275	zUJFqpJnGA8	gameplay montage	blue+tan+white	two separated figures in action	projectiles between avatars	1	short white title
+276	Eo_3s81tOx4	fandom analysis	brown+gray+white	interior with figures and structure	game build space	1	large white series title
+277	9rTcOtgmDHM	secrets	red+gray+orange	center pedestal and floating item icons	assorted unusual block items	1	orange quantified heading
+278	-bwHtzsmXtA	fandom parody	black+green+cyan+white	center smart speaker and stylized face	product parody	1	altered branding/subtitle
+279	L77N0qL0fJI	ambient	pink+orange+white	close sleeping fox surrounded by symbols	fox on red bed	0	heart/arrow decoration only
+280	e1SeqUj59VY	ambient	pink+green+red	overhead gameplay with heart frame	group of slime-like blocks	0	heart frame only
+281	VIS-kxFbT-Q	ambient	pink+white+multicolor	wide pink room with birds	small birds on pedestals	1	large white caption
+282	bMeeNiyXTJI	gameplay	earth brown+green+blue	overhead farming interaction	player by small water source and crops	0	no headline
+283	xWq7VB6FZRM	fandom analysis	blue+gray+tan+white	two standing figures	avatars in front of build	1	white series title
+284	dy86hx5IZic	technical	gray+green+red+black	center dragon under prohibition sign	dragon-shaped figure against scenery	1	white heading
+285	EnUo2J9ki_U	technical	pale violet+blue+white	three panels of small mechanisms	water elevator configurations	1	white script-like title
+286	gP4jncpmDcc	virtual moral challenge	tan+gray+red	overhead block-built compartments	game test layout	1	red/white series title
+287	6nEJmc3Hf8g	channel update	gray+black+green	center outlined avatar	character with white object and green torso	0	no headline
+288	5UfYvOvEJlA	gameplay	green+brown+white	straight-down minimal object	cake block on dirt cross	0	no headline
+289	yRUwcb3SfIU	virtual moral challenge	tan+gray+orange	overhead game test layout with animals	game compartments and two animal heads	1	series title and part marker
+290	aAFNlaxbL_4	gameplay	brown+green+yellow	center armored avatar in grassy structure	game character	1	episode caption and small ironic text
+291	LMRpHHyvi_w	fandom memes	blue+white+purple	overhead/flying avatar group	multiple winged players	1	two large meme captions
+292	VQ4hQzZCJlY	channel update	blue+black+green	large social logo and keyboard	device/object symbols over game scene	0	no headline
+293	KvegluPsSVY	gameplay	black+green+white	center single narrow UI strip	ping metric	0	native-like metric only
+294	6CX23tydq3s	technical	green+orange+red+white	three outlined objects	potato carrot beetroot comparison	1	white question heading
+295	616ef-bjwYE	gameplay	gray+cyan+red+orange	ore scene with dashed arrow	diamond-like ore groups	1	orange headline and red arrow
+296	x7TIOLKUmms	comedy	green+brown+white	multi-panel faux-ad comparison	game screenshots within parody ads	1	small captions in each panel
+297	f1MkqYGD2qw	gameplay	green+brown+red	central large game-UI-looking label	game result sign	0	UI-like label rather than external headline
+298	RbOzoEzsvdk	technical	green+black+white	isolated colored blocks on grass	suspended-looking block assembly	1	top and bottom text
+299	TVsxyj0od9c	gameplay	dark red+gray+white	action POV screenshot	dark mob and fortress interior	1	episode label
+300	bQqeRkJWzIM	fandom parody	black+white+red	text and crossed-out avatar head	blurred phrase and prohibition symbol	1	large heading
+301	J9DtTMtKH5k	gameplay commentary	dark green+brown+white	close avatar holding bow	forest night scene	1	large white title
+302	-vZpELElkjE	technical	blue+gray+yellow	center isolated glass/block assembly	virtual chicken chamber and mechanical components	1	white title
+303	E2xVoFNqeck	gameplay	blue+brown+green+white	wide mansion perspective	large mansion and highlighted item	1	quantified headline episode label and arrow
+304	Lw1P4dKQa1E	fandom memes	gray+skin tones+black	central three-panel meme frame	face edits and caption	1	meme text
+305	lfUx73hsDmk	gameplay commentary	blue+gray+cyan+white	dynamic figure in open arena	block figure and projectile/effect shapes	1	white ironic caption
+306	vHdxcDdZ5Jg	fandom analysis	green+red+white+black	two avatars exchanging item	two characters with outlined silhouettes	1	series heading
+307	l2opytsrfDY	technical	blue+gold+red+white	split comparison	two different game spaces	1	large selection question
+308	8xZJi4oIb6Y	fandom analysis	tan+green+red+white	two upright avatars and one horizontal figure	grouped game characters on plain terrain	1	series heading
+309	JRdtm0SZBI8	gameplay	gray+blue+orange+red	native cave gameplay frame	cave/water boundary and HUD	1	red arrow, no-water text and episode label
+310	db73lug3AhY	fandom parody	tan+blue+red	center small avatar in crib-like environment	red prohibition symbol over figure	0	symbol only
+311	NhmX280C1hw	update review	dark red+teal+white	two large mob forms	update-themed game figures	1	version title
+312	Kggrs_JfgXM	gameplay	black+red+white	center chat-strip with arrow	source-game text and marker	1	white small headline pointing at row
+313	HmcO4PYlz_4	technical	blue+red+cyan	split two item icons	trident-like and diamond sword icons	0	less-than symbol only
+314	trnLZ8KViok	gameplay	brown+gray+red	split build screenshots	fenced area and enclosed structure	0	red arrow only
+315	11zNjxKw2VU	comedy	blue+green+black	center advertisement-like card	game icon and pricing/download interface	1	parody heading and pricing text
+316	S0U_Tg51fPU	fandom memes	brown+gray+white	three figures in meme scene	composited faces and labels	1	meme captions
+317	ONL41HcaV4Q	ranking	black+yellow+red	center outlined mob in game sign area	dark mob and zero-player UI-like text	0	game UI style only
+318	zhYl6no9X8M	technical	pale yellow+black+red	two silhouetted figures	unknown mob silhouette comparison	1	large VS
+319	V-KVdenZebI	technical	pale yellow+white+green	center overhead test arrangement	build test visual beneath text	1	large question
+320	RB2oAKYXVgg	comedy	white+blue+skin tones	center fictitious ad/comic panel	cartoon controller scene	1	embedded dialogue captions
+321	Y5zAM1v3ccI	channel analytics	white+gray+green+red	data table with overlaid channel card	highlighted row on metrics display	0	analytics UI text and oval marker only
+322	Siz2gm57Lks	gameplay commentary	multicolor+dark gray+green+red	chat collage overlay	game/competition message cards	1	large currency/rigged labels
+323	XOhBZz8vfcE	technical	blue+tan+gray+white	central avatar and many isolated redstone components	objects in controlled plane	1	two white headlines
+324	eUHC__2Vzvk	technical	pale yellow+black+white	center dark mob silhouette	test build and silhouetted actor	1	large separated title words
+325	02X9eFzJZbM	challenge	blue+brown+red	split terrain before/after	block explosion damage and item drops	0	dashed arrow only
+326	UKhOOUt3k7s	technical	black+red+green	center narrow UI-like strip	game role chance percentage	0	native-like metric text only
+327	4Cs1hI6Cptc	technical	pale blue+black+white	diagonal measured jumping path	alternating measurement blocks under headline	1	large multi-line question
+328	c_SXzhrrHnU	technical	brown+black+green	wooden room with outlined eye-edited mob	game chest/sign target	1	large top-left heading and question mark
+329	HZlO3K7DG1k	fandom memes	white+orange+blue	center meme panel with screenshot	cartoon scene and game-themed caption	1	meme captions
+330	7b-7uiBZ6AM	technical	gray+red+green	floating island blurred backdrop	large percent comparison and dashed arrow	1	quantitative labels
+331	aAm6PjCVwKE	technical	blue+gray+cyan+red	center measured gap diagram	three block marker pillars	1	white question and red distance label
+332	W0i5egUpAck	technical	brown+black+white	two silhouettes in test room	unknown mob forms near chest/sign	1	white series title
+333	EJdwc0SgOXI	channel commentary	white+gray+green	center comment-list screenshot	social comment interface	0	interface text only
+334	JrjRWZasxUk	gameplay commentary	green+blue+white	center avatar and wide landscape	player on elevated terrain	1	white heading
+335	HYEpnyzjhJw	technical	tan+white+gray+red	overhead schematic with tilted avatar	redstone components and line	1	two white guidebook titles
+336	XonpZvO0fe8	technical	gray+blue+orange	two characters in stone test room	trader and fox-like mob with thinking icon	0	native sign/icon only
+337	kcapTj_z6Pw	fandom memes	pale green+tan+black	two modeled character toys	mini block figures	0	no headline
+338	S1IvPWUUETE	gameplay commentary	tan+black+gray	center stylized multi-limb avatar	diagram parody on parchment	0	tiny decorative diagram text only
+339	rKJBnT8mV1s	tutorial	blue+green+cyan+white	POV facing armored player	game duel view	1	large two-line title
+340	D5KhLapGTCg	comedy	pink+orange+green	fictional profile card and game figure	animal profile parody and arrow	0	profile text only; arrow
+341	tU9-kgnqsrM	gameplay commentary	white+black	minimal text-only field	single word response	1	center text
+342	JDPuolKHYf8	technical	blue+tan+gray+white	avatar right of lineup	redstone circuit samples	1	two white guidebook titles
+343	yWzQBlgeiRs	technical challenge	blue+gray+tan+white	wide frontal test stage	block objects and host avatar	1	white title
+344	pRGFvYmfh8Q	fandom memes	white+red+blue	center cartoon character	red stylized creature	0	no headline
+345	07uC5G9XSsw	gameplay commentary	tan+gray	narrow game-chat strip	chat screenshot across blank area	0	native message only
+346	hFGQHyoGMh8	technical	blue+tan+gray+white	avatar and isolated mechanism row	comparison of piston-like objects	1	two white guidebook titles
+347	JOBujZyQyPw	comedy challenge	white+red+green	tier-scale chart	with achievement icons	1	scale endpoint labels and title
+348	kxRONW2Twgk	fandom memes	white+skin tones+brown	two media images side by side	photo of person with animal and cartoon figure	0	no headline
+349	IOd6u1_CvW8	gameplay commentary	green+blue+brown	two avatars in forest	one block avatar holding dirt blocks	0	no headline
+350	s6oAE1iXalA	comedy challenge	red+green+white	scale chart and large item icon	achievement comparison	1	large caption and endpoint labels
+351	CtqIGLQ1MnM	fandom memes	gray+red+tan	two illustrated figures and oversized objects	redstone-like item and egg	0	no headline
+352	SpdAQm3jtFY	technical	blue+gray+cyan	triple split gameplay	three PVP views and W/S/question labels	1	large control-key labels
+353	pW1kd8exTx4	fandom compilation	warm brown+white	center animal photograph	white pet on floor with caption	1	central white caption
+354	bFYiJY8QCNk	fandom memes	white+tan+black	center single avatar	multicolored combined character skin	0	no headline
+355	1MTH_Ei3xmw	channel giveaway	dark brown+red+white+yellow	text between branded icons	two cape-like symbols	1	large stacked event heading
+356	pYNYYHMVXXE	technical	tan+cyan+black+white	armored player and edge	duel screenshot over glass bridge	1	large question
+357	qQgIt6ap89U	technical	blue+tan+red+green	split schematic/machine comparison	block figure design into redstone mechanism	0	red arrow only
+358	E5j-6qAVSrY	comedy challenge	red+green+teal+white	tier-scale chart and item icon	achievement comparison	1	large caption and endpoint labels
+359	Tddf1WUaAEA	fandom memes	white+green+black	center distorted gameplay landscape	high-contrast town image	1	meme captions
+360	F5R6xfi6lIw	channel giveaway	gray+white+red+multicolor	floating comments across gameplay	selection/comment screenshots	0	interface text only
+361	JmmmKzZtUDM	gameplay	gray+brown+red+blue	collage of native chat over gameplay	congratulatory message strips	0	native-style messages only
+362	A88YmJfe-Uo	technical	brown+orange+white	downward storage screenshot	hidden chest locations with red rings	1	white quantified headline and rings
+363	eff9_p-jSzE	technical	blue+tan+green+red	isolated compact mechanism	visible block projectile trajectory and impact pit	0	visual trajectory/sequence only
+364	6zhki16kQR0	fandom parody	red+white+black	text over simplified face logo	white mustache-style graphic	1	large caption
+365	5eKIkJ5jlo4	fandom comparison	gray+black+yellow	three figures one silhouette	gray game characters and dark unknown	1	yellow question heading
+366	EzTzOGd4CPo	ranking	green+blue+black	central ranking podium	three ranked avatars, center silhouetted	0	podium numbers and native-like labels
+367	2HF7RQiQZQ0	gameplay	blue+gray+black	POV cave gameplay and disconnect menu	game-client interface over block view	0	native message only
+368	Uwacej5zpy0	fandom parody	white+brown+black	cartoon figure and speech bubble	illustrated character	1	speech-bubble caption
+369	2bqzSS30A_M	fandom memes	bright multicolor+black	center simplified pixel icon	distorted meme scene	1	large black captions
+370	Nx5951p9Bgk	comedy gameplay	brown+orange+green	POV view of burning block structure	game achievement-style UI and held item	0	native-style UI caption only
+371	76ekwKl38ro	comedy	dark blurred green+brown	minimal large central pixel text	game background	1	two headline lines
+372	9AOUNDe6iaw	fandom/music edit	blue+skin tones+black	photographic close subject	person making thumbs-up pose	0	no headline
+373	u00pLolYAFU	interactive	green+black+white	blurred game entity in field	unknown mob shape	1	white question
+374	Y-RdSX3ZM_I	fandom parody	gray+green+white	center avatar and speech bubble	block character	1	bubble caption
+375	Mo_EIrKzEpY	gameplay challenge	blue+green+red+orange	landscape and highlighted trajectory	curved arrows to distant objects	1	orange number headline
+376	xRtQ8ALNiaA	fandom memes	white+black+orange	minimal handdrawn illustration	goose and thought bubble with avatar head	0	no headline
+377	33HUpqGH9n0	gameplay	blue+green+cyan	native POV facing two armored characters	game duel scene with HUD and names	0	native nametags only
+378	CY3qGx-346g	fandom memes	gray+skin tones+white	photographic collage with mannequin-like face	altered face/pun image	1	white label
+379	YRg0uvWxzuk	fandom compilation	blue+green+multicolor	three repeated characters	three rainbow-clad avatars	1	white bottom title
+380	zXMElxTXjjM	fandom memes	blue+gray+black+red	character/photo composite	block body mannequin-like face	1	black caption
+381	yl5TteOUmq0	fandom comparison	blue+multicolor+white	group of many different costumes	skin lineup	1	white heading
+382	j6zrDxRe95g	fandom memes	white+red+brown	handdrawn sideways figure	illustrated character	1	black meme caption
+383	oecJxDLg_10	fandom analysis	dark brown+green+white	four aligned block avatars	Hermitcraft logo and cast	1	series branding
+384	jz4NKO-Jxqs	fandom memes	white+brown+black	two-panel cartoon/meme chart	same character in two scenarios	1	meme text
+385	8_dm-OyrnNc	fandom parody	black+brown+white	center smart speaker and split pixel-face	product-style parody	1	altered branding
+386	ZLiMU3_egBY	challenge	blue+green+cyan	native scene with outlined hint	armored avatar on island edge	1	large stacked restriction text
+387	PQEZU5jZ3xc	fandom comparison	blue+green+multicolor	row of varied skins	costumed creator avatars	1	white headline
+388	75POu1HF6Xg	channel history	multicolor+white+purple	collage of earlier thumbnails with cartoon figure	channel-history montage	1	white multi-line caption
+389	W1bOfQJcjzg	fandom memes	white+black+yellow	center cartoon face logo	mustache-style illustrated face	1	yellow name label
+390	l4dzDlGJXGo	fandom parody	white+gray+yellow	cartoon avatar and speech bubble	illustrated miner-like character	1	speech-bubble caption
+391	eBcPFPw2g1E	technical	white+blue+orange	three/four aligned comparison cards	game characters/items with speed metrics	1	quantified labels and detail
+392	JWivc_eIz0w	fandom memes	white+red+yellow	news-style two figure comparison	two character skins and equals symbol	1	news-parody captions
+393	fgaALf4MAwc	fandom comparison	blue+green+multicolor	row of character skins	several varied avatars	1	white heading
+394	Ogj4wVQQuEw	concept	green+orange+brown	overhead enclosed geometric area	hidden pool/house build	0	no headline
+395	0u7wAft4V7Q	fandom memes	green+multicolor+red	center album-style collage	mixed creator illustrations	1	short composited captions
+396	c9pUwappOxk	fandom comparison	white+cyan+gray	center chart screenshot	data bars behind title	1	large multi-line heading
+397	3_JwhW5TkN8	technical challenge	gray+green+red+yellow	cross-section bunker with arrow	multistory hidden build and avatar	1	white headline and red arrow
+398	oN6M80UAu5w	fandom memes	white+tan+brown	center handdrawn block-like bread face	simplified pun illustration	1	single-word large label
+399	iIod41RKur0	fandom memes	yellow+green+gray	two-panel comic collage	avatar face edits and chest scene	1	speech-bubble caption
+400	S_1vjOdr6Q4	fandom parody	white+skin tones+black	photo subject and speech bubble	unidentified person and comic caption	1	large bubble caption
+401	_2ucLNiJWVg	challenge	dark red+black+blue+green	split dimension/action composition	two opposing avatar groups across portal-like boundary	0	no headline
+402	0wsY-isIEvM	fandom memes	red+magenta+white	filtered gameplay with inset	bright red environment and small avatar insert	1	meme caption
+403	RdXiqkVnTqI	fandom comparison	dark+multicolor+white	row of character skins	five different avatars	1	white heading
+404	_mKtCfaGqk8	challenge	blue+green+red+white	wide obstacle course with avatars	parallel runners in game arena	1	large lap number
+405	LdadVQauqPI	fandom memes	white+tan+teal	center comic panel	block-head overlay cartoon	1	meme captions
+406	xX_XnUAdnsU	fandom comparison	green+multicolor+white	row of character skins	multiple costumes	1	white heading
+407	ctoZQGSQcFk	challenge	gray+green+cyan	cross-section of block room	several aligned players in/around trapped area	0	no headline
+408	8h8p3o45-rg	fandom memes	white+gold+red	center TV-like still	two costumed figures	1	meme captions
+409	ixamIYgUQrk	fandom parody	black+brown+purple	center smart speaker with block head	product-style parody	1	altered branding
+410	AHawodd8GeU	challenge	green+brown+gray+cyan	cross-section of terrain	players at different heights above/inside/below dirt	0	no headline
+411	gMwkmCNCXMY	fandom memes	white+brown+gray	two-panel picture meme	edited face and caption strips	1	meme captions
+412	vFHeZRwA45A	fandom comparison	yellow+green+multicolor	row of varied costume skins	seven-looking avatars	1	white heading
+413	IudOqHgXu6M	challenge	gray+tan+red+cyan	frontal cross-section	avatars flanking central trap construction and below	0	no headline
+414	zlotc9vOLTU	fandom memes	white+black+multicolor	two face crops under headline	two character faces	1	meme caption
+415	hVlMpM6kg3A	fandom commentary	white+green+tan+red	collage of social cards with cartoon pair	fan accounts and creator illustration	1	prominent embedded caption
+416	J9Bajsrx9wk	challenge	red+teal+purple+gray	split environments	two dimensions with floating world-type UI labels	1	added UI-styled labels
+417	xqnqppo-nkg	fandom memes	white+black+multicolor	three avatars with photographic-style heads	edited skins on plain backdrop	1	meme caption
+418	ukUTpZFekIs	fandom commentary	dark cyan+white+gray	collage with foreground avatar pointing	channel/profile-like screenshot	0	interface text only
+419	3N7jHzv5Ov8	challenge	gray+orange+multicolor	parallel row of isolated players	five separated lanes over lava	0	no added headline

@@ -1,0 +1,1021 @@
+{
+  "scope": "Current ordered public thumbnails, title-label proxies, rounded lifetime views and relative ages. Not issuance-day thumbnail/CTR, causal effect, or temporal trend after controlling subscriber scale. Matched sample is deterministic local metadata only, no causal interpretation; many distinct ages/genres never matched. Live separate.",
+  "source_sha256": {
+    "CATALOGUE_ALL540_PER_VIDEO_LABELS.jsonl": "593368a117748a2366cb75231692375015d74c8d1156d7b3510d60162067fa51",
+    "THUMBNAIL_COVERAGE_540.tsv": "f2dd6eec1d2ba8eb06b2a7337667b5c328e483812ffcacb353b5417424dc4ca2"
+  },
+  "all_videos_539": {
+    "true": {
+      "n": 390,
+      "median_approx_lifetime_views": 4000.0,
+      "median_approx_duration_s": 605.5
+    },
+    "false": {
+      "n": 149,
+      "median_approx_lifetime_views": 30000,
+      "median_approx_duration_s": 746
+    }
+  },
+  "rank_bands": {
+    "1-60": {
+      "true": {
+        "n": 24,
+        "median_approx_lifetime_views": 2450000.0,
+        "median_approx_duration_s": 849.5
+      },
+      "false": {
+        "n": 36,
+        "median_approx_lifetime_views": 4300000.0,
+        "median_approx_duration_s": 1410.0
+      }
+    },
+    "61-120": {
+      "true": {
+        "n": 29,
+        "median_approx_lifetime_views": 574000,
+        "median_approx_duration_s": 725
+      },
+      "false": {
+        "n": 31,
+        "median_approx_lifetime_views": 806000,
+        "median_approx_duration_s": 816
+      }
+    },
+    "121-180": {
+      "true": {
+        "n": 44,
+        "median_approx_lifetime_views": 20500.0,
+        "median_approx_duration_s": 710.0
+      },
+      "false": {
+        "n": 16,
+        "median_approx_lifetime_views": 7300.0,
+        "median_approx_duration_s": 721.5
+      }
+    },
+    "181-240": {
+      "true": {
+        "n": 41,
+        "median_approx_lifetime_views": 7000,
+        "median_approx_duration_s": 638
+      },
+      "false": {
+        "n": 19,
+        "median_approx_lifetime_views": 4000,
+        "median_approx_duration_s": 585
+      }
+    },
+    "241-300": {
+      "true": {
+        "n": 41,
+        "median_approx_lifetime_views": 3800,
+        "median_approx_duration_s": 609
+      },
+      "false": {
+        "n": 19,
+        "median_approx_lifetime_views": 1200,
+        "median_approx_duration_s": 421
+      }
+    },
+    "301-360": {
+      "true": {
+        "n": 48,
+        "median_approx_lifetime_views": 1016.0,
+        "median_approx_duration_s": 692.5
+      },
+      "false": {
+        "n": 12,
+        "median_approx_lifetime_views": 2000.0,
+        "median_approx_duration_s": 410.5
+      }
+    },
+    "361-420": {
+      "true": {
+        "n": 53,
+        "median_approx_lifetime_views": 866,
+        "median_approx_duration_s": 639
+      },
+      "false": {
+        "n": 7,
+        "median_approx_lifetime_views": 1000,
+        "median_approx_duration_s": 606
+      }
+    },
+    "421-480": {
+      "true": {
+        "n": 53,
+        "median_approx_lifetime_views": 3100,
+        "median_approx_duration_s": 269
+      },
+      "false": {
+        "n": 7,
+        "median_approx_lifetime_views": 7000,
+        "median_approx_duration_s": 590
+      }
+    },
+    "481-539": {
+      "true": {
+        "n": 57,
+        "median_approx_lifetime_views": 2200,
+        "median_approx_duration_s": 353
+      },
+      "false": {
+        "n": 2,
+        "median_approx_lifetime_views": 2400.0,
+        "median_approx_duration_s": 374.5
+      }
+    }
+  },
+  "eras": {
+    "bridge_25_60": {
+      "true": {
+        "n": 22,
+        "median_approx_lifetime_views": 2450000.0,
+        "median_approx_duration_s": 831.0
+      },
+      "false": {
+        "n": 14,
+        "median_approx_lifetime_views": 1900000.0,
+        "median_approx_duration_s": 881.5
+      }
+    },
+    "challenge_101_180": {
+      "true": {
+        "n": 56,
+        "median_approx_lifetime_views": 25000.0,
+        "median_approx_duration_s": 722.0
+      },
+      "false": {
+        "n": 24,
+        "median_approx_lifetime_views": 22000.0,
+        "median_approx_duration_s": 762.0
+      }
+    },
+    "early_181_300": {
+      "true": {
+        "n": 82,
+        "median_approx_lifetime_views": 4600.0,
+        "median_approx_duration_s": 624.5
+      },
+      "false": {
+        "n": 38,
+        "median_approx_lifetime_views": 2400.0,
+        "median_approx_duration_s": 471.5
+      }
+    },
+    "foundations_301_539": {
+      "true": {
+        "n": 211,
+        "median_approx_lifetime_views": 1500,
+        "median_approx_duration_s": 490
+      },
+      "false": {
+        "n": 28,
+        "median_approx_lifetime_views": 1850.0,
+        "median_approx_duration_s": 486.0
+      }
+    },
+    "modern_1_24": {
+      "true": {
+        "n": 2,
+        "median_approx_lifetime_views": 2450000.0,
+        "median_approx_duration_s": 1770.0
+      },
+      "false": {
+        "n": 22,
+        "median_approx_lifetime_views": 5550000.0,
+        "median_approx_duration_s": 1860.0
+      }
+    },
+    "vsauce_61_100": {
+      "true": {
+        "n": 17,
+        "median_approx_lifetime_views": 891000,
+        "median_approx_duration_s": 766
+      },
+      "false": {
+        "n": 23,
+        "median_approx_lifetime_views": 1500000,
+        "median_approx_duration_s": 816
+      }
+    }
+  },
+  "overlapping_title_label_groups": {
+    "challenge_test": {
+      "true": {
+        "n": 20,
+        "median_approx_lifetime_views": 9600.0,
+        "median_approx_duration_s": 683.0
+      },
+      "false": {
+        "n": 23,
+        "median_approx_lifetime_views": 655000,
+        "median_approx_duration_s": 1320
+      }
+    },
+    "creator_self_reflection": {
+      "true": {
+        "n": 24,
+        "median_approx_lifetime_views": 1650.0,
+        "median_approx_duration_s": 491.5
+      },
+      "false": {
+        "n": 5,
+        "median_approx_lifetime_views": 3300,
+        "median_approx_duration_s": 423
+      }
+    },
+    "curated_list": {
+      "true": {
+        "n": 56,
+        "median_approx_lifetime_views": 26000.0,
+        "median_approx_duration_s": 665.0
+      },
+      "false": {
+        "n": 16,
+        "median_approx_lifetime_views": 11500.0,
+        "median_approx_duration_s": 689.0
+      }
+    },
+    "hermitcraft": {
+      "true": {
+        "n": 118,
+        "median_approx_lifetime_views": 10000.0,
+        "median_approx_duration_s": 368.5
+      },
+      "false": {
+        "n": 11,
+        "median_approx_lifetime_views": 12000,
+        "median_approx_duration_s": 470
+      }
+    },
+    "music_related_title_only": {
+      "true": {
+        "n": 2,
+        "median_approx_lifetime_views": 8950.0,
+        "median_approx_duration_s": 92.5
+      },
+      "false": {
+        "n": 1,
+        "median_approx_lifetime_views": 1600,
+        "median_approx_duration_s": 101
+      }
+    },
+    "mystery_horror": {
+      "true": {
+        "n": 7,
+        "median_approx_lifetime_views": 1900000,
+        "median_approx_duration_s": 900
+      },
+      "false": {
+        "n": 25,
+        "median_approx_lifetime_views": 5000000,
+        "median_approx_duration_s": 1620
+      }
+    },
+    "pvp_minigames": {
+      "true": {
+        "n": 50,
+        "median_approx_lifetime_views": 1450.0,
+        "median_approx_duration_s": 526.5
+      },
+      "false": {
+        "n": 28,
+        "median_approx_lifetime_views": 2000.0,
+        "median_approx_duration_s": 520.5
+      }
+    },
+    "quantified_question": {
+      "true": {
+        "n": 40,
+        "median_approx_lifetime_views": 9850.0,
+        "median_approx_duration_s": 358.0
+      },
+      "false": {
+        "n": 15,
+        "median_approx_lifetime_views": 574000,
+        "median_approx_duration_s": 782
+      }
+    },
+    "series_logcraft": {
+      "true": {
+        "n": 47,
+        "median_approx_lifetime_views": 688,
+        "median_approx_duration_s": 748
+      },
+      "false": {
+        "n": 9,
+        "median_approx_lifetime_views": 1000,
+        "median_approx_duration_s": 617
+      }
+    },
+    "tutorial_technical": {
+      "true": {
+        "n": 59,
+        "median_approx_lifetime_views": 1900,
+        "median_approx_duration_s": 607
+      },
+      "false": {
+        "n": 9,
+        "median_approx_lifetime_views": 5500,
+        "median_approx_duration_s": 590
+      }
+    }
+  },
+  "matched": {
+    "pairs": 62,
+    "median_no_text_over_text_ratio": 1.1110497558707277,
+    "no_text_higher": 33,
+    "same": 1,
+    "text_higher": 28,
+    "records": [
+      {
+        "no_text_id": "BUPd3Qqfc1A",
+        "text_id": "9sMV5edAZPs",
+        "no_text_rank": 11,
+        "text_rank": 7,
+        "age_label": "1y ago",
+        "common_labels": [
+          "challenge_test"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 1.3571428571428572
+      },
+      {
+        "no_text_id": "oOqDCfPZhIc",
+        "text_id": "1Sf437NKUPs",
+        "no_text_rank": 23,
+        "text_rank": 15,
+        "age_label": "2y ago",
+        "common_labels": [
+          "challenge_test"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.34285714285714286
+      },
+      {
+        "no_text_id": "vK7_UvzKFC4",
+        "text_id": "v8W8OtCDm0Q",
+        "no_text_rank": 35,
+        "text_rank": 40,
+        "age_label": "4y ago",
+        "common_labels": [
+          "mystery_horror"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.8205128205128205
+      },
+      {
+        "no_text_id": "7xvwB2keXmI",
+        "text_id": "HSnajSNvUOM",
+        "no_text_rank": 52,
+        "text_rank": 50,
+        "age_label": "5y ago",
+        "common_labels": [
+          "curated_list"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.34
+      },
+      {
+        "no_text_id": "p32SFEmQ6eU",
+        "text_id": "AbfVDcZwNnU",
+        "no_text_rank": 54,
+        "text_rank": 58,
+        "age_label": "5y ago",
+        "common_labels": [
+          "quantified_question"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 1.1093544137022397
+      },
+      {
+        "no_text_id": "gHmWp1efepg",
+        "text_id": "1C8PKsAZ4Bw",
+        "no_text_rank": 67,
+        "text_rank": 68,
+        "age_label": "5y ago",
+        "common_labels": [
+          "quantified_question"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 1.3
+      },
+      {
+        "no_text_id": "wL29zuHt4CU",
+        "text_id": "a0lVCqAVrGw",
+        "no_text_rank": 72,
+        "text_rank": 71,
+        "age_label": "5y ago",
+        "common_labels": [
+          "quantified_question"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 2.356902356902357
+      },
+      {
+        "no_text_id": "Y225lroIKoY",
+        "text_id": "6A3Tp-O392M",
+        "no_text_rank": 78,
+        "text_rank": 77,
+        "age_label": "5y ago",
+        "common_labels": [
+          "quantified_question"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.179375
+      },
+      {
+        "no_text_id": "hc4phBmksms",
+        "text_id": "r2SeZwH7KE4",
+        "no_text_rank": 79,
+        "text_rank": 75,
+        "age_label": "5y ago",
+        "common_labels": [
+          "quantified_question"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.1791111111111111
+      },
+      {
+        "no_text_id": "4f5M1fHxRrQ",
+        "text_id": "836B1J_gkl4",
+        "no_text_rank": 84,
+        "text_rank": 90,
+        "age_label": "6y ago",
+        "common_labels": [
+          "mystery_horror"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 1.3333333333333333
+      },
+      {
+        "no_text_id": "ua3YotfDqQw",
+        "text_id": "LHcATLp480s",
+        "no_text_rank": 88,
+        "text_rank": 100,
+        "age_label": "6y ago",
+        "common_labels": [
+          "mystery_horror"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 2.5466893039049237
+      },
+      {
+        "no_text_id": "KWDMsohE2wE",
+        "text_id": "UO1sL66fqoM",
+        "no_text_rank": 101,
+        "text_rank": 115,
+        "age_label": "6y ago",
+        "common_labels": [
+          "curated_list"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 26.52
+      },
+      {
+        "no_text_id": "EYTfSCT4NaY",
+        "text_id": "z3Dv3Q2BrO4",
+        "no_text_rank": 111,
+        "text_rank": 118,
+        "age_label": "6y ago",
+        "common_labels": [
+          "hermitcraft"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 4.75
+      },
+      {
+        "no_text_id": "_NEgXl4dzb4",
+        "text_id": "NpVBeG2fv8Y",
+        "no_text_rank": 113,
+        "text_rank": 109,
+        "age_label": "6y ago",
+        "common_labels": [
+          "challenge_test"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.7647058823529411
+      },
+      {
+        "no_text_id": "E3zNzD6Ar2o",
+        "text_id": "_mKtCfaGqk8",
+        "no_text_rank": 116,
+        "text_rank": 136,
+        "age_label": "6y ago",
+        "common_labels": [
+          "challenge_test"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 7.5
+      },
+      {
+        "no_text_id": "ctoZQGSQcFk",
+        "text_id": "J9Bajsrx9wk",
+        "no_text_rank": 133,
+        "text_rank": 124,
+        "age_label": "6y ago",
+        "common_labels": [
+          "challenge_test"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 2.1688741721854305
+      },
+      {
+        "no_text_id": "33HUpqGH9n0",
+        "text_id": "ZLiMU3_egBY",
+        "no_text_rank": 163,
+        "text_rank": 154,
+        "age_label": "6y ago",
+        "common_labels": [
+          "pvp_minigames"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.5
+      },
+      {
+        "no_text_id": "xRtQ8ALNiaA",
+        "text_id": "Y-RdSX3ZM_I",
+        "no_text_rank": 164,
+        "text_rank": 166,
+        "age_label": "6y ago",
+        "common_labels": [
+          "curated_list",
+          "hermitcraft"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.1171875
+      },
+      {
+        "no_text_id": "9AOUNDe6iaw",
+        "text_id": "Uwacej5zpy0",
+        "no_text_rank": 168,
+        "text_rank": 172,
+        "age_label": "6y ago",
+        "common_labels": [
+          "hermitcraft"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.01090909090909091
+      },
+      {
+        "no_text_id": "EzTzOGd4CPo",
+        "text_id": "2bqzSS30A_M",
+        "no_text_rank": 174,
+        "text_rank": 171,
+        "age_label": "6y ago",
+        "common_labels": [
+          "curated_list"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.7738095238095238
+      },
+      {
+        "no_text_id": "eff9_p-jSzE",
+        "text_id": "A88YmJfe-Uo",
+        "no_text_rank": 177,
+        "text_rank": 178,
+        "age_label": "7y ago",
+        "common_labels": [
+          "curated_list"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 4.176470588235294
+      },
+      {
+        "no_text_id": "bFYiJY8QCNk",
+        "text_id": "Tddf1WUaAEA",
+        "no_text_rank": 186,
+        "text_rank": 181,
+        "age_label": "7y ago",
+        "common_labels": [
+          "curated_list",
+          "hermitcraft"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 1.4324324324324325
+      },
+      {
+        "no_text_id": "CtqIGLQ1MnM",
+        "text_id": "yWzQBlgeiRs",
+        "no_text_rank": 189,
+        "text_rank": 197,
+        "age_label": "7y ago",
+        "common_labels": [
+          "hermitcraft"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 2.142857142857143
+      },
+      {
+        "no_text_id": "kxRONW2Twgk",
+        "text_id": "HZlO3K7DG1k",
+        "no_text_rank": 192,
+        "text_rank": 211,
+        "age_label": "7y ago",
+        "common_labels": [
+          "curated_list",
+          "hermitcraft"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.6111111111111112
+      },
+      {
+        "no_text_id": "07uC5G9XSsw",
+        "text_id": "tU9-kgnqsrM",
+        "no_text_rank": 195,
+        "text_rank": 199,
+        "age_label": "7y ago",
+        "common_labels": [
+          "pvp_minigames"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 1.1764705882352942
+      },
+      {
+        "no_text_id": "pRGFvYmfh8Q",
+        "text_id": "S0U_Tg51fPU",
+        "no_text_rank": 196,
+        "text_rank": 224,
+        "age_label": "7y ago",
+        "common_labels": [
+          "curated_list",
+          "hermitcraft"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.05641025641025641
+      },
+      {
+        "no_text_id": "S1IvPWUUETE",
+        "text_id": "rKJBnT8mV1s",
+        "no_text_rank": 202,
+        "text_rank": 201,
+        "age_label": "7y ago",
+        "common_labels": [
+          "pvp_minigames"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.021164021164021163
+      },
+      {
+        "no_text_id": "XonpZvO0fe8",
+        "text_id": "c_SXzhrrHnU",
+        "no_text_rank": 204,
+        "text_rank": 212,
+        "age_label": "7y ago",
+        "common_labels": [
+          "challenge_test"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.5833333333333334
+      },
+      {
+        "no_text_id": "UKhOOUt3k7s",
+        "text_id": "pYNYYHMVXXE",
+        "no_text_rank": 214,
+        "text_rank": 184,
+        "age_label": "7y ago",
+        "common_labels": [
+          "pvp_minigames"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 1.1702127659574468
+      },
+      {
+        "no_text_id": "ONL41HcaV4Q",
+        "text_id": "Kggrs_JfgXM",
+        "no_text_rank": 223,
+        "text_rank": 228,
+        "age_label": "7y ago",
+        "common_labels": [
+          "pvp_minigames"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 1.1666666666666667
+      },
+      {
+        "no_text_id": "db73lug3AhY",
+        "text_id": "bQqeRkJWzIM",
+        "no_text_rank": 230,
+        "text_rank": 240,
+        "age_label": "7y ago",
+        "common_labels": [
+          "hermitcraft"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.625
+      },
+      {
+        "no_text_id": "5UfYvOvEJlA",
+        "text_id": "zUJFqpJnGA8",
+        "no_text_rank": 252,
+        "text_rank": 265,
+        "age_label": "7y ago",
+        "common_labels": [
+          "pvp_minigames"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.886
+      },
+      {
+        "no_text_id": "6nEJmc3Hf8g",
+        "text_id": "d4sv-YblCYU",
+        "no_text_rank": 253,
+        "text_rank": 277,
+        "age_label": "7y ago",
+        "common_labels": [
+          "series_logcraft"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 2.3411371237458196
+      },
+      {
+        "no_text_id": "bMeeNiyXTJI",
+        "text_id": "0zvTn7FB4Ck",
+        "no_text_rank": 258,
+        "text_rank": 280,
+        "age_label": "7y ago",
+        "common_labels": [
+          "pvp_minigames"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.0010341176470588236
+      },
+      {
+        "no_text_id": "Nr9nJd-QP90",
+        "text_id": "0o5I9susADk",
+        "no_text_rank": 270,
+        "text_rank": 291,
+        "age_label": "7y ago",
+        "common_labels": [
+          "series_logcraft"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 1.0
+      },
+      {
+        "no_text_id": "4gtq9cfXnAk",
+        "text_id": "Mgdo3v1qDkc",
+        "no_text_rank": 274,
+        "text_rank": 289,
+        "age_label": "7y ago",
+        "common_labels": [
+          "pvp_minigames"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.5
+      },
+      {
+        "no_text_id": "heallnjvTFQ",
+        "text_id": "gP4jncpmDcc",
+        "no_text_rank": 276,
+        "text_rank": 254,
+        "age_label": "7y ago",
+        "common_labels": [
+          "challenge_test"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.7352941176470589
+      },
+      {
+        "no_text_id": "39h_DrWZ1n4",
+        "text_id": "ATHn3uQHO8g",
+        "no_text_rank": 283,
+        "text_rank": 295,
+        "age_label": "7y ago",
+        "common_labels": [
+          "series_logcraft"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 1.3770992366412214
+      },
+      {
+        "no_text_id": "KynUj4AYcoU",
+        "text_id": "xxcFG6NLjE0",
+        "no_text_rank": 285,
+        "text_rank": 286,
+        "age_label": "7y ago",
+        "common_labels": [
+          "hermitcraft"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.00875
+      },
+      {
+        "no_text_id": "c-ELOs6mrI4",
+        "text_id": "u9wdPO2-BTQ",
+        "no_text_rank": 287,
+        "text_rank": 298,
+        "age_label": "7y ago",
+        "common_labels": [
+          "series_logcraft"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 3.0998851894374284
+      },
+      {
+        "no_text_id": "h68WufObOWU",
+        "text_id": "lXndUEw-Rfs",
+        "no_text_rank": 297,
+        "text_rank": 293,
+        "age_label": "7y ago",
+        "common_labels": [
+          "creator_self_reflection"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 1.5384615384615385
+      },
+      {
+        "no_text_id": "N2tgS2GqGY0",
+        "text_id": "nSeLHGlVMqk",
+        "no_text_rank": 303,
+        "text_rank": 330,
+        "age_label": "7y ago",
+        "common_labels": [
+          "curated_list"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 27.272727272727273
+      },
+      {
+        "no_text_id": "ZVquqzvOkog",
+        "text_id": "yStxmhuGolY",
+        "no_text_rank": 316,
+        "text_rank": 319,
+        "age_label": "7y ago",
+        "common_labels": [
+          "pvp_minigames"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.8970588235294118
+      },
+      {
+        "no_text_id": "7pJj0qQo9zk",
+        "text_id": "-1lz8xRH0QA",
+        "no_text_rank": 317,
+        "text_rank": 313,
+        "age_label": "7y ago",
+        "common_labels": [
+          "pvp_minigames"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 2.1922428330522767
+      },
+      {
+        "no_text_id": "KmneeFqvYK0",
+        "text_id": "J03W0E4aBFQ",
+        "no_text_rank": 324,
+        "text_rank": 323,
+        "age_label": "7y ago",
+        "common_labels": [
+          "creator_self_reflection"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 5.4635761589403975
+      },
+      {
+        "no_text_id": "MJ0sfUepBYA",
+        "text_id": "zzEbMTfF3ls",
+        "no_text_rank": 337,
+        "text_rank": 340,
+        "age_label": "7y ago",
+        "common_labels": [
+          "pvp_minigames"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.06
+      },
+      {
+        "no_text_id": "84u1rkPGrFQ",
+        "text_id": "ujHOHeI7qzc",
+        "no_text_rank": 344,
+        "text_rank": 343,
+        "age_label": "7y ago",
+        "common_labels": [
+          "series_logcraft"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 1.0592216582064298
+      },
+      {
+        "no_text_id": "Nv5k-_RPkRY",
+        "text_id": "HSu4FcMq3s0",
+        "no_text_rank": 353,
+        "text_rank": 357,
+        "age_label": "7y ago",
+        "common_labels": [
+          "pvp_minigames"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.35764705882352943
+      },
+      {
+        "no_text_id": "BlTYGiTaa2g",
+        "text_id": "nSzVeCkNDco",
+        "no_text_rank": 367,
+        "text_rank": 370,
+        "age_label": "7y ago",
+        "common_labels": [
+          "pvp_minigames"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 1.1127450980392157
+      },
+      {
+        "no_text_id": "Ts2r0sIcVY4",
+        "text_id": "yOa1Wga6ZJg",
+        "no_text_rank": 368,
+        "text_rank": 362,
+        "age_label": "7y ago",
+        "common_labels": [
+          "pvp_minigames"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.43357142857142855
+      },
+      {
+        "no_text_id": "eC9ZV_dug28",
+        "text_id": "YvAeu9KSSLg",
+        "no_text_rank": 380,
+        "text_rank": 381,
+        "age_label": "7y ago",
+        "common_labels": [
+          "series_logcraft",
+          "tutorial_technical"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 1.6778523489932886
+      },
+      {
+        "no_text_id": "P3R8jxGBU_s",
+        "text_id": "xG6IaWoI6M8",
+        "no_text_rank": 393,
+        "text_rank": 389,
+        "age_label": "7y ago",
+        "common_labels": [
+          "series_logcraft"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 1.951219512195122
+      },
+      {
+        "no_text_id": "7W8fq3vlTHg",
+        "text_id": "6KTXbvPhtVE",
+        "no_text_rank": 401,
+        "text_rank": 406,
+        "age_label": "8y ago",
+        "common_labels": [
+          "tutorial_technical"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 1.232945091514143
+      },
+      {
+        "no_text_id": "UjXQqCDfSKM",
+        "text_id": "uAxDlevTk_A",
+        "no_text_rank": 423,
+        "text_rank": 402,
+        "age_label": "8y ago",
+        "common_labels": [
+          "creator_self_reflection"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 4.5625
+      },
+      {
+        "no_text_id": "GLxZH9ABPwA",
+        "text_id": "jrKTUmQ9vwo",
+        "no_text_rank": 426,
+        "text_rank": 425,
+        "age_label": "8y ago",
+        "common_labels": [
+          "series_logcraft"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 1.5454545454545454
+      },
+      {
+        "no_text_id": "pGtVEvVSquI",
+        "text_id": "avIBDvKUCTw",
+        "no_text_rank": 436,
+        "text_rank": 438,
+        "age_label": "8y ago",
+        "common_labels": [
+          "pvp_minigames"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 1.1666666666666667
+      },
+      {
+        "no_text_id": "J2eumVDDx7I",
+        "text_id": "YcZLLCDjByU",
+        "no_text_rank": 437,
+        "text_rank": 441,
+        "age_label": "8y ago",
+        "common_labels": [
+          "tutorial_technical"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.9545454545454546
+      },
+      {
+        "no_text_id": "b_7AZG6TBdA",
+        "text_id": "b8nQTr9Me6M",
+        "no_text_rank": 449,
+        "text_rank": 431,
+        "age_label": "8y ago",
+        "common_labels": [
+          "pvp_minigames"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.6054545454545455
+      },
+      {
+        "no_text_id": "hKJVMDm2Yns",
+        "text_id": "I2tMTETxe3A",
+        "no_text_rank": 453,
+        "text_rank": 457,
+        "age_label": "8y ago",
+        "common_labels": [
+          "hermitcraft"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 20.666666666666668
+      },
+      {
+        "no_text_id": "kOrukeLNw9o",
+        "text_id": "i32OWFJf_XY",
+        "no_text_rank": 464,
+        "text_rank": 471,
+        "age_label": "8y ago",
+        "common_labels": [
+          "tutorial_technical"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 3.5
+      },
+      {
+        "no_text_id": "1hwMswSz6YQ",
+        "text_id": "M1jTcYUCZSQ",
+        "no_text_rank": 482,
+        "text_rank": 481,
+        "age_label": "8y ago",
+        "common_labels": [
+          "quantified_question"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.5263157894736842
+      },
+      {
+        "no_text_id": "MEKcxCrbk9M",
+        "text_id": "aIL5hCU5fvk",
+        "no_text_rank": 491,
+        "text_rank": 472,
+        "age_label": "8y ago",
+        "common_labels": [
+          "curated_list"
+        ],
+        "approx_lifetime_view_ratio_no_text_over_text": 0.45161290322580644
+      }
+    ]
+  }
+}

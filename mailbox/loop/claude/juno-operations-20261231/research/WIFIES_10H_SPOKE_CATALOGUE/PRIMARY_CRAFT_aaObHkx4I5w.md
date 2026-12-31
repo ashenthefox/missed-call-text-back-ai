@@ -1,0 +1,7 @@
+# aaObHkx4I5w — oldest rank56, exact numerical title versus observed claim
+https://www.youtube.com/watch?v=aaObHkx4I5w — Jun16 2023, native expanded 1,053,557 views. Full direct 78 cues 0:00–10:14, 1,852 mixed whitespace tokens, zero pure-marker cues. No AV. Batch2.
+- 0:00–1:24 reports a single player's health going20 hearts to0 and other player citing replay footage. Exact title990,000 damage not confirmed by any cumulative damage ledger or shown measurement in spoken captions. Do not equate nominal effect strength with applied damage.
+- 1:24–3:23 negotiation shifts from threatened exposure to provisional alliance, upcoming event23 days and five trials. Knowledge is controlled; third parties' reactions are separate from proven intent. Avoid withholding stakes from actual collaborators.
+- 4:21–5:46 proposed challenge interrupted by narrator's own unexpected game data-size login problem; seeks explicit server-owner help and reports recovery. No server admin procedure reproduced or recommended. This is real claimed limitation despite character power.
+- 6:09–8:16 authored folklore challenge and repeated attempt, participant succeeds despite expectation. Some labels are garbled and numbering uncertain. Music-related speech at8:24–8:41 not analyzed or reproduced; no audio claim.
+- 9:19–10:14 phase1 of3 said to end, participant recruited, further consequences deferred. Ashen: control precise quantified outcome, give independent observer ability to challenge evidence, retain surprising user success and distinguish real game-system limits from fiction.

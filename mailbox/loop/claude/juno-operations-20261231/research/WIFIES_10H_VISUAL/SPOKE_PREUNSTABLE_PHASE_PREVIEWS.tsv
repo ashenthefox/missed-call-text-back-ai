@@ -1,0 +1,42 @@
+video_id	time	duration_s	chapter_observed	phase	visual_mode	visual_observation	scope
+-cqUL2gQ79I	0:20	1232	Most replayed	opening	unresolved	Gray blank tile, no verified scene	invalid visual observation
+-cqUL2gQ79I	10:12	1232	Pre-launch preparation	midpoint	unresolved	White blank tile, no verified scene	invalid visual observation
+-cqUL2gQ79I	20:19	1232	Moon exploration	ending	unresolved	Near-black tile with indistinct faint mark; no scene verified	invalid visual observation
+-cqUL2gQ79I	0:29	1232	Most replayed	opening	unresolved	Black preview rectangle; no verified scene	invalid visual observation
+-cqUL2gQ79I	10:37	1232	Pre-launch preparation	midpoint	POV_or_HUD	Gray cave with diagonal bright lava pool, held block/HUD and Day 15 overlay	coarse native timeline preview; chapter is native, actual challenge duration not assumed
+-cqUL2gQ79I	19:48	1232	Moon exploration	ending	unresolved	Dark brown field without discernible features	invalid visual observation
+-cqUL2gQ79I	1:02	1232	Beginning the apocalypse	early	external_graphic_or_document	Brown outdoor terrain with distant building and centered white dialog-like rectangle	coarse native timeline preview; exact text illegible
+-cqUL2gQ79I	19:20	1232	Moon exploration	late	POV_or_HUD	Downward ray-like view of gray cratered terrain with a plant/carrot-like held item and Day 24 overlay	coarse native timeline preview; does not establish Day 100
+KoS_uLXG0nc	0:04	1790	No visible chapter	opening	unresolved	Near-black preview, exact scene unverified	invalid visual observation
+KoS_uLXG0nc	1:30	1790	The failed mission	early	POV_or_HUD	Dense burst of bright orange/white game particles in gray block environment, lower-left text/status overlay	coarse native timeline preview; cause not inferred
+KoS_uLXG0nc	14:21	1790	First lunar arrival	midpoint	POV_or_HUD	Very dim tall purple-gray interior with faint HUD and small day overlay	coarse native timeline preview; day number unreadable
+KoS_uLXG0nc	28:46	1790	Establishing the space stati...	late	POV_or_HUD	Avatar in compact brightly lit gray room with crafting/storage blocks and blue floor/water-like area, day overlay	coarse native timeline preview; outcome not inferred
+QJQGv2wPHQk	0:30	865	The 100-day challenge	opening	alternate_game_view	Warm nearby figures or mobs in wooden interior with cobblestone pillar; HUD unclear	coarse native seek preview; actor details uncertain
+QJQGv2wPHQk	7:08	865	Defending the base	midpoint	unresolved	Solid white rectangle	invalid visual observation
+QJQGv2wPHQk	13:55	865	Final attack and conclusion	ending	unresolved	Solid white rectangle	invalid visual observation
+QJQGv2wPHQk	6:52	865	Defending the base	midpoint	POV_or_HUD	Downward view beside chest/block structure and red-striped vertical boundary, HUD/chat and blue region beyond	coarse native seek preview; no mechanics inferred
+QJQGv2wPHQk	13:35	865	Most replayed	late	POV_or_HUD	Downward camera in crowded gray-purple block structures with water, HUD and subscriber overlay	coarse native seek preview; no final winner inferred
+k-u5ewHIutI	1:04	2000	Rise of civilizations	early	POV_or_HUD	Green field, white clustered objects, forest framing and bright held item, chat overlay	coarse native seek preview
+k-u5ewHIutI	16:34	2000	Aftermath and pirates	midpoint	alternate_game_view	Broad pale riverside/sand strip, rising dirt banks and tall greenery, little visible UI	coarse native seek preview; location not established
+k-u5ewHIutI	32:07	2000	Day 100 finalization	late	POV_or_HUD	High angle over bright geometrically patterned circular plaza with central beacon and clustered players, chat and HUD	coarse native seek preview; chapter label does not prove duration/outcome
+hSr0900pMvA	0:43	1380	The rising world begins	opening	unresolved	White rectangle	invalid visual observation
+hSr0900pMvA	11:26	1380	War between nations	midpoint	POV_or_HUD	Blue flooded vista, high towers linked by thin spans silhouetted against sky, faint UI and chat	coarse native seek preview
+hSr0900pMvA	22:10	1380	The ultimate showdown	late	POV_or_HUD	Dim figure on wood platform projecting into deep blue region, bright armored subject and chat	coarse native seek preview; winner/actor intent unverified
+hSr0900pMvA	1:07	1380	Early chaos and new leaders	early	POV_or_HUD	Dim interior cavern with close small player and block face, left chat and held item region	coarse native seek preview; chapter not proof of motive
+NUT2_1P5Ytw	1:04	1200	Event setup and early game	early	POV_or_HUD	Dark green terrain with faint white chat text	coarse native seek preview; silhouettes not confidently identified
+NUT2_1P5Ytw	9:56	1200	Most replayed	midpoint	POV_or_HUD	Green clearing, multiple small colored figures, pale blue-white held item and chat	coarse native seek preview; precise action unverified
+NUT2_1P5Ytw	19:17	1200	The final battle	late	unresolved	White rectangle	invalid visual observation
+FWIvSbjJqQI	0:50	1110	No visible chapter	early	alternate_game_view	Centered block avatar standing on broad tan ridge against blue sky and warm clouds	coarse native seek preview
+FWIvSbjJqQI	9:32	1110	No visible chapter	midpoint	POV_or_HUD	Narrow tan/gray corridor, cyan-armored figure ahead, purple foreground item and name-like overlay	coarse native seek preview; action unverified
+FWIvSbjJqQI	17:50	1110	Conclusion	late	POV_or_HUD	Dark open rectangular area with purple-lit sides and colored avatars or objects, left chat and dark held item	coarse native seek preview; no claim of server shutdown
+VmN3aqu9Rs8	0:35	788	No visible chapter	opening	unresolved	White rectangle	invalid visual observation
+VmN3aqu9Rs8	6:46	788	No visible chapter	midpoint	POV_or_HUD	Downgraded-resolution view over gray path, patterned surroundings, blue-purple objects and red held-item area	coarse native seek preview
+VmN3aqu9Rs8	12:41	788	Most replayed	late	unresolved	White rectangle	invalid visual observation
+VmN3aqu9Rs8	1:03	788	Infiltrating the scam	early	alternate_game_view	High angle outside massive gray wall, cyan-armored player on tall ladder, landscape far below	coarse native seek preview; intent is chapter framing not image proof
+VmN3aqu9Rs8	12:07	788	The final heist	late	POV_or_HUD	Parrot Cam label, foreground totem-like item and HUD, central blackstone stairs across fenced arena-like grass	coarse native seek preview; source camera explicitly labeled; outcome unverified
+7S1_zjA7kuo	0:45	918	Setting up the trap	opening	alternate_game_view	Daylit blue water, dense green planting and central distant purple figure or object	coarse native seek preview; no mechanism inferred
+7S1_zjA7kuo	7:34	918	The bedrock trap	midpoint	POV_or_HUD	Gray rock corridor with left held totem-like object, distant shadowed wall	coarse native seek preview; no mechanics inferred
+7S1_zjA7kuo	14:45	918	Conclusion and teaser	late	POV_or_HUD	Dark rough rock interior with bright central block/object and green-gold held item at left	coarse native seek preview; displacement not proven
+1slFlS1gtI8	0:57	1090	The entrapment plan	early	POV_or_HUD	Gray broad corner or passage with left totem-like object and purple right edge	coarse native seek preview
+1slFlS1gtI8	9:06	1090	Trapping vortex	midpoint	POV_or_HUD	Dark area with scattered luminous stone-like blocks, green-gold held item left and purple shape right	coarse native seek preview
+1slFlS1gtI8	17:32	1090	Final trap attempt	late	POV_or_HUD	Looking toward pale tan block walls/floor, left totem-like item and dark object right	coarse native seek preview; does not prove anyone fell into void

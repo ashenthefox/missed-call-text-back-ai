@@ -1,0 +1,126 @@
+{
+  "canonical_public_video_ids": 539,
+  "direct_thumbnail_distinct": 539,
+  "unexamined": 0,
+  "coverage_pct": 100.0,
+  "channel_header_reported_video_count": 540,
+  "count_discrepancy_note": "Native channel header 540 = canonical 539 Videos tab IDs + unique observed Live-tab ID 7ybQrFQBx7s.",
+  "dataset_counts": {
+    "LATEST30_DIRECT_THUMBNAILS.tsv": {
+      "rows": 30,
+      "prominent_added_text": 3
+    },
+    "MIDDLE_DIRECT_THUMBNAILS.tsv": {
+      "rows": 90,
+      "prominent_added_text": 50
+    },
+    "OLDEST30_DIRECT_THUMBNAILS.tsv": {
+      "rows": 30,
+      "prominent_added_text": 30
+    },
+    "OLDEST_EXPANSION_THUMBNAILS.tsv": {
+      "rows": 389,
+      "prominent_added_text": 307
+    }
+  },
+  "scope": "Actual native public grid thumbnails manually inspected; no artwork stored/copied, no full visual playback or audio claim, no inference for unseen cards.",
+  "native_total_including_live": 540,
+  "direct_thumbnail_count_including_live": 540,
+  "live_direct_thumbnail": {
+    "video_id": "7ybQrFQBx7s",
+    "title": "\ud83d\udd34 I Spent 8$ On This So You Better Enjoy It. [Hypixel Live Stream]",
+    "series": "live stream",
+    "palette": "blue+green+brown+black",
+    "composition": "center minimal stick-figure drawing over blurred game environment",
+    "subject": "smiling stick figure; tiny handwritten me annotation",
+    "visible_added_text": "0",
+    "emphasis_device": "small subject label only, no prominent headline",
+    "source": "official @Wifies Live tab, https://www.youtube.com/@Wifies/streams"
+  },
+  "unexamined_including_live": 0,
+  "latest_rank_60wide_bands": [
+    {
+      "latest_rank_start": 1,
+      "latest_rank_end": 60,
+      "rows": 60,
+      "direct_inspected": 60,
+      "prominent_added_text": 24,
+      "prominent_no_text": 36,
+      "added_text_pct_of_inspected": 40.0
+    },
+    {
+      "latest_rank_start": 61,
+      "latest_rank_end": 120,
+      "rows": 60,
+      "direct_inspected": 60,
+      "prominent_added_text": 29,
+      "prominent_no_text": 31,
+      "added_text_pct_of_inspected": 48.33
+    },
+    {
+      "latest_rank_start": 121,
+      "latest_rank_end": 180,
+      "rows": 60,
+      "direct_inspected": 60,
+      "prominent_added_text": 44,
+      "prominent_no_text": 16,
+      "added_text_pct_of_inspected": 73.33
+    },
+    {
+      "latest_rank_start": 181,
+      "latest_rank_end": 240,
+      "rows": 60,
+      "direct_inspected": 60,
+      "prominent_added_text": 41,
+      "prominent_no_text": 19,
+      "added_text_pct_of_inspected": 68.33
+    },
+    {
+      "latest_rank_start": 241,
+      "latest_rank_end": 300,
+      "rows": 60,
+      "direct_inspected": 60,
+      "prominent_added_text": 41,
+      "prominent_no_text": 19,
+      "added_text_pct_of_inspected": 68.33
+    },
+    {
+      "latest_rank_start": 301,
+      "latest_rank_end": 360,
+      "rows": 60,
+      "direct_inspected": 60,
+      "prominent_added_text": 48,
+      "prominent_no_text": 12,
+      "added_text_pct_of_inspected": 80.0
+    },
+    {
+      "latest_rank_start": 361,
+      "latest_rank_end": 420,
+      "rows": 60,
+      "direct_inspected": 60,
+      "prominent_added_text": 53,
+      "prominent_no_text": 7,
+      "added_text_pct_of_inspected": 88.33
+    },
+    {
+      "latest_rank_start": 421,
+      "latest_rank_end": 480,
+      "rows": 60,
+      "direct_inspected": 60,
+      "prominent_added_text": 53,
+      "prominent_no_text": 7,
+      "added_text_pct_of_inspected": 88.33
+    },
+    {
+      "latest_rank_start": 481,
+      "latest_rank_end": 539,
+      "rows": 59,
+      "direct_inspected": 59,
+      "prominent_added_text": 57,
+      "prominent_no_text": 2,
+      "added_text_pct_of_inspected": 96.61
+    }
+  ],
+  "total_prominent_added_text_539": 390,
+  "text_coding_definition": "Prominent standalone added headline/episode label/title, large comparison labels, specified visual typography. Excludes native-looking HUD/menu/tooltips/nametags/chat, tiny annotations, question marks/checks/arrows/logos alone; some stylized UI-like intentional captions counted when primary headline. Current official artwork, not historical proof at upload."
+}

@@ -1,0 +1,7 @@
+# j1X8WCtT26M — oldest rank11, collaboration and participant testimony
+https://www.youtube.com/watch?v=j1X8WCtT26M — May7 2021 native expanded date. Full direct 177 cues 0:00–23:17, 3,877 mixed whitespace tokens, two pure-marker rows. No AV. Batch2.
+- 0:07–0:48 restates hundred-player/day simulation, discloses elimination on death; at1:43 promises occasional host gifts. Distinguish participant choices from facilitator's aid; exact count not independently verified.
+- 3:32–4:45 participants voluntarily define roles (food, resources, guard, coordination) and coalitions. Host monument awards and favoritism affect balance. 7:06–8:04 explicitly bridges historical faction context and reports stopping stream; later snapshots omit intermediate continuity.
+- 10:39–15:52 apparent alliance strength undermined by surprising attack; narrator repeatedly mispredicts outcome. At15:52 explicitly says was told insider betrayal explained absence. Secondhand causal report, not independently proven by source panel.
+- 16:07–19:16 host gifts/rewards and dramatic speeches shape subsequent events; unequal rule changes matter. 21:47–22:40 reports faction victory and day100.
+- 22:40–22:49 explicitly acknowledges incomplete events coverage and invites participant accounts. Ashen: retain competing eyewitness testimony, describe evidence coverage gaps; avoid treating narrator or admin as neutral. No real-world violence or copied factions.

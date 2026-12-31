@@ -1,0 +1,563 @@
+{
+  "scope": "Exact native displayed durations plus manually viewed native sparse timeline thumbnails; not actual playback or exact frame/time coverage. Unresolved tiles excluded. Ending phase defined final minute; final 30s count reported separately, no reconstructed unseen content.",
+  "coverage_titles": {
+    "opening_0_30_s": 16,
+    "midpoint_45_55_pct": 16,
+    "ending_last60_s": 16,
+    "ending_last30_s": 11
+  },
+  "source_count": 16,
+  "source_phase_records": {
+    "3V7Rvo4Gvic": {
+      "duration_s": 2508,
+      "opening_0_30_s": [
+        {
+          "time": "0:11",
+          "mode": "external_graphic_or_document",
+          "observation": "Native video-page-like panel with small pale lower interface and red progress line"
+        }
+      ],
+      "midpoint_45_55_pct": [
+        {
+          "time": "19:51",
+          "mode": "POV_or_HUD",
+          "observation": "Rows of trunks or vertical structures aligned across paved floor, HUD"
+        },
+        {
+          "time": "22:31",
+          "mode": "external_graphic_or_document",
+          "observation": "Two juxtaposed panels on black, one light document and one dim panel"
+        },
+        {
+          "time": "20:55",
+          "mode": "POV_or_HUD",
+          "observation": "Dim stone corridor viewed from first person; held pale block, crosshair and inventory visible"
+        }
+      ],
+      "ending_last60_s": [
+        {
+          "time": "41:34",
+          "mode": "POV_or_HUD",
+          "observation": "Very dim brownish game scene with faint central target and lower HUD"
+        }
+      ],
+      "ending_last30_s": [
+        {
+          "time": "41:34",
+          "mode": "POV_or_HUD",
+          "observation": "Very dim brownish game scene with faint central target and lower HUD"
+        }
+      ]
+    },
+    "NnTycJg1MIo": {
+      "duration_s": 7354,
+      "opening_0_30_s": [
+        {
+          "time": "0:24",
+          "mode": "POV_or_HUD",
+          "observation": "Gray stone stair/corridor, green-clad avatar at right, native chat and hotbar"
+        }
+      ],
+      "midpoint_45_55_pct": [
+        {
+          "time": "1:00:56",
+          "mode": "POV_or_HUD",
+          "observation": "Tall shelf-like geometry and centrally framed dark figure/object in warm interior, green hand HUD"
+        },
+        {
+          "time": "1:01:21",
+          "mode": "POV_or_HUD",
+          "observation": "Centered dark figure/object in tall shelf-like warm interior, HUD and green hand"
+        }
+      ],
+      "ending_last60_s": [
+        {
+          "time": "2:01:45",
+          "mode": "POV_or_HUD",
+          "observation": "Green grass and block architecture with blue held flower-like object"
+        },
+        {
+          "time": "2:01:53",
+          "mode": "POV_or_HUD",
+          "observation": "Readable shapes of two wooden sign-like objects among grass and stone/yellow structure, held blue flower and HUD"
+        }
+      ],
+      "ending_last30_s": []
+    },
+    "izNezNuv9sU": {
+      "duration_s": 5286,
+      "opening_0_30_s": [
+        {
+          "time": "0:17",
+          "mode": "external_graphic_or_document",
+          "observation": "Dark online report/card isolated in middle of bright ocean landscape"
+        }
+      ],
+      "midpoint_45_55_pct": [
+        {
+          "time": "42:44",
+          "mode": "POV_or_HUD",
+          "observation": "Bright white-and-blue interior with central dark purple doorway and foreground hand/HUD"
+        }
+      ],
+      "ending_last60_s": [
+        {
+          "time": "1:27:25",
+          "mode": "external_graphic_or_document",
+          "observation": "White email/message-composer-like interface and small text rows"
+        }
+      ],
+      "ending_last30_s": []
+    },
+    "0cq6v-GxwlA": {
+      "duration_s": 5357,
+      "opening_0_30_s": [
+        {
+          "time": "0:24",
+          "mode": "external_graphic_or_document",
+          "observation": "Pale lines of text on dark brown-toned full-screen graphic; no game HUD visible"
+        }
+      ],
+      "midpoint_45_55_pct": [
+        {
+          "time": "45:22",
+          "mode": "POV_or_HUD",
+          "observation": "Figure centered through wooden rectangular corridor/doorframe, foreground hand and HUD"
+        }
+      ],
+      "ending_last60_s": [
+        {
+          "time": "1:28:59",
+          "mode": "POV_or_HUD",
+          "observation": "Centered player with name tag facing camera on dusk outdoor path, green hills and sky; HUD/hand visible"
+        }
+      ],
+      "ending_last30_s": [
+        {
+          "time": "1:28:59",
+          "mode": "POV_or_HUD",
+          "observation": "Centered player with name tag facing camera on dusk outdoor path, green hills and sky; HUD/hand visible"
+        }
+      ]
+    },
+    "Ex6voZc-T8g": {
+      "duration_s": 3080,
+      "opening_0_30_s": [
+        {
+          "time": "0:20",
+          "mode": "POV_or_HUD",
+          "observation": "Third-person-like game view of blue/green avatar centered on hedge foliage between wooden signs, HUD visible"
+        }
+      ],
+      "midpoint_45_55_pct": [
+        {
+          "time": "27:13",
+          "mode": "POV_or_HUD",
+          "observation": "Cyan avatar in center of gray interior along open aisle, foreground hand and HUD"
+        },
+        {
+          "time": "25:38",
+          "mode": "POV_or_HUD",
+          "observation": "Multiple avatars distributed around a vividly multicolored checkered interior floor, foreground hand/HUD"
+        }
+      ],
+      "ending_last60_s": [
+        {
+          "time": "50:32",
+          "mode": "POV_or_HUD",
+          "observation": "Gray-walled room and tan ground with single blue-green avatar at center, foreground hand/HUD"
+        }
+      ],
+      "ending_last30_s": []
+    },
+    "II5h5V1Cov0": {
+      "duration_s": 2161,
+      "opening_0_30_s": [
+        {
+          "time": "0:04",
+          "mode": "external_graphic_or_document",
+          "observation": "Repeated small gray vertical marks arranged in convergent lines against black"
+        },
+        {
+          "time": "0:21",
+          "mode": "POV_or_HUD",
+          "observation": "Elevated view looking down onto pale path between trimmed green hedges, small dark features and HUD"
+        }
+      ],
+      "midpoint_45_55_pct": [
+        {
+          "time": "17:59",
+          "mode": "external_graphic_or_document",
+          "observation": "Three similarly sized block avatars side-by-side in red, yellow and purple on black"
+        }
+      ],
+      "ending_last60_s": [
+        {
+          "time": "35:39",
+          "mode": "alternate_game_view",
+          "observation": "Large white tabletop-like central object and several figures in pale purple room, high-angle view"
+        }
+      ],
+      "ending_last30_s": [
+        {
+          "time": "35:39",
+          "mode": "alternate_game_view",
+          "observation": "Large white tabletop-like central object and several figures in pale purple room, high-angle view"
+        }
+      ]
+    },
+    "mmL4kosieGs": {
+      "duration_s": 1953,
+      "opening_0_30_s": [
+        {
+          "time": "0:25",
+          "mode": "alternate_game_view",
+          "observation": "Centered block player shown from behind against very flat green horizon and sunset-like pale sky; HUD absent"
+        },
+        {
+          "time": "0:19",
+          "mode": "external_graphic_or_document",
+          "observation": "White YouTube-channel-like profile page with small avatar and three video thumbnail cards"
+        }
+      ],
+      "midpoint_45_55_pct": [
+        {
+          "time": "16:15",
+          "mode": "external_graphic_or_document",
+          "observation": "Small white dense paragraph-style document centered on black field"
+        }
+      ],
+      "ending_last60_s": [
+        {
+          "time": "31:34",
+          "mode": "external_graphic_or_document",
+          "observation": "White full-screen document-like layout with thin gray horizontal lines"
+        },
+        {
+          "time": "32:13",
+          "mode": "external_graphic_or_document",
+          "observation": "Dark message/article-like interface containing quotation, linked channel card and small reply field"
+        }
+      ],
+      "ending_last30_s": [
+        {
+          "time": "32:13",
+          "mode": "external_graphic_or_document",
+          "observation": "Dark message/article-like interface containing quotation, linked channel card and small reply field"
+        }
+      ]
+    },
+    "YhFHoat4PCY": {
+      "duration_s": 2855,
+      "opening_0_30_s": [
+        {
+          "time": "0:13",
+          "mode": "external_graphic_or_document",
+          "observation": "Small pale rectilinear document centrally isolated against dark background"
+        },
+        {
+          "time": "0:21",
+          "mode": "POV_or_HUD",
+          "observation": "Narrow black patterned corridor with a central avatar and torch-like light, foreground held object/HUD"
+        }
+      ],
+      "midpoint_45_55_pct": [
+        {
+          "time": "22:23",
+          "mode": "POV_or_HUD",
+          "observation": "White/very bright field beneath straight gray horizontal overhang, foreground hand and faint HUD"
+        },
+        {
+          "time": "23:44",
+          "mode": "POV_or_HUD",
+          "observation": "Very bright pale-blue open field, dark horizontal line near lower third and right hand/HUD"
+        }
+      ],
+      "ending_last60_s": [
+        {
+          "time": "47:04",
+          "mode": "POV_or_HUD",
+          "observation": "First person looking along narrow raised stone path to dark cross-like object against bright blue plane/horizon"
+        }
+      ],
+      "ending_last30_s": []
+    },
+    "J5HVis7SmP4": {
+      "duration_s": 1677,
+      "opening_0_30_s": [
+        {
+          "time": "0:17",
+          "mode": "POV_or_HUD",
+          "observation": "Oblique blue band between tall gray geometry and green terrain below; HUD and small historical-version label visible"
+        },
+        {
+          "time": "0:20",
+          "mode": "POV_or_HUD",
+          "observation": "Oblique game camera facing gray terrain edge, blue water/band and green lower surface with HUD"
+        }
+      ],
+      "midpoint_45_55_pct": [
+        {
+          "time": "13:57",
+          "mode": "POV_or_HUD",
+          "observation": "Central purple rectangular portal-like form in red-black environment with hand/hotbar"
+        }
+      ],
+      "ending_last60_s": [
+        {
+          "time": "27:40",
+          "mode": "POV_or_HUD",
+          "observation": "Ordinary bright green terrain beside blue water and trees, foreground hand/HUD"
+        }
+      ],
+      "ending_last30_s": [
+        {
+          "time": "27:40",
+          "mode": "POV_or_HUD",
+          "observation": "Ordinary bright green terrain beside blue water and trees, foreground hand/HUD"
+        }
+      ]
+    },
+    "HZtjpxO5rm8": {
+      "duration_s": 5261,
+      "opening_0_30_s": [
+        {
+          "time": "0:17",
+          "mode": "external_graphic_or_document",
+          "observation": "Dark gray page-like interface with white circular icon and small rows of pale text"
+        }
+      ],
+      "midpoint_45_55_pct": [
+        {
+          "time": "45:31",
+          "mode": "POV_or_HUD",
+          "observation": "Cool purple-gray tree/terrain forms; detailed health, experience and inventory HUD visible"
+        },
+        {
+          "time": "43:59",
+          "mode": "POV_or_HUD",
+          "observation": "Bright blue water in foreground, wooded hills and cyan held sword-like item with HUD"
+        }
+      ],
+      "ending_last60_s": [
+        {
+          "time": "1:27:23",
+          "mode": "POV_or_HUD",
+          "observation": "Pale dog-like entity named on screen in a small green/gray enclosure, foreground hand and HUD"
+        }
+      ],
+      "ending_last30_s": [
+        {
+          "time": "1:27:23",
+          "mode": "POV_or_HUD",
+          "observation": "Pale dog-like entity named on screen in a small green/gray enclosure, foreground hand and HUD"
+        }
+      ]
+    },
+    "-dMFUM0mU10": {
+      "duration_s": 1792,
+      "opening_0_30_s": [
+        {
+          "time": "0:27",
+          "mode": "POV_or_HUD",
+          "observation": "Bright low-resolution grassy terrain with brown vertical block object and held dark tool/HUD"
+        },
+        {
+          "time": "0:19",
+          "mode": "POV_or_HUD",
+          "observation": "Dim brown-gray block corridor with small lit point, lower HUD visible"
+        }
+      ],
+      "midpoint_45_55_pct": [
+        {
+          "time": "14:59",
+          "mode": "external_graphic_or_document",
+          "observation": "Black title card with two short central white lines including number/episode marker"
+        }
+      ],
+      "ending_last60_s": [
+        {
+          "time": "29:36",
+          "mode": "alternate_game_view",
+          "observation": "Symmetrical gray interior with repeated pillars/objects and dark central object, viewed along aisle"
+        }
+      ],
+      "ending_last30_s": [
+        {
+          "time": "29:36",
+          "mode": "alternate_game_view",
+          "observation": "Symmetrical gray interior with repeated pillars/objects and dark central object, viewed along aisle"
+        }
+      ]
+    },
+    "N3wUqKHtBP0": {
+      "duration_s": 902,
+      "opening_0_30_s": [
+        {
+          "time": "0:16",
+          "mode": "external_graphic_or_document",
+          "observation": "Small white channel/profile-like webpage centered inside black field; circular icon and horizontal thumbnail row"
+        }
+      ],
+      "midpoint_45_55_pct": [
+        {
+          "time": "7:14",
+          "mode": "external_graphic_or_document",
+          "observation": "Thin white metadata/text clipping centered on black, pale lines of text"
+        }
+      ],
+      "ending_last60_s": [
+        {
+          "time": "14:25",
+          "mode": "POV_or_HUD",
+          "observation": "Dark gray narrow stone/white-walled interior, black foreground held item and HUD"
+        },
+        {
+          "time": "14:44",
+          "mode": "POV_or_HUD",
+          "observation": "Downward/forward dark-gray narrow stony room with pale side wall, foreground hand/HUD"
+        }
+      ],
+      "ending_last30_s": [
+        {
+          "time": "14:44",
+          "mode": "POV_or_HUD",
+          "observation": "Downward/forward dark-gray narrow stony room with pale side wall, foreground hand/HUD"
+        }
+      ]
+    },
+    "YISnxMg1nNM": {
+      "duration_s": 1738,
+      "opening_0_30_s": [
+        {
+          "time": "0:19",
+          "mode": "external_graphic_or_document",
+          "observation": "White tilted webpage or record rectangle isolated on black field"
+        }
+      ],
+      "midpoint_45_55_pct": [
+        {
+          "time": "14:28",
+          "mode": "external_graphic_or_document",
+          "observation": "Dark real-world-looking night landscape with many pale distant lights across horizon"
+        }
+      ],
+      "ending_last60_s": [
+        {
+          "time": "28:40",
+          "mode": "POV_or_HUD",
+          "observation": "Large white title-like words over overhead game landscape, bright orange fire-like area and grassy boundary"
+        }
+      ],
+      "ending_last30_s": [
+        {
+          "time": "28:40",
+          "mode": "POV_or_HUD",
+          "observation": "Large white title-like words over overhead game landscape, bright orange fire-like area and grassy boundary"
+        }
+      ]
+    },
+    "hFspcEWAf-8": {
+      "duration_s": 1986,
+      "opening_0_30_s": [
+        {
+          "time": "0:13",
+          "mode": "external_graphic_or_document",
+          "observation": "Tilted white archive/video-page-like rectangle showing in-game terrain and pale controls on black background"
+        },
+        {
+          "time": "0:19",
+          "mode": "external_graphic_or_document",
+          "observation": "White channel/profile-like webpage with three rows of small video thumbnails and circular icon centered against black"
+        }
+      ],
+      "midpoint_45_55_pct": [
+        {
+          "time": "16:31",
+          "mode": "external_graphic_or_document",
+          "observation": "Gray document/desktop text field with a single white highlighted horizontal row"
+        }
+      ],
+      "ending_last60_s": [
+        {
+          "time": "32:46",
+          "mode": "POV_or_HUD",
+          "observation": "Bright daytime green-and-gray game environment with small central avatar in minecart-like assembly, tracks and native hotbar"
+        }
+      ],
+      "ending_last30_s": [
+        {
+          "time": "32:46",
+          "mode": "POV_or_HUD",
+          "observation": "Bright daytime green-and-gray game environment with small central avatar in minecart-like assembly, tracks and native hotbar"
+        }
+      ]
+    },
+    "jtqXrhX8_DU": {
+      "duration_s": 1673,
+      "opening_0_30_s": [
+        {
+          "time": "0:21",
+          "mode": "external_graphic_or_document",
+          "observation": "White media-grid page-like rectangle with thumbnail rows tilted against black"
+        }
+      ],
+      "midpoint_45_55_pct": [
+        {
+          "time": "13:24",
+          "mode": "POV_or_HUD",
+          "observation": "Centered readable-shape in-game book/paper interface over dim terrain; gray native button below"
+        }
+      ],
+      "ending_last60_s": [
+        {
+          "time": "27:03",
+          "mode": "external_graphic_or_document",
+          "observation": "Pale ivory wiki/article-like page with text columns and list/table-like layout"
+        }
+      ],
+      "ending_last30_s": []
+    },
+    "vjKwaLwX8Yo": {
+      "duration_s": 1455,
+      "opening_0_30_s": [
+        {
+          "time": "0:15",
+          "mode": "external_graphic_or_document",
+          "observation": "Small white media-grid-like page centered against black, with thumbnail rows"
+        },
+        {
+          "time": "0:19",
+          "mode": "external_graphic_or_document",
+          "observation": "White channel/media-grid-like screenshot with thumbnails arranged in rows on black background"
+        }
+      ],
+      "midpoint_45_55_pct": [
+        {
+          "time": "12:06",
+          "mode": "POV_or_HUD",
+          "observation": "Dark gray stone/cave opening with upper-left older-version UI label, crosshair and bright hearts/hotbar"
+        }
+      ],
+      "ending_last60_s": [
+        {
+          "time": "23:39",
+          "mode": "POV_or_HUD",
+          "observation": "Downward view of green terrain lit in a small bright area, multiple yellow torch-like objects, HUD and red held block"
+        },
+        {
+          "time": "24:00",
+          "mode": "external_graphic_or_document",
+          "observation": "White media/profile page with video-grid layout centered on dark field"
+        }
+      ],
+      "ending_last30_s": [
+        {
+          "time": "24:00",
+          "mode": "external_graphic_or_document",
+          "observation": "White media/profile page with video-grid layout centered on dark field"
+        }
+      ]
+    }
+  }
+}

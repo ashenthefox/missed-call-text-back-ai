@@ -1,0 +1,48 @@
+{
+  "native_caption_sources": 10,
+  "all_cue_bodies_direct_read_sources": 10,
+  "native_timestamped_rows": 1625,
+  "duration_seconds": 12679,
+  "whitespace_token_count": 37106,
+  "analytical_scope": "All publicly accessible ordered UI cue bodies read. Where captions are automatic, text may be misrecognized or omit speech. Tokens include non-speech labels; no source lyrics or text copied into output. No continuous native playback or source music/video downloads. Native relative dates not exact release dates. Lexical count of cue presence, by equal-cue quartiles. Source claims are not independently proven gameplay outcomes.",
+  "source_ids": [
+    "IHODl9MppNE",
+    "5H9HRJmgnQA",
+    "cWhx3ed1Jq0",
+    "frkYad8Sbwo",
+    "7S1_zjA7kuo",
+    "-cqUL2gQ79I",
+    "vPQs5fpfkiA",
+    "1slFlS1gtI8",
+    "FWIvSbjJqQI",
+    "VmN3aqu9Rs8"
+  ],
+  "sha256": {
+    "SPOKE_PREUNSTABLE_CAPTION_COVERAGE.tsv": "6d45b0cbc41cfca7b2062cbdc0479c2567bd49c906e02f307fecf0908ba50587",
+    "SPOKE_PREUNSTABLE_CAPTION_CRAFT.md": "a80fb08775b3692b03892133d46c9f5e216bae9cfa7e211a3c889d11d3dcb9e6"
+  },
+  "quartile_cue_denominators": [
+    402,
+    407,
+    406,
+    410
+  ],
+  "choice_cue_counts": [
+    88,
+    85,
+    77,
+    101
+  ],
+  "proof_cue_counts": [
+    62,
+    57,
+    49,
+    42
+  ],
+  "adverse_cue_counts": [
+    145,
+    110,
+    130,
+    107
+  ]
+}

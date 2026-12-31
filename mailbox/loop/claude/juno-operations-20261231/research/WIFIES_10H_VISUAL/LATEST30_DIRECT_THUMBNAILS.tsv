@@ -1,0 +1,31 @@
+rank	video_id	title	series	palette	composition	primary_subject	visible_added_text	interpretation
+1	Ex6voZc-T8g	Solving the M4TCHB0X Mystery 2	ARG	black+saturated primaries	4 similar figures in horizontal row	red figure with branching tendrils	0	one explicit category violation inside otherwise comparable silhouettes
+2	0cq6v-GxwlA	The Vanishing of Kane204	ARG	dark teal+deep red	front close-up, one compressed central silhouette	deformed monster/character composite	0	graphic threat and recognizable block-player scale
+3	izNezNuv9sU	The Search For The Leviathan	ARG	black-blue+orange	large centered luminous circular field	long dark silhouette and small player silhouette	0	nested scale comparison and strong figure-ground
+4	NnTycJg1MIo	Destroying A World That Doesn't Exist	ARG	red+black	low viewpoint into branching structures	impossible red-toned landscape with narrow traversable foreground	0	environment as subject, continuity with preceding episode
+5	3V7Rvo4Gvic	Searching For A World That Doesn’t Exist	ARG	blue-cyan+green	low viewpoint into branching structures	impossible blue-toned landscape with foreground ridge	0	environment as subject, viewer spatial entry, red/blue pair with rank4
+6	II5h5V1Cov0	Solving the M4TCHB0X Mystery	ARG	black+white+red	4 figures in horizontal row	red figure with tendrils against white figures	0	one explicit category violation
+7	9sMV5edAZPs	Can AI Solve a Minecraft Escape Room?	challenge	black-purple+cyan+tan	front central close-up at table	player split into robot, worked bed block	1	single concrete task stated in white headline
+8	YhFHoat4PCY	There's Something Watching Me...	ARG	pale blue+green+brown	first-person native-style view	faint distant elevated humanoid anomaly beyond house	0	tiny distant cue and ordinary HUD/house context
+9	N3wUqKHtBP0	Spooky Scaries on a 2009 Minecraft Alpha Channel	ARG	magenta+dark green	wide elevated forest scene	distinct dark tower-like anomaly near horizon	0	environmental anomaly readable by silhouette; no text
+10	mmL4kosieGs	Finding A Player Who Doesn't Exist	ARG	blue-black+white	central wide symmetric woodland corridor	one glowing white figure at vanishing point	0	large negative space with one small luminous target
+11	BUPd3Qqfc1A	Can You Beat Minecraft's Hardest 3 Player Escape Room?	challenge	gray+orange	three medium figures on single platform	three players plus readable inventory strip above lava	0	one visible constraint and trio
+12	FaUewQqahA4	The Story of Minecraft's Creaking	lore	dim olive+red-orange	central character in tunnel/wood scene	Creaking foliage creature with lit background	0	foreground figure blending with environment
+13	J5HVis7SmP4	My Minecraft World is Deleting Itself...	ARG	red-brown	avatar shown from behind, left-center, facing scene	large degraded/cluttered red environment	0	protagonist anchors scale and viewer orientation
+14	-dMFUM0mU10	Disturbing Minecraft Footage You've Never Seen	ARG	dark green+brown+black	close terrain cross-section	black irregular pit with a pair of bright eyes	0	localized contradiction against natural voxel terrain
+15	1Sf437NKUPs	AI Tries to Speedrun Minecraft	challenge	gray+cyan+green	angled overhead group leading to portal	many identical player avatars and digital green timer	1	quantity and timed outcome proof
+16	OSGSROIs8cI	AI Simulates Civilization in Minecraft	challenge	blue+green+gray	split screen with central half-human/half-robot	village vs urban skyline	0	large comparison and midpoint divider
+17	YISnxMg1nNM	What Happened to XtremeGamer11?	ARG	electric blue+cyan+red	central front-facing close-up	player eyes and one red binary overlay	0	face/identity anomaly rather than distant environment
+18	xORJ6sQsMbE	Can I Beat My Own Escape Room?	challenge	gray+dark green	foreground avatar facing second avatar across barrier	mirror-like duplicate player in bedrock room	0	spatial question via matched subjects
+19	HZtjpxO5rm8	There's Something Living in My World...	ARG	black+green	central medium avatar with distant glowing pairs of eyes	green-lit protagonist amid eye pairs	0	negative space implies surrounding presence
+20	hFspcEWAf-8	What Happened to TheNick56?	ARG	red+cyan	central close-up front-facing player	uncanny red-darkened face against red sky	0	familiar subject with face distortion
+21	jtqXrhX8_DU	Horrifying Discoveries in Minecraft Beta Footage	ARG	green+gray+black	central close-up front-facing player	dark face with red eyes on normal daytime terrain	0	ordinary setting interrupted by altered identity
+22	vjKwaLwX8Yo	Disturbing Minecraft Alpha Footage You've Never Seen	ARG	green+blue+black	central close-up front-facing player	black horizontal stroke over eyes	0	localized single anomaly
+23	oOqDCfPZhIc	Can You Beat a Time Travel Escape Room?	challenge	blue+gold+white	large clock-headed figure arms spread, small avatar below	clock objects and chain lines	0	metaphorical constraint around small character
+24	q4kF83sWp0I	Can You Beat an AI Generated Escape Room?	challenge	dark red+teal	large split robot/player above small player	puppet cords and hands	0	one clear control relationship
+25	BfjcjSh-u2A	Every Minecraft Easter Egg Ever	explainer	bright cyan+green vs red	vertical split with compared visuals	portal and pig-like character	1	large date labels explain comparison
+26	JEYNkKeS9dc	What Were Minecraft Trail Ruins?	explainer	brown+gray+pastel sky	architectural cutaway with underground cells	one compact spatial system	0	world archaeology as diagram
+27	Zr-9J5ZS7xA	What is Minecraft's Ender Dragon?	lore	dull green-gray+black	long diagonal body from left to right	segmented mechanical dragon head/body	0	familiar form, unfamiliar cross-section
+28	TDoQUC-iA8M	Can You Beat Minecraft's Impossible Escape Room?	challenge	gray+orange	central avatar on one isolated bedrock block	player above lava with small inventory strip	0	one obvious survival constraint
+29	1Ws4Qtu4TVY	Can Mobs Beat Minecraft?	challenge	gray+green+gold	angle down toward portal	group of distinct mobs with equipment	0	ordinary bosses/actors in unusual role
+30	iSrVBF5X74I	Can I Trap Myself?	challenge	daylight blue+green	foreground avatar and sword aimed toward facing duplicate	duplicate player	0	direct visualized premise

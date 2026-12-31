@@ -1,0 +1,81 @@
+{
+  "source": "https://www.youtube.com/@Spokeishere/videos (Oldest sort), native public watch-page seek cards",
+  "date_scope": "Native relative age at observation: 8y for oldest card, 5y for ranks 2\u201330; not exact dates. Titles are current, potentially retrospectively edited.",
+  "thumb_count": 30,
+  "thumb_added_text_count": 23,
+  "thumb_source_card_ids": [
+    "-cqUL2gQ79I",
+    "1slFlS1gtI8",
+    "24ngvf5mPdM",
+    "7S1_zjA7kuo",
+    "9I_PPHa6-kE",
+    "9wROFLbrkrs",
+    "DOdtFBC1k-Y",
+    "FWIvSbjJqQI",
+    "JI3k3cYDZJI",
+    "KoS_uLXG0nc",
+    "Mh7cV8LYzXw",
+    "NUT2_1P5Ytw",
+    "OgV5OSDbzm8",
+    "QJQGv2wPHQk",
+    "QM-ChegoIKY",
+    "RN1RZCxyMAA",
+    "SekbfaWrMWg",
+    "UHfph3q8k1I",
+    "VmN3aqu9Rs8",
+    "X8vDIhLz-J8",
+    "_5nYyT-19yU",
+    "a36hV6Q-3l8",
+    "fRlwFS3wOFw",
+    "fpGoNLQ6Ums",
+    "hSr0900pMvA",
+    "j1X8WCtT26M",
+    "k-u5ewHIutI",
+    "qtS4pcoCU5k",
+    "yH_YuFAGYCU",
+    "zJZSWfxFL5E"
+  ],
+  "phase_distinct_new_sources": 10,
+  "phase_rows_new_total": 41,
+  "phase_rows_new_usable": 29,
+  "phase_mode_counts": {
+    "unresolved": 12,
+    "POV_or_HUD": 23,
+    "external_graphic_or_document": 1,
+    "alternate_game_view": 5
+  },
+  "prior_controls": {
+    "source_ids": [
+      "5H9HRJmgnQA",
+      "IHODl9MppNE"
+    ],
+    "rows": 15,
+    "usable": 14
+  },
+  "phase_unique_total_sources_including_controls": 12,
+  "phase_rows_total_including_controls": 56,
+  "phase_rows_usable_including_controls": 43,
+  "av_playback_probe": {
+    "sampled": [
+      "k-u5ewHIutI",
+      "1slFlS1gtI8"
+    ],
+    "observed": {
+      "buffered": 0,
+      "currentTime": 0,
+      "readyState": 0,
+      "paused": false,
+      "muted": true,
+      "videoHeight": 0,
+      "videoWidth": 0
+    },
+    "valid_continuous_playback_seconds": 0,
+    "audio_verified": false
+  },
+  "limits": "Sparse native preview frames and rendered thumbnail cards only; no actual playback, source video/music download, audiovisual timing or retention claims. Blank/unclear tiles kept as unresolved. Visual observations do not establish story outcomes or actor intent.",
+  "sha256": {
+    "SPOKE_PREUNSTABLE_30_DIRECT_THUMBNAILS.tsv": "e6a66a5d51f53f6c50a738e824a458aa1bfe19c1dec2b80a407be233d2f16a5f",
+    "SPOKE_PREUNSTABLE_PHASE_PREVIEWS.tsv": "af2bb346984c7f33597720fdd7ad4ba2b639d06adfbbaf380b05a1ff2bebe66e",
+    "STORYBOARD_MODERN_EXTRA.tsv": "351aecc0393ec9b91f8cafc929254638db33a2da28996545a33aeeee1d2c79a0"
+  }
+}

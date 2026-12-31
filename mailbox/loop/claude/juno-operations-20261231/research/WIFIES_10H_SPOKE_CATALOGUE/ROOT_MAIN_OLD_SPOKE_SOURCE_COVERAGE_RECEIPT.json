@@ -1,0 +1,24 @@
+{
+  "source_files_sha256": {
+    "MAIN_NATIVE_VIDEOS_103.tsv": "629d4dae17b3127288cb161d78358cb31a39d4790200cf0053b54f823154fcc6",
+    "MAIN_NATIVE_SHORTS_LIVE_8.tsv": "c1d1f4df707a2e079d5e139b420142851bb40efc578c0119a08c373c52dfe07e",
+    "EXACT_DATED_NATIVE_SOURCE_COVERAGE.tsv": "d9c1e6da95c4837fbcbc1578c86d73798accc2de0672e9e21ceeb216c5a03e9a",
+    "SPOKE_PREUNSTABLE_CAPTION_COVERAGE.tsv": "6d45b0cbc41cfca7b2062cbdc0479c2567bd49c906e02f307fecf0908ba50587"
+  },
+  "main_regular": 103,
+  "shorts": 7,
+  "separate_live": 1,
+  "main_total": 111,
+  "regular_pre_boundary_candidates": 67,
+  "boundary_video": "wG9dbWNsems",
+  "boundary_verified_date": "2024-04-22",
+  "prior_full_direct_panels": 10,
+  "additional_full_dated_panels": 57,
+  "union_full_direct_panels": 67,
+  "union_regular_pre_boundary_panels": 67,
+  "other_reviewed_ids_outside_regular_preboundary": [],
+  "remaining_preboundary_regular_ids": [],
+  "new_actual_ui_cues": 10456,
+  "prior_ui_cues": 1625,
+  "scope": "Official visible main grid reconciled; old boundary is earliest official Unstable regular per direct metadata, older regular dates exact only where individual dated. Playlist-only, secondary empty visible surfaces and later retrospective separate. Native dialogue panels not speaker-specific or moving AV."
+}

@@ -1,0 +1,44 @@
+video_id	time	chapter_observed	view_class	visual_observation	visual_scope
+Mql3lP0-uMU	0:10	Introduction to project	wide object	Small isolated block mechanism centered against blue sky	coarse native hover-preview
+Mql3lP0-uMU	0:41	Explanation of mechanisms	wide object	Isolated block assembly occupies central area, sky only background	coarse native hover-preview
+Mql3lP0-uMU	1:03	Explanation of mechanisms	first_person	Same isolated assembly larger, hotbar and hand visible	coarse native hover-preview
+Mql3lP0-uMU	1:21	Demonstrating the door	first_person	Mechanism centered against blue sky, small hotbar visible	coarse native hover-preview
+Mql3lP0-uMU	1:54	Demonstrating the door	first_person_close	Large close mechanism component, sky remains surrounding it	coarse native hover-preview
+Mql3lP0-uMU	2:27	Conclusion and wrap-up	first_person_overlay	Closer mechanism and cyan overlay text, HUD	coarse native hover-preview
+Mql3lP0-uMU	2:42	Conclusion and wrap-up	first_person	Mechanism receding into sky, hotbar and dark held item	coarse native hover-preview
+4f5M1fHxRrQ	0:26	Introduction to far lands	first_person_debug	Dark red scene under dense bright debug text; no fine values asserted	coarse native hover-preview
+4f5M1fHxRrQ	0:43	Introduction to far lands	overhead_or_diagram	Diagonal pale terrain and green region, square grid pattern	coarse native hover-preview
+4f5M1fHxRrQ	0:58	Introduction to far lands	graphic_insert	Large white channel-statistic card covers background terrain	coarse native hover-preview
+4f5M1fHxRrQ	1:18	The Far Lands family	first_person_overlay	Dark gameplay HUD with red large text at center and scoreboard	coarse native hover-preview
+4f5M1fHxRrQ	1:55	The Far Lands family	first_person	Block bridge or platform over blue expanse with terrain edges and HUD	coarse native hover-preview
+4f5M1fHxRrQ	2:24	The Far Lands family	graphic_overlay	Multiple short names of related land phenomena layered on gameplay	coarse native hover-preview
+4f5M1fHxRrQ	2:56	Visualizing the far lands	wide_world	Dense blue and dark irregular branching/void terrain pattern; exact morphology uncertain	coarse native hover-preview
+4f5M1fHxRrQ	3:56	How far lands generate	first_person	Ordinary tree/grass terrain and adjacent heads-up elements, bright blue sky	coarse native hover-preview
+4f5M1fHxRrQ	5:01	How far lands generate	first_person	Colorful central player-like form against blue sky, side HUD	coarse native hover-preview
+4f5M1fHxRrQ	6:01	Cursed terrain bugs	first_person_control	Small isolated assembly on pale level ground, empty hotbar and hand	coarse native hover-preview
+4f5M1fHxRrQ	7:05	Cursed terrain bugs	overhead_world	Pale terrain containing blue angular strips and separated dark-green foliage	coarse native hover-preview
+4f5M1fHxRrQ	8:04	Breaking the world border	first_person_control	Visible sand-like pale platform edge and large blue field, held object	coarse native hover-preview
+4f5M1fHxRrQ	9:06	The farther lands	first_person_overlay	Tree and daylight terrain beneath red center text and HUD	coarse native hover-preview
+4f5M1fHxRrQ	10:11	The farther lands	first_person	Daylight acacia-like trees, held purple item and visible gameplay UI	coarse native hover-preview
+4f5M1fHxRrQ	11:11	The ultimate theoretical limit	wide_world	Pale upper region over a deep blue expanse; fine detail unreadable	coarse native hover-preview
+4f5M1fHxRrQ	11:48	The ultimate theoretical limit	first_person	Gray structure overhead over blue field, dark item and HUD	coarse native hover-preview
+3V7Rvo4Gvic	0:33	no chapter shown	first_person_evidence	Chest inventory UI with tooltip over otherwise dim world	coarse native hover-preview
+3V7Rvo4Gvic	1:03	no chapter shown	first_person_evidence	Open book UI centered and occupying most of the visible image	coarse native hover-preview
+3V7Rvo4Gvic	2:04	no chapter shown	analysis_insert	Pale external analytic table/document occupies frame; fine text not asserted	coarse native hover-preview
+3V7Rvo4Gvic	3:18	no chapter shown	first_person	Plain stone room, two doors/wooden vertical forms, wall torch, HUD	coarse native hover-preview
+3V7Rvo4Gvic	4:55	no chapter shown	first_person_overlay	Plants and stone with short lower-left caption-like overlay, HUD at side	coarse native hover-preview
+3V7Rvo4Gvic	6:59	no chapter shown	first_person	Long centered brick corridor opening toward a green region, HUD and object held	coarse native hover-preview
+3V7Rvo4Gvic	9:31	no chapter shown	first_person	Ground-level green area and stone path; small lit point, HUD	coarse native hover-preview
+3V7Rvo4Gvic	12:02	no chapter shown	first_person_dark	Almost entirely dark frame except reticle, inventory and faint held block	coarse native hover-preview
+3V7Rvo4Gvic	14:48	no chapter shown	first_person	Grass/foliage foreground against dark stone recess; torch, HUD	coarse native hover-preview
+3V7Rvo4Gvic	17:20	no chapter shown	first_person	Forest-like trunks against pale/gray ground, HUD	coarse native hover-preview
+3V7Rvo4Gvic	19:51	no chapter shown	first_person	Rows of trunks or vertical structures aligned across paved floor, HUD	coarse native hover-preview
+3V7Rvo4Gvic	22:31	no chapter shown	analysis_insert	Two juxtaposed panels on black, one light document and one dim panel	coarse native hover-preview
+3V7Rvo4Gvic	25:00	no chapter shown	first_person	Dark green clearing with several reddish forms in distance, HUD	coarse native hover-preview
+3V7Rvo4Gvic	27:27	no chapter shown	first_person	Narrow bright beige passage with dark central opening, purple held tool, HUD	coarse native hover-preview
+3V7Rvo4Gvic	29:45	no chapter shown	first_person_dark	Very dark corridor or stone wall, faint center and HUD	coarse native hover-preview
+3V7Rvo4Gvic	32:16	no chapter shown	first_person_evidence	Centered open book with buttons below and dark world backdrop	coarse native hover-preview
+3V7Rvo4Gvic	34:34	no chapter shown	first_person	Long center-aligned brick passage, dark circular opening, HUD	coarse native hover-preview
+3V7Rvo4Gvic	37:06	no chapter shown	first_person_dark	Nearly black frame, small illuminated door-like shape near center, HUD	coarse native hover-preview
+3V7Rvo4Gvic	39:10	Most replayed indicator (UI heatmap, not chapter)	first_person_evidence	Inventory grid tooltip against dark backdrop	coarse native hover-preview
+3V7Rvo4Gvic	40:44	no chapter shown	first_person_evidence	Center inventory interface with avatar figure and items, gray/dark backdrop	coarse native hover-preview

@@ -1,0 +1,33 @@
+{
+  "scope": "Official accessible public-facing preboundary union; separate from regular main-grid67 (not independent compiled footage). All 14 Shorts metadata-only: native description offers no Show transcript; no claim globally unavailable captions or hidden visibility. Four separate Unlisted archived Lives with native panels; playlist header31, visible30, one hidden unknown. No media/audio downloaded; original paraphrases only. Frozen main regular V2 unchanged.",
+  "preboundary_visible_main_regular": 67,
+  "preboundary_visible_main_shorts": 7,
+  "preboundary_playlist_only_shorts": 7,
+  "preboundary_playlist_only_unlisted_archived_live": 4,
+  "preboundary_distinct_accessible_union": 85,
+  "caption_native_panels_main_regular": 67,
+  "caption_native_panels_offgrid_lives": 4,
+  "native_shorts_description_show_transcript_controls": 0,
+  "native_shorts_checks": 14,
+  "offgrid_live_panel_positions": 3726,
+  "offgrid_live_mixed_whitespace_tokens": 73300,
+  "offgrid_live_pure_marker_rows": 22,
+  "main_regular_panel_positions": 12081,
+  "combined_panel_positions": 15807,
+  "version": "V2",
+  "offgrid_live_reviewed_or_explicitly_redacted_positions": 3726,
+  "exact_scope": "All 4 native archived Lives; all ordered positions manually reviewed except explicitly redacted music-keyword positions; 2 detected lyrics in first excluded from analysis.",
+  "members": {
+    "MAIN_NATIVE_SHORTS_LIVE_EXACT_DATES.tsv": "42570181df317e9b42df7d7d2db6ed98801b00f35eb399a48b29e941441c78c8",
+    "WORMHOLE_OFFGRID_EXACT_METADATA.tsv": "1d17984c93d419bdf8c2ea75e1a1875b659452f50d31079508905b3e1968092e",
+    "PREBOUNDARY_SHORTS_NATIVE_CAPTION_SCOPE.tsv": "e6e050f5fc1680b2b974712d8c1ddc0954417a8dc675faccdece7fcef7478622",
+    "OFFGRID_LIVE_CAPTION_SCOPE.tsv": "165964c0751d9960a8878ecab3311f78026be940b91a0ca7a9860d60a41047c2",
+    "OFFGRID_LIVE_CRAFT_hJma4lwUfAU.md": "4a37c81b455f5f1cd4699546a67532e1ddc3a4c44a8de5a3567612d196cc0754",
+    "OFFGRID_LIVE_CRAFT_7hd-gO5fWEU.md": "cd65cdb71017b0584885b23d13f76af27b840a020f9f84082fba7d451a73371d",
+    "OFFGRID_LIVE_CRAFT_Jsj7sT_HU08.md": "639aa62dbd39b16625ee20ad90d279b6c5cc49ec08f67e93eb4c65c3b4fe607a",
+    "OFFGRID_LIVE_CRAFT_CoSfNTbKtIk.md": "959ffb1c29bbf1b5ef30002ae6b58cb95ae9511e8e63cd7f7d88446dd6130d1b",
+    "OFFGRID_LIVE_CAPTION_SCOPE_FULL.tsv": "48a9bab0288a4942c7bdddd8207a62a9cbec11cde2b63890a996737135c4bfb8",
+    "OFFGRID_LIVE_FULL_ADDENDUM_Jsj7sT_HU08.md": "b20cb6c3b7af649a32d984e7c38e00d2110ebd8b350b36810769673f38bbfc96",
+    "OFFGRID_LIVE_FULL_ADDENDUM_CoSfNTbKtIk.md": "89837a429c2a9cc957f2c7b7b98c09a53f944766ed24852cd6ba4eb4070c2d88"
+  }
+}

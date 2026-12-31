@@ -1,0 +1,55 @@
+video_id	time	duration_s	target_phase	visual_mode	visual_observation	visual_scope
+0cq6v-GxwlA	1:28:59	5357	ending	POV_or_HUD	Centered player with name tag facing camera on dusk outdoor path, green hills and sky; HUD/hand visible	coarse visible native hover-preview; 18s before end
+3V7Rvo4Gvic	0:11	2508	opening	external_graphic_or_document	Native video-page-like panel with small pale lower interface and red progress line	coarse native hover-preview
+3V7Rvo4Gvic	20:55	2508	midpoint	POV_or_HUD	Dim stone corridor viewed from first person; held pale block, crosshair and inventory visible	coarse native hover-preview
+3V7Rvo4Gvic	41:34	2508	ending	POV_or_HUD	Very dim brownish game scene with faint central target and lower HUD	coarse native hover-preview; 14s from end
+NnTycJg1MIo	0:16	7354	opening	unresolved	Solid white image; scene unverified	invalid visual coding
+NnTycJg1MIo	0:24	7354	opening	POV_or_HUD	Gray stone stair/corridor, green-clad avatar at right, native chat and hotbar	coarse native hover-preview
+NnTycJg1MIo	1:01:21	7354	midpoint	POV_or_HUD	Centered dark figure/object in tall shelf-like warm interior, HUD and green hand	coarse native hover-preview
+NnTycJg1MIo	2:01:45	7354	ending	POV_or_HUD	Green grass and block architecture with blue held flower-like object	coarse native hover-preview; 49s from end
+NnTycJg1MIo	2:01:53	7354	ending	POV_or_HUD	Readable shapes of two wooden sign-like objects among grass and stone/yellow structure, held blue flower and HUD	coarse native hover-preview; 41s from end
+izNezNuv9sU	1:03	5286	early	alternate_game_view	Bright blue underwater scene, tall vegetation, tiny dark silhouettes above	coarse native hover-preview
+izNezNuv9sU	42:44	5286	midpoint	POV_or_HUD	Bright white-and-blue interior with central dark purple doorway and foreground hand/HUD	coarse native hover-preview
+izNezNuv9sU	1:24:19	5286	late	POV_or_HUD	Cool purple-blue block landscape with familiar HUD	coarse native hover-preview
+izNezNuv9sU	0:17	5286	opening	external_graphic_or_document	Dark online report/card isolated in middle of bright ocean landscape	coarse native hover-preview; text illegible
+izNezNuv9sU	1:27:48	5286	ending	unresolved	Near-black preview with barely discernible dark markings; exact scene unverified	invalid visual coding
+izNezNuv9sU	1:27:25	5286	ending	external_graphic_or_document	White email/message-composer-like interface and small text rows	coarse native hover-preview; 41s from end, text not copied
+Ex6voZc-T8g	0:20	3080	opening	POV_or_HUD	Third-person-like game view of blue/green avatar centered on hedge foliage between wooden signs, HUD visible	coarse native hover-preview
+Ex6voZc-T8g	25:38	3080	midpoint	POV_or_HUD	Multiple avatars distributed around a vividly multicolored checkered interior floor, foreground hand/HUD	coarse native hover-preview
+Ex6voZc-T8g	51:03	3080	ending	unresolved	Solid white preview; scene unverified	invalid visual coding
+Ex6voZc-T8g	50:32	3080	ending	POV_or_HUD	Gray-walled room and tan ground with single blue-green avatar at center, foreground hand/HUD	coarse native hover-preview; 48s before end
+II5h5V1Cov0	0:21	2161	opening	POV_or_HUD	Elevated view looking down onto pale path between trimmed green hedges, small dark features and HUD	coarse native hover-preview
+II5h5V1Cov0	17:59	2161	midpoint	external_graphic_or_document	Three similarly sized block avatars side-by-side in red, yellow and purple on black	coarse native hover-preview
+II5h5V1Cov0	35:39	2161	ending	alternate_game_view	Large white tabletop-like central object and several figures in pale purple room, high-angle view	coarse native hover-preview; 22s from end
+mmL4kosieGs	0:19	1953	opening	external_graphic_or_document	White YouTube-channel-like profile page with small avatar and three video thumbnail cards	coarse native hover-preview; no identity claim
+mmL4kosieGs	16:15	1953	midpoint	external_graphic_or_document	Small white dense paragraph-style document centered on black field	coarse native hover-preview; text not transcribed
+mmL4kosieGs	32:13	1953	ending	external_graphic_or_document	Dark message/article-like interface containing quotation, linked channel card and small reply field	coarse native hover-preview; 20s from end, no content copied
+YhFHoat4PCY	0:21	2855	opening	POV_or_HUD	Narrow black patterned corridor with a central avatar and torch-like light, foreground held object/HUD	coarse native hover-preview; The first sightings
+YhFHoat4PCY	23:44	2855	midpoint	POV_or_HUD	Very bright pale-blue open field, dark horizontal line near lower third and right hand/HUD	coarse native hover-preview; The void conversion
+YhFHoat4PCY	47:04	2855	ending	POV_or_HUD	First person looking along narrow raised stone path to dark cross-like object against bright blue plane/horizon	coarse native hover-preview; The true ending; 31s before end
+J5HVis7SmP4	0:20	1677	opening	POV_or_HUD	Oblique game camera facing gray terrain edge, blue water/band and green lower surface with HUD	coarse native hover-preview
+J5HVis7SmP4	13:57	1677	midpoint	POV_or_HUD	Central purple rectangular portal-like form in red-black environment with hand/hotbar	coarse native hover-preview
+J5HVis7SmP4	27:40	1677	ending	POV_or_HUD	Ordinary bright green terrain beside blue water and trees, foreground hand/HUD	coarse native hover-preview; 17s from end
+HZtjpxO5rm8	0:17	5261	opening	external_graphic_or_document	Dark gray page-like interface with white circular icon and small rows of pale text	coarse native hover-preview; illegible text
+HZtjpxO5rm8	43:59	5261	midpoint	POV_or_HUD	Bright blue water in foreground, wooded hills and cyan held sword-like item with HUD	coarse native hover-preview
+HZtjpxO5rm8	1:26:25	5261	late	POV_or_HUD	Low-light purple-brown area and faint crosshair/HUD	coarse native hover-preview; 76s before end
+HZtjpxO5rm8	1:27:23	5261	ending	POV_or_HUD	Pale dog-like entity named on screen in a small green/gray enclosure, foreground hand and HUD	coarse native hover-preview; 18s before end, narrative meaning not inferred
+-dMFUM0mU10	0:19	1792	opening	POV_or_HUD	Dim brown-gray block corridor with small lit point, lower HUD visible	coarse native hover-preview; chapter Old Minecraft Videos Reuplo...
+-dMFUM0mU10	14:59	1792	midpoint	external_graphic_or_document	Black title card with two short central white lines including number/episode marker	coarse native hover-preview; text not copied
+-dMFUM0mU10	29:36	1792	ending	alternate_game_view	Symmetrical gray interior with repeated pillars/objects and dark central object, viewed along aisle	coarse native hover-preview; 16s before end; chapter TW
+N3wUqKHtBP0	7:14	902	midpoint	external_graphic_or_document	Thin white metadata/text clipping centered on black, pale lines of text	coarse native hover-preview; text not transcribed
+N3wUqKHtBP0	14:44	902	ending	POV_or_HUD	Downward/forward dark-gray narrow stony room with pale side wall, foreground hand/HUD	coarse native hover-preview; 18s before end
+YISnxMg1nNM	0:19	1738	opening	external_graphic_or_document	White tilted webpage or record rectangle isolated on black field	coarse native hover-preview; illegible details
+YISnxMg1nNM	14:28	1738	midpoint	external_graphic_or_document	Dark real-world-looking night landscape with many pale distant lights across horizon	coarse native hover-preview; exact source unclear
+YISnxMg1nNM	28:40	1738	ending	POV_or_HUD	Large white title-like words over overhead game landscape, bright orange fire-like area and grassy boundary	coarse native hover-preview; title not copied; 18s before end
+hFspcEWAf-8	0:19	1986	opening	external_graphic_or_document	White channel/profile-like webpage with three rows of small video thumbnails and circular icon centered against black	coarse native hover-preview
+hFspcEWAf-8	16:31	1986	midpoint	external_graphic_or_document	Gray document/desktop text field with a single white highlighted horizontal row	coarse native hover-preview; no strings transcribed
+hFspcEWAf-8	32:46	1986	ending	POV_or_HUD	Bright daytime green-and-gray game environment with small central avatar in minecart-like assembly, tracks and native hotbar	coarse native hover-preview; 20s before end
+jtqXrhX8_DU	0:21	1673	opening	external_graphic_or_document	White media-grid page-like rectangle with thumbnail rows tilted against black	coarse native hover-preview; The first video
+jtqXrhX8_DU	13:47	1673	midpoint	unresolved	Solid white preview; scene unverified	invalid visual coding; Cursed version
+jtqXrhX8_DU	27:37	1673	ending	unresolved	Solid white preview; scene unverified	invalid visual coding; Solving the mystery
+jtqXrhX8_DU	13:24	1673	midpoint	POV_or_HUD	Centered readable-shape in-game book/paper interface over dim terrain; gray native button below	coarse native hover-preview; content not copied
+jtqXrhX8_DU	27:03	1673	ending	external_graphic_or_document	Pale ivory wiki/article-like page with text columns and list/table-like layout	coarse native hover-preview; 50s before end
+vjKwaLwX8Yo	0:19	1455	opening	external_graphic_or_document	White channel/media-grid-like screenshot with thumbnails arranged in rows on black background	coarse native hover-preview
+vjKwaLwX8Yo	12:06	1455	midpoint	POV_or_HUD	Dark gray stone/cave opening with upper-left older-version UI label, crosshair and bright hearts/hotbar	coarse native hover-preview; exact version not transcribed
+vjKwaLwX8Yo	24:00	1455	ending	external_graphic_or_document	White media/profile page with video-grid layout centered on dark field	coarse native hover-preview; 15s before end

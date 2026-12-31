@@ -1,0 +1,7 @@
+# zJZSWfxFL5E — oldest rank17, civilization event intervention versus agency
+https://www.youtube.com/watch?v=zJZSWfxFL5E — Jun18 2021 native expanded date. Full direct 160 cues 0:00–20:56, 3,681 mixed whitespace tokens, four explicit nonspeech markers. No AV.
+- 0:00–1:03 opens with ruins as historical mystery but explicitly calls this an eighth event; maps faction histories and begins on day1. Separate prior lore from evidence in current event.
+- 2:34–3:32 narrator intervenes to relieve resource shortage, discloses altered materials and overlooks an exception. This is authored setup, not uncontrolled experiment.
+- 5:31–8:48 faction votes and rewards change relative strength; later narrator directly distributes privileges and subjectively values architecture. Repeated progress comparisons provide readable before/after, not unbiased samples.
+- 10:52–14:31 unexpected participant adaptation, claimed remote changes during narrator sleep and gaps in observation. Explicitly distinguishes guesses then received information; uncertain provenance remains visible.
+- 15:43–17:20 host actively changes balance by supplying disadvantaged participants. 18:14–20:24 outcome reported for dominant faction, then host initiates an additional individual contest; participants initially resist fighting, later winner reported. Not one natural sequence without host interventions. Ashen: disclose rule changes, keep participant choice, distinguish observed changes from historical reports, offer fair opt-out; do not engineer conflict merely to force an ending.

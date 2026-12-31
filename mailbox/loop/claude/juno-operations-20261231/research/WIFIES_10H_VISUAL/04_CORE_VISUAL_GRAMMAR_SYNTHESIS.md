@@ -1,0 +1,26 @@
+# Visual grammar beyond darkness: 16/16 contemporary Wifies mystery sources, sparse direct evidence
+The official public timeline previews were observed manually in the native desktop player: 16/16 core ARG titles identifiable from the official latest thumbnail catalogue, plus two early technical videos and two pre-Unstable Spoke controls. A total 162 distinct displayed timestamp records are retained: 152 usable, 10 unresolved. Of these, 124 records belong to the core, 115 usable and 9 unresolved. Image screenshots were used to interpret only readable features; no source media were downloaded or copied into deliverables. Actual playback remained at 0:00 muted/buffering. This is not full-video watching, precise frame sampling, sound analysis, exact timing, cut count, or objective audience-attention measurement. Unlabeled/stale hover transitions were not counted as observations.
+
+## Core modes (all source IDs and exact timestamp in TSV)
+- Native-style first-person or HUD evidence: 73 of 115 usable samples; found in 16/16 core titles.
+- Separate archive gameplay mode: 9 samples, 5 titles, often maintaining pillar bars or desktop/app borders. Many are themselves POV; classified separately to make recording provenance salient.
+- Alternate game view: 9 samples, including wider location views/characters and close-up faces.
+- External document/graphic/media: 24 of 115 samples, present in 13/16 core title samples.
+- Early technical Wifies controls: 15 POV/HUD, 5 alternate, 2 mixed unclear and 1 separate graphic, 23 usable.
+- Old Spoke controls: 10 POV/HUD, 4 alternate, 14 usable, 1 unresolved.
+
+These are manually selected sparse observations, not time-proportional samples. In particular, native timeline preview availability is not guaranteed and the selected source samples differ in size/duration. The practical shift is not “cinematic footage replaced gameplay”: familiar game POV is still a strong recurring carrier, with more varied non-game evidence presentation. The comparison is descriptive and source-bound; causal role of editing style, retention or popularity cannot be inferred.
+
+## Scene carrier, evidence and clarification
+1. **Evidence before spectacle:** ordinary HUD/terrain makes a later claim inspectable. Bright controls in Watching (4:51/42:23), Kane (3:49/1:13:51), Finding (0:25) and Deleting (4:00) contradict a uniform dark-color prescription.
+2. **Source frame as attribution:** Beta 0:32/9:05 uses a game/app region within a desktop-like border; Xtreme 1:22/3:43 retains a desktop strip; Watching 12:52/27:29/45:56 uses pillarboxed earlier-looking footage. Use actual recording format; retain archive context and original aspect ratio, rather than artificially degrading all modern gameplay.
+3. **Cutaway as a change in reasoning, not a rhythm effect:** Searching 2:04 and 22:31, Disturbing 16:54, Leviathan 0:40 and 5:19, Alpha 0:15/3:03/8:14, and Xtreme 16:18/22:03 have document or analytical inserts. They establish separate evidence modes; specific details/wording at preview resolution are not authoritative. Ashen should use its own exact source-data graphics only, and place them at the question they answer.
+4. **The camera follows the problem:** M4TCHB0X sequel 0:33/4:20 uses title/comparison graphics; 35:07/43:01 uses drastic character close views; 49:48 first-person corridor. Character/person problems favor legible face/body and relationship when relevant; world problems favor scale, route and boundary.
+5. **Darkness is a local visibility constraint:** near-black HUD moments in Finding 14:12/24:03, original Matchbox 24:38, and Watching's bright alternatives indicate selective visibility, not an obligatory mood filter. In factual Farlands film, darkness is only justified by true world conditions; visual failure is reported as uncertainty and compared with controls.
+6. **Old Spoke contribution is visible action and consequence:** CLEANSING 1:55/3:59 engages near figures/flames, 9:07 water/grass environment, 27:58 overview; Annihilated 11:54 labels the facing opponent, 14:47 groups figures on a wide structure. For character drama, stage visible decision→changed environment or relationship; for factual investigations, stage actual test→changed result and show full consequences. This is source-inspired technique, not reproduction.
+
+## Original Ashen constraints
+- Use actual gameplay to establish the player view and source-native version; only a separate explanatory graphic can clarify source arrays. The graphic must not pretend to be a decoded world screenshot.
+- At the pause before a result, maintain enough visible evidence for viewer to form a prediction. Avoid rushed visual replacement and overlong empty frames; without actual playback, no Wifies-derived numeric cut cadence can be prescribed.
+- Version, coordinate, seed, flag, orientation, render distance and transition must be accurate in control pairs. Maintain title promise and visible contradiction. Rebuild difficult data cards for mobile (see 02_APPLIED_GRAPHIC_READABILITY_QA.md), then test on actual rendered assembly.
+- This visual architecture should remain valid with audio muted; future licensed/original soundtrack and footage audio require independent verification. Never imitate the reference's distinctive music, hooks, or instrumental passages.

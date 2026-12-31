@@ -1,0 +1,7 @@
+# hSr0900pMvA — oldest rank13, externally varied scarcity and accidental intervention
+https://www.youtube.com/watch?v=hSr0900pMvA — May21 2021 native expanded date. Full direct 175 cues 0:00–22:59, 3,672 mixed whitespace tokens, one pure-marker cue. No AV. Batch2.
+- 0:00–0:46 opening frames submerged ruins as story artifact then explicitly states authored daily rising-water rule. Current geography has a declared cause, not paranormal mystery.
+- 1:45–4:14 attachment to player-owned dog and memorial object, organizer offers rewards after loss. No claim of genuine player consent or objective experiment; host preferences alter incentives.
+- 5:16–7:25 compares visibly remembered land/village to submerged state (spoken commentary only); sleep interval disclosed. Repeated before/after locations are useful proof design if independently captured.
+- 9:17–9:47 host reports moderator accidentally distributed valuable resources to everyone; retrospectively embraces changed balance. This is direct confound, not evidence of purely environmental outcome. 10:22–16:15 faction shifts and uncertain predictions, environmental hazard changes successful outcomes; no causal isolation.
+- 17:15–18:21 narrator returns to ruins, rival roles shift from peace versus anarchy to coalition against dominant group. 21:03–22:38 vertical limit shared pressure, claimed faction victor and day100. Ashen: preserve specific location before/after, material object and participant agency, disclose accidental admin effects; never construct nonconsensual loss to force sympathy.

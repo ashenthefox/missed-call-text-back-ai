@@ -1,0 +1,303 @@
+{
+  "sample_total": 246,
+  "usable": 228,
+  "unresolved": 18,
+  "videos": {
+    "Mql3lP0-uMU": {
+      "usable": 7,
+      "unresolved": 0,
+      "categories": {
+        "wide object": 2,
+        "first_person": 3,
+        "first_person_close": 1,
+        "first_person_overlay": 1
+      },
+      "url": "https://www.youtube.com/watch?v=Mql3lP0-uMU"
+    },
+    "4f5M1fHxRrQ": {
+      "usable": 16,
+      "unresolved": 0,
+      "categories": {
+        "first_person_debug": 1,
+        "overhead_or_diagram": 1,
+        "graphic_insert": 1,
+        "first_person_overlay": 2,
+        "first_person": 5,
+        "graphic_overlay": 1,
+        "wide_world": 2,
+        "first_person_control": 2,
+        "overhead_world": 1
+      },
+      "url": "https://www.youtube.com/watch?v=4f5M1fHxRrQ"
+    },
+    "3V7Rvo4Gvic": {
+      "usable": 23,
+      "unresolved": 0,
+      "categories": {
+        "first_person_evidence": 5,
+        "analysis_insert": 2,
+        "first_person": 9,
+        "first_person_overlay": 1,
+        "first_person_dark": 3,
+        "external_graphic_or_document": 1,
+        "POV_or_HUD": 2
+      },
+      "url": "https://www.youtube.com/watch?v=3V7Rvo4Gvic"
+    },
+    "NnTycJg1MIo": {
+      "usable": 12,
+      "unresolved": 1,
+      "categories": {
+        "first_person": 7,
+        "HUD_overlay": 1,
+        "POV_or_HUD": 4
+      },
+      "url": "https://www.youtube.com/watch?v=NnTycJg1MIo"
+    },
+    "izNezNuv9sU": {
+      "usable": 11,
+      "unresolved": 3,
+      "categories": {
+        "full_screen_text": 1,
+        "text_graphic": 1,
+        "HUD_overlay": 1,
+        "first_person": 3,
+        "alternate_game_view": 1,
+        "POV_or_HUD": 2,
+        "external_graphic_or_document": 2
+      },
+      "url": "https://www.youtube.com/watch?v=izNezNuv9sU"
+    },
+    "0cq6v-GxwlA": {
+      "usable": 8,
+      "unresolved": 1,
+      "categories": {
+        "full_screen_text": 1,
+        "first_person": 6,
+        "POV_or_HUD": 1
+      },
+      "url": "https://www.youtube.com/watch?v=0cq6v-GxwlA"
+    },
+    "IHODl9MppNE": {
+      "usable": 7,
+      "unresolved": 1,
+      "categories": {
+        "wide gameplay": 2,
+        "first_person": 5
+      },
+      "url": "https://www.youtube.com/watch?v=IHODl9MppNE"
+    },
+    "5H9HRJmgnQA": {
+      "usable": 7,
+      "unresolved": 0,
+      "categories": {
+        "first_person": 5,
+        "wide environment": 1,
+        "wide gameplay": 1
+      },
+      "url": "https://www.youtube.com/watch?v=5H9HRJmgnQA"
+    },
+    "Ex6voZc-T8g": {
+      "usable": 10,
+      "unresolved": 2,
+      "categories": {
+        "title_graphic": 1,
+        "comparison_graphic": 1,
+        "first_person": 3,
+        "character_close": 2,
+        "POV_or_HUD": 3
+      },
+      "url": "https://www.youtube.com/watch?v=Ex6voZc-T8g"
+    },
+    "II5h5V1Cov0": {
+      "usable": 10,
+      "unresolved": 1,
+      "categories": {
+        "abstract_graphic": 1,
+        "first_person": 4,
+        "overhead_character": 1,
+        "character_close": 1,
+        "POV_or_HUD": 1,
+        "external_graphic_or_document": 1,
+        "alternate_game_view": 1
+      },
+      "url": "https://www.youtube.com/watch?v=II5h5V1Cov0"
+    },
+    "mmL4kosieGs": {
+      "usable": 10,
+      "unresolved": 1,
+      "categories": {
+        "character_over_shoulder": 1,
+        "first_person_overlay": 2,
+        "first_person": 2,
+        "external_document": 2,
+        "external_graphic_or_document": 3
+      },
+      "url": "https://www.youtube.com/watch?v=mmL4kosieGs"
+    },
+    "YhFHoat4PCY": {
+      "usable": 11,
+      "unresolved": 0,
+      "categories": {
+        "external_document": 1,
+        "first_person": 3,
+        "archival_gameplay": 3,
+        "wide object": 1,
+        "POV_or_HUD": 3
+      },
+      "url": "https://www.youtube.com/watch?v=YhFHoat4PCY"
+    },
+    "J5HVis7SmP4": {
+      "usable": 8,
+      "unresolved": 1,
+      "categories": {
+        "first_person": 5,
+        "POV_or_HUD": 3
+      },
+      "url": "https://www.youtube.com/watch?v=J5HVis7SmP4"
+    },
+    "HZtjpxO5rm8": {
+      "usable": 9,
+      "unresolved": 1,
+      "categories": {
+        "first_person": 3,
+        "wide environment": 1,
+        "archival_gameplay": 1,
+        "external_graphic_or_document": 1,
+        "POV_or_HUD": 3
+      },
+      "url": "https://www.youtube.com/watch?v=HZtjpxO5rm8"
+    },
+    "-dMFUM0mU10": {
+      "usable": 9,
+      "unresolved": 0,
+      "categories": {
+        "first_person": 3,
+        "analysis_insert": 1,
+        "wide environment": 2,
+        "POV_or_HUD": 1,
+        "external_graphic_or_document": 1,
+        "alternate_game_view": 1
+      },
+      "url": "https://www.youtube.com/watch?v=-dMFUM0mU10"
+    },
+    "N3wUqKHtBP0": {
+      "usable": 8,
+      "unresolved": 0,
+      "categories": {
+        "external_document": 2,
+        "full_screen_text": 1,
+        "first_person": 2,
+        "external_media": 1,
+        "external_graphic_or_document": 1,
+        "POV_or_HUD": 1
+      },
+      "url": "https://www.youtube.com/watch?v=N3wUqKHtBP0"
+    },
+    "YISnxMg1nNM": {
+      "usable": 9,
+      "unresolved": 0,
+      "categories": {
+        "archival_gameplay": 2,
+        "first_person_evidence": 1,
+        "external_document": 2,
+        "first_person": 1,
+        "external_graphic_or_document": 2,
+        "POV_or_HUD": 1
+      },
+      "url": "https://www.youtube.com/watch?v=YISnxMg1nNM"
+    },
+    "hFspcEWAf-8": {
+      "usable": 9,
+      "unresolved": 0,
+      "categories": {
+        "external_document": 1,
+        "first_person_overlay": 2,
+        "first_person": 3,
+        "external_graphic_or_document": 2,
+        "POV_or_HUD": 1
+      },
+      "url": "https://www.youtube.com/watch?v=hFspcEWAf-8"
+    },
+    "jtqXrhX8_DU": {
+      "usable": 8,
+      "unresolved": 3,
+      "categories": {
+        "archival_gameplay": 2,
+        "first_person": 1,
+        "external_document": 1,
+        "full_screen_text": 1,
+        "external_graphic_or_document": 2,
+        "POV_or_HUD": 1
+      },
+      "url": "https://www.youtube.com/watch?v=jtqXrhX8_DU"
+    },
+    "vjKwaLwX8Yo": {
+      "usable": 9,
+      "unresolved": 0,
+      "categories": {
+        "external_document": 3,
+        "first_person": 2,
+        "archival_gameplay": 1,
+        "external_graphic_or_document": 2,
+        "POV_or_HUD": 1
+      },
+      "url": "https://www.youtube.com/watch?v=vjKwaLwX8Yo"
+    },
+    "wL29zuHt4CU": {
+      "usable": 5,
+      "unresolved": 0,
+      "categories": {
+        "alternate_game_view": 4,
+        "external_graphic_or_document": 1
+      },
+      "url": "https://www.youtube.com/watch?v=wL29zuHt4CU"
+    },
+    "cQMnezYozKw": {
+      "usable": 4,
+      "unresolved": 1,
+      "categories": {
+        "POV_or_HUD": 3,
+        "archival_gameplay": 1
+      },
+      "url": "https://www.youtube.com/watch?v=cQMnezYozKw"
+    },
+    "836B1J_gkl4": {
+      "usable": 5,
+      "unresolved": 0,
+      "categories": {
+        "game_menu": 1,
+        "POV_or_HUD": 3,
+        "external_graphic_or_document": 1
+      },
+      "url": "https://www.youtube.com/watch?v=836B1J_gkl4"
+    },
+    "VNxEkUzTj84": {
+      "usable": 4,
+      "unresolved": 1,
+      "categories": {
+        "POV_or_HUD": 4
+      },
+      "url": "https://www.youtube.com/watch?v=VNxEkUzTj84"
+    },
+    "vK7_UvzKFC4": {
+      "usable": 5,
+      "unresolved": 0,
+      "categories": {
+        "POV_or_HUD": 1,
+        "external_graphic_or_document": 1,
+        "alternate_game_view": 3
+      },
+      "url": "https://www.youtube.com/watch?v=vK7_UvzKFC4"
+    },
+    "ua3YotfDqQw": {
+      "usable": 4,
+      "unresolved": 1,
+      "categories": {
+        "POV_or_HUD": 4
+      },
+      "url": "https://www.youtube.com/watch?v=ua3YotfDqQw"
+    }
+  },
+  "sampling": "Manual sparse native seek-bar preview timestamps as displayed; not exact decoded timestamps or random selection. Duplicated initially blank timestamp that later hydrated retained only as usable observation. Source player t=0 muted/buffering. No verified audio/full video; no downloaded media."
+}

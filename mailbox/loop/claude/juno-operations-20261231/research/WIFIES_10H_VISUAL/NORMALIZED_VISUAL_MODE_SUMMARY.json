@@ -1,0 +1,165 @@
+{
+  "definition": "Manual conservative consolidation of sparse preview categories. Archived gameplay separate even if POV; alternate game view means world/object or character shown differently, not a verified camera mode. Mixed/unclear excluded from any POV claim. Presence of category in sample is not whole-video screen-time, cuts, retention, or causal evidence. No full playback/audio.",
+  "group_counts": {
+    "early_technical_Wifies": {
+      "alternate_game_view": 5,
+      "POV_or_HUD": 15,
+      "mixed_unclear": 2,
+      "external_graphic_or_document": 1
+    },
+    "core_ARG": {
+      "POV_or_HUD": 101,
+      "external_graphic_or_document": 42,
+      "unresolved": 14,
+      "alternate_game_view": 12,
+      "archival_gameplay": 9
+    },
+    "pre_Unstable_Spoke": {
+      "alternate_game_view": 4,
+      "POV_or_HUD": 10,
+      "unresolved": 1
+    },
+    "technical_expansion_Wifies": {
+      "alternate_game_view": 7,
+      "external_graphic_or_document": 3,
+      "POV_or_HUD": 15,
+      "archival_gameplay": 1,
+      "unresolved": 3,
+      "game_menu": 1
+    }
+  },
+  "per_source_counts": {
+    "Mql3lP0-uMU": {
+      "alternate_game_view": 2,
+      "POV_or_HUD": 5
+    },
+    "4f5M1fHxRrQ": {
+      "POV_or_HUD": 10,
+      "mixed_unclear": 2,
+      "external_graphic_or_document": 1,
+      "alternate_game_view": 3
+    },
+    "3V7Rvo4Gvic": {
+      "POV_or_HUD": 20,
+      "external_graphic_or_document": 3
+    },
+    "NnTycJg1MIo": {
+      "POV_or_HUD": 12,
+      "unresolved": 1
+    },
+    "izNezNuv9sU": {
+      "external_graphic_or_document": 4,
+      "POV_or_HUD": 6,
+      "unresolved": 3,
+      "alternate_game_view": 1
+    },
+    "0cq6v-GxwlA": {
+      "external_graphic_or_document": 1,
+      "POV_or_HUD": 7,
+      "unresolved": 1
+    },
+    "IHODl9MppNE": {
+      "alternate_game_view": 2,
+      "POV_or_HUD": 5,
+      "unresolved": 1
+    },
+    "5H9HRJmgnQA": {
+      "POV_or_HUD": 5,
+      "alternate_game_view": 2
+    },
+    "Ex6voZc-T8g": {
+      "external_graphic_or_document": 2,
+      "POV_or_HUD": 6,
+      "unresolved": 2,
+      "alternate_game_view": 2
+    },
+    "II5h5V1Cov0": {
+      "external_graphic_or_document": 2,
+      "POV_or_HUD": 5,
+      "alternate_game_view": 3,
+      "unresolved": 1
+    },
+    "mmL4kosieGs": {
+      "alternate_game_view": 1,
+      "POV_or_HUD": 4,
+      "unresolved": 1,
+      "external_graphic_or_document": 5
+    },
+    "YhFHoat4PCY": {
+      "external_graphic_or_document": 1,
+      "POV_or_HUD": 6,
+      "archival_gameplay": 3,
+      "alternate_game_view": 1
+    },
+    "J5HVis7SmP4": {
+      "POV_or_HUD": 8,
+      "unresolved": 1
+    },
+    "HZtjpxO5rm8": {
+      "POV_or_HUD": 6,
+      "unresolved": 1,
+      "alternate_game_view": 1,
+      "archival_gameplay": 1,
+      "external_graphic_or_document": 1
+    },
+    "-dMFUM0mU10": {
+      "POV_or_HUD": 4,
+      "external_graphic_or_document": 2,
+      "alternate_game_view": 3
+    },
+    "N3wUqKHtBP0": {
+      "external_graphic_or_document": 5,
+      "POV_or_HUD": 3
+    },
+    "YISnxMg1nNM": {
+      "archival_gameplay": 2,
+      "POV_or_HUD": 3,
+      "external_graphic_or_document": 4
+    },
+    "hFspcEWAf-8": {
+      "external_graphic_or_document": 3,
+      "POV_or_HUD": 6
+    },
+    "jtqXrhX8_DU": {
+      "archival_gameplay": 2,
+      "POV_or_HUD": 2,
+      "external_graphic_or_document": 4,
+      "unresolved": 3
+    },
+    "vjKwaLwX8Yo": {
+      "external_graphic_or_document": 5,
+      "POV_or_HUD": 3,
+      "archival_gameplay": 1
+    },
+    "wL29zuHt4CU": {
+      "alternate_game_view": 4,
+      "external_graphic_or_document": 1
+    },
+    "cQMnezYozKw": {
+      "POV_or_HUD": 3,
+      "archival_gameplay": 1,
+      "unresolved": 1
+    },
+    "836B1J_gkl4": {
+      "game_menu": 1,
+      "POV_or_HUD": 3,
+      "external_graphic_or_document": 1
+    },
+    "VNxEkUzTj84": {
+      "POV_or_HUD": 4,
+      "unresolved": 1
+    },
+    "vK7_UvzKFC4": {
+      "POV_or_HUD": 1,
+      "external_graphic_or_document": 1,
+      "alternate_game_view": 3
+    },
+    "ua3YotfDqQw": {
+      "POV_or_HUD": 4,
+      "unresolved": 1
+    }
+  },
+  "core_sources_with_sampled_external_graphic_or_document": 14,
+  "core_sources_with_sampled_POV_or_HUD": 16,
+  "core_sources_with_sampled_archival_gameplay": 5
+}
