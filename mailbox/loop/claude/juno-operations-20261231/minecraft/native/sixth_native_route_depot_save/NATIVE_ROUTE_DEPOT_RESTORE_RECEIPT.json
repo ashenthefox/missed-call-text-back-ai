@@ -1,0 +1,22 @@
+{
+  "world_archive": "RECOVERED_30DEC/ASHEN_SIXTH_BETA_NATIVE_ROUTE_DEPOT_SAVE_30DEC.zip",
+  "bytes": 214082,
+  "sha256": "ae4895e4f9cb719bd331e94c65d4bf5cecd9b85f65a8347846a83ac6be6f05e4",
+  "exact_members": {
+    "ASHEN_AUTHORED_ROUTE_DEPOT/level.dat": "9d40990e8b7960f453465e3f0f353d84b442dea79dbc2e931056a53c76798a37",
+    "ASHEN_AUTHORED_ROUTE_DEPOT/region/r.-1.-1.mcr": "88c6bc9b641e2427747eedb9837cc1185a4570dfd59a669754c5da7acb651736",
+    "ASHEN_AUTHORED_ROUTE_DEPOT/region/r.-1.0.mcr": "1565e319bc5d241de37921f9ba2f3ce6d09f66c850ac98f4cde27ffba1a88876",
+    "ASHEN_AUTHORED_ROUTE_DEPOT/region/r.0.-1.mcr": "21367d3a41ec2954640e48681119eaba3921b3c7b53f1fdda126e1b8d7ada390",
+    "ASHEN_AUTHORED_ROUTE_DEPOT/region/r.0.0.mcr": "1cdaf10bf759a089880a7545eec3ef505bf04075ecff9ff8040cfaa70a69a68f",
+    "ASHEN_AUTHORED_ROUTE_DEPOT/session.lock": "54484a7f77470452ac7643a1fd349987d74a869eb3b4e5da6000e9e5e22f4872"
+  },
+  "cold_native_readback_identical": true,
+  "cold_independent_receipt_identical": true,
+  "frozen_world_files_unchanged": true,
+  "native_official_client_sha256": "af1fa04b8006d3ef78c7e24f8de4aa56f439a74d7f314827529062d5bab6db4c",
+  "native_read_log_sha256": "30cccaafd2e602fef76f8a89ba650c09bf34b7ab25cb0d859ad02b8f038e5204",
+  "primary_receipt_sha256": "1b5b8ca0c5fabadad74b559928b97c09049dfd67b64682a5882d2f79ed02207f",
+  "separate_authored_route_receipt_sha256": "42900b37d94ab2a77f06ea49983dadc84dc68a234dad777af9bbea89ede6bdb0",
+  "original_script_sha256": "2bd4db3a5e866317d3792411713411ddaeac07999c229f0ec12442da1d6410f9",
+  "original_contract_sha256": "4a7c0c29ee848a724064192b66b6c0d81659cec031b235753a5d2d49ed7f6e02"
+}

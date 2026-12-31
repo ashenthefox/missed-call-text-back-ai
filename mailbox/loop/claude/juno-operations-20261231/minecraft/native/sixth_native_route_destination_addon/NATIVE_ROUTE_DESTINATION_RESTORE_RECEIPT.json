@@ -1,0 +1,38 @@
+{
+  "world_archive": "RECOVERED_30DEC/ASHEN_SIXTH_BETA_NATIVE_ROUTE_DESTINATION_SAVE_30DEC.zip",
+  "bytes": 214723,
+  "sha256": "2020528847eb298260a74981392f5ba8975f1e9ed2e9e26092a13e2e9f4c27e5",
+  "exact_members": {
+    "ASHEN_AUTHORED_ROUTE_DEPOT_DESTINATION/level.dat": "7858ae2868a82930d66b7362abf9aaa1ebbc5a907de9a646b354f650b8a0677c",
+    "ASHEN_AUTHORED_ROUTE_DEPOT_DESTINATION/level.dat_old": "9d40990e8b7960f453465e3f0f353d84b442dea79dbc2e931056a53c76798a37",
+    "ASHEN_AUTHORED_ROUTE_DEPOT_DESTINATION/region/r.-1.-1.mcr": "88c6bc9b641e2427747eedb9837cc1185a4570dfd59a669754c5da7acb651736",
+    "ASHEN_AUTHORED_ROUTE_DEPOT_DESTINATION/region/r.-1.0.mcr": "d445a7260b49493944781263093527f7e9e4a2e1f38770acde3119386d5213ac",
+    "ASHEN_AUTHORED_ROUTE_DEPOT_DESTINATION/region/r.0.-1.mcr": "468d8e85c5fdc0759e0c7637828a332a191e36b3c66095e20d282619e331c9b5",
+    "ASHEN_AUTHORED_ROUTE_DEPOT_DESTINATION/region/r.0.0.mcr": "15a384cf6d76dc9bed8f8f8425b67791e30c28d3b769d8804213aba5399ff67d",
+    "ASHEN_AUTHORED_ROUTE_DEPOT_DESTINATION/session.lock": "fef9470ca87981cda2f3d1a447602986878b2356de9c89b88e3b43fdbaaaa389"
+  },
+  "original_archive": "RECOVERED_30DEC/ASHEN_SIXTH_BETA_NATIVE_ROUTE_DEPOT_SAVE_30DEC.zip",
+  "original_archive_sha256": "ae4895e4f9cb719bd331e94c65d4bf5cecd9b85f65a8347846a83ac6be6f05e4",
+  "original_archive_members": {
+    "ASHEN_AUTHORED_ROUTE_DEPOT/level.dat": "9d40990e8b7960f453465e3f0f353d84b442dea79dbc2e931056a53c76798a37",
+    "ASHEN_AUTHORED_ROUTE_DEPOT/region/r.-1.-1.mcr": "88c6bc9b641e2427747eedb9837cc1185a4570dfd59a669754c5da7acb651736",
+    "ASHEN_AUTHORED_ROUTE_DEPOT/region/r.-1.0.mcr": "1565e319bc5d241de37921f9ba2f3ce6d09f66c850ac98f4cde27ffba1a88876",
+    "ASHEN_AUTHORED_ROUTE_DEPOT/region/r.0.-1.mcr": "21367d3a41ec2954640e48681119eaba3921b3c7b53f1fdda126e1b8d7ada390",
+    "ASHEN_AUTHORED_ROUTE_DEPOT/region/r.0.0.mcr": "1cdaf10bf759a089880a7545eec3ef505bf04075ecff9ff8040cfaa70a69a68f",
+    "ASHEN_AUTHORED_ROUTE_DEPOT/session.lock": "54484a7f77470452ac7643a1fd349987d74a869eb3b4e5da6000e9e5e22f4872"
+  },
+  "cold_native_readback_identical": true,
+  "cold_independent_receipt_identical": true,
+  "frozen_original_and_new_files_unchanged": true,
+  "native_official_client_sha256": "af1fa04b8006d3ef78c7e24f8de4aa56f439a74d7f314827529062d5bab6db4c",
+  "native_read_log_sha256": "d254e804a164d3c4847dda0be9cc2a7080ebc7f89eb4d7177e4cc234e513ffc4",
+  "primary_receipt_sha256": "891e3f133937c158a9fb9b979851bb4e62eb04eecce1f8653c0615dcec6ef89c",
+  "exact_prior_source_and_receipt_hashes": {
+    "prior/AuthoredRouteFixture.java": "04532626c2b9c0d3b399d53340d9cf665a77b1b0e0f72372c9837bf2a5e64a34",
+    "prior/seed42.log": "888a9c972354ba198e0151f0c0843b771e80de2b21a12b84bd18894e9f14e72f",
+    "prior/BetaRouteDepot.java": "52e725cd92be6641d9c99962c9fe27ab2c32b5ff9745b6a5f8129b36aba1e3e7",
+    "prior/NATIVE_ROUTE_DEPOT_RECEIPT.json": "1b5b8ca0c5fabadad74b559928b97c09049dfd67b64682a5882d2f79ed02207f",
+    "prior/NATIVE_AUTHORED_ROUTE_FIXTURE_RECEIPT.json": "42900b37d94ab2a77f06ea49983dadc84dc68a234dad777af9bbea89ede6bdb0"
+  },
+  "original_script_sha256": "2bd4db3a5e866317d3792411713411ddaeac07999c229f0ec12442da1d6410f9"
+}
