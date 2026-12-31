@@ -1,0 +1,459 @@
+{
+  "scope": "Exact stock Beta1.7.3 native world block/light APIs and stock grass wp callback invoked manually with explicit scripted Random.nextInt values. Actual native block/light readback, no light override, no full world random-tick pool execution, no natural timing inference, player, client, real world, or gameplay.",
+  "source_mechanism": [
+    "Native grass ID2 wp randomized flag true; dirt ID3 flag false.",
+    "Source above light <4 and opacity>2: call nextInt(4), change source grass to dirt on zero, otherwise return.",
+    "Else source above light >=9: exactly one candidate offset x=nextInt(3)-1, y=nextInt(5)-3, z=nextInt(3)-1. Native selected dirt under above light>=4 and opacity<=2 becomes grass.",
+    "No candidate when source light4..8 and no decay branch; no stock cross-plot linkage.",
+    "Native full world scheduler source loops80 selected block samples per iterated chunk, checks uu.n flag before callback; this test does not exercise that world scheduling/player/chunk inclusion path."
+  ],
+  "summary": {
+    "seeds": 2,
+    "disposable_native_worlds": 14,
+    "matched_native_callback_tests": 12,
+    "no_callback_controls": 2,
+    "successful_native_spread": 2,
+    "successful_native_decay": 2,
+    "scripted_rng_miss_controls": 2,
+    "covered_target_controls": 2,
+    "non_dirt_controls": 2,
+    "covered_source_nonzero_rng_survival_controls": 2,
+    "actual_native_light_not_overridden": true,
+    "normalized_trace_identical_across_seeds": true
+  },
+  "official_client_jar_sha256": "af1fa04b8006d3ef78c7e24f8de4aa56f439a74d7f314827529062d5bab6db4c",
+  "source_class_sha256": {
+    "wp.class": "194fac825e575ea47cbec520419a188f40e633549c6451751a254d99dbf532bf",
+    "uu.class": "caeaf354357d66fc168c7f03bf62bb6c6a1fe459e9be6b537d4d5d1efabd0845",
+    "fd.class": "b91d4726c43ed2dad1a72fd8d925eaded8a7c365af5d9f37c3ad101b957a4100",
+    "lm.class": "ce93bdfff48935ca907ef111233cab0645dfb720ec9e9b5795fef65e9d093aa2"
+  },
+  "source_sha256": "70a7404f3241d61a8f3d61747c895a1fbcfedd6c27784d1c5e6550f13290aeb2",
+  "verifier_sha256": "5731d3ddbe2533872dd208266c37f878437a1de103a8991e5f3c83b772c44960",
+  "native_logs": {
+    "seed42.log": "e86343b84f1da2fee5d1fb317f2cc2f1d95fdb06ce9b7a7e72f678e440a5e603",
+    "seed1337.log": "57b73efc28282f3848be22a54be8ff8f5950049618883c0105fd4a2b7e84d17c"
+  },
+  "rows": [
+    {
+      "seed": 42,
+      "scenario": "open_hit",
+      "native_source_before": 2,
+      "native_target_before": 3,
+      "native_source_cover": 0,
+      "native_target_cover": 0,
+      "native_source_light": 15,
+      "native_target_light": 15,
+      "native_source_opacity": 0,
+      "native_target_opacity": 0,
+      "forced_selected_dx": 1,
+      "native_selected_id": 3,
+      "native_selected_light": 15,
+      "manual_stock_callback": true,
+      "controlled_rng_calls": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "expected_source_after": 2,
+      "expected_target_after": 2,
+      "native_source_after": 2,
+      "native_target_after": 2
+    },
+    {
+      "seed": 42,
+      "scenario": "open_rng_miss",
+      "native_source_before": 2,
+      "native_target_before": 3,
+      "native_source_cover": 0,
+      "native_target_cover": 0,
+      "native_source_light": 15,
+      "native_target_light": 15,
+      "native_source_opacity": 0,
+      "native_target_opacity": 0,
+      "forced_selected_dx": -1,
+      "native_selected_id": 0,
+      "native_selected_light": 15,
+      "manual_stock_callback": true,
+      "controlled_rng_calls": [
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "expected_source_after": 2,
+      "expected_target_after": 3,
+      "native_source_after": 2,
+      "native_target_after": 3
+    },
+    {
+      "seed": 42,
+      "scenario": "open_non_dirt",
+      "native_source_before": 2,
+      "native_target_before": 1,
+      "native_source_cover": 0,
+      "native_target_cover": 0,
+      "native_source_light": 15,
+      "native_target_light": 15,
+      "native_source_opacity": 0,
+      "native_target_opacity": 0,
+      "forced_selected_dx": 1,
+      "native_selected_id": 1,
+      "native_selected_light": 15,
+      "manual_stock_callback": true,
+      "controlled_rng_calls": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "expected_source_after": 2,
+      "expected_target_after": 1,
+      "native_source_after": 2,
+      "native_target_after": 1
+    },
+    {
+      "seed": 42,
+      "scenario": "covered_target",
+      "native_source_before": 2,
+      "native_target_before": 3,
+      "native_source_cover": 0,
+      "native_target_cover": 1,
+      "native_source_light": 15,
+      "native_target_light": 0,
+      "native_source_opacity": 0,
+      "native_target_opacity": 255,
+      "forced_selected_dx": 1,
+      "native_selected_id": 3,
+      "native_selected_light": 0,
+      "manual_stock_callback": true,
+      "controlled_rng_calls": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "expected_source_after": 2,
+      "expected_target_after": 3,
+      "native_source_after": 2,
+      "native_target_after": 3
+    },
+    {
+      "seed": 42,
+      "scenario": "covered_source_decay",
+      "native_source_before": 2,
+      "native_target_before": 3,
+      "native_source_cover": 1,
+      "native_target_cover": 0,
+      "native_source_light": 0,
+      "native_target_light": 15,
+      "native_source_opacity": 255,
+      "native_target_opacity": 0,
+      "forced_selected_dx": 1,
+      "native_selected_id": 3,
+      "native_selected_light": 15,
+      "manual_stock_callback": true,
+      "controlled_rng_calls": [
+        [
+          4,
+          0
+        ]
+      ],
+      "expected_source_after": 3,
+      "expected_target_after": 3,
+      "native_source_after": 3,
+      "native_target_after": 3
+    },
+    {
+      "seed": 42,
+      "scenario": "covered_source_rng_survival",
+      "native_source_before": 2,
+      "native_target_before": 3,
+      "native_source_cover": 1,
+      "native_target_cover": 0,
+      "native_source_light": 0,
+      "native_target_light": 15,
+      "native_source_opacity": 255,
+      "native_target_opacity": 0,
+      "forced_selected_dx": 1,
+      "native_selected_id": 3,
+      "native_selected_light": 15,
+      "manual_stock_callback": true,
+      "controlled_rng_calls": [
+        [
+          4,
+          1
+        ]
+      ],
+      "expected_source_after": 2,
+      "expected_target_after": 3,
+      "native_source_after": 2,
+      "native_target_after": 3
+    },
+    {
+      "seed": 42,
+      "scenario": "bright_no_callback",
+      "native_source_before": 2,
+      "native_target_before": 3,
+      "native_source_cover": 0,
+      "native_target_cover": 0,
+      "native_source_light": 15,
+      "native_target_light": 15,
+      "native_source_opacity": 0,
+      "native_target_opacity": 0,
+      "forced_selected_dx": 1,
+      "native_selected_id": 3,
+      "native_selected_light": 15,
+      "manual_stock_callback": false,
+      "controlled_rng_calls": [],
+      "expected_source_after": 2,
+      "expected_target_after": 3,
+      "native_source_after": 2,
+      "native_target_after": 3
+    },
+    {
+      "seed": 1337,
+      "scenario": "open_hit",
+      "native_source_before": 2,
+      "native_target_before": 3,
+      "native_source_cover": 0,
+      "native_target_cover": 0,
+      "native_source_light": 15,
+      "native_target_light": 15,
+      "native_source_opacity": 0,
+      "native_target_opacity": 0,
+      "forced_selected_dx": 1,
+      "native_selected_id": 3,
+      "native_selected_light": 15,
+      "manual_stock_callback": true,
+      "controlled_rng_calls": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "expected_source_after": 2,
+      "expected_target_after": 2,
+      "native_source_after": 2,
+      "native_target_after": 2
+    },
+    {
+      "seed": 1337,
+      "scenario": "open_rng_miss",
+      "native_source_before": 2,
+      "native_target_before": 3,
+      "native_source_cover": 0,
+      "native_target_cover": 0,
+      "native_source_light": 15,
+      "native_target_light": 15,
+      "native_source_opacity": 0,
+      "native_target_opacity": 0,
+      "forced_selected_dx": -1,
+      "native_selected_id": 0,
+      "native_selected_light": 15,
+      "manual_stock_callback": true,
+      "controlled_rng_calls": [
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "expected_source_after": 2,
+      "expected_target_after": 3,
+      "native_source_after": 2,
+      "native_target_after": 3
+    },
+    {
+      "seed": 1337,
+      "scenario": "open_non_dirt",
+      "native_source_before": 2,
+      "native_target_before": 1,
+      "native_source_cover": 0,
+      "native_target_cover": 0,
+      "native_source_light": 15,
+      "native_target_light": 15,
+      "native_source_opacity": 0,
+      "native_target_opacity": 0,
+      "forced_selected_dx": 1,
+      "native_selected_id": 1,
+      "native_selected_light": 15,
+      "manual_stock_callback": true,
+      "controlled_rng_calls": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "expected_source_after": 2,
+      "expected_target_after": 1,
+      "native_source_after": 2,
+      "native_target_after": 1
+    },
+    {
+      "seed": 1337,
+      "scenario": "covered_target",
+      "native_source_before": 2,
+      "native_target_before": 3,
+      "native_source_cover": 0,
+      "native_target_cover": 1,
+      "native_source_light": 15,
+      "native_target_light": 0,
+      "native_source_opacity": 0,
+      "native_target_opacity": 255,
+      "forced_selected_dx": 1,
+      "native_selected_id": 3,
+      "native_selected_light": 0,
+      "manual_stock_callback": true,
+      "controlled_rng_calls": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "expected_source_after": 2,
+      "expected_target_after": 3,
+      "native_source_after": 2,
+      "native_target_after": 3
+    },
+    {
+      "seed": 1337,
+      "scenario": "covered_source_decay",
+      "native_source_before": 2,
+      "native_target_before": 3,
+      "native_source_cover": 1,
+      "native_target_cover": 0,
+      "native_source_light": 0,
+      "native_target_light": 15,
+      "native_source_opacity": 255,
+      "native_target_opacity": 0,
+      "forced_selected_dx": 1,
+      "native_selected_id": 3,
+      "native_selected_light": 15,
+      "manual_stock_callback": true,
+      "controlled_rng_calls": [
+        [
+          4,
+          0
+        ]
+      ],
+      "expected_source_after": 3,
+      "expected_target_after": 3,
+      "native_source_after": 3,
+      "native_target_after": 3
+    },
+    {
+      "seed": 1337,
+      "scenario": "covered_source_rng_survival",
+      "native_source_before": 2,
+      "native_target_before": 3,
+      "native_source_cover": 1,
+      "native_target_cover": 0,
+      "native_source_light": 0,
+      "native_target_light": 15,
+      "native_source_opacity": 255,
+      "native_target_opacity": 0,
+      "forced_selected_dx": 1,
+      "native_selected_id": 3,
+      "native_selected_light": 15,
+      "manual_stock_callback": true,
+      "controlled_rng_calls": [
+        [
+          4,
+          1
+        ]
+      ],
+      "expected_source_after": 2,
+      "expected_target_after": 3,
+      "native_source_after": 2,
+      "native_target_after": 3
+    },
+    {
+      "seed": 1337,
+      "scenario": "bright_no_callback",
+      "native_source_before": 2,
+      "native_target_before": 3,
+      "native_source_cover": 0,
+      "native_target_cover": 0,
+      "native_source_light": 15,
+      "native_target_light": 15,
+      "native_source_opacity": 0,
+      "native_target_opacity": 0,
+      "forced_selected_dx": 1,
+      "native_selected_id": 3,
+      "native_selected_light": 15,
+      "manual_stock_callback": false,
+      "controlled_rng_calls": [],
+      "expected_source_after": 2,
+      "expected_target_after": 3,
+      "native_source_after": 2,
+      "native_target_after": 3
+    }
+  ],
+  "actual_gameplay_verified": false,
+  "world_consciousness_verified": false
+}

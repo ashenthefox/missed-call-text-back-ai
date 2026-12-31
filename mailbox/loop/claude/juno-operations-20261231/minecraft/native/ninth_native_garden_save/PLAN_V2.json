@@ -1,0 +1,54 @@
+{
+  "scope": "AUTHORED static garden, stock Beta grass/dirt/wool and source shade controls only; no fictional controller installed, no consciousness or natural growth time claim",
+  "seed": 42,
+  "world": "ASHEN_AUTHORED_BALANCE_GARDEN",
+  "floor_y": 75,
+  "mapped_fixture_y": 76,
+  "prior_fixture_y": 110,
+  "source_x": 8,
+  "display_x": 40,
+  "marked_z": 8,
+  "unmarked_z": 40,
+  "exact_source_display_spacing": 32,
+  "source_initial": [
+    3,
+    0
+  ],
+  "cover_initial": [
+    0,
+    0
+  ],
+  "display_initial": [
+    35,
+    5
+  ],
+  "local_pair": [
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ]
+  ],
+  "control_pair": [
+    [
+      24,
+      76,
+      25
+    ],
+    [
+      25,
+      76,
+      25
+    ]
+  ],
+  "spawn": [
+    24,
+    75,
+    18
+  ],
+  "native_calibration": "on separate fresh cold copy: exact actual cover block1 light0 / air light15 individually, both wool metadata5 and both display light15; stock paired manual grass callback chosen RNG [2,3,1] bounds [3,5,3], only local dirt\u2192grass. Not automatic time, not fictional transfer.",
+  "bounded_overhead_correction": "Initial actual second display/local condition failed. Preserve first hold. Clear any native nonair cells in footprint above Y82 through Y127, log each removed block, and verify actual display/light/local state. No change to sample positions."
+}

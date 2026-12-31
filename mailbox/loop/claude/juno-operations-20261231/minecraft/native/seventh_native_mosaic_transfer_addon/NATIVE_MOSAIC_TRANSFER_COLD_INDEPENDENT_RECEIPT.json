@@ -1,0 +1,2604 @@
+{
+  "scope": "AUTHORED final flat painted-block gallery state after external synthetic choice/provenance controller explicit mapped stock block writes. No actual consent/actor/player, body/injury or real harm; static native save has no tags/controller installed; no actual client/footage.",
+  "world": "ASHEN_AUTHORED_MOSAIC_GALLERY_TRANSFER",
+  "seed": 42,
+  "version": 19132,
+  "world_time": 6000,
+  "spawn": [
+    17,
+    75,
+    17
+  ],
+  "no_player_tag": true,
+  "old_native_metadata_backup_held": true,
+  "original_11843_authored_state_changes_only_four_sample_cells": [
+    [
+      8,
+      78,
+      5,
+      35,
+      5,
+      0,
+      0
+    ],
+    [
+      9,
+      78,
+      5,
+      35,
+      11,
+      0,
+      0
+    ],
+    [
+      23,
+      78,
+      5,
+      0,
+      0,
+      35,
+      5
+    ],
+    [
+      24,
+      78,
+      5,
+      0,
+      0,
+      35,
+      11
+    ]
+  ],
+  "all_original_native_entity_tile_lists_preserved": true,
+  "native_nonplayer_entity_counts": {
+    "FallingSand": 88
+  },
+  "native_tile_counts": {
+    "MobSpawner": 1,
+    "Chest": 2
+  },
+  "actual_original_to_final_block_meta_difference_count": 4,
+  "changed_chunk_array_fields": [
+    [
+      0,
+      0,
+      [
+        "Blocks",
+        "Data",
+        "SkyLight",
+        "BlockLight"
+      ]
+    ],
+    [
+      1,
+      0,
+      [
+        "Blocks",
+        "Data",
+        "SkyLight",
+        "BlockLight"
+      ]
+    ]
+  ],
+  "sample_coordinates": [
+    [
+      8,
+      78,
+      5
+    ],
+    [
+      9,
+      78,
+      5
+    ],
+    [
+      10,
+      78,
+      5
+    ],
+    [
+      23,
+      78,
+      5
+    ],
+    [
+      24,
+      78,
+      5
+    ],
+    [
+      25,
+      78,
+      5
+    ],
+    [
+      32,
+      78,
+      9
+    ],
+    [
+      33,
+      78,
+      9
+    ],
+    [
+      34,
+      78,
+      9
+    ]
+  ],
+  "initial_sample_states": [
+    [
+      35,
+      5
+    ],
+    [
+      35,
+      11
+    ],
+    [
+      35,
+      5
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      35,
+      5
+    ],
+    [
+      35,
+      5
+    ],
+    [
+      35,
+      11
+    ],
+    [
+      35,
+      5
+    ]
+  ],
+  "final_sample_states": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      35,
+      5
+    ],
+    [
+      35,
+      5
+    ],
+    [
+      35,
+      11
+    ],
+    [
+      35,
+      5
+    ],
+    [
+      35,
+      5
+    ],
+    [
+      35,
+      11
+    ],
+    [
+      35,
+      5
+    ]
+  ],
+  "initial_counts": [
+    3,
+    1,
+    3
+  ],
+  "final_counts": [
+    1,
+    3,
+    3
+  ],
+  "final_native_panel_block_meta_top_to_bottom": {
+    "portrait": [
+      [
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          9
+        ]
+      ],
+      [
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          9
+        ]
+      ],
+      [
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          9
+        ]
+      ],
+      [
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          15
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          15
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          9
+        ]
+      ],
+      [
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          9
+        ]
+      ],
+      [
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          15
+        ],
+        [
+          35,
+          15
+        ],
+        [
+          35,
+          15
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          9
+        ]
+      ],
+      [
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          9
+        ]
+      ],
+      [
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          9
+        ]
+      ],
+      [
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          11
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          35,
+          5
+        ],
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          11
+        ]
+      ]
+    ],
+    "mural": [
+      [
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          11
+        ]
+      ],
+      [
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          11
+        ]
+      ],
+      [
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          11
+        ]
+      ],
+      [
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          5
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ]
+      ],
+      [
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          5
+        ],
+        [
+          35,
+          5
+        ],
+        [
+          35,
+          5
+        ],
+        [
+          35,
+          5
+        ],
+        [
+          35,
+          5
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          0
+        ]
+      ],
+      [
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          5
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ]
+      ],
+      [
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          11
+        ]
+      ],
+      [
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          11
+        ]
+      ],
+      [
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          5
+        ],
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          5
+        ],
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          11
+        ]
+      ]
+    ]
+  },
+  "exact_prior_authored_trace_match": true,
+  "explicit_authored_transfer_count": 2,
+  "explicit_rejected_event_count": 10,
+  "native_source_linked_authored_trace_rows": [
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,0,STOCK_STAGED_ARTWORK_AND_AUTHORED_RECORD_SETUP,-,-,-1,-1,setup,false,0,0,3,1,3,35:5;35:11;35:5;0:0;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:0;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,1,STOCK_VIEW_ONLY_READBACK,-,-,-1,-1,no_transfer_event,false,0,0,3,1,3,35:5;35:11;35:5;0:0;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:0;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,2,PREDICTION_BEFORE_AUTHORED_TRANSFER,event_denied,mosaic_token_001,0,3,consent_required,false,0,0,3,1,3,35:5;35:11;35:5;0:0;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:0;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,3,OBSERVED_NATIVE_BLOCK_AND_RECORD_READBACK,event_denied,mosaic_token_001,0,3,consent_required,false,0,0,3,1,3,35:5;35:11;35:5;0:0;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:0;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,4,AUTHORED_FICTIONAL_BUILDER_AUTHORIZATION,-,-,-1,-1,consent_granted,true,0,0,3,1,3,35:5;35:11;35:5;0:0;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:0;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,5,PREDICTION_BEFORE_AUTHORED_TRANSFER,event_untagged,mosaic_token_001,6,3,invalid_source_or_destination,true,0,0,3,1,3,35:5;35:11;35:5;0:0;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:0;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,6,OBSERVED_NATIVE_BLOCK_AND_RECORD_READBACK,event_untagged,mosaic_token_001,6,3,invalid_source_or_destination,true,0,0,3,1,3,35:5;35:11;35:5;0:0;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:0;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,7,PREDICTION_BEFORE_AUTHORED_TRANSFER,event_wrong_tag,mosaic_token_002,0,3,provenance_mismatch,true,0,0,3,1,3,35:5;35:11;35:5;0:0;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:0;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,8,OBSERVED_NATIVE_BLOCK_AND_RECORD_READBACK,event_wrong_tag,mosaic_token_002,0,3,provenance_mismatch,true,0,0,3,1,3,35:5;35:11;35:5;0:0;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:0;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,9,PREDICTION_BEFORE_AUTHORED_TRANSFER,event_unknown,unknown,0,3,provenance_mismatch,true,0,0,3,1,3,35:5;35:11;35:5;0:0;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:0;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,10,OBSERVED_NATIVE_BLOCK_AND_RECORD_READBACK,event_unknown,unknown,0,3,provenance_mismatch,true,0,0,3,1,3,35:5;35:11;35:5;0:0;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:0;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,11,PREDICTION_BEFORE_AUTHORED_TRANSFER,event_occupied,mosaic_token_003,2,5,occupied_destination,true,0,0,3,1,3,35:5;35:11;35:5;0:0;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:0;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,12,OBSERVED_NATIVE_BLOCK_AND_RECORD_READBACK,event_occupied,mosaic_token_003,2,5,occupied_destination,true,0,0,3,1,3,35:5;35:11;35:5;0:0;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:0;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,13,PREDICTION_BEFORE_AUTHORED_TRANSFER,event_wrong_color,mosaic_token_001,0,4,material_mismatch,true,0,0,3,1,3,35:5;35:11;35:5;0:0;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:0;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,14,OBSERVED_NATIVE_BLOCK_AND_RECORD_READBACK,event_wrong_color,mosaic_token_001,0,4,material_mismatch,true,0,0,3,1,3,35:5;35:11;35:5;0:0;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:0;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,15,PREDICTION_BEFORE_AUTHORED_TRANSFER,event1,mosaic_token_001,0,3,authorized_matching_transfer,true,1,0,3,1,3,35:5;35:11;35:5;0:0;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:0;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,16,AUTHORED_EXPLICIT_NATIVE_BLOCK_TRANSFER,event1,mosaic_token_001,0,3,authorized_matching_transfer,true,1,1,2,2,3,0:0;35:11;35:5;35:5;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:3;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,17,OBSERVED_NATIVE_BLOCK_AND_RECORD_READBACK,event1,mosaic_token_001,0,3,authorized_matching_transfer,true,1,1,2,2,3,0:0;35:11;35:5;35:5;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:3;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,18,PREDICTION_BEFORE_AUTHORED_TRANSFER,event1,mosaic_token_002,1,4,duplicate_event,true,0,1,2,2,3,0:0;35:11;35:5;35:5;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:3;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,19,OBSERVED_NATIVE_BLOCK_AND_RECORD_READBACK,event1,mosaic_token_002,1,4,duplicate_event,true,0,1,2,2,3,0:0;35:11;35:5;35:5;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:3;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,20,PREDICTION_BEFORE_AUTHORED_TRANSFER,event_moved,mosaic_token_001,0,3,provenance_mismatch,true,0,1,2,2,3,0:0;35:11;35:5;35:5;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:3;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,21,OBSERVED_NATIVE_BLOCK_AND_RECORD_READBACK,event_moved,mosaic_token_001,0,3,provenance_mismatch,true,0,1,2,2,3,0:0;35:11;35:5;35:5;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:3;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,22,AUTHORED_FICTIONAL_BUILDER_AUTHORIZATION,-,-,-1,-1,consent_revoked,false,0,1,2,2,3,0:0;35:11;35:5;35:5;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:3;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,23,PREDICTION_BEFORE_AUTHORED_TRANSFER,event_revoked,mosaic_token_002,1,4,consent_required,false,0,1,2,2,3,0:0;35:11;35:5;35:5;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:3;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,24,OBSERVED_NATIVE_BLOCK_AND_RECORD_READBACK,event_revoked,mosaic_token_002,1,4,consent_required,false,0,1,2,2,3,0:0;35:11;35:5;35:5;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:3;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,25,STOCK_VIEW_ONLY_READBACK,-,-,-1,-1,no_transfer_event,false,0,1,2,2,3,0:0;35:11;35:5;35:5;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:3;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,26,AUTHORED_FICTIONAL_BUILDER_AUTHORIZATION,-,-,-1,-1,consent_granted,true,0,1,2,2,3,0:0;35:11;35:5;35:5;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:3;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,27,PREDICTION_BEFORE_AUTHORED_TRANSFER,event2,mosaic_token_002,1,4,authorized_matching_transfer,true,1,1,2,2,3,0:0;35:11;35:5;35:5;0:0;35:5;35:5;35:11;35:5,mosaic_token_001:3;mosaic_token_002:1;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,28,AUTHORED_EXPLICIT_NATIVE_BLOCK_TRANSFER,event2,mosaic_token_002,1,4,authorized_matching_transfer,true,1,2,1,3,3,0:0;0:0;35:5;35:5;35:11;35:5;35:5;35:11;35:5,mosaic_token_001:3;mosaic_token_002:4;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,29,OBSERVED_NATIVE_BLOCK_AND_RECORD_READBACK,event2,mosaic_token_002,1,4,authorized_matching_transfer,true,1,2,1,3,3,0:0;0:0;35:5;35:5;35:11;35:5;35:5;35:11;35:5,mosaic_token_001:3;mosaic_token_002:4;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,30,PREDICTION_BEFORE_AUTHORED_TRANSFER,event2,mosaic_token_003,2,5,duplicate_event,true,0,2,1,3,3,0:0;0:0;35:5;35:5;35:11;35:5;35:5;35:11;35:5,mosaic_token_001:3;mosaic_token_002:4;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,31,OBSERVED_NATIVE_BLOCK_AND_RECORD_READBACK,event2,mosaic_token_003,2,5,duplicate_event,true,0,2,1,3,3,0:0;0:0;35:5;35:5;35:11;35:5;35:5;35:11;35:5,mosaic_token_001:3;mosaic_token_002:4;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,32,AUTHORED_FICTIONAL_BUILDER_AUTHORIZATION,-,-,-1,-1,consent_revoked,false,0,2,1,3,3,0:0;0:0;35:5;35:5;35:11;35:5;35:5;35:11;35:5,mosaic_token_001:3;mosaic_token_002:4;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,33,STOCK_VIEW_ONLY_READBACK,-,-,-1,-1,no_transfer_event,false,0,2,1,3,3,0:0;0:0;35:5;35:5;35:11;35:5;35:5;35:11;35:5,mosaic_token_001:3;mosaic_token_002:4;mosaic_token_003:2",
+    "MOSAIC_ROW,42,AUTHORED_FICTION_FIXTURE,34,FIXTURE_COMPLETE,-,-,-1,-1,complete,false,0,2,1,3,3,0:0;0:0;35:5;35:5;35:11;35:5;35:5;35:11;35:5,mosaic_token_001:3;mosaic_token_002:4;mosaic_token_003:2"
+  ],
+  "stock_static_final_wait_ticks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "native_body_support_cells": [
+    [
+      5,
+      76,
+      11
+    ],
+    [
+      6,
+      76,
+      11
+    ],
+    [
+      7,
+      76,
+      11
+    ],
+    [
+      8,
+      76,
+      11
+    ],
+    [
+      9,
+      76,
+      11
+    ],
+    [
+      10,
+      76,
+      11
+    ],
+    [
+      11,
+      76,
+      11
+    ],
+    [
+      12,
+      76,
+      11
+    ],
+    [
+      13,
+      76,
+      11
+    ],
+    [
+      14,
+      76,
+      11
+    ],
+    [
+      15,
+      76,
+      11
+    ],
+    [
+      16,
+      76,
+      11
+    ],
+    [
+      17,
+      76,
+      11
+    ],
+    [
+      18,
+      76,
+      11
+    ],
+    [
+      19,
+      76,
+      11
+    ],
+    [
+      20,
+      76,
+      11
+    ],
+    [
+      21,
+      76,
+      11
+    ],
+    [
+      22,
+      76,
+      11
+    ],
+    [
+      23,
+      76,
+      11
+    ],
+    [
+      24,
+      76,
+      11
+    ],
+    [
+      25,
+      76,
+      11
+    ],
+    [
+      26,
+      76,
+      11
+    ],
+    [
+      27,
+      76,
+      11
+    ],
+    [
+      28,
+      76,
+      11
+    ],
+    [
+      29,
+      76,
+      11
+    ],
+    [
+      30,
+      76,
+      11
+    ],
+    [
+      31,
+      76,
+      11
+    ],
+    [
+      32,
+      76,
+      11
+    ],
+    [
+      33,
+      76,
+      11
+    ],
+    [
+      34,
+      76,
+      11
+    ],
+    [
+      17,
+      76,
+      6
+    ],
+    [
+      17,
+      76,
+      7
+    ],
+    [
+      17,
+      76,
+      8
+    ],
+    [
+      17,
+      76,
+      9
+    ],
+    [
+      17,
+      76,
+      10
+    ],
+    [
+      17,
+      76,
+      11
+    ],
+    [
+      17,
+      76,
+      12
+    ],
+    [
+      17,
+      76,
+      13
+    ],
+    [
+      17,
+      76,
+      14
+    ],
+    [
+      17,
+      76,
+      15
+    ],
+    [
+      17,
+      76,
+      16
+    ],
+    [
+      17,
+      76,
+      17
+    ],
+    [
+      16,
+      76,
+      17
+    ],
+    [
+      17,
+      76,
+      17
+    ],
+    [
+      18,
+      76,
+      17
+    ],
+    [
+      19,
+      76,
+      17
+    ],
+    [
+      8,
+      76,
+      6
+    ],
+    [
+      9,
+      76,
+      6
+    ],
+    [
+      10,
+      76,
+      6
+    ],
+    [
+      23,
+      76,
+      6
+    ],
+    [
+      24,
+      76,
+      6
+    ],
+    [
+      25,
+      76,
+      6
+    ],
+    [
+      32,
+      76,
+      10
+    ],
+    [
+      33,
+      76,
+      10
+    ],
+    [
+      34,
+      76,
+      10
+    ],
+    [
+      8,
+      76,
+      7
+    ],
+    [
+      8,
+      76,
+      8
+    ],
+    [
+      8,
+      76,
+      9
+    ],
+    [
+      8,
+      76,
+      10
+    ],
+    [
+      9,
+      76,
+      7
+    ],
+    [
+      9,
+      76,
+      8
+    ],
+    [
+      9,
+      76,
+      9
+    ],
+    [
+      9,
+      76,
+      10
+    ],
+    [
+      10,
+      76,
+      7
+    ],
+    [
+      10,
+      76,
+      8
+    ],
+    [
+      10,
+      76,
+      9
+    ],
+    [
+      10,
+      76,
+      10
+    ],
+    [
+      23,
+      76,
+      7
+    ],
+    [
+      23,
+      76,
+      8
+    ],
+    [
+      23,
+      76,
+      9
+    ],
+    [
+      23,
+      76,
+      10
+    ],
+    [
+      24,
+      76,
+      7
+    ],
+    [
+      24,
+      76,
+      8
+    ],
+    [
+      24,
+      76,
+      9
+    ],
+    [
+      24,
+      76,
+      10
+    ],
+    [
+      25,
+      76,
+      7
+    ],
+    [
+      25,
+      76,
+      8
+    ],
+    [
+      25,
+      76,
+      9
+    ],
+    [
+      25,
+      76,
+      10
+    ],
+    [
+      32,
+      76,
+      10
+    ],
+    [
+      33,
+      76,
+      10
+    ],
+    [
+      34,
+      76,
+      10
+    ]
+  ],
+  "unique_safe_cells": 77,
+  "persisted_chunk_count": 80,
+  "terrain_populated_count": 49,
+  "chunks": [
+    {
+      "cx": -3,
+      "cz": -3,
+      "array_sha256": {
+        "Blocks": "498e66d08e904c3fae861453149077cc275e210e763edffbae0aa3e8142fcd22",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "0142fe0d4a539cbd546ad838e47b637e80ab407a96cd280320e9c74adf8415fb",
+        "BlockLight": "5ae5bbcf3bb44e96280d29ab03ed695b87491ca2ca8f9bb4318ea7c0a7ab2ddf",
+        "HeightMap": "1c46c395afdb96cdd0212b01d377d462c3244acd3be40dd2a9349d84badd9fff"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "c49c80ae719e6ea64a6969262aaefb6f1cf3f6f9c4ed679659db47a33ac74078"
+    },
+    {
+      "cx": -3,
+      "cz": -2,
+      "array_sha256": {
+        "Blocks": "af9fff180aeaf339265dc6a3c5058f77c50ea59274001e1a22c917ab192b22a8",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "cb48afcc7b48a88db623aa35a9af9249ea072313a2403bb3f93c486ec1c56e67",
+        "BlockLight": "ddf751d7e3bdb880366df71eb35d733515ad91bfda22657da4b1d67c93f1f6c5",
+        "HeightMap": "2c3605e556d7345d0c6eff7623277a86e7ce52d917ffce927bf8bbd6709ae235"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "e255650338f6a3e4aaf0ed83f0051882b27c7d6613e3606c0de7d820ac62912b"
+    },
+    {
+      "cx": -3,
+      "cz": -1,
+      "array_sha256": {
+        "Blocks": "9abaa279bc236c90e1d10d0241bda5928c96a048674e06ee977d20b549d5cd7b",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "daae6fee7952cddc42f6154d5a5b4aec10e28a8572ed6fa7f32f0a7127daa28c",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "6c0e43044ac05090d1a4433a9d0964fdb26ac8e4583ea74beca051b7ad634939"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "b2eed83c60bba11867dbfeb120dcf68712b1512737afacffb86f5093c4053fec"
+    },
+    {
+      "cx": -3,
+      "cz": 0,
+      "array_sha256": {
+        "Blocks": "7c05561f691649fcf203f8410ab804a58acea3b386535204719a364313ed9cb3",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "f0f2c64c8bcd396d54d1adec6503e6f2663793073f1eec47886b0af220afed12",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "7bec4e41ed6efa8a42374f37b2b5f0dfebe5af4b81d7dfa60ab3f0838127e208"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "7685a9fc7199377a4604dc1ec2f41ae73aea48f0f8bbc39217e0a3cd17f632f7"
+    },
+    {
+      "cx": -3,
+      "cz": 1,
+      "array_sha256": {
+        "Blocks": "adeaf459b759b6ad85ffba4089d49165ed2ef53a3789f743392ad6976256d202",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "ec66d31bb45bd438a39e74f3f92a90dd033186c7b9c1601bd3cc2793a883fc58",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "7bec4e41ed6efa8a42374f37b2b5f0dfebe5af4b81d7dfa60ab3f0838127e208"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "aa4a943f729d04c0f9275554e2779c1bb0fb17e1db3c2bb60f53d156f5c0b6a7"
+    },
+    {
+      "cx": -3,
+      "cz": 2,
+      "array_sha256": {
+        "Blocks": "c0279f6fce5dd16e7a206b4f8972eab285b3c78bb7aabfd2086ce0d8e32ba111",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "fe573b4723e395bea960a2da58b8ed180c5741f39b356de4065e34ccc11f8002",
+        "BlockLight": "4ef809052c58dc8f4d01041d6ba4e5c6299ff2f1e08970eb38e6c560362debfa",
+        "HeightMap": "7bec4e41ed6efa8a42374f37b2b5f0dfebe5af4b81d7dfa60ab3f0838127e208"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "96cbdcd8aa7781e1bb3415ea4db94630d5e41e77d325e57fe450a8f78f715500"
+    },
+    {
+      "cx": -3,
+      "cz": 3,
+      "array_sha256": {
+        "Blocks": "0475dee6526c6d0fb95429608f55f9fab108fed966f3f2665a73742cf0def252",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "fe573b4723e395bea960a2da58b8ed180c5741f39b356de4065e34ccc11f8002",
+        "BlockLight": "57e5efa1ae3e8bb1c7d60f8ceee72b15a6c52ecd2fc1572eb23ea5277941f5ab",
+        "HeightMap": "7bec4e41ed6efa8a42374f37b2b5f0dfebe5af4b81d7dfa60ab3f0838127e208"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "73d665a1e02ac1214992fa27fb42e8098e87db3688b66e12abb322fc19a8badf"
+    },
+    {
+      "cx": -3,
+      "cz": 4,
+      "array_sha256": {
+        "Blocks": "37c1c9cc3d41f48da994ef2bd15c6f400a5082267fe0d1ccd64fdc4f94ffe7ac",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "fe573b4723e395bea960a2da58b8ed180c5741f39b356de4065e34ccc11f8002",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "7bec4e41ed6efa8a42374f37b2b5f0dfebe5af4b81d7dfa60ab3f0838127e208"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "846818c6e4e27952dcdceca020030e0015fbd6d6041fb5ef9c95564c856f7aa9"
+    },
+    {
+      "cx": -2,
+      "cz": -3,
+      "array_sha256": {
+        "Blocks": "9f6cf2bd18974fc7d61bd1c222b79199a9bc6961844961f50dafbf08442750a3",
+        "Data": "3abd8db7232e8762222d90349791328311d97223502cf5fadb07d0bb9f0ec68b",
+        "SkyLight": "487c2f930959392499cb73b8e6985030a24dfb167a6a428b4852cdaeb8938acd",
+        "BlockLight": "14719175a74270467c24300f7945c3e55d98dd2f401ffb4f93bf50954551718c",
+        "HeightMap": "6097c7c52eb25de384ca77c9ed604237e70d9d80edab0f3610b42c80b2657f9b"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "1886723d61522863a697832b67515e58eca0a43309bd3121c957ffa0c45e9e52"
+    },
+    {
+      "cx": -2,
+      "cz": -2,
+      "array_sha256": {
+        "Blocks": "4f3228634f68a406da98133ebf1b52ec695b16b1b2daebca4865a21e4a73f878",
+        "Data": "ab1fb51ff6748a29d7ee93f9bea74c06b829a9fcc7a3eb5ddb1358fe9dfd1ee2",
+        "SkyLight": "dd87621dc99e9f89bd2fdaabdcfbfd1c3f5271c7a28a451df4875afd2ac418a0",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "22d288867e3454ede2d6fd5c17f8cb6062230a87994a2302c38cd0b385682805"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "0dbe5819a4532b333a801ac937e36f200ff573c325e8e4268df2da7cce544359"
+    },
+    {
+      "cx": -2,
+      "cz": -1,
+      "array_sha256": {
+        "Blocks": "df46861128ebb1c8307cb3f1cebf46b2b896e93c72c200a7537bc60bbfd45d38",
+        "Data": "fd0adb1eec57a2f211270be3c0d353f023351513c860079e952b49f219adaf45",
+        "SkyLight": "370acdb454ac84a259b8fe498916165491686485b594b3858a3aa4c6e76e775d",
+        "BlockLight": "f8ffb790b11e618b20425dcea63f6bd01e9931a4e6f3960243a572a9c632bf16",
+        "HeightMap": "b81ecc0d09105548f5b00e238d7d555bd04cfd6a6d0dbc92f65151f595035421"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "1fc34af41101633d5b210bb46efe6ee35750a4bf6dfcd91ad9537a4c9dd47817"
+    },
+    {
+      "cx": -2,
+      "cz": 0,
+      "array_sha256": {
+        "Blocks": "8841549555b4f230aa12c394659ccf36f502b609ce4de7fbbfe08281c29e7efd",
+        "Data": "689216697fb3ff2166179e9edc81d4a1ac444069790ec5fab942dd5c82674a48",
+        "SkyLight": "648a2ce1cf1b4d72239e5a56f76637865c62742b7ee90cdaf6f87c20e9d2d1d3",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "279d0bf9b4b01924093dc914a140a5de823d5c1b2b64103a4dc7affa1526be91"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "7f672ab71ad21db1b493951f7b7026bd0c4b7195fc0c1ef17b98798837c62f81"
+    },
+    {
+      "cx": -2,
+      "cz": 1,
+      "array_sha256": {
+        "Blocks": "37f7d5ae97f915b2882279a45036c1b09b39d363931824911ab453de6599302d",
+        "Data": "59891a2431dafe994bd24aa2265460422791c862d6f9596eb0e401047a9cce7f",
+        "SkyLight": "bf2468ea7a51baf1790ada2372e802aa588e63e83be19b1d29cdc29e69aa42e7",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "607cf120c58136c56717ce7f92843ad006b6edf35173fc41982ad69626895228"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "1ecc768662b8cc69ffe3a1d1a5ac9a00c747e1694f40523c1a57061b7c1ed3d0"
+    },
+    {
+      "cx": -2,
+      "cz": 2,
+      "array_sha256": {
+        "Blocks": "0e347c17414f4bdbb489bbbba11daed792eafdbd98b345e6b27fb4a73b588323",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "b7298dedb2bc6ecf638df3c37ff089f77db33e6dbcd048adab3cfaf35c3d0fb5",
+        "BlockLight": "81194b97d6846a561ed42f4288839c32c750a18bf593bad2d4cb7ea361880063",
+        "HeightMap": "1cfe1c41c0fd4e951069004e7de30be020d7a8437efcf06f1816660c625d9479"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "cb46e43390671124be428cea8a4f19bef57f1174b2de05b31de1f59688828082"
+    },
+    {
+      "cx": -2,
+      "cz": 3,
+      "array_sha256": {
+        "Blocks": "5404f483a8787a8f63d404627cccbb6eb8724a0ded6a9f71c35d6512a14eead5",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "afd0224ceee83b965ec991a6ce438d2bed4449361de881d9e0cc758ae4da2414",
+        "BlockLight": "6c0c7410dd3a15bf9411d621caeb1d0121e71dc925e58f4f019777634364be2a",
+        "HeightMap": "7bec4e41ed6efa8a42374f37b2b5f0dfebe5af4b81d7dfa60ab3f0838127e208"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "449729707df5a6d95bce53f8e2a562bfe209dc5abb77edbaafb45824fe60b4ed"
+    },
+    {
+      "cx": -2,
+      "cz": 4,
+      "array_sha256": {
+        "Blocks": "12b3294bd896b61a1163218f353e149da6891d0f7f5ff17f2e7a06cfc8048ac1",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "fe573b4723e395bea960a2da58b8ed180c5741f39b356de4065e34ccc11f8002",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "7bec4e41ed6efa8a42374f37b2b5f0dfebe5af4b81d7dfa60ab3f0838127e208"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "a6d57cf27c124db072b463336845891a21411c940c76b6c1ca591ba1edd3aa55"
+    },
+    {
+      "cx": -1,
+      "cz": -3,
+      "array_sha256": {
+        "Blocks": "0033160e9d60df8f039634176529a16043e842bfae11eb43e146796e19be5ec9",
+        "Data": "26acc95de0c7f807d32123bb7df6338a70ce15157943d80a037c33c2b095f6c4",
+        "SkyLight": "55710ba7085f296fe0103a9e419dc5f9a3194b79d9e57e3e4465ed1873075249",
+        "BlockLight": "4bba33a43195f9618a99cf19affb10fa79d8edabff864f7c9374639bdf66fd77",
+        "HeightMap": "606d32f15ecfac87b43e8f59a488d83f8e84e0633c3498385f1d00729575caa7"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "4eae9413dddb91685972c2ae004118604f22a0a9bc191ff2870b3038b72c1b8d"
+    },
+    {
+      "cx": -1,
+      "cz": -2,
+      "array_sha256": {
+        "Blocks": "312eb9ceae23ac46a4ebac098e6a9d9f1695b45c9914bc157f168d388ac8a0b0",
+        "Data": "7c193b3454ef181d2700ac7a8fe07843a731bcb1dfc1a09e8032b50cb1595bcb",
+        "SkyLight": "9df545e3d3a077f2ec615ec03d97aa9dd4e3eec1ea7968e3d262c5a4887fb448",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "7f9dc16dba6200c44bc29d9ca54bd03ad33a63c1e35ceb419c8ede27e238e838"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "e8b491fcae71340322999e0f5ba32233bfb418e1a9aebd43814869d95922948a"
+    },
+    {
+      "cx": -1,
+      "cz": -1,
+      "array_sha256": {
+        "Blocks": "bf2ebab9d5d12ca6b66214152fc343e432aa3f16e374b491bcb22db62f6d418e",
+        "Data": "000bc7b5dfa625f7dcad9e53acf29636efa2d906174bea07852865aa5c8d9b4f",
+        "SkyLight": "21679a929458880e4b5cb84dcb897cd07223fd4fd8e88d7578eeb20d291faae4",
+        "BlockLight": "94a809553425203fe1193a6ff62a335ddd30474fe98f1a26e362c0302accfe10",
+        "HeightMap": "c4788efeabf758730fe190f31e736f9b3c3da7ccc021dbc32ad2fdd1418e5655"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "f34af3669d7aef615d4009ffef892ad3750a99fb6e5afd7807ea1471b27cc280"
+    },
+    {
+      "cx": -1,
+      "cz": 0,
+      "array_sha256": {
+        "Blocks": "42f9cecb790ff0ebbc367ba3533add518505a933313d201e95c9e472f3332731",
+        "Data": "bcd19a98bc4e0090066cb85ec843fcb5c6a5ad13c969a23b712f120ef7015ffc",
+        "SkyLight": "d3279660bc74325e443bc63e385fa37f50c1476b96ce68ae15b415bc667da450",
+        "BlockLight": "d29ebb49c90f413879e1047f0f61f1e2f21458c5a1fcca4c17111bfbba1a59ed",
+        "HeightMap": "9a64845978ad0621bb9bf8572325f10266dfb6f0644af16d6a5459a0e976c08e"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "5c3e7c2a1cedba3663f1405beea24fead2903dd3c34d7eaed700039e73c0cd4f"
+    },
+    {
+      "cx": -1,
+      "cz": 1,
+      "array_sha256": {
+        "Blocks": "fd51ce68a380b75d41427912cfed5a6eceed29cc858893c0513e10efe1e848b4",
+        "Data": "db1a67650759afbf59733cc07fc000f543eb3374ff6cd171eef1c6ed3d19ea7b",
+        "SkyLight": "f393e9c9b7341df4b858e8efa5d163dffb8ddff375fa44ef93e47882eaad3fd4",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "95e5533ddfce73fe2428d865e8668f8959fb65a5a799c38a9622c8691d4ba6bf"
+      },
+      "terrain_populated": true,
+      "entities": 11,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "15893433ee854f066449141f41227d0d564c66af91286ca49e0eebf6fefe1810"
+    },
+    {
+      "cx": -1,
+      "cz": 2,
+      "array_sha256": {
+        "Blocks": "5e46ae94802df35351d0350fdaf758166ba4a9c3243cf95837f07224f15d23ec",
+        "Data": "caeeeb47f1373765bd7a9e035e5f21505d77c54d8ae4caae4b14ea32011c56f9",
+        "SkyLight": "67789f138f732003855caa6fd45dd70b6daf3aa6dee215c703bd999a38f72a56",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "b15cfe1c24a99045b7d0426a3a15242d612295c221b8384eb713688369fe15e7"
+      },
+      "terrain_populated": true,
+      "entities": 3,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "b41cdc437f232ef7921aca4e4f6b8efcbec222cb16f43f60b0ec2f0e3dcfc36a"
+    },
+    {
+      "cx": -1,
+      "cz": 3,
+      "array_sha256": {
+        "Blocks": "5bff4b4985bca092c4f79f70e1c26f146621fda3a1f6c535d01002658b3a0e4b",
+        "Data": "0be0cb8dc1a31b75bcc11c96a7c33ce7ca57cb97fdccc003c494704570dc3ce2",
+        "SkyLight": "a39ad74a3e00fd6b4918e7935cad24a401228b626bf577b43a48f65670696df9",
+        "BlockLight": "66567b41691cfe97feaf0c66699c191fe1190463bc1bf4dec15412ee8267be0f",
+        "HeightMap": "ec3cca40b7dda91e4ef889c7b0a17f9bcaa1506e490dbcd4528fbedf44c7c3bf"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "89a75a540f940a9b4b2f8992181eaf43394509801b15cdea0ea3793a93556b6f"
+    },
+    {
+      "cx": -1,
+      "cz": 4,
+      "array_sha256": {
+        "Blocks": "2cb44781c7b293c889ad3039276626684142640b7934d586cd5f8d5c2d4d040d",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "78d971245703de7297849ffd5e6ec8781082b5e7b7dc1a89c5311c4dc383a66d",
+        "BlockLight": "763c2956499a4b971a0c478230273daca17d7f0baf02640ab46c275ec4516f0b",
+        "HeightMap": "6b08066b54efda6d8ebfeb0007815acfd983551ddeadf425846dcad38a5afd06"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "d26333e311c246405675bb42c49d32b087db391010c2cb763e557823f256c118"
+    },
+    {
+      "cx": 0,
+      "cz": -5,
+      "array_sha256": {
+        "Blocks": "0091227abfb5f433b9d8aee2aaca53aebef4db00ddd8456c283fb3efc06da4df",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "a8f5cfa8d127bf16a1c1460310575958888f27712fc1c2e4bc69b942d4f0c577",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "d7ad8604e9604954c13941fd03405d3d518899931adb5032579c425a67462c2b"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "282b36af4601580e3e48fa64dc3586e7b31492fe2727e40cc021ae8bfb4d113a"
+    },
+    {
+      "cx": 0,
+      "cz": -3,
+      "array_sha256": {
+        "Blocks": "9743cd0880aec3f42bbd817639ce1b0918bf16231e4ff5bc49bf7d04cc28f817",
+        "Data": "993fff8babd4dfb0f82568684e670c2dc2a33093b9dda38baf2b65f1410536c3",
+        "SkyLight": "8b9df7507e1862b0d8129ea72f9713c6276c13346b97381739e798430c3a7050",
+        "BlockLight": "471d2d81e89424a4a595b2055e96d15830b50b15fa59f4369f9aff62f0ac0d1a",
+        "HeightMap": "748302177378facce4bd5017b0c461aa6e7235c0ad43925b12dc9261af89aa51"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "54050b3fa8c903097cfe9f6f69ae3cc0b01420ced5261bca2a916a50642929ef"
+    },
+    {
+      "cx": 0,
+      "cz": -2,
+      "array_sha256": {
+        "Blocks": "5223114dbee742e27258618e5f0e12d7d807d5cb61d9d9721de43b3a641040c1",
+        "Data": "798d85364714a3fb79c07affbdf22cd99ccf2d15c7875675e48eac4b3962619d",
+        "SkyLight": "9cc628e723505803827c4e873f037a843923919cbb92edcd6fc6f284ff84ac2c",
+        "BlockLight": "ec5a5012451ac65dc776ff57196467e3a700def25f2771682b888c11619daf1a",
+        "HeightMap": "76b32ed4e8c5c62d83be287d36cfcf7a27b3d5cf785f7b8f9172c8bafefeb1e1"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "6c6d944569028e734ff63bf6a9f47918c778ca866946833a3b8d70296747f60e"
+    },
+    {
+      "cx": 0,
+      "cz": -1,
+      "array_sha256": {
+        "Blocks": "7bced354939e4c19b2f4f6401994536b3ab639f1c51bd8e2fec48a8a3fda967a",
+        "Data": "e41d5b070d30f66e816053f81bb564222bdc5501919e8ac7ff2b774ce7be2102",
+        "SkyLight": "f392b21d62a47d8997f8604595e79ced8565b9ee959e63715115a2f6d0966771",
+        "BlockLight": "fd1ca6640c5d9829b2571c01c7907ebda26862a4a7a1d3f462dd00ca91863d3c",
+        "HeightMap": "041108a61a0e92d0236be66f2347f5691f9ed583863fb03f72d2ad8f7ac63bf1"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "8d8d9cac68edbff30f54a0b6bfadee091e4ae6472cc10bc017d797ef2cb46052"
+    },
+    {
+      "cx": 0,
+      "cz": 0,
+      "array_sha256": {
+        "Blocks": "cd20fbbbbf806aa487ba1729461efdc91fd3373afe4eba4ca730d1c5725a5b75",
+        "Data": "2cbff4471ce2022496ab88a5d3005feebaf4713f49b3307eb82bb54e1b12c3f0",
+        "SkyLight": "8ab0e67968b37d91a80516787d758a40fbd77ce54219a0af77b6368d12f725e6",
+        "BlockLight": "eef3688ecdb47d495e915ec33aabfa0ae0b08da3df1df0b0eff37d815cb467a4",
+        "HeightMap": "733c8d7855bc84ecf43acadda9b5d831e882d11a4cd3517349d23191ebc5be60"
+      },
+      "terrain_populated": true,
+      "entities": 5,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "ef4dbac156ba3fc7aeb88c5d1ba8e33459758f6ec13748eca3788def709abf6e"
+    },
+    {
+      "cx": 0,
+      "cz": 1,
+      "array_sha256": {
+        "Blocks": "bf9fa8751a8f5365d66f6063bef043f62bcde42e3d018677b1b73c04457ade7f",
+        "Data": "c341d9824baffde564513657fb6d212ae7db433d2ef20f22cbc641130d261da2",
+        "SkyLight": "28f348e0af778e5fa867ef2703fa4a7308e3ea3d266cb1e9ceeffd1d726bfba8",
+        "BlockLight": "5e4e88cfef96f80448c87043f5ee665a33766a0ff245ec03a46adddc2cf31f06",
+        "HeightMap": "c79999d14ba6219fd87c2e2c5c908784d58ff22e272cfb37bfdd424f8b88b745"
+      },
+      "terrain_populated": true,
+      "entities": 4,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "8978aa4fa0dafd734f4a5e2b195bc333dbc49a79d0654b79c04334c3995e8db9"
+    },
+    {
+      "cx": 0,
+      "cz": 2,
+      "array_sha256": {
+        "Blocks": "27e546939753a2d3d2fb02d490c6bba1c8d9166793bd010e39f6d2917410aa3f",
+        "Data": "f334a15e26838428af85857556adcd442620b75ce6223022e9bb317e43a5a8ac",
+        "SkyLight": "13856341c0bca0b110e4825f6fee9109841c05ada2c00e3322286b9ab51a1d3e",
+        "BlockLight": "92dba0d29f0ec2062c4869295f3a93218db59554fcdbdbc78829604293533fc2",
+        "HeightMap": "7dff967c109e1c63c833e3e6cbb0921cdbd963575ccb002fbb9c498d7a84232c"
+      },
+      "terrain_populated": true,
+      "entities": 3,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "d33a4e7784bd2bb81c32a867664f7b2c213bdcbef15ad73d2753299882af0251"
+    },
+    {
+      "cx": 0,
+      "cz": 3,
+      "array_sha256": {
+        "Blocks": "65b2d60e5f9784375d0f2952c37b15bc6891215edf4259c04849c77995eb691c",
+        "Data": "5a04befc28740c091c4b55ebb79de7844cce35a86fc237646910895d76f0449c",
+        "SkyLight": "f1dc320c99baa6c2c3d8b1c420c551d7e1bc7b9919d42a37b6b55f96aaf9cfb4",
+        "BlockLight": "363cb91f0e23ef43a21e38d20e81e40c4313e082e90cc935187384de841f6002",
+        "HeightMap": "a65a9ca386a655a78007dc1abb90875e4a0f0cb1c1a01810a3ca778a11d7c8d5"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "6afe858dbc4da3a9604d1c14ddbe08d31b9927d899b5f0f01a65998b02ef56a6"
+    },
+    {
+      "cx": 0,
+      "cz": 4,
+      "array_sha256": {
+        "Blocks": "953aef9bdad05caafcd8a306d1d22a8239d7a30108e7faf1349e27cde9e54fc3",
+        "Data": "79c3605bd68172f7e9684091de3acc5ef5dfe3bc2bc3f74996fa8e319a0a599b",
+        "SkyLight": "6ba9410e883856494586622b41630b511912a58782f74e8df5b7357b3e552137",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "af6b7ae90365d7d183295b430b451f9bf1d0d10e17ef1fd62590ca963b2ba6e3"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "989e032f05d6d46be3e4b0363b21a909bf68c407160669277e4787c79ca1f993"
+    },
+    {
+      "cx": 1,
+      "cz": -4,
+      "array_sha256": {
+        "Blocks": "761ccd9ba2617aba447b32dd3d712a38850fa0c4bab380381973152b1310657f",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "e60362b8e8892246dde86bc1ceb46a4904c75d9d661bbbca432f7f35bd1e7c85",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "b4f172b25ee8f0da55f39da14c303bf9176e17538010e1ac8724fb05d042c7b2"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "47c6ed9f2814aed81ac6a081b9625988246a5a1fabfb58d5d72a0128bfa51551"
+    },
+    {
+      "cx": 1,
+      "cz": -3,
+      "array_sha256": {
+        "Blocks": "1f548b1230fa07008ae6300f0fee90ef8d0ff8f53d7a738e8a12642e22cdd714",
+        "Data": "5cc9f9356cd622ed470c30a3fde210ec629f72afebe516b619bd2939d67da3f5",
+        "SkyLight": "c2e7bcb2a331783697f3b71e7c0625d24e543fb7e43386ee541ca3a44ce9716a",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "9362e38947713e1550c300c4e3f0e105b8f15a00fb8617016cb6b69420ea5667"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "0813a17820acbbc791e1c025209fd463e34a0b0a534964958d3c7c015d27fbc5"
+    },
+    {
+      "cx": 1,
+      "cz": -2,
+      "array_sha256": {
+        "Blocks": "6ec9f86f01bf12a01440692d75429c179bf575ab1a693e9a94795868ca409b8c",
+        "Data": "c62d5d59f8dffff9ce76416ad0080ee69abc0f322c959564cf86f24fdc1c9a90",
+        "SkyLight": "2aa4afb42fadf84166dbbb9377d4cb9b26699b5e465afaadde07088c6286a4cc",
+        "BlockLight": "275ab32a4d511444f501911177643d89a983c38963cc171837477d293511b2de",
+        "HeightMap": "d6134d8896e9155b89c665830c326d7478dceae1e75687b7f090a78633c44cb9"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "336140327c9b21acba96bb482a7a5f44c5970b31daea5d58596c111300e3cfea"
+    },
+    {
+      "cx": 1,
+      "cz": -1,
+      "array_sha256": {
+        "Blocks": "2d716db0dfce0fec82fe23173abafb3e3b0d9489f1504dbfb895f6a68430bb36",
+        "Data": "2542f904f52998855482239801d1a8801bb21bc8535411036dd9588e430dc9d6",
+        "SkyLight": "20a3dc38fbb77728e8354eaaa905d5fe1763fbe338e58802fb534fb123a45076",
+        "BlockLight": "5e190ee7754d56933f5e3d848f0cb7282e5bd3b4b92308e37d08b34cd5021dde",
+        "HeightMap": "6f78fc1b8eaec96e1dc675539af13c1d1b342b9537897222336231be8b0e2738"
+      },
+      "terrain_populated": true,
+      "entities": 21,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "48f42e134e2881299ab2f660beb0c9945073a62aaad5e31a53a1e97c410f1a27"
+    },
+    {
+      "cx": 1,
+      "cz": 0,
+      "array_sha256": {
+        "Blocks": "7ee9102dda238cb6f0f271593a1c91087bcafc2a87ca7f313e6f4bc5fb27ff9d",
+        "Data": "6d788a3bc9544060eca01cabf817062401bf85475721daef9208088340dc047b",
+        "SkyLight": "3fbac6b6f0f4cad0cc0dffb62efdc46967d013455c40e530537436179a5240a8",
+        "BlockLight": "6db009d729adda1982786b24e937ce3e2b0973d8343f1127265d5a148d400ff7",
+        "HeightMap": "6b9a544f515a337518f8f0493e310ebe396a404aca6c07a97e5322ddcae6ccc6"
+      },
+      "terrain_populated": true,
+      "entities": 6,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "249535e29aa76c88593bf9a2f705659a2af3259d0d981675630b17107ca0cf0c"
+    },
+    {
+      "cx": 1,
+      "cz": 1,
+      "array_sha256": {
+        "Blocks": "e75268a17ac4e2509d6e57bc940fdf8c11a43b5e83a0ba3bacf85f371f6d45c2",
+        "Data": "1ea7772f682b0c88d8c77f72c46acd868cfb7c91ff64bf66cd27b778456b9926",
+        "SkyLight": "aec3e3f2f8dd946f6cb8ec592156c2086ef2e7b025fcffce6b152241018c0bc4",
+        "BlockLight": "53801c74f76a3ab2e8c27500877a14d1899d25840c5ff017190bcaa627df642a",
+        "HeightMap": "ece6ac7115abcd39c5ff7485c5683bbea0b596d09d06939e0866d3f88c03b6e6"
+      },
+      "terrain_populated": true,
+      "entities": 3,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "83e618f1946ea98487c85cfe1ae4b7c6668e45040cebbe2c499f697fd4f86c81"
+    },
+    {
+      "cx": 1,
+      "cz": 2,
+      "array_sha256": {
+        "Blocks": "fae7921a35a6ce8c2ec1ab9d9058404093063d270e9a13b0db234303a94582ce",
+        "Data": "7b05b6d8b4912c6c2519791b41e8f607be3ca30fd83a6c060a0256a718017e7d",
+        "SkyLight": "4022d1c19c84cfc1fb4ca93c41523c78656387a2927198ad4623f8a67149363e",
+        "BlockLight": "870d4ea95b9391b4a02bce504ae3f5ffbe32656304530b7ea4d7748fc5dd0707",
+        "HeightMap": "42320336437994467aa8c97e415a7634945b5b5e5d785a7ca2f62a5b6c878be7"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "3d4d56ee0aacdc64a2c9312af78354413851e370ef85b4c496e47206d485594b"
+    },
+    {
+      "cx": 1,
+      "cz": 3,
+      "array_sha256": {
+        "Blocks": "469684c30507bd14ebcd6e9cd421236d59cc5426397e2f6c18b0ce14ca4896d4",
+        "Data": "6ce9dd18ca4417b77c1fc138c533cefeaac4d1aab047584dd847081cefcf2868",
+        "SkyLight": "6ed35ce95edd8feec16d9dc7e58835ed9210ebcfc04ee13f6cd8a07f615b82a7",
+        "BlockLight": "4266afc4c0748be5a9ea267d9b0a769938e84034519a6ddb8953dd76d2dc3ea2",
+        "HeightMap": "ed153d6d0c904744edfe8cbc590e753fef3654ee74588ebd23e6ecf72f0a2589"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "5c26a32c0fe9118c2c57b1788d3998cafa3bb63d504b564b74b4f88abb57463b"
+    },
+    {
+      "cx": 1,
+      "cz": 4,
+      "array_sha256": {
+        "Blocks": "27a0f4c1a31a73fcd8af66aa080f72de6570bc2f917dd77cb7285c638be2dda0",
+        "Data": "12b47aa4b5e98dbee3e8c558317c8d7563b8b9796187a2dea608fbf4ef11efa1",
+        "SkyLight": "0642137a317e8aa355814c3b838904868a00155820c980abfa932e8a6eaa5bfa",
+        "BlockLight": "66dc3e7d817a1532fc02ed3cdb47916b68609ff5704358010ef15e5fdf36b65c",
+        "HeightMap": "bb1e8dd7333f969185532d73e2553b6cb7fdc14994c9b592c7ac6945c5ab754e"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "d2b554c123cf10b324d9a3b99d97223a168d521a45c1e55b6c86f92554c1420e"
+    },
+    {
+      "cx": 2,
+      "cz": -7,
+      "array_sha256": {
+        "Blocks": "a0415e10fdf242262ba53172601b5c782d1f3eb2f36af852f229998493257e58",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "8d816bd8e1023d7f1b74181daf3f191e668fe65f92c523c0ed46577cf79f2cea",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "6faedf74aab96397b2bf49f63f9068181e442ba2190fa257cb4681de2a4fb5b7"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "61a7b15829b27c18d7b3435d800fa16eaca61eb6bb629f65a44027ac8a3f20f9"
+    },
+    {
+      "cx": 2,
+      "cz": -5,
+      "array_sha256": {
+        "Blocks": "17c282226c836bc496276a278c393b8493ac07a066f3a21dfe8a03297f0d7d8a",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "fba093552cd9f701eecc2da3827f16b2eb641f920252f33b1f8a734fb1bba100",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "117b99cd21b3fdab142451e4027a15ec37a94b7ae509dcf00a0cf36e89758904"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "8937f66f3b30ff2e245d8cfda44b4c26a87bb3d5e5db6d3801e602d22a0c1b15"
+    },
+    {
+      "cx": 2,
+      "cz": -3,
+      "array_sha256": {
+        "Blocks": "65f1c09c0172cbd011ef65b1489148f19f46be8e238d1ead3ddccbad530c990f",
+        "Data": "5b9c88cd2566112b6f1a7163d818c3052cdc4ca4012f883b08b30d7003ae19ae",
+        "SkyLight": "688bc668ebbd0aa9cb220e5a0895b3e9307e66d025572e6141cdabafd5de9daa",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "dfb40feec2b2538ad9abba2fb247b023a0f02e3e475f3d2f194fbabe33ef87c9"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "72b1d78218d42fd4cc848936029b8599493b8cd9bfd034b2513d8267cb0c0538"
+    },
+    {
+      "cx": 2,
+      "cz": -2,
+      "array_sha256": {
+        "Blocks": "89b6d2a6396df0b68d8709cd60ff052c3f21d76d00de26a6c5d8c7abe8d4ccf4",
+        "Data": "772e49f329be638db72143547c900411ba6c823b0c733b2f53efb41e60cb9e27",
+        "SkyLight": "71eb1659fe3ead4404577cba297a489feaaf1a47c92a130f96c2a6fdccb2f36e",
+        "BlockLight": "43461acc0444ff22be28fa04c3951a870d8018d6897313b1228de6ca5c32545d",
+        "HeightMap": "b84c8e91754dc39da7127c042e24fd0f6a3ac43574c4ceacfaa42d283d48efbc"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "b74db7847b0e4787934be0cfb773127ca46d8e46d1632b973183aff6bb55c5b9"
+    },
+    {
+      "cx": 2,
+      "cz": -1,
+      "array_sha256": {
+        "Blocks": "d6269ac1d2567ef8ff6d34bddad62e5a22f10f62b4e005109755f9d5f8f570d9",
+        "Data": "a28f86706a3c5f4f87169c01c530aeef3e826b5b17ff33f95f1080523b23fbd5",
+        "SkyLight": "53ce9204c0201236fcb467e4d7316f48af331a27d0a6f4e5099995d6b204a9e9",
+        "BlockLight": "9358a553adc448d39a3ae36e9e7fc9340ab06168e0705621daabd06a03272809",
+        "HeightMap": "fb572469287038181359a72fc0bcd32f93e6075b7f2c4f0dedb029f546c8899a"
+      },
+      "terrain_populated": true,
+      "entities": 17,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "140019ec420819038fb7873a16d94f6d7bbcbe106c158e95a45c03f023757ca6"
+    },
+    {
+      "cx": 2,
+      "cz": 0,
+      "array_sha256": {
+        "Blocks": "d2ba1893362853021cdb9e75ab5fee31742f71830b27a0b1d3a903d064e212ad",
+        "Data": "4c600ba893f8c387ca04b9edefd910d1ccf07df64a1d29aebbe38540514c5f8b",
+        "SkyLight": "1ce883a04d83094e81cd65bffd700302be370bf57dc597cf7d6f995903333409",
+        "BlockLight": "ab395f8f1b3d73fd4fbb3d3799d02a82f9bd764fad4e8bb79413cdba7a691d2d",
+        "HeightMap": "28359ba1c2d4513b0c0b327cd3d72ef3e2106eb3f6ad4453f322332897545c99"
+      },
+      "terrain_populated": true,
+      "entities": 5,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "cba7e852d58505ea88c208ba82ba51a758114da5b7015bea3b99b4d4d1bf48bb"
+    },
+    {
+      "cx": 2,
+      "cz": 1,
+      "array_sha256": {
+        "Blocks": "016a1ba23d7e439133508eade9f1a392033dde7b9cb8540123889a07274a0d8a",
+        "Data": "b774a3ddeefd5bfb6adb86f31d9d0fcd4189fdd9a449c6696187774b9c3c8d0d",
+        "SkyLight": "4a9a462b85c80c428b26be90cab46a0179312223380d5333c54d1c4563df6383",
+        "BlockLight": "f0e6d8cc59988da303fb20f2fb17622f6fb13df541bb77b5df01c532bbb65acc",
+        "HeightMap": "3f2f5aa13f9846ceae0aca5dde73bb64bbf7a4378718bfa727eaa6334db6c4fb"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "7645e73eecb2135e6eda0177b8fdae2cedd0a82fa7c110f70ef6412f0aa0589a"
+    },
+    {
+      "cx": 2,
+      "cz": 2,
+      "array_sha256": {
+        "Blocks": "1e693654f6ba46ee21421dcc92a399ab756be10f070c2c6cec73056a55a40031",
+        "Data": "a1facd22cadf628a190f8729c386e73234c69b8a5bbfbb6e0d7d0553b82580d0",
+        "SkyLight": "4085a6ee0c60a16057060518a2983c412cb3419c22dad0ab6a53d037bdcfbbd5",
+        "BlockLight": "0393403471ea471fd7c7509c5584f023c20a07ef157929a0fb0cc0eab9f9d321",
+        "HeightMap": "a2ecf3e452f11678df1581f92fc125a8fff41617007270126ef764082fac7b3b"
+      },
+      "terrain_populated": true,
+      "entities": 10,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "4378af0d301965f3f839778e653a1d5b6337f8092d325dcf0adebf609c9722db"
+    },
+    {
+      "cx": 2,
+      "cz": 3,
+      "array_sha256": {
+        "Blocks": "6d7f003248b883b1504b8787942a4ea58d7be30a9a01d75c684c997542189bf2",
+        "Data": "875210d61c26a5f10832a5e3c7fa8c66353b240377428a449de83907871a5917",
+        "SkyLight": "00133fb182d3d791341b2cf3e8d72ad993f93ae06cc1be504db620ac5fa8937d",
+        "BlockLight": "57314abc51453081e98460d8f7dec94cf7bc8e12f37b79ce87154520356a5c15",
+        "HeightMap": "3846f10b45d29b0a8de25f7817ae67e1f7a3cc644607bf55d50d2a34c0d5a536"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "b3bd755b11c08586065313133218fd8011bba4e92bb780858c79d6751f99a830"
+    },
+    {
+      "cx": 2,
+      "cz": 4,
+      "array_sha256": {
+        "Blocks": "3c8bd1d3ab9487db1ba602573dc8c9397fd19d06ac6b84fe52168dbe08a13078",
+        "Data": "829d504566f9ad3c7a7ad15372e034033777dfaef09716e23de68cf44959a84d",
+        "SkyLight": "e84b10f6ac23972774c22a4abd0d623ddd37ff2cec7df4dd0b836c630060632d",
+        "BlockLight": "39f185c7535b2fa8d96651c95f67d60fbc2a3097d744ac79e0c1f6e6d426c072",
+        "HeightMap": "b05539fa4c8e9a5949f9e874540886195259bf669f38ba8ad6b7858810531f7d"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "3f34ab4dd2957efc57376a33cb9e317f7da4edc4ff85eaa0124362d0c24fa887"
+    },
+    {
+      "cx": 3,
+      "cz": -3,
+      "array_sha256": {
+        "Blocks": "dd6bf4272310b6616ccc916b3cfa1efad834d216e156cf8c4ed2477f4f8c39a9",
+        "Data": "7873f6d4129ccbea62be1b548ce5ef351a75ff55e5aee5d237e30dbbb999c541",
+        "SkyLight": "bcc4bf3d5fe27d01e79fea6e8379b37b37e6718add93f819df19f5c667fcb552",
+        "BlockLight": "e3114a8b9fb3857d2728b2d790cef4d50724aabe74831a2a919d1b636a590ff2",
+        "HeightMap": "0871e803817c568fa784fb5c80b6d0bb1605d382a04a46f8b70173a81a751914"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 2,
+      "nbt_payload_sha256": "c66b8ddfba811fc2b87da9bddf104b70869c14e63fc7d7ad96901f1559b49905"
+    },
+    {
+      "cx": 3,
+      "cz": -2,
+      "array_sha256": {
+        "Blocks": "71effc95b0fdc51ed077d18a81d8ca314bb2dc2d2847c6cf8f17fc414b3bdbc8",
+        "Data": "6b136f2857be3b96f16f5da1453c8863789c222b9b585572d356d06beb53b714",
+        "SkyLight": "1aa04c25267b78596d6a38356b185dca1168fdfebcaf24c2637fe123fd28e60a",
+        "BlockLight": "252f8f6af0de6f05a38724c73dae547be2c59f7df7077c8fda32ae632f1f0eb6",
+        "HeightMap": "6a3f4544e7444b413c623af37dc7cd404a18a95dd2fc79cad8f793e939867bc4"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 1,
+      "nbt_payload_sha256": "c81f2558d7ac1001e609e9804a5d9b6f527b71f2d78071b8bfdc0dfc14ddf6cc"
+    },
+    {
+      "cx": 3,
+      "cz": -1,
+      "array_sha256": {
+        "Blocks": "1c2f6c228408996502fff0bc5f8a4bef9b1da1aaff6a4c0f5bad9cea02e97eed",
+        "Data": "2476fa44d776b46db1c4fee39b0ac4b258ef5018a89dfa660ceae788d00949af",
+        "SkyLight": "d17e2da0d296a9d98a3e7b8020a3926a045b7fc767aea2685b4ab0b2df469639",
+        "BlockLight": "b928ba247110ac9b3a99e24dee98d0731f6c17feb14840816aeeda42f441a26d",
+        "HeightMap": "13571a2cf163defdd795c396303cf94ad04eb035b2585c0b9b48b36d2dcf8afd"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "4e5bdeddddde5dd4559c37ac73cca47f6383e159f531ba7ecbb6b1b727e01835"
+    },
+    {
+      "cx": 3,
+      "cz": 0,
+      "array_sha256": {
+        "Blocks": "c118cad68a67be72e9fd68d828f320348f23206a363b54e893624cd3b787ddf8",
+        "Data": "f83f3f63625fcc4929e988358d92e05a3a9b5405c6a03a36af3cfeca82adf705",
+        "SkyLight": "f8476c2d65fd61d963e2b0e8c41263438d9a54811393caf86e6bf5ba7b19d727",
+        "BlockLight": "414997a54a66792f9a010e62580ddf1818272e993789268a9d6765145abaeadd",
+        "HeightMap": "d789571fad344053542c3648b579bab57b32ec838895304097614dd99adb2c03"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "3c5f948fabf1b80159d4fde6354b6b293fd20447a21735ee7684a10545ae57cb"
+    },
+    {
+      "cx": 3,
+      "cz": 1,
+      "array_sha256": {
+        "Blocks": "14f89ec4b59cc413acbd2a142216b7926ed6ccb8924d3283f5f924b08e00c558",
+        "Data": "757105b024ec87a70af5130bad41b16013f4947392d4be5e9edfb56e8900f564",
+        "SkyLight": "bdfa8276238edf7b9a1685af373fb8f0d2e00c23884426a5f503bf23c49584ce",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "769b807ba7563d041cf5491bed97d844ecad557d4626b5c0f24a6316d9bcfb84"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "1569e132d444a1bded3ec635b7335516f863e56ae664ce553e3ad5f1346085cd"
+    },
+    {
+      "cx": 3,
+      "cz": 2,
+      "array_sha256": {
+        "Blocks": "bf6f37ed89382c35f2dec2c82518336053d765739d68554e5aa3c82a471f2e0a",
+        "Data": "37be3662bc66c49caea7d3a494a12cc983293ca758d3220f2c3f3aba5ac405b2",
+        "SkyLight": "83593b6a665989f070dd4e89219434a447302afbf9b96b126af51c0bebb76321",
+        "BlockLight": "f8a3f02a67a2d7ae7d606cf4ecf92691c1b6627fe7a85721e912376357d96686",
+        "HeightMap": "4fef1f6f5534f25b98d3b517b0f808c60f9795dcfc16b918c12c9552fc0efc2e"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "98a100828f4eb673fb83223a9d615eac26e5728402fba71d4f13a38ee3717ae8"
+    },
+    {
+      "cx": 3,
+      "cz": 3,
+      "array_sha256": {
+        "Blocks": "d4d2a4de58252812e5f21b49c9b3c21b5ab9cceb92a5caf555e08d00385d79b5",
+        "Data": "9706459cd618b94e7485a3765fd5f9e2e1ce61212b9e12c7d4251425242ee102",
+        "SkyLight": "c98f967b6cf96abd22bf1f3249bf2d8dd730ecb3c010150da94bdf6dc90c9d90",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "494317a004c5e811058f698fa461e288c1d3a575f8cd4a878a42dbbaa424ceee"
+      },
+      "terrain_populated": true,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "23c2ee15b01e70d779f0b84b1af2aba81616c5bc3f07f3e97df14e19c9b583ae"
+    },
+    {
+      "cx": 3,
+      "cz": 4,
+      "array_sha256": {
+        "Blocks": "785604c94f94cc1b14a42bca801d5368e9d29ef819fa2332a4622c2e44dcb276",
+        "Data": "4f4fa258363074be4c22b90c7439dc44ef2fc5cbf9f5c9c12ca63334dfe6b442",
+        "SkyLight": "06620a97f72ec50283c84c5d2010b17fa581b738a4793a58e25a969d03528af0",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "f5703df4b4c2ec1a96a62065b405fc43f6c758d052b232beacfd318714b57887"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "d852d97d7dd7a9cccc0dc3af16aba466a437ab6586db19304086fbb359c9c1f4"
+    },
+    {
+      "cx": 4,
+      "cz": -6,
+      "array_sha256": {
+        "Blocks": "e1887f1e776bf8b55e9e7f4d43213e2b1a24e077573a004b1af7b58cb995ab76",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "53baccaf8c8c91f14504a55d52626748787fdf95e7152c1a47d135a0bdee8f40",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "86d4b1d683178f560efbf60d970b05749ebc5069e0ecb816d58d842e2ff6c266"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "e53e36133908346632ddddb804624956ce73b85d16844d050139db0fefd44c63"
+    },
+    {
+      "cx": 4,
+      "cz": -4,
+      "array_sha256": {
+        "Blocks": "80157640d9e102fa899d0c27422130ae666f991c5884025accc6ba83f9f6b329",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "5943940e4eb504caa4d45f9eda38dd08eb63d31caa776600495fe55d56bf8bdd",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "c2caddc4cd1ddb29f0530c59746012103defbf83d22231c2bdba0bff86ff8aa2"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "7631eb6161dd3d547145460f3f04b3f03b6a2529b8bf36af17e988c74f98f94a"
+    },
+    {
+      "cx": 4,
+      "cz": -3,
+      "array_sha256": {
+        "Blocks": "0ba24ebefa7feba047dfaebb708eee5d0202865db3598009dcedc7830d2867e6",
+        "Data": "3eba6126e8073589cf1fb2485d25ff8cb3f09f4411b0a230f955293b08c6eb65",
+        "SkyLight": "70c04779a1e753ac5f3dd881522c42dc26ebf6f56f11d0b74117781ee3cf153e",
+        "BlockLight": "a5a13e0dfdcf3780415116e8629848207d3407b44643b1a8bb578570357424f8",
+        "HeightMap": "cc33f09142f241756931913c0e2834a4e0698f26b85e77302c3c4fd9d1c10ad7"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "d179dabc7d48c99ec83d4f1640de487b7d73da0a598efc191bb8dcf8cd8d570f"
+    },
+    {
+      "cx": 4,
+      "cz": -2,
+      "array_sha256": {
+        "Blocks": "4110d7da3607a6bf01fa6eabe5f43d6aa52d9079a471287a4d52a4e21b924fc2",
+        "Data": "3a1faf8753a35f639853b33656e36788305cd9a5ea374ef050b481ce1d708e69",
+        "SkyLight": "f151a8c48cd0a9562291a55f3007285271a6be66588fc35d9eacd684bc17e388",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "526634e38c2f0d3b9a79268763d02720e95e7780b4567e18da6ad32f6a246ddc"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "8829f8c761d610931388bbcb093556f53539fe3c473136db9a83d3c557096db0"
+    },
+    {
+      "cx": 4,
+      "cz": -1,
+      "array_sha256": {
+        "Blocks": "a7944a92d56f7138b6f8e6216f56dda9fc965b25c472fbad3c6b88ae052f8929",
+        "Data": "a5416c7494069a98408a76de966cd638fb45825e9b5c94af1f97b4a146380027",
+        "SkyLight": "1f556733982bcb044b797de34cfd3d80ab8fd0f669186df9627264ec62a201c6",
+        "BlockLight": "391e839e36decf44b83f914a881bef466d0eff7438610b721a408dd0e362b4ce",
+        "HeightMap": "d3b7fb6f900bf012ffef547e80332f94471cf7acd4700d1954d60953985329ab"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "a4acd4a7910deeb19fa2e569084077f50a60347f88c323265deb53b9ce264768"
+    },
+    {
+      "cx": 4,
+      "cz": 0,
+      "array_sha256": {
+        "Blocks": "57531033fd147e8388800e3f45f299b5a09b8d70a3105da0edbf73fbbe76e302",
+        "Data": "1cf4dc508995bd100c02c645ad93051f06d6fa36e43745a30b492fc02bb19f8c",
+        "SkyLight": "0baa16a4082fef36f69fa07835d3058add2537dbfd27fa73e1f8a4da5fca6d06",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "504b092a136fc6405c2759801f602f8fb4f403a21615c6b3d18d1be387a74060"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "bb7512ddd9b5bfbb78a77b6fe8f7c76c136d64f95bc65b57f4c89192af0ae3d2"
+    },
+    {
+      "cx": 4,
+      "cz": 1,
+      "array_sha256": {
+        "Blocks": "faa8463d9b1bfee677f361b19088397622c2480c1ea24f50d36117e1081c63ab",
+        "Data": "c2bf7f397cb060e6c81d9710ca09eb8ee48a252f41c21afb0d9a919243a7eeaf",
+        "SkyLight": "45e1f258f1fcdad8663d11a4227d2f978576a24ea5731ebf9535b16c4050c00f",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "f0bdf1db944d4aa1c1d2d403475feccf8fe3f6ee6525421c5030022b49cbbfaa"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "b09122f1be4101f477de37eceb7a3e5d7492f28ed927c5e1567365fa3acb99a0"
+    },
+    {
+      "cx": 4,
+      "cz": 2,
+      "array_sha256": {
+        "Blocks": "4faafd32db043fe5bd779baf298ff370b8d7e4e8bd30eefb6df68f35b7a27c1d",
+        "Data": "10b82e91fbaf7bfec75052d55f14765ce9b19697f86c3da8469e5b8e6ff2d4bb",
+        "SkyLight": "a90bd2b5a296edf256d3f25b957f443a40897661aa319c207604f74ede0d8e28",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "799cbc43b49cf6739f3614c21c594a3d85afdffa549aaddf6c0474d84f754983"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "423be40aa1b6784ab0fa20411d5071c0ae2955c805a60d66cd9a80c8f65209b6"
+    },
+    {
+      "cx": 4,
+      "cz": 3,
+      "array_sha256": {
+        "Blocks": "782e76574dde4d89ef7b12a1aaa9818ae8502cd8fd078552c81389ae9db1f823",
+        "Data": "22e089208ede8c3db0e3f4ca11fbd0993c50d83d33d4d62445cec930b921b898",
+        "SkyLight": "955a60d47957ebaae661175fb3ee83a94ec3e4c0186dda5189bc660eaae693cc",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "e72c4ba88516373cb8cb0d6ea3d93165ce4bc351a36cb52f5a08220d8be84897"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "f7336eab7a1a8bea836b0a27ca13f1acfb14b1e193342a65c4648ef33e9e0274"
+    },
+    {
+      "cx": 4,
+      "cz": 4,
+      "array_sha256": {
+        "Blocks": "f7ce6d094e520e74a2d55b4c256414fd70a5a9a1668f0c3860adea406e758eb1",
+        "Data": "f0ae0723ee3d5094dee213a5d08b6780efae859c767695ae90900ca020fe086c",
+        "SkyLight": "4d21910e1617a1159b5f38af564d4b55a57ccc3042919f2783f8714e08ad96a9",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "096a65a1a9c97eb72a9d7265318196d8ea22c33ec64c936efbe62c9a70481a2a"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "7205e8f50c2244d5f6db0b873b106764ac5b430e177157f3210f5ea679824aa0"
+    },
+    {
+      "cx": 5,
+      "cz": -4,
+      "array_sha256": {
+        "Blocks": "99f2412c92e04f3ad93cf557a6f3e6aacf542f2bb7c1d91d3ece0f3f06254677",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "d083280010e48cfd2c1afd22071e84c0422c0acc31edb35f6e8a073e6d0a7534",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "86a46b035a2eb85273eeb0895b508b952e05affb86b06183519a8a590cfc4d73"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "2032d6463e9c72ade0c98ab2ea2db07113536e2f18c499201370b149ebcf09db"
+    },
+    {
+      "cx": 5,
+      "cz": -2,
+      "array_sha256": {
+        "Blocks": "caeaffeb9b13aaf3d6035cf4e42bf490e796d60afe748d4ca43e219285d8ded4",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "1060387f78bde75b3f295160917f4969681bcc5184b3cdf9682bac5627441223",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "7d3d340120097c784776b616d5d06fc8b0b6a17eeacdc6d70f4d27173fe934dc"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "3e7031a9e4ac221371988e00dd60e110f0d5091b96b4720b731dcbd3a664db08"
+    },
+    {
+      "cx": 5,
+      "cz": 0,
+      "array_sha256": {
+        "Blocks": "70ebb99c6afaf0f31f1aac07d395ae11f9d051cf63c130401ec8aafa23960af0",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "f3bdf14ef46f2f7d1485ce4b4e4e036705578ff63e0340de33ea724034fd8e2c",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "ad926c3cf61cfff83dd5de5561ebc5250b3038331bfc431216425479bd4f9b78"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "3caefb94d4fcede268eb8a222117653e945ee2b980ef0da4d453776493bc6415"
+    },
+    {
+      "cx": 6,
+      "cz": -6,
+      "array_sha256": {
+        "Blocks": "bdb865f7183630bee04d0dd96ddcdd48838af269db355cf551248a0bc2c543a7",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "bd145a98fd80c31458be4603be1d042f45c66ae335d5957c7fdac12a79779178",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "1bebf01c75249c2781e91b533af74c9c31274289c0559d9f5bcee1d042e04e38"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "405d0b3b239f2167ee88c5f15a24922b1d0abc57b5d42410ce22eed71882ac5b"
+    },
+    {
+      "cx": 6,
+      "cz": -5,
+      "array_sha256": {
+        "Blocks": "e02ba712f72e2fe1fd1aa045013bf6735ac6229b4d04ca4db02f07703b5fee62",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "d955000c7b3f86c0bc88593bc28d5bc6a9564379f0af788b7863931c56887c14",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "bcb79e2013a0e18cbe4b37722ff95c49dbf8be87af9fb22326af529b94b59a61"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "5add45958134d878266fc0cd3430e455ca26fd248477d5038d2876b4631f7656"
+    },
+    {
+      "cx": 6,
+      "cz": -2,
+      "array_sha256": {
+        "Blocks": "56d1442ef1a8b9c0db388ec0e791fd637014726f2d0948c207b7ad3f2d2034b9",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "211d4c49c1a8a78191ccfad322f6a884e7b4536420a248ed3af68135c5426735",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "2d1e811bfca4cb71e5c6166a881a8677936e0214a76d1a9dce1d801097fdead4"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "023f961935cd874ba17a6083cdc21ce77b3e98bae5302fe72daf19c3e387b34c"
+    },
+    {
+      "cx": 7,
+      "cz": -3,
+      "array_sha256": {
+        "Blocks": "a6ccac7ebfc11878ccefd2f4dc44c8f91cf3feb862a678eee307b8cd5f1abf7b",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "7d3926997a32cf28cc22fb20432f8611ce639eaa8413e39bf3a8476006876171",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "a75312a054f8983f9e2475ce3ba3fcb9fcb31059493b7a3b5bba4061351ed409"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "67aa025e945b3f8235b49707dda9885dfd7bba442fb805ff3064e05b8cf10521"
+    },
+    {
+      "cx": 7,
+      "cz": -2,
+      "array_sha256": {
+        "Blocks": "b4285baf3887082651fcb07ab9d932376eb44e1838d73c816037d013b90aaac5",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "650fd7c8be28b5023781e7842c4a0ea75546d9b86ecf760933a6b9235acddf4d",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "afdabde3918b31951ed7de1c42d34aadc6723ff7845ec9f3e06f43592bf737fd"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "906423943be0dd70429b4d9952ce1bd1e93afff1e6b95bf5589b682c642ccd85"
+    },
+    {
+      "cx": 8,
+      "cz": -2,
+      "array_sha256": {
+        "Blocks": "0cb77c0f9551738746621b9b29b11f4d3c932500c9f4507c4792e29cd0f9c712",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "ad415ff3635ab95bd11b6b9bce37ce62a4cd8e6572930ed966aaba8d097e3961",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "10fa5c2adbf42e7f4926868d62fec455ac28aa2638f4b75be76d97d4cf1cf863"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "dc6ed897fe96fd1a7679ba9458a6bc4bbf1d78f72fcc2d7e741c889e903991fe"
+    },
+    {
+      "cx": 8,
+      "cz": -1,
+      "array_sha256": {
+        "Blocks": "426afd14ac25d47c5ebd23e83e7f2d6f3eeeeee53e89d8d8a54f8c2eed788514",
+        "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "SkyLight": "68c32325c9e63523cf33780d272e51977e205020082abb036773b8837a823f73",
+        "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "HeightMap": "8dcf44a29d7b4b34d6178f4316d25a6120ba909330ef98df086c88a6ffa6e69f"
+      },
+      "terrain_populated": false,
+      "entities": 0,
+      "tile_entities": 0,
+      "nbt_payload_sha256": "5d4d3160ead1c71bc2a503e5d4f2d72aba7feba005f03d5fda81b37cd893bb28"
+    }
+  ],
+  "world_file_hashes": {
+    "ASHEN_AUTHORED_MOSAIC_GALLERY_TRANSFER/level.dat": "9293c65e0c94992c03d2205b4beee5b957ab351e7439ef47c88866f6be4d4dee",
+    "ASHEN_AUTHORED_MOSAIC_GALLERY_TRANSFER/level.dat_old": "4ed86d2a1df5fc347c78ef4b51e3b7964af0aa0c003ebd5453831bcb120081ae",
+    "ASHEN_AUTHORED_MOSAIC_GALLERY_TRANSFER/region/r.-1.-1.mcr": "caddc9fd5115da72c3beacd5c2dad562239f9beab51837cec4f0e6da22a21407",
+    "ASHEN_AUTHORED_MOSAIC_GALLERY_TRANSFER/region/r.-1.0.mcr": "150ffb47ecc7317c039723848475fd7848023cee3067d4efb9e315305559452f",
+    "ASHEN_AUTHORED_MOSAIC_GALLERY_TRANSFER/region/r.0.-1.mcr": "65c1b0f143bef806a1f316df10b426b31d60fe4593f1811fbec11556f7700f85",
+    "ASHEN_AUTHORED_MOSAIC_GALLERY_TRANSFER/region/r.0.0.mcr": "bb9d78fdd173117114d3de11198711a14acdebc6ec390880d1649266217b6b32",
+    "ASHEN_AUTHORED_MOSAIC_GALLERY_TRANSFER/session.lock": "c32b458a753b6d596e16c05a12dbeed821c96ce79840038ef2ca255ced42162a"
+  },
+  "source_hashes": {
+    "PLAN.json": "498afe3a16a7f3813f415845dc15cc7310165b25324abc6a6ea4cb2f984cce6f",
+    "BetaMosaicTransfer.java": "988e6a1abf05eb215016c9e2612406fdb080b932873368b8cfcc0228a0ac91ec",
+    "verify_mosaic_transfer.py": "8fbae51af4e63499acedf9b89aff2d3ad57a6606583b90a0ee57f52b6c797cdb",
+    "receipts/native_rows.txt": "65adbf29dd1e8ce67504fb00c032dd5a587dd4ecdada63c555b7e304db791937",
+    "build.log": "7b40526b45f4754bcbec39d02eca48b4ea4f465fe3706598b0f7eb03d85056af"
+  },
+  "prior_exact_source_log_sha256": "17e6031836e234fc0aee7e1d15bcf68b1d91a170b240facfa66c387e910394fc",
+  "native_read_log_sha256": "00dbe2ce64f3ad8a87ac8d4f61534bd1f70363f070b9bf4f575b2f5e367abd98"
+}
