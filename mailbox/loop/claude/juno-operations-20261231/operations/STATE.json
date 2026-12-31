@@ -1,0 +1,14 @@
+{
+  "as_of":"2026-12-31T14:35:00Z",
+  "status":"planning_and_source_handoff",
+  "publication":{"ashen":"quiet_hold_no_new_public_action","other_lanes":"verify_current_account_and_specific_authorization","delete":false},
+  "channels":{
+    "AshenTheFox":{"longform":"Farlands documentary in preproduction","shorts":"pivot alignment; Tooth rejected","last_known_old_catalogue":"private; reread Studio","first_film_missing_native_shots":12,"recorded_complete_narration":false},
+    "ShoeBilly":{"last_known":"healthy growth reported by owner; finger trap verified private master","next":"verify queue and phone haptics source","current_upload_status":"unverified"},
+    "meowzzz":{"last_known":"healthy growth reported by owner; edits separate","next":"verify actual source media and E7 gate","current_upload_status":"unverified"},
+    "Instagram":{"last_known":"disconnected","current_upload_status":"unverified"}
+  },
+  "juno":{"windows":"not connected in current check","engine":"V10.4 source baseline; V7 bridge","native_cloud":"1.21.11 Kingsfall restore proven; external host persistence unverified","rolling_recovery":"R24 frozen","r25":"separate native addenda; not frozen rolling package"},
+  "actual_overnight":{"minimum_seconds":36000,"credited_seconds":19804.284,"outcome":"incomplete_preview_limit"},
+  "scope":{"source":"recovered cloud workspace plus existing pinned GitHub handoff","public_safe_only":true,"private_originals_retained":true}
+}
