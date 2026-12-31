@@ -1,0 +1,996 @@
+{
+  "scope": "Isolated pure native final density sampling width1 exact anchor and width16 aligned actual chunk, native base column, independently created isolated ProtoChunk initial native doFill only, matched master debug sole Farlands toggle. No FULL, actual game/client or world, no implication from constituent alone. Raw state IDs and density bits independently decoded.",
+  "official_server_sha256": "18d6ad2986227ea55eb18f8ee6929999a4c48c0bbd623c36af3d2f64d3180e4a",
+  "prior_axis_receipt_sha256": "0729caa09c59923230da93a23dd9b9254cc5ff66d6f627ba4940f3093de89ce4",
+  "plan_sha256": "d1db3b04e407a6c2f03749eb3e05c0aed047f94ce334312efb95cb3c2fb170fc",
+  "cold_exact": true,
+  "runs": {
+    "on_exact": {
+      "meta": [
+        "true",
+        "true",
+        "5018",
+        "-64",
+        "384",
+        "7",
+        "146",
+        "1"
+      ],
+      "rows": [
+        {
+          "id": "-98765_2850000_0",
+          "selected_layer": 31,
+          "category": "Y0_sub",
+          "prior_selected_layer_bits": "ffc00000",
+          "actual_layer30_bits": "3d571328",
+          "actual_layer31_bits": "ffc00000",
+          "native_jagged_stack_bits": "ffc00000",
+          "native_jagged_stack_class": "NaN",
+          "density1": {
+            "NaN": 320,
+            "negative": 64
+          },
+          "density16": {
+            "NaN": 320,
+            "negative": 64
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "lava": 10,
+            "air": 374
+          },
+          "fill_anchor": {
+            "lava": 10,
+            "air": 374
+          },
+          "fill_chunk": {
+            "lava": 2560,
+            "air": 95581,
+            "water": 163
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+            "fill": "6f9204488920082571dac6873affea749844b94a6efa8875e980ab7910e18b6b",
+            "density1": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+            "density16": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001"
+          }
+        },
+        {
+          "id": "17_2850000_0",
+          "selected_layer": 31,
+          "category": "Y0_sub",
+          "prior_selected_layer_bits": "ffc00000",
+          "actual_layer30_bits": "3df7fc9c",
+          "actual_layer31_bits": "ffc00000",
+          "native_jagged_stack_bits": "ffc00000",
+          "native_jagged_stack_class": "NaN",
+          "density1": {
+            "NaN": 320,
+            "negative": 64
+          },
+          "density16": {
+            "NaN": 320,
+            "negative": 64
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "lava": 10,
+            "air": 374
+          },
+          "fill_anchor": {
+            "lava": 10,
+            "air": 374
+          },
+          "fill_chunk": {
+            "lava": 2560,
+            "air": 95744
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+            "fill": "b33c0d9e3a976c7544233a80e864d80f2025ccb8ff514be75e0243325f037bcf",
+            "density1": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+            "density16": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001"
+          }
+        },
+        {
+          "id": "-123456789_-2900000_-2900000",
+          "selected_layer": 30,
+          "category": "X10_mul_diagonal",
+          "prior_selected_layer_bits": "ffc00000",
+          "actual_layer30_bits": "ffc00000",
+          "actual_layer31_bits": "ffc00000",
+          "native_jagged_stack_bits": "ffc00000",
+          "native_jagged_stack_class": "NaN",
+          "density1": {
+            "NaN": 320,
+            "negative": 64
+          },
+          "density16": {
+            "NaN": 320,
+            "negative": 64
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "lava": 10,
+            "air": 374
+          },
+          "fill_anchor": {
+            "lava": 10,
+            "air": 374
+          },
+          "fill_chunk": {
+            "lava": 2560,
+            "air": 95744
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+            "fill": "b33c0d9e3a976c7544233a80e864d80f2025ccb8ff514be75e0243325f037bcf",
+            "density1": "bdea94beed1c8a30c3c8cd463ebf26b5e10ec9b0c4f17471f3d05289bad732a8",
+            "density16": "bdea94beed1c8a30c3c8cd463ebf26b5e10ec9b0c4f17471f3d05289bad732a8"
+          }
+        },
+        {
+          "id": "-123456789_2850000_-4",
+          "selected_layer": 31,
+          "category": "X11_mul_positive_inf",
+          "prior_selected_layer_bits": "7f800000",
+          "actual_layer30_bits": "bed5f55f",
+          "actual_layer31_bits": "7f800000",
+          "native_jagged_stack_bits": "7f800000",
+          "native_jagged_stack_class": "+Inf",
+          "density1": {
+            "NaN": 320,
+            "negative": 64
+          },
+          "density16": {
+            "NaN": 320,
+            "negative": 64
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "lava": 10,
+            "air": 327,
+            "water": 47
+          },
+          "fill_anchor": {
+            "lava": 10,
+            "air": 327,
+            "water": 47
+          },
+          "fill_chunk": {
+            "lava": 2560,
+            "air": 83784,
+            "water": 11960
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "1cc6cb269a3b08949f2da9eb495fabb29e61fbad7d5b1be49f5159d2ccd3823c",
+            "fill": "52b098df51c1e6312ca5185191ca72fafc6e2c64d5d97f114ba33873b6d827ac",
+            "density1": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+            "density16": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001"
+          }
+        },
+        {
+          "id": "87654321_-2900000_2900000",
+          "selected_layer": 30,
+          "category": "X10_mul_mixed_diagonal",
+          "prior_selected_layer_bits": "ffc00000",
+          "actual_layer30_bits": "ffc00000",
+          "actual_layer31_bits": "ffc00000",
+          "native_jagged_stack_bits": "ffc00000",
+          "native_jagged_stack_class": "NaN",
+          "density1": {
+            "NaN": 320,
+            "negative": 64
+          },
+          "density16": {
+            "NaN": 320,
+            "negative": 64
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "lava": 10,
+            "air": 374
+          },
+          "fill_anchor": {
+            "lava": 10,
+            "air": 374
+          },
+          "fill_chunk": {
+            "lava": 2560,
+            "air": 95675,
+            "water": 69
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+            "fill": "f853fcf63dfd92a119238e0d584e7036c0c97a7e5b72e335506e988f2c55490e",
+            "density1": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+            "density16": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001"
+          }
+        },
+        {
+          "id": "-123456789_2900000_-4",
+          "selected_layer": 30,
+          "category": "X01_mul",
+          "prior_selected_layer_bits": "ffc00000",
+          "actual_layer30_bits": "ffc00000",
+          "actual_layer31_bits": "ffc00000",
+          "native_jagged_stack_bits": "ffc00000",
+          "native_jagged_stack_class": "NaN",
+          "density1": {
+            "NaN": 320,
+            "negative": 64
+          },
+          "density16": {
+            "NaN": 320,
+            "negative": 64
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "lava": 10,
+            "air": 327,
+            "water": 47
+          },
+          "fill_anchor": {
+            "lava": 10,
+            "air": 327,
+            "water": 47
+          },
+          "fill_chunk": {
+            "lava": 2560,
+            "air": 85130,
+            "water": 10614
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "7e06763e1fc9a30be788f659977d98c4eaa469faae55cee845fc1d8aaeac545b",
+            "fill": "5f215b5658afc016f599ad18517ded3822fae902147aa04279e7e6ab46fc8e10",
+            "density1": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+            "density16": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001"
+          }
+        },
+        {
+          "id": "-123456789_-2950000_0",
+          "selected_layer": 30,
+          "category": "nonfinite_fade_x_negative",
+          "prior_selected_layer_bits": "ffc00000",
+          "actual_layer30_bits": "ffc00000",
+          "actual_layer31_bits": "ffc00000",
+          "native_jagged_stack_bits": "ffc00000",
+          "native_jagged_stack_class": "NaN",
+          "density1": {
+            "NaN": 320,
+            "negative": 64
+          },
+          "density16": {
+            "NaN": 320,
+            "negative": 64
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "lava": 10,
+            "air": 352,
+            "water": 22
+          },
+          "fill_anchor": {
+            "lava": 10,
+            "air": 352,
+            "water": 22
+          },
+          "fill_chunk": {
+            "lava": 2560,
+            "air": 89636,
+            "water": 6108
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "5d027122c95427b8cfbc239c00814d1eb4bb31dafdd3f5f9a4bfbad79ad2857b",
+            "fill": "5328663b65f4865688032979d42305c34d3f0a47f6a2db006b43dcf0f81b0859",
+            "density1": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+            "density16": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001"
+          }
+        },
+        {
+          "id": "-123456789_2900000_0",
+          "selected_layer": 31,
+          "category": "nonfinite_fade_x_positive",
+          "prior_selected_layer_bits": "ffc00000",
+          "actual_layer30_bits": "ffc00000",
+          "actual_layer31_bits": "ffc00000",
+          "native_jagged_stack_bits": "ffc00000",
+          "native_jagged_stack_class": "NaN",
+          "density1": {
+            "NaN": 320,
+            "negative": 64
+          },
+          "density16": {
+            "NaN": 320,
+            "negative": 64
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "lava": 10,
+            "air": 323,
+            "water": 51
+          },
+          "fill_anchor": {
+            "lava": 10,
+            "air": 323,
+            "water": 51
+          },
+          "fill_chunk": {
+            "lava": 2560,
+            "air": 83746,
+            "water": 11998
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "7b5d825be0a8d1c2bf6ecb40f6bdbfa268863fe30b8ae98c741da9fcee86f0ca",
+            "fill": "c7c581117b6a230ff4f0ca54f2704175b1314b6caaa6e27952699cb6dfd943ec",
+            "density1": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+            "density16": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001"
+          }
+        },
+        {
+          "id": "-123456789_-2950000_2950000",
+          "selected_layer": 30,
+          "category": "nonfinite_fade_mixed_diagonal",
+          "prior_selected_layer_bits": "ffc00000",
+          "actual_layer30_bits": "ffc00000",
+          "actual_layer31_bits": "ffc00000",
+          "native_jagged_stack_bits": "ffc00000",
+          "native_jagged_stack_class": "NaN",
+          "density1": {
+            "NaN": 320,
+            "negative": 64
+          },
+          "density16": {
+            "NaN": 320,
+            "negative": 64
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "lava": 10,
+            "air": 356,
+            "water": 18
+          },
+          "fill_anchor": {
+            "lava": 10,
+            "air": 356,
+            "water": 18
+          },
+          "fill_chunk": {
+            "lava": 2560,
+            "air": 90099,
+            "water": 5645
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "3318cc85f996bd63db354dcab84d7c97b30f2a318b5f2f21d2817c0fc37a6aff",
+            "fill": "3a9b28b382d3ef586b6031d0e5a4ee3806370f94dd8c4ee6e6e36e4e73f095b5",
+            "density1": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+            "density16": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001"
+          }
+        },
+        {
+          "id": "-123456789_2800000_-2800000",
+          "selected_layer": 31,
+          "category": "finite_mixed_diagonal",
+          "prior_selected_layer_bits": "beb1e039",
+          "actual_layer30_bits": "bde3c6de",
+          "actual_layer31_bits": "beb1e039",
+          "native_jagged_stack_bits": "bd41a07b",
+          "native_jagged_stack_class": "negative",
+          "density1": {
+            "positive": 112,
+            "negative": 272
+          },
+          "density16": {
+            "positive": 112,
+            "negative": 272
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "solid": 112,
+            "water": 15,
+            "air": 257
+          },
+          "fill_anchor": {
+            "solid": 112,
+            "water": 15,
+            "air": 257
+          },
+          "fill_chunk": {
+            "solid": 28735,
+            "water": 3777,
+            "air": 65792
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "b92ba3ec41b59731ba1694cf412b86c56522ac7f1c9004cc8f100c37af78c4e3",
+            "fill": "ec04de18e569e151dc033f4d4549caa6136de367bf1bd0e192dd3885051301cd",
+            "density1": "31e91dd5decfcdcd5e2668bbfa4d4b03c4858e8eab6e8ecb6d8f0ba007fa442c",
+            "density16": "31e91dd5decfcdcd5e2668bbfa4d4b03c4858e8eab6e8ecb6d8f0ba007fa442c"
+          }
+        },
+        {
+          "id": "87654321_-2800000_0",
+          "selected_layer": 31,
+          "category": "finite_negative_x",
+          "prior_selected_layer_bits": "be5053e8",
+          "actual_layer30_bits": "beb0cc06",
+          "actual_layer31_bits": "be5053e8",
+          "native_jagged_stack_bits": "bf246e95",
+          "native_jagged_stack_class": "negative",
+          "density1": {
+            "positive": 100,
+            "negative": 284
+          },
+          "density16": {
+            "positive": 100,
+            "negative": 284
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "solid": 100,
+            "water": 27,
+            "air": 257
+          },
+          "fill_anchor": {
+            "solid": 100,
+            "water": 27,
+            "air": 257
+          },
+          "fill_chunk": {
+            "solid": 26505,
+            "water": 5983,
+            "air": 65816
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "7a970d462cf6ff74184ea65fba7458a3ecd279a1416e232ace07f7bb25e6d39e",
+            "fill": "0515d90f98237d8090baad2573c41c912272b1c321ff976f6c87b442d59972d2",
+            "density1": "4e3e05bf1fe8c0d16e98817edcdd01886e490d6e095174e213a7164843138bc1",
+            "density16": "4e3e05bf1fe8c0d16e98817edcdd01886e490d6e095174e213a7164843138bc1"
+          }
+        },
+        {
+          "id": "17_0_0",
+          "selected_layer": 31,
+          "category": "ordinary",
+          "prior_selected_layer_bits": "bdf1a180",
+          "actual_layer30_bits": "bdf9b4f0",
+          "actual_layer31_bits": "bdf1a180",
+          "native_jagged_stack_bits": "3e8a8a01",
+          "native_jagged_stack_class": "positive",
+          "density1": {
+            "positive": 115,
+            "negative": 269
+          },
+          "density16": {
+            "positive": 115,
+            "negative": 269
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "solid": 115,
+            "air": 267,
+            "water": 2
+          },
+          "fill_anchor": {
+            "solid": 115,
+            "air": 267,
+            "water": 2
+          },
+          "fill_chunk": {
+            "solid": 28883,
+            "air": 68231,
+            "water": 1190
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "73922a746f690ea83f04b895a401dc048e8bcdd776d7f8c387df26d5525a6ece",
+            "fill": "7758b41096ad2dfb1afdb166a7a2af115a3b547fe65b42eae9aaafd50024bdd0",
+            "density1": "31f9ebe66c6a6305087bad9da01fbb383359cfdd4761c2e1e7165dd291aaee2b",
+            "density16": "31f9ebe66c6a6305087bad9da01fbb383359cfdd4761c2e1e7165dd291aaee2b"
+          }
+        }
+      ],
+      "log_sha256": "ea8be27db901f892bff9e52a0280a80b483b4cdf67c7bb163f4d37da8c567baf"
+    },
+    "off": {
+      "meta": [
+        "true",
+        "false",
+        "5018",
+        "-64",
+        "384",
+        "7",
+        "146",
+        "1"
+      ],
+      "rows": [
+        {
+          "id": "-98765_2850000_0",
+          "selected_layer": 31,
+          "category": "Y0_sub",
+          "prior_selected_layer_bits": "ffc00000",
+          "actual_layer30_bits": "3d571328",
+          "actual_layer31_bits": "3ee782c0",
+          "native_jagged_stack_bits": "3c8008ee",
+          "native_jagged_stack_class": "positive",
+          "density1": {
+            "positive": 144,
+            "negative": 240
+          },
+          "density16": {
+            "positive": 144,
+            "negative": 240
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "solid": 144,
+            "air": 240
+          },
+          "fill_anchor": {
+            "solid": 144,
+            "air": 240
+          },
+          "fill_chunk": {
+            "solid": 38131,
+            "air": 60173
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "9a48b26d5cf37e6294184b6ae3c97905474161dffc3545622b48b8ce38e9274b",
+            "fill": "c2c1d689fa7f9aa0aa69deb67a9724441fa11a9b793ff424a572f500247013a5",
+            "density1": "6f7b184f7c7613eaf8cc9616bae7793866914fbb0a84c52cf04f1f057a8e13f8",
+            "density16": "6f7b184f7c7613eaf8cc9616bae7793866914fbb0a84c52cf04f1f057a8e13f8"
+          }
+        },
+        {
+          "id": "17_2850000_0",
+          "selected_layer": 31,
+          "category": "Y0_sub",
+          "prior_selected_layer_bits": "ffc00000",
+          "actual_layer30_bits": "3df7fc8c",
+          "actual_layer31_bits": "3e87490d",
+          "native_jagged_stack_bits": "bf0b6355",
+          "native_jagged_stack_class": "negative",
+          "density1": {
+            "positive": 152,
+            "negative": 232
+          },
+          "density16": {
+            "positive": 152,
+            "negative": 232
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "solid": 152,
+            "air": 232
+          },
+          "fill_anchor": {
+            "solid": 152,
+            "air": 232
+          },
+          "fill_chunk": {
+            "solid": 40292,
+            "air": 58012
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "16bf69771ccb3774ce4b5b6ebc6d3ebd72584f0b82c16e7ad8812e8268831164",
+            "fill": "c67db7dcef58e024b8d5226d528b6aa3f3d2d5b387516d05dfb3d6f7921674d9",
+            "density1": "5d800a9f55b4f8c7b745bc42cb3c83bddb95636af4628022b2ae6fc542b6bde0",
+            "density16": "5d800a9f55b4f8c7b745bc42cb3c83bddb95636af4628022b2ae6fc542b6bde0"
+          }
+        },
+        {
+          "id": "-123456789_-2900000_-2900000",
+          "selected_layer": 30,
+          "category": "X10_mul_diagonal",
+          "prior_selected_layer_bits": "ffc00000",
+          "actual_layer30_bits": "3eaf9d7b",
+          "actual_layer31_bits": "bee11b63",
+          "native_jagged_stack_bits": "bebb3ca7",
+          "native_jagged_stack_class": "negative",
+          "density1": {
+            "positive": 129,
+            "negative": 255
+          },
+          "density16": {
+            "positive": 129,
+            "negative": 255
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "solid": 129,
+            "air": 255
+          },
+          "fill_anchor": {
+            "solid": 129,
+            "air": 255
+          },
+          "fill_chunk": {
+            "solid": 32170,
+            "air": 66076,
+            "lava": 58
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "3239c41d6c48958a8d8e4c3fe501f2b74d2ae2efa26a787b2d51940933cafdf7",
+            "fill": "e0eeab36ab08dfbba366c627f24b7e7db349e47247f346a4e60ced1383f1d514",
+            "density1": "f9bb271a1a9fb08fd0ca24041fe55f19511f79380cee2fe71d984560ecfa5824",
+            "density16": "f9bb271a1a9fb08fd0ca24041fe55f19511f79380cee2fe71d984560ecfa5824"
+          }
+        },
+        {
+          "id": "-123456789_2850000_-4",
+          "selected_layer": 31,
+          "category": "X11_mul_positive_inf",
+          "prior_selected_layer_bits": "7f800000",
+          "actual_layer30_bits": "bed5f55f",
+          "actual_layer31_bits": "be826cdd",
+          "native_jagged_stack_bits": "bee09b71",
+          "native_jagged_stack_class": "negative",
+          "density1": {
+            "positive": 123,
+            "negative": 261
+          },
+          "density16": {
+            "positive": 123,
+            "negative": 261
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "solid": 123,
+            "air": 261
+          },
+          "fill_anchor": {
+            "solid": 123,
+            "air": 261
+          },
+          "fill_chunk": {
+            "solid": 32190,
+            "air": 66031,
+            "water": 83
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "281a51d86271bce952827dbe9d6ef78c8cde621f6e479fb73a7c36102c665d02",
+            "fill": "02776f22710a5aecf539245fd87b81703fbdb9ab2f873b7707d853f399489a1d",
+            "density1": "cc3cb94dfa0cebe58acc07bee452497b5c3301d4dd1be558d6f1a7c6d265d04a",
+            "density16": "cc3cb94dfa0cebe58acc07bee452497b5c3301d4dd1be558d6f1a7c6d265d04a"
+          }
+        },
+        {
+          "id": "87654321_-2900000_2900000",
+          "selected_layer": 30,
+          "category": "X10_mul_mixed_diagonal",
+          "prior_selected_layer_bits": "ffc00000",
+          "actual_layer30_bits": "3e2785d7",
+          "actual_layer31_bits": "3d4618dc",
+          "native_jagged_stack_bits": "bd60457c",
+          "native_jagged_stack_class": "negative",
+          "density1": {
+            "positive": 146,
+            "negative": 238
+          },
+          "density16": {
+            "positive": 146,
+            "negative": 238
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "solid": 146,
+            "air": 238
+          },
+          "fill_anchor": {
+            "solid": 146,
+            "air": 238
+          },
+          "fill_chunk": {
+            "solid": 38602,
+            "air": 59702
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "0cf1035f20282d801eca586842e46b9f9590368c95b4be7bc75a39fb307531f0",
+            "fill": "f95bc33a26f1bda7f4b511ff91dfe2a3a1f8388bcb3747913f8a48084203b70d",
+            "density1": "ca51c696ea2e7141b74f1c594fc3f785a8daccaf4139aeae2b89e81aa933a39b",
+            "density16": "ca51c696ea2e7141b74f1c594fc3f785a8daccaf4139aeae2b89e81aa933a39b"
+          }
+        },
+        {
+          "id": "-123456789_2900000_-4",
+          "selected_layer": 30,
+          "category": "X01_mul",
+          "prior_selected_layer_bits": "ffc00000",
+          "actual_layer30_bits": "bef352bf",
+          "actual_layer31_bits": "be6fe170",
+          "native_jagged_stack_bits": "be843b5c",
+          "native_jagged_stack_class": "negative",
+          "density1": {
+            "positive": 102,
+            "negative": 282
+          },
+          "density16": {
+            "positive": 102,
+            "negative": 282
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "solid": 106,
+            "air": 269,
+            "water": 9
+          },
+          "fill_anchor": {
+            "solid": 106,
+            "air": 269,
+            "water": 9
+          },
+          "fill_chunk": {
+            "solid": 28083,
+            "water": 3861,
+            "air": 66360
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "58f4c79a3413768480c37ecfbfd5c4aa67aff0e37606fef2c939eb255319b5e4",
+            "fill": "6499c82831a5877890bbfba82346184a92a45eb3671d40e8b8086400743345e3",
+            "density1": "5650ee58361056235ecfbd3ea3d9e51e3b95f633b8b1dd5cbd379eb9748e2c31",
+            "density16": "5650ee58361056235ecfbd3ea3d9e51e3b95f633b8b1dd5cbd379eb9748e2c31"
+          }
+        },
+        {
+          "id": "-123456789_-2950000_0",
+          "selected_layer": 30,
+          "category": "nonfinite_fade_x_negative",
+          "prior_selected_layer_bits": "ffc00000",
+          "actual_layer30_bits": "3e8ea781",
+          "actual_layer31_bits": "3d8a2346",
+          "native_jagged_stack_bits": "3f4abbd7",
+          "native_jagged_stack_class": "positive",
+          "density1": {
+            "positive": 127,
+            "negative": 257
+          },
+          "density16": {
+            "positive": 127,
+            "negative": 257
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "solid": 127,
+            "air": 257
+          },
+          "fill_anchor": {
+            "solid": 127,
+            "air": 257
+          },
+          "fill_chunk": {
+            "solid": 28008,
+            "air": 66939,
+            "water": 3357
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "526587d6066c0a24e17ddd69118f23d794e26cede04d9413297268631b8d1554",
+            "fill": "d8b2c5c260adda44b02f1e8dee24484a223ff4260df670bd16fd9adf72a0ce57",
+            "density1": "0edff72bdd9954131e852a84ede5e151f5596f9ee53f1735a29e9eb2671573be",
+            "density16": "0edff72bdd9954131e852a84ede5e151f5596f9ee53f1735a29e9eb2671573be"
+          }
+        },
+        {
+          "id": "-123456789_2900000_0",
+          "selected_layer": 31,
+          "category": "nonfinite_fade_x_positive",
+          "prior_selected_layer_bits": "ffc00000",
+          "actual_layer30_bits": "3e450939",
+          "actual_layer31_bits": "bd44d047",
+          "native_jagged_stack_bits": "be85e6f3",
+          "native_jagged_stack_class": "negative",
+          "density1": {
+            "positive": 104,
+            "negative": 280
+          },
+          "density16": {
+            "positive": 104,
+            "negative": 280
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "solid": 106,
+            "air": 262,
+            "water": 16
+          },
+          "fill_anchor": {
+            "solid": 106,
+            "air": 262,
+            "water": 16
+          },
+          "fill_chunk": {
+            "solid": 26586,
+            "air": 67170,
+            "water": 4548
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "12f65366e4cf390267ce3e167edc14b9efd776018806e7bd4a93fe76a1f38550",
+            "fill": "56cd9c4e6682869a1ba293a2ea8332255351eed09a0770ebb7926e58de22a057",
+            "density1": "4cbd91bf7e26564ecfeeefcab92232ab108efaf3d7be254f2f66f8cdb7eff323",
+            "density16": "4cbd91bf7e26564ecfeeefcab92232ab108efaf3d7be254f2f66f8cdb7eff323"
+          }
+        },
+        {
+          "id": "-123456789_-2950000_2950000",
+          "selected_layer": 30,
+          "category": "nonfinite_fade_mixed_diagonal",
+          "prior_selected_layer_bits": "ffc00000",
+          "actual_layer30_bits": "bf1962fe",
+          "actual_layer31_bits": "3d9ae589",
+          "native_jagged_stack_bits": "3de1727e",
+          "native_jagged_stack_class": "positive",
+          "density1": {
+            "positive": 108,
+            "negative": 276
+          },
+          "density16": {
+            "positive": 108,
+            "negative": 276
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "solid": 111,
+            "air": 273
+          },
+          "fill_anchor": {
+            "solid": 111,
+            "air": 273
+          },
+          "fill_chunk": {
+            "solid": 27100,
+            "air": 70294,
+            "water": 910
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "32ab83ae9092544fd76dad7f20b052993a2c41004e09071006930e2efdcbb96a",
+            "fill": "f9c9aaf31da39e1705238709164f4e9edbe27f456c7587358ab05f0697104841",
+            "density1": "953373fa488e3d9efc56c65725f847ed35fcfe9b381023b1c3aa8bdaa1f82096",
+            "density16": "953373fa488e3d9efc56c65725f847ed35fcfe9b381023b1c3aa8bdaa1f82096"
+          }
+        },
+        {
+          "id": "-123456789_2800000_-2800000",
+          "selected_layer": 31,
+          "category": "finite_mixed_diagonal",
+          "prior_selected_layer_bits": "beb1e039",
+          "actual_layer30_bits": "bde3c6ee",
+          "actual_layer31_bits": "beb1e038",
+          "native_jagged_stack_bits": "bd41a07b",
+          "native_jagged_stack_class": "negative",
+          "density1": {
+            "positive": 112,
+            "negative": 272
+          },
+          "density16": {
+            "positive": 112,
+            "negative": 272
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "solid": 112,
+            "water": 15,
+            "air": 257
+          },
+          "fill_anchor": {
+            "solid": 112,
+            "water": 15,
+            "air": 257
+          },
+          "fill_chunk": {
+            "solid": 28735,
+            "water": 3777,
+            "air": 65792
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "b92ba3ec41b59731ba1694cf412b86c56522ac7f1c9004cc8f100c37af78c4e3",
+            "fill": "ec04de18e569e151dc033f4d4549caa6136de367bf1bd0e192dd3885051301cd",
+            "density1": "31e91dd5decfcdcd5e2668bbfa4d4b03c4858e8eab6e8ecb6d8f0ba007fa442c",
+            "density16": "31e91dd5decfcdcd5e2668bbfa4d4b03c4858e8eab6e8ecb6d8f0ba007fa442c"
+          }
+        },
+        {
+          "id": "87654321_-2800000_0",
+          "selected_layer": 31,
+          "category": "finite_negative_x",
+          "prior_selected_layer_bits": "be5053e8",
+          "actual_layer30_bits": "beb0cc02",
+          "actual_layer31_bits": "be5053ea",
+          "native_jagged_stack_bits": "bf246e95",
+          "native_jagged_stack_class": "negative",
+          "density1": {
+            "positive": 100,
+            "negative": 284
+          },
+          "density16": {
+            "positive": 100,
+            "negative": 284
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "solid": 100,
+            "water": 27,
+            "air": 257
+          },
+          "fill_anchor": {
+            "solid": 100,
+            "water": 27,
+            "air": 257
+          },
+          "fill_chunk": {
+            "solid": 26505,
+            "water": 5983,
+            "air": 65816
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "7a970d462cf6ff74184ea65fba7458a3ecd279a1416e232ace07f7bb25e6d39e",
+            "fill": "0515d90f98237d8090baad2573c41c912272b1c321ff976f6c87b442d59972d2",
+            "density1": "4e3e05bf1fe8c0d16e98817edcdd01886e490d6e095174e213a7164843138bc1",
+            "density16": "4e3e05bf1fe8c0d16e98817edcdd01886e490d6e095174e213a7164843138bc1"
+          }
+        },
+        {
+          "id": "17_0_0",
+          "selected_layer": 31,
+          "category": "ordinary",
+          "prior_selected_layer_bits": "bdf1a180",
+          "actual_layer30_bits": "bdf9b4f0",
+          "actual_layer31_bits": "bdf1a180",
+          "native_jagged_stack_bits": "3e8a8a01",
+          "native_jagged_stack_class": "positive",
+          "density1": {
+            "positive": 115,
+            "negative": 269
+          },
+          "density16": {
+            "positive": 115,
+            "negative": 269
+          },
+          "density1_vs16_raw_diffs": 0,
+          "base": {
+            "solid": 115,
+            "air": 267,
+            "water": 2
+          },
+          "fill_anchor": {
+            "solid": 115,
+            "air": 267,
+            "water": 2
+          },
+          "fill_chunk": {
+            "solid": 28883,
+            "air": 68231,
+            "water": 1190
+          },
+          "base_vs_fill_anchor_raw_diffs": 0,
+          "raw": {
+            "base": "73922a746f690ea83f04b895a401dc048e8bcdd776d7f8c387df26d5525a6ece",
+            "fill": "7758b41096ad2dfb1afdb166a7a2af115a3b547fe65b42eae9aaafd50024bdd0",
+            "density1": "31f9ebe66c6a6305087bad9da01fbb383359cfdd4761c2e1e7165dd291aaee2b",
+            "density16": "31f9ebe66c6a6305087bad9da01fbb383359cfdd4761c2e1e7165dd291aaee2b"
+          }
+        }
+      ],
+      "log_sha256": "e843de5b5696d156f0b708375b76646e476368ea89db54c2f6c64fa3661bbb17"
+    }
+  }
+}

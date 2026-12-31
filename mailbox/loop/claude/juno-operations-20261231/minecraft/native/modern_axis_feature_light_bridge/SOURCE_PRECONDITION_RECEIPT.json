@@ -1,0 +1,14 @@
+{
+  "official_server_sha256": "18d6ad2986227ea55eb18f8ee6929999a4c48c0bbd623c36af3d2f64d3180e4a",
+  "classes": {
+    "net.minecraft.world.level.chunk.status.ChunkStatusTasks": {
+      "class_sha256": "7fe59213bcd885d715828094a7a7b02458721769360468af2da1bd23edbaaa93",
+      "selected_sha256": "4cd6ac62146e89ba2cd1115f577d4d84ad61ef8ebb634dd6269bf36072b15ffe"
+    },
+    "net.minecraft.server.level.WorldGenRegion": {
+      "class_sha256": "f33962d43745ecd21ca163ab713c2af2f8fbcc84b490c285e4b5d8ea0f3b744e",
+      "selected_sha256": "c973095e6973bdf3e79948741684b83ff8763b3555c3aaa2e002b0c668435962"
+    }
+  },
+  "scope": "Actual scheduler creates authentic ServerLevel WorldGenRegion, supplies real structureManager, generates border ticks; initialize/light tasks use ThreadedLevelLightEngine, not isolated bounded LevelLightEngine. WorldGenRegion.getLightEngine delegates to real ServerLevel.getLightEngine."
+}

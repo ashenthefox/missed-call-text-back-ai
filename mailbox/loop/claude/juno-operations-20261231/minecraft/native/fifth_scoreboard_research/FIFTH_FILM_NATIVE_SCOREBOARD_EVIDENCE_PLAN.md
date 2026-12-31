@@ -1,0 +1,30 @@
+# Finding a Player That Doesn’t Exist — stock ledger identity evidence
+
+Original fictional fifth-film concept: an empty work roster in a shared storehouse, not a recreation of another creator's missing-player video. Every name here is synthetic diagnostic data, not a real account lookup, player imitation, or claim about a real person. Exact native version 26.3-pre2. Actual base stock Scoreboard and separately instantiated empty native EntityLookup, packed/save/reload through actual SavedDataStorage. No ServerLevel, actual PlayerList, player entity, account, connection or live game/client was instantiated. Empty diagnostic entity index is a known fixture condition, not proof of absence from a real world's authoritative roster. No actual native gameplay/visuals or upload.
+
+## Verified stock mechanics
+
+- Stock ScoreHolder.forNameOnly creates a name-only record holder. Scoreboard.getOrCreatePlayerScore stores score keyed by getScoreboardName string. Even a zero-score row is tracked. Native literal ScoreHolderArgument parser produces name-only fallback if no matching connected PlayerList name; known connected player can substitute its actual holder. This is source evidence only, not a live command or global name lookup.
+- Actual stock bench: initial0 tracked; zero-score creation makes1 tracked while independent empty native EntityLookup count0 (0 Player entries). Same-name two native name-only objects share record; two synthetic GameProfile DATA objects with different fixed UUID values resolve same string key and same score. They are NOT authenticated profiles/actual players; no lookup or network. Different case raw name yields different scoreboard key (stock PlayerList name lookup separately equalsIgnoreCase, source only).
+- Native dummy scoreboard has arbitrary name-like owner LedgerProbe_01 score8, case variant ledgerprobe_01 score17, hidden #ledger_internal score4. Another objective stores99 under same owner. Two actual different keys carry same overridden display label; not unique participant identity. Native PlayerScoreEntry.isHidden checks # prefix; don't infer that all tracked rows actually render. Scoreboard tracked holder count3, score row count4 across2 objectives, independent truly empty native EntityLookup remains0 by design. Actual connected-player count source instead reads separate List<ServerPlayer>. Not instantiated here; never claim actual game online count or person absence.
+- Actual native Packed score data, stock ScoreboardSaveData and SavedDataStorage save/reopen minecraft/scoreboard.dat; independent Python NBT checks exact Name, Objective, Score, Locked, optional display and objectives/display slots. No profile UUID/account/connection roster in these records. Reopened exact values; in-memory exact name reset removes only matching name's objective rows and leaves case variant. This is actual score data save/reload, not full native world or participant archive.
+
+## Original story mechanism, separate authored layer
+
+Opening: two fictional builders credit storehouse work. A roster-like ledger row changes. Narrator checks actual holders vs independent authoritative participant evidence of the fictional isolated scene. The ordinary stock control explains a score row can exist without any created player in test. Keep names fictional and no real-world claim. Don't use staged public profile pages, fake client footage or manufactured external player lists.
+
+Prospective authored task fixture: two native inventory bins containing distinct agreed items. Explicit external completion controller changes a designated arbitrary dummy score holder only when both agreed items are present for a new batch ID. Require authoritative actual per-bin item/count, no increment for incomplete/wrong item or duplicate batch event, new valid batch increments exactly once, untouched other dummy holder remains unchanged. This is intentionally authored rule, not stock score behavior: stock scoreboard only stores values; it does not independently decide that the two bins count as visitors' work. If later implementing in disposable modern native APIs, bind official resource data components before constructing actual ItemStacks (known requirement from prior map work), then use native container APIs and stock score increment only inside explicit authored event. Label each authored change and preserve stock proof separately.
+
+Final human choice: correct credit to actual fictional builders, retain useful aggregate ledger with unambiguous label. No real third person, no chase necessary; do not leave identity explanation unresolved just to force sixth film. Any final footage must be genuinely captured in separately authored licensed/authorized native world, else HOLD. This source package is not footage and actual game/session availability remains unverified.
+
+## Restore
+
+Existing verified official modern26.3-pre2 server classpath + portable Java25 required; no game/server startup, auth or EULA. Source-only archive and separate synthetic native scoreboard data archive extract together into clean folder under previous native technical path. Regenerate exact official local disassembly (not distributed):
+
+    J=../jdk25_local/jdk-25.0.5.1+2/bin
+    CP=$(find ../official_server_cp -name '*.jar' | paste -sd:)
+    "$J/javap" -p -c -cp "$CP" net.minecraft.world.scores.Scoreboard net.minecraft.world.scores.ScoreHolder 'net.minecraft.world.scores.ScoreHolder$1' 'net.minecraft.world.scores.ScoreboardSaveData$Packed' net.minecraft.server.ServerScoreboard net.minecraft.commands.arguments.ScoreHolderArgument net.minecraft.server.players.PlayerList > scoreboard_bytecode.local.txt
+    "$J/javap" -p -c -cp "$CP" 'net.minecraft.world.scores.ScoreHolder$2' 'net.minecraft.world.scores.ScoreHolder$3' net.minecraft.world.scores.PlayerScoreEntry net.minecraft.world.level.entity.EntityLookup net.minecraft.server.commands.ScoreboardCommand > scoreboard_extra.local.txt
+    python verify_native_score_holder.py
+
+Native source compiles against verified existing classpath; optional repeat uses fresh isolated output and no overwrite of published evidence.

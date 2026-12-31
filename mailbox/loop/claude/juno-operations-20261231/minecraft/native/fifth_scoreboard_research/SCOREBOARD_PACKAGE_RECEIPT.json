@@ -1,0 +1,14 @@
+[
+  {
+    "path": "RECOVERED_30DEC/ASHEN_FINDING_PLAYER_NATIVE_SCOREBOARD_SOURCE_30DEC.zip",
+    "bytes": 12036,
+    "sha256": "1a531249dd1911c416da4c9f3641ce301030257a409be3217e3d4f123dd41edd",
+    "members": 5
+  },
+  {
+    "path": "RECOVERED_30DEC/ASHEN_FINDING_PLAYER_NATIVE_SCOREBOARD_DIAGNOSTIC_DATA_30DEC.zip",
+    "bytes": 2816,
+    "sha256": "fc9e1dac88b4fca1060b2691923c5e55aa2377227a4084952b7005d3f19b922e",
+    "members": 2
+  }
+]

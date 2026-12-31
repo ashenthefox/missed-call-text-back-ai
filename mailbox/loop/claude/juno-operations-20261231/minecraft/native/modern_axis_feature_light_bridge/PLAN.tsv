@@ -1,0 +1,5 @@
+seed	x	z	category
+-98765	2850000	0	Y0_sub
+87654321	-2900000	2900000	X10_mul_mixed_diagonal
+-123456789	2800000	-2800000	finite_mixed_diagonal
+17	0	0	ordinary

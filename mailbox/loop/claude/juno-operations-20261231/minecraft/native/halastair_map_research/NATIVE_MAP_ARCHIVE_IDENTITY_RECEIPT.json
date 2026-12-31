@@ -1,0 +1,294 @@
+{
+  "scope": "Actual official modern26.3-pre2 native vanilla clone recipe, data-component item identity, native saved map data/MapIndex storage and native color API with synthetic sparse diagnostic bytes only. No ServerLevel/player/entity/account lookup, no full world save, login or EULA, no real terrain imagery or gameplay.",
+  "official_server_bundle_sha256": "5a737be8280dedc40832f92cc4c16b9d328a5bbc247f9a79f24cb72c3421253c",
+  "server_inner_jar_sha256": "18d6ad2986227ea55eb18f8ee6929999a4c48c0bbd623c36af3d2f64d3180e4a",
+  "class_hashes": {
+    "net/minecraft/world/item/MapItem": "9ca3beba8b4ac85801b0f8307f0632a4d748fbece5e85d952788ec98d6149cbb",
+    "net/minecraft/world/item/crafting/TransmuteRecipe": "49c8ef3b2211c481e07b4d82e783bfc2551a3ad5d7ed4867b714347581da1529",
+    "net/minecraft/world/level/saveddata/maps/MapItemSavedData": "e52a688789a1d4d8a551f414e895a9b745901a1d568d2ad00ea0b0a22d364212",
+    "net/minecraft/world/level/saveddata/maps/MapIndex": "b5469f197179a8f5ece49a478159ed6cb422c850ee2a6874b216738d53c743fb",
+    "net/minecraft/world/level/saveddata/maps/MapId": "679f8439d708f5c34a34f3c7f6da86e6fd88a966693deb1ce7f48e442b62bbca",
+    "net/minecraft/world/level/storage/SavedDataStorage": "4dbeaaf7b017694eeaeb2c3c33495627750f3179c40de3b9a04c04c459f7510e",
+    "net/minecraft/server/level/ServerLevel": "bd703a5b7085fd0caad8f4ed23603197c2f2d8010176ad971d7572064397d5f8",
+    "net/minecraft/network/protocol/game/ClientboundMapItemDataPacket": "3c92315590c5e5e448a8351dbaee036fb215f0192f7bee9625826f81d962ab08"
+  },
+  "recipe_sha256": "de4652db895ffe5ebfa3da842226f12ce904febe94d6f8e3e0a5619c75c64a89",
+  "actual_recipe": {
+    "type": "minecraft:crafting_transmute",
+    "add_material_count_to_result": true,
+    "group": "map_cloning",
+    "input": "#minecraft:clonable_maps",
+    "material": "minecraft:map",
+    "material_count": {
+      "max": 8,
+      "min": 1
+    },
+    "result": {}
+  },
+  "clonable_maps_tag_contains_filled_map": true,
+  "native_clone_output_counts": {
+    "one_blank": 2,
+    "eight_blanks": 9
+  },
+  "shared_data_id": 0,
+  "distinct_equal_initial_pixels_id": 1,
+  "native_locked_snapshot_id": 2,
+  "separate_locked_direct_api_mutation_control_id": 3,
+  "native_scaled_fresh_empty_id": 4,
+  "native_data_files": [
+    {
+      "id": 0,
+      "native_saved_file": "native_map_probe_verified/native_map_data/minecraft/maps/0.dat",
+      "sha256": "4ff1bd41dea2dc7b8c131ef322e12906cd9a9537aa6e2853a2eb120eb3b5f07d",
+      "data_version": 5018,
+      "actual_persisted_fields": [
+        "colors",
+        "dimension",
+        "scale",
+        "xCenter",
+        "zCenter"
+      ],
+      "colors_sha256": "4d8e3b3c5c4fc8c864a32dbc2fa235a7712e79f2d78c6424e83154a8cdf61253",
+      "scale": 1,
+      "center_xz": [
+        64,
+        64
+      ],
+      "dimension": "minecraft:overworld",
+      "locked": false
+    },
+    {
+      "id": 1,
+      "native_saved_file": "native_map_probe_verified/native_map_data/minecraft/maps/1.dat",
+      "sha256": "95b811574a3daee3d6949be3e597ef69299eca93e8d57383ff132777092f6834",
+      "data_version": 5018,
+      "actual_persisted_fields": [
+        "colors",
+        "dimension",
+        "scale",
+        "xCenter",
+        "zCenter"
+      ],
+      "colors_sha256": "08707aabadc3df3dcec3eb9d5c973381ff6f1d614d53daf19016ec0fff02e080",
+      "scale": 1,
+      "center_xz": [
+        64,
+        64
+      ],
+      "dimension": "minecraft:overworld",
+      "locked": false
+    },
+    {
+      "id": 2,
+      "native_saved_file": "native_map_probe_verified/native_map_data/minecraft/maps/2.dat",
+      "sha256": "d8e9928465609862aee9cfea6e17e4b1cf4ec0afe81925461759cc060ae26b02",
+      "data_version": 5018,
+      "actual_persisted_fields": [
+        "colors",
+        "dimension",
+        "locked",
+        "scale",
+        "xCenter",
+        "zCenter"
+      ],
+      "colors_sha256": "08707aabadc3df3dcec3eb9d5c973381ff6f1d614d53daf19016ec0fff02e080",
+      "scale": 1,
+      "center_xz": [
+        64,
+        64
+      ],
+      "dimension": "minecraft:overworld",
+      "locked": true
+    },
+    {
+      "id": 3,
+      "native_saved_file": "native_map_probe_verified/native_map_data/minecraft/maps/3.dat",
+      "sha256": "54d46869d7ff365dd2c2f1e2429a851aab5e09603bac0e5e8ba4d2813a43e30e",
+      "data_version": 5018,
+      "actual_persisted_fields": [
+        "colors",
+        "dimension",
+        "locked",
+        "scale",
+        "xCenter",
+        "zCenter"
+      ],
+      "colors_sha256": "8156dafdccd38e66815ba998d01903e3faffc701b2456e957bee248831acc0aa",
+      "scale": 1,
+      "center_xz": [
+        64,
+        64
+      ],
+      "dimension": "minecraft:overworld",
+      "locked": true
+    },
+    {
+      "id": 4,
+      "native_saved_file": "native_map_probe_verified/native_map_data/minecraft/maps/4.dat",
+      "sha256": "add2653aafa48ef2e4dd19f28b6a99a8ecfa899e5418ecfafeb3b06f36d18c46",
+      "data_version": 5018,
+      "actual_persisted_fields": [
+        "colors",
+        "dimension",
+        "scale",
+        "xCenter",
+        "zCenter"
+      ],
+      "colors_sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+      "scale": 2,
+      "center_xz": [
+        192,
+        192
+      ],
+      "dimension": "minecraft:overworld",
+      "locked": false
+    }
+  ],
+  "item_records": [
+    {
+      "role": "original",
+      "native_persisted_item_file": "native_map_probe_verified/native_item_records/original.dat",
+      "sha256": "33d8047ce3ac885343ed1a6a47d0433b230894ba499655345107b474b23b5dd6",
+      "map_id": 0,
+      "item_component_keys": [
+        "minecraft:custom_name",
+        "minecraft:map_decorations",
+        "minecraft:map_id"
+      ],
+      "diagnostic_display_name": "ARCHIVAL_DIAGNOSTIC_ORIGINAL",
+      "synthetic_target_decoration": {
+        "diagnostic_target_only": {
+          "rotation": 180.0,
+          "x": 4.0,
+          "z": 5.0,
+          "type": "minecraft:red_marker"
+        }
+      }
+    },
+    {
+      "role": "clone_1",
+      "native_persisted_item_file": "native_map_probe_verified/native_item_records/clone_1.dat",
+      "sha256": "33d8047ce3ac885343ed1a6a47d0433b230894ba499655345107b474b23b5dd6",
+      "map_id": 0,
+      "item_component_keys": [
+        "minecraft:custom_name",
+        "minecraft:map_decorations",
+        "minecraft:map_id"
+      ],
+      "diagnostic_display_name": "ARCHIVAL_DIAGNOSTIC_ORIGINAL",
+      "synthetic_target_decoration": {
+        "diagnostic_target_only": {
+          "rotation": 180.0,
+          "x": 4.0,
+          "z": 5.0,
+          "type": "minecraft:red_marker"
+        }
+      }
+    },
+    {
+      "role": "clone_2_renamed",
+      "native_persisted_item_file": "native_map_probe_verified/native_item_records/clone_2_renamed.dat",
+      "sha256": "50e634cb13a8334b541df37f6e859120aaafb39f56f012b05e50f61dfc699619",
+      "map_id": 0,
+      "item_component_keys": [
+        "minecraft:custom_name",
+        "minecraft:map_decorations",
+        "minecraft:map_id"
+      ],
+      "diagnostic_display_name": "ARCHIVAL_DIAGNOSTIC_RENAMED_COPY",
+      "synthetic_target_decoration": {
+        "diagnostic_target_only": {
+          "rotation": 180.0,
+          "x": 4.0,
+          "z": 5.0,
+          "type": "minecraft:red_marker"
+        }
+      }
+    },
+    {
+      "role": "independent_equal_initial_pixels",
+      "native_persisted_item_file": "native_map_probe_verified/native_item_records/independent_equal_initial_pixels.dat",
+      "sha256": "a275fa79308f6dc8dd4b521f3cb17731baf7023f00a8e1b3a1b27900f1db0893",
+      "map_id": 1,
+      "item_component_keys": [
+        "minecraft:map_id"
+      ],
+      "diagnostic_display_name": null,
+      "synthetic_target_decoration": null
+    },
+    {
+      "role": "locked_snapshot",
+      "native_persisted_item_file": "native_map_probe_verified/native_item_records/locked_snapshot.dat",
+      "sha256": "3f3605532fba6a64919d7cce1e7656c09784037c3675c40d4c3a3f193c279155",
+      "map_id": 2,
+      "item_component_keys": [
+        "minecraft:map_id"
+      ],
+      "diagnostic_display_name": null,
+      "synthetic_target_decoration": null
+    },
+    {
+      "role": "locked_direct_control",
+      "native_persisted_item_file": "native_map_probe_verified/native_item_records/locked_direct_control.dat",
+      "sha256": "cec683a795593d0c78b3022be92ad6c4f6b14b2ad15c6e3207148eebf085621c",
+      "map_id": 3,
+      "item_component_keys": [
+        "minecraft:map_id"
+      ],
+      "diagnostic_display_name": null,
+      "synthetic_target_decoration": null
+    },
+    {
+      "role": "scaled_empty",
+      "native_persisted_item_file": "native_map_probe_verified/native_item_records/scaled_empty.dat",
+      "sha256": "54740cb061200051c439712adc5f872caaaf7aaba922fae92b2e14ceb007f56c",
+      "map_id": 4,
+      "item_component_keys": [
+        "minecraft:map_id"
+      ],
+      "diagnostic_display_name": null,
+      "synthetic_target_decoration": null
+    }
+  ],
+  "native_index_file_sha256": "fecf78f096bb98c75b228cc1b72ff8ee4b586b89efd61cdf1ec9cfb03a1fb258",
+  "next_allocated_id_after_reopen": 5,
+  "map_color_count": 16384,
+  "native_sparse_A_update_changed_pixels": 1,
+  "native_shared_copies_update_match": true,
+  "native_independent_and_snapshot_unchanged": true,
+  "native_transient_client_decoration_present_before_save": 1,
+  "native_transient_client_decoration_after_reopen": 0,
+  "cross_storage_numeric_ID_scope": {
+    "both_numeric_ids": 0,
+    "copied_archive_color_sha256": "4d8e3b3c5c4fc8c864a32dbc2fa235a7712e79f2d78c6424e83154a8cdf61253",
+    "fresh_namespace_color_sha256": "124f6cf8f3422cef9a1b1ebee209db6c8f4f0137b88c0923aed286a7566d3e42",
+    "different_record_bytes": true,
+    "copied_archive_center": [
+      64,
+      64
+    ],
+    "fresh_namespace_center": [
+      -320,
+      704
+    ],
+    "fresh_namespace_file": "native_map_scope_probe/fresh_namespace/minecraft/maps/0.dat",
+    "copied_archive_file": "native_map_scope_probe/copied_archive/minecraft/maps/0.dat"
+  },
+  "actual_source_limits": [
+    "MapItem.getSavedData resolves stack MAP_ID through Level.getMapData; ServerLevel calls MinecraftServer data storage keyed MapItemSavedData.type(MapId).",
+    "MapItem.lockMap stock path allocates new native ID and locked() copies color array; ordinary inventoryTick updates carrier decorations BEFORE locked color update gate. Direct low-level updateColor has no lock check; not tamper-proof.",
+    "Native map saved-data schema has center, scale, dimension, color bytes, lock/tracking flags and optional banners/frames, no built-in creator/observation timestamp/current-player proof. Native transient carriedBy/player decorations not persisted as map image identity.",
+    "Native update packet ID/scale/locked/decorations/colorPatch lacks capture time or author; a screenshot or copied map does not establish independent sighting or present person.",
+    "MapIndex is per storage allocator, IDs measure allocation not observation chronology; no ID-based player/account lookups."
+  ],
+  "source_sha256": "b6a834aec92a7157e20c795ae56a8836f006e405d79d325ad23d3edb8f47bc5a",
+  "verifier_sha256": "a7e364b24b33c45b5cdf62e5a2c9bf411f71cb101e48749cac3e9015fb17ff3d",
+  "logs": {
+    "verified": "3a893ee957deb6a6b522eb11c965a4bd00ae94685ddecd13062c4661b6c3c300",
+    "initial_components_unbound_failure": "41be03057b2bac0e312934450020648b8fa3bf129d82a340664f26b5f88b77e1",
+    "scope_probe": "aa4a2077e5e036b5ff37e4f4a4546e713db476f3fa89d9e9f1db98f55bef314b"
+  },
+  "actual_gameplay_verified": false,
+  "actual_person_presence_verified": false,
+  "scope_probe_source_sha256": "a9046541d271bf6c1fef9cd73d1da1a06e193b325d358be2b026c5c4da7038b4"
+}

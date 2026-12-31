@@ -1,0 +1,92 @@
+{
+  "scope": "Actual stock modern26.3-pre2 base Scoreboard, native empty independent EntityLookup, native scoreboard packed/save/reload with disposable SavedDataStorage. No ServerLevel/PlayerList/connection or actual player/entity instantiated, no real account or profile lookup; two synthetic fixed UUID GameProfile data objects only. Numeric counts are stock scoreboard rows vs separately empty diagnostic entity index, not a live player absence proof. No gameplay/visuals.",
+  "official_server_bundle_sha256": "5a737be8280dedc40832f92cc4c16b9d328a5bbc247f9a79f24cb72c3421253c",
+  "server_inner_jar_sha256": "18d6ad2986227ea55eb18f8ee6929999a4c48c0bbd623c36af3d2f64d3180e4a",
+  "class_hashes": {
+    "net/minecraft/world/scores/Scoreboard": "51cc4343ce5a074dbe35b7408eb3583093fbe915d682bfe7961191e3c213fecb",
+    "net/minecraft/world/scores/ScoreHolder": "3b2ffcf2184db208563aebfa24ee00ac0deb3791ec7b04924f1b8e2336e8b011",
+    "net/minecraft/world/scores/ScoreHolder$2": "1224aa61438398a529b8639d8c96dd2f0642cab477d265ecbb228ad53f5d0649",
+    "net/minecraft/world/scores/ScoreHolder$3": "5a28242d069fcfe9b23e62c82fffe66506c7e1cbf1b739414c496daa92cfdafe",
+    "net/minecraft/world/scores/ScoreboardSaveData": "268461e97f3a115e78d0099a8bb4a366cfe9e2933df7898adaec858053f5f87c",
+    "net/minecraft/world/scores/ScoreboardSaveData$Packed": "ad798eb8cb22628eceea5357c48b582537f78ed268e32f5982664ae440bf8d0a",
+    "net/minecraft/world/scores/PlayerScoreEntry": "e84ce479eb4cb9a574f0e3e0c7fb931bee00ab4f08d3b513531947a037148652",
+    "net/minecraft/server/ServerScoreboard": "5ff5b74dcb440c49125f3077bdc1291279e2676b436d978bcf27f1941bd63aeb",
+    "net/minecraft/server/players/PlayerList": "1146ad7e15b3ea2e31d905a0e43ccbd86b31e4e512acb06e8cf4bfb73257d2b7",
+    "net/minecraft/commands/arguments/ScoreHolderArgument": "b0dd68c7d7b78ce28d1d6c0627bc8facd32f0530263f3ef75855e5213c34b531",
+    "net/minecraft/world/level/entity/EntityLookup": "c17dad49267585434fd33e39ae4734cb47c85f842f41b864b4a5a9781259efb5"
+  },
+  "summary": {
+    "initial_holders": 0,
+    "zero_score_creation_holders": 1,
+    "tracked_holders": 3,
+    "score_rows": 4,
+    "objectives": 2,
+    "independent_empty_native_entity_index_count": 0,
+    "independent_empty_native_player_entity_entries": 0,
+    "actual_server_playerlist_not_instantiated": true,
+    "synthetic_same_name_profiles_different_UUID_same_record": true,
+    "case_variant_distinct_record": true,
+    "distinct_owner_keys_same_display_label": true,
+    "one_hidden_hash_prefix_record": true,
+    "native_save_reload_exact": true,
+    "exact_name_reset_only_removes_matching_owner": true
+  },
+  "actual_native_score_rows": [
+    {
+      "owner": "#ledger_internal",
+      "objective": "diagnostic_work",
+      "score": 4,
+      "display_override": null,
+      "hidden_stock_prefix": true
+    },
+    {
+      "owner": "LedgerProbe_01",
+      "objective": "diagnostic_other",
+      "score": 99,
+      "display_override": null,
+      "hidden_stock_prefix": false
+    },
+    {
+      "owner": "LedgerProbe_01",
+      "objective": "diagnostic_work",
+      "score": 8,
+      "display_override": "Diagnostic roster label",
+      "hidden_stock_prefix": false
+    },
+    {
+      "owner": "ledgerprobe_01",
+      "objective": "diagnostic_work",
+      "score": 17,
+      "display_override": "Diagnostic roster label",
+      "hidden_stock_prefix": false
+    }
+  ],
+  "native_scoreboard_file": "native_scoreboard_probe/native_scoreboard_data/minecraft/scoreboard.dat",
+  "native_scoreboard_file_sha256": "72bd9cae781da0ba0e10df5217c78a0b1c9075604fd8bc66419665d03ea20e78",
+  "native_scoreboard_data_version": 5018,
+  "native_persisted_top_fields": [
+    "DisplaySlots",
+    "Objectives",
+    "PlayerScores"
+  ],
+  "native_persisted_score_entry_fields": [
+    "Locked",
+    "Name",
+    "Objective",
+    "Score",
+    "display"
+  ],
+  "no_profile_UUID_or_connected_roster_in_this_score_data": true,
+  "source_semantics": [
+    "Scoreboard key is getScoreboardName string; getTrackedPlayers enumerates score-key map, not connected participants.",
+    "ScoreHolder.forNameOnly creates arbitrary name holder; fromGameProfile uses only profile.name and does not establish authentication or player.",
+    "Literal score-holder command resolves current connected PlayerList.byName if found else name-only fallback; source only, no live command executed.",
+    "PlayerList.getPlayerCount is List<ServerPlayer>.size; name lookup case-insensitive, independent of raw string-key scoreboard case distinction.",
+    "PlayerScoreEntry.isHidden checks # prefix; ownerName may be display override not unique owner. Stock score counter not player identity."
+  ],
+  "source_sha256": "bc474693f4de34554b0e0071d30c1b6f6bc508f3d3f96385d2600101f2af7fbc",
+  "verifier_sha256": "28ab548f7558e7547a41921676637d0b44cf1069ca75a6b7023ff5586ef842cf",
+  "native_probe_log_sha256": "5d8d4f2f3b75577ac1bf038d08930383b341fc28afefb0f2fbf69f0038398025",
+  "actual_person_presence_or_absence_verified": false,
+  "actual_gameplay_verified": false
+}

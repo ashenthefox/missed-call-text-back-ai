@@ -1,0 +1,2315 @@
+{
+  "scope": "AUTHORED_FICTION_FIXTURE. Explicit external idempotent two-bin controller invokes stock native SimpleContainer, actual ItemStack and Scoreboard APIs; actual native per-event ItemStack NBT and final scoreboard save/readback, no World/ServerLevel/player/client/connection or real account lookup. Native item/state data are synthetic staged evidence, not actual gameplay or stock automatic tally rule.",
+  "prior_stock_scoreboard_receipt_sha256": "e76a1452d71f2b457f81dbda6e4c9fdadaa6fbab8e6ac777da4e4183560b9144",
+  "summary": {
+    "independent_fixture_repetitions": 2,
+    "native_item_nbt_event_records": 80,
+    "authored_score_increments_total": 4,
+    "positive_batches_per_run": 2,
+    "aborted_incomplete_batches_per_run": 1,
+    "duplicate_stale_wrong_incomplete_consumed_extra_inc": 0,
+    "matched_label_witness_score_final_each": 0,
+    "independent_empty_native_entity_index_each": 0,
+    "normalized_event_trace_identical_between_runs": true,
+    "all_passed": true
+  },
+  "source_sha256": "92f5c1340027c8de3ddb97b00af7f5dd1b795089dfd5c615cb30de134750a3b4",
+  "verifier_sha256": "468415ac82f5c7f8d23b5b299068c69e3f613d04e5c656fba865baa68f134c44",
+  "native_log_sha256": "872f7f30c59744c89d1a4d69be40810659aed3a55d65128968e63447faff13c5",
+  "runs": [
+    {
+      "run": "run1",
+      "native_item_nbt_records": 40,
+      "explicit_authored_increments": 2,
+      "increment_sequences": [
+        13,
+        27
+      ],
+      "completed_batches": [
+        "batch_1",
+        "batch_2"
+      ],
+      "negative_control_events": [
+        {
+          "sequence": 2,
+          "event": "e0_empty",
+          "reason": "required_native_items_not_both_present",
+          "native_score": 0
+        },
+        {
+          "sequence": 4,
+          "event": "e1_only_A",
+          "reason": "required_native_items_not_both_present",
+          "native_score": 0
+        },
+        {
+          "sequence": 6,
+          "event": "e2_wrong_B",
+          "reason": "required_native_items_not_both_present",
+          "native_score": 0
+        },
+        {
+          "sequence": 9,
+          "event": "e3_swapped_bins",
+          "reason": "required_native_items_not_both_present",
+          "native_score": 0
+        },
+        {
+          "sequence": 11,
+          "event": "e4_only_A_correct",
+          "reason": "required_native_items_not_both_present",
+          "native_score": 0
+        },
+        {
+          "sequence": 14,
+          "event": "e5_complete",
+          "reason": "event_already_seen",
+          "native_score": 1
+        },
+        {
+          "sequence": 15,
+          "event": "e6_repeat_same_complete",
+          "reason": "batch_already_completed",
+          "native_score": 1
+        },
+        {
+          "sequence": 17,
+          "event": "e7_extra_items_same_batch",
+          "reason": "batch_already_completed",
+          "native_score": 1
+        },
+        {
+          "sequence": 23,
+          "event": "e8_stale_old_batch",
+          "reason": "not_current_batch",
+          "native_score": 1
+        },
+        {
+          "sequence": 25,
+          "event": "e9_only_B",
+          "reason": "required_native_items_not_both_present",
+          "native_score": 1
+        },
+        {
+          "sequence": 28,
+          "event": "e10_complete",
+          "reason": "event_already_seen",
+          "native_score": 2
+        },
+        {
+          "sequence": 29,
+          "event": "e11_repeat",
+          "reason": "batch_already_completed",
+          "native_score": 2
+        },
+        {
+          "sequence": 34,
+          "event": "e12_incomplete",
+          "reason": "required_native_items_not_both_present",
+          "native_score": 2
+        },
+        {
+          "sequence": 38,
+          "event": "e13_stale_after_close",
+          "reason": "not_current_batch",
+          "native_score": 2
+        }
+      ],
+      "native_final_scoreboard": "native_authored_ledger/run1/native_final_scoreboard/minecraft/scoreboard.dat",
+      "native_final_scoreboard_sha256": "594c8e197bc566f5862cfdf8e4a9bdcdea7cd1692a408ac9a7e3ca9b2bba2443",
+      "readback_scores": {
+        "ledger": 2,
+        "matched_display_witness": 0
+      }
+    },
+    {
+      "run": "run2",
+      "native_item_nbt_records": 40,
+      "explicit_authored_increments": 2,
+      "increment_sequences": [
+        13,
+        27
+      ],
+      "completed_batches": [
+        "batch_1",
+        "batch_2"
+      ],
+      "negative_control_events": [
+        {
+          "sequence": 2,
+          "event": "e0_empty",
+          "reason": "required_native_items_not_both_present",
+          "native_score": 0
+        },
+        {
+          "sequence": 4,
+          "event": "e1_only_A",
+          "reason": "required_native_items_not_both_present",
+          "native_score": 0
+        },
+        {
+          "sequence": 6,
+          "event": "e2_wrong_B",
+          "reason": "required_native_items_not_both_present",
+          "native_score": 0
+        },
+        {
+          "sequence": 9,
+          "event": "e3_swapped_bins",
+          "reason": "required_native_items_not_both_present",
+          "native_score": 0
+        },
+        {
+          "sequence": 11,
+          "event": "e4_only_A_correct",
+          "reason": "required_native_items_not_both_present",
+          "native_score": 0
+        },
+        {
+          "sequence": 14,
+          "event": "e5_complete",
+          "reason": "event_already_seen",
+          "native_score": 1
+        },
+        {
+          "sequence": 15,
+          "event": "e6_repeat_same_complete",
+          "reason": "batch_already_completed",
+          "native_score": 1
+        },
+        {
+          "sequence": 17,
+          "event": "e7_extra_items_same_batch",
+          "reason": "batch_already_completed",
+          "native_score": 1
+        },
+        {
+          "sequence": 23,
+          "event": "e8_stale_old_batch",
+          "reason": "not_current_batch",
+          "native_score": 1
+        },
+        {
+          "sequence": 25,
+          "event": "e9_only_B",
+          "reason": "required_native_items_not_both_present",
+          "native_score": 1
+        },
+        {
+          "sequence": 28,
+          "event": "e10_complete",
+          "reason": "event_already_seen",
+          "native_score": 2
+        },
+        {
+          "sequence": 29,
+          "event": "e11_repeat",
+          "reason": "batch_already_completed",
+          "native_score": 2
+        },
+        {
+          "sequence": 34,
+          "event": "e12_incomplete",
+          "reason": "required_native_items_not_both_present",
+          "native_score": 2
+        },
+        {
+          "sequence": 38,
+          "event": "e13_stale_after_close",
+          "reason": "not_current_batch",
+          "native_score": 2
+        }
+      ],
+      "native_final_scoreboard": "native_authored_ledger/run2/native_final_scoreboard/minecraft/scoreboard.dat",
+      "native_final_scoreboard_sha256": "594c8e197bc566f5862cfdf8e4a9bdcdea7cd1692a408ac9a7e3ca9b2bba2443",
+      "readback_scores": {
+        "ledger": 2,
+        "matched_display_witness": 0
+      }
+    }
+  ],
+  "rows": [
+    {
+      "run": "run1",
+      "sequence": 0,
+      "action": "STOCK_MATCHED_LEDGER_SETUP",
+      "active_batch": "-",
+      "requested_batch": "-",
+      "event_id": "-",
+      "reason": "-",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/000.dat",
+      "native_nbt_sha256": "053b66e2b176dd6dbe398588d2a1c02e96fa406c01ac8e761dd5a26484447263"
+    },
+    {
+      "run": "run1",
+      "sequence": 1,
+      "action": "AUTHORED_BEGIN_NEW_BATCH",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "-",
+      "reason": "empty_bins",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/001.dat",
+      "native_nbt_sha256": "9ba7989ba9c11482da527adf57e2ccea012783c30c7524449db596ff5b644d3d"
+    },
+    {
+      "run": "run1",
+      "sequence": 2,
+      "action": "AUTHORED_EVENT_NOOP_INCOMPLETE",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "e0_empty",
+      "reason": "required_native_items_not_both_present",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/002.dat",
+      "native_nbt_sha256": "65a663398f2b6f41fd7babef1c66b7632d16b131389f4826bfe5e253579e4cee"
+    },
+    {
+      "run": "run1",
+      "sequence": 3,
+      "action": "DIAGNOSTIC_NATIVE_STAGE_BIN_A",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "input_1",
+      "reason": "explicit_fixture_input",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/003.dat",
+      "native_nbt_sha256": "0f0b92478851c420066935cbeff6c3283ff4aa5f3f5bbeb8495231fce06413a1"
+    },
+    {
+      "run": "run1",
+      "sequence": 4,
+      "action": "AUTHORED_EVENT_NOOP_INCOMPLETE",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "e1_only_A",
+      "reason": "required_native_items_not_both_present",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/004.dat",
+      "native_nbt_sha256": "360bdf486e2841d149bc19a2199c8bf14b279d3ef24c05dad1c4597e860e98a9"
+    },
+    {
+      "run": "run1",
+      "sequence": 5,
+      "action": "DIAGNOSTIC_NATIVE_STAGE_BIN_B",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "input_2",
+      "reason": "explicit_fixture_input",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:dirt",
+        1
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/005.dat",
+      "native_nbt_sha256": "9efcbc2adb2ca45a0a166c17b873739d8e1643ea0bc399fef3472dd6796386e5"
+    },
+    {
+      "run": "run1",
+      "sequence": 6,
+      "action": "AUTHORED_EVENT_NOOP_INCOMPLETE",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "e2_wrong_B",
+      "reason": "required_native_items_not_both_present",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:dirt",
+        1
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/006.dat",
+      "native_nbt_sha256": "10453d0bf0667ba88827c8787856526b915ccf908a8a932c6e247b97c7104e0f"
+    },
+    {
+      "run": "run1",
+      "sequence": 7,
+      "action": "DIAGNOSTIC_NATIVE_STAGE_BIN_A",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "input_3",
+      "reason": "explicit_fixture_input",
+      "native_bin_a": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:dirt",
+        1
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/007.dat",
+      "native_nbt_sha256": "c96bda6b01fc278f321a076eb6ef16db082fd44fc7ac24ab9c6b15693259c8b4"
+    },
+    {
+      "run": "run1",
+      "sequence": 8,
+      "action": "DIAGNOSTIC_NATIVE_STAGE_BIN_B",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "input_4",
+      "reason": "explicit_fixture_input",
+      "native_bin_a": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/008.dat",
+      "native_nbt_sha256": "8be039b47d56c3e5827912e8bfc78e32a30dbdbb8b0703d1fd46e56ba56e6cee"
+    },
+    {
+      "run": "run1",
+      "sequence": 9,
+      "action": "AUTHORED_EVENT_NOOP_INCOMPLETE",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "e3_swapped_bins",
+      "reason": "required_native_items_not_both_present",
+      "native_bin_a": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/009.dat",
+      "native_nbt_sha256": "bcb1e2055f50f008cd71668e0a6c8b4c5aa2f11e6efb805e72f4c175554bd9ee"
+    },
+    {
+      "run": "run1",
+      "sequence": 10,
+      "action": "DIAGNOSTIC_NATIVE_STAGE_BIN_A",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "input_5",
+      "reason": "explicit_fixture_input",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/010.dat",
+      "native_nbt_sha256": "a8678078184ec3c049f7433bcf6d5804b31e26e4117d1306bae2a71da6dec754"
+    },
+    {
+      "run": "run1",
+      "sequence": 11,
+      "action": "AUTHORED_EVENT_NOOP_INCOMPLETE",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "e4_only_A_correct",
+      "reason": "required_native_items_not_both_present",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/011.dat",
+      "native_nbt_sha256": "4578452502193f78beb88663f51c7982e122ffbe3989e0d00f1908fb1f9e8b62"
+    },
+    {
+      "run": "run1",
+      "sequence": 12,
+      "action": "DIAGNOSTIC_NATIVE_STAGE_BIN_B",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "input_6",
+      "reason": "explicit_fixture_input",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/012.dat",
+      "native_nbt_sha256": "db27e6b2a9caa68e4526d84e1c21c44ec0dd0716518cfd6ea380660be2aa039a"
+    },
+    {
+      "run": "run1",
+      "sequence": 13,
+      "action": "AUTHORED_EXPLICIT_NATIVE_SCORE_INCREMENT",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "e5_complete",
+      "reason": "new_complete_batch",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/013.dat",
+      "native_nbt_sha256": "e877778dfc2652f5faa57d260351e2cbba334a5505868a6e1adb883b781bb7e2"
+    },
+    {
+      "run": "run1",
+      "sequence": 14,
+      "action": "AUTHORED_EVENT_REJECT_DUPLICATE_ID",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "e5_complete",
+      "reason": "event_already_seen",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/014.dat",
+      "native_nbt_sha256": "b93ffa248a57b5ee7a5b6342fa07443d1ececfe18293c9030a762d973932b480"
+    },
+    {
+      "run": "run1",
+      "sequence": 15,
+      "action": "AUTHORED_EVENT_NOOP_CONSUMED_BATCH",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "e6_repeat_same_complete",
+      "reason": "batch_already_completed",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/015.dat",
+      "native_nbt_sha256": "5f9407b3d3a06452e723838861f1e28f6fa9d56123fecda510eb3a4638ca8a01"
+    },
+    {
+      "run": "run1",
+      "sequence": 16,
+      "action": "DIAGNOSTIC_NATIVE_STAGE_BIN_A",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "input_7",
+      "reason": "explicit_fixture_input",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        8
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/016.dat",
+      "native_nbt_sha256": "726a47357032168621165182627b01f73e1593b2bed694b05989cd076ae11c44"
+    },
+    {
+      "run": "run1",
+      "sequence": 17,
+      "action": "AUTHORED_EVENT_NOOP_CONSUMED_BATCH",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "e7_extra_items_same_batch",
+      "reason": "batch_already_completed",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        8
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/017.dat",
+      "native_nbt_sha256": "00d5f3fb0e3719d0ae5547a6e85c84d2348bfa133beeb9b06165023822afdc7a"
+    },
+    {
+      "run": "run1",
+      "sequence": 18,
+      "action": "AUTHORED_BEGIN_REJECT_ACTIVE",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_2",
+      "event_id": "-",
+      "reason": "active_batch_exists",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        8
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/018.dat",
+      "native_nbt_sha256": "1a5f10816e8775e67b632d74988ee6c399505a765f973825946c6c7eced4bf59"
+    },
+    {
+      "run": "run1",
+      "sequence": 19,
+      "action": "AUTHORED_CLOSE_BATCH_BEFORE_CLEAR",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "-",
+      "reason": "completed",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        8
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/019.dat",
+      "native_nbt_sha256": "9a54d8f953b00e39f64760d08b661f409e9a053b644ccc9466cdddc76ab65c96"
+    },
+    {
+      "run": "run1",
+      "sequence": 20,
+      "action": "DIAGNOSTIC_NATIVE_CLEAR_BINS",
+      "active_batch": "-",
+      "requested_batch": "batch_1",
+      "event_id": "-",
+      "reason": "close_complete_or_abort",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/020.dat",
+      "native_nbt_sha256": "4d2776c829bb1bc34646114924c8f0579ec454196dfd36a8e1c0477093e810d2"
+    },
+    {
+      "run": "run1",
+      "sequence": 21,
+      "action": "AUTHORED_BEGIN_REJECT_REUSED",
+      "active_batch": "-",
+      "requested_batch": "batch_1",
+      "event_id": "-",
+      "reason": "batch_id_already_used",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/021.dat",
+      "native_nbt_sha256": "e52391bbd77dc1c719266c66364d0da9863f479423d7fe4cb8c4efceae19cac8"
+    },
+    {
+      "run": "run1",
+      "sequence": 22,
+      "action": "AUTHORED_BEGIN_NEW_BATCH",
+      "active_batch": "batch_2",
+      "requested_batch": "batch_2",
+      "event_id": "-",
+      "reason": "empty_bins",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/022.dat",
+      "native_nbt_sha256": "137d3c6196f060f36dc17c84ccafd43e0ab84a22ad4c63eb4a2c9f4c7ef20d94"
+    },
+    {
+      "run": "run1",
+      "sequence": 23,
+      "action": "AUTHORED_EVENT_REJECT_STALE_BATCH",
+      "active_batch": "batch_2",
+      "requested_batch": "batch_1",
+      "event_id": "e8_stale_old_batch",
+      "reason": "not_current_batch",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/023.dat",
+      "native_nbt_sha256": "03ea8bf4e3051ec7966e707da06d1e8d05df3e53b286ccc4d138564c60904a70"
+    },
+    {
+      "run": "run1",
+      "sequence": 24,
+      "action": "DIAGNOSTIC_NATIVE_STAGE_BIN_B",
+      "active_batch": "batch_2",
+      "requested_batch": "batch_2",
+      "event_id": "input_8",
+      "reason": "explicit_fixture_input",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        2
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/024.dat",
+      "native_nbt_sha256": "d07d0cc69d40d6e0d92b6f911e10bc7a8a036cf8b101c65a640872211ced5d1f"
+    },
+    {
+      "run": "run1",
+      "sequence": 25,
+      "action": "AUTHORED_EVENT_NOOP_INCOMPLETE",
+      "active_batch": "batch_2",
+      "requested_batch": "batch_2",
+      "event_id": "e9_only_B",
+      "reason": "required_native_items_not_both_present",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        2
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/025.dat",
+      "native_nbt_sha256": "99694bd6a00acb280d43612cc936b840f7b80333d8307c0cbb5ceef712bb0023"
+    },
+    {
+      "run": "run1",
+      "sequence": 26,
+      "action": "DIAGNOSTIC_NATIVE_STAGE_BIN_A",
+      "active_batch": "batch_2",
+      "requested_batch": "batch_2",
+      "event_id": "input_9",
+      "reason": "explicit_fixture_input",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        3
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        2
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/026.dat",
+      "native_nbt_sha256": "99dc90e69a7592aa10128754875ec78e230e1ff43cc9b3333d116941a390cf46"
+    },
+    {
+      "run": "run1",
+      "sequence": 27,
+      "action": "AUTHORED_EXPLICIT_NATIVE_SCORE_INCREMENT",
+      "active_batch": "batch_2",
+      "requested_batch": "batch_2",
+      "event_id": "e10_complete",
+      "reason": "new_complete_batch",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        3
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        2
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/027.dat",
+      "native_nbt_sha256": "a368c685bb867dc8bfd18bf5ec0e21a7bac0b7926421312559e05b2a7806228e"
+    },
+    {
+      "run": "run1",
+      "sequence": 28,
+      "action": "AUTHORED_EVENT_REJECT_DUPLICATE_ID",
+      "active_batch": "batch_2",
+      "requested_batch": "batch_2",
+      "event_id": "e10_complete",
+      "reason": "event_already_seen",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        3
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        2
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/028.dat",
+      "native_nbt_sha256": "eca655ba0ffc6c24b85221237ff6e25b13591a617bdc8b438ec6bc25a483e1a2"
+    },
+    {
+      "run": "run1",
+      "sequence": 29,
+      "action": "AUTHORED_EVENT_NOOP_CONSUMED_BATCH",
+      "active_batch": "batch_2",
+      "requested_batch": "batch_2",
+      "event_id": "e11_repeat",
+      "reason": "batch_already_completed",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        3
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        2
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/029.dat",
+      "native_nbt_sha256": "0841dfc1b98e0addf99b8b2bd750bb374a6a8c3e5af5e1251b340e94f176159f"
+    },
+    {
+      "run": "run1",
+      "sequence": 30,
+      "action": "AUTHORED_CLOSE_BATCH_BEFORE_CLEAR",
+      "active_batch": "batch_2",
+      "requested_batch": "batch_2",
+      "event_id": "-",
+      "reason": "completed",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        3
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        2
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/030.dat",
+      "native_nbt_sha256": "df1b6cf635d624913382b27b2a733e66bfa64108b653392a18947642191c72e3"
+    },
+    {
+      "run": "run1",
+      "sequence": 31,
+      "action": "DIAGNOSTIC_NATIVE_CLEAR_BINS",
+      "active_batch": "-",
+      "requested_batch": "batch_2",
+      "event_id": "-",
+      "reason": "close_complete_or_abort",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/031.dat",
+      "native_nbt_sha256": "fab522ddd97cc9d127cab6cd885e1a88b6d4dfe8daf886ed60bb320237f1b524"
+    },
+    {
+      "run": "run1",
+      "sequence": 32,
+      "action": "AUTHORED_BEGIN_NEW_BATCH",
+      "active_batch": "batch_3",
+      "requested_batch": "batch_3",
+      "event_id": "-",
+      "reason": "empty_bins",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/032.dat",
+      "native_nbt_sha256": "35b2159cbf6af87cdca86498fba14199039873023166c7cb857803e6df6ca33f"
+    },
+    {
+      "run": "run1",
+      "sequence": 33,
+      "action": "DIAGNOSTIC_NATIVE_STAGE_BIN_A",
+      "active_batch": "batch_3",
+      "requested_batch": "batch_3",
+      "event_id": "input_10",
+      "reason": "explicit_fixture_input",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/033.dat",
+      "native_nbt_sha256": "c8acf711d88d20c9714c2f05abb4a8cc422c0edcd8266e94b339f7079a221982"
+    },
+    {
+      "run": "run1",
+      "sequence": 34,
+      "action": "AUTHORED_EVENT_NOOP_INCOMPLETE",
+      "active_batch": "batch_3",
+      "requested_batch": "batch_3",
+      "event_id": "e12_incomplete",
+      "reason": "required_native_items_not_both_present",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/034.dat",
+      "native_nbt_sha256": "243b80fe9f500b7455f631679dc2b7a797c73eb89bf27469c205aa4d9512665e"
+    },
+    {
+      "run": "run1",
+      "sequence": 35,
+      "action": "AUTHORED_CLOSE_BATCH_BEFORE_CLEAR",
+      "active_batch": "batch_3",
+      "requested_batch": "batch_3",
+      "event_id": "-",
+      "reason": "aborted_incomplete",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/035.dat",
+      "native_nbt_sha256": "365f5f106540d82e1ebc18871515c79e7187a6eaf7de9730903537775fe5d39b"
+    },
+    {
+      "run": "run1",
+      "sequence": 36,
+      "action": "DIAGNOSTIC_NATIVE_CLEAR_BINS",
+      "active_batch": "-",
+      "requested_batch": "batch_3",
+      "event_id": "-",
+      "reason": "close_complete_or_abort",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/036.dat",
+      "native_nbt_sha256": "2a53df78f2b8ccec10dac694e3d752614c21394b172e7052edb03570941aa70f"
+    },
+    {
+      "run": "run1",
+      "sequence": 37,
+      "action": "AUTHORED_BEGIN_REJECT_REUSED",
+      "active_batch": "-",
+      "requested_batch": "batch_3",
+      "event_id": "-",
+      "reason": "batch_id_already_used",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/037.dat",
+      "native_nbt_sha256": "d6858481a318079dc1d48dd3476139011dca3d0b2cf4b66909aded255cbf16f0"
+    },
+    {
+      "run": "run1",
+      "sequence": 38,
+      "action": "AUTHORED_EVENT_REJECT_STALE_BATCH",
+      "active_batch": "-",
+      "requested_batch": "batch_3",
+      "event_id": "e13_stale_after_close",
+      "reason": "not_current_batch",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/038.dat",
+      "native_nbt_sha256": "04aeb994783cbdfd8cead412b811fccd9e6f9843a4249b731892054fcfe4a5cb"
+    },
+    {
+      "run": "run1",
+      "sequence": 39,
+      "action": "FIXTURE_COMPLETE",
+      "active_batch": "-",
+      "requested_batch": "-",
+      "event_id": "-",
+      "reason": "two_fresh_batches_only",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run1/event_records/039.dat",
+      "native_nbt_sha256": "b2bdeda614506286aa21960e9504a7f2f116c92617a95228f74ce732890e6cd0"
+    },
+    {
+      "run": "run2",
+      "sequence": 0,
+      "action": "STOCK_MATCHED_LEDGER_SETUP",
+      "active_batch": "-",
+      "requested_batch": "-",
+      "event_id": "-",
+      "reason": "-",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/000.dat",
+      "native_nbt_sha256": "c8d5e792f44a59f9723eab9b3bcc10d86904cd81c07390d5c6ba3418bacf5db2"
+    },
+    {
+      "run": "run2",
+      "sequence": 1,
+      "action": "AUTHORED_BEGIN_NEW_BATCH",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "-",
+      "reason": "empty_bins",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/001.dat",
+      "native_nbt_sha256": "3edd7967f7d8434c52147a3042014dee8aeb0201a4da932fdfa2a47250d1c9d3"
+    },
+    {
+      "run": "run2",
+      "sequence": 2,
+      "action": "AUTHORED_EVENT_NOOP_INCOMPLETE",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "e0_empty",
+      "reason": "required_native_items_not_both_present",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/002.dat",
+      "native_nbt_sha256": "7d85920760d5a028d0964ed67be033728cde0ffd50071ed0c989401f582b94e7"
+    },
+    {
+      "run": "run2",
+      "sequence": 3,
+      "action": "DIAGNOSTIC_NATIVE_STAGE_BIN_A",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "input_1",
+      "reason": "explicit_fixture_input",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/003.dat",
+      "native_nbt_sha256": "3dc8033bfabfb770c8679a4cddf54d03a930fc5a434ec215bc5e1e7876d854f4"
+    },
+    {
+      "run": "run2",
+      "sequence": 4,
+      "action": "AUTHORED_EVENT_NOOP_INCOMPLETE",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "e1_only_A",
+      "reason": "required_native_items_not_both_present",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/004.dat",
+      "native_nbt_sha256": "57bd5be83a5ee4340daf79b3d1e2015d20c246219a9181063a5c8f3da462f04b"
+    },
+    {
+      "run": "run2",
+      "sequence": 5,
+      "action": "DIAGNOSTIC_NATIVE_STAGE_BIN_B",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "input_2",
+      "reason": "explicit_fixture_input",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:dirt",
+        1
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/005.dat",
+      "native_nbt_sha256": "47b4b99e48b543d4060f5fac6ae3b6f91c8dd5610042b574f0e49ca92b27b644"
+    },
+    {
+      "run": "run2",
+      "sequence": 6,
+      "action": "AUTHORED_EVENT_NOOP_INCOMPLETE",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "e2_wrong_B",
+      "reason": "required_native_items_not_both_present",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:dirt",
+        1
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/006.dat",
+      "native_nbt_sha256": "7599c03ed7a001b823a6f03206062af0b010cf6bd3d62d8bf0713bd5b8f24419"
+    },
+    {
+      "run": "run2",
+      "sequence": 7,
+      "action": "DIAGNOSTIC_NATIVE_STAGE_BIN_A",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "input_3",
+      "reason": "explicit_fixture_input",
+      "native_bin_a": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:dirt",
+        1
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/007.dat",
+      "native_nbt_sha256": "ac0b6af4b9f05892b0466a719769a9e3753c66a2b190717e3f7ee0b2055a2e95"
+    },
+    {
+      "run": "run2",
+      "sequence": 8,
+      "action": "DIAGNOSTIC_NATIVE_STAGE_BIN_B",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "input_4",
+      "reason": "explicit_fixture_input",
+      "native_bin_a": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/008.dat",
+      "native_nbt_sha256": "9e27d0b9493fb914a98fa1ff3aab4838625b1a3b0ac182153b9c0837c673d898"
+    },
+    {
+      "run": "run2",
+      "sequence": 9,
+      "action": "AUTHORED_EVENT_NOOP_INCOMPLETE",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "e3_swapped_bins",
+      "reason": "required_native_items_not_both_present",
+      "native_bin_a": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/009.dat",
+      "native_nbt_sha256": "22b73513d1a50e3afba19fa2e03e386d5e320624c7918ad333fb5419b1047bfd"
+    },
+    {
+      "run": "run2",
+      "sequence": 10,
+      "action": "DIAGNOSTIC_NATIVE_STAGE_BIN_A",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "input_5",
+      "reason": "explicit_fixture_input",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/010.dat",
+      "native_nbt_sha256": "b266929717708e1ef80935dec4c74eb3558879435d1600842a713e2d5fda4805"
+    },
+    {
+      "run": "run2",
+      "sequence": 11,
+      "action": "AUTHORED_EVENT_NOOP_INCOMPLETE",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "e4_only_A_correct",
+      "reason": "required_native_items_not_both_present",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/011.dat",
+      "native_nbt_sha256": "dd3f657e7a4ddd99103bf45be89e371ef6e3b12f0985dd0c65cdb4d6cc23990e"
+    },
+    {
+      "run": "run2",
+      "sequence": 12,
+      "action": "DIAGNOSTIC_NATIVE_STAGE_BIN_B",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "input_6",
+      "reason": "explicit_fixture_input",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 0,
+      "native_control_score": 0,
+      "authored_increments_total": 0,
+      "completed_batches_total": 0,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/012.dat",
+      "native_nbt_sha256": "f0050d5ebd1f8a342642066f85d3eb8a997bf7abace62ed118a769057c1d7048"
+    },
+    {
+      "run": "run2",
+      "sequence": 13,
+      "action": "AUTHORED_EXPLICIT_NATIVE_SCORE_INCREMENT",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "e5_complete",
+      "reason": "new_complete_batch",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/013.dat",
+      "native_nbt_sha256": "87d351df9fda66ed544d3522f58a43ddb16bce03caafb0ec91e4ae25416d5ad7"
+    },
+    {
+      "run": "run2",
+      "sequence": 14,
+      "action": "AUTHORED_EVENT_REJECT_DUPLICATE_ID",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "e5_complete",
+      "reason": "event_already_seen",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/014.dat",
+      "native_nbt_sha256": "564c495313c159313dd77af64e763e442e5361ad26009823ef733b2b324ed9c6"
+    },
+    {
+      "run": "run2",
+      "sequence": 15,
+      "action": "AUTHORED_EVENT_NOOP_CONSUMED_BATCH",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "e6_repeat_same_complete",
+      "reason": "batch_already_completed",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/015.dat",
+      "native_nbt_sha256": "0bc9cb2343e124c657e4c553c46439c2479c47b4c5e5dd7e2d3dc8560dd303f6"
+    },
+    {
+      "run": "run2",
+      "sequence": 16,
+      "action": "DIAGNOSTIC_NATIVE_STAGE_BIN_A",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "input_7",
+      "reason": "explicit_fixture_input",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        8
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/016.dat",
+      "native_nbt_sha256": "3933ed8cf40fa18203a979b6347a68bad5241670976b046b02223186e67b7942"
+    },
+    {
+      "run": "run2",
+      "sequence": 17,
+      "action": "AUTHORED_EVENT_NOOP_CONSUMED_BATCH",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "e7_extra_items_same_batch",
+      "reason": "batch_already_completed",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        8
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/017.dat",
+      "native_nbt_sha256": "269c977eeab0d90084e47f9f23b39f20042cce04984f507dd4595eec28d07998"
+    },
+    {
+      "run": "run2",
+      "sequence": 18,
+      "action": "AUTHORED_BEGIN_REJECT_ACTIVE",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_2",
+      "event_id": "-",
+      "reason": "active_batch_exists",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        8
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/018.dat",
+      "native_nbt_sha256": "bac6e44d9464c06b806245922f169984b0633c03c3b10740c00656f1959ecf89"
+    },
+    {
+      "run": "run2",
+      "sequence": 19,
+      "action": "AUTHORED_CLOSE_BATCH_BEFORE_CLEAR",
+      "active_batch": "batch_1",
+      "requested_batch": "batch_1",
+      "event_id": "-",
+      "reason": "completed",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        8
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        1
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/019.dat",
+      "native_nbt_sha256": "69b8db26298bac9bd033bf6c907bf43c343427452edbc03dcab956335482c306"
+    },
+    {
+      "run": "run2",
+      "sequence": 20,
+      "action": "DIAGNOSTIC_NATIVE_CLEAR_BINS",
+      "active_batch": "-",
+      "requested_batch": "batch_1",
+      "event_id": "-",
+      "reason": "close_complete_or_abort",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/020.dat",
+      "native_nbt_sha256": "4a9ef49426f6ec041b4197b0dca9ab9af6084d2b471db6f7bcbb5ea3926e49a7"
+    },
+    {
+      "run": "run2",
+      "sequence": 21,
+      "action": "AUTHORED_BEGIN_REJECT_REUSED",
+      "active_batch": "-",
+      "requested_batch": "batch_1",
+      "event_id": "-",
+      "reason": "batch_id_already_used",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/021.dat",
+      "native_nbt_sha256": "992afffcdd9f872f174de2b086e428f26b0920548c51016b08668593df8d8773"
+    },
+    {
+      "run": "run2",
+      "sequence": 22,
+      "action": "AUTHORED_BEGIN_NEW_BATCH",
+      "active_batch": "batch_2",
+      "requested_batch": "batch_2",
+      "event_id": "-",
+      "reason": "empty_bins",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/022.dat",
+      "native_nbt_sha256": "f938b3f3dd7e238601d2222421366173beef71f28bfc231f2471516b2febd4c7"
+    },
+    {
+      "run": "run2",
+      "sequence": 23,
+      "action": "AUTHORED_EVENT_REJECT_STALE_BATCH",
+      "active_batch": "batch_2",
+      "requested_batch": "batch_1",
+      "event_id": "e8_stale_old_batch",
+      "reason": "not_current_batch",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/023.dat",
+      "native_nbt_sha256": "f65086c7285b20122ca5ee820b640a042f07a590b55ec656d2cbd4d1ee2f5af8"
+    },
+    {
+      "run": "run2",
+      "sequence": 24,
+      "action": "DIAGNOSTIC_NATIVE_STAGE_BIN_B",
+      "active_batch": "batch_2",
+      "requested_batch": "batch_2",
+      "event_id": "input_8",
+      "reason": "explicit_fixture_input",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        2
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/024.dat",
+      "native_nbt_sha256": "a41b56337cd193ea512726ce25793f83f1823270de708c4ff35b856433c255d9"
+    },
+    {
+      "run": "run2",
+      "sequence": 25,
+      "action": "AUTHORED_EVENT_NOOP_INCOMPLETE",
+      "active_batch": "batch_2",
+      "requested_batch": "batch_2",
+      "event_id": "e9_only_B",
+      "reason": "required_native_items_not_both_present",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        2
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/025.dat",
+      "native_nbt_sha256": "51a633576dab9235382fe83dec2e8d47b9711045b06fe9994adac47f1c9922b2"
+    },
+    {
+      "run": "run2",
+      "sequence": 26,
+      "action": "DIAGNOSTIC_NATIVE_STAGE_BIN_A",
+      "active_batch": "batch_2",
+      "requested_batch": "batch_2",
+      "event_id": "input_9",
+      "reason": "explicit_fixture_input",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        3
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        2
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 1,
+      "native_control_score": 0,
+      "authored_increments_total": 1,
+      "completed_batches_total": 1,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/026.dat",
+      "native_nbt_sha256": "f7eb31531104efe167ca539554612d8ff6fff667f683b0d7fb112764887675a0"
+    },
+    {
+      "run": "run2",
+      "sequence": 27,
+      "action": "AUTHORED_EXPLICIT_NATIVE_SCORE_INCREMENT",
+      "active_batch": "batch_2",
+      "requested_batch": "batch_2",
+      "event_id": "e10_complete",
+      "reason": "new_complete_batch",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        3
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        2
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/027.dat",
+      "native_nbt_sha256": "41b0f7abda71454d172df33fcdfafa6b530b7f14fd4a5715c40f3d5692117e67"
+    },
+    {
+      "run": "run2",
+      "sequence": 28,
+      "action": "AUTHORED_EVENT_REJECT_DUPLICATE_ID",
+      "active_batch": "batch_2",
+      "requested_batch": "batch_2",
+      "event_id": "e10_complete",
+      "reason": "event_already_seen",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        3
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        2
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/028.dat",
+      "native_nbt_sha256": "8727eb7fb13d76c898983ee9a31e51096d997de5fff4aaae265a38b74775e64a"
+    },
+    {
+      "run": "run2",
+      "sequence": 29,
+      "action": "AUTHORED_EVENT_NOOP_CONSUMED_BATCH",
+      "active_batch": "batch_2",
+      "requested_batch": "batch_2",
+      "event_id": "e11_repeat",
+      "reason": "batch_already_completed",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        3
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        2
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/029.dat",
+      "native_nbt_sha256": "09a7c4459a42a3dab307b866bfd7dfa1609b641bd3a3784f3637303b9e6780e3"
+    },
+    {
+      "run": "run2",
+      "sequence": 30,
+      "action": "AUTHORED_CLOSE_BATCH_BEFORE_CLEAR",
+      "active_batch": "batch_2",
+      "requested_batch": "batch_2",
+      "event_id": "-",
+      "reason": "completed",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        3
+      ],
+      "native_bin_b": [
+        "minecraft:oak_planks",
+        2
+      ],
+      "native_condition_satisfied": true,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/030.dat",
+      "native_nbt_sha256": "540e66830f32e92b9489046e61460d6d6bba84c5a4a8a489b920b4fca06b7ebc"
+    },
+    {
+      "run": "run2",
+      "sequence": 31,
+      "action": "DIAGNOSTIC_NATIVE_CLEAR_BINS",
+      "active_batch": "-",
+      "requested_batch": "batch_2",
+      "event_id": "-",
+      "reason": "close_complete_or_abort",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/031.dat",
+      "native_nbt_sha256": "3658fe4466ccd4d9aef1da40d00a1c7837ecb477c1719d1903fa4bd61cc160d9"
+    },
+    {
+      "run": "run2",
+      "sequence": 32,
+      "action": "AUTHORED_BEGIN_NEW_BATCH",
+      "active_batch": "batch_3",
+      "requested_batch": "batch_3",
+      "event_id": "-",
+      "reason": "empty_bins",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/032.dat",
+      "native_nbt_sha256": "68fc29424523f1249e372762582f9122770657ddc69589521ae40df732e970fc"
+    },
+    {
+      "run": "run2",
+      "sequence": 33,
+      "action": "DIAGNOSTIC_NATIVE_STAGE_BIN_A",
+      "active_batch": "batch_3",
+      "requested_batch": "batch_3",
+      "event_id": "input_10",
+      "reason": "explicit_fixture_input",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/033.dat",
+      "native_nbt_sha256": "8bcbedd9a4dbe66c10ea5152a5777d712ad808c3f525918b0aba8ba1d2bfbf6e"
+    },
+    {
+      "run": "run2",
+      "sequence": 34,
+      "action": "AUTHORED_EVENT_NOOP_INCOMPLETE",
+      "active_batch": "batch_3",
+      "requested_batch": "batch_3",
+      "event_id": "e12_incomplete",
+      "reason": "required_native_items_not_both_present",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/034.dat",
+      "native_nbt_sha256": "9f3932d9ee0ffc4d5e5511b2a4269f4d98f29d6560caf2d37d68d33a7bea0db2"
+    },
+    {
+      "run": "run2",
+      "sequence": 35,
+      "action": "AUTHORED_CLOSE_BATCH_BEFORE_CLEAR",
+      "active_batch": "batch_3",
+      "requested_batch": "batch_3",
+      "event_id": "-",
+      "reason": "aborted_incomplete",
+      "native_bin_a": [
+        "minecraft:cobblestone",
+        1
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/035.dat",
+      "native_nbt_sha256": "ad1581400c480db348a9a9ab79c4310958bb2177134abe650c8c41d8fc13a870"
+    },
+    {
+      "run": "run2",
+      "sequence": 36,
+      "action": "DIAGNOSTIC_NATIVE_CLEAR_BINS",
+      "active_batch": "-",
+      "requested_batch": "batch_3",
+      "event_id": "-",
+      "reason": "close_complete_or_abort",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/036.dat",
+      "native_nbt_sha256": "7d85f77587b8440d302d2b9de9afaea9ff73240f8f51f5de25034aae0d1fa604"
+    },
+    {
+      "run": "run2",
+      "sequence": 37,
+      "action": "AUTHORED_BEGIN_REJECT_REUSED",
+      "active_batch": "-",
+      "requested_batch": "batch_3",
+      "event_id": "-",
+      "reason": "batch_id_already_used",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/037.dat",
+      "native_nbt_sha256": "571c5454977ec261341270c182872831b8abbf9942a4367ccd6773b048415aae"
+    },
+    {
+      "run": "run2",
+      "sequence": 38,
+      "action": "AUTHORED_EVENT_REJECT_STALE_BATCH",
+      "active_batch": "-",
+      "requested_batch": "batch_3",
+      "event_id": "e13_stale_after_close",
+      "reason": "not_current_batch",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/038.dat",
+      "native_nbt_sha256": "7715bfb1fc7dac3d8d16562be86b45cad796bcb86bb3fdc1974f038db8bf552d"
+    },
+    {
+      "run": "run2",
+      "sequence": 39,
+      "action": "FIXTURE_COMPLETE",
+      "active_batch": "-",
+      "requested_batch": "-",
+      "event_id": "-",
+      "reason": "two_fresh_batches_only",
+      "native_bin_a": [
+        "minecraft:air",
+        0
+      ],
+      "native_bin_b": [
+        "minecraft:air",
+        0
+      ],
+      "native_condition_satisfied": false,
+      "native_ledger_score": 2,
+      "native_control_score": 0,
+      "authored_increments_total": 2,
+      "completed_batches_total": 2,
+      "native_empty_entity_index_count": 0,
+      "native_empty_player_index_entries": 0,
+      "native_nbt_record": "native_authored_ledger/run2/event_records/039.dat",
+      "native_nbt_sha256": "69cfc0eaa265d34f664bcad872af9f5594c9604ccfc7194272dc7214ccfa2640"
+    }
+  ],
+  "actual_gameplay_verified": false,
+  "actual_person_presence_absence_verified": false
+}

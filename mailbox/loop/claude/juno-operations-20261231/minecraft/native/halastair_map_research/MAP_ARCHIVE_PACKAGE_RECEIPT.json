@@ -1,0 +1,14 @@
+[
+  {
+    "path": "RECOVERED_30DEC/ASHEN_HALASTAIR_NATIVE_MAP_ARCHIVE_SOURCE_30DEC.zip",
+    "bytes": 19331,
+    "sha256": "cfe06fb690e4fec098fd79007cf2b5cabfc164ac3d8ad896f301edc1867e4c36",
+    "members": 8
+  },
+  {
+    "path": "RECOVERED_30DEC/ASHEN_HALASTAIR_NATIVE_MAP_DIAGNOSTIC_DATA_30DEC.zip",
+    "bytes": 12882,
+    "sha256": "f01d23729176bd2aabb5ae3bbf90ecfe206389e4f7dc456ea617dbe677e4950b",
+    "members": 33
+  }
+]
