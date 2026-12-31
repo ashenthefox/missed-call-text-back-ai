@@ -1,0 +1,41 @@
+{
+  "substantive_full_dialogue_sources": 25,
+  "full_native_panel_read": 20,
+  "mixed_music_excluded_dialogue_full": 5,
+  "panel_cues_including_non_speech": 1822,
+  "raw_panel_whitespace_tokens_including_markers_or_excluded_song_fragments": 39032,
+  "known_native_runtime_s_approx_metadata_where_not_direct": 13796,
+  "runtime_rows_missing_exact": 1,
+  "ids": [
+    "_D665whONqA",
+    "9LeGpY32vDg",
+    "MEKcxCrbk9M",
+    "Hp0kN7CsuxE",
+    "YZQuTu_e6DU",
+    "i32OWFJf_XY",
+    "KmneeFqvYK0",
+    "F9I3otRqrQg",
+    "7W8fq3vlTHg",
+    "6KTXbvPhtVE",
+    "cgBNcJvD9ns",
+    "GLxZH9ABPwA",
+    "vghku0RDLME",
+    "qhnRsSMXEMQ",
+    "i6EE6H1kzts",
+    "nSzVeCkNDco",
+    "uAxDlevTk_A",
+    "Qlb4NrTgdi0",
+    "epEvZkSVqok",
+    "yfDUD0_CKWc",
+    "OkTn9fkfWho",
+    "tJ4P0KEJu2k",
+    "Ts2r0sIcVY4",
+    "BlTYGiTaa2g",
+    "ajHW8cG8tfw"
+  ],
+  "scope": "25 deduplicated direct native full available caption dialogue reads, mixed music unanalysed; no continuous audiovisual observation. Native panel counts include unlabeled automatic caption errors; no scripts or lyric text retained. Runtime metadata seconds may be approximate; rank410 exact duration unspecified.",
+  "sha256": {
+    "WIFIES_EARLY_CREATIVE_25_CAPTION_COVERAGE.tsv": "320325b76dc3403b5f331e830e084a46ffe1d37390ecb1eb8ab267a8042e9778",
+    "WIFIES_EARLY_CREATIVE_25_CAPTION_CRAFT.md": "74fd7991bdfdf9dc4316168416af4ec1dc739d541e7e058908a1d6e95c032a24"
+  }
+}

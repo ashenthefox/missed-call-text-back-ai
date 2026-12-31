@@ -1,0 +1,58 @@
+{
+  "sources": 12,
+  "fully_direct_read": 12,
+  "cue_count": 1481,
+  "caption_token_count": 32558,
+  "underlying_runtime_seconds": 11036,
+  "source_ids": [
+    "co16pyBQHzo",
+    "XgZcEO3JKHk",
+    "MD_lxVIwO2Y",
+    "FhaZqDk5-wI",
+    "cQMnezYozKw",
+    "OfZ0kgiousA",
+    "hj1PQzxPzPk",
+    "v8W8OtCDm0Q",
+    "vK7_UvzKFC4",
+    "ZHV5EdC2AKk",
+    "usb4QrK2VhU",
+    "HSnajSNvUOM"
+  ],
+  "scope": "All timed native caption cue bodies read per source; no continuous audiovisual playback/audio verified, no media download, no source script or lyrics shared in deliverable. Caption support differs from independently validated mechanics. Relative native dates, public display views are rounded.",
+  "within_era_comparison": {
+    "legacy_list": {
+      "source_count": 4,
+      "cues": 505,
+      "words": 11423,
+      "counts": {
+        "choice_cue_quarters": 51,
+        "proof_cue_quarters": 37,
+        "contrast_cue_quarters": 121
+      },
+      "cue_pct": {
+        "choice_cue_quarters": 10.1,
+        "proof_cue_quarters": 7.33,
+        "contrast_cue_quarters": 23.96
+      }
+    },
+    "investigations": {
+      "source_count": 8,
+      "cues": 976,
+      "words": 21135,
+      "counts": {
+        "choice_cue_quarters": 61,
+        "proof_cue_quarters": 66,
+        "contrast_cue_quarters": 233
+      },
+      "cue_pct": {
+        "choice_cue_quarters": 6.25,
+        "proof_cue_quarters": 6.76,
+        "contrast_cue_quarters": 23.87
+      }
+    }
+  },
+  "sha256": {
+    "WIFIES_MIDDLE_12_CAPTION_COVERAGE.tsv": "6e04dd6843598eabb019829dafa94c85f17968b876b97eaed1d38225d26189e6",
+    "WIFIES_MIDDLE_12_CAPTION_CRAFT.md": "a62c24305119d4e2ec13ddccf5b13d44d63994fa93a195315db169016c515a13"
+  }
+}

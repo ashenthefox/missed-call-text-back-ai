@@ -1,0 +1,50 @@
+{
+  "sources": 12,
+  "full_native_cue_body_sources": 9,
+  "full_native_dialogue_body_sources_music_excluded": 3,
+  "native_timestamped_cue_rows": 938,
+  "underlying_video_runtime_s": 7346,
+  "whitespace_normalized_native_caption_tokens": 18228,
+  "source_ids": [
+    "XUg2u329Uq4",
+    "PQa9Zzr59Ik",
+    "C3VKBQxe2do",
+    "WguZJ2iqzJg",
+    "ua3YotfDqQw",
+    "iBclUolVLIY",
+    "xxcFG6NLjE0",
+    "zL7qRxllwVk",
+    "uck2CdGhHKM",
+    "c65raCmA3yE",
+    "VNxEkUzTj84",
+    "0zvTn7FB4Ck"
+  ],
+  "scope": "All available native timed dialogue/cue bodies read directly, music or ambiguous music-marked rows excluded from narrative reading in three parody sources. Lexical whitespace totals include labels and may include mixed source caption song words; not spoken-only totals. No actual moving video/audio played or source media downloaded; no protected transcript or lyrics included. Observed source claims not independently gameplay-tested. Native display ages are approximate.",
+  "groups": {
+    "parodies": {
+      "sources": 3,
+      "cues": 126,
+      "choice_count": 6,
+      "proof_count": 7,
+      "contrast_count": 13
+    },
+    "technical_experiments": {
+      "sources": 7,
+      "cues": 670,
+      "choice_count": 44,
+      "proof_count": 46,
+      "contrast_count": 202
+    },
+    "audience_interactive_and_quirks": {
+      "sources": 2,
+      "cues": 142,
+      "choice_count": 9,
+      "proof_count": 2,
+      "contrast_count": 18
+    }
+  },
+  "sha256": {
+    "WIFIES_EARLY_HIGH_IMPACT_12_CAPTION_COVERAGE.tsv": "d4b5e0dba7fcc7d6fd488163231969d7e48d330b9ea697c218377a7b143eae1b",
+    "WIFIES_EARLY_HIGH_IMPACT_12_CAPTION_CRAFT.md": "d172e1ae8eb43d8785ed634e281e3772e06543bec3bad0b6b79af95cc36a9331"
+  }
+}

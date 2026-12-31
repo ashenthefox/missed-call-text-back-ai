@@ -1,0 +1,50 @@
+{
+  "attempted_unique_sources": 32,
+  "full_available_dialogue_substantive_sources": 30,
+  "excluded_limited_or_music_only": 2,
+  "substantive_panel_cues_including_markers": 1722,
+  "substantive_panel_whitespace_tokens_including_markers": 37229,
+  "substantive_underlying_runtime_s": 13819,
+  "excluded_panel_cues": 61,
+  "substantive_ids": [
+    "IK5FI1QH-jY",
+    "4kkXi_aHsvg",
+    "YNJVcd9w3HA",
+    "Rfu0fXhtcqE",
+    "YcZLLCDjByU",
+    "9f9GKHWTnXk",
+    "1FVo1Tn6yZY",
+    "wo65sAw9sM4",
+    "PbEPu8PT5RE",
+    "orXpxzh_sOM",
+    "YN-AUULEaRk",
+    "J2eumVDDx7I",
+    "Vhpatr9bAY8",
+    "BTP3GJ82nCg",
+    "S0zHJWERac0",
+    "PKDSaUt74e0",
+    "5KHtmwwwibg",
+    "VGlk7Iu86w8",
+    "JkS3Ii0orh4",
+    "46TesSfFmnc",
+    "TEQj2dB9ZgQ",
+    "yStxmhuGolY",
+    "PiWmCXS6Jrk",
+    "_K_pSygjrC8",
+    "_bnXnH_8eT8",
+    "3EawscXweX0",
+    "x8Kv1N3qkvU",
+    "ujHOHeI7qzc",
+    "fqj-N3wfCZw",
+    "l-AmGEWj_TA"
+  ],
+  "excluded_ids": [
+    "nSeLHGlVMqk",
+    "7dM0vLwbhJQ"
+  ],
+  "scope": "Direct native full available caption bodies, actual publication dates all 32 exact from expanded details, no AV verified. Runtime seconds from native player or primary metadata if ad-like control; explicit music-only or music-dominant no complete concept instruction excluded. No source scripts, lyrics or personal detail retained. Panel counts include non-speech markers and auto-caption errors.",
+  "sha256": {
+    "WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+    "WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba"
+  }
+}

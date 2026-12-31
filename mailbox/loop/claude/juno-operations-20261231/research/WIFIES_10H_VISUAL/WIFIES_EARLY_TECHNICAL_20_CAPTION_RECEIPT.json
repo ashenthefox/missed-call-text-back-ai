@@ -1,0 +1,38 @@
+{
+  "source_attempts_and_panels": 21,
+  "substantive_full_native_dialogue_sources": 20,
+  "native_panel_music_only_no_substantive_dialogue_sources": 1,
+  "all_native_timed_cue_rows": 1830,
+  "substantive_source_cue_rows_including_non_speech_markers": 1810,
+  "substantive_source_normalized_native_caption_whitespace_tokens": 42144,
+  "all_underlying_runtime_s": 14860,
+  "substantive_underlying_runtime_s": 14234,
+  "source_ids": [
+    "_HN8b-8403Q",
+    "9qr08hhzIfg",
+    "5uHQmT98gxM",
+    "Vip25Tet4tA",
+    "0rYSehH4k5Q",
+    "5rQW5mKzt0o",
+    "anYT3-9iwEY",
+    "KWDMsohE2wE",
+    "75POu1HF6Xg",
+    "SpdAQm3jtFY",
+    "4Cs1hI6Cptc",
+    "aAm6PjCVwKE",
+    "hFGQHyoGMh8",
+    "HYEpnyzjhJw",
+    "JDPuolKHYf8",
+    "XOhBZz8vfcE",
+    "l2opytsrfDY",
+    "9rTcOtgmDHM",
+    "5lM-XSqWYGs",
+    "nocWncNKBs0",
+    "lXndUEw-Rfs"
+  ],
+  "scope": "Native official watch transcript UI cue bodies read directly. 9rTcOtgmDHM only 20 cue rows, 19 non-speech/music plus 1 isolated token, no substantive caption dialogue; reserve lXndUEw-Rfs added to achieve 20 actual full reads. No source media downloaded; no music/lyrics/transcript material reproduced in deliverable; continuous AV not verified. Caption counts include markers; native relative ages and view displays rounded. Source mechanics not independently validated.",
+  "sha256": {
+    "WIFIES_EARLY_TECHNICAL_20_CAPTION_COVERAGE.tsv": "dceafa1943091998c12de43cc93eace1fb39e826021305f104bbe9271c063d2a",
+    "WIFIES_EARLY_TECHNICAL_20_CAPTION_CRAFT.md": "6a085ae7ec0b8f2b11f501b92133b878c5b39b495dea563710a66785f5c777d6"
+  }
+}

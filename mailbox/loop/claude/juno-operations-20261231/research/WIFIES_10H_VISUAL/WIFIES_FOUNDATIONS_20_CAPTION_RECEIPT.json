@@ -1,0 +1,39 @@
+{
+  "attempted_sources": 21,
+  "substantive_full_dialogue_sources": 20,
+  "excluded_music_dominant": 1,
+  "substantive_panel_cues_including_markers": 1568,
+  "substantive_panel_whitespace_tokens_including_non_speech_markers_and_excluded_lyric_tokens_if_any": 33976,
+  "underlying_substantive_video_runtime_s": 12710,
+  "excluded_panel_cues": 19,
+  "substantive_ids": [
+    "nUXryKB8kEc",
+    "q8ZuvVZw2nk",
+    "_dCKDti_K3I",
+    "-1lz8xRH0QA",
+    "ZVquqzvOkog",
+    "J03W0E4aBFQ",
+    "cnWrQ45QgUE",
+    "eCxLvj92wfY",
+    "84u1rkPGrFQ",
+    "vH2JPJEJPpc",
+    "q2TzT6oiP_M",
+    "2nM96C12WZw",
+    "mEE_Xim9k9c",
+    "SpgUFEA682w",
+    "2Ww4U_wxsUs",
+    "1EiEh9lQyJc",
+    "1uzGFoYUi8A",
+    "h31e8aAA3IY",
+    "pGtVEvVSquI",
+    "4qEtXOYq2x0"
+  ],
+  "excluded_ids": [
+    "pXVcLJZKCoo"
+  ],
+  "scope": "Full available native caption dialogue bodies, not audiovisual playback; explicitly music-dominant panel excluded, musical fragments on two sources not analyzed or reproduced. Raw whitespace-token totals include panel markers; lexical-quarter fields after maintenance NA, not imputed.",
+  "sha256": {
+    "WIFIES_FOUNDATIONS_20_CAPTION_COVERAGE.tsv": "2ece3cd709bb27520e1120b961a3efc49d0254391dfc3867be84d94ecb7b5657",
+    "WIFIES_FOUNDATIONS_20_CAPTION_CRAFT.md": "ed8b465a3c8744795b398f30c95d91c3a08d153686ef88c00b33285cf0597d21"
+  }
+}
