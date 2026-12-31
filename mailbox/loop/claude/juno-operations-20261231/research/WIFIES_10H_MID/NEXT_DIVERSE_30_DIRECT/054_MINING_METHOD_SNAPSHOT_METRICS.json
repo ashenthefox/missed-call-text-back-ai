@@ -1,0 +1,64 @@
+{
+  "video_id": "p32SFEmQ6eU",
+  "native_date": "2021-07-13",
+  "listing_seconds": 840,
+  "cue_controls": 105,
+  "chapter_labels": 11,
+  "first_seconds": 0,
+  "last_seconds": 824,
+  "scope": "historical pre-release1.18 reported comparative trial; no AV",
+  "quarters": [
+    {
+      "all": 29,
+      "eligible_text_cues": 29,
+      "explicit_music": 0,
+      "question_mark": 4,
+      "negation": 3,
+      "uncertainty": 5,
+      "first_person": 18,
+      "verification": 1,
+      "causal": 0,
+      "temporal": 9,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 25,
+      "eligible_text_cues": 25,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 4,
+      "uncertainty": 4,
+      "first_person": 18,
+      "verification": 0,
+      "causal": 2,
+      "temporal": 6,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 27,
+      "eligible_text_cues": 27,
+      "explicit_music": 0,
+      "question_mark": 2,
+      "negation": 7,
+      "uncertainty": 3,
+      "first_person": 19,
+      "verification": 0,
+      "causal": 2,
+      "temporal": 3,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 24,
+      "eligible_text_cues": 24,
+      "explicit_music": 0,
+      "question_mark": 2,
+      "negation": 8,
+      "uncertainty": 1,
+      "first_person": 16,
+      "verification": 0,
+      "causal": 2,
+      "temporal": 9,
+      "explicit_speaker": 0
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+{
+  "scope": "Within-video equal elapsed quarters, compared only timestamp control counts. Different caption segmentation, mixed speakers, music markers/mixed cues and gaps; not narration speech density, sound, cut timing, suspense, retention or causal evidence. No claim of random sampling. Modern compilation/authorship limits intact. Routine genre rows from prior distinct direct study.",
+  "source_modern_ledger_sha256": "c9ef18fe806cdc38cb78041da9585545a1530f40fe70d4bef58af964855456c3",
+  "routine_group_ledger_sha256": "609fd98beebdb5294e805b1e24e100c0aa51c27bc6b040f7b44c92c6e132083d",
+  "groups": {
+    "modern_non_satire_14": {
+      "n": 14,
+      "all_controls": 5539,
+      "q1_q2_q3_q4": [
+        1516,
+        1349,
+        1447,
+        1227
+      ],
+      "pooled_final_to_first": 0.8093667546174143,
+      "median_individual_final_to_first": 0.9289297658862876,
+      "individual_fewer_final": 11,
+      "individual_more_final": 3,
+      "individual_tie": 0,
+      "leave_one_source_out_pooled_range": [
+        0.7787234042553192,
+        0.9327102803738317
+      ]
+    },
+    "modern_excluding_leviathan_13": {
+      "n": 13,
+      "all_controls": 4256,
+      "q1_q2_q3_q4": [
+        1070,
+        1060,
+        1128,
+        998
+      ],
+      "pooled_final_to_first": 0.9327102803738317,
+      "median_individual_final_to_first": 0.9347826086956522,
+      "individual_fewer_final": 10,
+      "individual_more_final": 3,
+      "individual_tie": 0,
+      "leave_one_source_out_pooled_range": [
+        0.9014522821576764,
+        0.960960960960961
+      ]
+    },
+    "early_routine_mixed_25": {
+      "n": 25,
+      "all_controls": 2487,
+      "q1_q2_q3_q4": [
+        633,
+        610,
+        607,
+        637
+      ],
+      "pooled_final_to_first": 1.0063191153238547,
+      "median_individual_final_to_first": 1.03125,
+      "individual_fewer_final": 6,
+      "individual_more_final": 13,
+      "individual_tie": 6,
+      "leave_one_source_out_pooled_range": [
+        1.0032414910858996,
+        1.0132669983416251
+      ]
+    },
+    "early_Hypixel curated list": {
+      "n": 2,
+      "all_controls": 165,
+      "q1_q2_q3_q4": [
+        42,
+        40,
+        38,
+        45
+      ],
+      "pooled_final_to_first": 1.0714285714285714
+    },
+    "early_LogCraft": {
+      "n": 8,
+      "all_controls": 853,
+      "q1_q2_q3_q4": [
+        217,
+        210,
+        207,
+        219
+      ],
+      "pooled_final_to_first": 1.0092165898617511
+    },
+    "early_Meme mixed reaction": {
+      "n": 8,
+      "all_controls": 778,
+      "q1_q2_q3_q4": [
+        197,
+        190,
+        191,
+        200
+      ],
+      "pooled_final_to_first": 1.015228426395939
+    },
+    "early_Meme predominantly TTS": {
+      "n": 1,
+      "all_controls": 80,
+      "q1_q2_q3_q4": [
+        22,
+        19,
+        20,
+        19
+      ],
+      "pooled_final_to_first": 0.8636363636363636
+    },
+    "early_Skin rubric/tier": {
+      "n": 6,
+      "all_controls": 611,
+      "q1_q2_q3_q4": [
+        155,
+        151,
+        151,
+        154
+      ],
+      "pooled_final_to_first": 0.9935483870967742
+    }
+  },
+  "per_source": [
+    {
+      "id": "0cq6v-GxwlA",
+      "genre": "modern_core_non_satire",
+      "q": [
+        169,
+        149,
+        166,
+        156
+      ],
+      "source_hash": "f0a22a610d4088147913e0ef5c19b0e647386982f101a29c3e197fc1648300bd"
+    },
+    {
+      "id": "izNezNuv9sU",
+      "genre": "modern_core_non_satire",
+      "q": [
+        446,
+        289,
+        319,
+        229
+      ],
+      "source_hash": "a584945d64d712289d048adbe250a0ba6c1f1a4a2a6fba245016a4658d016780"
+    },
+    {
+      "id": "NnTycJg1MIo",
+      "genre": "modern_core_non_satire",
+      "q": [
+        106,
+        116,
+        162,
+        129
+      ],
+      "source_hash": "f23e7eea8845646e3d8f178de099b5efc29919d4fd0c8bc3948f1701799b843e"
+    },
+    {
+      "id": "3V7Rvo4Gvic",
+      "genre": "modern_core_non_satire",
+      "q": [
+        71,
+        81,
+        95,
+        38
+      ],
+      "source_hash": "b20eefbfb4a59539699a996c9ac92797395a2341f8f7746da60cc3d6bc397d43"
+    },
+    {
+      "id": "II5h5V1Cov0",
+      "genre": "modern_core_non_satire",
+      "q": [
+        77,
+        83,
+        76,
+        70
+      ],
+      "source_hash": "a9cbd9a1158d5ab8304f21b897187977e774402826158919e86b51f6894b969d"
+    },
+    {
+      "id": "YhFHoat4PCY",
+      "genre": "modern_core_non_satire",
+      "q": [
+        92,
+        93,
+        84,
+        86
+      ],
+      "source_hash": "c47b4340697aa6922770dee3c261d8c872056fd647995b7f708596522f5a293a"
+    },
+    {
+      "id": "mmL4kosieGs",
+      "genre": "modern_core_non_satire",
+      "q": [
+        63,
+        57,
+        58,
+        50
+      ],
+      "source_hash": "9130466f9fb437a14edaf35e56a25f3974a722417b6043b5c378960c20c2a54e"
+    },
+    {
+      "id": "J5HVis7SmP4",
+      "genre": "modern_core_non_satire",
+      "q": [
+        54,
+        55,
+        52,
+        56
+      ],
+      "source_hash": "0a69724e7583fefefefc593770b204b6145898fba6a7d0a8ea94c26ed5aac3b5"
+    },
+    {
+      "id": "-dMFUM0mU10",
+      "genre": "modern_core_non_satire",
+      "q": [
+        55,
+        53,
+        55,
+        54
+      ],
+      "source_hash": "d4bc4609649c28bf6e6d29ad3a7aca068fac0bb6e10603a7781e70439d97d6ff"
+    },
+    {
+      "id": "YISnxMg1nNM",
+      "genre": "modern_core_non_satire",
+      "q": [
+        55,
+        54,
+        55,
+        50
+      ],
+      "source_hash": "2fdfcbb8807648f265572dab90001a2b96f47ffb148eb8b52452536002a1998c"
+    },
+    {
+      "id": "hFspcEWAf-8",
+      "genre": "modern_core_non_satire",
+      "q": [
+        62,
+        62,
+        62,
+        60
+      ],
+      "source_hash": "15bb71b6e831db3f01ad865a4a4e2a2b0fb716ba2b6c3def1b5912b65c335764"
+    },
+    {
+      "id": "jtqXrhX8_DU",
+      "genre": "modern_core_non_satire",
+      "q": [
+        54,
+        53,
+        54,
+        52
+      ],
+      "source_hash": "ec144eeb29f3a17939d5b80b800b8c3f552c3d9e3d113b1f7c6ac4386e7fc6ab"
+    },
+    {
+      "id": "vjKwaLwX8Yo",
+      "genre": "modern_core_non_satire",
+      "q": [
+        45,
+        42,
+        45,
+        47
+      ],
+      "source_hash": "46e3505c53629cda7b0d82c25cfc4bfa1b11551749e9b59e9f40944613bd155a"
+    },
+    {
+      "id": "HZtjpxO5rm8",
+      "genre": "modern_core_non_satire",
+      "q": [
+        167,
+        162,
+        164,
+        150
+      ],
+      "source_hash": "0b8116cd283432c4f29338595eaa311db35f796f2e190ded1ba9a968c8bf015d"
+    },
+    {
+      "id": "UO1sL66fqoM",
+      "genre": "early_mixed_meme",
+      "q": [
+        23,
+        21,
+        22,
+        24
+      ],
+      "source_hash": "a73f1bb99651e5ca330c55967a4db22be8e4563fc25b562a4bc33bd5dd303f75"
+    },
+    {
+      "id": "z3Dv3Q2BrO4",
+      "genre": "early_mixed_meme",
+      "q": [
+        24,
+        21,
+        22,
+        22
+      ],
+      "source_hash": "c81be9137ce4c944548132a587a4961ebde592e8452cb85b1d0e3ef0cdd6cd45"
+    },
+    {
+      "id": "NEBxbkFGDIs",
+      "genre": "early_mixed_meme",
+      "q": [
+        24,
+        24,
+        22,
+        25
+      ],
+      "source_hash": "d6052d12f81cca8afe70fab5ef01c7a297178c9f7dafe277d0db05c299abf282"
+    },
+    {
+      "id": "xqnqppo-nkg",
+      "genre": "early_mixed_meme",
+      "q": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "source_hash": "8894865ddaafe883031d56101b5658d983099d47adda6beb15172a3ad23b063a"
+    },
+    {
+      "id": "zlotc9vOLTU",
+      "genre": "early_mixed_meme",
+      "q": [
+        29,
+        29,
+        29,
+        29
+      ],
+      "source_hash": "9dbd756282eb45d4f8300144bcf2a28572570e5d481841049ed58d3825192104"
+    },
+    {
+      "id": "vFHeZRwA45A",
+      "genre": "early_skin_list",
+      "q": [
+        30,
+        29,
+        30,
+        26
+      ],
+      "source_hash": "84d7aeac6345b5d9c3eeceb5f1288147cb45826f1e9d6d2cf1991a92e94a2e10"
+    },
+    {
+      "id": "gMwkmCNCXMY",
+      "genre": "early_mixed_meme",
+      "q": [
+        22,
+        19,
+        20,
+        19
+      ],
+      "source_hash": "e585a4951501c8a6dd2f02d4dcb374b974352315ad6f645535ee6095481a9ac8"
+    },
+    {
+      "id": "8h8p3o45-rg",
+      "genre": "early_mixed_meme",
+      "q": [
+        26,
+        25,
+        25,
+        26
+      ],
+      "source_hash": "1227605f170fd8b815225a08e65c62647746a5061066a0818294949512fdbc2e"
+    },
+    {
+      "id": "xX_XnUAdnsU",
+      "genre": "early_skin_list",
+      "q": [
+        28,
+        28,
+        27,
+        30
+      ],
+      "source_hash": "86a620e6410bc33892b5cb631242e9bf90d5f53ca2fc492d69573261eae251d5"
+    },
+    {
+      "id": "LdadVQauqPI",
+      "genre": "early_mixed_meme",
+      "q": [
+        25,
+        24,
+        24,
+        26
+      ],
+      "source_hash": "90059dba84decd45bbf6aa3725ba262bca720bd049fdebd3b0a08a1d20e93678"
+    },
+    {
+      "id": "RdXiqkVnTqI",
+      "genre": "early_skin_list",
+      "q": [
+        28,
+        27,
+        27,
+        29
+      ],
+      "source_hash": "2578b7817780d766775998bca9433e1fb99f0653e69847af59d0449d2b403d80"
+    },
+    {
+      "id": "0wsY-isIEvM",
+      "genre": "early_mixed_meme",
+      "q": [
+        22,
+        22,
+        23,
+        24
+      ],
+      "source_hash": "63d3aef2e2076f1cfa3e0071d44ed585703fde08ed68f5ac40839db76de2a99e"
+    },
+    {
+      "id": "fgaALf4MAwc",
+      "genre": "early_skin_list",
+      "q": [
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_hash": "b835b1f4bc44b5d8313be0100443b3024fa35d6458d607308549db7a1c1b0b36"
+    },
+    {
+      "id": "PQEZU5jZ3xc",
+      "genre": "early_skin_list",
+      "q": [
+        24,
+        22,
+        23,
+        24
+      ],
+      "source_hash": "e141c2863f8152195ee4beed7795f0c9d29640ad4b88c847cf730f00bc8740d5"
+    },
+    {
+      "id": "yl5TteOUmq0",
+      "genre": "early_skin_list",
+      "q": [
+        17,
+        17,
+        16,
+        17
+      ],
+      "source_hash": "d6dd3c42b91aff8275a4c8265394c166d04f98b7636be6f8f744ae86401381fa"
+    },
+    {
+      "id": "EzTzOGd4CPo",
+      "genre": "early_hypixel_list",
+      "q": [
+        26,
+        25,
+        24,
+        27
+      ],
+      "source_hash": "f86288b900137418a886cb6d17aa3e9c9721fae1b1d680be8239d4ba1c231fc4"
+    },
+    {
+      "id": "ONL41HcaV4Q",
+      "genre": "early_hypixel_list",
+      "q": [
+        16,
+        15,
+        14,
+        18
+      ],
+      "source_hash": "b25c2f882761cb6b07584c0aab81925bd8a1de5d3fc013c29131ace992f1c5b6"
+    },
+    {
+      "id": "Nr9nJd-QP90",
+      "genre": "early_logcraft",
+      "q": [
+        18,
+        19,
+        20,
+        19
+      ],
+      "source_hash": "1c7e655d4e9cf0aba3d93e3a02ca0118e116ca75afe9a0cd86566f59f42c5651"
+    },
+    {
+      "id": "d4sv-YblCYU",
+      "genre": "early_logcraft",
+      "q": [
+        34,
+        32,
+        33,
+        32
+      ],
+      "source_hash": "06dc01def767c75d03a86197fa8e2c045eda84acdc2f686e87f388bb4478a73e"
+    },
+    {
+      "id": "39h_DrWZ1n4",
+      "genre": "early_logcraft",
+      "q": [
+        30,
+        31,
+        28,
+        31
+      ],
+      "source_hash": "5de84a092a38ae68432ceb03624736fbd1b08b1e60b952f340d8f7f02f7c9769"
+    },
+    {
+      "id": "c-ELOs6mrI4",
+      "genre": "early_logcraft",
+      "q": [
+        27,
+        24,
+        24,
+        26
+      ],
+      "source_hash": "39db60ee3c3fc1cc179d0fc1fd1f9009081107ed023f45e8ae7961975d928563"
+    },
+    {
+      "id": "0o5I9susADk",
+      "genre": "early_logcraft",
+      "q": [
+        26,
+        26,
+        25,
+        28
+      ],
+      "source_hash": "f94d8aa85551b672327f5aa285201e04f1bf2676ebd27c0dc67cf8c2cb3cd155"
+    },
+    {
+      "id": "ATHn3uQHO8g",
+      "genre": "early_logcraft",
+      "q": [
+        24,
+        22,
+        23,
+        25
+      ],
+      "source_hash": "d47c32ecd7000adaa7d5eb0f631656f2cd4769125699c5ade2378fdc24571f88"
+    },
+    {
+      "id": "u9wdPO2-BTQ",
+      "genre": "early_logcraft",
+      "q": [
+        26,
+        23,
+        22,
+        25
+      ],
+      "source_hash": "ccd634ffd138a9284adfb5dacfadd5207a20e8496b94e46a8db99c0834102e28"
+    },
+    {
+      "id": "q6upL78ZLSU",
+      "genre": "early_logcraft",
+      "q": [
+        32,
+        33,
+        32,
+        33
+      ],
+      "source_hash": "7f9f22221d6ad5c6fd8c09c116685e2fd622cbdefa3f04300bfba32f44434175"
+    }
+  ]
+}

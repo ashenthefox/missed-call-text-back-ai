@@ -1,0 +1,64 @@
+{
+  "video_id": "iSrVBF5X74I",
+  "native_date": "2023-06-29",
+  "listing_seconds": 862,
+  "cue_controls": 108,
+  "chapter_labels": 7,
+  "first_seconds": 0,
+  "last_seconds": 853,
+  "scope": "retrospective/live same creator in two adversarial roles; 4 marker only; no AV",
+  "quarters": [
+    {
+      "all": 27,
+      "eligible_text_cues": 27,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 15,
+      "uncertainty": 5,
+      "first_person": 23,
+      "verification": 1,
+      "causal": 1,
+      "temporal": 6,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 27,
+      "eligible_text_cues": 27,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 15,
+      "uncertainty": 10,
+      "first_person": 20,
+      "verification": 1,
+      "causal": 1,
+      "temporal": 8,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 27,
+      "eligible_text_cues": 27,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 11,
+      "uncertainty": 3,
+      "first_person": 17,
+      "verification": 1,
+      "causal": 1,
+      "temporal": 7,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 27,
+      "eligible_text_cues": 23,
+      "explicit_music": 4,
+      "question_mark": 0,
+      "negation": 12,
+      "uncertainty": 1,
+      "first_person": 18,
+      "verification": 0,
+      "causal": 3,
+      "temporal": 4,
+      "explicit_speaker": 0
+    }
+  ]
+}

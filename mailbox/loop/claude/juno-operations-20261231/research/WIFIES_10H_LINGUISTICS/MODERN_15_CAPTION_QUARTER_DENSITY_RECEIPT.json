@@ -1,0 +1,36 @@
+{
+  "all_15": {
+    "sources": 15,
+    "total_controls": 5651,
+    "quarter_counts": [
+      1545,
+      1377,
+      1476,
+      1253
+    ],
+    "source_sign_counts": {
+      "final_fewer": 12,
+      "final_more": 3
+    },
+    "unweighted_median_final_to_first_ratio": 0.9231,
+    "pooled_ratio": 0.8110032362459547
+  },
+  "excluding_satirical_source": {
+    "sources": 14,
+    "total_controls": 5539,
+    "quarter_counts": [
+      1516,
+      1349,
+      1447,
+      1227
+    ],
+    "source_sign_counts": {
+      "final_fewer": 11,
+      "final_more": 3
+    },
+    "unweighted_median_final_to_first_ratio": 0.9289499999999999,
+    "pooled_ratio": 0.8093667546174143
+  },
+  "source_ledger_sha256": "c9ef18fe806cdc38cb78041da9585545a1530f40fe70d4bef58af964855456c3",
+  "scope": "Caption panel controls in equal elapsed-duration quarters based on each independent source metric. Mixed sources have different transcript formatting, voice/speaker overlap, music markers and gaps. Counts are not number of words, narration intensity, silence, cuts, retention or causality. 15 full native UI sources, Matchbox2 prior local export handled separately."
+}

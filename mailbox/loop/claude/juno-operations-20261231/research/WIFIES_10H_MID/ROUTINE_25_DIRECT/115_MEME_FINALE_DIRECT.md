@@ -1,0 +1,14 @@
+# Rank115 – The Best HermitCraft Memes Finale (UO1sL66fqoM)
+Native public caption panel read across 0–689s; duration 693s, published 2020-06-13; native views 25,070. 90 timestamp controls and 8 chapter labels, 84 eligible text controls, 6 marker-only (4 explicit music). No moving video/audio/visual meme verification; reaction read-outs and creator commentary mixed, no reliable speaker separation. Music markers inspected only, no musical content retained.
+## Creator craft and contrast
+- 0:06–0:46: thanks members, calls this probably the last episode for now, points toward description for explanation, expresses uncertainty about a two-upload/week cadence and other Minecraft/Dungeons topics. This is a tentative format shift, not permanent shutdown or proven upload optimization.
+- 2:18–2:26: says shared-server perspectives can repeat the same events but different cuts/editing make watching both worthwhile for him; changed his own former skipping behavior. This is first-person taste, not general audience data. A mystery companion POV must reveal genuinely different observation rather than duplicate exposition.
+- 4:16–4:34: reacts to long recording compressed into brief time-lapse. The claim is his interpretation, not measured edit time; compare the informational delta rather than duration.
+- 5:32–7:15: acknowledges uncertainty with identifying a visual reference, then plays with inferred links from community memes. A chain of suggestive correlations is not actual proof; preserve the distinction if applying this technique seriously.
+- 7:42–8:08: waits for update to an existing challenge, entertains both future plans and forgotten arc. The two explanations are speculative, not evidence of creators' planning. A missing episode development is distinct from an intentionally planted clue.
+- 8:23–8:36: describes short edited montage as preferable to mundane repetitive gameplay; subjective commentary, no audio/music evaluated.
+- 9:14–9:20: historical-season attribution qualified; date identities from original evidence when possible, not memory alone.
+- 10:08–10:48: recurring community fan-art segment, explicitly credits source and qualities he personally values. 10:56–11:04 thanks members and announces Monday return. This demonstrates a conventional community format close and near-term intention, not an achieved release.
+- Language metric aggregate is mixed narration, read-out and quoted speech. All four quarter question-mark counts zero reflect punctuation-free ASR, not absence of interrogative constructions. Negation/first person cannot be attributed exclusively to Wifies.
+## Original Ashen transfer
+Exclude comedy content and copied jokes. Keep the source-verification lesson, distinctive POV editing, uncertainty about a missing thread, meaningful new observations, and honest near-term cadence statements. A serious Farlands mystery does not need an audience meme interlude or source-specific community jokes.

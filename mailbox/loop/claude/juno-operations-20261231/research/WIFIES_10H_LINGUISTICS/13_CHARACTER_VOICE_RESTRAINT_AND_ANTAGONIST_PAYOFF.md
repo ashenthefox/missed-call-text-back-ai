@@ -1,0 +1,11 @@
+# Character speech, earned reversal and restrained suspense
+
+Public official source https://www.youtube.com/watch?v=YhFHoat4PCY, direct 120 featured parent and 82 selected replies. Selected, not representative. Creator reply https://www.youtube.com/watch?v=YhFHoat4PCY&lc=UgwMcuphOpmXPCn8K3d4AaABAg.AI-omXpxgZAAI-xoknhhbB acknowledges surprise at a practical protagonist refusing an obviously ominous descent. This is explicit creator reaction, not causal retention evidence.
+
+A featured viewer at https://www.youtube.com/watch?v=YhFHoat4PCY&lc=UgzzGCWeCjOTTZHfiSd4AaABAg finds an antagonist's colloquial contraction too ordinary for its implied voice. Another at https://www.youtube.com/watch?v=YhFHoat4PCY&lc=Ugw1g2ePztKe8lIf8pR4AaABAg hears more silence and breathing room in newer works than the early denser essay and enjoys both. Other sampled viewers disagree about whether visual texture is laughable or frightening. Several find reconciliation too easy relative to the conflict, while another praises the unexpected twist. The data contain different interpretations, not verified audio/visual measurements or demographic conclusions.
+
+Original Ashen application to the owner-ordered thirteenth story, Something is Watching Me…: maintain distinct, neutral registers for protagonist and any authored fictional surface. Do not copy the source creature's speech or visual cues. Establish one ordinary behavior, then a specific observed contradiction; the protagonist has a valid option to refuse, leave or disengage. Do not force the closing revelation to depend on irrational action. If a personal breach occurs, restoration demands a concrete verifiable action and may not undo the earlier relationship cost. A simple apology is not automatic closure.
+
+For the Farlands documentary, no invented adversarial narration. Keep the serious first-person researcher plainly human. A measured data discrepancy can create suspense without language that falsely suggests a malicious entity. Preserve native diagnostic source scope.
+
+A separate numeric caption-timestamp interval study over 25 exported sources contains overlapping speech/marker uncertainties. It is explicitly not acoustic evidence or a basis for timed silence replication. Use actual future owned footage and voice for editing; no copied source music.

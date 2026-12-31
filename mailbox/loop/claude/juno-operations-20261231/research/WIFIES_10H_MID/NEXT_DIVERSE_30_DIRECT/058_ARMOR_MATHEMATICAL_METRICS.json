@@ -1,0 +1,64 @@
+{
+  "video_id": "AbfVDcZwNnU",
+  "native_date": "2021-06-15",
+  "listing_seconds": 716,
+  "cue_controls": 92,
+  "chapter_labels": 6,
+  "first_seconds": 0,
+  "last_seconds": 704,
+  "scope": "explanatory historical mechanics/model and claimed test; no AV",
+  "quarters": [
+    {
+      "all": 23,
+      "eligible_text_cues": 23,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 4,
+      "uncertainty": 2,
+      "first_person": 7,
+      "verification": 0,
+      "causal": 1,
+      "temporal": 5,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 24,
+      "eligible_text_cues": 24,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 2,
+      "uncertainty": 1,
+      "first_person": 11,
+      "verification": 0,
+      "causal": 4,
+      "temporal": 4,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 23,
+      "eligible_text_cues": 23,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 4,
+      "uncertainty": 3,
+      "first_person": 10,
+      "verification": 0,
+      "causal": 2,
+      "temporal": 6,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 22,
+      "eligible_text_cues": 22,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 6,
+      "uncertainty": 1,
+      "first_person": 8,
+      "verification": 0,
+      "causal": 2,
+      "temporal": 5,
+      "explicit_speaker": 0
+    }
+  ]
+}

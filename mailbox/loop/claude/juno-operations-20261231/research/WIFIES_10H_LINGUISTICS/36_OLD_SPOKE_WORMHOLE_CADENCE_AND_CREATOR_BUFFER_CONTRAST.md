@@ -1,0 +1,12 @@
+# Old Spoke cadence — exact publication patterns vs creator-reported buffer
+
+All 67 earlier main-grid regular uploads have individually verified dates, 67 distinct publication days. Known earlier source union includes 7 main Shorts, 7 additional playlist-accessible Shorts and 4 explicitly unlisted archived Lives; 85 exact IDs, one hidden playlist item identity/date unknown. Current visibility may differ from original release visibility. Dates and dates-only rows remain separate from actual spoken panels, earlier compilation-language overlap and potential protected source music.
+
+Main-grid regular pattern: 1 in2018, 34 in2021, 9 in2022, 21 in2023, 2 before the April2024 boundary. Across the66 visible regulars from Feb20 2021–Feb20 2024 median interval seven days and max80, but earlier isolated2018 entry means overall gap976. Those are the visible catalogue, not a lifetime delete/unlist audit or work schedule.
+
+The official Wormhole playlist includes 29 known preboundary items. Exact observed first June1 and last June30 2023, **29 distinct June days in 30 calendar days**, with 12 main regular uploads, 6 main Shorts, 7 off-grid Shorts and 4 unlisted archived Lives. Earlier entries and later 2025 retrospective are separate. June17 is the only date without a known item in those 29 rows; one unknown hidden playlist item means this cannot establish no upload that day. The twelve regulars have median interval three days (max three within this narrow known playlist); all four formats together have median one day (max two). This is a sustained *release* sequence across formats, not proof of daily production or release causes.
+
+Direct archived Live day3 hJma4lwUfAU (June3 2023) source panel at1:11:10–1:12:35 reports planned five events,12 Shorts,12 long forms, finale draft34 minutes, and incompleteness before VidCon. At1:19:21–1:20:32 creator reports earlier recording months and editing/backlog to make story coherent; this supports a creator-described buffer, not verified actual time ledger. The exact planned counts differ from known published visible categories because one playlist item is hidden, formats/visibility differ, and a plan is not a final result. The direct creator statement that the then-current Lifesteal was not scripted is attributed and unverified, separate from later explicit Unstable staging.
+
+
+[Public handoff: 1 source line(s) omitted for privacy or quotation scope. Original file digest in SOURCE_ORIGIN_MANIFEST.tsv.]

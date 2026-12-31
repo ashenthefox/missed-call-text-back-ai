@@ -1,0 +1,18 @@
+# Rank31 – 28 Things You Didn't Know About Minecraft 1.21 (IlOAhDY97Ac)
+Native June7 2023, displayed229,304 views, duration525s. Full native available caption panel76 timestamp controls0–519s, 20 chapter labels. All76 eligible spoken text, no explicit music markers. Mostly direct explanatory narrator; no moving AV, sound, actual game version or feature mechanics independently tested.
+## Critical version correction
+Current title says Minecraft1.21; opening 0:00–0:08, closing 8:32–8:39, and native description explicitly identify recently released 1.20 Trails & Tales. Historical 2023 publication aligns actual subject. Source is not evidence of features added in1.21 or current versions. Title-change date unknown. This is independent additional case of metadata decoupled from content.
+## Source-specific structure
+- 0:00–0:17 states scope (significant features/easter eggs for those not following snapshots), poses count-and-preference question. Unlike suspense opening, offers bounded useful information immediately, not existential mystery; actual 28-item boundaries not all clear because 20 chapter labels consolidate related modules.
+- 0:17–1:17 groups new entities around affordance/locations, explicit approximate interval and comparative hatch times; do not infer precision or universal behavior from estimates. 
+- 1:17–1:53 uses common type vs variant, same function with changed model, then new biome visuals. Useful evidence distinction visual material/model change not necessarily mechanic change.
+- 1:53–3:15 describes archaeology mechanism with caution against ordinary destructive interaction, distinguishes pre-existing terrain, hidden structure and reported loot categories. Loot tables mostly referred to on screen, not readable in captions; do not reconstruct unseen data. 
+- 3:15–4:33 sequentially gives armor trim and resource constraints, separates appearance from consumed item, links external detailed list. Historical claim about 16 trims and drop rate not current game proof.
+- 4:39–5:21 groups inventory/setting revisions. Hidden operator-tool section depends on configuration; item visible in creative menu vs command-only access separate. Important analogous lesson for Farlands footage versions/mods/config. 
+- 5:21–6:09 describes text/font and entity-head activation; source says custom sounds require command/tag, distinguishes ordinary mechanics and modifiable states. Actual sounds not heard and no music reproduced.
+- 6:09–6:30 distinguishes event category versus all-event detector using configured input strength; references a fuller guide and avoids pretending all tutorial details in this source. 
+- 6:54–7:35 groups historical bug fixes with previous/after comparison, warns old physical effects may no longer occur. 
+- 7:24–8:23 related sign/bookshelf interaction and smaller changes, reports Vex texture similarity as confirming earlier speculative lore. Texture resemblance may support intent/theme hypothesis, cannot alone establish fictional origin. Default control setting off is not the same as feature unavailable.
+- 8:27–8:39 calls final then points toward trivia/escape room videos and description for technical changes not covered. Explicitly acknowledges scope gaps despite headline all.
+## Ashen original transfer
+Check recording date, actual game version and content against title; distinguish ordinary behavior, configured/command-only behavior, historical patch change and inference. An unknown feature can be explained by changed configuration, not supernatural cause. Concise module structure starts with concrete observed effect, causal/action qualifier, then new question. No source feature list or text copied; use only original relevant evidence.

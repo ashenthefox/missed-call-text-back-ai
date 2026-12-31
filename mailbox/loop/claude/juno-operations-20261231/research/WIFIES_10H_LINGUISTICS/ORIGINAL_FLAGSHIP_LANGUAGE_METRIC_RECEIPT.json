@@ -1,0 +1,359 @@
+{
+  "original_source_sha256": "072659a9f35f9547d6606bd412818885fc05be2ab30189cf049a086ba6f95cd5",
+  "caption_source_numeric_sha256": "ae84b30dc11787b30fb3bba999655509105215607ad344c9f2cf6431bc0b07c0",
+  "whole_own_script": {
+    "lexical_words": 600,
+    "whitespace_word_count": 596,
+    "sentences": 52,
+    "median_sentence_lexical_words": 10.5,
+    "maximum_sentence_lexical_words": 26,
+    "sentence_starts_repeated": {
+      "but the": 2,
+      "at the": 2,
+      "the normal": 3,
+      "i can": 2
+    },
+    "category_counts": {
+      "first_person": 14,
+      "observation": 3,
+      "verification": 10,
+      "uncertainty": 0,
+      "contradiction": 8,
+      "negative": 12,
+      "causality": 0,
+      "time_order": 12,
+      "dread": 0,
+      "agency": 2
+    },
+    "category_per1000": {
+      "first_person": 23.33,
+      "observation": 5.0,
+      "verification": 16.67,
+      "uncertainty": 0.0,
+      "contradiction": 13.33,
+      "negative": 20.0,
+      "causality": 0.0,
+      "time_order": 20.0,
+      "dread": 0.0,
+      "agency": 3.33
+    }
+  },
+  "own_section_metrics": [
+    {
+      "section": 1,
+      "lexical_words": 69,
+      "whitespace_word_count": 69,
+      "sentences": 5,
+      "median_sentence_lexical_words": 12,
+      "maximum_sentence_lexical_words": 22,
+      "sentence_starts_repeated": {},
+      "category_counts": {
+        "first_person": 5,
+        "observation": 1,
+        "verification": 1,
+        "uncertainty": 0,
+        "contradiction": 2,
+        "negative": 1,
+        "causality": 0,
+        "time_order": 1,
+        "dread": 0,
+        "agency": 1
+      },
+      "category_per1000": {
+        "first_person": 72.46,
+        "observation": 14.49,
+        "verification": 14.49,
+        "uncertainty": 0.0,
+        "contradiction": 28.99,
+        "negative": 14.49,
+        "causality": 0.0,
+        "time_order": 14.49,
+        "dread": 0.0,
+        "agency": 14.49
+      }
+    },
+    {
+      "section": 2,
+      "lexical_words": 65,
+      "whitespace_word_count": 64,
+      "sentences": 7,
+      "median_sentence_lexical_words": 9,
+      "maximum_sentence_lexical_words": 17,
+      "sentence_starts_repeated": {},
+      "category_counts": {
+        "first_person": 1,
+        "observation": 1,
+        "verification": 1,
+        "uncertainty": 0,
+        "contradiction": 0,
+        "negative": 1,
+        "causality": 0,
+        "time_order": 2,
+        "dread": 0,
+        "agency": 0
+      },
+      "category_per1000": {
+        "first_person": 15.38,
+        "observation": 15.38,
+        "verification": 15.38,
+        "uncertainty": 0.0,
+        "contradiction": 0.0,
+        "negative": 15.38,
+        "causality": 0.0,
+        "time_order": 30.77,
+        "dread": 0.0,
+        "agency": 0.0
+      }
+    },
+    {
+      "section": 3,
+      "lexical_words": 41,
+      "whitespace_word_count": 41,
+      "sentences": 5,
+      "median_sentence_lexical_words": 9,
+      "maximum_sentence_lexical_words": 11,
+      "sentence_starts_repeated": {},
+      "category_counts": {
+        "first_person": 1,
+        "observation": 0,
+        "verification": 1,
+        "uncertainty": 0,
+        "contradiction": 1,
+        "negative": 2,
+        "causality": 0,
+        "time_order": 2,
+        "dread": 0,
+        "agency": 0
+      },
+      "category_per1000": {
+        "first_person": 24.39,
+        "observation": 0.0,
+        "verification": 24.39,
+        "uncertainty": 0.0,
+        "contradiction": 24.39,
+        "negative": 48.78,
+        "causality": 0.0,
+        "time_order": 48.78,
+        "dread": 0.0,
+        "agency": 0.0
+      }
+    },
+    {
+      "section": 4,
+      "lexical_words": 101,
+      "whitespace_word_count": 101,
+      "sentences": 9,
+      "median_sentence_lexical_words": 12,
+      "maximum_sentence_lexical_words": 16,
+      "sentence_starts_repeated": {
+        "the normal": 2
+      },
+      "category_counts": {
+        "first_person": 1,
+        "observation": 1,
+        "verification": 2,
+        "uncertainty": 0,
+        "contradiction": 2,
+        "negative": 3,
+        "causality": 0,
+        "time_order": 1,
+        "dread": 0,
+        "agency": 0
+      },
+      "category_per1000": {
+        "first_person": 9.9,
+        "observation": 9.9,
+        "verification": 19.8,
+        "uncertainty": 0.0,
+        "contradiction": 19.8,
+        "negative": 29.7,
+        "causality": 0.0,
+        "time_order": 9.9,
+        "dread": 0.0,
+        "agency": 0.0
+      }
+    },
+    {
+      "section": 5,
+      "lexical_words": 52,
+      "whitespace_word_count": 52,
+      "sentences": 5,
+      "median_sentence_lexical_words": 10,
+      "maximum_sentence_lexical_words": 16,
+      "sentence_starts_repeated": {},
+      "category_counts": {
+        "first_person": 1,
+        "observation": 0,
+        "verification": 0,
+        "uncertainty": 0,
+        "contradiction": 0,
+        "negative": 1,
+        "causality": 0,
+        "time_order": 0,
+        "dread": 0,
+        "agency": 0
+      },
+      "category_per1000": {
+        "first_person": 19.23,
+        "observation": 0.0,
+        "verification": 0.0,
+        "uncertainty": 0.0,
+        "contradiction": 0.0,
+        "negative": 19.23,
+        "causality": 0.0,
+        "time_order": 0.0,
+        "dread": 0.0,
+        "agency": 0.0
+      }
+    },
+    {
+      "section": 6,
+      "lexical_words": 44,
+      "whitespace_word_count": 44,
+      "sentences": 5,
+      "median_sentence_lexical_words": 10,
+      "maximum_sentence_lexical_words": 15,
+      "sentence_starts_repeated": {},
+      "category_counts": {
+        "first_person": 1,
+        "observation": 0,
+        "verification": 1,
+        "uncertainty": 0,
+        "contradiction": 0,
+        "negative": 0,
+        "causality": 0,
+        "time_order": 2,
+        "dread": 0,
+        "agency": 0
+      },
+      "category_per1000": {
+        "first_person": 22.73,
+        "observation": 0.0,
+        "verification": 22.73,
+        "uncertainty": 0.0,
+        "contradiction": 0.0,
+        "negative": 0.0,
+        "causality": 0.0,
+        "time_order": 45.45,
+        "dread": 0.0,
+        "agency": 0.0
+      }
+    },
+    {
+      "section": 7,
+      "lexical_words": 139,
+      "whitespace_word_count": 136,
+      "sentences": 10,
+      "median_sentence_lexical_words": 13.0,
+      "maximum_sentence_lexical_words": 26,
+      "sentence_starts_repeated": {},
+      "category_counts": {
+        "first_person": 0,
+        "observation": 0,
+        "verification": 2,
+        "uncertainty": 0,
+        "contradiction": 1,
+        "negative": 2,
+        "causality": 0,
+        "time_order": 3,
+        "dread": 0,
+        "agency": 0
+      },
+      "category_per1000": {
+        "first_person": 0.0,
+        "observation": 0.0,
+        "verification": 14.39,
+        "uncertainty": 0.0,
+        "contradiction": 7.19,
+        "negative": 14.39,
+        "causality": 0.0,
+        "time_order": 21.58,
+        "dread": 0.0,
+        "agency": 0.0
+      }
+    },
+    {
+      "section": 8,
+      "lexical_words": 89,
+      "whitespace_word_count": 89,
+      "sentences": 6,
+      "median_sentence_lexical_words": 13.5,
+      "maximum_sentence_lexical_words": 26,
+      "sentence_starts_repeated": {
+        "i can": 2
+      },
+      "category_counts": {
+        "first_person": 4,
+        "observation": 0,
+        "verification": 2,
+        "uncertainty": 0,
+        "contradiction": 2,
+        "negative": 2,
+        "causality": 0,
+        "time_order": 1,
+        "dread": 0,
+        "agency": 1
+      },
+      "category_per1000": {
+        "first_person": 44.94,
+        "observation": 0.0,
+        "verification": 22.47,
+        "uncertainty": 0.0,
+        "contradiction": 22.47,
+        "negative": 22.47,
+        "causality": 0.0,
+        "time_order": 11.24,
+        "dread": 0.0,
+        "agency": 11.24
+      }
+    }
+  ],
+  "descriptive_source_cohort_medians": {
+    "main_foundations": {
+      "source_count": 14,
+      "median_source_proxy_per1000": {
+        "first_person": 52.31,
+        "observation": 6.86,
+        "verification": 0.29,
+        "uncertainty": 3.88,
+        "contradiction": 16.96,
+        "negative": 22.7,
+        "causality": 19.07,
+        "time_order": 13.17,
+        "dread": 0.0,
+        "agency": 6.26
+      }
+    },
+    "main_other": {
+      "source_count": 2,
+      "median_source_proxy_per1000": {
+        "first_person": 30.39,
+        "observation": 8.45,
+        "verification": 2.47,
+        "uncertainty": 6.12,
+        "contradiction": 15.2,
+        "negative": 19.26,
+        "causality": 8.53,
+        "time_order": 10.65,
+        "dread": 0.5,
+        "agency": 4.07
+      }
+    },
+    "secondary": {
+      "source_count": 8,
+      "median_source_proxy_per1000": {
+        "first_person": 41.68,
+        "observation": 4.95,
+        "verification": 0.8,
+        "uncertainty": 7.6,
+        "contradiction": 15.41,
+        "negative": 17.14,
+        "causality": 13.78,
+        "time_order": 10.25,
+        "dread": 0.0,
+        "agency": 5.32
+      }
+    }
+  },
+  "scope": "Own V4 unrecorded exact text. Source comparison is heterogeneous locally exported caption lexeme proxies, mixed speakers and marker uncertainty, not Wifies exclusive author narration or validated style targets. Do not use numerical similarity as creative quality score. No source text reproduced."
+}

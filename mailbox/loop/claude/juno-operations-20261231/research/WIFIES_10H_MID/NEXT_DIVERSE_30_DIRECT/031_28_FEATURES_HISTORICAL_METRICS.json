@@ -1,0 +1,64 @@
+{
+  "video_id": "IlOAhDY97Ac",
+  "native_date": "2023-06-07",
+  "listing_seconds": 525,
+  "cue_controls": 76,
+  "chapter_labels": 20,
+  "first_seconds": 0,
+  "last_seconds": 519,
+  "scope": "historical1.20 content, current title1.21; explanatory narrator; no AV",
+  "quarters": [
+    {
+      "all": 22,
+      "eligible_text_cues": 22,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 4,
+      "uncertainty": 0,
+      "first_person": 3,
+      "verification": 0,
+      "causal": 0,
+      "temporal": 5,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 16,
+      "eligible_text_cues": 16,
+      "explicit_music": 0,
+      "question_mark": 1,
+      "negation": 0,
+      "uncertainty": 0,
+      "first_person": 3,
+      "verification": 0,
+      "causal": 0,
+      "temporal": 3,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 19,
+      "eligible_text_cues": 19,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 2,
+      "uncertainty": 0,
+      "first_person": 1,
+      "verification": 0,
+      "causal": 0,
+      "temporal": 9,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 19,
+      "eligible_text_cues": 19,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 3,
+      "uncertainty": 1,
+      "first_person": 4,
+      "verification": 3,
+      "causal": 0,
+      "temporal": 9,
+      "explicit_speaker": 0
+    }
+  ]
+}

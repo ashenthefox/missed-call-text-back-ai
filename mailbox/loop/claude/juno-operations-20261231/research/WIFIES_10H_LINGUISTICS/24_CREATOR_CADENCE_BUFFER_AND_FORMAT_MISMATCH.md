@@ -1,0 +1,12 @@
+# Historical Wifies direct production/cadence statements (not algorithm evidence)
+
+Multiple inspected early public source panels complement the Aug2024 interview. They demonstrate an evolving creator's interpretation, not a controlled comparison.
+
+- https://www.youtube.com/watch?v=I2tMTETxe3A (Oct20,2018): asked for structured candidate/reason/source evidence with deadline; describes reversible audience feedback on intro/outro, reports historical daily subscriber changes and growth on an ordinary non-upload Saturday. Neither the growth nor non-upload date establishes causality.
+- https://www.youtube.com/watch?v=BTP3GJ82nCg (Nov4,2018, native rank444): discusses a format supporting the channel, shortage of ideas and a prospective varied calendar. Current labels are not an ongoing schedule.
+- https://www.youtube.com/watch?v=S0zHJWERac0 (Nov18,2018, rank430): insufficient upload buffer led to removing a guaranteed Friday commitment, not proof pausing raises reach.
+- https://www.youtube.com/watch?v=5KHtmwwwibg (Feb24,2019, rank363): recognized compilation format could not run indefinitely and a selection criterion became too broad; proposed alternating content rhythms for different audience desires.
+- https://www.youtube.com/watch?v=PKDSaUt74e0 (Dec23,2018, rank403): reports historical subscriber jump, considers bot vs organic alternatives and other visible anomalies, discusses one video's behavior and poll. This is creator-reported inference, not validated account data or proof of title causality.
+- https://www.youtube.com/watch?v=jhQA9Y0hoOY (Aug2024): later direct interview recalls earlier frequent low-quality production and finish-driven higher-quality approach, expresses desire to make consistently strong work rather than ensure every upload outperforms.
+
+Original Ashen application: treat a publication cadence as a capacity promise, not an algorithm switch. The owner has already chosen a serious original long-form slate and requested radical changes to zero-feed reach; the actual new films need an earned title-specific result, authentic native footage and measured production QA. Finishing actual assets is the bottleneck; do not fill quiet time with false deadlines, repetitive low-quality uploads, mass metadata edits, or account settings experiments. Once actual original release is authorized, maintain consistent promise and use real Studio metrics to evaluate feed/impressions, CTR and retention at matched ages. No forum anecdote or creator self-report proves a reset.

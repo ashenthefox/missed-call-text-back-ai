@@ -1,0 +1,64 @@
+{
+  "video_id": "gHmWp1efepg",
+  "native_date": "2021-04-06",
+  "listing_seconds": 884,
+  "cue_controls": 113,
+  "chapter_labels": 12,
+  "first_seconds": 1,
+  "last_seconds": 878,
+  "scope": "creator comparison, historical fiction explicitly labelled, selected samples; 2 markers; no AV",
+  "quarters": [
+    {
+      "all": 29,
+      "eligible_text_cues": 28,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 6,
+      "uncertainty": 4,
+      "first_person": 8,
+      "verification": 0,
+      "causal": 1,
+      "temporal": 4,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 29,
+      "eligible_text_cues": 28,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 12,
+      "uncertainty": 4,
+      "first_person": 6,
+      "verification": 2,
+      "causal": 0,
+      "temporal": 6,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 28,
+      "eligible_text_cues": 28,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 5,
+      "uncertainty": 4,
+      "first_person": 7,
+      "verification": 0,
+      "causal": 1,
+      "temporal": 4,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 27,
+      "eligible_text_cues": 27,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 6,
+      "uncertainty": 3,
+      "first_person": 5,
+      "verification": 1,
+      "causal": 2,
+      "temporal": 4,
+      "explicit_speaker": 0
+    }
+  ]
+}

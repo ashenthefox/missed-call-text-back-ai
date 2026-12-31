@@ -1,0 +1,327 @@
+{
+  "scope": "Descriptive same named cue-presence proxies from direct native source panels. Speaker mixture, ASR punctuation/segmentation, heterogeneous genres and selected groups preclude author-exclusive language, comparisons of actual speech/pacing or causal audience inference. Hybrid excluded in sensitivity; speculative lore remains distinct from factual tests. No text reproduced.",
+  "prior_older_sha256": "609fd98beebdb5294e805b1e24e100c0aa51c27bc6b040f7b44c92c6e132083d",
+  "modern_control_sha256": "8b25b69db82316b559b7dc6fe557b51c6b8ab773e4f1a0af7d6613301bc793a2",
+  "older_groups": [
+    {
+      "group": "Hypixel curated list",
+      "sources": 2,
+      "all_controls": 165,
+      "eligible_controls": 154,
+      "counts": {
+        "first_person": 100,
+        "verification": 4,
+        "uncertainty": 25,
+        "negation": 66,
+        "causal": 10,
+        "temporal": 39,
+        "question_mark": 0
+      },
+      "percent_of_eligible_cues": {
+        "first_person": 64.935,
+        "verification": 2.597,
+        "uncertainty": 16.234,
+        "negation": 42.857,
+        "causal": 6.494,
+        "temporal": 25.325,
+        "question_mark": 0.0
+      },
+      "relative_q4_vs_q1_percentage_points": {
+        "first_person": -14.444,
+        "verification": -4.722,
+        "uncertainty": -3.611,
+        "negation": -4.444,
+        "causal": -1.667,
+        "temporal": -8.333,
+        "question_mark": 0.0
+      }
+    },
+    {
+      "group": "LogCraft",
+      "sources": 8,
+      "all_controls": 853,
+      "eligible_controls": 810,
+      "counts": {
+        "first_person": 674,
+        "verification": 7,
+        "uncertainty": 86,
+        "negation": 325,
+        "causal": 138,
+        "temporal": 237,
+        "question_mark": 0
+      },
+      "percent_of_eligible_cues": {
+        "first_person": 83.21,
+        "verification": 0.864,
+        "uncertainty": 10.617,
+        "negation": 40.123,
+        "causal": 17.037,
+        "temporal": 29.259,
+        "question_mark": 0.0
+      },
+      "relative_q4_vs_q1_percentage_points": {
+        "first_person": -3.028,
+        "verification": -0.378,
+        "uncertainty": 2.465,
+        "negation": -16.847,
+        "causal": -5.196,
+        "temporal": -3.437,
+        "question_mark": 0.0
+      }
+    },
+    {
+      "group": "Meme mixed reaction",
+      "sources": 8,
+      "all_controls": 778,
+      "eligible_controls": 738,
+      "counts": {
+        "first_person": 479,
+        "verification": 24,
+        "uncertainty": 57,
+        "negation": 290,
+        "causal": 29,
+        "temporal": 175,
+        "question_mark": 0
+      },
+      "percent_of_eligible_cues": {
+        "first_person": 64.905,
+        "verification": 3.252,
+        "uncertainty": 7.724,
+        "negation": 39.295,
+        "causal": 3.93,
+        "temporal": 23.713,
+        "question_mark": 0.0
+      },
+      "relative_q4_vs_q1_percentage_points": {
+        "first_person": -7.077,
+        "verification": -2.91,
+        "uncertainty": -7.275,
+        "negation": -13.426,
+        "causal": -3.439,
+        "temporal": -5.026,
+        "question_mark": 0.0
+      }
+    },
+    {
+      "group": "Meme predominantly TTS",
+      "sources": 1,
+      "all_controls": 80,
+      "eligible_controls": 76,
+      "counts": {
+        "first_person": 39,
+        "verification": 3,
+        "uncertainty": 2,
+        "negation": 15,
+        "causal": 1,
+        "temporal": 17,
+        "question_mark": 0
+      },
+      "percent_of_eligible_cues": {
+        "first_person": 51.316,
+        "verification": 3.947,
+        "uncertainty": 2.632,
+        "negation": 19.737,
+        "causal": 1.316,
+        "temporal": 22.368,
+        "question_mark": 0.0
+      },
+      "relative_q4_vs_q1_percentage_points": {
+        "first_person": -7.059,
+        "verification": 6.765,
+        "uncertainty": 5.882,
+        "negation": -2.353,
+        "causal": -5.0,
+        "temporal": -13.235,
+        "question_mark": 0.0
+      }
+    },
+    {
+      "group": "Skin rubric/tier",
+      "sources": 6,
+      "all_controls": 611,
+      "eligible_controls": 585,
+      "counts": {
+        "first_person": 388,
+        "verification": 27,
+        "uncertainty": 58,
+        "negation": 222,
+        "causal": 112,
+        "temporal": 162,
+        "question_mark": 0
+      },
+      "percent_of_eligible_cues": {
+        "first_person": 66.325,
+        "verification": 4.615,
+        "uncertainty": 9.915,
+        "negation": 37.949,
+        "causal": 19.145,
+        "temporal": 27.692,
+        "question_mark": 0.0
+      },
+      "relative_q4_vs_q1_percentage_points": {
+        "first_person": -10.167,
+        "verification": -2.234,
+        "uncertainty": -0.366,
+        "negation": -4.748,
+        "causal": 2.099,
+        "temporal": -5.574,
+        "question_mark": 0.0
+      }
+    }
+  ],
+  "modern_groups": [
+    {
+      "group": "AI-mediated challenge",
+      "sources": 3,
+      "all_controls": 668,
+      "eligible_controls": 645,
+      "counts": {
+        "first_person": 303,
+        "verification": 19,
+        "uncertainty": 99,
+        "negation": 208,
+        "causal": 23,
+        "temporal": 174,
+        "question_mark": 58
+      },
+      "percent_of_eligible_cues": {
+        "first_person": 46.977,
+        "verification": 2.946,
+        "uncertainty": 15.349,
+        "negation": 32.248,
+        "causal": 3.566,
+        "temporal": 26.977,
+        "question_mark": 8.992
+      },
+      "relative_q4_vs_q1_percentage_points": {
+        "first_person": -0.855,
+        "verification": -0.79,
+        "uncertainty": -5.283,
+        "negation": -3.357,
+        "causal": 0.489,
+        "temporal": -14.485,
+        "question_mark": -2.261
+      }
+    },
+    {
+      "group": "speculative lore theory",
+      "sources": 1,
+      "all_controls": 125,
+      "eligible_controls": 125,
+      "counts": {
+        "first_person": 42,
+        "verification": 10,
+        "uncertainty": 17,
+        "negation": 52,
+        "causal": 16,
+        "temporal": 47,
+        "question_mark": 0
+      },
+      "percent_of_eligible_cues": {
+        "first_person": 33.6,
+        "verification": 8.0,
+        "uncertainty": 13.6,
+        "negation": 41.6,
+        "causal": 12.8,
+        "temporal": 37.6,
+        "question_mark": 0.0
+      },
+      "relative_q4_vs_q1_percentage_points": {
+        "first_person": -18.347,
+        "verification": 6.552,
+        "uncertainty": 22.681,
+        "negation": -33.669,
+        "causal": -25.0,
+        "temporal": 13.81,
+        "question_mark": 0.0
+      }
+    },
+    {
+      "group": "technical puzzle challenge",
+      "sources": 2,
+      "all_controls": 383,
+      "eligible_controls": 380,
+      "counts": {
+        "first_person": 331,
+        "verification": 14,
+        "uncertainty": 97,
+        "negation": 159,
+        "causal": 19,
+        "temporal": 144,
+        "question_mark": 0
+      },
+      "percent_of_eligible_cues": {
+        "first_person": 87.105,
+        "verification": 3.684,
+        "uncertainty": 25.526,
+        "negation": 41.842,
+        "causal": 5.0,
+        "temporal": 37.895,
+        "question_mark": 0.0
+      },
+      "relative_q4_vs_q1_percentage_points": {
+        "first_person": 2.731,
+        "verification": 2.259,
+        "uncertainty": 9.004,
+        "negation": -6.065,
+        "causal": -5.056,
+        "temporal": -0.91,
+        "question_mark": 0.0
+      }
+    },
+    {
+      "group": "technical-to-scripted-identity hybrid",
+      "sources": 1,
+      "all_controls": 381,
+      "eligible_controls": 377,
+      "counts": {
+        "first_person": 316,
+        "verification": 12,
+        "uncertainty": 87,
+        "negation": 161,
+        "causal": 8,
+        "temporal": 140,
+        "question_mark": 81
+      },
+      "percent_of_eligible_cues": {
+        "first_person": 83.82,
+        "verification": 3.183,
+        "uncertainty": 23.077,
+        "negation": 42.706,
+        "causal": 2.122,
+        "temporal": 37.135,
+        "question_mark": 21.485
+      },
+      "relative_q4_vs_q1_percentage_points": {
+        "first_person": -35.415,
+        "verification": 0.112,
+        "uncertainty": -21.678,
+        "negation": -11.913,
+        "causal": -4.396,
+        "temporal": -30.057,
+        "question_mark": 30.982
+      }
+    }
+  ],
+  "modern_excluding_hybrid_sensitivity": {
+    "eligible": 1150,
+    "counts": {
+      "first_person": 676,
+      "verification": 43,
+      "uncertainty": 213,
+      "negation": 419,
+      "causal": 58,
+      "temporal": 365,
+      "question_mark": 58
+    },
+    "percent_of_eligible": {
+      "first_person": 58.783,
+      "verification": 3.739,
+      "uncertainty": 18.522,
+      "negation": 36.435,
+      "causal": 5.043,
+      "temporal": 31.739,
+      "question_mark": 5.043
+    }
+  }
+}
