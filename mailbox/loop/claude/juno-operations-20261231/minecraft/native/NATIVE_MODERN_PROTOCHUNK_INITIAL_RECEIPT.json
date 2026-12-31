@@ -1,0 +1,159 @@
+{
+  "scope": "Actual official 26.3-pre-2 native NoiseBasedChunkGenerator.doFill invoked on ProtoChunk using normal preset NoiseGeneratorSettings and native exact generator fluid picker, native Beardifier.EMPTY (structures excluded), Blender.empty. Native 16xH x16 block state arrays, height is noise settings not final world height. Before surface/carver/structures/features/full save/loading/collision/graphics. Debug-enabled condition only; no ordinary world claim.",
+  "source_sha256": "773f365fdcc467c57d5b71c60042b8b8ab76ab263f4d0c70b10cb9db4b4e67ba",
+  "official_server_sha256": "5a737be8280dedc40832f92cc4c16b9d328a5bbc247f9a79f24cb72c3421253c",
+  "state_mapping_count": 35723,
+  "raw_byte_count": 1703936,
+  "rows": [
+    {
+      "seed": 42,
+      "dimension": "overworld",
+      "origin_x": 0,
+      "origin_z": 0,
+      "min_y": -64,
+      "height": 384,
+      "solid": 27491,
+      "air": 65985,
+      "water": 4828,
+      "lava": 0,
+      "min_top_y": 29,
+      "max_top_y": 59,
+      "columns_without_solids": 0,
+      "raw_sha256": "168746e55c33318f498274e7c9a21b93320a9d14c1735d5d8395ab8b9574eaa1",
+      "raw_relative_path": "native_modern_proto_attempt/initial/42_overworld_0_0.states",
+      "block_counts": {
+        "minecraft:stone": 27491,
+        "minecraft:water": 4828,
+        "minecraft:air": 65985
+      }
+    },
+    {
+      "seed": 42,
+      "dimension": "overworld",
+      "origin_x": 2800000,
+      "origin_z": 0,
+      "min_y": -64,
+      "height": 384,
+      "solid": 22659,
+      "air": 70227,
+      "water": 5418,
+      "lava": 0,
+      "min_top_y": 46,
+      "max_top_y": 47,
+      "columns_without_solids": 0,
+      "raw_sha256": "ea0940e6f6df724e0a99f80a20014229170b46af58f985d988aa208ad354d4d3",
+      "raw_relative_path": "native_modern_proto_attempt/initial/42_overworld_2800000_0.states",
+      "block_counts": {
+        "minecraft:stone": 22659,
+        "minecraft:air": 70227,
+        "minecraft:water": 5418
+      }
+    },
+    {
+      "seed": 42,
+      "dimension": "overworld",
+      "origin_x": 3000000,
+      "origin_z": 0,
+      "min_y": -64,
+      "height": 384,
+      "solid": 0,
+      "air": 87587,
+      "water": 8157,
+      "lava": 2560,
+      "min_top_y": -65,
+      "max_top_y": -65,
+      "columns_without_solids": 256,
+      "raw_sha256": "ff545048dc4b0e118d36b102b0359ee3525fb427cc5d0656890440e47b670cd5",
+      "raw_relative_path": "native_modern_proto_attempt/initial/42_overworld_3000000_0.states",
+      "block_counts": {
+        "minecraft:lava": 2560,
+        "minecraft:air": 87587,
+        "minecraft:water": 8157
+      }
+    },
+    {
+      "seed": 42,
+      "dimension": "the_end",
+      "origin_x": 12560000,
+      "origin_z": 0,
+      "min_y": 0,
+      "height": 128,
+      "solid": 8092,
+      "air": 24676,
+      "water": 0,
+      "lava": 0,
+      "min_top_y": 79,
+      "max_top_y": 125,
+      "columns_without_solids": 0,
+      "raw_sha256": "904ca9b3859fb683fc6a91cc37b92b5247742ea201751d973764dca268f39996",
+      "raw_relative_path": "native_modern_proto_attempt/initial/42_the_end_12560000_0.states",
+      "block_counts": {
+        "minecraft:air": 24676,
+        "minecraft:end_stone": 8092
+      }
+    },
+    {
+      "seed": 42,
+      "dimension": "the_end",
+      "origin_x": 12600000,
+      "origin_z": 0,
+      "min_y": 0,
+      "height": 128,
+      "solid": 0,
+      "air": 32768,
+      "water": 0,
+      "lava": 0,
+      "min_top_y": -1,
+      "max_top_y": -1,
+      "columns_without_solids": 256,
+      "raw_sha256": "fa43239bcee7b97ca62f007cc68487560a39e19f74f3dde7486db3f98df8e471",
+      "raw_relative_path": "native_modern_proto_attempt/initial/42_the_end_12600000_0.states",
+      "block_counts": {
+        "minecraft:air": 32768
+      }
+    },
+    {
+      "seed": 42,
+      "dimension": "the_nether",
+      "origin_x": 12560000,
+      "origin_z": 0,
+      "min_y": 0,
+      "height": 128,
+      "solid": 15851,
+      "air": 11690,
+      "water": 0,
+      "lava": 5227,
+      "min_top_y": 100,
+      "max_top_y": 127,
+      "columns_without_solids": 0,
+      "raw_sha256": "02aa8b88601f9a426778be9dcbd967c02032fd37efe8b14ac58eacd46dfa895f",
+      "raw_relative_path": "native_modern_proto_attempt/initial/42_the_nether_12560000_0.states",
+      "block_counts": {
+        "minecraft:lava": 5227,
+        "minecraft:netherrack": 15851,
+        "minecraft:air": 11690
+      }
+    },
+    {
+      "seed": 42,
+      "dimension": "the_nether",
+      "origin_x": 12600000,
+      "origin_z": 0,
+      "min_y": 0,
+      "height": 128,
+      "solid": 0,
+      "air": 24576,
+      "water": 0,
+      "lava": 8192,
+      "min_top_y": -1,
+      "max_top_y": -1,
+      "columns_without_solids": 256,
+      "raw_sha256": "8034cd28929e846f4bfdcfbb3eafbe5686160bb0ff34337b64d3de0cb03a34ed",
+      "raw_relative_path": "native_modern_proto_attempt/initial/42_the_nether_12600000_0.states",
+      "block_counts": {
+        "minecraft:lava": 8192,
+        "minecraft:air": 24576
+      }
+    }
+  ]
+}
