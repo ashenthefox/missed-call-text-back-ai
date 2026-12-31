@@ -1,0 +1,140 @@
+{
+  "source_hashes": {
+    "PREBOUNDARY_REGULAR_ALL67_EXACT_NATIVE_DATES.tsv": "9df75debccba1a3a82ab37b66c4ab0d731372d0fde3f7aad542b66a4ab4f6a82",
+    "MAIN_NATIVE_SHORTS_LIVE_EXACT_DATES.tsv": "42570181df317e9b42df7d7d2db6ed98801b00f35eb399a48b29e941441c78c8",
+    "WORMHOLE_OFFGRID_EXACT_METADATA.tsv": "1d17984c93d419bdf8c2ea75e1a1875b659452f50d31079508905b3e1968092e",
+    "WORMHOLE_NATIVE_PLAYLIST_30.tsv": "683288514833341e3e7655f927cfc2e138433c7cc4d1f140001dc54a9cd8921c"
+  },
+  "known_earlier_ids": 85,
+  "by_year": {
+    "2018": {
+      "main_regular": 1
+    },
+    "2021": {
+      "main_regular": 34
+    },
+    "2022": {
+      "main_regular": 9
+    },
+    "2023": {
+      "main_regular": 21,
+      "main_short": 7,
+      "offgrid_live": 4,
+      "offgrid_short": 7
+    },
+    "2024": {
+      "main_regular": 2
+    }
+  },
+  "by_month": {
+    "2018-06": 1,
+    "2021-02": 2,
+    "2021-03": 3,
+    "2021-04": 4,
+    "2021-05": 4,
+    "2021-06": 4,
+    "2021-07": 1,
+    "2021-08": 4,
+    "2021-09": 4,
+    "2021-10": 4,
+    "2021-11": 2,
+    "2021-12": 2,
+    "2022-01": 1,
+    "2022-02": 1,
+    "2022-04": 1,
+    "2022-06": 1,
+    "2022-07": 1,
+    "2022-09": 1,
+    "2022-10": 1,
+    "2022-11": 1,
+    "2022-12": 1,
+    "2023-02": 2,
+    "2023-03": 1,
+    "2023-05": 2,
+    "2023-06": 29,
+    "2023-08": 2,
+    "2023-10": 1,
+    "2023-11": 1,
+    "2023-12": 1,
+    "2024-01": 1,
+    "2024-02": 1
+  },
+  "main_regular_overall": {
+    "items": 67,
+    "distinct_days": 67,
+    "first": "2018-06-20",
+    "last": "2024-02-20",
+    "inclusive_span_days": 2072,
+    "median_between_item_days": 7.0,
+    "max_between_item_days": 976
+  },
+  "main_regular_excluding_lonely_2018_entry": {
+    "items": 66,
+    "distinct_days": 66,
+    "first": "2021-02-20",
+    "last": "2024-02-20",
+    "inclusive_span_days": 1096,
+    "median_between_item_days": 7,
+    "max_between_item_days": 80
+  },
+  "wormhole_playlist": {
+    "known_preboundary_items": 29,
+    "format_counts": {
+      "main_regular": 12,
+      "offgrid_live": 4,
+      "main_short": 6,
+      "offgrid_short": 7
+    },
+    "all_known_items": {
+      "items": 29,
+      "distinct_days": 29,
+      "first": "2023-06-01",
+      "last": "2023-06-30",
+      "inclusive_span_days": 30,
+      "median_between_item_days": 1.0,
+      "max_between_item_days": 2
+    },
+    "by_format": {
+      "main_regular": {
+        "items": 12,
+        "distinct_days": 12,
+        "first": "2023-06-01",
+        "last": "2023-06-30",
+        "inclusive_span_days": 30,
+        "median_between_item_days": 3,
+        "max_between_item_days": 3
+      },
+      "offgrid_live": {
+        "items": 4,
+        "distinct_days": 4,
+        "first": "2023-06-03",
+        "last": "2023-06-14",
+        "inclusive_span_days": 12,
+        "median_between_item_days": 3,
+        "max_between_item_days": 5
+      },
+      "main_short": {
+        "items": 6,
+        "distinct_days": 6,
+        "first": "2023-06-05",
+        "last": "2023-06-18",
+        "inclusive_span_days": 14,
+        "median_between_item_days": 3,
+        "max_between_item_days": 3
+      },
+      "offgrid_short": {
+        "items": 7,
+        "distinct_days": 7,
+        "first": "2023-06-20",
+        "last": "2023-06-29",
+        "inclusive_span_days": 10,
+        "median_between_item_days": 1.5,
+        "max_between_item_days": 2
+      }
+    },
+    "days_with_multiple_known_items": {},
+    "visible_dates_not_an_assumption_of_daily_work": true,
+    "later_retrospective_excluded": 1
+  },
+  "scope": "Official visible main grids plus known accessible playlist-only rows; dates verified individually; current public visibility may differ from publication-time visibility. One hidden playlist item unknown and not included. No proof upload frequency causes views or corresponds to actual recording/editing workload."
+}

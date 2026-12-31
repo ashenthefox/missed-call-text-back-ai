@@ -1,0 +1,7 @@
+# JI3k3cYDZJI — oldest rank27, nominal throughput versus observed collection
+https://www.youtube.com/watch?v=JI3k3cYDZJI — Sep24 2021, native expanded 2,044,307 views. Full direct 84 cues 0:00–10:48, 1,850 mixed whitespace tokens, three pure-marker cues. No AV. Batch2.
+- 0:00–1:10 contrasts scale and frames as retaliation, explicitly identifies prior bee challenge as a claimed success (not independent player outcome proof); sequel opponent action creates new loss.
+- 1:19–2:28 states 36K resources for 1000 mobs, compares three proposed farm output rates and time budgets. Throughput figures are claims, not timed benchmark in this panel. Later switches to collecting mobs, changing quantity being measured.
+- 4:25–4:46 explicitly announces compression of three hours into montage. This is direct editing evidence without AV measurement. 6:23–7:12 actual entity-collision failure and claimed correction, then deadline, no independently verified collected count or title's exact1047.
+- 7:12–8:15 openly calls plan flawed with uncertain participant behavior. At9:08–9:41 participant and narrator report success in obtaining a heart; no exact count or objective scoring evidence. Deceptive invitation and coerced surprise not recommended; use agreed stakes.
+- 9:48–10:48 reversal: protagonist trusts adversary's invitation, apparent incident, ending asks for next episode rather than full resolution. Ashen: compressed low-value work plus explicit genuine setback, measure final object not theoretical output, and preserve agency; no copied scheme or mechanism.

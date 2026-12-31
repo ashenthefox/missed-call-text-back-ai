@@ -1,0 +1,7 @@
+# SekbfaWrMWg — oldest rank23, noncooperative server incident and boundary
+https://www.youtube.com/watch?v=SekbfaWrMWg — Aug26 2021, native expanded 590,219 views. Full direct 73 cues 0:00–8:43, 1,187 mixed whitespace tokens, 12 explicit nonspeech markers. No AV. Batch2.
+- 0:00–0:29 explicitly contrasts organizer's cooperative event with narrator's disruptive intent. Source has abuse of privileges and server interruption; no procedures reproduced, no recommendation.
+- 1:29–2:31 negotiations over permissions and organizer's expressed hesitation distinguish deliberate host authorization from broad consent to outcomes. Permission scopes should be explicit, least privilege, revocable; no evidence that all players consented to disrupted event.
+- 3:02–5:20 organizer tries to stop antics, narrator reports event interruption and unresponsive server; no logs prove cause, duration or exact outage. Several long nonspeech gaps limit this source as dialogue evidence.
+- 5:28–7:18 begins a subsequent event using retained access, multiple reported setbacks, organizer ultimately revokes privileges. 8:12–8:20 organizer ends session, narrator explicitly acknowledges future events planned. Not permanent server takeover or destruction.
+- Ashen: reject actually interrupting third-party infrastructure, use isolated own sandbox with explicit consent, distinguish fictional escalation from real service incident; show stakeholder reactions and meaningful consequence without manufacturing harm. No exploit detail.

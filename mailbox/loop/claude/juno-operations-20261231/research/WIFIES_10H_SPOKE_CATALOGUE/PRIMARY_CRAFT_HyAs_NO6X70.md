@@ -1,0 +1,8 @@
+# HyAs_NO6X70 — oldest rank49, narrative consequences vs concealment
+https://www.youtube.com/watch?v=HyAs_NO6X70 — May12 2023, native expanded 1,249,996 views. Full direct 83 cues 0:00–11:06, 1,907 mixed whitespace tokens, two explicit nonspeech markers; no AV.
+- 0:00–2:21: narrator reveals authorship of apparently unexplained threat to audience but conceals it from peers; proof via participant capture attempts, not spontaneous stock mob behavior.
+- 2:30–5:47: multiple states change due to outside actions and attempted containment; ordinary location evidence and mistaken visual interpretation. Failed first plan requires collaboration. 
+- 5:54–7:17: narrator moves threat and deliberately misdirects other players; explicit manipulation. In original Ashen, fictional concealment only with actor informed consent, direct observer evidence should be retained rather than manufactured.
+- 7:25–8:56: social conflict becomes choice, another participant initially wants to leave an encounter; narrator chooses intervention with acknowledged risk. Specific motivations distinct, do not pressure actors or real players.
+- 9:04–10:34: narrator explicitly acknowledges upsetting people and ruining an important encounter, attempts to remove future sources of harm. Distinct interpersonal consequence rather than mechanical victory. Do not treat regret as repair or proof all events resolved.
+- 10:41–11:06: failure to remove authored threat explicitly admitted and future teaser; ending consequence unresolved. Ashen: actual harmed relationship requires concrete witnessed repair and accountability; future story cannot erase previous event. No source mechanics reproduced.

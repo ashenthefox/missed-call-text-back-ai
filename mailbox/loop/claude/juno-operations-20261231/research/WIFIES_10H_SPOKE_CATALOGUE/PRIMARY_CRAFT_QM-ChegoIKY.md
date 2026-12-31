@@ -1,0 +1,7 @@
+# QM-ChegoIKY — oldest rank26, count metric and unsafe agreement design
+https://www.youtube.com/watch?v=QM-ChegoIKY — Sep14 2021, native expanded 742,536 views. Full direct 91 cues 0:00–12:07, 1,781 mixed whitespace tokens, nine explicit nonspeech markers. No AV. Batch2.
+- 0:00–1:13 contrasts one, hundred and thousand fictional mobs, decomposes plan into estimated capacity/material/work. Exact 1027 title is not proven by opening arithmetic; later reported geometry implies roughly46,656 enclosed blocks for72×72×9, not automatically 63,000 removed without other volumes.
+- 2:40–4:28 assistance, visibility issue and erroneous construction layout force revisions; collaborators contribute and are thanked later. Third parties are misled about objective; not recommended.
+- 5:39–8:21 narrator repeatedly reports entity counter, rising from71 to target threshold, notes lag and missing supply. Counter not established as only bees; no exact1027 per-species confirmed, FPS reported only. Do not infer device benchmark.
+- 9:07–10:19 verbal no-kill/no-trap agreement while hidden plan runs. Consent to the meeting is not consent to undisclosed attack. At 10:27–11:38 limited captions, exclamations and marker gaps; actual final player result not independently established.
+- 11:41 thanks collaborators and describes opponents as good sports afterwards. No claim of pre-agreed safe play proven. Ashen: visible reliable metric, independent type-filtered counting, disclose stakes and participant scope; no recreated mass-mob attack, hidden trap or exploit.

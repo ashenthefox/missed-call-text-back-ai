@@ -1,0 +1,14 @@
+# Native archived Live craft — CoSfNTbKtIk
+https://www.youtube.com/watch?v=CoSfNTbKtIk
+Official creator, exact Jun 14 2023, Unlisted archived Live, native displayed 73,356 views, about 1h50m. Native Show transcript opened 783 ordered positions 0:00–1:50:38, 14,713 mixed whitespace tokens including 1 pure marker. Explicit targeted sample: 169 distinct positions (21.58%), 1 music-keyword row redacted, indexes zero-based half-open [0,55), [407,480), [750,783) plus 29 keyword-selected anchors, deduplicated. No complete manual read, moving AV, raw transcript or music storage.
+
+- 0:35–2:55 creator reports feeling unwell, replaces planned special event with lightweight minigames; specific participant-rotation plan, next genuine finale event Saturday and VidCon departure. 3:18–4:40 proposes bounded stream length, rotates access even after successful game rather than only failures.
+- 57:11–59:06 postpones next planned civilization event to Saturday, openly discusses uncertainty, situational limits and conflicting earlier explanation of technical phenomenon. No mechanism reproduced; all claims creator statements only.
+- 1:00:03–1:01:06 credits collaborator for conceptual development, reports long research document and distinguishes executing experiment from developing theory, admits incomplete exploration; expects audience hypotheses after release. Do not infer underlying document accessible or verified.
+- 1:01:13–1:01:59 gives Jun30 target and undecided premiere option; describes main edit as effectively finished but pickup shots/B-roll still needed, travel deadline Jun18.
+- 1:02:49–1:03:37 explicitly distinguishes first-time Shorts audience from long-form audience: commenters reportedly assume creative-mode staging because only short outcome is shown, whereas long-form will explain context. This identifies a genuine understandable evidence deficit; not causal audience analytics.
+- 1:04:52–1:05:09 admits Bedrock compatibility untested, avoids definite cross-version claim. 1:05:59–1:06:14 names remaining shot list and B-roll work.
+- 1:48:10–1:49:06 reiterates June30 final upload goal, slight finale section and B-roll remaining; remaining daily Shorts may exceed workload and he considers trivia community-post alternative. Not proof cadence helps performance. End cue 1:50:38 truncated; no claim about exact closing outcome.
+
+## Original application
+Treat a "finished" story and a production-complete film as distinct gates. Maintain separate shot list, source verification, final narrative pickup and deadline buffer. A short clip of an anomaly cannot depend on unseen long-form context: include ordinary control, visible rule violation and fair evidence in the short itself; do not promise stronger proof than footage supports. Credit teammates for specific contribution, record what remains untested, separate temporary workflow constraints from factual claims. No copied premise, game exploits, commands or server instructions.

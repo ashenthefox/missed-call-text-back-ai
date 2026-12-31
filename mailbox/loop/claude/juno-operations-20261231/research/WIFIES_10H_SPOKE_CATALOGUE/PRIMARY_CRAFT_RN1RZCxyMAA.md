@@ -1,0 +1,7 @@
+# RN1RZCxyMAA — oldest rank2, modded 100-day promise versus released phase
+https://www.youtube.com/watch?v=RN1RZCxyMAA — Feb20 2021, native expanded 1,411,270 views. Full direct 119 cues 0:00–16:48, 2,511 mixed whitespace tokens, four explicit nonspeech markers. No AV.
+- Introduces 100-day hardcore modded survival and boss defeat as measurable end; initial death before main run followed by explicit restart. Version and mod constraints alter resource expectations; do not assume vanilla.
+- Days1–13: setup, upgrades, resource discovery and mistakes establish escalating prerequisite chain instead of claiming immediate invincibility. Narration alternates day counters, observed attempts and first-person explanations.
+- 9:21–12:16: second equipment set, route search, wrong destinations and wrong dungeons, then needed dungeon reached. Goal dependencies evolve; treasure discovery is not completion of original boss goal.
+- 12:49–13:50: narrator predicts easy material search, then openly reports an hour of unproductive searching. An explicit real-world delay is retained rather than erased; counts and timing are spoken claims, not independent telemetry.
+- 13:54–15:28 caption gap limits dialogue evidence of climax; at 15:28 onward narrator reports victory loot. 16:03–16:19 explicitly says boss defeated on day24, remaining76 days will be streamed and later video promised. This is not a completed 100-day proof. Ashen: deliver bounded phase goal and retain honest status; do not headline an entire timeline from a short opening and late future promise.

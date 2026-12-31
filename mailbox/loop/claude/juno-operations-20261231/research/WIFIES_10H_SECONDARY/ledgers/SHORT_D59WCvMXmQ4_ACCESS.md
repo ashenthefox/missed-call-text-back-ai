@@ -1,0 +1,2 @@
+# Secondary Short D59WCvMXmQ4: source access receipt
+Native Shorts page https://www.youtube.com/shorts/D59WCvMXmQ4; opened public title/description panel. Native May 7, 2023, exact 4,219,641 views, rounded 288K likes, 2,312 visible comment count, no disclosure visible. No transcript control exposed in the inspected public description panel; actual audio and audiovisual content not verified. No alternate paths used to bypass source controls. Packaging only: binary decision question about commonplace practice. No inferable spoken narrative or actual result.

@@ -1,0 +1,7 @@
+# 9wROFLbrkrs — oldest rank15, emergent imbalance and explicit restoration
+https://www.youtube.com/watch?v=9wROFLbrkrs — Jun4 2021 native expanded date. Full direct 155 cues 0:00–19:59, 3,178 mixed whitespace tokens, four pure-marker cues. No AV. Batch2.
+- 0:00–1:57 arctic game scenario; opening anthropological simplification is not an accurate independent historical explanation. Host supplies food/objects and chat decides gifts. Player-written locations are emergent but conditions interventionist.
+- 4:18–7:55 declares relative strengths/awards symbolic material and moves later to day31; not exhaustive observation. 8:05–8:21 after sleep discovers a gifted resource much more powerful than expected. Supply decision changed faction balance beyond intent.
+- 9:55–12:44 competing groups' returns and actual participant choices vary; narrator retrospectively realizes at11:08–11:24 gifted resource distributed via alliance. Distinguish inferred cause from actual resource tracking.
+- 15:47–16:20 facilitator explicitly changes balance again. 16:52–17:23 prior to final battle narrator says server apparently crashed, reports restoration and lag. Source no logs, no procedure, no proof restored state identical.
+- 19:07–19:37 reports event winner, no explicit day100 statement in closing captions. Ashen: backup/recovery and rule-change receipts, test artifact impact on isolated system before using, keep unexpected participant adaptation, never enact uncontrolled server disruption.

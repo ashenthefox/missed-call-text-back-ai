@@ -1,0 +1,7 @@
+# 9I_PPHa6-kE — oldest rank12, scarcity trial with disclosed external interventions
+https://www.youtube.com/watch?v=9I_PPHa6-kE — May14 2021 native expanded date. Full direct 151 cues 0:00–19:51, 3,103 mixed whitespace tokens, five pure-marker rows. No AV. Batch2.
+- 0:00–0:48 changed environment, reportedly 100 players/day horizon and one-minute exclusion after virtual death (distinct from prior episode's rule). Explicit weekly event cadence as creator claim, not growth causal proof.
+- 1:22–5:16 supply gifts and facilitator-created challenges affect available resources; observed election at3:16 and fishing at5:47 provide spontaneous participant choices. Facilitator wishes for more anarchy at5:16, clarifying observer bias.
+- 7:05–13:39 recurring coalition collapse, rebuilds and new attacker strength; repeated uncertainty and revised predictions. 13:39 explicitly went to sleep; subsequent narration summarizes events in absence.
+- 15:21–15:45 admits missed decisive event and asks if recorded, credits participant's recording; direct provenance distinction and cross-POV sourcing rather than omniscient narrative. No AV playback verified by our read.
+- 16:17–16:32 removes world border, changing resource conditions before final contest. Earlier one-minute exclusion allows returning players, no permanent elimination inference. 19:12–19:43 reported opposite faction win/day100. Ashen: use rule-change receipt, clearly flag POV gaps, let choices and outcomes emerge within consented task rather than manufacture conflict.

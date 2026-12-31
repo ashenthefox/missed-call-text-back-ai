@@ -1,0 +1,2 @@
+# Secondary Short ps4teFq6f2o: source access receipt
+Native Shorts page https://www.youtube.com/shorts/ps4teFq6f2o; opened public title/description panel. Native May 14, 2023, exact 1,005,982 views, rounded 62K likes, 758 visible comment count, auto-dubbed disclosure visible. No transcript control exposed in inspected public description panel; actual audio and audiovisual content not verified. No alternate paths used to bypass source controls. Packaging only: practical method comparison; criteria and proof not verified. No inferable spoken narrative or actual result.

@@ -1,0 +1,7 @@
+# OgV5OSDbzm8 — oldest rank14, independent perspective fills narrator gap
+https://www.youtube.com/watch?v=OgV5OSDbzm8 — May28 2021 native expanded date. Full direct 137 cues 0:00–19:54, 2,659 mixed whitespace tokens, 11 pure-marker cues. No AV. Batch2.
+- 0:00–2:50 confirms authored terrain simulation and direct host gifts/preferences. Described world beauty not proof of dramatic visuals from captions.
+- 5:03–6:14 one faction disappears without narrator knowing why, later distracted by own game; does not establish complete observation. 7:20–8:16 supports disadvantaged faction with artifact, discloses sleep.
+- 8:16–12:28 explicitly credits player recording what happened while narrator slept; spoken narration claims betrayal/civil war across long music-labeled/caption-sparse intervals. No AV read, no music inference, no claim independent participant intent beyond reported. Strong cross-POV credit/coverage lesson.
+- 13:43–16:30 faction labels confused then corrected, same named island changes occupants repeatedly; narrator tracks control by recognizable place and updated allegiance, not merely battle result.
+- 16:48–19:38 final three-stage duel, first two results one each, third winner reported; ends day100. This is narrow contest result, not objective global skill rank. Ashen: credit actual independent evidence, label unobserved scene and avoid over-reading music gaps; build stable environmental anchors and mutually agreed outcomes.

@@ -1,0 +1,8 @@
+# 24ngvf5mPdM — oldest rank7, bounded simulation and failed world state
+https://www.youtube.com/watch?v=24ngvf5mPdM — Apr3 2021 from native expanded date. Full direct read 193 cues 0:00–24:58, 3,270 mixed whitespace tokens, nine explicit nonspeech markers. No AV.
+- 0:00–1:01 declares a game-world destruction objective within 100 days, not commitment to spend exactly 100 days; opening subscription interruption is era convention, not recommended for serious Ashen first minute. Entire test explicitly modded and fictional.
+- 3:02–5:50 several virtual deaths/resource retrievals and corrected resource search; 8:47–11:46 unexpected world hazard delays goal. He admits uncertainty rather than knowing the environment immediately.
+- 12:09–14:52 environmental change interrupts expedition; returns to find selected area altered and one NPC survives. Actual extent not measured.
+- 15:17–16:37 spends six game days pursuing unavailable mod dependency, acknowledges missing it and abandons idea. This is a strong narrative model for ruling out a plausible cause rather than inventing a technical success.
+- 20:01–20:25 real-life power outage coincides with in-game save corruption; explicitly unsure causal relation, recovered via backup and changed world. Do not infer game caused power loss. 22:30–23:50 game stalls and participant chat advises stop; not proof of real computer damage.
+- 24:19–24:34 reports the objective achieved after 28 days; no global destruction metric, map coverage or technically verified success. Ashen: establish bounded area and real success criterion, acknowledge backup/restoration and stop safely; no destructive procedures or source premise replication.

@@ -1,0 +1,7 @@
+# NUT2_1P5Ytw — oldest rank16, recording omission and genuine opt-out
+https://www.youtube.com/watch?v=NUT2_1P5Ytw — Jun11 2021 native expanded date. Full direct 151 cues 0:00–19:52, 3,315 mixed whitespace tokens, one pure-marker cue. No AV. Batch2.
+- 0:00–1:04 explicitly altered floating terrain/resources. Host ranks aesthetics and gives artifacts; at4:02–4:49 audience vote determines chosen faction and reward, not objective performance measure. Other participants retain strategic agency.
+- 6:41–8:11 narrator initially mistaken about alliances and revises when participants engage. Environment changes consequences of errors. Preserve uncertainty and correction rather than asserting prior omniscience.
+- 9:54–10:26 explicitly forgot to record battle, summarizes reported outcome. 10:41–10:57 after sleep says apparently another major battle occurred. Distinguish raw POV, recap and hearsay; exact independent witnesses not provided for both gaps.
+- 15:45–17:40 participant setbacks and additional host support, asks to defer immediate contest to organized final. Facilitator role must be documented, no natural-control claim.
+- 18:52–19:24 major participant must leave online session; narrator acknowledges availability affected outcome, then reports rival faction won. Real person's decision to leave is valid; do not force retention for story. No exact day100 utterance in final captions. Ashen: agree availability and optional departure, show actual limitation, do not stage replacement to pretend continuous engagement.

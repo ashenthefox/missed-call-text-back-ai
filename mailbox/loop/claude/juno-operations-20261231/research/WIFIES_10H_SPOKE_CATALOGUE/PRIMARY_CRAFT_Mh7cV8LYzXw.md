@@ -1,0 +1,7 @@
+# Mh7cV8LYzXw — oldest rank25, promised count versus self-inflicted loss
+https://www.youtube.com/watch?v=Mh7cV8LYzXw — Sep7 2021, native expanded 611,555 views. Full direct 89 cues 0:00–11:17, 1,589 mixed whitespace tokens, nine explicit nonspeech markers. No AV. Batch2.
+- 0:00–0:32 links prior failed peace and announces five-player target, foreshadows own base loss due to greed. Great hunter title is subjective, not proven.
+- 0:47–2:15 first attack explicitly fails, next limited gain after an opponent logs off; not full objective completion. Other players' voluntary actions matter even when unwanted.
+- 2:38–4:35 allies repeatedly misidentify one another and retreat due to mismatched resources. Clear example of an apparent technical advantage creating actual coordination cost. No combat procedures reproduced.
+- 5:07–8:05 targeted player escapes, some items taken, ally loses a heart; narrator does not equate resource gain with unqualified success. 8:05–8:43 ally sells base location to recover resource, protagonist rejects further loss imposed by another, chooses self-destruction in game.
+- 9:41–10:42 farewell, contract and reactions suggest emotional value of home and competing desires for control; no reconciliation of promised five-player count nor proof of superiority. Ashen: make earlier repeated place valuable before irreversible decision, use transparent count ledger and consent; do not copy source coercion or destruction.

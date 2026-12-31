@@ -1,0 +1,5 @@
+video_id	exact_native_date	format	visibility	native_panel_cues	first	last	mixed_whitespace_tokens	pure_marker_rows	read_scope
+hJma4lwUfAU	2023-06-03	archived Live	Unlisted	880	0:01	1:57:42	17175	15	all ordered positions reviewed; detected lyrical lines excluded from analysis; no AV or raw transcript storage
+7hd-gO5fWEU	2023-06-08	archived Live	Unlisted	787	0:01	1:47:09	15861	4	all ordered positions reviewed; 2 music-keyword rows omitted from study output; no AV or raw transcript storage
+Jsj7sT_HU08	2023-06-11	archived Live	Unlisted	1276	0:01	2:54:04	25551	2	354 distinct ordered positions directly body-reviewed (27.74%); targeted windows and deduplicated keyword anchors; no full manual read, AV or raw transcript storage
+CoSfNTbKtIk	2023-06-14	archived Live	Unlisted	783	0:00	1:50:38	14713	1	169 distinct ordered positions directly body-reviewed (21.58%); 1 music-keyword row omitted; no full manual read, AV or raw transcript storage

@@ -1,0 +1,8 @@
+# U1xgiTmG8rg — oldest rank51, unfair obstacle counterexample
+https://www.youtube.com/watch?v=U1xgiTmG8rg — Jun2 2023, 456,528 expanded native views. Full direct 86 native cues 0:00–10:49, 1,946 mixed whitespace tokens, five explicit nonspeech. No AV.
+- 0:00–1:43: explicitly authored nonstock resources and planned surprise for other creator. Ordinary hiding, timing and resource complication disrupt plan. Do not reproduce exploit or manipulate real creators.
+- 1:51–3:53: collaborator has distinct building role; actual obstacle is hand-authored, non-stock. Actor knowledge deliberately withheld.
+- 4:17–6:03: narrator tells participants maze goal and apparent exit; multiple player attempts and failed containment. At6:10 explicitly says no exit on a trial, recasts after frustration; 7:14 repeats absence. This is not fair challenge evidence; initial task impossible by construction.
+- 7:23–8:54: narrator admits attempts to conceal earlier behavior and avoid penalties; peers surface conflicting account. Serious Ashen: consent, real independent participant agency, never delete or fake contradictory evidence, don't present hidden constraint as fair test.
+- 9:03–10:10: participant asks directly whether exit exists, narrator answer and later change create contradictory goal state. A genuine solvable path and fixed test version must precede evaluation; participant may stop a trial.
+- 10:17–10:49: unresolved broader story and later episode cadence promise. No controlled stock-game or successful general maze claim. Transfer honest mechanism scope; never replicate source prank or coercion.
