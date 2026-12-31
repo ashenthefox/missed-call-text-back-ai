@@ -1,0 +1,361 @@
+{
+  "scope": "Exact selected sources plus explicitly derived non-runtime controller reference; SHA256 over copied bytes.",
+  "files": {
+    "core/CREATIVE_BRAIN/ashen_native_visual_gate_v2.py": {
+      "sha256": "2bc2e7e6276650c726fd85e307e6b87ae5e96831b55698ebf5757081d434e800",
+      "bytes": 21840,
+      "source": "RECOVERED_30DEC/INTEGRATED_ASHEN_ENGINE/JUNO_V10_4/CREATIVE_BRAIN/ashen_native_visual_gate_v2.py",
+      "exact_source": true
+    },
+    "core/CREATIVE_BRAIN/ashen_craft_context.py": {
+      "sha256": "594118e6377e56a6e980422faab09b002c2b059757bffdc5605a28bd4c04e212",
+      "bytes": 9348,
+      "source": "RECOVERED_30DEC/INTEGRATED_ASHEN_ENGINE/JUNO_V10_4/CREATIVE_BRAIN/ashen_craft_context.py",
+      "exact_source": true
+    },
+    "core/CREATIVE_BRAIN/ashen_scene_context.py": {
+      "sha256": "74ccd07759dc7b43d41b1ae21118709e26a5221854879fd07b995a91dfdb3f4d",
+      "bytes": 1296,
+      "source": "RECOVERED_30DEC/INTEGRATED_ASHEN_ENGINE/JUNO_V10_4/CREATIVE_BRAIN/ashen_scene_context.py",
+      "exact_source": true
+    },
+    "core/CREATIVE_BRAIN/ashen_evidence_context.py": {
+      "sha256": "e21eed6b369b3c761b3df2b271564a8ac46c82bbd193e39463b531d511b6fa32",
+      "bytes": 8075,
+      "source": "RECOVERED_30DEC/INTEGRATED_ASHEN_ENGINE/JUNO_V10_4/CREATIVE_BRAIN/ashen_evidence_context.py",
+      "exact_source": true
+    },
+    "core/CREATIVE_BRAIN/ashen_latest_script_context.py": {
+      "sha256": "b245f9c4c0b10ecc4517d4dc2a659e7acd426278d6ee97a3c500c65058e51178",
+      "bytes": 6448,
+      "source": "RECOVERED_30DEC/INTEGRATED_ASHEN_ENGINE/JUNO_V10_4/CREATIVE_BRAIN/ashen_latest_script_context.py",
+      "exact_source": true
+    },
+    "core/CREATIVE_BRAIN/ashen_production_ledger_context.py": {
+      "sha256": "8fb9d424c61a28b7fa2b2f70c985f7f84de2f8be2aae2b3a80befd1ad85d59eb",
+      "bytes": 4329,
+      "source": "RECOVERED_30DEC/INTEGRATED_ASHEN_ENGINE/JUNO_V10_4/CREATIVE_BRAIN/ashen_production_ledger_context.py",
+      "exact_source": true
+    },
+    "core/CREATIVE_BRAIN/cinematic_camera.py": {
+      "sha256": "e022d222a1104ea252cc87ded9273f453d2d422bdb69e9c3bf45d23b41589bdd",
+      "bytes": 4300,
+      "source": "RECOVERED_30DEC/INTEGRATED_ASHEN_ENGINE/JUNO_V10_4/CREATIVE_BRAIN/cinematic_camera.py",
+      "exact_source": true
+    },
+    "core/CREATIVE_BRAIN/fast_filmkit_render.py": {
+      "sha256": "fb62d3ff334189bd33a52e52d1175664f3bd0063351cada03691121f0e663f0e",
+      "bytes": 6580,
+      "source": "RECOVERED_30DEC/INTEGRATED_ASHEN_ENGINE/JUNO_V10_4/CREATIVE_BRAIN/fast_filmkit_render.py",
+      "exact_source": true
+    },
+    "core/CREATIVE_BRAIN/test_cinematic_camera.py": {
+      "sha256": "363980f6b77e607fd424982b8647dfcb9a3517069f08d6870ee826e6cf9bbffe",
+      "bytes": 1501,
+      "source": "RECOVERED_30DEC/INTEGRATED_ASHEN_ENGINE/JUNO_V10_4/CREATIVE_BRAIN/test_cinematic_camera.py",
+      "exact_source": true
+    },
+    "core/CREATIVE_BRAIN/test_fast_filmkit_render.py": {
+      "sha256": "018dde477fd1f03b6dffbeae2a16cddf4648dcd67aa520d2bfbbd5544b9ac804",
+      "bytes": 2398,
+      "source": "RECOVERED_30DEC/INTEGRATED_ASHEN_ENGINE/JUNO_V10_4/CREATIVE_BRAIN/test_fast_filmkit_render.py",
+      "exact_source": true
+    },
+    "core/tests/test_ashen_native_visual_gate_v2.py": {
+      "sha256": "2c2638bc8abe74db84242a9547dd86b14942a6c9d054b1a4c3b4430a8ac5f6f1",
+      "bytes": 12683,
+      "source": "RECOVERED_30DEC/INTEGRATED_ASHEN_ENGINE/JUNO_V10_4/tests/test_ashen_native_visual_gate_v2.py",
+      "exact_source": true
+    },
+    "core/tests/test_ashen_scene_cold_read.py": {
+      "sha256": "ec4b4947b052d186f4536e75a5c56351a38160483cd6935aa2068fcab78ae769",
+      "bytes": 2232,
+      "source": "RECOVERED_30DEC/INTEGRATED_ASHEN_ENGINE/JUNO_V10_4/tests/test_ashen_scene_cold_read.py",
+      "exact_source": true
+    },
+    "core/tests/test_ashen_evidence_branch.py": {
+      "sha256": "1448300ee709ba4333cf0cc78410b2d84d2cfabc74fb5ba7ce537ed90d5861a1",
+      "bytes": 2491,
+      "source": "RECOVERED_30DEC/INTEGRATED_ASHEN_ENGINE/JUNO_V10_4/tests/test_ashen_evidence_branch.py",
+      "exact_source": true
+    },
+    "core/tests/test_ashen_production_ledger.py": {
+      "sha256": "46390293dde591ab905e3f4f70e35413471640f83d8578e75651a98a0fdbbc67",
+      "bytes": 1935,
+      "source": "RECOVERED_30DEC/INTEGRATED_ASHEN_ENGINE/JUNO_V10_4/tests/test_ashen_production_ledger.py",
+      "exact_source": true
+    },
+    "core/tests/test_ashen_broad_craft.py": {
+      "sha256": "4726e822bb1f564e72b3647891220607f103b093726c823d5fb63af705486141",
+      "bytes": 7266,
+      "source": "RECOVERED_30DEC/INTEGRATED_ASHEN_ENGINE/JUNO_V10_4/tests/test_ashen_broad_craft.py",
+      "exact_source": true
+    },
+    "core/tests/test_ashen_latest_script_context.py": {
+      "sha256": "aff2446a874d8b3ccdc52b645cdf79202dad200ba421d5db60effc9459b26417",
+      "bytes": 1756,
+      "source": "RECOVERED_30DEC/INTEGRATED_ASHEN_ENGINE/JUNO_V10_4/tests/test_ashen_latest_script_context.py",
+      "exact_source": true
+    },
+    "core/JUNO_V10_4_PUBLIC_REFERENCE.py": {
+      "bytes": 183604,
+      "sha256": "19bfe640a1d3f6c95d9fe1dbc0e5017ca75982951b403dfeaa225fd3d0364565",
+      "source_template_sha256": "5bd1279f56660ae4398e0a3988fe91a8e25d225ef57e47b3a53b94d00fe6c136",
+      "exact_source": false,
+      "restriction": "Private contract removed, owner payload placeholder remains; reference only."
+    },
+    "ASHEN_JUNO_CONTINUATION_BRIDGE_V7/verify_context_v7.py": {
+      "sha256": "59ef23c297134c9348e0099ca52495e465bc55814abf01189ad7909cfc0498d6",
+      "bytes": 15548,
+      "source": "ASHEN_JUNO_CONTINUATION_BRIDGE_V7/verify_context_v7.py",
+      "exact_source": true
+    },
+    "ASHEN_JUNO_CONTINUATION_BRIDGE_V7/test_verify_context_v7.py": {
+      "sha256": "6d72042abc397044fbf145aabf37154a7d4f31aa67852034daa072ddc73fd03a",
+      "bytes": 6559,
+      "source": "ASHEN_JUNO_CONTINUATION_BRIDGE_V7/test_verify_context_v7.py",
+      "exact_source": true
+    },
+    "ASHEN_JUNO_CONTINUATION_BRIDGE_V7/restore_proof_v7.py": {
+      "sha256": "433a2ae12d1995ee06d5f360b454d62337684f3db6d94d5f7c452c94308091fe",
+      "bytes": 5145,
+      "source": "ASHEN_JUNO_CONTINUATION_BRIDGE_V7/restore_proof_v7.py",
+      "exact_source": true
+    },
+    "ASHEN_JUNO_CONTINUATION_BRIDGE_V7/CONTEXT_MANIFEST_V7.json": {
+      "sha256": "1f2f32ff7384abb2b8d4e58219f90ac4f5f63eea952956ffe351597239d20617",
+      "bytes": 52037,
+      "source": "ASHEN_JUNO_CONTINUATION_BRIDGE_V7/CONTEXT_MANIFEST_V7.json",
+      "exact_source": true
+    },
+    "ASHEN_JUNO_CONTINUATION_BRIDGE_V7/README_PRIVATE_V7.md": {
+      "sha256": "3e14542009068017399a2fb565ae2a4ec9caf0aafd5d4aae1904db3b56752d85",
+      "bytes": 854,
+      "source": "ASHEN_JUNO_CONTINUATION_BRIDGE_V7/README_PRIVATE_V7.md",
+      "exact_source": true
+    },
+    "ASHEN_JUNO_CONTINUATION_BRIDGE_V7/RUN_PRIVATE_CONTEXT_V7.cmd": {
+      "sha256": "5ade9f2ef2e05f068cfe68db5f4b6c08fe4a80e37d94506be1aacc6375f67218",
+      "bytes": 1501,
+      "source": "ASHEN_JUNO_CONTINUATION_BRIDGE_V7/RUN_PRIVATE_CONTEXT_V7.cmd",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/build_native_capture_queue.py": {
+      "sha256": "c049c3f39790e780b0f9ffaf75a2036bfb59dbfee5f81dcea7ade89a67ab9252",
+      "bytes": 6020,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/build_native_capture_queue.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/capture_evidence_chain.py": {
+      "sha256": "80e3eee26a569d461b165366874ed1c0f56c2fc5af093eff69f6d20e4f554e55",
+      "bytes": 3277,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/capture_evidence_chain.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/test_capture_evidence_chain.py": {
+      "sha256": "b8ab1a76688d7e4c9d7122f6c1fa734d051cd82e53378fc8ef67675f0ccb042a",
+      "bytes": 1812,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/test_capture_evidence_chain.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/paired_capture_candidate_gate.py": {
+      "sha256": "1750079a878b49bb3a957b1bbd4fb466dbdfabb9cf852a431c3b86af93268968",
+      "bytes": 2971,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/paired_capture_candidate_gate.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/test_paired_capture_candidate_gate.py": {
+      "sha256": "b451e1d96aff70d29fee4b18eaffdc16aac20cc947a9d0be85eddd1691b57ae5",
+      "bytes": 2762,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/test_paired_capture_candidate_gate.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/validate_shot_media_ledger.py": {
+      "sha256": "a2af37ebfcbdca81e3cb52e4596a3c741ec2dbf338373357ebe7ed31994be0e0",
+      "bytes": 2930,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/validate_shot_media_ledger.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/validate_slate.py": {
+      "sha256": "90793fbc44a7bd7388ac39fb8e0081b2d28a572a2e574f90e3c5bb0e1ad77e69",
+      "bytes": 2504,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/validate_slate.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/validate_thumbnail_contract.py": {
+      "sha256": "1fdcb641f32665487987f9d473328c7539a0573ef83c3124f2f11578a5a646c8",
+      "bytes": 2097,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/validate_thumbnail_contract.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/verify_campaign_stage_scope.py": {
+      "sha256": "5b519ae46ae7c23648783741edcaa62293ef7243aa4141584e3f6774a6748e29",
+      "bytes": 4410,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/verify_campaign_stage_scope.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/verify_campaign_variant_scope_v2.py": {
+      "sha256": "70010d191ade89f18f11cdd6963c03201ba9c9acf70b062f6ce8ec4c20d62683",
+      "bytes": 4093,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/verify_campaign_variant_scope_v2.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/verify_campaign_variant_scope_v3.py": {
+      "sha256": "c675aa0ac1784ad53d07e118f69e9a70770f94bce0fff99783b1976d6d0a6a62",
+      "bytes": 4217,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/verify_campaign_variant_scope_v3.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/verify_campaign_variant_scope_v4.py": {
+      "sha256": "ec1a7787e875778ce86e243dc7198f9d96dfe3a8410ed3ab3f3034ee8aff2f9e",
+      "bytes": 4220,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/verify_campaign_variant_scope_v4.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/verify_campaign_variant_scope_v5.py": {
+      "sha256": "05a41d50436977b5ba41c3b510c6eab293feb2e578b9e5f0ddbef72700eec741",
+      "bytes": 4222,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/verify_campaign_variant_scope_v5.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/verify_campaign_variant_scope_v6.py": {
+      "sha256": "d9bb6632f081011678caa5f28be964fe4ad266e770c0d3606908c8caf357e002",
+      "bytes": 4228,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/verify_campaign_variant_scope_v6.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/verify_campaign_supplemental_base_scope_v7.py": {
+      "sha256": "82172ff739eb188cfd9c6d53f5387e448c69a60347b577232e20ed9fda5cccd6",
+      "bytes": 5588,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/verify_campaign_supplemental_base_scope_v7.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/verify_campaign_axis_pair_scope_v8.py": {
+      "sha256": "44b81386b800060945b70339129b1bfae9a36d0828d54554b01240d617dd9c97",
+      "bytes": 5594,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/verify_campaign_axis_pair_scope_v8.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/verify_campaign_boundary_pair_scope_v9.py": {
+      "sha256": "a456a34ad0954d01d247dcbdeb2ad711c73abfcf9672ee1ee8f8d8e81a10c331",
+      "bytes": 5988,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/verify_campaign_boundary_pair_scope_v9.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_lerp_axis_falsification/AxisLerpProbe.java": {
+      "sha256": "91131bad8154cbc786814ff74fa0d7b31c44459631d7df70e7e14d89aeb9b362",
+      "bytes": 8209,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_lerp_axis_falsification/AxisLerpProbe.java",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_lerp_axis_falsification/JaggedNoiseProbe.java": {
+      "sha256": "938367ee3b12809a9a58150a6fe45fc0e2d461c055e784e92904df25ba3b35a1",
+      "bytes": 6526,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_lerp_axis_falsification/JaggedNoiseProbe.java",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_lerp_axis_falsification/OperandChainProbe.java": {
+      "sha256": "9e98c6d6af4bd09c392b55fda2b85843db462bb7cabf211210038141c3e39d0f",
+      "bytes": 4747,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_lerp_axis_falsification/OperandChainProbe.java",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_lerp_axis_falsification/verify_axis_lerp.py": {
+      "sha256": "6aac97556491a1ff4152003a1a68c90799dec321b3fce3bd54c48dfbee70a035",
+      "bytes": 8319,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_lerp_axis_falsification/verify_axis_lerp.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_lerp_axis_falsification/root_axis_falsification_recheck.py": {
+      "sha256": "db24aa0bb094a99dbe8089fe139334d60cb6ef857dc282153bfa4fb4c65bb95e",
+      "bytes": 3997,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_lerp_axis_falsification/root_axis_falsification_recheck.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_lerp_axis_falsification/ROOT_THREE_GRID_RESULT_UNION_RECEIPT.json": {
+      "sha256": "6510f1584a18c43f29f57b51e1b192b38479574b6c0a2a9d2b475b358ac47120",
+      "bytes": 664,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_lerp_axis_falsification/ROOT_THREE_GRID_RESULT_UNION_RECEIPT.json",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_axis_higher_level_bridge/AxisHigherLevelProbe.java": {
+      "sha256": "967d63b7f806820709c40111d49261a73af9f47f7c8f93fa21f27d094f122867",
+      "bytes": 8767,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_axis_higher_level_bridge/AxisHigherLevelProbe.java",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_axis_higher_level_bridge/JaggedNoiseProbe.java": {
+      "sha256": "938367ee3b12809a9a58150a6fe45fc0e2d461c055e784e92904df25ba3b35a1",
+      "bytes": 6526,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_axis_higher_level_bridge/JaggedNoiseProbe.java",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_axis_higher_level_bridge/OperandChainProbe.java": {
+      "sha256": "9e98c6d6af4bd09c392b55fda2b85843db462bb7cabf211210038141c3e39d0f",
+      "bytes": 4747,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_axis_higher_level_bridge/OperandChainProbe.java",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_axis_higher_level_bridge/verify_axis_bridge.py": {
+      "sha256": "79b2844245318d92ca837d42d40bfb8e9bc3d59a673832039b508b73ab4a1e1c",
+      "bytes": 3879,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_axis_higher_level_bridge/verify_axis_bridge.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_axis_higher_level_bridge/root_axis_higher_level_recheck.py": {
+      "sha256": "dcbd0b97eb4772c271029248fa2a12f57719c8097ceecb064de9abc09baa98b6",
+      "bytes": 3293,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_axis_higher_level_bridge/root_axis_higher_level_recheck.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_axis_higher_level_bridge/PLAN.tsv": {
+      "sha256": "d1db3b04e407a6c2f03749eb3e05c0aed047f94ce334312efb95cb3c2fb170fc",
+      "bytes": 529,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_axis_higher_level_bridge/PLAN.tsv",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_axis_higher_level_bridge/ROOT_AXIS_HIGHER_LEVEL_RECHECK.json": {
+      "sha256": "7f7a063056aad0ddfb57964e5a02daa7dfef4cdfb40e855faa3ce41d1d6a28ec",
+      "bytes": 1044,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/03_WORK/NATIVE_TECHNICAL/modern_axis_higher_level_bridge/ROOT_AXIS_HIGHER_LEVEL_RECHECK.json",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/05_EVIDENCE_VISUALS/render_modern_axis_falsification_phone.py": {
+      "sha256": "d090ab83f2e60525af07949c164d9d62dcc555286f6e3d5d77faa827f0a4af52",
+      "bytes": 2748,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/05_EVIDENCE_VISUALS/render_modern_axis_falsification_phone.py",
+      "exact_source": true
+    },
+    "ASHEN_FARLANDS_PREPRODUCTION/05_EVIDENCE_VISUALS/render_modern_axis_higher_level_bridge_phone.py": {
+      "sha256": "03a423187aeaa27fde0badbfce461754914f080a0df3615cda416a90c8be61d0",
+      "bytes": 2529,
+      "source": "ASHEN_FARLANDS_PREPRODUCTION/05_EVIDENCE_VISUALS/render_modern_axis_higher_level_bridge_phone.py",
+      "exact_source": true
+    },
+    "recovery_r24/INDEX_VERIFICATION_RECEIPT.json": {
+      "sha256": "1eeaa464f102c74e127d774ef6671e34b66192e92843a3babaf1cd299a58e442",
+      "bytes": 198,
+      "source": "RECOVERED_30DEC/ASHEN_ROLLING_RECOVERY_INDEX_30DEC_R24/INDEX_VERIFICATION_RECEIPT.json",
+      "exact_source": true
+    },
+    "recovery_r24/README.md": {
+      "sha256": "a5d6a10c6d2437c472043cf350bbf845cba5c814d347041f9c3298755f887190",
+      "bytes": 1199,
+      "source": "RECOVERED_30DEC/ASHEN_ROLLING_RECOVERY_INDEX_30DEC_R24/README.md",
+      "exact_source": true
+    },
+    "recovery_r24/restore_rolling.py": {
+      "sha256": "02600bc34d39d12ce7a8755f4eacd8ed48b3c311f217bb4917a1690cc2e20cc8",
+      "bytes": 13080,
+      "source": "RECOVERED_30DEC/ASHEN_ROLLING_RECOVERY_INDEX_30DEC_R24/restore_rolling.py",
+      "exact_source": true
+    },
+    "recovery_r24/TEST_INDEX.py": {
+      "sha256": "6da3fd66cb8524830df0298fb530f78e16c54e5c324c3f3168684c602faab4e4",
+      "bytes": 1505,
+      "source": "RECOVERED_30DEC/ASHEN_ROLLING_RECOVERY_INDEX_30DEC_R24/TEST_INDEX.py",
+      "exact_source": true
+    }
+  },
+  "excluded": []
+}

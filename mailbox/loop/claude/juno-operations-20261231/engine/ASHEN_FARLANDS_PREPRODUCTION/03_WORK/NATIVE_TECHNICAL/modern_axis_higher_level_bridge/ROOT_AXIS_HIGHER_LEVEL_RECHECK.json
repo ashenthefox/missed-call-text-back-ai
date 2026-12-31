@@ -1,0 +1,26 @@
+{
+  "source_receipt_sha256": "9ff6d026d4cf1b9bc85ef33931df587ec0f241492691bd22b48a32dbf085e2a0",
+  "actual_raw_array_checks": 96,
+  "actual_raw_bytes": 9547776,
+  "paired_anchor_count": 12,
+  "all_density_width1_width16_arrays_identical": true,
+  "all_base_and_initial_fill_anchor_arrays_identical": true,
+  "finite_controls_exact_toggle_raw_arrays": [
+    "-123456789_2800000_-2800000",
+    "87654321_-2800000_0",
+    "17_0_0"
+  ],
+  "selected_nonfinite_cases_zero_solid_initial_chunk": [
+    "-98765_2850000_0",
+    "17_2850000_0",
+    "-123456789_-2900000_-2900000",
+    "-123456789_2850000_-4",
+    "87654321_-2900000_2900000",
+    "-123456789_2900000_-4",
+    "-123456789_-2950000_0",
+    "-123456789_2900000_0",
+    "-123456789_-2950000_2950000"
+  ],
+  "both_toggle_control_off_all_finite_and_positive_solid": true,
+  "scope": "Independent raw actual pure native higher-density/initial ProtoChunk fill and base-column association within exact selected anchors, no universal necessity/sufficiency, surface/carver/FULL or actual client."
+}
