@@ -1,0 +1,999 @@
+{
+  "scope": "Bounded actual native sampleAndLerp/scalar and decomposed native helper invocations plus independently reconstructed binary32 operands. No patched game, live runtime stack instrumentation, world/server/client/FULL, universal claim. In exact finite-fade exceptions the first nonfinite operation in reconstructed bytecode path is final Z lerp multiplication, actual independently invoked native helper returns same infinity.",
+  "official_server_sha256": "18d6ad2986227ea55eb18f8ee6929999a4c48c0bbd623c36af3d2f64d3180e4a",
+  "source_bytecode_receipt_sha256": "c5583aecff7d6337aa2f50b4bb163ef6708d7b2ebb6bd0da557e88a0eb635ea7",
+  "prior_heldout_receipt_sha256": "fbdca62e7778cbcffc88ca0e755fd1a0c61ed458ba05f0b3d66170a7fc2843db",
+  "prior_native_log_sha256": "2c0ccfb4587d9701a41a3b1d588892d0d8e0b51ea08fff9e4351b097ed27d242",
+  "native_log_sha256": "68552ceae838a14c51e346c6ae0f1763dcb7a7e4c49c438a479f1964ad326e51",
+  "native_layer_cases": 84,
+  "native_actual_corner_calls": 672,
+  "native_actual_lerp_calls": 588,
+  "native_fade_axes": 252,
+  "finite_fade_exception_count": 24,
+  "finite_fade_exception_positive_infinity": 13,
+  "finite_fade_exception_negative_infinity": 11,
+  "classification_counts": {
+    "all_fades_finite=True,scalar_finite=False": 24,
+    "all_fades_finite=False,scalar_finite=False": 12,
+    "all_fades_finite=True,scalar_finite=True": 48
+  },
+  "finite_fade_exception_min_abs_exact_double_product": 4.942157997880271e+42,
+  "finite_fade_exception_max_abs_exact_double_product": 3.388432988688565e+45,
+  "float32_max": 3.4028234663852886e+38,
+  "exceptions": [
+    {
+      "seed": -1,
+      "x": -4,
+      "z": -2900000,
+      "layer": 30,
+      "native_fade_z_bits": "fe8e6756",
+      "fade_z": -9.464346313255653e+37,
+      "lower_xy_native": 17813018.0,
+      "upper_xy_native": 2363303.25,
+      "finite_delta": -15449715.0,
+      "mirror_float_product_bits": "7f800000",
+      "finite_double_product": 1.4622145320110056e+45,
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": -1,
+      "x": -4,
+      "z": -2850000,
+      "layer": 31,
+      "native_fade_z_bits": "feb1b55c",
+      "fade_z": -1.1810751348350422e+38,
+      "lower_xy_native": 10666.935546875,
+      "upper_xy_native": -28678728.0,
+      "finite_delta": -28689394.0,
+      "mirror_float_product_bits": "7f800000",
+      "finite_double_product": 3.388432988688565e+45,
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": -1,
+      "x": -4,
+      "z": 2850000,
+      "layer": 31,
+      "native_fade_z_bits": "7eb1b801",
+      "fade_z": 1.1811437907915506e+38,
+      "lower_xy_native": 31174.068359375,
+      "upper_xy_native": -10668.068359375,
+      "finite_delta": -41842.13671875,
+      "mirror_float_product_bits": "ff800000",
+      "finite_double_product": -4.942157997880271e+42,
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": -1,
+      "x": -4,
+      "z": 2900000,
+      "layer": 30,
+      "native_fade_z_bits": "7e8e69d7",
+      "fade_z": 9.46499636448345e+37,
+      "lower_xy_native": -20559606.0,
+      "upper_xy_native": -17813260.0,
+      "finite_delta": 2746346.0,
+      "mirror_float_product_bits": "7f800000",
+      "finite_double_product": 2.5994154905613664e+44,
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": -1,
+      "x": 0,
+      "z": -2900000,
+      "layer": 30,
+      "native_fade_z_bits": "fe8e6756",
+      "fade_z": -9.464346313255653e+37,
+      "lower_xy_native": -22148516.0,
+      "upper_xy_native": 641038.75,
+      "finite_delta": 22789554.0,
+      "mirror_float_product_bits": "ff800000",
+      "finite_double_product": -2.156882313806406e+45,
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": -1,
+      "x": 0,
+      "z": -2850000,
+      "layer": 31,
+      "native_fade_z_bits": "feb1b55c",
+      "fade_z": -1.1810751348350422e+38,
+      "lower_xy_native": 15676527.0,
+      "upper_xy_native": 4286112.0,
+      "finite_delta": -11390415.0,
+      "mirror_float_product_bits": "7f800000",
+      "finite_double_product": 1.3452935931952088e+45,
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": -1,
+      "x": 0,
+      "z": 2850000,
+      "layer": 31,
+      "native_fade_z_bits": "7eb1b801",
+      "fade_z": 1.1811437907915506e+38,
+      "lower_xy_native": -7333158.0,
+      "upper_xy_native": -15676710.0,
+      "finite_delta": -8343552.0,
+      "mirror_float_product_bits": "ff800000",
+      "finite_double_product": -9.854934637946424e+44,
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": -1,
+      "x": 0,
+      "z": 2900000,
+      "layer": 30,
+      "native_fade_z_bits": "7e8e69d7",
+      "fade_z": 9.46499636448345e+37,
+      "lower_xy_native": -2363335.25,
+      "upper_xy_native": 22148820.0,
+      "finite_delta": 24512156.0,
+      "mirror_float_product_bits": "7f800000",
+      "finite_double_product": 2.3200746742565118e+45,
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": -1,
+      "x": 4,
+      "z": -2900000,
+      "layer": 30,
+      "native_fade_z_bits": "fe8e6756",
+      "fade_z": -9.464346313255653e+37,
+      "lower_xy_native": 17554980.0,
+      "upper_xy_native": -4593536.0,
+      "finite_delta": -22148516.0,
+      "mirror_float_product_bits": "7f800000",
+      "finite_double_product": 2.0962122574868384e+45,
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": -1,
+      "x": 4,
+      "z": -2850000,
+      "layer": 31,
+      "native_fade_z_bits": "feb1b55c",
+      "fade_z": -1.1810751348350422e+38,
+      "lower_xy_native": -1126326.5,
+      "upper_xy_native": 9498193.0,
+      "finite_delta": 10624520.0,
+      "mirror_float_product_bits": "ff800000",
+      "finite_double_product": -1.2548356391557603e+45,
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": -1,
+      "x": 4,
+      "z": 2850000,
+      "layer": 31,
+      "native_fade_z_bits": "7eb1b801",
+      "fade_z": 1.1811437907915506e+38,
+      "lower_xy_native": -15222770.0,
+      "upper_xy_native": 1126338.5,
+      "finite_delta": 16349108.0,
+      "mirror_float_product_bits": "7f800000",
+      "finite_double_product": 1.9310647399180466e+45,
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": -1,
+      "x": 4,
+      "z": 2900000,
+      "layer": 30,
+      "native_fade_z_bits": "7e8e69d7",
+      "fade_z": 9.46499636448345e+37,
+      "lower_xy_native": 4851640.0,
+      "upper_xy_native": -17555220.0,
+      "finite_delta": -22406860.0,
+      "mirror_float_product_bits": "ff800000",
+      "finite_double_product": -2.1208084843948963e+45,
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": 987654321,
+      "x": -4,
+      "z": -2900000,
+      "layer": 30,
+      "native_fade_z_bits": "fe8e673b",
+      "fade_z": -9.464318932002688e+37,
+      "lower_xy_native": -10503846.0,
+      "upper_xy_native": 18821190.0,
+      "finite_delta": 29325036.0,
+      "mirror_float_product_bits": "ff800000",
+      "finite_double_product": -2.7754149339646037e+45,
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": 987654321,
+      "x": -4,
+      "z": -2850000,
+      "layer": 31,
+      "native_fade_z_bits": "feb1b616",
+      "fade_z": -1.1810939974759736e+38,
+      "lower_xy_native": -7816208.5,
+      "upper_xy_native": 16957268.0,
+      "finite_delta": 24773476.0,
+      "mirror_float_product_bits": "ff800000",
+      "finite_double_product": -2.9259803800215094e+45,
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": 987654321,
+      "x": -4,
+      "z": 2850000,
+      "layer": 31,
+      "native_fade_z_bits": "7eb1b747",
+      "fade_z": 1.1811249281506192e+38,
+      "lower_xy_native": 2218984.0,
+      "upper_xy_native": 7816251.0,
+      "finite_delta": 5597267.0,
+      "mirror_float_product_bits": "7f800000",
+      "finite_double_product": 6.611071583214832e+44,
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": 987654321,
+      "x": -4,
+      "z": 2900000,
+      "layer": 30,
+      "native_fade_z_bits": "7e8e69f3",
+      "fade_z": 9.465024759856895e+37,
+      "lower_xy_native": 1580426.625,
+      "upper_xy_native": 10504002.0,
+      "finite_delta": 8923575.0,
+      "mirror_float_product_bits": "7f800000",
+      "finite_double_product": 8.446185832143999e+44,
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": 987654321,
+      "x": 0,
+      "z": -2900000,
+      "layer": 30,
+      "native_fade_z_bits": "fe8e673b",
+      "fade_z": -9.464318932002688e+37,
+      "lower_xy_native": -25935742.0,
+      "upper_xy_native": -12084248.0,
+      "finite_delta": 13851494.0,
+      "mirror_float_product_bits": "ff800000",
+      "finite_double_product": -1.3109495690072164e+45,
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": 987654321,
+      "x": 0,
+      "z": -2850000,
+      "layer": 31,
+      "native_fade_z_bits": "feb1b616",
+      "fade_z": -1.1810939974759736e+38,
+      "lower_xy_native": -2847327.5,
+      "upper_xy_native": 2154.985595703125,
+      "finite_delta": 2849482.5,
+      "mirror_float_product_bits": "ff800000",
+      "finite_double_product": -3.365506676662831e+44,
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": 987654321,
+      "x": 0,
+      "z": 2850000,
+      "layer": 31,
+      "native_fade_z_bits": "7eb1b747",
+      "fade_z": 1.1811249281506192e+38,
+      "lower_xy_native": -23063656.0,
+      "upper_xy_native": 2847342.25,
+      "finite_delta": 25910998.0,
+      "mirror_float_product_bits": "7f800000",
+      "finite_double_product": 3.060412565106084e+45,
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": 987654321,
+      "x": 0,
+      "z": 2900000,
+      "layer": 30,
+      "native_fade_z_bits": "7e8e69f3",
+      "fade_z": 9.465024759856895e+37,
+      "lower_xy_native": -7389724.0,
+      "upper_xy_native": 25936130.0,
+      "finite_delta": 33325854.0,
+      "mirror_float_product_bits": "7f800000",
+      "finite_double_product": 3.1543003325337594e+45,
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": 987654321,
+      "x": 4,
+      "z": -2900000,
+      "layer": 30,
+      "native_fade_z_bits": "fe8e673b",
+      "fade_z": -9.464318932002688e+37,
+      "lower_xy_native": 23702666.0,
+      "upper_xy_native": 5809210.0,
+      "finite_delta": -17893456.0,
+      "mirror_float_product_bits": "7f800000",
+      "finite_double_product": 1.693493743797571e+45,
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": 987654321,
+      "x": 4,
+      "z": -2850000,
+      "layer": 31,
+      "native_fade_z_bits": "feb1b616",
+      "fade_z": -1.1810939974759736e+38,
+      "lower_xy_native": 4448352.0,
+      "upper_xy_native": -1811949.875,
+      "finite_delta": -6260302.0,
+      "mirror_float_product_bits": "7f800000",
+      "finite_double_product": 7.394005114586833e+44,
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": 987654321,
+      "x": 4,
+      "z": 2850000,
+      "layer": 31,
+      "native_fade_z_bits": "7eb1b747",
+      "fade_z": 1.1811249281506192e+38,
+      "lower_xy_native": 10121566.0,
+      "upper_xy_native": -4448377.0,
+      "finite_delta": -14569943.0,
+      "mirror_float_product_bits": "ff800000",
+      "finite_double_product": -1.7208922879033617e+45,
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    },
+    {
+      "seed": 987654321,
+      "x": 4,
+      "z": 2900000,
+      "layer": 30,
+      "native_fade_z_bits": "7e8e69f3",
+      "fade_z": 9.465024759856895e+37,
+      "lower_xy_native": -23050340.0,
+      "upper_xy_native": -23703020.0,
+      "finite_delta": -652680.0,
+      "mirror_float_product_bits": "ff800000",
+      "finite_double_product": -6.177632360263398e+43,
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_stage": "final Z lerp multiply (bytecode fsub\u2192fmul\u2192fadd, mirrored internal operation and independently called native helper)",
+      "all_8_corners_and_first_6_native_lerps_finite": true
+    }
+  ],
+  "controls": [
+    {
+      "seed": -1,
+      "x": -4,
+      "z": -2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -1,
+      "x": -4,
+      "z": -2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bd0a2890",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": -4,
+      "z": -2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be421db8",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": -4,
+      "z": -2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3dacc964",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": -4,
+      "z": 0,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be421db0",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": -4,
+      "z": 0,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bd4f99a0",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": -4,
+      "z": 2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be421db8",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": -4,
+      "z": 2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e8a6d0a",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": -4,
+      "z": 2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3cac4180",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": -4,
+      "z": 2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -1,
+      "x": 0,
+      "z": -2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -1,
+      "x": 0,
+      "z": -2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e438f06",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": 0,
+      "z": -2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be7b1618",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": 0,
+      "z": -2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e879ce6",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": 0,
+      "z": 0,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be7b160a",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": 0,
+      "z": 0,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be509b04",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": 0,
+      "z": 2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be7b1618",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": 0,
+      "z": 2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3cbe4e66",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": 0,
+      "z": 2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bb109a00",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": 0,
+      "z": 2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -1,
+      "x": 4,
+      "z": -2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -1,
+      "x": 4,
+      "z": -2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3dcd23bc",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": 4,
+      "z": -2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3eaa55c3",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": 4,
+      "z": -2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be976542",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": 4,
+      "z": 0,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3eaa55c8",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": 4,
+      "z": 0,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bd55811c",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": 4,
+      "z": 2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3eaa55c3",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": 4,
+      "z": 2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3db45511",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": 4,
+      "z": 2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "beed2f78",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -1,
+      "x": 4,
+      "z": 2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 987654321,
+      "x": -4,
+      "z": -2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 987654321,
+      "x": -4,
+      "z": -2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e97f4e0",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": -4,
+      "z": -2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3dbeae14",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": -4,
+      "z": -2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3de077d2",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": -4,
+      "z": 0,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3dbeae24",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": -4,
+      "z": 0,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e0c192f",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": -4,
+      "z": 2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3dbeae14",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": -4,
+      "z": 2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3d8b6c80",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": -4,
+      "z": 2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be9258f1",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": -4,
+      "z": 2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 987654321,
+      "x": 0,
+      "z": -2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 987654321,
+      "x": 0,
+      "z": -2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3efd113b",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": 0,
+      "z": -2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3f04aa81",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": 0,
+      "z": -2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e251406",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": 0,
+      "z": 0,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3f04aa80",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": 0,
+      "z": 0,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e83016d",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": 0,
+      "z": 2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3f04aa81",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": 0,
+      "z": 2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be18e9d0",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": 0,
+      "z": 2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3eefad78",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": 0,
+      "z": 2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 987654321,
+      "x": 4,
+      "z": -2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 987654321,
+      "x": 4,
+      "z": -2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be809b96",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": 4,
+      "z": -2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be4f2c46",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": 4,
+      "z": -2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bddc2998",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": 4,
+      "z": 0,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be4f2c48",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": 4,
+      "z": 0,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bea67db3",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": 4,
+      "z": 2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be4f2c46",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": 4,
+      "z": 2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be75cb97",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": 4,
+      "z": 2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be0ebc1e",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 987654321,
+      "x": 4,
+      "z": 2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    }
+  ]
+}

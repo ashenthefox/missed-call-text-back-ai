@@ -1,0 +1,76 @@
+{
+  "status": "HOLD_NO_AUTHORIZED_FULL_NATIVE_SESSION",
+  "build": "26.3-pre-2",
+  "official_client_sha256": "f5ec060c533e6dd77bd906aac77aee9c0cb515f1b1da8304925765f65923824b",
+  "seed": 42,
+  "world_preset": "vanilla normal",
+  "conditions": [
+    {
+      "name": "matched_off",
+      "jvm_flags": [
+        "-DMC_DEBUG_ENABLED"
+      ]
+    },
+    {
+      "name": "matched_on",
+      "jvm_flags": [
+        "-DMC_DEBUG_ENABLED",
+        "-DMC_DEBUG_ENABLE_FARLANDS"
+      ]
+    }
+  ],
+  "distinct_worlds_required": true,
+  "S10": {
+    "ordinary_actual_safe_site": "select only after actual full loaded native ground/collision verification",
+    "version_and_runtime_telemetry_required": true
+  },
+  "S11": {
+    "dimension": "minecraft:the_end",
+    "exact_source_chunk_origins": [
+      [
+        12560000,
+        0
+      ],
+      [
+        12600000,
+        0
+      ]
+    ],
+    "source_stage": "native initial doFill 128-height only; older control master debug false, not sole-toggle comparison",
+    "camera_pose": "UNASSIGNED: must verify actual safe supported spectator/observer scene before capture; no survival teleport into void",
+    "actual_full_dimension_height": 256,
+    "dimension_storage_path": "dimensions/minecraft/the_end",
+    "actual_full_region_and_loaded_sets_required": true,
+    "expected_native_region_paths_when_actual_full_saved": [
+      "dimensions/minecraft/the_end/region/r.24531.0.mca",
+      "dimensions/minecraft/the_end/region/r.24609.0.mca"
+    ],
+    "expected_chunk_coordinates": [
+      [
+        785000,
+        0
+      ],
+      [
+        787500,
+        0
+      ]
+    ],
+    "frozen_source_raw_sha256_on": [
+      "904ca9b3859fb683fc6a91cc37b92b5247742ea201751d973764dca268f39996",
+      "fa43239bcee7b97ca62f007cc68487560a39e19f74f3dde7486db3f98df8e471"
+    ]
+  },
+  "performance_internal_criteria": {
+    "scene_pose_provenance_seconds": 3,
+    "performance_replicates": 2,
+    "steady_capture_seconds_each": 30,
+    "renderer_p95_ms_max": 33.3,
+    "max_stall_ms": 250,
+    "not_official": true
+  },
+  "armed": false,
+  "game_started": false,
+  "world_created": false,
+  "save_generated": false,
+  "no_bypass": true
+}

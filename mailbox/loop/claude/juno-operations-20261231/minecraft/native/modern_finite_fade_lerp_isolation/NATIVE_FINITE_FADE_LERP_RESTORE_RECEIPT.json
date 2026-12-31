@@ -1,0 +1,34 @@
+{
+  "scope": "Cold reverse native registered Perlin pure helper diagnostic, canonical raw native rows exact; independent arithmetic reconstruction exact; no game/client/server/FULL or patched runtime.",
+  "official_server_inner_sha256": "18d6ad2986227ea55eb18f8ee6929999a4c48c0bbd623c36af3d2f64d3180e4a",
+  "primary_receipt_sha256": "e9901f0de97170528b9bad4363ecee38bf7ce53ffba3d452d6a5257cc99c3245",
+  "cold_receipt_sha256": "e9901f0de97170528b9bad4363ecee38bf7ce53ffba3d452d6a5257cc99c3245",
+  "reverse_receipt_sha256": "bbc59007c04c075185d8db8d9677294ab3ce39e8b7bb9609908be8b0b38c607b",
+  "canonical_native_rows_exact": 1618,
+  "canonical_sort_sha256": "10b37ad432b8469a0b7ebdec23f57631679df4283ef8ca5c38cce22d1815bc1d",
+  "reverse_arithmetic_receipt_equal_except_log_hash": true,
+  "exact_prior_source_and_receipt_hashes": {
+    "prior/HeldOutNoiseProbe.java": "b89cfde1936d08bfd3cdd411f75b537209ba04ef109850e3a7ea5d5702878e9a",
+    "prior/heldout_forward.log": "2c0ccfb4587d9701a41a3b1d588892d0d8e0b51ea08fff9e4351b097ed27d242",
+    "prior/NATIVE_HELDOUT_NOISE_RECEIPT.json": "fbdca62e7778cbcffc88ca0e755fd1a0c61ed458ba05f0b3d66170a7fc2843db",
+    "prior/JaggedNoiseProbe.java": "938367ee3b12809a9a58150a6fe45fc0e2d461c055e784e92904df25ba3b35a1",
+    "prior/OperandChainProbe.java": "9e98c6d6af4bd09c392b55fda2b85843db462bb7cabf211210038141c3e39d0f"
+  },
+  "exact_source_artifact_hashes": {
+    "PLAN.json": "4f716c3f29094663e6e85f1bc182c60a07fac4fcd39158602775c3780d4b297f",
+    "FiniteFadeLerpProbe.java": "6208043fff807f088a84e464e041007ff37e78d484178f54fe9c224f391ea8ab",
+    "verify_finite_fade.py": "349bd4c0d62f9b73af2c36ada4ff4b98d1727461fd6cad76668fbfa5506a28d6",
+    "README.md": "6bfca8d6bfa3dda7aeefc363c5c81197dc1d05ed06955892df01bff1a21640ae",
+    "FINITE_FADE_EXCEPTIONS.tsv": "afe98099faefa039dcd5b468e2f125090a2696632e51561cddff6b600a1477ce",
+    "forward.log": "68552ceae838a14c51e346c6ae0f1763dcb7a7e4c49c438a479f1964ad326e51",
+    "reverse.log": "a303863dad4933d5718c170d24b67b83a31ca3638edf8a41efdf3f23c77b2469",
+    "NATIVE_FINITE_FADE_LERP_RECEIPT.json": "e9901f0de97170528b9bad4363ecee38bf7ce53ffba3d452d6a5257cc99c3245",
+    "NATIVE_FINITE_FADE_LERP_COLD_INDEPENDENT_RECEIPT.json": "e9901f0de97170528b9bad4363ecee38bf7ce53ffba3d452d6a5257cc99c3245",
+    "NATIVE_FINITE_FADE_LERP_REVERSE_RECEIPT.json": "bbc59007c04c075185d8db8d9677294ab3ce39e8b7bb9609908be8b0b38c607b",
+    "source_bytecode/GradientNoise$Gradient.selected.javap.txt": "f77481c5e1e631427de48169b06b066d3381accfb2be98286be38f9e3dae135a",
+    "source_bytecode/GradientNoise.selected.javap.txt": "8b01aa9e874ac4dbd874e753283ea070fd791aead378586d938ff21b814446b3",
+    "source_bytecode/Mth.selected.javap.txt": "d02ff38cecd348fa65fb333faff8ec8ef48504878f652bb76cb99fe38be173bc",
+    "source_bytecode/PerlinNoise.selected.javap.txt": "3d506d44316e94cf9ff057ee389dfd9f4d0afa3556043bd339e9cf837bf5135a",
+    "source_bytecode/SOURCE_BYTECODE_RECEIPT.json": "c5583aecff7d6337aa2f50b4bb163ef6708d7b2ebb6bd0da557e88a0eb635ea7"
+  }
+}
