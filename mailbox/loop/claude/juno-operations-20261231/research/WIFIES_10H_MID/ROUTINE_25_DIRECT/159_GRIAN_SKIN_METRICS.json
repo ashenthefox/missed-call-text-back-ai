@@ -1,0 +1,65 @@
+{
+  "video_id": "yl5TteOUmq0",
+  "native_date": "2020-03-05",
+  "listing_seconds": 525,
+  "cue_controls": 67,
+  "chapter_labels": 8,
+  "first_seconds": 0,
+  "last_seconds": 521,
+  "quarters": [
+    {
+      "all": 17,
+      "eligible_text_cues": 16,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 3,
+      "uncertainty": 1,
+      "first_person": 11,
+      "verification": 1,
+      "causal": 3,
+      "temporal": 3,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 17,
+      "eligible_text_cues": 17,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 9,
+      "uncertainty": 2,
+      "first_person": 11,
+      "verification": 0,
+      "causal": 6,
+      "temporal": 5,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 16,
+      "eligible_text_cues": 16,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 9,
+      "uncertainty": 1,
+      "first_person": 12,
+      "verification": 0,
+      "causal": 8,
+      "temporal": 5,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 17,
+      "eligible_text_cues": 14,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 2,
+      "uncertainty": 1,
+      "first_person": 9,
+      "verification": 0,
+      "causal": 5,
+      "temporal": 1,
+      "explicit_speaker": 0
+    }
+  ],
+  "nonincreasing_starts": 0,
+  "scope": "all native UI captions; first direct rubric among selected series, conditional actor attribution, no AV"
+}

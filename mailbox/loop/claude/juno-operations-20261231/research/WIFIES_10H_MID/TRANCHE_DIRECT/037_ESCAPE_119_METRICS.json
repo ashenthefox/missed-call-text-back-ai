@@ -1,0 +1,64 @@
+{
+  "video_id": "6o7_WQotMrg",
+  "listing_seconds": 1339,
+  "cue_controls": 197,
+  "chapter_labels": 11,
+  "first_seconds": 0,
+  "last_seconds": 1333,
+  "quarters": [
+    {
+      "all": 52,
+      "eligible_text_cues": 52,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 19,
+      "uncertainty": 10,
+      "first_person": 45,
+      "verification": 5,
+      "causal": 0,
+      "temporal": 24,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 50,
+      "eligible_text_cues": 50,
+      "explicit_music": 0,
+      "question_mark": 4,
+      "negation": 19,
+      "uncertainty": 12,
+      "first_person": 40,
+      "verification": 4,
+      "causal": 1,
+      "temporal": 18,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 46,
+      "eligible_text_cues": 46,
+      "explicit_music": 0,
+      "question_mark": 2,
+      "negation": 16,
+      "uncertainty": 10,
+      "first_person": 40,
+      "verification": 0,
+      "causal": 0,
+      "temporal": 18,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 49,
+      "eligible_text_cues": 49,
+      "explicit_music": 0,
+      "question_mark": 1,
+      "negation": 22,
+      "uncertainty": 12,
+      "first_person": 45,
+      "verification": 1,
+      "causal": 0,
+      "temporal": 24,
+      "explicit_speaker": 0
+    }
+  ],
+  "nonincreasing_starts": 0,
+  "scope": "all available native caption UI; no AV; cue-level lexicon WIFIES_10H_MODERN/LEXICAL_CUE_METHOD.md"
+}

@@ -1,0 +1,14 @@
+# Rank120 – The Best HermitCraft Memes V28 (NEBxbkFGDIs)
+Native public caption panel read, 95 timestamp controls, 1–757s, video 758s; May 30 2020, native views 11,395. 90 eligible (four marker-only, one isolated trailing ambiguous word excluded); three explicit music markers. Mixed community read-out/creator reaction; no video/audio perception or source music use.
+- 0:07–0:31 identifies subreddit sources and states that over 93% viewers are unsubscribed; creator's historical assertion only, no analytics export/causal reach proof.
+- 0:41–1:22 running community discussion of a countdown/button and competition: waiting and condition changes incentivize conflicting behaviors in inferred fictional server context. This is reaction/read-out, not original underlying game sequence verified.
+- 2:01–2:09 says a fellow creator added motion blur and likes the changed appearance; he prefers speech during a time lapse, explicitly labels this personal preference. For serious Ashen use VO over compression only where it explains a measurable transformation; actual edit/audio not observed.
+- 3:33–3:48 praises external technical creators/tutorials; 3:56–4:05 references 35h tedious building compressed into admired payoff. The duration is a read-out, not our timing measurement. 
+- 4:52–5:00 reads six hours spent for a desired status reward. Reward visibility explains why wait can matter; source event not independently verified.
+- 5:38–5:45 praises creators making own community memes, a format-specific comment, not serious mystery advice. 
+- 6:26–6:36 expresses personal satisfaction when independently reproducing a tutorial mechanism successfully; this is first-person reported test, not current independent Minecraft verification. A mystery explanation gains force when ordinary baseline replication works before anomaly testing.
+- 7:02–7:11 reads a supposedly unstealable door modified by another ordinary mechanic. Transfer: define adversarial counterexamples before calling a mechanic invariant, not reuse the actual trap.
+- 7:35–7:43 corrects an apparent button-death statement; read-out boundaries unclear. 9:42–9:50 credits viewing another build with inspiration to return to his own base, personal action intention only.
+- 10:48–10:55 explicitly admits ignorance of some reference sounds; no audio verified. 11:13–12:15 fan art credited and praised for aesthetic coherence, then conventional subscribe/next-video farewell. No source image or music reproduced.
+## Serious transfer
+An ordinary reversible control, measurable threshold, and credible incentive may produce dread without a monster; keep evidence and community speculation distinct. Historical creator preference about time lapse is explicitly subjective. Unpunctuated question-mark metric cannot represent actual spoken questions.

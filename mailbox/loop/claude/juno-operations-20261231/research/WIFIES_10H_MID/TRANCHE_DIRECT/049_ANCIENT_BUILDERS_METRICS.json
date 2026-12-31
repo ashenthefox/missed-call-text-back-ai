@@ -1,0 +1,64 @@
+{
+  "video_id": "lWBQKX71Ke4",
+  "listing_seconds": 882,
+  "cue_controls": 124,
+  "chapter_labels": 6,
+  "first_seconds": 0,
+  "last_seconds": 863,
+  "quarters": [
+    {
+      "all": 33,
+      "eligible_text_cues": 33,
+      "explicit_music": 0,
+      "question_mark": 1,
+      "negation": 9,
+      "uncertainty": 7,
+      "first_person": 13,
+      "verification": 2,
+      "causal": 0,
+      "temporal": 10,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 29,
+      "eligible_text_cues": 29,
+      "explicit_music": 0,
+      "question_mark": 5,
+      "negation": 13,
+      "uncertainty": 12,
+      "first_person": 9,
+      "verification": 2,
+      "causal": 2,
+      "temporal": 10,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 33,
+      "eligible_text_cues": 33,
+      "explicit_music": 0,
+      "question_mark": 3,
+      "negation": 13,
+      "uncertainty": 13,
+      "first_person": 10,
+      "verification": 3,
+      "causal": 2,
+      "temporal": 6,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 29,
+      "eligible_text_cues": 29,
+      "explicit_music": 0,
+      "question_mark": 1,
+      "negation": 6,
+      "uncertainty": 3,
+      "first_person": 7,
+      "verification": 3,
+      "causal": 0,
+      "temporal": 7,
+      "explicit_speaker": 0
+    }
+  ],
+  "nonincreasing_starts": 0,
+  "scope": "all available native caption UI, no AV; per displayed cue lexical method; mixed quoted book source/narration not separated"
+}

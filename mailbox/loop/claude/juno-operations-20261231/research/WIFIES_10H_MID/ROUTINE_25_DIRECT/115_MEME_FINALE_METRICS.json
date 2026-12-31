@@ -1,0 +1,60 @@
+{
+  "video_id": "UO1sL66fqoM",
+  "duration_seconds": 693,
+  "cue_count": 90,
+  "scope": "mixed reaction and third-party meme read-out; 6 marker-only, no lyrics or AV",
+  "quarters": [
+    {
+      "all": 23,
+      "eligible_text_cues": 22,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 13,
+      "uncertainty": 5,
+      "first_person": 18,
+      "verification": 1,
+      "causal": 2,
+      "temporal": 7,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 21,
+      "eligible_text_cues": 21,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 11,
+      "uncertainty": 1,
+      "first_person": 14,
+      "verification": 0,
+      "causal": 1,
+      "temporal": 6,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 22,
+      "eligible_text_cues": 22,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 8,
+      "uncertainty": 2,
+      "first_person": 14,
+      "verification": 2,
+      "causal": 2,
+      "temporal": 9,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 24,
+      "eligible_text_cues": 19,
+      "explicit_music": 3,
+      "question_mark": 0,
+      "negation": 7,
+      "uncertainty": 2,
+      "first_person": 12,
+      "verification": 1,
+      "causal": 0,
+      "temporal": 2,
+      "explicit_speaker": 0
+    }
+  ]
+}

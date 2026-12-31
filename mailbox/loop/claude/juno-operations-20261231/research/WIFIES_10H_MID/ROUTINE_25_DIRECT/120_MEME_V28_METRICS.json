@@ -1,0 +1,60 @@
+{
+  "video_id": "NEBxbkFGDIs",
+  "duration_seconds": 758,
+  "cue_count": 95,
+  "scope": "mixed reaction and third-party meme read-out; four marker-only and isolated trailing ambiguous word excluded; no lyrics or AV",
+  "quarters": [
+    {
+      "all": 24,
+      "eligible_text_cues": 23,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 12,
+      "uncertainty": 3,
+      "first_person": 14,
+      "verification": 1,
+      "causal": 1,
+      "temporal": 5,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 24,
+      "eligible_text_cues": 24,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 6,
+      "uncertainty": 2,
+      "first_person": 11,
+      "verification": 0,
+      "causal": 1,
+      "temporal": 8,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 22,
+      "eligible_text_cues": 22,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 13,
+      "uncertainty": 0,
+      "first_person": 11,
+      "verification": 0,
+      "causal": 1,
+      "temporal": 3,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 25,
+      "eligible_text_cues": 21,
+      "explicit_music": 2,
+      "question_mark": 0,
+      "negation": 8,
+      "uncertainty": 2,
+      "first_person": 14,
+      "verification": 1,
+      "causal": 1,
+      "temporal": 4,
+      "explicit_speaker": 0
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "video_id": "0wsY-isIEvM",
+  "duration_seconds": 687,
+  "cue_count": 91,
+  "scope": "mixed reaction and community read-outs; four marker-only and one isolated trailing ambiguous word excluded; no AV or lyrics",
+  "quarters": [
+    {
+      "all": 22,
+      "eligible_text_cues": 21,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 9,
+      "uncertainty": 3,
+      "first_person": 15,
+      "verification": 0,
+      "causal": 1,
+      "temporal": 3,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 22,
+      "eligible_text_cues": 22,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 5,
+      "uncertainty": 3,
+      "first_person": 11,
+      "verification": 0,
+      "causal": 0,
+      "temporal": 4,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 23,
+      "eligible_text_cues": 23,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 6,
+      "uncertainty": 0,
+      "first_person": 12,
+      "verification": 0,
+      "causal": 0,
+      "temporal": 5,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 24,
+      "eligible_text_cues": 20,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 5,
+      "uncertainty": 0,
+      "first_person": 15,
+      "verification": 1,
+      "causal": 0,
+      "temporal": 5,
+      "explicit_speaker": 0
+    }
+  ]
+}

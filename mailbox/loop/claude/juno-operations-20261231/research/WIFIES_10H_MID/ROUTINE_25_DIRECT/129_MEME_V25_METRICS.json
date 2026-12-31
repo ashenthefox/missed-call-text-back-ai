@@ -1,0 +1,60 @@
+{
+  "video_id": "gMwkmCNCXMY",
+  "duration_seconds": 609,
+  "cue_count": 80,
+  "scope": "creator intro explicitly announces text-to-speech; mixed predominantly community read-outs; four marker-only; no AV or lyrics",
+  "quarters": [
+    {
+      "all": 22,
+      "eligible_text_cues": 20,
+      "explicit_music": 2,
+      "question_mark": 0,
+      "negation": 4,
+      "uncertainty": 0,
+      "first_person": 12,
+      "verification": 1,
+      "causal": 1,
+      "temporal": 5,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 19,
+      "eligible_text_cues": 19,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 6,
+      "uncertainty": 0,
+      "first_person": 9,
+      "verification": 0,
+      "causal": 0,
+      "temporal": 6,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 20,
+      "eligible_text_cues": 20,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 2,
+      "uncertainty": 1,
+      "first_person": 9,
+      "verification": 0,
+      "causal": 0,
+      "temporal": 4,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 19,
+      "eligible_text_cues": 17,
+      "explicit_music": 2,
+      "question_mark": 0,
+      "negation": 3,
+      "uncertainty": 1,
+      "first_person": 9,
+      "verification": 2,
+      "causal": 0,
+      "temporal": 2,
+      "explicit_speaker": 0
+    }
+  ]
+}

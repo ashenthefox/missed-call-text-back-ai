@@ -1,0 +1,22 @@
+# TOP 10 BEST HYPIXEL GAMES OF THE DECADE — full native caption panel
+https://www.youtube.com/watch?v=EzTzOGd4CPo; native Jan4 2020,6,542 views at observation,13:15. Entire102 timestamp controls and11 chapter labels0:01–13:10. Caption-only; actual poll, raw votes, game footage and historical player counts not independently verified. No ordered source ranking copied, no current game recommendation or actual audience measurement.
+
+## Time-indexed community poll scope and mistakes
+- 0:06–1:21: acknowledges network may not have existed full decade; reports gathering approximately500–700 community votes. Explicitly **no common definition of 'best'**, distinguishes community's voted favorite vs current player-popularity ranking and own preferences, historical influence varies by availability of games. This is a self-selected preference sample, not all players or measured quality. No exact poll question, sample frame, count, option coverage or response denominator in captions.
+- 1:29–2:10: narrator describes prior personal experience and verbally corrects initial guess6% to1.35% after checking. Good direct correction between intuition and index; raw votes or actual display not independently seen. 2:18–2:50 admits limited experience with next game and appreciates others' taste without claiming personal judgment. Scope separation.
+- 2:58–3:44: recording for footage caused unexpected enjoyment, explicitly revises subjective preference. Reports1.58% as about50 votes, **inconsistent if stated total500–700** (1.58%=~7.9–11.1 votes), unless multi-vote denominator or total changed; unknown poll setup. Do not reconstruct raw result or treat approximate count valid. Visual index and arithmetic need check.
+- 3:53–5:51: describes different game styles, says several mechanics explained in footage, dates/firstness/creator attribution uncertain. Explains why non-competitive skill and accessibility appeal to him, not measured viewer demographics. No current recommendations inferred.
+- 6:00–8:20: argues approachable challenge variation and creative/player interactions matter; expresses surprise at one community-voted high placement and notes own favorite ranking differs. Personal anecdotes about entertainment or collaborations not empirical growth results.
+- 8:28–8:45: states personally favorite but not necessarily best, and near-tied11% for two adjacent places. Exact tie-break not supplied; do not claim numerical certainty from rounded percentages.
+- 9:43–10:59: explicitly limited personal experience of popular format; relies on friends and observed interest, acknowledges knowledge gap; current popularity and historical innovation distinct. Some language slips between game names. No independent historical source validation.
+- 11:07–12:38: declares poll winner38%, provides subjective rationale around shared play and accessible modes; broad causal statements about historical server growth unverified and no comparable control. Explicitly separates own favorite from poll best. Main ranked list resolves under described community preference criterion, not objective best. Across spoken shares sum91.25%, cannot infer remaining distribution or denominator.
+- 12:46–13:10: scheduling language uncertain (likely few days, not firm), nonverbal outro. No actual upload pattern measured.
+
+## Original FAR / Ashen application
+- Predeclare exactly what 'best', 'finite' or 'not infinite' measures, sample scope and denominator. A self-selected community poll can guide concept preference but cannot establish game physics or platform causality.
+- Calculate from raw verified measures not verbal approximate percentages; disclose rounding, ties and missing categories. Keep objective engine tests separate from viewer taste and retrospective opinion.
+- Admit own limited knowledge and test actual native version before factual claim. A format may be popular without fitting creator's interest; select original user-approved unique concept and validate comprehension.
+- Primary title measurement should close with actual verified result, useful contextual preference optional. No copied game list, challenges or source visuals.
+
+## Cue metrics
+795s; controls26/25/24/27, eligible25/25/24/23; music1/0/0/2. First-person19/16/15/12; negation11/12/8/3; uncertainty7/3/6/5; verification2/0/0/0; causal3/0/2/2; temporal8/8/9/4; question/speaker0. Initial framing uncertain and self-correction, later confident interpretation does not resolve missing poll denominator. No AV or audience-independent result.

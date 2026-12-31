@@ -1,0 +1,65 @@
+{
+  "video_id": "q6upL78ZLSU",
+  "native_date": "2019-06-21",
+  "listing_seconds": 1048,
+  "cue_controls": 130,
+  "chapter_labels": 6,
+  "first_seconds": 0,
+  "last_seconds": 1041,
+  "quarters": [
+    {
+      "all": 32,
+      "eligible_text_cues": 31,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 15,
+      "uncertainty": 2,
+      "first_person": 26,
+      "verification": 0,
+      "causal": 3,
+      "temporal": 11,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 33,
+      "eligible_text_cues": 32,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 10,
+      "uncertainty": 5,
+      "first_person": 23,
+      "verification": 0,
+      "causal": 5,
+      "temporal": 2,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 32,
+      "eligible_text_cues": 32,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 10,
+      "uncertainty": 2,
+      "first_person": 25,
+      "verification": 0,
+      "causal": 4,
+      "temporal": 9,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 33,
+      "eligible_text_cues": 32,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 8,
+      "uncertainty": 0,
+      "first_person": 23,
+      "verification": 0,
+      "causal": 2,
+      "temporal": 3,
+      "explicit_speaker": 0
+    }
+  ],
+  "nonincreasing_starts": 0,
+  "scope": "all native UI captions; live multiplayer mixed not speaker-labeled; no AV"
+}
