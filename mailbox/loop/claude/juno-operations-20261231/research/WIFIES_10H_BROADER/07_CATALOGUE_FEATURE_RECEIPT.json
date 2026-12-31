@@ -1,0 +1,888 @@
+{
+  "source": {
+    "PRIMARY_METADATA_001_060.tsv": "75f196589f9a1ad1bac6dd402eaf1dcc8e9f9fd97e1a2dcc8ee9d7feab471777",
+    "PRIMARY_METADATA_061_120.tsv": "c9c3bd715bd8da36f3a05911d3eaf9c8535916dabb7fa824deeda20701586c62",
+    "PRIMARY_METADATA_121_240.tsv": "95997410f021061eadbbb033b19a29c8bdbe70257ada56c14c91f1178d6625b0",
+    "PRIMARY_METADATA_241_360.tsv": "376b520c5601baabbd1a148f25b203b4ac8f3fb1cd724c469fb2ddf949424b28",
+    "PRIMARY_METADATA_361_480.tsv": "ba260682e201779bbd59a0e50ca6c868e4d508aac68ecb47a12c0f97c2ff930a",
+    "PRIMARY_METADATA_481_539.tsv": "fddfa26b4e173e234e9e636f6b62989a19ab3d4924a14b0287f154faf586de11"
+  },
+  "ordered_id_sha256": "46749db4ac08fee11a72efdb674ee5c6da027004f3f7d694c6d29c4c35e35bfb",
+  "scope": "All 539 public entries visible on native Videos tab (one fewer than channel header); title features are lexical proxies, not content labels. Views rounded display and ages coarse; duration text may omit seconds. Archive order, not private analytics.",
+  "feature_sha256": "6bdd2b2e349fec0075f3b43fde67937052d9cda534e18fe82c01e28340015360",
+  "cohorts": {
+    "under_3y": {
+      "n": 23,
+      "first_index": 1,
+      "last_index": 23,
+      "median_duration_s_display": 1920,
+      "median_views_approx": 5100000,
+      "median_title_chars": 37,
+      "median_title_words": 6,
+      "share_flags": {
+        "question_mark": {
+          "count": 6,
+          "share": 0.2609
+        },
+        "question_opener": {
+          "count": 6,
+          "share": 0.2609
+        },
+        "declarative_anomaly": {
+          "count": 13,
+          "share": 0.5652
+        },
+        "investigation_verb": {
+          "count": 8,
+          "share": 0.3478
+        },
+        "numbered_list": {
+          "count": 0,
+          "share": 0.0
+        },
+        "recurring_series_token": {
+          "count": 0,
+          "share": 0.0
+        },
+        "explicit_tutorial": {
+          "count": 0,
+          "share": 0.0
+        },
+        "first_person_subject": {
+          "count": 0,
+          "share": 0.0
+        },
+        "minecraft_word": {
+          "count": 10,
+          "share": 0.4348
+        },
+        "named_mumbo": {
+          "count": 0,
+          "share": 0.0
+        },
+        "named_hermitcraft": {
+          "count": 0,
+          "share": 0.0
+        },
+        "brackets": {
+          "count": 0,
+          "share": 0.0
+        },
+        "ellipsis": {
+          "count": 3,
+          "share": 0.1304
+        },
+        "quote": {
+          "count": 3,
+          "share": 0.1304
+        }
+      }
+    },
+    "3_4y": {
+      "n": 21,
+      "first_index": 24,
+      "last_index": 44,
+      "median_duration_s_display": 863,
+      "median_views_approx": 2400000,
+      "median_title_chars": 36,
+      "median_title_words": 6,
+      "share_flags": {
+        "question_mark": {
+          "count": 10,
+          "share": 0.4762
+        },
+        "question_opener": {
+          "count": 10,
+          "share": 0.4762
+        },
+        "declarative_anomaly": {
+          "count": 1,
+          "share": 0.0476
+        },
+        "investigation_verb": {
+          "count": 2,
+          "share": 0.0952
+        },
+        "numbered_list": {
+          "count": 6,
+          "share": 0.2857
+        },
+        "recurring_series_token": {
+          "count": 0,
+          "share": 0.0
+        },
+        "explicit_tutorial": {
+          "count": 0,
+          "share": 0.0
+        },
+        "first_person_subject": {
+          "count": 0,
+          "share": 0.0
+        },
+        "minecraft_word": {
+          "count": 19,
+          "share": 0.9048
+        },
+        "named_mumbo": {
+          "count": 0,
+          "share": 0.0
+        },
+        "named_hermitcraft": {
+          "count": 0,
+          "share": 0.0
+        },
+        "brackets": {
+          "count": 0,
+          "share": 0.0
+        },
+        "ellipsis": {
+          "count": 0,
+          "share": 0.0
+        },
+        "quote": {
+          "count": 0,
+          "share": 0.0
+        }
+      }
+    },
+    "5_6y": {
+      "n": 131,
+      "first_index": 45,
+      "last_index": 175,
+      "median_duration_s_display": 766,
+      "median_views_approx": 151000,
+      "median_title_chars": 38,
+      "median_title_words": 6,
+      "share_flags": {
+        "question_mark": {
+          "count": 32,
+          "share": 0.2443
+        },
+        "question_opener": {
+          "count": 34,
+          "share": 0.2595
+        },
+        "declarative_anomaly": {
+          "count": 6,
+          "share": 0.0458
+        },
+        "investigation_verb": {
+          "count": 2,
+          "share": 0.0153
+        },
+        "numbered_list": {
+          "count": 12,
+          "share": 0.0916
+        },
+        "recurring_series_token": {
+          "count": 23,
+          "share": 0.1756
+        },
+        "explicit_tutorial": {
+          "count": 2,
+          "share": 0.0153
+        },
+        "first_person_subject": {
+          "count": 3,
+          "share": 0.0229
+        },
+        "minecraft_word": {
+          "count": 73,
+          "share": 0.5573
+        },
+        "named_mumbo": {
+          "count": 4,
+          "share": 0.0305
+        },
+        "named_hermitcraft": {
+          "count": 30,
+          "share": 0.229
+        },
+        "brackets": {
+          "count": 16,
+          "share": 0.1221
+        },
+        "ellipsis": {
+          "count": 2,
+          "share": 0.0153
+        },
+        "quote": {
+          "count": 0,
+          "share": 0.0
+        }
+      }
+    },
+    "7_8y": {
+      "n": 364,
+      "first_index": 176,
+      "last_index": 539,
+      "median_duration_s_display": 520.5,
+      "median_views_approx": 2000.0,
+      "median_title_chars": 49.0,
+      "median_title_words": 8.0,
+      "share_flags": {
+        "question_mark": {
+          "count": 49,
+          "share": 0.1346
+        },
+        "question_opener": {
+          "count": 61,
+          "share": 0.1676
+        },
+        "declarative_anomaly": {
+          "count": 4,
+          "share": 0.011
+        },
+        "investigation_verb": {
+          "count": 1,
+          "share": 0.0027
+        },
+        "numbered_list": {
+          "count": 16,
+          "share": 0.044
+        },
+        "recurring_series_token": {
+          "count": 96,
+          "share": 0.2637
+        },
+        "explicit_tutorial": {
+          "count": 30,
+          "share": 0.0824
+        },
+        "first_person_subject": {
+          "count": 38,
+          "share": 0.1044
+        },
+        "minecraft_word": {
+          "count": 93,
+          "share": 0.2555
+        },
+        "named_mumbo": {
+          "count": 23,
+          "share": 0.0632
+        },
+        "named_hermitcraft": {
+          "count": 63,
+          "share": 0.1731
+        },
+        "brackets": {
+          "count": 132,
+          "share": 0.3626
+        },
+        "ellipsis": {
+          "count": 15,
+          "share": 0.0412
+        },
+        "quote": {
+          "count": 1,
+          "share": 0.0027
+        }
+      }
+    }
+  },
+  "per_age": {
+    "1y": {
+      "n": 7,
+      "first_index": 5,
+      "last_index": 11,
+      "median_duration_s_display": 2160,
+      "median_views_approx": 6000000,
+      "median_title_chars": 37,
+      "median_title_words": 7,
+      "share_flags": {
+        "question_mark": {
+          "count": 2,
+          "share": 0.2857
+        },
+        "question_opener": {
+          "count": 2,
+          "share": 0.2857
+        },
+        "declarative_anomaly": {
+          "count": 5,
+          "share": 0.7143
+        },
+        "investigation_verb": {
+          "count": 3,
+          "share": 0.4286
+        },
+        "numbered_list": {
+          "count": 0,
+          "share": 0.0
+        },
+        "recurring_series_token": {
+          "count": 0,
+          "share": 0.0
+        },
+        "explicit_tutorial": {
+          "count": 0,
+          "share": 0.0
+        },
+        "first_person_subject": {
+          "count": 0,
+          "share": 0.0
+        },
+        "minecraft_word": {
+          "count": 3,
+          "share": 0.4286
+        },
+        "named_mumbo": {
+          "count": 0,
+          "share": 0.0
+        },
+        "named_hermitcraft": {
+          "count": 0,
+          "share": 0.0
+        },
+        "brackets": {
+          "count": 0,
+          "share": 0.0
+        },
+        "ellipsis": {
+          "count": 1,
+          "share": 0.1429
+        },
+        "quote": {
+          "count": 1,
+          "share": 0.1429
+        }
+      }
+    },
+    "2y": {
+      "n": 12,
+      "first_index": 12,
+      "last_index": 23,
+      "median_duration_s_display": 1620.0,
+      "median_views_approx": 4450000.0,
+      "median_title_chars": 38.5,
+      "median_title_words": 6.0,
+      "share_flags": {
+        "question_mark": {
+          "count": 4,
+          "share": 0.3333
+        },
+        "question_opener": {
+          "count": 4,
+          "share": 0.3333
+        },
+        "declarative_anomaly": {
+          "count": 5,
+          "share": 0.4167
+        },
+        "investigation_verb": {
+          "count": 3,
+          "share": 0.25
+        },
+        "numbered_list": {
+          "count": 0,
+          "share": 0.0
+        },
+        "recurring_series_token": {
+          "count": 0,
+          "share": 0.0
+        },
+        "explicit_tutorial": {
+          "count": 0,
+          "share": 0.0
+        },
+        "first_person_subject": {
+          "count": 0,
+          "share": 0.0
+        },
+        "minecraft_word": {
+          "count": 7,
+          "share": 0.5833
+        },
+        "named_mumbo": {
+          "count": 0,
+          "share": 0.0
+        },
+        "named_hermitcraft": {
+          "count": 0,
+          "share": 0.0
+        },
+        "brackets": {
+          "count": 0,
+          "share": 0.0
+        },
+        "ellipsis": {
+          "count": 2,
+          "share": 0.1667
+        },
+        "quote": {
+          "count": 2,
+          "share": 0.1667
+        }
+      }
+    },
+    "3y": {
+      "n": 11,
+      "first_index": 24,
+      "last_index": 34,
+      "median_duration_s_display": 850,
+      "median_views_approx": 1400000,
+      "median_title_chars": 35,
+      "median_title_words": 5,
+      "share_flags": {
+        "question_mark": {
+          "count": 6,
+          "share": 0.5455
+        },
+        "question_opener": {
+          "count": 6,
+          "share": 0.5455
+        },
+        "declarative_anomaly": {
+          "count": 0,
+          "share": 0.0
+        },
+        "investigation_verb": {
+          "count": 0,
+          "share": 0.0
+        },
+        "numbered_list": {
+          "count": 3,
+          "share": 0.2727
+        },
+        "recurring_series_token": {
+          "count": 0,
+          "share": 0.0
+        },
+        "explicit_tutorial": {
+          "count": 0,
+          "share": 0.0
+        },
+        "first_person_subject": {
+          "count": 0,
+          "share": 0.0
+        },
+        "minecraft_word": {
+          "count": 9,
+          "share": 0.8182
+        },
+        "named_mumbo": {
+          "count": 0,
+          "share": 0.0
+        },
+        "named_hermitcraft": {
+          "count": 0,
+          "share": 0.0
+        },
+        "brackets": {
+          "count": 0,
+          "share": 0.0
+        },
+        "ellipsis": {
+          "count": 0,
+          "share": 0.0
+        },
+        "quote": {
+          "count": 0,
+          "share": 0.0
+        }
+      }
+    },
+    "4y": {
+      "n": 10,
+      "first_index": 35,
+      "last_index": 44,
+      "median_duration_s_display": 1050.0,
+      "median_views_approx": 3900000.0,
+      "median_title_chars": 46.0,
+      "median_title_words": 7.5,
+      "share_flags": {
+        "question_mark": {
+          "count": 4,
+          "share": 0.4
+        },
+        "question_opener": {
+          "count": 4,
+          "share": 0.4
+        },
+        "declarative_anomaly": {
+          "count": 1,
+          "share": 0.1
+        },
+        "investigation_verb": {
+          "count": 2,
+          "share": 0.2
+        },
+        "numbered_list": {
+          "count": 3,
+          "share": 0.3
+        },
+        "recurring_series_token": {
+          "count": 0,
+          "share": 0.0
+        },
+        "explicit_tutorial": {
+          "count": 0,
+          "share": 0.0
+        },
+        "first_person_subject": {
+          "count": 0,
+          "share": 0.0
+        },
+        "minecraft_word": {
+          "count": 10,
+          "share": 1.0
+        },
+        "named_mumbo": {
+          "count": 0,
+          "share": 0.0
+        },
+        "named_hermitcraft": {
+          "count": 0,
+          "share": 0.0
+        },
+        "brackets": {
+          "count": 0,
+          "share": 0.0
+        },
+        "ellipsis": {
+          "count": 0,
+          "share": 0.0
+        },
+        "quote": {
+          "count": 0,
+          "share": 0.0
+        }
+      }
+    },
+    "5y": {
+      "n": 35,
+      "first_index": 45,
+      "last_index": 79,
+      "median_duration_s_display": 841,
+      "median_views_approx": 2200000,
+      "median_title_chars": 41,
+      "median_title_words": 7,
+      "share_flags": {
+        "question_mark": {
+          "count": 16,
+          "share": 0.4571
+        },
+        "question_opener": {
+          "count": 16,
+          "share": 0.4571
+        },
+        "declarative_anomaly": {
+          "count": 3,
+          "share": 0.0857
+        },
+        "investigation_verb": {
+          "count": 1,
+          "share": 0.0286
+        },
+        "numbered_list": {
+          "count": 9,
+          "share": 0.2571
+        },
+        "recurring_series_token": {
+          "count": 0,
+          "share": 0.0
+        },
+        "explicit_tutorial": {
+          "count": 0,
+          "share": 0.0
+        },
+        "first_person_subject": {
+          "count": 0,
+          "share": 0.0
+        },
+        "minecraft_word": {
+          "count": 34,
+          "share": 0.9714
+        },
+        "named_mumbo": {
+          "count": 0,
+          "share": 0.0
+        },
+        "named_hermitcraft": {
+          "count": 0,
+          "share": 0.0
+        },
+        "brackets": {
+          "count": 1,
+          "share": 0.0286
+        },
+        "ellipsis": {
+          "count": 1,
+          "share": 0.0286
+        },
+        "quote": {
+          "count": 0,
+          "share": 0.0
+        }
+      }
+    },
+    "6y": {
+      "n": 96,
+      "first_index": 80,
+      "last_index": 175,
+      "median_duration_s_display": 748.5,
+      "median_views_approx": 50500.0,
+      "median_title_chars": 37.0,
+      "median_title_words": 6.0,
+      "share_flags": {
+        "question_mark": {
+          "count": 16,
+          "share": 0.1667
+        },
+        "question_opener": {
+          "count": 18,
+          "share": 0.1875
+        },
+        "declarative_anomaly": {
+          "count": 3,
+          "share": 0.0312
+        },
+        "investigation_verb": {
+          "count": 1,
+          "share": 0.0104
+        },
+        "numbered_list": {
+          "count": 3,
+          "share": 0.0312
+        },
+        "recurring_series_token": {
+          "count": 23,
+          "share": 0.2396
+        },
+        "explicit_tutorial": {
+          "count": 2,
+          "share": 0.0208
+        },
+        "first_person_subject": {
+          "count": 3,
+          "share": 0.0312
+        },
+        "minecraft_word": {
+          "count": 39,
+          "share": 0.4062
+        },
+        "named_mumbo": {
+          "count": 4,
+          "share": 0.0417
+        },
+        "named_hermitcraft": {
+          "count": 30,
+          "share": 0.3125
+        },
+        "brackets": {
+          "count": 15,
+          "share": 0.1562
+        },
+        "ellipsis": {
+          "count": 1,
+          "share": 0.0104
+        },
+        "quote": {
+          "count": 0,
+          "share": 0.0
+        }
+      }
+    },
+    "7y": {
+      "n": 221,
+      "first_index": 176,
+      "last_index": 396,
+      "median_duration_s_display": 622,
+      "median_views_approx": 2000,
+      "median_title_chars": 47,
+      "median_title_words": 8,
+      "share_flags": {
+        "question_mark": {
+          "count": 12,
+          "share": 0.0543
+        },
+        "question_opener": {
+          "count": 19,
+          "share": 0.086
+        },
+        "declarative_anomaly": {
+          "count": 2,
+          "share": 0.009
+        },
+        "investigation_verb": {
+          "count": 0,
+          "share": 0.0
+        },
+        "numbered_list": {
+          "count": 9,
+          "share": 0.0407
+        },
+        "recurring_series_token": {
+          "count": 61,
+          "share": 0.276
+        },
+        "explicit_tutorial": {
+          "count": 16,
+          "share": 0.0724
+        },
+        "first_person_subject": {
+          "count": 29,
+          "share": 0.1312
+        },
+        "minecraft_word": {
+          "count": 73,
+          "share": 0.3303
+        },
+        "named_mumbo": {
+          "count": 11,
+          "share": 0.0498
+        },
+        "named_hermitcraft": {
+          "count": 23,
+          "share": 0.1041
+        },
+        "brackets": {
+          "count": 61,
+          "share": 0.276
+        },
+        "ellipsis": {
+          "count": 11,
+          "share": 0.0498
+        },
+        "quote": {
+          "count": 1,
+          "share": 0.0045
+        }
+      }
+    },
+    "8y": {
+      "n": 143,
+      "first_index": 397,
+      "last_index": 539,
+      "median_duration_s_display": 357,
+      "median_views_approx": 2100,
+      "median_title_chars": 52,
+      "median_title_words": 9,
+      "share_flags": {
+        "question_mark": {
+          "count": 37,
+          "share": 0.2587
+        },
+        "question_opener": {
+          "count": 42,
+          "share": 0.2937
+        },
+        "declarative_anomaly": {
+          "count": 2,
+          "share": 0.014
+        },
+        "investigation_verb": {
+          "count": 1,
+          "share": 0.007
+        },
+        "numbered_list": {
+          "count": 7,
+          "share": 0.049
+        },
+        "recurring_series_token": {
+          "count": 35,
+          "share": 0.2448
+        },
+        "explicit_tutorial": {
+          "count": 14,
+          "share": 0.0979
+        },
+        "first_person_subject": {
+          "count": 9,
+          "share": 0.0629
+        },
+        "minecraft_word": {
+          "count": 20,
+          "share": 0.1399
+        },
+        "named_mumbo": {
+          "count": 12,
+          "share": 0.0839
+        },
+        "named_hermitcraft": {
+          "count": 40,
+          "share": 0.2797
+        },
+        "brackets": {
+          "count": 71,
+          "share": 0.4965
+        },
+        "ellipsis": {
+          "count": 4,
+          "share": 0.028
+        },
+        "quote": {
+          "count": 0,
+          "share": 0.0
+        }
+      }
+    },
+    "under_1y": {
+      "n": 4,
+      "first_index": 1,
+      "last_index": 4,
+      "median_duration_s_display": 5310.0,
+      "median_views_approx": 12750000.0,
+      "median_title_chars": 29.0,
+      "median_title_words": 5.0,
+      "share_flags": {
+        "question_mark": {
+          "count": 0,
+          "share": 0.0
+        },
+        "question_opener": {
+          "count": 0,
+          "share": 0.0
+        },
+        "declarative_anomaly": {
+          "count": 3,
+          "share": 0.75
+        },
+        "investigation_verb": {
+          "count": 2,
+          "share": 0.5
+        },
+        "numbered_list": {
+          "count": 0,
+          "share": 0.0
+        },
+        "recurring_series_token": {
+          "count": 0,
+          "share": 0.0
+        },
+        "explicit_tutorial": {
+          "count": 0,
+          "share": 0.0
+        },
+        "first_person_subject": {
+          "count": 0,
+          "share": 0.0
+        },
+        "minecraft_word": {
+          "count": 0,
+          "share": 0.0
+        },
+        "named_mumbo": {
+          "count": 0,
+          "share": 0.0
+        },
+        "named_hermitcraft": {
+          "count": 0,
+          "share": 0.0
+        },
+        "brackets": {
+          "count": 0,
+          "share": 0.0
+        },
+        "ellipsis": {
+          "count": 0,
+          "share": 0.0
+        },
+        "quote": {
+          "count": 0,
+          "share": 0.0
+        }
+      }
+    }
+  }
+}
