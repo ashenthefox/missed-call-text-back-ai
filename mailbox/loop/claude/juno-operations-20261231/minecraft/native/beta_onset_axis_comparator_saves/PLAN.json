@@ -1,0 +1,251 @@
+{
+  "scope": "same-seed positive X/Z onset physical staged comparator, exact raw source strips, actual native populated saved stage, no client/visible/FPS/travel",
+  "seed": 20261230,
+  "source_receipt_sha256": "1bb260a63bfff1b75a79618dda9450e357dc9759ca4547ccecb2be82db05b80d",
+  "source_topology_sha256": "031a2f403cc4df721828524cb677ca578edd3a2091ddc67179e60d0232ad8e56",
+  "raw_source_rows": [
+    {
+      "axis": "POS_X",
+      "cx": 784422,
+      "cz": 0,
+      "raw_file": "seed20261230/20261230_784422_0.bin",
+      "raw_sha256": "9e49b2a0e816304f37451286ec3bdcb2193ebde1b0332c1a0ad8c1fe86a8b431"
+    },
+    {
+      "axis": "POS_Z",
+      "cx": 0,
+      "cz": 784422,
+      "raw_file": "seed20261230/20261230_0_784422.bin",
+      "raw_sha256": "a1476bb13a0626323057014b107afda0207e7a273c6cfd0f07a6b67b97d54d0e"
+    },
+    {
+      "axis": "POS_X",
+      "cx": 784423,
+      "cz": 0,
+      "raw_file": "seed20261230/20261230_784423_0.bin",
+      "raw_sha256": "eb13106bad8fa90a3e46248328a074518b3662e84cd60c59afbf66cff7d1c376"
+    },
+    {
+      "axis": "POS_Z",
+      "cx": 0,
+      "cz": 784423,
+      "raw_file": "seed20261230/20261230_0_784423.bin",
+      "raw_sha256": "0460ce23858402a10cbb309967b01d3dca9728d5fe635971edc440c30f50db70"
+    },
+    {
+      "axis": "POS_X",
+      "cx": 784424,
+      "cz": 0,
+      "raw_file": "seed20261230/20261230_784424_0.bin",
+      "raw_sha256": "0fb778be317a5d76488374c3220bfa4d5af4c95a9647589cd840df1b4af5c606"
+    },
+    {
+      "axis": "POS_Z",
+      "cx": 0,
+      "cz": 784424,
+      "raw_file": "seed20261230/20261230_0_784424.bin",
+      "raw_sha256": "67859298456392561f62b4a105da31f10c6c734a946028909ea7fd8e0faa69f2"
+    },
+    {
+      "axis": "POS_X",
+      "cx": 784425,
+      "cz": 0,
+      "raw_file": "seed20261230/20261230_784425_0.bin",
+      "raw_sha256": "56185eb59b3147337b28bb04f71e0b8af2f6ffe3d41c4aaf56d9f7d6366e293e"
+    },
+    {
+      "axis": "POS_Z",
+      "cx": 0,
+      "cz": 784425,
+      "raw_file": "seed20261230/20261230_0_784425.bin",
+      "raw_sha256": "b4486e41e0d6cc40fc57a02644a99a4c272df4868778435badb1318377b2b9f9"
+    },
+    {
+      "axis": "POS_X",
+      "cx": 784426,
+      "cz": 0,
+      "raw_file": "seed20261230/20261230_784426_0.bin",
+      "raw_sha256": "c0b186c912118a92dd3c8d7226c70bca9ee0b9745f777c54a0affd446b11218e"
+    },
+    {
+      "axis": "POS_Z",
+      "cx": 0,
+      "cz": 784426,
+      "raw_file": "seed20261230/20261230_0_784426.bin",
+      "raw_sha256": "948bf618b4a4b385e7df3eb4119764d13d7435d8b34b1bb1bd9a8db921d7d2df"
+    },
+    {
+      "axis": "POS_X",
+      "cx": 784427,
+      "cz": 0,
+      "raw_file": "seed20261230/20261230_784427_0.bin",
+      "raw_sha256": "68333cb659f88230baaa3ea32a34c1f0f0601eba0912d51f8dd1d38d505faf3e"
+    },
+    {
+      "axis": "POS_Z",
+      "cx": 0,
+      "cz": 784427,
+      "raw_file": "seed20261230/20261230_0_784427.bin",
+      "raw_sha256": "c59576c89f90475f16c8d4cef9896eba6d86471e6e910e549b2ef5230c44550d"
+    },
+    {
+      "axis": "POS_X",
+      "cx": 784428,
+      "cz": 0,
+      "raw_file": "seed20261230/20261230_784428_0.bin",
+      "raw_sha256": "11079d225a8bfec85034bed70f09da7aec09e6a64fdfcf82bd6d994902985632"
+    },
+    {
+      "axis": "POS_Z",
+      "cx": 0,
+      "cz": 784428,
+      "raw_file": "seed20261230/20261230_0_784428.bin",
+      "raw_sha256": "01816f6d2d987a062ad0ce507fd672a9be5ad90a9887cb4331eee7933b0cff6c"
+    },
+    {
+      "axis": "POS_X",
+      "cx": 784429,
+      "cz": 0,
+      "raw_file": "seed20261230/20261230_784429_0.bin",
+      "raw_sha256": "7c99f54c11401879054ad9674970d3e773cda2d334f33ce69ddafb31d51d67ce"
+    },
+    {
+      "axis": "POS_Z",
+      "cx": 0,
+      "cz": 784429,
+      "raw_file": "seed20261230/20261230_0_784429.bin",
+      "raw_sha256": "d9463b72517836934db993ffa7019ee2e00e8c749f9b62027e375b4cdbb6e778"
+    },
+    {
+      "axis": "POS_X",
+      "cx": 784430,
+      "cz": 0,
+      "raw_file": "seed20261230/20261230_784430_0.bin",
+      "raw_sha256": "18878a6819c9fd79217b2f991c8dc992ea472a60548b71a049a413cc01018968"
+    },
+    {
+      "axis": "POS_Z",
+      "cx": 0,
+      "cz": 784430,
+      "raw_file": "seed20261230/20261230_0_784430.bin",
+      "raw_sha256": "1441f4fa7c3161946f3e1b211d97675bc5473c91e304bb5b73462e08bed63bce"
+    },
+    {
+      "axis": "POS_X",
+      "cx": 784431,
+      "cz": 0,
+      "raw_file": "seed20261230/20261230_784431_0.bin",
+      "raw_sha256": "ccfa7de8b8713ebecca2a0e174083ca6d4a99a2e2fe8c0dd3cc75ba1f4ab3425"
+    },
+    {
+      "axis": "POS_Z",
+      "cx": 0,
+      "cz": 784431,
+      "raw_file": "seed20261230/20261230_0_784431.bin",
+      "raw_sha256": "ab80fcc74cb36d2cd349ffe7c1d24a01e8673e7741ae42f4699bd9a87018109a"
+    },
+    {
+      "axis": "POS_X",
+      "cx": 784432,
+      "cz": 0,
+      "raw_file": "seed20261230/20261230_784432_0.bin",
+      "raw_sha256": "5d415be633511593e322c2827f25f7475e36ba56c156a7b81dc59cd54a17cbe8"
+    },
+    {
+      "axis": "POS_Z",
+      "cx": 0,
+      "cz": 784432,
+      "raw_file": "seed20261230/20261230_0_784432.bin",
+      "raw_sha256": "5963985751882ace9c2e3684c03e9915c91026837248da3f24dbdc2701ad6e67"
+    }
+  ],
+  "raw_candidate_rule": "same outward coordinate and transposed transverse coordinate, in exact preceding chunk784425, both top nonair native id 1/2/3 y<=124; rank min raw Y difference then Manhattan distance to outward12550808 transverse8 then lower outward/transverse; actual safe native populated pair only, no other fallback",
+  "candidate_pairs": [
+    [
+      12550808,
+      13,
+      [
+        [
+          63,
+          2
+        ],
+        [
+          63,
+          2
+        ]
+      ]
+    ],
+    [
+      12550809,
+      14,
+      [
+        [
+          63,
+          2
+        ],
+        [
+          63,
+          2
+        ]
+      ]
+    ],
+    [
+      12550806,
+      12,
+      [
+        [
+          64,
+          2
+        ],
+        [
+          63,
+          2
+        ]
+      ]
+    ],
+    [
+      12550800,
+      4,
+      [
+        [
+          66,
+          2
+        ],
+        [
+          64,
+          2
+        ]
+      ]
+    ],
+    [
+      12550801,
+      3,
+      [
+        [
+          66,
+          2
+        ],
+        [
+          63,
+          2
+        ]
+      ]
+    ],
+    [
+      12550800,
+      3,
+      [
+        [
+          66,
+          2
+        ],
+        [
+          63,
+          2
+        ]
+      ]
+    ]
+  ],
+  "stage_requested": "13 adjacent longitudinal chunks784421..784433 with transverse -2..2 plus 7x7 around candidate central chunk784425/0; actual 11 evidence strip chunks must native TerrainPopulated",
+  "pose": "native inert save metadata only, +X yaw-90 / +Z yaw0, pitch0, same matched outward/transverse safe candidate; actual client absent"
+}

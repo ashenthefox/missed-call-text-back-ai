@@ -1,0 +1,14 @@
+[
+  {
+    "path": "RECOVERED_30DEC/ASHEN_BETA_RENDER_CACHE_HISTORY_SOURCE_30DEC.zip",
+    "bytes": 24209,
+    "sha256": "d0001ba2c999e95eb9b875bccf9f0dd3cf0673ea6d2dd63a39a02c4187cd902e",
+    "members": 11
+  },
+  {
+    "path": "RECOVERED_30DEC/ASHEN_BETA_RENDER_CACHE_HISTORY_RAW_30DEC.zip",
+    "bytes": 381914,
+    "sha256": "836e0d894a1c6f73d4b0c729eb1585b3ea7d7dd95eb7013c9c717bf6e97fbaef",
+    "members": 241
+  }
+]

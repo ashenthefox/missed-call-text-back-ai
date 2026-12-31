@@ -1,0 +1,14 @@
+[
+  {
+    "path": "RECOVERED_30DEC/ASHEN_BETA_FORMATION_RENDER_GEOMETRY_SOURCE_30DEC.zip",
+    "bytes": 21389,
+    "sha256": "df6af2e2618f658c6d6f79660cfc9997bb685f464ea8352921207dfe2477e128",
+    "members": 10
+  },
+  {
+    "path": "RECOVERED_30DEC/ASHEN_BETA_FORMATION_RENDER_INPUT_RAW_30DEC.zip",
+    "bytes": 193388,
+    "sha256": "0da4b903dd3f61cfa6825514c8bdad15a19745917cb451664c33c213dc3933a0",
+    "members": 71
+  }
+]
