@@ -1,0 +1,36 @@
+{
+  "world_archive": "RECOVERED_30DEC/ASHEN_ELEVENTH_BETA_NATIVE_VOID_SAFE_LANDING_SAVE_30DEC.zip",
+  "bytes": 244358,
+  "sha256": "ee7a4d95837c16f6247fe25a1b69e9d5efbee9c81b5c16914dfd8ad10c35bb50",
+  "exact_members": {
+    "ASHEN_AUTHORED_VERTICAL_QUERY_STATION_LANDING/level.dat": "df319d6d7f285804c39f60093024c87d7a3310a89b3c5ffe2d95cc04799bf862",
+    "ASHEN_AUTHORED_VERTICAL_QUERY_STATION_LANDING/level.dat_old": "7ce5f3b63b03fc4f745331607e546bc34128c4f9cbeb02d202339a6a625f939a",
+    "ASHEN_AUTHORED_VERTICAL_QUERY_STATION_LANDING/region/r.-1.-1.mcr": "1d3575a78c6b73928ec4038fed326e6c773edfd08714f5476ac8053b6c9dc017",
+    "ASHEN_AUTHORED_VERTICAL_QUERY_STATION_LANDING/region/r.-1.0.mcr": "72775af871dc1f5bf63635e1d9888ea35b772f5b143053f4bf01a2b23124f08a",
+    "ASHEN_AUTHORED_VERTICAL_QUERY_STATION_LANDING/region/r.0.-1.mcr": "e10cd70e1849cc9f59fe90cb1f8b12a323156d7b46852fc10cba22729474161a",
+    "ASHEN_AUTHORED_VERTICAL_QUERY_STATION_LANDING/region/r.0.0.mcr": "f96a7b5994fc51c7ea8bd92178534d8a71b7460b36366921514bf6fbca77d75c",
+    "ASHEN_AUTHORED_VERTICAL_QUERY_STATION_LANDING/session.lock": "15f75d587e422d543392e8061db5212a1aa65e09652b5a266e3e5b8da34783d2"
+  },
+  "original_archive": "RECOVERED_30DEC/ASHEN_ELEVENTH_BETA_NATIVE_VOID_STATION_SAVE_30DEC.zip",
+  "original_archive_sha256": "699abe576a6463644e70aa894674dc202b109531efa3508c4303f3879b957f4b",
+  "original_archive_members": {
+    "ASHEN_AUTHORED_VERTICAL_QUERY_STATION/level.dat": "7ce5f3b63b03fc4f745331607e546bc34128c4f9cbeb02d202339a6a625f939a",
+    "ASHEN_AUTHORED_VERTICAL_QUERY_STATION/region/r.-1.-1.mcr": "1d3575a78c6b73928ec4038fed326e6c773edfd08714f5476ac8053b6c9dc017",
+    "ASHEN_AUTHORED_VERTICAL_QUERY_STATION/region/r.-1.0.mcr": "72775af871dc1f5bf63635e1d9888ea35b772f5b143053f4bf01a2b23124f08a",
+    "ASHEN_AUTHORED_VERTICAL_QUERY_STATION/region/r.0.-1.mcr": "9064b87414216109168ca35057ac2fc28364a561fc00b9c5c866eca0b5e6e53a",
+    "ASHEN_AUTHORED_VERTICAL_QUERY_STATION/region/r.0.0.mcr": "2437e87f676a9c61a9659c51967fb8ca2703615e8562c1d830193ab66f53a1ec",
+    "ASHEN_AUTHORED_VERTICAL_QUERY_STATION/session.lock": "e925b429578ef629724ae51cc3fa719ecae397b3e9a0467e0cde33edf5dbe7a7"
+  },
+  "cold_native_readback_identical": true,
+  "cold_independent_receipt_identical": true,
+  "frozen_original_and_new_files_unchanged": true,
+  "native_official_client_sha256": "af1fa04b8006d3ef78c7e24f8de4aa56f439a74d7f314827529062d5bab6db4c",
+  "native_read_log_sha256": "d4d2006a704efc07a26a384272b7aa9fd3e15e2950ee0f57f14eebcc3f2ede2c",
+  "primary_receipt_sha256": "93fdec514b1a4fe451e66a1988610398de23f16bfe1d34bffaadc5e0c1492ac4",
+  "exact_original_source_query_and_receipt_hashes": {
+    "prior/BetaVerticalStation.java": "fc92cd3015811a01c4aa53ed95572eaf7ac3af60d6e88ac767dc90fd6d6f6c93",
+    "prior/original_native_query_read.log": "8833398c7c5881ae8cbd650b17bfa694e1257deb79d4fe9dbe992602a130ec2f",
+    "prior/NATIVE_VOID_STATION_RECEIPT.json": "a2ebd80191d97bfe27aed9461e787c6b51c853ef68401fb75001a0e4646cad1d"
+  },
+  "original_script_sha256": "aa13af4c23453c2bed1c47a0b1720f584ec3a0225ac3cf1ff62a1f4f2ad09f3e"
+}

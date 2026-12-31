@@ -1,0 +1,92 @@
+{
+  "scope": "Separate protected in-range lower landing and independent stepped access; source sealed query corridor cannot be entered without changing authored barrier, so no connection/breach. No player, natural void matter, actual descent or client",
+  "world": "ASHEN_AUTHORED_VERTICAL_QUERY_STATION_LANDING",
+  "source_world": "ASHEN_AUTHORED_VERTICAL_QUERY_STATION",
+  "source_archive_sha256": "699abe576a6463644e70aa894674dc202b109531efa3508c4303f3879b957f4b",
+  "seed": 42,
+  "source_sealed_observer": "existing x4..44,z10..13 floor0 roof4; full original boundary, no opening allowed",
+  "independent_access": {
+    "natural_top": [
+      [
+        49,
+        86,
+        -44
+      ],
+      [
+        50,
+        86,
+        -44
+      ],
+      [
+        51,
+        86,
+        -44
+      ]
+    ],
+    "protected_stair": {
+      "x": [
+        49,
+        51
+      ],
+      "z": [
+        -43,
+        42
+      ],
+      "floor_formula": "43-z"
+    },
+    "bend": {
+      "x": [
+        49,
+        57
+      ],
+      "z": [
+        43,
+        45
+      ],
+      "floor_y": 0
+    },
+    "return_corridor": {
+      "x": [
+        55,
+        57
+      ],
+      "z": [
+        16,
+        42
+      ],
+      "floor_y": 0
+    },
+    "separate_landing": {
+      "x": [
+        55,
+        59
+      ],
+      "z": [
+        13,
+        14
+      ],
+      "floor_y": 0
+    },
+    "connecting_landing_entry": [
+      [
+        55,
+        0,
+        15
+      ],
+      [
+        56,
+        0,
+        15
+      ],
+      [
+        57,
+        0,
+        15
+      ]
+    ],
+    "walls_roof": "fully enclosed cobble side walls and roof5 blocks above floor; ordinary in-range glowstone roof accents, no exposed floor gaps; full-block adjacent step change<=1, real ascending/descending movement not tested"
+  },
+  "no_route_to_original_sealed_room": true,
+  "original_query_control": "exact all38 native rows17 rays3 write guards must match original save source; all2580 authored cells and original barrier untouched",
+  "lighting_correction": "Initial protected geometry source/native query passed but new passage min native combined light5; separate fresh build places ordinary integrated roof glowstone on center lanes each row (X50,53,56,58 when path exists); require measured min\u22658, not a client spawn or visual guarantee"
+}
