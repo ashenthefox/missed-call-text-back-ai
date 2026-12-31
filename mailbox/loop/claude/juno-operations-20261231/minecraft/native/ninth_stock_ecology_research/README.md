@@ -1,0 +1,3 @@
+# Ninth film stock ecological control
+Actual native Beta1.7.3 grass callback manual invocation, disposable native world real block/light readback. Scripted RNG controls exact branches and offsets; no native light override. Source light15/open or 0/stone, target open/stone/non-dirt, exact hit/miss and decay zero/nonzero. This does not measure ordinary game random tick frequency or timing, client/player/footage, and cannot establish world consciousness. Native source does not imply authored cross-plot link.
+Compile source JDK25 --release 8 against separately verified official Beta1.7.3 jar, run Java8 seeds42/1337 with source fixture. Run independent verifier on actual logs. No game binaries or classes in archive.
