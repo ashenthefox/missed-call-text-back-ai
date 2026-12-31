@@ -1,0 +1,802 @@
+[
+  {
+    "condition": "farlands_debug",
+    "seed": -2147483648,
+    "dimension": "the_end",
+    "axis": "POS_X",
+    "radius": 12700000,
+    "x": 12700000,
+    "z": 0,
+    "phase": "ONSET_WINDOW",
+    "dimension_min_y": 0,
+    "dimension_height": 256,
+    "noise_settings_min_y": 0,
+    "noise_settings_height": 128,
+    "native_returned_min_y": 0,
+    "native_returned_height": 128,
+    "native_accessor_padding_air_count": 128,
+    "full_dimension_metrics": {
+      "air": 256,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "active_noise_metrics": {
+      "air": 128,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "raw_id_counts": {
+      "0": 256
+    },
+    "raw_file": "farlands_debug/-2147483648_the_end_12700000_0.states",
+    "raw_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  },
+  {
+    "condition": "farlands_debug",
+    "seed": -2147483648,
+    "dimension": "the_end",
+    "axis": "NEG_X",
+    "radius": 12700000,
+    "x": -12700000,
+    "z": 0,
+    "phase": "ONSET_WINDOW",
+    "dimension_min_y": 0,
+    "dimension_height": 256,
+    "noise_settings_min_y": 0,
+    "noise_settings_height": 128,
+    "native_returned_min_y": 0,
+    "native_returned_height": 128,
+    "native_accessor_padding_air_count": 128,
+    "full_dimension_metrics": {
+      "air": 256,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "active_noise_metrics": {
+      "air": 128,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "raw_id_counts": {
+      "0": 256
+    },
+    "raw_file": "farlands_debug/-2147483648_the_end_-12700000_0.states",
+    "raw_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  },
+  {
+    "condition": "farlands_debug",
+    "seed": -2147483648,
+    "dimension": "the_end",
+    "axis": "POS_Z",
+    "radius": 12700000,
+    "x": 0,
+    "z": 12700000,
+    "phase": "ONSET_WINDOW",
+    "dimension_min_y": 0,
+    "dimension_height": 256,
+    "noise_settings_min_y": 0,
+    "noise_settings_height": 128,
+    "native_returned_min_y": 0,
+    "native_returned_height": 128,
+    "native_accessor_padding_air_count": 128,
+    "full_dimension_metrics": {
+      "air": 256,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "active_noise_metrics": {
+      "air": 128,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "raw_id_counts": {
+      "0": 256
+    },
+    "raw_file": "farlands_debug/-2147483648_the_end_0_12700000.states",
+    "raw_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  },
+  {
+    "condition": "farlands_debug",
+    "seed": -2147483648,
+    "dimension": "the_end",
+    "axis": "NEG_Z",
+    "radius": 12700000,
+    "x": 0,
+    "z": -12700000,
+    "phase": "ONSET_WINDOW",
+    "dimension_min_y": 0,
+    "dimension_height": 256,
+    "noise_settings_min_y": 0,
+    "noise_settings_height": 128,
+    "native_returned_min_y": 0,
+    "native_returned_height": 128,
+    "native_accessor_padding_air_count": 128,
+    "full_dimension_metrics": {
+      "air": 256,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "active_noise_metrics": {
+      "air": 128,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "raw_id_counts": {
+      "0": 256
+    },
+    "raw_file": "farlands_debug/-2147483648_the_end_0_-12700000.states",
+    "raw_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  },
+  {
+    "condition": "farlands_debug",
+    "seed": -2147483648,
+    "dimension": "the_end",
+    "axis": "POS_X",
+    "radius": 12800000,
+    "x": 12800000,
+    "z": 0,
+    "phase": "ONSET_WINDOW",
+    "dimension_min_y": 0,
+    "dimension_height": 256,
+    "noise_settings_min_y": 0,
+    "noise_settings_height": 128,
+    "native_returned_min_y": 0,
+    "native_returned_height": 128,
+    "native_accessor_padding_air_count": 128,
+    "full_dimension_metrics": {
+      "air": 256,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "active_noise_metrics": {
+      "air": 128,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "raw_id_counts": {
+      "0": 256
+    },
+    "raw_file": "farlands_debug/-2147483648_the_end_12800000_0.states",
+    "raw_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  },
+  {
+    "condition": "farlands_debug",
+    "seed": -2147483648,
+    "dimension": "the_end",
+    "axis": "NEG_X",
+    "radius": 12800000,
+    "x": -12800000,
+    "z": 0,
+    "phase": "ONSET_WINDOW",
+    "dimension_min_y": 0,
+    "dimension_height": 256,
+    "noise_settings_min_y": 0,
+    "noise_settings_height": 128,
+    "native_returned_min_y": 0,
+    "native_returned_height": 128,
+    "native_accessor_padding_air_count": 128,
+    "full_dimension_metrics": {
+      "air": 256,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "active_noise_metrics": {
+      "air": 128,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "raw_id_counts": {
+      "0": 256
+    },
+    "raw_file": "farlands_debug/-2147483648_the_end_-12800000_0.states",
+    "raw_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  },
+  {
+    "condition": "farlands_debug",
+    "seed": -2147483648,
+    "dimension": "the_end",
+    "axis": "POS_Z",
+    "radius": 12800000,
+    "x": 0,
+    "z": 12800000,
+    "phase": "ONSET_WINDOW",
+    "dimension_min_y": 0,
+    "dimension_height": 256,
+    "noise_settings_min_y": 0,
+    "noise_settings_height": 128,
+    "native_returned_min_y": 0,
+    "native_returned_height": 128,
+    "native_accessor_padding_air_count": 128,
+    "full_dimension_metrics": {
+      "air": 256,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "active_noise_metrics": {
+      "air": 128,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "raw_id_counts": {
+      "0": 256
+    },
+    "raw_file": "farlands_debug/-2147483648_the_end_0_12800000.states",
+    "raw_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  },
+  {
+    "condition": "farlands_debug",
+    "seed": -2147483648,
+    "dimension": "the_end",
+    "axis": "NEG_Z",
+    "radius": 12800000,
+    "x": 0,
+    "z": -12800000,
+    "phase": "ONSET_WINDOW",
+    "dimension_min_y": 0,
+    "dimension_height": 256,
+    "noise_settings_min_y": 0,
+    "noise_settings_height": 128,
+    "native_returned_min_y": 0,
+    "native_returned_height": 128,
+    "native_accessor_padding_air_count": 128,
+    "full_dimension_metrics": {
+      "air": 256,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "active_noise_metrics": {
+      "air": 128,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "raw_id_counts": {
+      "0": 256
+    },
+    "raw_file": "farlands_debug/-2147483648_the_end_0_-12800000.states",
+    "raw_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  },
+  {
+    "condition": "farlands_debug",
+    "seed": -2147483648,
+    "dimension": "the_end",
+    "axis": "POS_X",
+    "radius": 13000000,
+    "x": 13000000,
+    "z": 0,
+    "phase": "ONSET_WINDOW",
+    "dimension_min_y": 0,
+    "dimension_height": 256,
+    "noise_settings_min_y": 0,
+    "noise_settings_height": 128,
+    "native_returned_min_y": 0,
+    "native_returned_height": 128,
+    "native_accessor_padding_air_count": 128,
+    "full_dimension_metrics": {
+      "air": 256,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "active_noise_metrics": {
+      "air": 128,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "raw_id_counts": {
+      "0": 256
+    },
+    "raw_file": "farlands_debug/-2147483648_the_end_13000000_0.states",
+    "raw_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  },
+  {
+    "condition": "farlands_debug",
+    "seed": -2147483648,
+    "dimension": "the_end",
+    "axis": "NEG_X",
+    "radius": 13000000,
+    "x": -13000000,
+    "z": 0,
+    "phase": "ONSET_WINDOW",
+    "dimension_min_y": 0,
+    "dimension_height": 256,
+    "noise_settings_min_y": 0,
+    "noise_settings_height": 128,
+    "native_returned_min_y": 0,
+    "native_returned_height": 128,
+    "native_accessor_padding_air_count": 128,
+    "full_dimension_metrics": {
+      "air": 256,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "active_noise_metrics": {
+      "air": 128,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "raw_id_counts": {
+      "0": 256
+    },
+    "raw_file": "farlands_debug/-2147483648_the_end_-13000000_0.states",
+    "raw_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  },
+  {
+    "condition": "farlands_debug",
+    "seed": -2147483648,
+    "dimension": "the_end",
+    "axis": "POS_Z",
+    "radius": 13000000,
+    "x": 0,
+    "z": 13000000,
+    "phase": "ONSET_WINDOW",
+    "dimension_min_y": 0,
+    "dimension_height": 256,
+    "noise_settings_min_y": 0,
+    "noise_settings_height": 128,
+    "native_returned_min_y": 0,
+    "native_returned_height": 128,
+    "native_accessor_padding_air_count": 128,
+    "full_dimension_metrics": {
+      "air": 256,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "active_noise_metrics": {
+      "air": 128,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "raw_id_counts": {
+      "0": 256
+    },
+    "raw_file": "farlands_debug/-2147483648_the_end_0_13000000.states",
+    "raw_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  },
+  {
+    "condition": "farlands_debug",
+    "seed": -2147483648,
+    "dimension": "the_end",
+    "axis": "NEG_Z",
+    "radius": 13000000,
+    "x": 0,
+    "z": -13000000,
+    "phase": "ONSET_WINDOW",
+    "dimension_min_y": 0,
+    "dimension_height": 256,
+    "noise_settings_min_y": 0,
+    "noise_settings_height": 128,
+    "native_returned_min_y": 0,
+    "native_returned_height": 128,
+    "native_accessor_padding_air_count": 128,
+    "full_dimension_metrics": {
+      "air": 256,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "active_noise_metrics": {
+      "air": 128,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "raw_id_counts": {
+      "0": 256
+    },
+    "raw_file": "farlands_debug/-2147483648_the_end_0_-13000000.states",
+    "raw_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  },
+  {
+    "condition": "farlands_debug",
+    "seed": -2147483648,
+    "dimension": "the_end",
+    "axis": "POS_X",
+    "radius": 20000000,
+    "x": 20000000,
+    "z": 0,
+    "phase": "DISTANT_SAMPLING",
+    "dimension_min_y": 0,
+    "dimension_height": 256,
+    "noise_settings_min_y": 0,
+    "noise_settings_height": 128,
+    "native_returned_min_y": 0,
+    "native_returned_height": 128,
+    "native_accessor_padding_air_count": 128,
+    "full_dimension_metrics": {
+      "air": 256,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "active_noise_metrics": {
+      "air": 128,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "raw_id_counts": {
+      "0": 256
+    },
+    "raw_file": "farlands_debug/-2147483648_the_end_20000000_0.states",
+    "raw_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  },
+  {
+    "condition": "farlands_debug",
+    "seed": -2147483648,
+    "dimension": "the_end",
+    "axis": "NEG_X",
+    "radius": 20000000,
+    "x": -20000000,
+    "z": 0,
+    "phase": "DISTANT_SAMPLING",
+    "dimension_min_y": 0,
+    "dimension_height": 256,
+    "noise_settings_min_y": 0,
+    "noise_settings_height": 128,
+    "native_returned_min_y": 0,
+    "native_returned_height": 128,
+    "native_accessor_padding_air_count": 128,
+    "full_dimension_metrics": {
+      "air": 256,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "active_noise_metrics": {
+      "air": 128,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "raw_id_counts": {
+      "0": 256
+    },
+    "raw_file": "farlands_debug/-2147483648_the_end_-20000000_0.states",
+    "raw_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  },
+  {
+    "condition": "farlands_debug",
+    "seed": -2147483648,
+    "dimension": "the_end",
+    "axis": "POS_Z",
+    "radius": 20000000,
+    "x": 0,
+    "z": 20000000,
+    "phase": "DISTANT_SAMPLING",
+    "dimension_min_y": 0,
+    "dimension_height": 256,
+    "noise_settings_min_y": 0,
+    "noise_settings_height": 128,
+    "native_returned_min_y": 0,
+    "native_returned_height": 128,
+    "native_accessor_padding_air_count": 128,
+    "full_dimension_metrics": {
+      "air": 256,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "active_noise_metrics": {
+      "air": 128,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "raw_id_counts": {
+      "0": 256
+    },
+    "raw_file": "farlands_debug/-2147483648_the_end_0_20000000.states",
+    "raw_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  },
+  {
+    "condition": "farlands_debug",
+    "seed": -2147483648,
+    "dimension": "the_end",
+    "axis": "NEG_Z",
+    "radius": 20000000,
+    "x": 0,
+    "z": -20000000,
+    "phase": "DISTANT_SAMPLING",
+    "dimension_min_y": 0,
+    "dimension_height": 256,
+    "noise_settings_min_y": 0,
+    "noise_settings_height": 128,
+    "native_returned_min_y": 0,
+    "native_returned_height": 128,
+    "native_accessor_padding_air_count": 128,
+    "full_dimension_metrics": {
+      "air": 256,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "active_noise_metrics": {
+      "air": 128,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "raw_id_counts": {
+      "0": 256
+    },
+    "raw_file": "farlands_debug/-2147483648_the_end_0_-20000000.states",
+    "raw_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  },
+  {
+    "condition": "farlands_debug",
+    "seed": -2147483648,
+    "dimension": "the_end",
+    "axis": "POS_X",
+    "radius": 29999984,
+    "x": 29999984,
+    "z": 0,
+    "phase": "DISTANT_SAMPLING",
+    "dimension_min_y": 0,
+    "dimension_height": 256,
+    "noise_settings_min_y": 0,
+    "noise_settings_height": 128,
+    "native_returned_min_y": 0,
+    "native_returned_height": 128,
+    "native_accessor_padding_air_count": 128,
+    "full_dimension_metrics": {
+      "air": 256,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "active_noise_metrics": {
+      "air": 128,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "raw_id_counts": {
+      "0": 256
+    },
+    "raw_file": "farlands_debug/-2147483648_the_end_29999984_0.states",
+    "raw_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  },
+  {
+    "condition": "farlands_debug",
+    "seed": -2147483648,
+    "dimension": "the_end",
+    "axis": "NEG_X",
+    "radius": 29999984,
+    "x": -29999984,
+    "z": 0,
+    "phase": "DISTANT_SAMPLING",
+    "dimension_min_y": 0,
+    "dimension_height": 256,
+    "noise_settings_min_y": 0,
+    "noise_settings_height": 128,
+    "native_returned_min_y": 0,
+    "native_returned_height": 128,
+    "native_accessor_padding_air_count": 128,
+    "full_dimension_metrics": {
+      "air": 256,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "active_noise_metrics": {
+      "air": 128,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "raw_id_counts": {
+      "0": 256
+    },
+    "raw_file": "farlands_debug/-2147483648_the_end_-29999984_0.states",
+    "raw_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  },
+  {
+    "condition": "farlands_debug",
+    "seed": -2147483648,
+    "dimension": "the_end",
+    "axis": "POS_Z",
+    "radius": 29999984,
+    "x": 0,
+    "z": 29999984,
+    "phase": "DISTANT_SAMPLING",
+    "dimension_min_y": 0,
+    "dimension_height": 256,
+    "noise_settings_min_y": 0,
+    "noise_settings_height": 128,
+    "native_returned_min_y": 0,
+    "native_returned_height": 128,
+    "native_accessor_padding_air_count": 128,
+    "full_dimension_metrics": {
+      "air": 256,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "active_noise_metrics": {
+      "air": 128,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "raw_id_counts": {
+      "0": 256
+    },
+    "raw_file": "farlands_debug/-2147483648_the_end_0_29999984.states",
+    "raw_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  },
+  {
+    "condition": "farlands_debug",
+    "seed": -2147483648,
+    "dimension": "the_end",
+    "axis": "NEG_Z",
+    "radius": 29999984,
+    "x": 0,
+    "z": -29999984,
+    "phase": "DISTANT_SAMPLING",
+    "dimension_min_y": 0,
+    "dimension_height": 256,
+    "noise_settings_min_y": 0,
+    "noise_settings_height": 128,
+    "native_returned_min_y": 0,
+    "native_returned_height": 128,
+    "native_accessor_padding_air_count": 128,
+    "full_dimension_metrics": {
+      "air": 256,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "active_noise_metrics": {
+      "air": 128,
+      "water": 0,
+      "lava": 0,
+      "solid": 0,
+      "other": 0,
+      "solid_min_y": null,
+      "solid_max_y": null
+    },
+    "raw_id_counts": {
+      "0": 256
+    },
+    "raw_file": "farlands_debug/-2147483648_the_end_0_-29999984.states",
+    "raw_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  }
+]
