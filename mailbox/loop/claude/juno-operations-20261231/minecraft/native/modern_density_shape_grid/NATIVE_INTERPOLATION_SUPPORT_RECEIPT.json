@@ -1,0 +1,961 @@
+{
+  "scope": "Exact native InterpolatedFunction expanded support lattice manually constructed from official sampleWithBlockStep bytecode, child separately bound/evaluated over that support in native NoiseChunk, native interpolated anchor sampled separately. Independently reproduced all 384 output float bits with measured corner values and exact source float32 lerp + vertical increment order (not patched runtime or execution trace). At aligned x0 anchor, expanding requested X width from1 to2 introduces x4 nonfinite support; Mth.lerp(0,a,b) evaluates a +0*(b-a), nan propagates even at zero X fraction. Origin of NaN upstream inside child remains unproven.",
+  "parent_shape_receipt_sha256": "1bc24dd01dfcc939e22eac35c7649078918991033a6dc4a097f6e224e6dc3f18",
+  "source_sha256": "a6990f0150873c1535a753b6a8444cc374d5a486ab22a764b4e67a048c0e8a0a",
+  "verifier_sha256": "89a424815b84f910025cbf15f3a303c3ee18f97a2478a5d44216971d5ccb85d1",
+  "cell_size_xz": 4,
+  "cell_size_y": 8,
+  "cold_exact_files": 16,
+  "cold_exact_bytes": 15816,
+  "cold_exact_log_rows": 10,
+  "cases": [
+    {
+      "tag": "-3000000_1x1",
+      "lattice_shape": [
+        1,
+        49,
+        1
+      ],
+      "support_origin": [
+        0,
+        -64,
+        -3000000
+      ],
+      "support_step": [
+        4,
+        8,
+        4
+      ],
+      "columns": [
+        {
+          "x": 0,
+          "z": -3000000,
+          "support_nan_count": 39,
+          "support_nan_y": [
+            -56,
+            -48,
+            -40,
+            -32,
+            -24,
+            -16,
+            -8,
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            112,
+            120,
+            128,
+            136,
+            144,
+            152,
+            160,
+            168,
+            176,
+            184,
+            192,
+            200,
+            208,
+            216,
+            224,
+            232,
+            240,
+            248
+          ],
+          "support_infinite": 0,
+          "support_nan_bits": [
+            "ffc00000"
+          ]
+        }
+      ],
+      "interpolated_nan_count": 320,
+      "interpolated_nan_bits": [
+        "ffc00000"
+      ],
+      "independent_source_arithmetic_exact_bits": true,
+      "parent_graph_exact_match": false,
+      "files": {
+        "lattice": {
+          "sha256": "ba8e1e060ec2aae8485557fd0c78ff466735be69ad6b16000d52365220e062ad",
+          "bytes": 196,
+          "path": "support/-3000000_1x1.lattice"
+        },
+        "interpolated": {
+          "sha256": "afdabadb5e92ba8788db16903557736fca3e6c3ace8321534a553b81756dde16",
+          "bytes": 1536,
+          "path": "support/-3000000_1x1.interpolated"
+        }
+      }
+    },
+    {
+      "tag": "-3000000_2x1",
+      "lattice_shape": [
+        2,
+        49,
+        1
+      ],
+      "support_origin": [
+        0,
+        -64,
+        -3000000
+      ],
+      "support_step": [
+        4,
+        8,
+        4
+      ],
+      "columns": [
+        {
+          "x": 0,
+          "z": -3000000,
+          "support_nan_count": 39,
+          "support_nan_y": [
+            -56,
+            -48,
+            -40,
+            -32,
+            -24,
+            -16,
+            -8,
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            112,
+            120,
+            128,
+            136,
+            144,
+            152,
+            160,
+            168,
+            176,
+            184,
+            192,
+            200,
+            208,
+            216,
+            224,
+            232,
+            240,
+            248
+          ],
+          "support_infinite": 0,
+          "support_nan_bits": [
+            "ffc00000"
+          ]
+        },
+        {
+          "x": 4,
+          "z": -3000000,
+          "support_nan_count": 39,
+          "support_nan_y": [
+            -56,
+            -48,
+            -40,
+            -32,
+            -24,
+            -16,
+            -8,
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            112,
+            120,
+            128,
+            136,
+            144,
+            152,
+            160,
+            168,
+            176,
+            184,
+            192,
+            200,
+            208,
+            216,
+            224,
+            232,
+            240,
+            248
+          ],
+          "support_infinite": 0,
+          "support_nan_bits": [
+            "ffc00000"
+          ]
+        }
+      ],
+      "interpolated_nan_count": 320,
+      "interpolated_nan_bits": [
+        "ffc00000"
+      ],
+      "independent_source_arithmetic_exact_bits": true,
+      "parent_graph_exact_match": false,
+      "files": {
+        "lattice": {
+          "sha256": "620483e1b32254deabf2f085dc40c7c4ba1343456840ecf058ab7d70aa8ff891",
+          "bytes": 392,
+          "path": "support/-3000000_2x1.lattice"
+        },
+        "interpolated": {
+          "sha256": "afdabadb5e92ba8788db16903557736fca3e6c3ace8321534a553b81756dde16",
+          "bytes": 1536,
+          "path": "support/-3000000_2x1.interpolated"
+        }
+      }
+    },
+    {
+      "tag": "-3000000_1x2",
+      "lattice_shape": [
+        1,
+        49,
+        2
+      ],
+      "support_origin": [
+        0,
+        -64,
+        -3000000
+      ],
+      "support_step": [
+        4,
+        8,
+        4
+      ],
+      "columns": [
+        {
+          "x": 0,
+          "z": -3000000,
+          "support_nan_count": 39,
+          "support_nan_y": [
+            -56,
+            -48,
+            -40,
+            -32,
+            -24,
+            -16,
+            -8,
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            112,
+            120,
+            128,
+            136,
+            144,
+            152,
+            160,
+            168,
+            176,
+            184,
+            192,
+            200,
+            208,
+            216,
+            224,
+            232,
+            240,
+            248
+          ],
+          "support_infinite": 0,
+          "support_nan_bits": [
+            "ffc00000"
+          ]
+        },
+        {
+          "x": 0,
+          "z": -2999996,
+          "support_nan_count": 39,
+          "support_nan_y": [
+            -56,
+            -48,
+            -40,
+            -32,
+            -24,
+            -16,
+            -8,
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            112,
+            120,
+            128,
+            136,
+            144,
+            152,
+            160,
+            168,
+            176,
+            184,
+            192,
+            200,
+            208,
+            216,
+            224,
+            232,
+            240,
+            248
+          ],
+          "support_infinite": 0,
+          "support_nan_bits": [
+            "ffc00000"
+          ]
+        }
+      ],
+      "interpolated_nan_count": 320,
+      "interpolated_nan_bits": [
+        "ffc00000"
+      ],
+      "independent_source_arithmetic_exact_bits": true,
+      "parent_graph_exact_match": false,
+      "files": {
+        "lattice": {
+          "sha256": "7b8740d75abff1a0787a5d2a7df02507930b806aebc7cd0b0487f668d2643614",
+          "bytes": 392,
+          "path": "support/-3000000_1x2.lattice"
+        },
+        "interpolated": {
+          "sha256": "afdabadb5e92ba8788db16903557736fca3e6c3ace8321534a553b81756dde16",
+          "bytes": 1536,
+          "path": "support/-3000000_1x2.interpolated"
+        }
+      }
+    },
+    {
+      "tag": "-3000000_2x2",
+      "lattice_shape": [
+        2,
+        49,
+        2
+      ],
+      "support_origin": [
+        0,
+        -64,
+        -3000000
+      ],
+      "support_step": [
+        4,
+        8,
+        4
+      ],
+      "columns": [
+        {
+          "x": 0,
+          "z": -3000000,
+          "support_nan_count": 39,
+          "support_nan_y": [
+            -56,
+            -48,
+            -40,
+            -32,
+            -24,
+            -16,
+            -8,
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            112,
+            120,
+            128,
+            136,
+            144,
+            152,
+            160,
+            168,
+            176,
+            184,
+            192,
+            200,
+            208,
+            216,
+            224,
+            232,
+            240,
+            248
+          ],
+          "support_infinite": 0,
+          "support_nan_bits": [
+            "ffc00000"
+          ]
+        },
+        {
+          "x": 0,
+          "z": -2999996,
+          "support_nan_count": 39,
+          "support_nan_y": [
+            -56,
+            -48,
+            -40,
+            -32,
+            -24,
+            -16,
+            -8,
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            112,
+            120,
+            128,
+            136,
+            144,
+            152,
+            160,
+            168,
+            176,
+            184,
+            192,
+            200,
+            208,
+            216,
+            224,
+            232,
+            240,
+            248
+          ],
+          "support_infinite": 0,
+          "support_nan_bits": [
+            "ffc00000"
+          ]
+        },
+        {
+          "x": 4,
+          "z": -3000000,
+          "support_nan_count": 39,
+          "support_nan_y": [
+            -56,
+            -48,
+            -40,
+            -32,
+            -24,
+            -16,
+            -8,
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            112,
+            120,
+            128,
+            136,
+            144,
+            152,
+            160,
+            168,
+            176,
+            184,
+            192,
+            200,
+            208,
+            216,
+            224,
+            232,
+            240,
+            248
+          ],
+          "support_infinite": 0,
+          "support_nan_bits": [
+            "ffc00000"
+          ]
+        },
+        {
+          "x": 4,
+          "z": -2999996,
+          "support_nan_count": 39,
+          "support_nan_y": [
+            -56,
+            -48,
+            -40,
+            -32,
+            -24,
+            -16,
+            -8,
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            112,
+            120,
+            128,
+            136,
+            144,
+            152,
+            160,
+            168,
+            176,
+            184,
+            192,
+            200,
+            208,
+            216,
+            224,
+            232,
+            240,
+            248
+          ],
+          "support_infinite": 0,
+          "support_nan_bits": [
+            "ffc00000"
+          ]
+        }
+      ],
+      "interpolated_nan_count": 320,
+      "interpolated_nan_bits": [
+        "ffc00000"
+      ],
+      "independent_source_arithmetic_exact_bits": true,
+      "parent_graph_exact_match": false,
+      "files": {
+        "lattice": {
+          "sha256": "927fd1316b7fbc9efa2928f899abde5eb54348fe349fe5183b0c8b7a84b8d7b9",
+          "bytes": 784,
+          "path": "support/-3000000_2x2.lattice"
+        },
+        "interpolated": {
+          "sha256": "afdabadb5e92ba8788db16903557736fca3e6c3ace8321534a553b81756dde16",
+          "bytes": 1536,
+          "path": "support/-3000000_2x2.interpolated"
+        }
+      }
+    },
+    {
+      "tag": "-3200000_1x1",
+      "lattice_shape": [
+        1,
+        49,
+        1
+      ],
+      "support_origin": [
+        0,
+        -64,
+        -3200000
+      ],
+      "support_step": [
+        4,
+        8,
+        4
+      ],
+      "columns": [
+        {
+          "x": 0,
+          "z": -3200000,
+          "support_nan_count": 0,
+          "support_nan_y": [],
+          "support_infinite": 0,
+          "support_nan_bits": []
+        }
+      ],
+      "interpolated_nan_count": 0,
+      "interpolated_nan_bits": [],
+      "independent_source_arithmetic_exact_bits": true,
+      "parent_graph_exact_match": true,
+      "files": {
+        "lattice": {
+          "sha256": "aa3f0259aecbaf662fd68c086b17ba6c487f7100ccbee450caabae071654708d",
+          "bytes": 196,
+          "path": "support/-3200000_1x1.lattice"
+        },
+        "interpolated": {
+          "sha256": "d029724eafbf88c4ea9ac543e8d61913507a034ad30c014dd7b35de0761b6b22",
+          "bytes": 1536,
+          "path": "support/-3200000_1x1.interpolated"
+        }
+      }
+    },
+    {
+      "tag": "-3200000_2x1",
+      "lattice_shape": [
+        2,
+        49,
+        1
+      ],
+      "support_origin": [
+        0,
+        -64,
+        -3200000
+      ],
+      "support_step": [
+        4,
+        8,
+        4
+      ],
+      "columns": [
+        {
+          "x": 0,
+          "z": -3200000,
+          "support_nan_count": 0,
+          "support_nan_y": [],
+          "support_infinite": 0,
+          "support_nan_bits": []
+        },
+        {
+          "x": 4,
+          "z": -3200000,
+          "support_nan_count": 39,
+          "support_nan_y": [
+            -56,
+            -48,
+            -40,
+            -32,
+            -24,
+            -16,
+            -8,
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            112,
+            120,
+            128,
+            136,
+            144,
+            152,
+            160,
+            168,
+            176,
+            184,
+            192,
+            200,
+            208,
+            216,
+            224,
+            232,
+            240,
+            248
+          ],
+          "support_infinite": 0,
+          "support_nan_bits": [
+            "ffc00000"
+          ]
+        }
+      ],
+      "interpolated_nan_count": 320,
+      "interpolated_nan_bits": [
+        "ffc00000"
+      ],
+      "independent_source_arithmetic_exact_bits": true,
+      "parent_graph_exact_match": true,
+      "files": {
+        "lattice": {
+          "sha256": "d87389a3f323d59d9c0090f4022450fed521db73f23ef78003ad99ec312e7b8f",
+          "bytes": 392,
+          "path": "support/-3200000_2x1.lattice"
+        },
+        "interpolated": {
+          "sha256": "afdabadb5e92ba8788db16903557736fca3e6c3ace8321534a553b81756dde16",
+          "bytes": 1536,
+          "path": "support/-3200000_2x1.interpolated"
+        }
+      }
+    },
+    {
+      "tag": "-3200000_1x2",
+      "lattice_shape": [
+        1,
+        49,
+        2
+      ],
+      "support_origin": [
+        0,
+        -64,
+        -3200000
+      ],
+      "support_step": [
+        4,
+        8,
+        4
+      ],
+      "columns": [
+        {
+          "x": 0,
+          "z": -3200000,
+          "support_nan_count": 0,
+          "support_nan_y": [],
+          "support_infinite": 0,
+          "support_nan_bits": []
+        },
+        {
+          "x": 0,
+          "z": -3199996,
+          "support_nan_count": 0,
+          "support_nan_y": [],
+          "support_infinite": 0,
+          "support_nan_bits": []
+        }
+      ],
+      "interpolated_nan_count": 0,
+      "interpolated_nan_bits": [],
+      "independent_source_arithmetic_exact_bits": true,
+      "parent_graph_exact_match": true,
+      "files": {
+        "lattice": {
+          "sha256": "3003ab4877c5ea4292518da0de3fb31a8fe307640f8269dabb2e1435b034ce82",
+          "bytes": 392,
+          "path": "support/-3200000_1x2.lattice"
+        },
+        "interpolated": {
+          "sha256": "d029724eafbf88c4ea9ac543e8d61913507a034ad30c014dd7b35de0761b6b22",
+          "bytes": 1536,
+          "path": "support/-3200000_1x2.interpolated"
+        }
+      }
+    },
+    {
+      "tag": "-3200000_2x2",
+      "lattice_shape": [
+        2,
+        49,
+        2
+      ],
+      "support_origin": [
+        0,
+        -64,
+        -3200000
+      ],
+      "support_step": [
+        4,
+        8,
+        4
+      ],
+      "columns": [
+        {
+          "x": 0,
+          "z": -3200000,
+          "support_nan_count": 0,
+          "support_nan_y": [],
+          "support_infinite": 0,
+          "support_nan_bits": []
+        },
+        {
+          "x": 0,
+          "z": -3199996,
+          "support_nan_count": 0,
+          "support_nan_y": [],
+          "support_infinite": 0,
+          "support_nan_bits": []
+        },
+        {
+          "x": 4,
+          "z": -3200000,
+          "support_nan_count": 39,
+          "support_nan_y": [
+            -56,
+            -48,
+            -40,
+            -32,
+            -24,
+            -16,
+            -8,
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            112,
+            120,
+            128,
+            136,
+            144,
+            152,
+            160,
+            168,
+            176,
+            184,
+            192,
+            200,
+            208,
+            216,
+            224,
+            232,
+            240,
+            248
+          ],
+          "support_infinite": 0,
+          "support_nan_bits": [
+            "ffc00000"
+          ]
+        },
+        {
+          "x": 4,
+          "z": -3199996,
+          "support_nan_count": 39,
+          "support_nan_y": [
+            -56,
+            -48,
+            -40,
+            -32,
+            -24,
+            -16,
+            -8,
+            0,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            72,
+            80,
+            88,
+            96,
+            104,
+            112,
+            120,
+            128,
+            136,
+            144,
+            152,
+            160,
+            168,
+            176,
+            184,
+            192,
+            200,
+            208,
+            216,
+            224,
+            232,
+            240,
+            248
+          ],
+          "support_infinite": 0,
+          "support_nan_bits": [
+            "ffc00000"
+          ]
+        }
+      ],
+      "interpolated_nan_count": 320,
+      "interpolated_nan_bits": [
+        "ffc00000"
+      ],
+      "independent_source_arithmetic_exact_bits": true,
+      "parent_graph_exact_match": true,
+      "files": {
+        "lattice": {
+          "sha256": "b3eb1e58c66bafb436cf0ed9210e86fb91ccffd4e349f0377dc9bfbccd004652",
+          "bytes": 784,
+          "path": "support/-3200000_2x2.lattice"
+        },
+        "interpolated": {
+          "sha256": "afdabadb5e92ba8788db16903557736fca3e6c3ace8321534a553b81756dde16",
+          "bytes": 1536,
+          "path": "support/-3200000_2x2.interpolated"
+        }
+      }
+    }
+  ]
+}

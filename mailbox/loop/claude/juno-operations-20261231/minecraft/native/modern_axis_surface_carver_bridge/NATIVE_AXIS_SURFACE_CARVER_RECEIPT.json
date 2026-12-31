@@ -1,0 +1,1353 @@
+{
+  "pair_stage_exact": {
+    "-98765_2850000_0": {
+      "fill": false,
+      "surface": false,
+      "carvers": false
+    },
+    "-123456789_2850000_-4": {
+      "fill": false,
+      "surface": false,
+      "carvers": false
+    },
+    "87654321_-2900000_2900000": {
+      "fill": false,
+      "surface": false,
+      "carvers": false
+    },
+    "-123456789_-2950000_0": {
+      "fill": false,
+      "surface": false,
+      "carvers": false
+    },
+    "-123456789_-2950000_2950000": {
+      "fill": false,
+      "surface": false,
+      "carvers": false
+    },
+    "-123456789_2800000_-2800000": {
+      "fill": true,
+      "surface": true,
+      "carvers": true
+    },
+    "17_0_0": {
+      "fill": true,
+      "surface": true,
+      "carvers": true
+    }
+  },
+  "scope": "Exact official isolated native biome palette \u2192 doFill \u2192 buildSurface \u2192 generateCarvers with null WorldGenRegion; no structures/FULL or later stages, client, actual server/world, final level. Matched sole Farlands flag; selected anchors not representative. All initial fill raw arrays bound to frozen parent.",
+  "official_server_sha256": "18d6ad2986227ea55eb18f8ee6929999a4c48c0bbd623c36af3d2f64d3180e4a",
+  "prior_receipt_sha256": "9ff6d026d4cf1b9bc85ef33931df587ec0f241492691bd22b48a32dbf085e2a0",
+  "plan_sha256": "3e1876429a679d097cbe38513d2db029d1ffc833cc27feddedf9b41988a9ad97",
+  "cold_exact": true,
+  "runs": {
+    "on": {
+      "meta": [
+        "true",
+        "true",
+        "5018",
+        "-64",
+        "384",
+        "7",
+        "146",
+        "1"
+      ],
+      "rows": [
+        {
+          "id": "-98765_2850000_0",
+          "category": "Y0_sub",
+          "prior_fill_exact": true,
+          "full_chunk_counts": {
+            "fill": {
+              "lava": 2560,
+              "air": 95581,
+              "water": 163
+            },
+            "surface": {
+              "lava": 2560,
+              "air": 95581,
+              "water": 163
+            },
+            "carvers": {
+              "lava": 2560,
+              "air": 95581,
+              "water": 163
+            }
+          },
+          "anchor_counts": {
+            "fill": {
+              "lava": 10,
+              "air": 374
+            },
+            "surface": {
+              "lava": 10,
+              "air": 374
+            },
+            "carvers": {
+              "lava": 10,
+              "air": 374
+            }
+          },
+          "fill_to_surface": {
+            "raw_state_changes": 0,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {},
+            "raw_transitions": {}
+          },
+          "surface_to_carvers": {
+            "raw_state_changes": 0,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {},
+            "raw_transitions": {}
+          },
+          "fill_to_carvers": {
+            "raw_state_changes": 0,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {},
+            "raw_transitions": {}
+          },
+          "raw_sha256": {
+            "fill": "6f9204488920082571dac6873affea749844b94a6efa8875e980ab7910e18b6b",
+            "surface": "6f9204488920082571dac6873affea749844b94a6efa8875e980ab7910e18b6b",
+            "carvers": "6f9204488920082571dac6873affea749844b94a6efa8875e980ab7910e18b6b"
+          }
+        },
+        {
+          "id": "-123456789_2850000_-4",
+          "category": "X11_mul_positive_inf",
+          "prior_fill_exact": true,
+          "full_chunk_counts": {
+            "fill": {
+              "lava": 2560,
+              "air": 83784,
+              "water": 11960
+            },
+            "surface": {
+              "lava": 2560,
+              "air": 83784,
+              "water": 11960
+            },
+            "carvers": {
+              "lava": 2560,
+              "air": 83784,
+              "water": 11960
+            }
+          },
+          "anchor_counts": {
+            "fill": {
+              "lava": 10,
+              "air": 327,
+              "water": 47
+            },
+            "surface": {
+              "lava": 10,
+              "air": 327,
+              "water": 47
+            },
+            "carvers": {
+              "lava": 10,
+              "air": 327,
+              "water": 47
+            }
+          },
+          "fill_to_surface": {
+            "raw_state_changes": 0,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {},
+            "raw_transitions": {}
+          },
+          "surface_to_carvers": {
+            "raw_state_changes": 0,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {},
+            "raw_transitions": {}
+          },
+          "fill_to_carvers": {
+            "raw_state_changes": 0,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {},
+            "raw_transitions": {}
+          },
+          "raw_sha256": {
+            "fill": "52b098df51c1e6312ca5185191ca72fafc6e2c64d5d97f114ba33873b6d827ac",
+            "surface": "52b098df51c1e6312ca5185191ca72fafc6e2c64d5d97f114ba33873b6d827ac",
+            "carvers": "52b098df51c1e6312ca5185191ca72fafc6e2c64d5d97f114ba33873b6d827ac"
+          }
+        },
+        {
+          "id": "87654321_-2900000_2900000",
+          "category": "X10_mul_mixed_diagonal",
+          "prior_fill_exact": true,
+          "full_chunk_counts": {
+            "fill": {
+              "lava": 2560,
+              "air": 95675,
+              "water": 69
+            },
+            "surface": {
+              "lava": 2560,
+              "air": 95675,
+              "water": 69
+            },
+            "carvers": {
+              "lava": 2560,
+              "air": 95675,
+              "water": 69
+            }
+          },
+          "anchor_counts": {
+            "fill": {
+              "lava": 10,
+              "air": 374
+            },
+            "surface": {
+              "lava": 10,
+              "air": 374
+            },
+            "carvers": {
+              "lava": 10,
+              "air": 374
+            }
+          },
+          "fill_to_surface": {
+            "raw_state_changes": 0,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {},
+            "raw_transitions": {}
+          },
+          "surface_to_carvers": {
+            "raw_state_changes": 0,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {},
+            "raw_transitions": {}
+          },
+          "fill_to_carvers": {
+            "raw_state_changes": 0,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {},
+            "raw_transitions": {}
+          },
+          "raw_sha256": {
+            "fill": "f853fcf63dfd92a119238e0d584e7036c0c97a7e5b72e335506e988f2c55490e",
+            "surface": "f853fcf63dfd92a119238e0d584e7036c0c97a7e5b72e335506e988f2c55490e",
+            "carvers": "f853fcf63dfd92a119238e0d584e7036c0c97a7e5b72e335506e988f2c55490e"
+          }
+        },
+        {
+          "id": "-123456789_-2950000_0",
+          "category": "nonfinite_fade_x_negative",
+          "prior_fill_exact": true,
+          "full_chunk_counts": {
+            "fill": {
+              "lava": 2560,
+              "air": 89636,
+              "water": 6108
+            },
+            "surface": {
+              "lava": 2560,
+              "air": 89636,
+              "water": 6108
+            },
+            "carvers": {
+              "lava": 2560,
+              "air": 89636,
+              "water": 6108
+            }
+          },
+          "anchor_counts": {
+            "fill": {
+              "lava": 10,
+              "air": 352,
+              "water": 22
+            },
+            "surface": {
+              "lava": 10,
+              "air": 352,
+              "water": 22
+            },
+            "carvers": {
+              "lava": 10,
+              "air": 352,
+              "water": 22
+            }
+          },
+          "fill_to_surface": {
+            "raw_state_changes": 0,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {},
+            "raw_transitions": {}
+          },
+          "surface_to_carvers": {
+            "raw_state_changes": 0,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {},
+            "raw_transitions": {}
+          },
+          "fill_to_carvers": {
+            "raw_state_changes": 0,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {},
+            "raw_transitions": {}
+          },
+          "raw_sha256": {
+            "fill": "5328663b65f4865688032979d42305c34d3f0a47f6a2db006b43dcf0f81b0859",
+            "surface": "5328663b65f4865688032979d42305c34d3f0a47f6a2db006b43dcf0f81b0859",
+            "carvers": "5328663b65f4865688032979d42305c34d3f0a47f6a2db006b43dcf0f81b0859"
+          }
+        },
+        {
+          "id": "-123456789_-2950000_2950000",
+          "category": "nonfinite_fade_mixed_diagonal",
+          "prior_fill_exact": true,
+          "full_chunk_counts": {
+            "fill": {
+              "lava": 2560,
+              "air": 90099,
+              "water": 5645
+            },
+            "surface": {
+              "lava": 2560,
+              "air": 90099,
+              "water": 5645
+            },
+            "carvers": {
+              "lava": 2560,
+              "air": 90099,
+              "water": 5645
+            }
+          },
+          "anchor_counts": {
+            "fill": {
+              "lava": 10,
+              "air": 356,
+              "water": 18
+            },
+            "surface": {
+              "lava": 10,
+              "air": 356,
+              "water": 18
+            },
+            "carvers": {
+              "lava": 10,
+              "air": 356,
+              "water": 18
+            }
+          },
+          "fill_to_surface": {
+            "raw_state_changes": 0,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {},
+            "raw_transitions": {}
+          },
+          "surface_to_carvers": {
+            "raw_state_changes": 0,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {},
+            "raw_transitions": {}
+          },
+          "fill_to_carvers": {
+            "raw_state_changes": 0,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {},
+            "raw_transitions": {}
+          },
+          "raw_sha256": {
+            "fill": "3a9b28b382d3ef586b6031d0e5a4ee3806370f94dd8c4ee6e6e36e4e73f095b5",
+            "surface": "3a9b28b382d3ef586b6031d0e5a4ee3806370f94dd8c4ee6e6e36e4e73f095b5",
+            "carvers": "3a9b28b382d3ef586b6031d0e5a4ee3806370f94dd8c4ee6e6e36e4e73f095b5"
+          }
+        },
+        {
+          "id": "-123456789_2800000_-2800000",
+          "category": "finite_mixed_diagonal",
+          "prior_fill_exact": true,
+          "full_chunk_counts": {
+            "fill": {
+              "solid": 28735,
+              "water": 3777,
+              "air": 65792
+            },
+            "surface": {
+              "solid": 28735,
+              "water": 3777,
+              "air": 65792
+            },
+            "carvers": {
+              "solid": 28735,
+              "water": 3777,
+              "air": 65792
+            }
+          },
+          "anchor_counts": {
+            "fill": {
+              "solid": 112,
+              "water": 15,
+              "air": 257
+            },
+            "surface": {
+              "solid": 112,
+              "water": 15,
+              "air": 257
+            },
+            "carvers": {
+              "solid": 112,
+              "water": 15,
+              "air": 257
+            }
+          },
+          "fill_to_surface": {
+            "raw_state_changes": 17795,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {
+              "solid\u2192solid": 17795
+            },
+            "raw_transitions": {
+              "1:88": 765,
+              "1:33774": 16764,
+              "1:127": 251,
+              "1:10": 15
+            }
+          },
+          "surface_to_carvers": {
+            "raw_state_changes": 0,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {},
+            "raw_transitions": {}
+          },
+          "fill_to_carvers": {
+            "raw_state_changes": 17795,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {
+              "solid\u2192solid": 17795
+            },
+            "raw_transitions": {
+              "1:88": 765,
+              "1:33774": 16764,
+              "1:127": 251,
+              "1:10": 15
+            }
+          },
+          "raw_sha256": {
+            "fill": "ec04de18e569e151dc033f4d4549caa6136de367bf1bd0e192dd3885051301cd",
+            "surface": "d65e6111fb3eabef36abeb41d5cc0b1b0a8fb9be353f4aaca38c35afbd39d483",
+            "carvers": "d65e6111fb3eabef36abeb41d5cc0b1b0a8fb9be353f4aaca38c35afbd39d483"
+          }
+        },
+        {
+          "id": "17_0_0",
+          "category": "ordinary",
+          "prior_fill_exact": true,
+          "full_chunk_counts": {
+            "fill": {
+              "solid": 28883,
+              "air": 68231,
+              "water": 1190
+            },
+            "surface": {
+              "solid": 28883,
+              "air": 68231,
+              "water": 1190
+            },
+            "carvers": {
+              "solid": 28872,
+              "air": 68242,
+              "water": 1190
+            }
+          },
+          "anchor_counts": {
+            "fill": {
+              "solid": 115,
+              "air": 267,
+              "water": 2
+            },
+            "surface": {
+              "solid": 115,
+              "air": 267,
+              "water": 2
+            },
+            "carvers": {
+              "solid": 115,
+              "air": 267,
+              "water": 2
+            }
+          },
+          "fill_to_surface": {
+            "raw_state_changes": 15961,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {
+              "solid\u2192solid": 15961
+            },
+            "raw_transitions": {
+              "1:88": 778,
+              "1:33774": 14402,
+              "1:10": 771,
+              "1:9": 4,
+              "1:127": 6
+            }
+          },
+          "surface_to_carvers": {
+            "raw_state_changes": 11,
+            "solid_added": 0,
+            "solid_removed": 11,
+            "category_transitions": {
+              "solid\u2192air": 11
+            },
+            "raw_transitions": {
+              "33774:0": 11
+            }
+          },
+          "fill_to_carvers": {
+            "raw_state_changes": 15961,
+            "solid_added": 0,
+            "solid_removed": 11,
+            "category_transitions": {
+              "solid\u2192solid": 15950,
+              "solid\u2192air": 11
+            },
+            "raw_transitions": {
+              "1:88": 778,
+              "1:33774": 14391,
+              "1:10": 771,
+              "1:9": 4,
+              "1:0": 11,
+              "1:127": 6
+            }
+          },
+          "raw_sha256": {
+            "fill": "7758b41096ad2dfb1afdb166a7a2af115a3b547fe65b42eae9aaafd50024bdd0",
+            "surface": "9d45d17611728086fcd46f9999ba0bc3d243c8c06d6b5581df6442ef5361d89f",
+            "carvers": "931846106c6c1f7c3d56b25dece4347bf074f67c4c0aada1cc6e7d5e1388491b"
+          }
+        }
+      ],
+      "log_sha256": "a6cf6980d967f74cd2521607c5e686e31e40d2f2f81eb0190982374cb69eb27d",
+      "state_registry": {
+        "0": [
+          "minecraft",
+          "air",
+          "true",
+          "false",
+          "false",
+          "false",
+          "true"
+        ],
+        "1": [
+          "minecraft",
+          "stone",
+          "false",
+          "false",
+          "false",
+          "true",
+          "true"
+        ],
+        "9": [
+          "minecraft",
+          "grass_block",
+          "false",
+          "false",
+          "false",
+          "true",
+          "true"
+        ],
+        "10": [
+          "minecraft",
+          "dirt",
+          "false",
+          "false",
+          "false",
+          "true",
+          "true"
+        ],
+        "88": [
+          "minecraft",
+          "bedrock",
+          "false",
+          "false",
+          "false",
+          "true",
+          "true"
+        ],
+        "89": [
+          "minecraft",
+          "water",
+          "false",
+          "true",
+          "false",
+          "false",
+          "false"
+        ],
+        "105": [
+          "minecraft",
+          "lava",
+          "false",
+          "false",
+          "true",
+          "false",
+          "false"
+        ],
+        "127": [
+          "minecraft",
+          "gravel",
+          "false",
+          "false",
+          "false",
+          "true",
+          "true"
+        ],
+        "33774": [
+          "minecraft",
+          "deepslate",
+          "false",
+          "false",
+          "false",
+          "true",
+          "true"
+        ]
+      }
+    },
+    "off": {
+      "meta": [
+        "true",
+        "false",
+        "5018",
+        "-64",
+        "384",
+        "7",
+        "146",
+        "1"
+      ],
+      "rows": [
+        {
+          "id": "-98765_2850000_0",
+          "category": "Y0_sub",
+          "prior_fill_exact": true,
+          "full_chunk_counts": {
+            "fill": {
+              "solid": 38131,
+              "air": 60173
+            },
+            "surface": {
+              "solid": 38131,
+              "air": 60173
+            },
+            "carvers": {
+              "solid": 36643,
+              "air": 61661
+            }
+          },
+          "anchor_counts": {
+            "fill": {
+              "solid": 144,
+              "air": 240
+            },
+            "surface": {
+              "solid": 144,
+              "air": 240
+            },
+            "carvers": {
+              "solid": 139,
+              "air": 245
+            }
+          },
+          "fill_to_surface": {
+            "raw_state_changes": 18504,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {
+              "solid\u2192solid": 18504
+            },
+            "raw_transitions": {
+              "1:88": 818,
+              "1:33774": 16528,
+              "1:10": 738,
+              "1:9": 257,
+              "1:26809": 110,
+              "1:135": 51,
+              "1:35427": 2
+            }
+          },
+          "surface_to_carvers": {
+            "raw_state_changes": 1488,
+            "solid_added": 0,
+            "solid_removed": 1488,
+            "category_transitions": {
+              "solid\u2192air": 1488
+            },
+            "raw_transitions": {
+              "33774:0": 874,
+              "1:0": 609,
+              "26809:0": 4,
+              "135:0": 1
+            }
+          },
+          "fill_to_carvers": {
+            "raw_state_changes": 19113,
+            "solid_added": 0,
+            "solid_removed": 1488,
+            "category_transitions": {
+              "solid\u2192solid": 17625,
+              "solid\u2192air": 1488
+            },
+            "raw_transitions": {
+              "1:88": 818,
+              "1:33774": 15654,
+              "1:0": 1488,
+              "1:10": 738,
+              "1:9": 257,
+              "1:26809": 106,
+              "1:135": 50,
+              "1:35427": 2
+            }
+          },
+          "raw_sha256": {
+            "fill": "c2c1d689fa7f9aa0aa69deb67a9724441fa11a9b793ff424a572f500247013a5",
+            "surface": "06e22bbf0dd42e44910cdc904294925cf66940e4e7c8c499d73bac2c6cfe5e50",
+            "carvers": "9598da6159b21c890ad29674e6a0c3e526f45fe3cf7fb324ec6b9bb4d34564ee"
+          }
+        },
+        {
+          "id": "-123456789_2850000_-4",
+          "category": "X11_mul_positive_inf",
+          "prior_fill_exact": true,
+          "full_chunk_counts": {
+            "fill": {
+              "solid": 32190,
+              "air": 66031,
+              "water": 83
+            },
+            "surface": {
+              "solid": 32072,
+              "air": 66031,
+              "water": 201
+            },
+            "carvers": {
+              "solid": 32072,
+              "air": 66031,
+              "water": 201
+            }
+          },
+          "anchor_counts": {
+            "fill": {
+              "solid": 123,
+              "air": 261
+            },
+            "surface": {
+              "solid": 122,
+              "air": 261,
+              "water": 1
+            },
+            "carvers": {
+              "solid": 122,
+              "air": 261,
+              "water": 1
+            }
+          },
+          "fill_to_surface": {
+            "raw_state_changes": 18259,
+            "solid_added": 0,
+            "solid_removed": 118,
+            "category_transitions": {
+              "solid\u2192solid": 18141,
+              "solid\u2192water": 118
+            },
+            "raw_transitions": {
+              "1:88": 775,
+              "1:33774": 15903,
+              "1:26809": 595,
+              "1:10": 530,
+              "1:89": 118,
+              "1:135": 193,
+              "1:9": 138,
+              "1:35427": 7
+            }
+          },
+          "surface_to_carvers": {
+            "raw_state_changes": 0,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {},
+            "raw_transitions": {}
+          },
+          "fill_to_carvers": {
+            "raw_state_changes": 18259,
+            "solid_added": 0,
+            "solid_removed": 118,
+            "category_transitions": {
+              "solid\u2192solid": 18141,
+              "solid\u2192water": 118
+            },
+            "raw_transitions": {
+              "1:88": 775,
+              "1:33774": 15903,
+              "1:26809": 595,
+              "1:10": 530,
+              "1:89": 118,
+              "1:135": 193,
+              "1:9": 138,
+              "1:35427": 7
+            }
+          },
+          "raw_sha256": {
+            "fill": "02776f22710a5aecf539245fd87b81703fbdb9ab2f873b7707d853f399489a1d",
+            "surface": "5eac27d41b391cbf0314675a75ed3b769ec9f2348a54925190fc62e44f544650",
+            "carvers": "5eac27d41b391cbf0314675a75ed3b769ec9f2348a54925190fc62e44f544650"
+          }
+        },
+        {
+          "id": "87654321_-2900000_2900000",
+          "category": "X10_mul_mixed_diagonal",
+          "prior_fill_exact": true,
+          "full_chunk_counts": {
+            "fill": {
+              "solid": 38602,
+              "air": 59702
+            },
+            "surface": {
+              "solid": 38602,
+              "air": 59702
+            },
+            "carvers": {
+              "solid": 37813,
+              "air": 60491
+            }
+          },
+          "anchor_counts": {
+            "fill": {
+              "solid": 146,
+              "air": 238
+            },
+            "surface": {
+              "solid": 146,
+              "air": 238
+            },
+            "carvers": {
+              "solid": 141,
+              "air": 243
+            }
+          },
+          "fill_to_surface": {
+            "raw_state_changes": 16840,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {
+              "solid\u2192solid": 16840
+            },
+            "raw_transitions": {
+              "1:88": 801,
+              "1:33774": 14845,
+              "1:10": 938,
+              "1:9": 256
+            }
+          },
+          "surface_to_carvers": {
+            "raw_state_changes": 816,
+            "solid_added": 0,
+            "solid_removed": 789,
+            "category_transitions": {
+              "solid\u2192air": 789,
+              "solid\u2192solid": 27
+            },
+            "raw_transitions": {
+              "33774:0": 31,
+              "1:0": 694,
+              "10:9": 27,
+              "9:0": 27,
+              "10:0": 37
+            }
+          },
+          "fill_to_carvers": {
+            "raw_state_changes": 17534,
+            "solid_added": 0,
+            "solid_removed": 789,
+            "category_transitions": {
+              "solid\u2192solid": 16745,
+              "solid\u2192air": 789
+            },
+            "raw_transitions": {
+              "1:88": 801,
+              "1:33774": 14814,
+              "1:0": 789,
+              "1:10": 874,
+              "1:9": 256
+            }
+          },
+          "raw_sha256": {
+            "fill": "f95bc33a26f1bda7f4b511ff91dfe2a3a1f8388bcb3747913f8a48084203b70d",
+            "surface": "273e07d3464eac9fec9363d85fea506fb33f356293294ffe0bc103ebdc1eb688",
+            "carvers": "36cd2b575008eb85406ffe0ce636d0d547480eadc3f68e896dd539b96da30d62"
+          }
+        },
+        {
+          "id": "-123456789_-2950000_0",
+          "category": "nonfinite_fade_x_negative",
+          "prior_fill_exact": true,
+          "full_chunk_counts": {
+            "fill": {
+              "solid": 28008,
+              "air": 66939,
+              "water": 3357
+            },
+            "surface": {
+              "solid": 28008,
+              "air": 66939,
+              "water": 3357
+            },
+            "carvers": {
+              "solid": 27893,
+              "air": 66983,
+              "water": 3428
+            }
+          },
+          "anchor_counts": {
+            "fill": {
+              "solid": 127,
+              "air": 257
+            },
+            "surface": {
+              "solid": 127,
+              "air": 257
+            },
+            "carvers": {
+              "solid": 127,
+              "air": 257
+            }
+          },
+          "fill_to_surface": {
+            "raw_state_changes": 17874,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {
+              "solid\u2192solid": 17874
+            },
+            "raw_transitions": {
+              "1:88": 725,
+              "1:33774": 16759,
+              "1:10": 178,
+              "1:13": 4,
+              "1:127": 207,
+              "1:9": 1
+            }
+          },
+          "surface_to_carvers": {
+            "raw_state_changes": 115,
+            "solid_added": 0,
+            "solid_removed": 115,
+            "category_transitions": {
+              "solid\u2192water": 71,
+              "solid\u2192air": 44
+            },
+            "raw_transitions": {
+              "1:89": 63,
+              "1:0": 44,
+              "127:89": 8
+            }
+          },
+          "fill_to_carvers": {
+            "raw_state_changes": 17981,
+            "solid_added": 0,
+            "solid_removed": 115,
+            "category_transitions": {
+              "solid\u2192solid": 17866,
+              "solid\u2192water": 71,
+              "solid\u2192air": 44
+            },
+            "raw_transitions": {
+              "1:88": 725,
+              "1:33774": 16759,
+              "1:10": 178,
+              "1:13": 4,
+              "1:127": 199,
+              "1:89": 71,
+              "1:0": 44,
+              "1:9": 1
+            }
+          },
+          "raw_sha256": {
+            "fill": "d8b2c5c260adda44b02f1e8dee24484a223ff4260df670bd16fd9adf72a0ce57",
+            "surface": "f8635102387af931c194e6d20a5ccc272609eeaa0dea163c636f6e120041ff22",
+            "carvers": "97542a2453281399f4e162c38adb999dc359779aba266f0cbc68aa461ba6ae68"
+          }
+        },
+        {
+          "id": "-123456789_-2950000_2950000",
+          "category": "nonfinite_fade_mixed_diagonal",
+          "prior_fill_exact": true,
+          "full_chunk_counts": {
+            "fill": {
+              "solid": 27100,
+              "air": 70294,
+              "water": 910
+            },
+            "surface": {
+              "solid": 27100,
+              "air": 70294,
+              "water": 910
+            },
+            "carvers": {
+              "solid": 26378,
+              "air": 71016,
+              "water": 910
+            }
+          },
+          "anchor_counts": {
+            "fill": {
+              "solid": 111,
+              "air": 273
+            },
+            "surface": {
+              "solid": 111,
+              "air": 273
+            },
+            "carvers": {
+              "solid": 111,
+              "air": 273
+            }
+          },
+          "fill_to_surface": {
+            "raw_state_changes": 18547,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {
+              "solid\u2192solid": 18547
+            },
+            "raw_transitions": {
+              "1:88": 764,
+              "1:33774": 16784,
+              "1:10": 820,
+              "1:9": 179
+            }
+          },
+          "surface_to_carvers": {
+            "raw_state_changes": 722,
+            "solid_added": 0,
+            "solid_removed": 722,
+            "category_transitions": {
+              "solid\u2192air": 722
+            },
+            "raw_transitions": {
+              "33774:0": 722
+            }
+          },
+          "fill_to_carvers": {
+            "raw_state_changes": 18547,
+            "solid_added": 0,
+            "solid_removed": 722,
+            "category_transitions": {
+              "solid\u2192solid": 17825,
+              "solid\u2192air": 722
+            },
+            "raw_transitions": {
+              "1:88": 764,
+              "1:33774": 16062,
+              "1:10": 820,
+              "1:9": 179,
+              "1:0": 722
+            }
+          },
+          "raw_sha256": {
+            "fill": "f9c9aaf31da39e1705238709164f4e9edbe27f456c7587358ab05f0697104841",
+            "surface": "f5d76a0b36f2b13b24b7e03b9fe2018fcd9887d886f1906950f16f6ca7cc262e",
+            "carvers": "f41756debb792f774f8bc9ca3192f6577420df9e241ff64f29bc70afc14fbe6a"
+          }
+        },
+        {
+          "id": "-123456789_2800000_-2800000",
+          "category": "finite_mixed_diagonal",
+          "prior_fill_exact": true,
+          "full_chunk_counts": {
+            "fill": {
+              "solid": 28735,
+              "water": 3777,
+              "air": 65792
+            },
+            "surface": {
+              "solid": 28735,
+              "water": 3777,
+              "air": 65792
+            },
+            "carvers": {
+              "solid": 28735,
+              "water": 3777,
+              "air": 65792
+            }
+          },
+          "anchor_counts": {
+            "fill": {
+              "solid": 112,
+              "water": 15,
+              "air": 257
+            },
+            "surface": {
+              "solid": 112,
+              "water": 15,
+              "air": 257
+            },
+            "carvers": {
+              "solid": 112,
+              "water": 15,
+              "air": 257
+            }
+          },
+          "fill_to_surface": {
+            "raw_state_changes": 17795,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {
+              "solid\u2192solid": 17795
+            },
+            "raw_transitions": {
+              "1:88": 765,
+              "1:33774": 16764,
+              "1:127": 251,
+              "1:10": 15
+            }
+          },
+          "surface_to_carvers": {
+            "raw_state_changes": 0,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {},
+            "raw_transitions": {}
+          },
+          "fill_to_carvers": {
+            "raw_state_changes": 17795,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {
+              "solid\u2192solid": 17795
+            },
+            "raw_transitions": {
+              "1:88": 765,
+              "1:33774": 16764,
+              "1:127": 251,
+              "1:10": 15
+            }
+          },
+          "raw_sha256": {
+            "fill": "ec04de18e569e151dc033f4d4549caa6136de367bf1bd0e192dd3885051301cd",
+            "surface": "d65e6111fb3eabef36abeb41d5cc0b1b0a8fb9be353f4aaca38c35afbd39d483",
+            "carvers": "d65e6111fb3eabef36abeb41d5cc0b1b0a8fb9be353f4aaca38c35afbd39d483"
+          }
+        },
+        {
+          "id": "17_0_0",
+          "category": "ordinary",
+          "prior_fill_exact": true,
+          "full_chunk_counts": {
+            "fill": {
+              "solid": 28883,
+              "air": 68231,
+              "water": 1190
+            },
+            "surface": {
+              "solid": 28883,
+              "air": 68231,
+              "water": 1190
+            },
+            "carvers": {
+              "solid": 28872,
+              "air": 68242,
+              "water": 1190
+            }
+          },
+          "anchor_counts": {
+            "fill": {
+              "solid": 115,
+              "air": 267,
+              "water": 2
+            },
+            "surface": {
+              "solid": 115,
+              "air": 267,
+              "water": 2
+            },
+            "carvers": {
+              "solid": 115,
+              "air": 267,
+              "water": 2
+            }
+          },
+          "fill_to_surface": {
+            "raw_state_changes": 15961,
+            "solid_added": 0,
+            "solid_removed": 0,
+            "category_transitions": {
+              "solid\u2192solid": 15961
+            },
+            "raw_transitions": {
+              "1:88": 778,
+              "1:33774": 14402,
+              "1:10": 771,
+              "1:9": 4,
+              "1:127": 6
+            }
+          },
+          "surface_to_carvers": {
+            "raw_state_changes": 11,
+            "solid_added": 0,
+            "solid_removed": 11,
+            "category_transitions": {
+              "solid\u2192air": 11
+            },
+            "raw_transitions": {
+              "33774:0": 11
+            }
+          },
+          "fill_to_carvers": {
+            "raw_state_changes": 15961,
+            "solid_added": 0,
+            "solid_removed": 11,
+            "category_transitions": {
+              "solid\u2192solid": 15950,
+              "solid\u2192air": 11
+            },
+            "raw_transitions": {
+              "1:88": 778,
+              "1:33774": 14391,
+              "1:10": 771,
+              "1:9": 4,
+              "1:0": 11,
+              "1:127": 6
+            }
+          },
+          "raw_sha256": {
+            "fill": "7758b41096ad2dfb1afdb166a7a2af115a3b547fe65b42eae9aaafd50024bdd0",
+            "surface": "9d45d17611728086fcd46f9999ba0bc3d243c8c06d6b5581df6442ef5361d89f",
+            "carvers": "931846106c6c1f7c3d56b25dece4347bf074f67c4c0aada1cc6e7d5e1388491b"
+          }
+        }
+      ],
+      "log_sha256": "bcc7f17c845e99e98ded64b4daef20f8fa236146d347a65f089c5cf59a1fc086",
+      "state_registry": {
+        "0": [
+          "minecraft",
+          "air",
+          "true",
+          "false",
+          "false",
+          "false",
+          "true"
+        ],
+        "1": [
+          "minecraft",
+          "stone",
+          "false",
+          "false",
+          "false",
+          "true",
+          "true"
+        ],
+        "9": [
+          "minecraft",
+          "grass_block",
+          "false",
+          "false",
+          "false",
+          "true",
+          "true"
+        ],
+        "10": [
+          "minecraft",
+          "dirt",
+          "false",
+          "false",
+          "false",
+          "true",
+          "true"
+        ],
+        "13": [
+          "minecraft",
+          "podzol",
+          "false",
+          "false",
+          "false",
+          "true",
+          "true"
+        ],
+        "88": [
+          "minecraft",
+          "bedrock",
+          "false",
+          "false",
+          "false",
+          "true",
+          "true"
+        ],
+        "89": [
+          "minecraft",
+          "water",
+          "false",
+          "true",
+          "false",
+          "false",
+          "false"
+        ],
+        "127": [
+          "minecraft",
+          "gravel",
+          "false",
+          "false",
+          "false",
+          "true",
+          "true"
+        ],
+        "135": [
+          "minecraft",
+          "deepslate_iron_ore",
+          "false",
+          "false",
+          "false",
+          "true",
+          "true"
+        ],
+        "26809": [
+          "minecraft",
+          "tuff",
+          "false",
+          "false",
+          "false",
+          "true",
+          "true"
+        ],
+        "33774": [
+          "minecraft",
+          "deepslate",
+          "false",
+          "false",
+          "false",
+          "true",
+          "true"
+        ],
+        "35427": [
+          "minecraft",
+          "raw_iron_block",
+          "false",
+          "false",
+          "false",
+          "true",
+          "true"
+        ]
+      }
+    }
+  }
+}

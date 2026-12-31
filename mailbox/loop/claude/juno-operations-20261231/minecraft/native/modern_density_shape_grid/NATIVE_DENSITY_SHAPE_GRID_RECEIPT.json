@@ -1,0 +1,1750 @@
+{
+  "scope": "Pure native sampleVolume fixed flags, seed, coordinate, Y range, Beardifier.EMPTY, Blender.empty; 50 tested horizontal shape cases. Graph nodes independently sampled; not profiler trace, not proof of first executed operation, no game/world/render claim.",
+  "parent_volume_receipt_sha256": "b161dae7b3d7bb2fdbdfa79ecc51cdeade02fdc706f3731cf0442a17d5ac051c",
+  "source_sha256": "23d6140cfe1b8bbacc225ba48984c8d7db69a6a1e0a185e17c39e4b86c2f7241",
+  "plan_sha256": "2f7b97bf0ea163ebf6c1c9f35642d6436eb608b2221235740d400b0732cdcd7a",
+  "verifier_sha256": "98c613459188a0bac4ae4f5ac4c454921c714954702c2d7ea965bf3eb8bf80e6",
+  "raw_files": {
+    "-3000000_1x1.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_1x1.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_1x2.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_1x2.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_1x4.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_1x4.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_1x8.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_1x8.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_1x16.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_1x16.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_2x1.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_2x1.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_2x2.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_2x2.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_2x4.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_2x4.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_2x8.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_2x8.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_2x16.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_2x16.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_4x1.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_4x1.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_4x2.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_4x2.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_4x4.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_4x4.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_4x8.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_4x8.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_4x16.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_4x16.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_8x1.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_8x1.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_8x2.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_8x2.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_8x4.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_8x4.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_8x8.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_8x8.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_8x16.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_8x16.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_16x1.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_16x1.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_16x2.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_16x2.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_16x4.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_16x4.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_16x8.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_16x8.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3000000_16x16.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3000000_16x16.states": {
+      "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+      "bytes": 1536
+    },
+    "-3200000_1x1.density": {
+      "sha256": "34264eae55282e15fcff40b9f3165e478d007b59fc72224a0f2c6514de757359",
+      "bytes": 1536
+    },
+    "-3200000_1x1.states": {
+      "sha256": "6796e9f8fcbda62970d33a5f46426e8e5d4ac535cb349a34f216c115d024db25",
+      "bytes": 1536
+    },
+    "-3200000_1x2.density": {
+      "sha256": "34264eae55282e15fcff40b9f3165e478d007b59fc72224a0f2c6514de757359",
+      "bytes": 1536
+    },
+    "-3200000_1x2.states": {
+      "sha256": "6796e9f8fcbda62970d33a5f46426e8e5d4ac535cb349a34f216c115d024db25",
+      "bytes": 1536
+    },
+    "-3200000_1x4.density": {
+      "sha256": "34264eae55282e15fcff40b9f3165e478d007b59fc72224a0f2c6514de757359",
+      "bytes": 1536
+    },
+    "-3200000_1x4.states": {
+      "sha256": "6796e9f8fcbda62970d33a5f46426e8e5d4ac535cb349a34f216c115d024db25",
+      "bytes": 1536
+    },
+    "-3200000_1x8.density": {
+      "sha256": "34264eae55282e15fcff40b9f3165e478d007b59fc72224a0f2c6514de757359",
+      "bytes": 1536
+    },
+    "-3200000_1x8.states": {
+      "sha256": "6796e9f8fcbda62970d33a5f46426e8e5d4ac535cb349a34f216c115d024db25",
+      "bytes": 1536
+    },
+    "-3200000_1x16.density": {
+      "sha256": "34264eae55282e15fcff40b9f3165e478d007b59fc72224a0f2c6514de757359",
+      "bytes": 1536
+    },
+    "-3200000_1x16.states": {
+      "sha256": "6796e9f8fcbda62970d33a5f46426e8e5d4ac535cb349a34f216c115d024db25",
+      "bytes": 1536
+    },
+    "-3200000_2x1.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3200000_2x1.states": {
+      "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+      "bytes": 1536
+    },
+    "-3200000_2x2.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3200000_2x2.states": {
+      "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+      "bytes": 1536
+    },
+    "-3200000_2x4.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3200000_2x4.states": {
+      "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+      "bytes": 1536
+    },
+    "-3200000_2x8.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3200000_2x8.states": {
+      "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+      "bytes": 1536
+    },
+    "-3200000_2x16.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3200000_2x16.states": {
+      "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+      "bytes": 1536
+    },
+    "-3200000_4x1.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3200000_4x1.states": {
+      "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+      "bytes": 1536
+    },
+    "-3200000_4x2.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3200000_4x2.states": {
+      "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+      "bytes": 1536
+    },
+    "-3200000_4x4.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3200000_4x4.states": {
+      "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+      "bytes": 1536
+    },
+    "-3200000_4x8.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3200000_4x8.states": {
+      "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+      "bytes": 1536
+    },
+    "-3200000_4x16.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3200000_4x16.states": {
+      "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+      "bytes": 1536
+    },
+    "-3200000_8x1.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3200000_8x1.states": {
+      "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+      "bytes": 1536
+    },
+    "-3200000_8x2.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3200000_8x2.states": {
+      "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+      "bytes": 1536
+    },
+    "-3200000_8x4.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3200000_8x4.states": {
+      "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+      "bytes": 1536
+    },
+    "-3200000_8x8.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3200000_8x8.states": {
+      "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+      "bytes": 1536
+    },
+    "-3200000_8x16.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3200000_8x16.states": {
+      "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+      "bytes": 1536
+    },
+    "-3200000_16x1.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3200000_16x1.states": {
+      "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+      "bytes": 1536
+    },
+    "-3200000_16x2.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3200000_16x2.states": {
+      "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+      "bytes": 1536
+    },
+    "-3200000_16x4.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3200000_16x4.states": {
+      "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+      "bytes": 1536
+    },
+    "-3200000_16x8.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3200000_16x8.states": {
+      "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+      "bytes": 1536
+    },
+    "-3200000_16x16.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "-3200000_16x16.states": {
+      "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+      "bytes": 1536
+    },
+    "graph_0_1.density": {
+      "sha256": "34264eae55282e15fcff40b9f3165e478d007b59fc72224a0f2c6514de757359",
+      "bytes": 1536
+    },
+    "graph_0_16.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "graph_1_1.density": {
+      "sha256": "34264eae55282e15fcff40b9f3165e478d007b59fc72224a0f2c6514de757359",
+      "bytes": 1536
+    },
+    "graph_1_16.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "graph_2_1.density": {
+      "sha256": "34264eae55282e15fcff40b9f3165e478d007b59fc72224a0f2c6514de757359",
+      "bytes": 1536
+    },
+    "graph_2_16.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "graph_3_1.density": {
+      "sha256": "80422bc3d307b4a25bdafcc84ac7fb01cb55a09810e8b0f37bb12e0edb5c48ca",
+      "bytes": 1536
+    },
+    "graph_3_16.density": {
+      "sha256": "80422bc3d307b4a25bdafcc84ac7fb01cb55a09810e8b0f37bb12e0edb5c48ca",
+      "bytes": 1536
+    },
+    "graph_4_1.density": {
+      "sha256": "b1d806df0f2fe2f3d27eff4e2dc0f2e0b1a262a17876b544d3d7fc40cfeaa33c",
+      "bytes": 1536
+    },
+    "graph_4_16.density": {
+      "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+      "bytes": 1536
+    },
+    "graph_5_1.density": {
+      "sha256": "643e4134b666e6d5153c18584b6f62af636427686433d7ee6bc87f423e834bbf",
+      "bytes": 1536
+    },
+    "graph_5_16.density": {
+      "sha256": "643e4134b666e6d5153c18584b6f62af636427686433d7ee6bc87f423e834bbf",
+      "bytes": 1536
+    },
+    "graph_6_1.density": {
+      "sha256": "d029724eafbf88c4ea9ac543e8d61913507a034ad30c014dd7b35de0761b6b22",
+      "bytes": 1536
+    },
+    "graph_6_16.density": {
+      "sha256": "afdabadb5e92ba8788db16903557736fca3e6c3ace8321534a553b81756dde16",
+      "bytes": 1536
+    },
+    "graph_7_1.density": {
+      "sha256": "ae945c0f99e9f827d9cc6819aed49644015d1bb1b44fc88161b6f6bf99c0012b",
+      "bytes": 1536
+    },
+    "graph_7_16.density": {
+      "sha256": "ae945c0f99e9f827d9cc6819aed49644015d1bb1b44fc88161b6f6bf99c0012b",
+      "bytes": 1536
+    }
+  },
+  "shape_rows": [
+    {
+      "z": -3000000,
+      "width_x": 1,
+      "width_z": 1,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 1,
+      "width_z": 2,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 1,
+      "width_z": 4,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 1,
+      "width_z": 8,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 1,
+      "width_z": 16,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 2,
+      "width_z": 1,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 2,
+      "width_z": 2,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 2,
+      "width_z": 4,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 2,
+      "width_z": 8,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 2,
+      "width_z": 16,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 4,
+      "width_z": 1,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 4,
+      "width_z": 2,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 4,
+      "width_z": 4,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 4,
+      "width_z": 8,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 4,
+      "width_z": 16,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 8,
+      "width_z": 1,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 8,
+      "width_z": 2,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 8,
+      "width_z": 4,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 8,
+      "width_z": 8,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 8,
+      "width_z": 16,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 16,
+      "width_z": 1,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 16,
+      "width_z": 2,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 16,
+      "width_z": 4,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 16,
+      "width_z": 8,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3000000,
+      "width_x": 16,
+      "width_z": 16,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3200000,
+      "width_x": 1,
+      "width_z": 1,
+      "nan": 0,
+      "inf": 0,
+      "positive_finite": 299,
+      "negative_finite": 85,
+      "zero_finite": 0,
+      "nan_bits": [],
+      "state_ids": {
+        "0": 85,
+        "1": 299
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 320,
+      "state_id_differences_vs_16x16": 299
+    },
+    {
+      "z": -3200000,
+      "width_x": 1,
+      "width_z": 2,
+      "nan": 0,
+      "inf": 0,
+      "positive_finite": 299,
+      "negative_finite": 85,
+      "zero_finite": 0,
+      "nan_bits": [],
+      "state_ids": {
+        "0": 85,
+        "1": 299
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 320,
+      "state_id_differences_vs_16x16": 299
+    },
+    {
+      "z": -3200000,
+      "width_x": 1,
+      "width_z": 4,
+      "nan": 0,
+      "inf": 0,
+      "positive_finite": 299,
+      "negative_finite": 85,
+      "zero_finite": 0,
+      "nan_bits": [],
+      "state_ids": {
+        "0": 85,
+        "1": 299
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 320,
+      "state_id_differences_vs_16x16": 299
+    },
+    {
+      "z": -3200000,
+      "width_x": 1,
+      "width_z": 8,
+      "nan": 0,
+      "inf": 0,
+      "positive_finite": 299,
+      "negative_finite": 85,
+      "zero_finite": 0,
+      "nan_bits": [],
+      "state_ids": {
+        "0": 85,
+        "1": 299
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 320,
+      "state_id_differences_vs_16x16": 299
+    },
+    {
+      "z": -3200000,
+      "width_x": 1,
+      "width_z": 16,
+      "nan": 0,
+      "inf": 0,
+      "positive_finite": 299,
+      "negative_finite": 85,
+      "zero_finite": 0,
+      "nan_bits": [],
+      "state_ids": {
+        "0": 85,
+        "1": 299
+      },
+      "density_bits_differences_vs_1x1": 0,
+      "state_id_differences_vs_1x1": 0,
+      "density_bits_differences_vs_16x16": 320,
+      "state_id_differences_vs_16x16": 299
+    },
+    {
+      "z": -3200000,
+      "width_x": 2,
+      "width_z": 1,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 320,
+      "state_id_differences_vs_1x1": 299,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3200000,
+      "width_x": 2,
+      "width_z": 2,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 320,
+      "state_id_differences_vs_1x1": 299,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3200000,
+      "width_x": 2,
+      "width_z": 4,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 320,
+      "state_id_differences_vs_1x1": 299,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3200000,
+      "width_x": 2,
+      "width_z": 8,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 320,
+      "state_id_differences_vs_1x1": 299,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3200000,
+      "width_x": 2,
+      "width_z": 16,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 320,
+      "state_id_differences_vs_1x1": 299,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3200000,
+      "width_x": 4,
+      "width_z": 1,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 320,
+      "state_id_differences_vs_1x1": 299,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3200000,
+      "width_x": 4,
+      "width_z": 2,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 320,
+      "state_id_differences_vs_1x1": 299,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3200000,
+      "width_x": 4,
+      "width_z": 4,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 320,
+      "state_id_differences_vs_1x1": 299,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3200000,
+      "width_x": 4,
+      "width_z": 8,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 320,
+      "state_id_differences_vs_1x1": 299,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3200000,
+      "width_x": 4,
+      "width_z": 16,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 320,
+      "state_id_differences_vs_1x1": 299,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3200000,
+      "width_x": 8,
+      "width_z": 1,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 320,
+      "state_id_differences_vs_1x1": 299,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3200000,
+      "width_x": 8,
+      "width_z": 2,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 320,
+      "state_id_differences_vs_1x1": 299,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3200000,
+      "width_x": 8,
+      "width_z": 4,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 320,
+      "state_id_differences_vs_1x1": 299,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3200000,
+      "width_x": 8,
+      "width_z": 8,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 320,
+      "state_id_differences_vs_1x1": 299,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3200000,
+      "width_x": 8,
+      "width_z": 16,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 320,
+      "state_id_differences_vs_1x1": 299,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3200000,
+      "width_x": 16,
+      "width_z": 1,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 320,
+      "state_id_differences_vs_1x1": 299,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3200000,
+      "width_x": 16,
+      "width_z": 2,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 320,
+      "state_id_differences_vs_1x1": 299,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3200000,
+      "width_x": 16,
+      "width_z": 4,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 320,
+      "state_id_differences_vs_1x1": 299,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3200000,
+      "width_x": 16,
+      "width_z": 8,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 320,
+      "state_id_differences_vs_1x1": 299,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    },
+    {
+      "z": -3200000,
+      "width_x": 16,
+      "width_z": 16,
+      "nan": 320,
+      "inf": 0,
+      "positive_finite": 0,
+      "negative_finite": 64,
+      "zero_finite": 0,
+      "nan_bits": [
+        "ffc00000"
+      ],
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      },
+      "density_bits_differences_vs_1x1": 320,
+      "state_id_differences_vs_1x1": 299,
+      "density_bits_differences_vs_16x16": 0,
+      "state_id_differences_vs_16x16": 0
+    }
+  ],
+  "graph_nodes": [
+    {
+      "index": 0,
+      "path": "finalDensity",
+      "class": "net.minecraft.world.level.levelgen.densityfunction.DensityFunctions$HolderHolder",
+      "depth": 0,
+      "direct_reflected_child_count": 1,
+      "one_by_one": {
+        "nan": 0,
+        "inf": 0,
+        "positive_finite": 299,
+        "negative_finite": 85,
+        "zero_finite": 0,
+        "nan_bits": []
+      },
+      "sixteen_by_sixteen": {
+        "nan": 320,
+        "inf": 0,
+        "positive_finite": 0,
+        "negative_finite": 64,
+        "zero_finite": 0,
+        "nan_bits": [
+          "ffc00000"
+        ]
+      },
+      "differing_raw_float_bits": 320
+    },
+    {
+      "index": 1,
+      "path": "finalDensity.function",
+      "class": "net.minecraft.world.level.levelgen.densityfunction.op.BinaryFunction",
+      "depth": 1,
+      "direct_reflected_child_count": 2,
+      "one_by_one": {
+        "nan": 0,
+        "inf": 0,
+        "positive_finite": 299,
+        "negative_finite": 85,
+        "zero_finite": 0,
+        "nan_bits": []
+      },
+      "sixteen_by_sixteen": {
+        "nan": 320,
+        "inf": 0,
+        "positive_finite": 0,
+        "negative_finite": 64,
+        "zero_finite": 0,
+        "nan_bits": [
+          "ffc00000"
+        ]
+      },
+      "differing_raw_float_bits": 320
+    },
+    {
+      "index": 2,
+      "path": "finalDensity.function.left",
+      "class": "net.minecraft.world.level.levelgen.densityfunction.op.BinaryFunction",
+      "depth": 2,
+      "direct_reflected_child_count": 2,
+      "one_by_one": {
+        "nan": 0,
+        "inf": 0,
+        "positive_finite": 299,
+        "negative_finite": 85,
+        "zero_finite": 0,
+        "nan_bits": []
+      },
+      "sixteen_by_sixteen": {
+        "nan": 320,
+        "inf": 0,
+        "positive_finite": 0,
+        "negative_finite": 64,
+        "zero_finite": 0,
+        "nan_bits": [
+          "ffc00000"
+        ]
+      },
+      "differing_raw_float_bits": 320
+    },
+    {
+      "index": 3,
+      "path": "finalDensity.function.right",
+      "class": "net.minecraft.world.level.levelgen.densityfunction.generator.SimpleDensityFunction",
+      "depth": 2,
+      "direct_reflected_child_count": 0,
+      "one_by_one": {
+        "nan": 0,
+        "inf": 0,
+        "positive_finite": 0,
+        "negative_finite": 0,
+        "zero_finite": 384,
+        "nan_bits": []
+      },
+      "sixteen_by_sixteen": {
+        "nan": 0,
+        "inf": 0,
+        "positive_finite": 0,
+        "negative_finite": 0,
+        "zero_finite": 384,
+        "nan_bits": []
+      },
+      "differing_raw_float_bits": 0
+    },
+    {
+      "index": 4,
+      "path": "finalDensity.function.left.left",
+      "class": "net.minecraft.world.level.levelgen.densityfunction.op.UnaryFunction",
+      "depth": 3,
+      "direct_reflected_child_count": 1,
+      "one_by_one": {
+        "nan": 0,
+        "inf": 0,
+        "positive_finite": 305,
+        "negative_finite": 79,
+        "zero_finite": 0,
+        "nan_bits": []
+      },
+      "sixteen_by_sixteen": {
+        "nan": 320,
+        "inf": 0,
+        "positive_finite": 0,
+        "negative_finite": 64,
+        "zero_finite": 0,
+        "nan_bits": [
+          "ffc00000"
+        ]
+      },
+      "differing_raw_float_bits": 320
+    },
+    {
+      "index": 5,
+      "path": "finalDensity.function.left.right",
+      "class": "net.minecraft.world.level.levelgen.densityfunction.DensityFunctions$HolderHolder",
+      "depth": 3,
+      "direct_reflected_child_count": 1,
+      "one_by_one": {
+        "nan": 0,
+        "inf": 0,
+        "positive_finite": 378,
+        "negative_finite": 6,
+        "zero_finite": 0,
+        "nan_bits": []
+      },
+      "sixteen_by_sixteen": {
+        "nan": 0,
+        "inf": 0,
+        "positive_finite": 378,
+        "negative_finite": 6,
+        "zero_finite": 0,
+        "nan_bits": []
+      },
+      "differing_raw_float_bits": 0
+    },
+    {
+      "index": 6,
+      "path": "finalDensity.function.left.left.input",
+      "class": "net.minecraft.world.level.levelgen.densityfunction.op.InterpolatedFunction",
+      "depth": 4,
+      "direct_reflected_child_count": 1,
+      "one_by_one": {
+        "nan": 0,
+        "inf": 0,
+        "positive_finite": 305,
+        "negative_finite": 79,
+        "zero_finite": 0,
+        "nan_bits": []
+      },
+      "sixteen_by_sixteen": {
+        "nan": 320,
+        "inf": 0,
+        "positive_finite": 0,
+        "negative_finite": 64,
+        "zero_finite": 0,
+        "nan_bits": [
+          "ffc00000"
+        ]
+      },
+      "differing_raw_float_bits": 320
+    },
+    {
+      "index": 7,
+      "path": "finalDensity.function.left.left.input.input",
+      "class": "net.minecraft.world.level.levelgen.densityfunction.op.BinaryFunction",
+      "depth": 5,
+      "direct_reflected_child_count": 2,
+      "one_by_one": {
+        "nan": 0,
+        "inf": 0,
+        "positive_finite": 302,
+        "negative_finite": 82,
+        "zero_finite": 0,
+        "nan_bits": []
+      },
+      "sixteen_by_sixteen": {
+        "nan": 0,
+        "inf": 0,
+        "positive_finite": 302,
+        "negative_finite": 82,
+        "zero_finite": 0,
+        "nan_bits": []
+      },
+      "differing_raw_float_bits": 0
+    }
+  ],
+  "graph_end_line": "GRAPH_END,8,0",
+  "cold_reverse": {
+    "exact_raw_files": 116,
+    "exact_bytes": 178176,
+    "exact_canonical_log_rows": 61
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "scope": "Fresh extracted source/raw archives exact receipt reproduction and actual official server pure tracking and client generic inert storage native source recompile/rerun. All raw coordinate arrays and both logs byte-identical. No renderer/client game launch, loaded chunks, actual player, FPS or performance proof.",
+  "source_archive_sha256": "e09fb47a69793e5ac8ef263a710da0a80132f9cfaab19cb226f69519807980d2",
+  "raw_archive_sha256": "e76a66e8c50710d678b3ff3d61f01e63dfb1ced7791a43a23d86c40c0c0c4f37",
+  "reproduced_receipt_sha256": "ac88671f69b42b529dd744a92109cc7083b1939b9a1a3e58d200d630b08a4912",
+  "total_raw_files": 700,
+  "total_identical_raw_bytes": 28684032,
+  "all_identical": true,
+  "runs": [
+    {
+      "probe": "server_track",
+      "identical_raw_files": 616,
+      "identical_raw_bytes": 3527232,
+      "all_raw_byte_identical": true,
+      "native_log_byte_identical": true,
+      "native_log_sha256": "d3f2db8df8f18cf55ea8df2f46834d5022f413de32291e3c90bc31ee61c61865"
+    },
+    {
+      "probe": "client_generic_storage",
+      "identical_raw_files": 84,
+      "identical_raw_bytes": 25156800,
+      "all_raw_byte_identical": true,
+      "native_log_byte_identical": true,
+      "native_log_sha256": "f590f9cb5fc091c3bcc752d5997c94e8fa408e12722d28dc21085b41f14349bc"
+    }
+  ]
+}

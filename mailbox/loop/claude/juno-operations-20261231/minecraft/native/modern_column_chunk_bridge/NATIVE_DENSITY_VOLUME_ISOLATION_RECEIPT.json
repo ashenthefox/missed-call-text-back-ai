@@ -1,0 +1,287 @@
+{
+  "scope": "Pure official native NoiseChunk sampleVolume + aquifer at exact X=0; fixed seed20261230 and matched ON flags and Blender.empty. 2 anchor Z coordinates \u00d7 2 volume widths \u00d7 2 Beardifier parameters. Directly compared raw states to actual prior base-column and ProtoChunk doFill results. Width variation sufficient to reproduce difference only within this controlled fixture; exact internal origin of NaN/volume-dependent sampling unproven. No new chunk, client, traversal, render or visual endpoint.",
+  "parent_bridge_receipt_sha256": "a20b0fd7c4834c615da0d793341c91e6ed03df2c92a56de5abfd13c021424ab0",
+  "source_sha256": "72716af084202c390a952a33d926665122c5ddabf0593acd67845ebf6cde9736",
+  "verifier_sha256": "12b09aa83226c4a7d3d660eb16e5b454927c3dd3eb4a1ea507eb6c70f7a3de17",
+  "official_server_class_sha256": "18d6ad2986227ea55eb18f8ee6929999a4c48c0bbd623c36af3d2f64d3180e4a",
+  "rows": [
+    {
+      "z": -3000000,
+      "width_x_and_z": 1,
+      "height": 384,
+      "beardifier": "null",
+      "files": {
+        "density": {
+          "file": "volume_isolation/-3000000_1_null.density",
+          "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+          "bytes": 1536
+        },
+        "states": {
+          "file": "volume_isolation/-3000000_1_null.states",
+          "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+          "bytes": 1536
+        }
+      },
+      "positive_finite": 0,
+      "zero_finite": 0,
+      "negative_finite": 64,
+      "nan": 320,
+      "infinity": 0,
+      "nan_raw_bits_hex": [
+        "ffc00000"
+      ],
+      "finite_min": -0.02499479055404663,
+      "finite_max": -0.02499479055404663,
+      "base_state_id_differences": 0,
+      "fill_state_id_differences": 0,
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      }
+    },
+    {
+      "z": -3000000,
+      "width_x_and_z": 1,
+      "height": 384,
+      "beardifier": "empty",
+      "files": {
+        "density": {
+          "file": "volume_isolation/-3000000_1_empty.density",
+          "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+          "bytes": 1536
+        },
+        "states": {
+          "file": "volume_isolation/-3000000_1_empty.states",
+          "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+          "bytes": 1536
+        }
+      },
+      "positive_finite": 0,
+      "zero_finite": 0,
+      "negative_finite": 64,
+      "nan": 320,
+      "infinity": 0,
+      "nan_raw_bits_hex": [
+        "ffc00000"
+      ],
+      "finite_min": -0.02499479055404663,
+      "finite_max": -0.02499479055404663,
+      "base_state_id_differences": 0,
+      "fill_state_id_differences": 0,
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      }
+    },
+    {
+      "z": -3000000,
+      "width_x_and_z": 16,
+      "height": 384,
+      "beardifier": "null",
+      "files": {
+        "density": {
+          "file": "volume_isolation/-3000000_16_null.density",
+          "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+          "bytes": 1536
+        },
+        "states": {
+          "file": "volume_isolation/-3000000_16_null.states",
+          "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+          "bytes": 1536
+        }
+      },
+      "positive_finite": 0,
+      "zero_finite": 0,
+      "negative_finite": 64,
+      "nan": 320,
+      "infinity": 0,
+      "nan_raw_bits_hex": [
+        "ffc00000"
+      ],
+      "finite_min": -0.02499479055404663,
+      "finite_max": -0.02499479055404663,
+      "base_state_id_differences": 0,
+      "fill_state_id_differences": 0,
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      }
+    },
+    {
+      "z": -3000000,
+      "width_x_and_z": 16,
+      "height": 384,
+      "beardifier": "empty",
+      "files": {
+        "density": {
+          "file": "volume_isolation/-3000000_16_empty.density",
+          "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+          "bytes": 1536
+        },
+        "states": {
+          "file": "volume_isolation/-3000000_16_empty.states",
+          "sha256": "3b283b12064fe63a8555fca7d76ef4c6e478554484a130f2b1f7478c0c60136b",
+          "bytes": 1536
+        }
+      },
+      "positive_finite": 0,
+      "zero_finite": 0,
+      "negative_finite": 64,
+      "nan": 320,
+      "infinity": 0,
+      "nan_raw_bits_hex": [
+        "ffc00000"
+      ],
+      "finite_min": -0.02499479055404663,
+      "finite_max": -0.02499479055404663,
+      "base_state_id_differences": 0,
+      "fill_state_id_differences": 0,
+      "state_ids": {
+        "0": 337,
+        "89": 37,
+        "105": 10
+      }
+    },
+    {
+      "z": -3200000,
+      "width_x_and_z": 1,
+      "height": 384,
+      "beardifier": "null",
+      "files": {
+        "density": {
+          "file": "volume_isolation/-3200000_1_null.density",
+          "sha256": "34264eae55282e15fcff40b9f3165e478d007b59fc72224a0f2c6514de757359",
+          "bytes": 1536
+        },
+        "states": {
+          "file": "volume_isolation/-3200000_1_null.states",
+          "sha256": "6796e9f8fcbda62970d33a5f46426e8e5d4ac535cb349a34f216c115d024db25",
+          "bytes": 1536
+        }
+      },
+      "positive_finite": 299,
+      "zero_finite": 0,
+      "negative_finite": 85,
+      "nan": 0,
+      "infinity": 0,
+      "nan_raw_bits_hex": [],
+      "finite_min": -0.05087193846702576,
+      "finite_max": 0.1999930739402771,
+      "base_state_id_differences": 0,
+      "fill_state_id_differences": 299,
+      "state_ids": {
+        "0": 85,
+        "1": 299
+      }
+    },
+    {
+      "z": -3200000,
+      "width_x_and_z": 1,
+      "height": 384,
+      "beardifier": "empty",
+      "files": {
+        "density": {
+          "file": "volume_isolation/-3200000_1_empty.density",
+          "sha256": "34264eae55282e15fcff40b9f3165e478d007b59fc72224a0f2c6514de757359",
+          "bytes": 1536
+        },
+        "states": {
+          "file": "volume_isolation/-3200000_1_empty.states",
+          "sha256": "6796e9f8fcbda62970d33a5f46426e8e5d4ac535cb349a34f216c115d024db25",
+          "bytes": 1536
+        }
+      },
+      "positive_finite": 299,
+      "zero_finite": 0,
+      "negative_finite": 85,
+      "nan": 0,
+      "infinity": 0,
+      "nan_raw_bits_hex": [],
+      "finite_min": -0.05087193846702576,
+      "finite_max": 0.1999930739402771,
+      "base_state_id_differences": 0,
+      "fill_state_id_differences": 299,
+      "state_ids": {
+        "0": 85,
+        "1": 299
+      }
+    },
+    {
+      "z": -3200000,
+      "width_x_and_z": 16,
+      "height": 384,
+      "beardifier": "null",
+      "files": {
+        "density": {
+          "file": "volume_isolation/-3200000_16_null.density",
+          "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+          "bytes": 1536
+        },
+        "states": {
+          "file": "volume_isolation/-3200000_16_null.states",
+          "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+          "bytes": 1536
+        }
+      },
+      "positive_finite": 0,
+      "zero_finite": 0,
+      "negative_finite": 64,
+      "nan": 320,
+      "infinity": 0,
+      "nan_raw_bits_hex": [
+        "ffc00000"
+      ],
+      "finite_min": -0.02499479055404663,
+      "finite_max": -0.02499479055404663,
+      "base_state_id_differences": 299,
+      "fill_state_id_differences": 0,
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      }
+    },
+    {
+      "z": -3200000,
+      "width_x_and_z": 16,
+      "height": 384,
+      "beardifier": "empty",
+      "files": {
+        "density": {
+          "file": "volume_isolation/-3200000_16_empty.density",
+          "sha256": "df172cd783928cbb5b0be8a903d11b18fe86ca1bd20a11c69ac440e7da44a001",
+          "bytes": 1536
+        },
+        "states": {
+          "file": "volume_isolation/-3200000_16_empty.states",
+          "sha256": "d4014784661228bca1500e861a2dbb1c14bbc47318fe793f6cfc7d38eb63964a",
+          "bytes": 1536
+        }
+      },
+      "positive_finite": 0,
+      "zero_finite": 0,
+      "negative_finite": 64,
+      "nan": 320,
+      "infinity": 0,
+      "nan_raw_bits_hex": [
+        "ffc00000"
+      ],
+      "finite_min": -0.02499479055404663,
+      "finite_max": -0.02499479055404663,
+      "base_state_id_differences": 299,
+      "fill_state_id_differences": 0,
+      "state_ids": {
+        "0": 374,
+        "105": 10
+      }
+    }
+  ],
+  "null_vs_empty_raw_density_and_state_equal_all_4_pairs": true,
+  "cold_fresh_recompile": {
+    "raw_files_equal": 16,
+    "bytes_equal": 24576,
+    "log_rows_equal": 9
+  }
+}

@@ -1,0 +1,8 @@
+seed	x	z	layer	category
+-98765	2850000	0	31	Y0_sub
+-123456789	2850000	-4	31	X11_mul_positive_inf
+87654321	-2900000	2900000	30	X10_mul_mixed_diagonal
+-123456789	-2950000	0	30	nonfinite_fade_x_negative
+-123456789	-2950000	2950000	30	nonfinite_fade_mixed_diagonal
+-123456789	2800000	-2800000	31	finite_mixed_diagonal
+17	0	0	31	ordinary
