@@ -1,0 +1,2582 @@
+[
+  {
+    "url": "https://libraries.minecraft.net/at/yawk/lz4/lz4-java/1.8.1/lz4-java-1.8.1.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/at/yawk/lz4/lz4-java/1.8.1/lz4-java-1.8.1.jar",
+    "sha1": "1f30a180ee04ccd53339a716aec13cae60a013b5",
+    "size": 683071,
+    "kind": "library",
+    "key": "at.yawk.lz4:lz4-java:1.8.1",
+    "actual_size": 683071,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/com/azure/azure-json/1.4.0/azure-json-1.4.0.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/com/azure/azure-json/1.4.0/azure-json-1.4.0.jar",
+    "sha1": "fcc1d354dbc3e0300e5276b1bf124d0247799cd8",
+    "size": 325945,
+    "kind": "library",
+    "key": "com.azure:azure-json:1.4.0",
+    "actual_size": 325945,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/com/github/oshi/oshi-core/6.9.0/oshi-core-6.9.0.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/com/github/oshi/oshi-core/6.9.0/oshi-core-6.9.0.jar",
+    "sha1": "03224870731860cfcd7744581a05b559e94291e7",
+    "size": 1022125,
+    "kind": "library",
+    "key": "com.github.oshi:oshi-core:6.9.0",
+    "actual_size": 1022125,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/com/google/code/gson/gson/2.13.2/gson-2.13.2.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/com/google/code/gson/gson/2.13.2/gson-2.13.2.jar",
+    "sha1": "48b8230771e573b54ce6e867a9001e75977fe78e",
+    "size": 289901,
+    "kind": "library",
+    "key": "com.google.code.gson:gson:2.13.2",
+    "actual_size": 289901,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar",
+    "sha1": "aeaffd00d57023a2c947393ed251f0354f0985fc",
+    "size": 10763,
+    "kind": "library",
+    "key": "com.google.guava:failureaccess:1.0.3",
+    "actual_size": 10763,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.jar",
+    "sha1": "8699de25f2f979108d6c1b804a7ba38cda1116bc",
+    "size": 3017283,
+    "kind": "library",
+    "key": "com.google.guava:guava:33.5.0-jre",
+    "actual_size": 3017283,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/com/ibm/icu/icu4j/77.1/icu4j-77.1.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/com/ibm/icu/icu4j/77.1/icu4j-77.1.jar",
+    "sha1": "38693cf0b1d7362a8b726af74dc06026a7c23809",
+    "size": 14663227,
+    "kind": "library",
+    "key": "com.ibm.icu:icu4j:77.1",
+    "actual_size": 14663227,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/com/microsoft/azure/msal4j/1.23.1/msal4j-1.23.1.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/com/microsoft/azure/msal4j/1.23.1/msal4j-1.23.1.jar",
+    "sha1": "6c722b514873b24a4e1ce9c22dca36ea3c22bdbe",
+    "size": 392813,
+    "kind": "library",
+    "key": "com.microsoft.azure:msal4j:1.23.1",
+    "actual_size": 392813,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/com/mojang/authlib/7.0.61/authlib-7.0.61.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/com/mojang/authlib/7.0.61/authlib-7.0.61.jar",
+    "sha1": "efee1e6b54e863108576eb3b3ae71144626aaefc",
+    "size": 116084,
+    "kind": "library",
+    "key": "com.mojang:authlib:7.0.61",
+    "actual_size": 116084,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/com/mojang/blocklist/1.0.10/blocklist-1.0.10.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/com/mojang/blocklist/1.0.10/blocklist-1.0.10.jar",
+    "sha1": "5c685c5ffa94c4cd39496c7184c1d122e515ecef",
+    "size": 964,
+    "kind": "library",
+    "key": "com.mojang:blocklist:1.0.10",
+    "actual_size": 964,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/com/mojang/brigadier/1.3.10/brigadier-1.3.10.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/com/mojang/brigadier/1.3.10/brigadier-1.3.10.jar",
+    "sha1": "d15b53a14cf20fdcaa98f731af5dda654452c010",
+    "size": 80082,
+    "kind": "library",
+    "key": "com.mojang:brigadier:1.3.10",
+    "actual_size": 80082,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/com/mojang/datafixerupper/9.0.19/datafixerupper-9.0.19.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/com/mojang/datafixerupper/9.0.19/datafixerupper-9.0.19.jar",
+    "sha1": "4e91f9712fa1e83231d1501625381b0210a977da",
+    "size": 731440,
+    "kind": "library",
+    "key": "com.mojang:datafixerupper:9.0.19",
+    "actual_size": 731440,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/com/mojang/jtracy/1.0.37/jtracy-1.0.37.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/com/mojang/jtracy/1.0.37/jtracy-1.0.37.jar",
+    "sha1": "a3fb649b2e2b2288d2978f0b0bc3d83f62809d1e",
+    "size": 12876,
+    "kind": "library",
+    "key": "com.mojang:jtracy:1.0.37",
+    "actual_size": 12876,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/com/mojang/jtracy/1.0.37/jtracy-1.0.37-natives-linux.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/com/mojang/jtracy/1.0.37/jtracy-1.0.37-natives-linux.jar",
+    "sha1": "e1b4395227af41195da9e2ead13c48ee0b7d31cd",
+    "size": 193951,
+    "kind": "library",
+    "key": "com.mojang:jtracy:1.0.37:natives-linux",
+    "actual_size": 193951,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/com/mojang/logging/1.6.11/logging-1.6.11.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/com/mojang/logging/1.6.11/logging-1.6.11.jar",
+    "sha1": "0fd147240733010c158249d986323f9ef98977fe",
+    "size": 20706,
+    "kind": "library",
+    "key": "com.mojang:logging:1.6.11",
+    "actual_size": 20706,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/com/mojang/patchy/2.2.10/patchy-2.2.10.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/com/mojang/patchy/2.2.10/patchy-2.2.10.jar",
+    "sha1": "da05971b07cbb379d002cf7eaec6a2048211fefc",
+    "size": 4439,
+    "kind": "library",
+    "key": "com.mojang:patchy:2.2.10",
+    "actual_size": 4439,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/com/mojang/text2speech/1.18.11/text2speech-1.18.11.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/com/mojang/text2speech/1.18.11/text2speech-1.18.11.jar",
+    "sha1": "e853a12cdd6ba4f4836e8f4bf3b37844a13482b6",
+    "size": 13842,
+    "kind": "library",
+    "key": "com.mojang:text2speech:1.18.11",
+    "actual_size": 13842,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar",
+    "sha1": "8c0dbe3ae883fceda9b50a6c76e745e548073388",
+    "size": 374716,
+    "kind": "library",
+    "key": "commons-codec:commons-codec:1.19.0",
+    "actual_size": 374716,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/commons-io/commons-io/2.20.0/commons-io-2.20.0.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/commons-io/commons-io/2.20.0/commons-io-2.20.0.jar",
+    "sha1": "36f3474daec2849c149e877614e7f979b2082cd2",
+    "size": 563971,
+    "kind": "library",
+    "key": "commons-io:commons-io:2.20.0",
+    "actual_size": 563971,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/io/netty/netty-buffer/4.2.7.Final/netty-buffer-4.2.7.Final.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/io/netty/netty-buffer/4.2.7.Final/netty-buffer-4.2.7.Final.jar",
+    "sha1": "5555ff561643bf2f8430fb57c24403c0efe15994",
+    "size": 373323,
+    "kind": "library",
+    "key": "io.netty:netty-buffer:4.2.7.Final",
+    "actual_size": 373323,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/io/netty/netty-codec-base/4.2.7.Final/netty-codec-base-4.2.7.Final.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/io/netty/netty-codec-base/4.2.7.Final/netty-codec-base-4.2.7.Final.jar",
+    "sha1": "915e381ebabcf115f1c7ff7032d55c48afb50210",
+    "size": 152980,
+    "kind": "library",
+    "key": "io.netty:netty-codec-base:4.2.7.Final",
+    "actual_size": 152980,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/io/netty/netty-codec-compression/4.2.7.Final/netty-codec-compression-4.2.7.Final.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/io/netty/netty-codec-compression/4.2.7.Final/netty-codec-compression-4.2.7.Final.jar",
+    "sha1": "572341bc1ca90fd9d6e47f1d2694aab5258566e9",
+    "size": 182886,
+    "kind": "library",
+    "key": "io.netty:netty-codec-compression:4.2.7.Final",
+    "actual_size": 182886,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/io/netty/netty-codec-http/4.2.7.Final/netty-codec-http-4.2.7.Final.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/io/netty/netty-codec-http/4.2.7.Final/netty-codec-http-4.2.7.Final.jar",
+    "sha1": "b734c108854099c421fd94d92d9f865e4d4da853",
+    "size": 683327,
+    "kind": "library",
+    "key": "io.netty:netty-codec-http:4.2.7.Final",
+    "actual_size": 683327,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/io/netty/netty-common/4.2.7.Final/netty-common-4.2.7.Final.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/io/netty/netty-common/4.2.7.Final/netty-common-4.2.7.Final.jar",
+    "sha1": "11aa30df26af4fca3239ac1917f303a280f301e1",
+    "size": 789111,
+    "kind": "library",
+    "key": "io.netty:netty-common:4.2.7.Final",
+    "actual_size": 789111,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/io/netty/netty-handler/4.2.7.Final/netty-handler-4.2.7.Final.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/io/netty/netty-handler/4.2.7.Final/netty-handler-4.2.7.Final.jar",
+    "sha1": "7ad8a1f851e2e6fe93cdd091871fda2b81c03b5b",
+    "size": 581349,
+    "kind": "library",
+    "key": "io.netty:netty-handler:4.2.7.Final",
+    "actual_size": 581349,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/io/netty/netty-resolver/4.2.7.Final/netty-resolver-4.2.7.Final.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/io/netty/netty-resolver/4.2.7.Final/netty-resolver-4.2.7.Final.jar",
+    "sha1": "5f3e5ef8de03992cd4fb46960dc0085ec1a12a12",
+    "size": 38454,
+    "kind": "library",
+    "key": "io.netty:netty-resolver:4.2.7.Final",
+    "actual_size": 38454,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/io/netty/netty-transport-classes-epoll/4.2.7.Final/netty-transport-classes-epoll-4.2.7.Final.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/io/netty/netty-transport-classes-epoll/4.2.7.Final/netty-transport-classes-epoll-4.2.7.Final.jar",
+    "sha1": "1075c09f48a78eef9d819fbfd9096b903fdd362a",
+    "size": 156228,
+    "kind": "library",
+    "key": "io.netty:netty-transport-classes-epoll:4.2.7.Final",
+    "actual_size": 156228,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/io/netty/netty-transport-classes-kqueue/4.2.7.Final/netty-transport-classes-kqueue-4.2.7.Final.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/io/netty/netty-transport-classes-kqueue/4.2.7.Final/netty-transport-classes-kqueue-4.2.7.Final.jar",
+    "sha1": "bdec7c23c75caabd848426d073c09568e8d5f94e",
+    "size": 117794,
+    "kind": "library",
+    "key": "io.netty:netty-transport-classes-kqueue:4.2.7.Final",
+    "actual_size": 117794,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/io/netty/netty-transport-native-epoll/4.2.7.Final/netty-transport-native-epoll-4.2.7.Final-linux-aarch_64.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/io/netty/netty-transport-native-epoll/4.2.7.Final/netty-transport-native-epoll-4.2.7.Final-linux-aarch_64.jar",
+    "sha1": "98d02251c98c8f07a23ac5ea27657d9e0ef57614",
+    "size": 43408,
+    "kind": "library",
+    "key": "io.netty:netty-transport-native-epoll:4.2.7.Final:linux-aarch_64",
+    "actual_size": 43408,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/io/netty/netty-transport-native-epoll/4.2.7.Final/netty-transport-native-epoll-4.2.7.Final-linux-x86_64.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/io/netty/netty-transport-native-epoll/4.2.7.Final/netty-transport-native-epoll-4.2.7.Final-linux-x86_64.jar",
+    "sha1": "e83998bfc10b5289d9bcbe807c4079ef0eed8e6f",
+    "size": 41810,
+    "kind": "library",
+    "key": "io.netty:netty-transport-native-epoll:4.2.7.Final:linux-x86_64",
+    "actual_size": 41810,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/io/netty/netty-transport-native-unix-common/4.2.7.Final/netty-transport-native-unix-common-4.2.7.Final.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/io/netty/netty-transport-native-unix-common/4.2.7.Final/netty-transport-native-unix-common-4.2.7.Final.jar",
+    "sha1": "89953f04259ea7502cffb313630dd51e00e60669",
+    "size": 46861,
+    "kind": "library",
+    "key": "io.netty:netty-transport-native-unix-common:4.2.7.Final",
+    "actual_size": 46861,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/io/netty/netty-transport/4.2.7.Final/netty-transport-4.2.7.Final.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/io/netty/netty-transport/4.2.7.Final/netty-transport-4.2.7.Final.jar",
+    "sha1": "83ea548981d0d8c4a98027cc1a6f9624f902e142",
+    "size": 562559,
+    "kind": "library",
+    "key": "io.netty:netty-transport:4.2.7.Final",
+    "actual_size": 562559,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/it/unimi/dsi/fastutil/8.5.18/fastutil-8.5.18.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/it/unimi/dsi/fastutil/8.5.18/fastutil-8.5.18.jar",
+    "sha1": "a6cff377eecc19c2037bf31568a6d7106b50ba1f",
+    "size": 23965563,
+    "kind": "library",
+    "key": "it.unimi.dsi:fastutil:8.5.18",
+    "actual_size": 23965563,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/net/java/dev/jna/jna-platform/5.17.0/jna-platform-5.17.0.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/net/java/dev/jna/jna-platform/5.17.0/jna-platform-5.17.0.jar",
+    "sha1": "a4934c44d25a9d8c2ddf4203affd20330cb3426f",
+    "size": 1378617,
+    "kind": "library",
+    "key": "net.java.dev.jna:jna-platform:5.17.0",
+    "actual_size": 1378617,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/net/java/dev/jna/jna/5.17.0/jna-5.17.0.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/net/java/dev/jna/jna/5.17.0/jna-5.17.0.jar",
+    "sha1": "33d12735bef894440780fce64f9758d420c7bae2",
+    "size": 2002589,
+    "kind": "library",
+    "key": "net.java.dev.jna:jna:5.17.0",
+    "actual_size": 2002589,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar",
+    "sha1": "4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c",
+    "size": 78146,
+    "kind": "library",
+    "key": "net.sf.jopt-simple:jopt-simple:5.0.4",
+    "actual_size": 78146,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar",
+    "sha1": "e482f2c7a88dac3c497e96aa420b6a769f59c8d7",
+    "size": 1117221,
+    "kind": "library",
+    "key": "org.apache.commons:commons-compress:1.28.0",
+    "actual_size": 1117221,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/apache/commons/commons-lang3/3.19.0/commons-lang3-3.19.0.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/apache/commons/commons-lang3/3.19.0/commons-lang3-3.19.0.jar",
+    "sha1": "d6524b169a6574cd253760c472d419b47bfd37e6",
+    "size": 709075,
+    "kind": "library",
+    "key": "org.apache.commons:commons-lang3:3.19.0",
+    "actual_size": 709075,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/apache/logging/log4j/log4j-api/2.25.2/log4j-api-2.25.2.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/apache/logging/log4j/log4j-api/2.25.2/log4j-api-2.25.2.jar",
+    "sha1": "292c1a2b1702f1e1e3adb13e1c57e5bff60335ff",
+    "size": 349595,
+    "kind": "library",
+    "key": "org.apache.logging.log4j:log4j-api:2.25.2",
+    "actual_size": 349595,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/apache/logging/log4j/log4j-core/2.25.2/log4j-core-2.25.2.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/apache/logging/log4j/log4j-core/2.25.2/log4j-core-2.25.2.jar",
+    "sha1": "d4d0ad2e51e03e531f784891fbfff1bae1e13a12",
+    "size": 2018265,
+    "kind": "library",
+    "key": "org.apache.logging.log4j:log4j-core:2.25.2",
+    "actual_size": 2018265,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/apache/logging/log4j/log4j-slf4j2-impl/2.25.2/log4j-slf4j2-impl-2.25.2.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/apache/logging/log4j/log4j-slf4j2-impl/2.25.2/log4j-slf4j2-impl-2.25.2.jar",
+    "sha1": "5eec0c392661dee8a366baec17e8896900dd978f",
+    "size": 30232,
+    "kind": "library",
+    "key": "org.apache.logging.log4j:log4j-slf4j2-impl:2.25.2",
+    "actual_size": 30232,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/jcraft/jorbis/0.0.17/jorbis-0.0.17.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/jcraft/jorbis/0.0.17/jorbis-0.0.17.jar",
+    "sha1": "8872d22b293e8f5d7d56ff92be966e6dc28ebdc6",
+    "size": 99701,
+    "kind": "library",
+    "key": "org.jcraft:jorbis:0.0.17",
+    "actual_size": 99701,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/joml/joml/1.10.8/joml-1.10.8.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/joml/joml/1.10.8/joml-1.10.8.jar",
+    "sha1": "fc0a71dad90a2cf41d82a76156a0e700af8e4f8d",
+    "size": 778846,
+    "kind": "library",
+    "key": "org.joml:joml:1.10.8",
+    "actual_size": 778846,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
+    "sha1": "7425a601c1c7ec76645a78d22b8c6a627edee507",
+    "size": 3819,
+    "kind": "library",
+    "key": "org.jspecify:jspecify:1.0.0",
+    "actual_size": 3819,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-freetype/3.3.3/lwjgl-freetype-3.3.3.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/lwjgl/lwjgl-freetype/3.3.3/lwjgl-freetype-3.3.3.jar",
+    "sha1": "a0db6c84a8becc8ca05f9dbfa985edc348a824c7",
+    "size": 450896,
+    "kind": "library",
+    "key": "org.lwjgl:lwjgl-freetype:3.3.3",
+    "actual_size": 450896,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-freetype/3.3.3/lwjgl-freetype-3.3.3-natives-linux.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/lwjgl/lwjgl-freetype/3.3.3/lwjgl-freetype-3.3.3-natives-linux.jar",
+    "sha1": "149070a5480900347071b7074779531f25a6e3dc",
+    "size": 1245129,
+    "kind": "library",
+    "key": "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+    "actual_size": 1245129,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3.jar",
+    "sha1": "efa1eb78c5ccd840e9f329717109b5e892d72f8e",
+    "size": 135546,
+    "kind": "library",
+    "key": "org.lwjgl:lwjgl-glfw:3.3.3",
+    "actual_size": 135546,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3-natives-linux.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3-natives-linux.jar",
+    "sha1": "a03684c5e4b1b1dbbe0d29dbbdc27b985b6840f2",
+    "size": 118478,
+    "kind": "library",
+    "key": "org.lwjgl:lwjgl-glfw:3.3.3:natives-linux",
+    "actual_size": 118478,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-jemalloc/3.3.3/lwjgl-jemalloc-3.3.3.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/lwjgl/lwjgl-jemalloc/3.3.3/lwjgl-jemalloc-3.3.3.jar",
+    "sha1": "b543467b7ff3c6920539a88ee602d34098628be5",
+    "size": 43896,
+    "kind": "library",
+    "key": "org.lwjgl:lwjgl-jemalloc:3.3.3",
+    "actual_size": 43896,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-jemalloc/3.3.3/lwjgl-jemalloc-3.3.3-natives-linux.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/lwjgl/lwjgl-jemalloc/3.3.3/lwjgl-jemalloc-3.3.3-natives-linux.jar",
+    "sha1": "4f86728bf449b1dd61251c4e0ac01df1389cb51e",
+    "size": 206779,
+    "kind": "library",
+    "key": "org.lwjgl:lwjgl-jemalloc:3.3.3:natives-linux",
+    "actual_size": 206779,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-openal/3.3.3/lwjgl-openal-3.3.3.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/lwjgl/lwjgl-openal/3.3.3/lwjgl-openal-3.3.3.jar",
+    "sha1": "daada81ceb5fc0c291fbfdd4433cb8d9423577f2",
+    "size": 110586,
+    "kind": "library",
+    "key": "org.lwjgl:lwjgl-openal:3.3.3",
+    "actual_size": 110586,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-openal/3.3.3/lwjgl-openal-3.3.3-natives-linux.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/lwjgl/lwjgl-openal/3.3.3/lwjgl-openal-3.3.3-natives-linux.jar",
+    "sha1": "3037360cc4595079bea240af250b6d1a527e0905",
+    "size": 573224,
+    "kind": "library",
+    "key": "org.lwjgl:lwjgl-openal:3.3.3:natives-linux",
+    "actual_size": 573224,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3.jar",
+    "sha1": "02f6b0147078396a58979125a4c947664e98293a",
+    "size": 929192,
+    "kind": "library",
+    "key": "org.lwjgl:lwjgl-opengl:3.3.3",
+    "actual_size": 929192,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3-natives-linux.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3-natives-linux.jar",
+    "sha1": "62c70a4b00ca5391882b0f4b787c1588d24f1c86",
+    "size": 80463,
+    "kind": "library",
+    "key": "org.lwjgl:lwjgl-opengl:3.3.3:natives-linux",
+    "actual_size": 80463,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-stb/3.3.3/lwjgl-stb-3.3.3.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/lwjgl/lwjgl-stb/3.3.3/lwjgl-stb-3.3.3.jar",
+    "sha1": "25dd6161988d7e65f71d5065c99902402ee32746",
+    "size": 120283,
+    "kind": "library",
+    "key": "org.lwjgl:lwjgl-stb:3.3.3",
+    "actual_size": 120283,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-stb/3.3.3/lwjgl-stb-3.3.3-natives-linux.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/lwjgl/lwjgl-stb/3.3.3/lwjgl-stb-3.3.3-natives-linux.jar",
+    "sha1": "fd1271ccd9d85eff2fa31f3fd543e02ccfaf5041",
+    "size": 231820,
+    "kind": "library",
+    "key": "org.lwjgl:lwjgl-stb:3.3.3:natives-linux",
+    "actual_size": 231820,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-tinyfd/3.3.3/lwjgl-tinyfd-3.3.3.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/lwjgl/lwjgl-tinyfd/3.3.3/lwjgl-tinyfd-3.3.3.jar",
+    "sha1": "82d755ca94b102e9ca77283b9e2dc46d1b15fbe5",
+    "size": 13400,
+    "kind": "library",
+    "key": "org.lwjgl:lwjgl-tinyfd:3.3.3",
+    "actual_size": 13400,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-tinyfd/3.3.3/lwjgl-tinyfd-3.3.3-natives-linux.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/lwjgl/lwjgl-tinyfd/3.3.3/lwjgl-tinyfd-3.3.3-natives-linux.jar",
+    "sha1": "d8d58daa0c3e5fd906fee96f5fddbcbc07cc308b",
+    "size": 44192,
+    "kind": "library",
+    "key": "org.lwjgl:lwjgl-tinyfd:3.3.3:natives-linux",
+    "actual_size": 44192,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3.jar",
+    "sha1": "29589b5f87ed335a6c7e7ee6a5775f81f97ecb84",
+    "size": 785029,
+    "kind": "library",
+    "key": "org.lwjgl:lwjgl:3.3.3",
+    "actual_size": 785029,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3-natives-linux.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3-natives-linux.jar",
+    "sha1": "1713758e3660ba66e1e954396fd18126038b33c0",
+    "size": 114627,
+    "kind": "library",
+    "key": "org.lwjgl:lwjgl:3.3.3:natives-linux",
+    "actual_size": 114627,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://libraries.minecraft.net/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar",
+    "sha1": "d9e58ac9c7779ba3bf8142aff6c830617a7fe60f",
+    "size": 69908,
+    "kind": "library",
+    "key": "org.slf4j:slf4j-api:2.0.17",
+    "actual_size": 69908,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://maven.fabricmc.net/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+    "sha1": "ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236",
+    "size": null,
+    "kind": "fabric-library",
+    "key": "org.ow2.asm:asm:9.10.1",
+    "actual_size": 126151,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://maven.fabricmc.net/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+    "sha1": "8d49f14d51f632cb1d87c88d1ceaf50db0d8af1b",
+    "size": null,
+    "kind": "fabric-library",
+    "key": "org.ow2.asm:asm-analysis:9.10.1",
+    "actual_size": 35140,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://maven.fabricmc.net/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+    "sha1": "4229e4c55fd8e01c23f9fe9884075cc628aacc50",
+    "size": null,
+    "kind": "fabric-library",
+    "key": "org.ow2.asm:asm-commons:9.10.1",
+    "actual_size": 74840,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://maven.fabricmc.net/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+    "sha1": "e244332a17564c1d1572449399a842de35881be2",
+    "size": null,
+    "kind": "fabric-library",
+    "key": "org.ow2.asm:asm-tree:9.10.1",
+    "actual_size": 51958,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://maven.fabricmc.net/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+    "sha1": "7bb9d450e8d4cbf9f9e04096c44bbfe7fba80b15",
+    "size": null,
+    "kind": "fabric-library",
+    "key": "org.ow2.asm:asm-util:9.10.1",
+    "actual_size": 95628,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar",
+    "sha1": "0cef8519a91129d0c21fa03bb9378f0e8ca810e5",
+    "size": null,
+    "kind": "fabric-library",
+    "key": "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7",
+    "actual_size": 1551593,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://maven.fabricmc.net/net/fabricmc/intermediary/1.21.11/intermediary-1.21.11.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/net/fabricmc/intermediary/1.21.11/intermediary-1.21.11.jar",
+    "sha1": "f1e2033afc8b637150c223b2bfd352d37544bc96",
+    "size": null,
+    "kind": "fabric-library",
+    "key": "net.fabricmc:intermediary:1.21.11",
+    "actual_size": 797685,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/lib/net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar",
+    "sha1": "7c7f9831e9f27b303d5d08decb5f4258a9f03296",
+    "size": null,
+    "kind": "fabric-library",
+    "key": "net.fabricmc:fabric-loader:0.20.1",
+    "actual_size": 1988880,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://piston-data.mojang.com/v1/objects/ba2df812c2d12e0219c489c4cd9a5e1f0760f5bd/client.jar",
+    "dest": "mc_recovery_selected/official_runtime/mc/client.jar",
+    "sha1": "ba2df812c2d12e0219c489c4cd9a5e1f0760f5bd",
+    "size": 31152600,
+    "kind": "client",
+    "key": "1.21.11",
+    "actual_size": 31152600,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/b6/b62ca8ec10d07e6bf5ac8dae0c8c1d2e6a1e3356",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/b6/b62ca8ec10d07e6bf5ac8dae0c8c1d2e6a1e3356",
+    "sha1": "b62ca8ec10d07e6bf5ac8dae0c8c1d2e6a1e3356",
+    "size": 9101,
+    "kind": "nonaudio-asset",
+    "key": "icons/icon_128x128.png",
+    "actual_size": 9101,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/5f/5ff04807c356f1beed0b86ccf659b44b9983e3fa",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/5f/5ff04807c356f1beed0b86ccf659b44b9983e3fa",
+    "sha1": "5ff04807c356f1beed0b86ccf659b44b9983e3fa",
+    "size": 781,
+    "kind": "nonaudio-asset",
+    "key": "icons/icon_16x16.png",
+    "actual_size": 781,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/80/8030dd9dc315c0381d52c4782ea36c6baf6e8135",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/80/8030dd9dc315c0381d52c4782ea36c6baf6e8135",
+    "sha1": "8030dd9dc315c0381d52c4782ea36c6baf6e8135",
+    "size": 19642,
+    "kind": "nonaudio-asset",
+    "key": "icons/icon_256x256.png",
+    "actual_size": 19642,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/af/af96f55a90eaf11b327f1b5f8834a051027dc506",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/af/af96f55a90eaf11b327f1b5f8834a051027dc506",
+    "sha1": "af96f55a90eaf11b327f1b5f8834a051027dc506",
+    "size": 2063,
+    "kind": "nonaudio-asset",
+    "key": "icons/icon_32x32.png",
+    "actual_size": 2063,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/b8/b80b6e9ff01c78c624df5429e1d3dcd3d5130834",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/b8/b80b6e9ff01c78c624df5429e1d3dcd3d5130834",
+    "sha1": "b80b6e9ff01c78c624df5429e1d3dcd3d5130834",
+    "size": 3409,
+    "kind": "nonaudio-asset",
+    "key": "icons/icon_48x48.png",
+    "actual_size": 3409,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/f0/f00657542252858a721e715a2e888a9226404e35",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/f0/f00657542252858a721e715a2e888a9226404e35",
+    "sha1": "f00657542252858a721e715a2e888a9226404e35",
+    "size": 374665,
+    "kind": "nonaudio-asset",
+    "key": "icons/minecraft.icns",
+    "actual_size": 374665,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/95/958d57021d8009de55d6e9e19957a72545e3c30c",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/95/958d57021d8009de55d6e9e19957a72545e3c30c",
+    "sha1": "958d57021d8009de55d6e9e19957a72545e3c30c",
+    "size": 9083,
+    "kind": "nonaudio-asset",
+    "key": "icons/snapshot/icon_128x128.png",
+    "actual_size": 9083,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/94/949afe72d4d3d785dab52d8baaefeb0e38b3c067",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/94/949afe72d4d3d785dab52d8baaefeb0e38b3c067",
+    "sha1": "949afe72d4d3d785dab52d8baaefeb0e38b3c067",
+    "size": 783,
+    "kind": "nonaudio-asset",
+    "key": "icons/snapshot/icon_16x16.png",
+    "actual_size": 783,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/9f/9f84f917a09facacf1235eed3fa77789e4554afb",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/9f/9f84f917a09facacf1235eed3fa77789e4554afb",
+    "sha1": "9f84f917a09facacf1235eed3fa77789e4554afb",
+    "size": 19683,
+    "kind": "nonaudio-asset",
+    "key": "icons/snapshot/icon_256x256.png",
+    "actual_size": 19683,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/26/26ad18d9f4ef0a71255459b5f01b738b81dbc7dc",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/26/26ad18d9f4ef0a71255459b5f01b738b81dbc7dc",
+    "sha1": "26ad18d9f4ef0a71255459b5f01b738b81dbc7dc",
+    "size": 1970,
+    "kind": "nonaudio-asset",
+    "key": "icons/snapshot/icon_32x32.png",
+    "actual_size": 1970,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/df/df274fe57c49ef1af6d218703d805db76a5c8af9",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/df/df274fe57c49ef1af6d218703d805db76a5c8af9",
+    "sha1": "df274fe57c49ef1af6d218703d805db76a5c8af9",
+    "size": 3225,
+    "kind": "nonaudio-asset",
+    "key": "icons/snapshot/icon_48x48.png",
+    "actual_size": 3225,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/65/65ebca3306ccd6d7f9d5de8f1cc7a1216d80246d",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/65/65ebca3306ccd6d7f9d5de8f1cc7a1216d80246d",
+    "sha1": "65ebca3306ccd6d7f9d5de8f1cc7a1216d80246d",
+    "size": 318515,
+    "kind": "nonaudio-asset",
+    "key": "icons/snapshot/minecraft.icns",
+    "actual_size": 318515,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/40/402ded0eebd448033ef415e861a17513075f80e7",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/40/402ded0eebd448033ef415e861a17513075f80e7",
+    "sha1": "402ded0eebd448033ef415e861a17513075f80e7",
+    "size": 3993,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/font/include/unifont.json",
+    "actual_size": 3993,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/db/db5582c177aca966ba1a9b062cead233a262a939",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/db/db5582c177aca966ba1a9b062cead233a262a939",
+    "sha1": "db5582c177aca966ba1a9b062cead233a262a939",
+    "size": 136,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/font/include/unifont_pua.json",
+    "actual_size": 136,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/cc/ccd5ac4767ce0a9c71d1dd62f2dc25449789b5dd",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/cc/ccd5ac4767ce0a9c71d1dd62f2dc25449789b5dd",
+    "sha1": "ccd5ac4767ce0a9c71d1dd62f2dc25449789b5dd",
+    "size": 1559654,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/font/unifont.zip",
+    "actual_size": 1559654,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/59/590470ab0f17afb73a4e41d9cb56fdbe069d275a",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/59/590470ab0f17afb73a4e41d9cb56fdbe069d275a",
+    "sha1": "590470ab0f17afb73a4e41d9cb56fdbe069d275a",
+    "size": 234900,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/font/unifont_jp.zip",
+    "actual_size": 234900,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/d7/d7caa0e3aa5eb656c51817ae4bfbf3c4d72cdaad",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/d7/d7caa0e3aa5eb656c51817ae4bfbf3c4d72cdaad",
+    "sha1": "d7caa0e3aa5eb656c51817ae4bfbf3c4d72cdaad",
+    "size": 100360,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/font/unifont_pua.zip",
+    "actual_size": 100360,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/7a/7a3978d0863b21fb70cb85766b2d86b2f2ce8b5c",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/7a/7a3978d0863b21fb70cb85766b2d86b2f2ce8b5c",
+    "sha1": "7a3978d0863b21fb70cb85766b2d86b2f2ce8b5c",
+    "size": 595680,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/af_za.json",
+    "actual_size": 595680,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/d0/d0071472e58f4a8048ec8fe92929b67da9a1f387",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/d0/d0071472e58f4a8048ec8fe92929b67da9a1f387",
+    "sha1": "d0071472e58f4a8048ec8fe92929b67da9a1f387",
+    "size": 710155,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/ar_sa.json",
+    "actual_size": 710155,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/3e/3e86626207f55d95866a5b27f113112a633e32cf",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/3e/3e86626207f55d95866a5b27f113112a633e32cf",
+    "sha1": "3e86626207f55d95866a5b27f113112a633e32cf",
+    "size": 614738,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/ast_es.json",
+    "actual_size": 614738,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/d0/d019d6f729cc0f7c2faf39077ead9bf7fc1d813f",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/d0/d019d6f729cc0f7c2faf39077ead9bf7fc1d813f",
+    "sha1": "d019d6f729cc0f7c2faf39077ead9bf7fc1d813f",
+    "size": 620694,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/az_az.json",
+    "actual_size": 620694,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/f6/f63aae4fa8c58b882855a3165a93749598f603f7",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/f6/f63aae4fa8c58b882855a3165a93749598f603f7",
+    "sha1": "f63aae4fa8c58b882855a3165a93749598f603f7",
+    "size": 759134,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/ba_ru.json",
+    "actual_size": 759134,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/96/9605f746ed344627ef6911f7c44442cd8e1b1230",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/96/9605f746ed344627ef6911f7c44442cd8e1b1230",
+    "sha1": "9605f746ed344627ef6911f7c44442cd8e1b1230",
+    "size": 610372,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/bar.json",
+    "actual_size": 610372,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/69/69444deb24707afd52144754d0b079ef53ea1459",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/69/69444deb24707afd52144754d0b079ef53ea1459",
+    "sha1": "69444deb24707afd52144754d0b079ef53ea1459",
+    "size": 792269,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/be_by.json",
+    "actual_size": 792269,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/bb/bb9b7be5cc2fe3bd2eece954355006e11cfc8f0b",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/bb/bb9b7be5cc2fe3bd2eece954355006e11cfc8f0b",
+    "sha1": "bb9b7be5cc2fe3bd2eece954355006e11cfc8f0b",
+    "size": 634838,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/be_latn.json",
+    "actual_size": 634838,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/a4/a40a571707e33d8e41ae2a6446f816c9f7415d27",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/a4/a40a571707e33d8e41ae2a6446f816c9f7415d27",
+    "sha1": "a40a571707e33d8e41ae2a6446f816c9f7415d27",
+    "size": 782761,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/bg_bg.json",
+    "actual_size": 782761,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/0e/0e1673a0e248ceb03c7228c2a782ecfedd0f8836",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/0e/0e1673a0e248ceb03c7228c2a782ecfedd0f8836",
+    "sha1": "0e1673a0e248ceb03c7228c2a782ecfedd0f8836",
+    "size": 618284,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/br_fr.json",
+    "actual_size": 618284,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/d0/d06aedb5b2945aeae696e5644604a6d947903e1a",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/d0/d06aedb5b2945aeae696e5644604a6d947903e1a",
+    "sha1": "d06aedb5b2945aeae696e5644604a6d947903e1a",
+    "size": 610374,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/brb.json",
+    "actual_size": 610374,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/3f/3f77ab535ad07948effcce24d67cd2bd66364b8b",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/3f/3f77ab535ad07948effcce24d67cd2bd66364b8b",
+    "sha1": "3f77ab535ad07948effcce24d67cd2bd66364b8b",
+    "size": 600227,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/bs_ba.json",
+    "actual_size": 600227,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/bf/bf3f9328d579c27f87bb5dc4559481f79c4496bc",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/bf/bf3f9328d579c27f87bb5dc4559481f79c4496bc",
+    "sha1": "bf3f9328d579c27f87bb5dc4559481f79c4496bc",
+    "size": 618025,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/ca_es.json",
+    "actual_size": 618025,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/a7/a7a426b0d6f8f01d5f0f8aad8c0603d680f6420a",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/a7/a7a426b0d6f8f01d5f0f8aad8c0603d680f6420a",
+    "sha1": "a7a426b0d6f8f01d5f0f8aad8c0603d680f6420a",
+    "size": 626720,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/cbk_zam.json",
+    "actual_size": 626720,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/a1/a1c5a28dbdf50cf9f73a3445532b02eb45e78406",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/a1/a1c5a28dbdf50cf9f73a3445532b02eb45e78406",
+    "sha1": "a1c5a28dbdf50cf9f73a3445532b02eb45e78406",
+    "size": 626431,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/cs_cz.json",
+    "actual_size": 626431,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/3c/3c7ae1edd1c0eb46a666281d9239b727c47fe05b",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/3c/3c7ae1edd1c0eb46a666281d9239b727c47fe05b",
+    "sha1": "3c7ae1edd1c0eb46a666281d9239b727c47fe05b",
+    "size": 748862,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/cv_cu.json",
+    "actual_size": 748862,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/d2/d28a546e4435f58b5fed2ff2bca88a0a9f72df31",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/d2/d28a546e4435f58b5fed2ff2bca88a0a9f72df31",
+    "sha1": "d28a546e4435f58b5fed2ff2bca88a0a9f72df31",
+    "size": 598066,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/cy_gb.json",
+    "actual_size": 598066,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/8e/8eadd2810ca00fa2741277d65479af1867fc90b0",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/8e/8eadd2810ca00fa2741277d65479af1867fc90b0",
+    "sha1": "8eadd2810ca00fa2741277d65479af1867fc90b0",
+    "size": 596618,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/da_dk.json",
+    "actual_size": 596618,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/b2/b28f8037fd61d4bdb4139c2e1a9eecc6391cf52d",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/b2/b28f8037fd61d4bdb4139c2e1a9eecc6391cf52d",
+    "sha1": "b28f8037fd61d4bdb4139c2e1a9eecc6391cf52d",
+    "size": 607726,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/de_at.json",
+    "actual_size": 607726,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/99/99b5a9a8f021df584aa54ff9c4b1403434c3ab78",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/99/99b5a9a8f021df584aa54ff9c4b1403434c3ab78",
+    "sha1": "99b5a9a8f021df584aa54ff9c4b1403434c3ab78",
+    "size": 613320,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/de_ch.json",
+    "actual_size": 613320,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/8e/8e31461b4ca9e88884dedd623e36474bd8d4bf12",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/8e/8e31461b4ca9e88884dedd623e36474bd8d4bf12",
+    "sha1": "8e31461b4ca9e88884dedd623e36474bd8d4bf12",
+    "size": 625681,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/de_de.json",
+    "actual_size": 625681,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/7c/7cbea7ef019fdbe765f3afa3290d97d1086a8f1b",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/7c/7cbea7ef019fdbe765f3afa3290d97d1086a8f1b",
+    "sha1": "7cbea7ef019fdbe765f3afa3290d97d1086a8f1b",
+    "size": 851599,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/el_gr.json",
+    "actual_size": 851599,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/44/44662de694d8f09313ae41824c98fe2a3dafa27b",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/44/44662de694d8f09313ae41824c98fe2a3dafa27b",
+    "sha1": "44662de694d8f09313ae41824c98fe2a3dafa27b",
+    "size": 582823,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/en_au.json",
+    "actual_size": 582823,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/fd/fdf4d06eb20baf1ecdb32991582b3339ef71b796",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/fd/fdf4d06eb20baf1ecdb32991582b3339ef71b796",
+    "sha1": "fdf4d06eb20baf1ecdb32991582b3339ef71b796",
+    "size": 582841,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/en_ca.json",
+    "actual_size": 582841,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/27/27faabe3c2b03e318d2eda81ce76095176437614",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/27/27faabe3c2b03e318d2eda81ce76095176437614",
+    "sha1": "27faabe3c2b03e318d2eda81ce76095176437614",
+    "size": 582940,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/en_gb.json",
+    "actual_size": 582940,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/8d/8d12a8caf89b63ac7ba6f08014f5defa354969d2",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/8d/8d12a8caf89b63ac7ba6f08014f5defa354969d2",
+    "sha1": "8d12a8caf89b63ac7ba6f08014f5defa354969d2",
+    "size": 582911,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/en_nz.json",
+    "actual_size": 582911,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/69/69a4c22aa71c3c48b71ea6a9f786e3a7eeaa76af",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/69/69a4c22aa71c3c48b71ea6a9f786e3a7eeaa76af",
+    "sha1": "69a4c22aa71c3c48b71ea6a9f786e3a7eeaa76af",
+    "size": 601966,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/en_pt.json",
+    "actual_size": 601966,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/ca/ca35a9d61e0f207b1249a9d55915070ffefa5840",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/ca/ca35a9d61e0f207b1249a9d55915070ffefa5840",
+    "sha1": "ca35a9d61e0f207b1249a9d55915070ffefa5840",
+    "size": 723074,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/en_ud.json",
+    "actual_size": 723074,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/61/619ec2c454f66b8069e0a7f970fa7d11fa4bcaaf",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/61/619ec2c454f66b8069e0a7f970fa7d11fa4bcaaf",
+    "sha1": "619ec2c454f66b8069e0a7f970fa7d11fa4bcaaf",
+    "size": 580439,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/enp.json",
+    "actual_size": 580439,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/11/1124f9507700708d037c357accdbfb67b35c1907",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/11/1124f9507700708d037c357accdbfb67b35c1907",
+    "sha1": "1124f9507700708d037c357accdbfb67b35c1907",
+    "size": 598143,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/enws.json",
+    "actual_size": 598143,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/79/7958e86e5b06376d3dff8724fb500060d8bfa329",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/79/7958e86e5b06376d3dff8724fb500060d8bfa329",
+    "sha1": "7958e86e5b06376d3dff8724fb500060d8bfa329",
+    "size": 602106,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/eo_uy.json",
+    "actual_size": 602106,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/d2/d2bcd0ca1671e36379a9157dcc11fcce8af352a0",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/d2/d2bcd0ca1671e36379a9157dcc11fcce8af352a0",
+    "sha1": "d2bcd0ca1671e36379a9157dcc11fcce8af352a0",
+    "size": 621061,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/es_ar.json",
+    "actual_size": 621061,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/8d/8d4304822863151cb881fe6032d7a7fc8cdde84f",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/8d/8d4304822863151cb881fe6032d7a7fc8cdde84f",
+    "sha1": "8d4304822863151cb881fe6032d7a7fc8cdde84f",
+    "size": 619649,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/es_cl.json",
+    "actual_size": 619649,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/77/775c4725ce547d8cdf2d91053a9864d845181633",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/77/775c4725ce547d8cdf2d91053a9864d845181633",
+    "sha1": "775c4725ce547d8cdf2d91053a9864d845181633",
+    "size": 620878,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/es_ec.json",
+    "actual_size": 620878,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/f6/f6bd58a73f4c0c8ce9878eb378025d07b2e1410a",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/f6/f6bd58a73f4c0c8ce9878eb378025d07b2e1410a",
+    "sha1": "f6bd58a73f4c0c8ce9878eb378025d07b2e1410a",
+    "size": 624613,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/es_es.json",
+    "actual_size": 624613,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/6c/6c349a6ca6db732c04f82a3ceddf9e270e1adfe1",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/6c/6c349a6ca6db732c04f82a3ceddf9e270e1adfe1",
+    "sha1": "6c349a6ca6db732c04f82a3ceddf9e270e1adfe1",
+    "size": 619743,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/es_mx.json",
+    "actual_size": 619743,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/33/33c8447e560a664acd163b0be873dbd5b34eb051",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/33/33c8447e560a664acd163b0be873dbd5b34eb051",
+    "sha1": "33c8447e560a664acd163b0be873dbd5b34eb051",
+    "size": 621080,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/es_uy.json",
+    "actual_size": 621080,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/6a/6a39dd420c1008e50af7fdf467b730cf21d94a02",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/6a/6a39dd420c1008e50af7fdf467b730cf21d94a02",
+    "sha1": "6a39dd420c1008e50af7fdf467b730cf21d94a02",
+    "size": 622879,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/es_ve.json",
+    "actual_size": 622879,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/72/724831a787460f0cd116cb6f28faeb9b41001cd9",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/72/724831a787460f0cd116cb6f28faeb9b41001cd9",
+    "sha1": "724831a787460f0cd116cb6f28faeb9b41001cd9",
+    "size": 632047,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/esan.json",
+    "actual_size": 632047,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/35/35a8642eca187455ae0643a44c35894cb275b49b",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/35/35a8642eca187455ae0643a44c35894cb275b49b",
+    "sha1": "35a8642eca187455ae0643a44c35894cb275b49b",
+    "size": 603839,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/et_ee.json",
+    "actual_size": 603839,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/5f/5ff4b4b4376ef92fc3d7cebf1fccbbc9a7613f0b",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/5f/5ff4b4b4376ef92fc3d7cebf1fccbbc9a7613f0b",
+    "sha1": "5ff4b4b4376ef92fc3d7cebf1fccbbc9a7613f0b",
+    "size": 623264,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/eu_es.json",
+    "actual_size": 623264,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/2f/2f0a383f5496d49a045d6efc116723871365a4ce",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/2f/2f0a383f5496d49a045d6efc116723871365a4ce",
+    "sha1": "2f0a383f5496d49a045d6efc116723871365a4ce",
+    "size": 742015,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/fa_ir.json",
+    "actual_size": 742015,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/84/84c833a0b33b611ca6bf81ac2d3fb600a6336ff4",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/84/84c833a0b33b611ca6bf81ac2d3fb600a6336ff4",
+    "sha1": "84c833a0b33b611ca6bf81ac2d3fb600a6336ff4",
+    "size": 616862,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/fi_fi.json",
+    "actual_size": 616862,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/27/275d394ba7ce18288cf6f506d57191a2d200ae2f",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/27/275d394ba7ce18288cf6f506d57191a2d200ae2f",
+    "sha1": "275d394ba7ce18288cf6f506d57191a2d200ae2f",
+    "size": 632655,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/fil_ph.json",
+    "actual_size": 632655,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/29/29d625bb01da5ab5c4947f8d1d6fc72943ab783a",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/29/29d625bb01da5ab5c4947f8d1d6fc72943ab783a",
+    "sha1": "29d625bb01da5ab5c4947f8d1d6fc72943ab783a",
+    "size": 608492,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/fo_fo.json",
+    "actual_size": 608492,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/da/da0b4a57d832f79d39cb484384b9dda5b8f38d8f",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/da/da0b4a57d832f79d39cb484384b9dda5b8f38d8f",
+    "sha1": "da0b4a57d832f79d39cb484384b9dda5b8f38d8f",
+    "size": 643835,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/fr_ca.json",
+    "actual_size": 643835,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/66/6612fafbc3ba4ab2fd662dd38dce802b59558c58",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/66/6612fafbc3ba4ab2fd662dd38dce802b59558c58",
+    "sha1": "6612fafbc3ba4ab2fd662dd38dce802b59558c58",
+    "size": 642436,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/fr_ch.json",
+    "actual_size": 642436,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/ff/ff320664343c616a58502640400bf092d348311e",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/ff/ff320664343c616a58502640400bf092d348311e",
+    "sha1": "ff320664343c616a58502640400bf092d348311e",
+    "size": 640142,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/fr_fr.json",
+    "actual_size": 640142,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/dd/dd763e2e6ddc53ea2a914e3ce1a16210cf01d6bd",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/dd/dd763e2e6ddc53ea2a914e3ce1a16210cf01d6bd",
+    "sha1": "dd763e2e6ddc53ea2a914e3ce1a16210cf01d6bd",
+    "size": 598459,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/fra_de.json",
+    "actual_size": 598459,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/f8/f8846667cba9e96a5b9349a9ca243bea33f454cd",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/f8/f8846667cba9e96a5b9349a9ca243bea33f454cd",
+    "sha1": "f8846667cba9e96a5b9349a9ca243bea33f454cd",
+    "size": 624366,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/fur_it.json",
+    "actual_size": 624366,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/5b/5b88bb281e9dea80e0588abb417082f21605282c",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/5b/5b88bb281e9dea80e0588abb417082f21605282c",
+    "sha1": "5b88bb281e9dea80e0588abb417082f21605282c",
+    "size": 603161,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/fy_nl.json",
+    "actual_size": 603161,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/62/625d875962bfc39df84d0fc369b8d0a6a6c4190d",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/62/625d875962bfc39df84d0fc369b8d0a6a6c4190d",
+    "sha1": "625d875962bfc39df84d0fc369b8d0a6a6c4190d",
+    "size": 629731,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/ga_ie.json",
+    "actual_size": 629731,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/00/000de9a41eb135260f7147c427d33eb10649a978",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/00/000de9a41eb135260f7147c427d33eb10649a978",
+    "sha1": "000de9a41eb135260f7147c427d33eb10649a978",
+    "size": 630972,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/gd_gb.json",
+    "actual_size": 630972,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/ca/ca402f17c7f62fbf97c83f6dc59679955dad1afc",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/ca/ca402f17c7f62fbf97c83f6dc59679955dad1afc",
+    "sha1": "ca402f17c7f62fbf97c83f6dc59679955dad1afc",
+    "size": 618702,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/gl_es.json",
+    "actual_size": 618702,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/91/91d900db866ea73d4cf7603c28c5eee2de80bc0d",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/91/91d900db866ea73d4cf7603c28c5eee2de80bc0d",
+    "sha1": "91d900db866ea73d4cf7603c28c5eee2de80bc0d",
+    "size": 626718,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/go_fr.json",
+    "actual_size": 626718,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/94/94f6590db6748902fea5d14c32bd6f3eb1d69648",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/94/94f6590db6748902fea5d14c32bd6f3eb1d69648",
+    "sha1": "94f6590db6748902fea5d14c32bd6f3eb1d69648",
+    "size": 1163861,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/got_de.json",
+    "actual_size": 1163861,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/6b/6beb12329a2af033330e6662e9fd46348d981016",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/6b/6beb12329a2af033330e6662e9fd46348d981016",
+    "sha1": "6beb12329a2af033330e6662e9fd46348d981016",
+    "size": 768332,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/hal_ua.json",
+    "actual_size": 768332,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/03/0310b152fd2ad5fd73fd102d29c717ac6c77dfdf",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/03/0310b152fd2ad5fd73fd102d29c717ac6c77dfdf",
+    "sha1": "0310b152fd2ad5fd73fd102d29c717ac6c77dfdf",
+    "size": 634060,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/haw_us.json",
+    "status": "FAILED",
+    "error": "<HTTPError 503: 'Service Unavailable'>"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/0a/0ac33134b23e513ec4746a5789823211f8cef742",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/0a/0ac33134b23e513ec4746a5789823211f8cef742",
+    "sha1": "0ac33134b23e513ec4746a5789823211f8cef742",
+    "size": 671332,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/he_il.json",
+    "actual_size": 671332,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/e7/e775db684e3af9ddfa6e4e0b2f3fe8d24b87ea06",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/e7/e775db684e3af9ddfa6e4e0b2f3fe8d24b87ea06",
+    "sha1": "e775db684e3af9ddfa6e4e0b2f3fe8d24b87ea06",
+    "size": 845038,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/hi_in.json",
+    "actual_size": 845038,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/32/3237acb286a5de3915be9064ae1b0be79864b7ab",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/32/3237acb286a5de3915be9064ae1b0be79864b7ab",
+    "sha1": "3237acb286a5de3915be9064ae1b0be79864b7ab",
+    "size": 588264,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/hn_no.json",
+    "actual_size": 588264,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/47/4787532c3c3ead78337231238bca738116f84e06",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/47/4787532c3c3ead78337231238bca738116f84e06",
+    "sha1": "4787532c3c3ead78337231238bca738116f84e06",
+    "size": 609858,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/hr_hr.json",
+    "actual_size": 609858,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/a0/a0388677a9be1e10a4f44d9af914c99be4fee9cd",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/a0/a0388677a9be1e10a4f44d9af914c99be4fee9cd",
+    "sha1": "a0388677a9be1e10a4f44d9af914c99be4fee9cd",
+    "size": 628153,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/hu_hu.json",
+    "actual_size": 628153,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/1d/1dbb588a5ec6414ae9b84bf6acf1a4f3cef7fe8e",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/1d/1dbb588a5ec6414ae9b84bf6acf1a4f3cef7fe8e",
+    "sha1": "1dbb588a5ec6414ae9b84bf6acf1a4f3cef7fe8e",
+    "size": 792768,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/hy_am.json",
+    "actual_size": 792768,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/26/26c5c468c6e2964585459c3af53f1644515fa8fe",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/26/26c5c468c6e2964585459c3af53f1644515fa8fe",
+    "sha1": "26c5c468c6e2964585459c3af53f1644515fa8fe",
+    "size": 603780,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/id_id.json",
+    "actual_size": 603780,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/11/117361ded376a40ca040fc786e6e2cc1338e6be3",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/11/117361ded376a40ca040fc786e6e2cc1338e6be3",
+    "sha1": "117361ded376a40ca040fc786e6e2cc1338e6be3",
+    "size": 618354,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/ig_ng.json",
+    "actual_size": 618354,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/eb/eb2a9e780f0f25f47046e2f93ae0489a458f9267",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/eb/eb2a9e780f0f25f47046e2f93ae0489a458f9267",
+    "sha1": "eb2a9e780f0f25f47046e2f93ae0489a458f9267",
+    "size": 592976,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/io_en.json",
+    "actual_size": 592976,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/d4/d4550061c19300cee86cf5a3c644533f980c72a4",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/d4/d4550061c19300cee86cf5a3c644533f980c72a4",
+    "sha1": "d4550061c19300cee86cf5a3c644533f980c72a4",
+    "size": 606335,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/is_is.json",
+    "actual_size": 606335,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/95/9550065c40de37c367ab34a8bb328d0759e2dc3a",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/95/9550065c40de37c367ab34a8bb328d0759e2dc3a",
+    "sha1": "9550065c40de37c367ab34a8bb328d0759e2dc3a",
+    "size": 605744,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/isv.json",
+    "actual_size": 605744,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/9a/9a07b41ffeda89590e902b023c1f9dc0ceceed84",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/9a/9a07b41ffeda89590e902b023c1f9dc0ceceed84",
+    "sha1": "9a07b41ffeda89590e902b023c1f9dc0ceceed84",
+    "size": 622435,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/it_it.json",
+    "actual_size": 622435,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/d5/d586218df1cba4602d41bed39998b59dad71837f",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/d5/d586218df1cba4602d41bed39998b59dad71837f",
+    "sha1": "d586218df1cba4602d41bed39998b59dad71837f",
+    "size": 700958,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/ja_jp.json",
+    "actual_size": 700958,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/80/806eba2c2dc914c1c0eec45b43e24f8051fef9df",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/80/806eba2c2dc914c1c0eec45b43e24f8051fef9df",
+    "sha1": "806eba2c2dc914c1c0eec45b43e24f8051fef9df",
+    "size": 604492,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/jbo_en.json",
+    "actual_size": 604492,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/a2/a2c8c95349861a5f752d18caa3af145b2acccec5",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/a2/a2c8c95349861a5f752d18caa3af145b2acccec5",
+    "sha1": "a2c8c95349861a5f752d18caa3af145b2acccec5",
+    "size": 609394,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/jv_id.json",
+    "actual_size": 609394,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/93/933f15f50c6c1cb8a9b3af15480a1b27134212cb",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/93/933f15f50c6c1cb8a9b3af15480a1b27134212cb",
+    "sha1": "933f15f50c6c1cb8a9b3af15480a1b27134212cb",
+    "size": 980702,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/ka_ge.json",
+    "actual_size": 980702,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/46/46b2a78cb81c568d6a5715e0594bd4274478f9ad",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/46/46b2a78cb81c568d6a5715e0594bd4274478f9ad",
+    "sha1": "46b2a78cb81c568d6a5715e0594bd4274478f9ad",
+    "size": 707329,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/kk_kz.json",
+    "actual_size": 707329,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/2d/2dc219df57ad430537240f469865a115f9f10682",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/2d/2dc219df57ad430537240f469865a115f9f10682",
+    "sha1": "2dc219df57ad430537240f469865a115f9f10682",
+    "size": 825442,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/kn_in.json",
+    "actual_size": 825442,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/ba/bae4598fda10242b071f3146a36c5b9fbe89fb42",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/ba/bae4598fda10242b071f3146a36c5b9fbe89fb42",
+    "sha1": "bae4598fda10242b071f3146a36c5b9fbe89fb42",
+    "size": 656266,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/ko_kr.json",
+    "actual_size": 656266,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/0d/0d7df7edff0e12c5676471ac8d0cd9ca4ae9b924",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/0d/0d7df7edff0e12c5676471ac8d0cd9ca4ae9b924",
+    "sha1": "0d7df7edff0e12c5676471ac8d0cd9ca4ae9b924",
+    "size": 617391,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/ksh.json",
+    "actual_size": 617391,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/68/68265a381b5ce81e01bcc4c008ccbfadc911dc77",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/68/68265a381b5ce81e01bcc4c008ccbfadc911dc77",
+    "sha1": "68265a381b5ce81e01bcc4c008ccbfadc911dc77",
+    "size": 587317,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/kw_gb.json",
+    "actual_size": 587317,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/c6/c61a13787f5fd67bd9705f522ade833ec71bc08e",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/c6/c61a13787f5fd67bd9705f522ade833ec71bc08e",
+    "sha1": "c61a13787f5fd67bd9705f522ade833ec71bc08e",
+    "size": 728344,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/ky_kg.json",
+    "actual_size": 728344,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/b2/b27b1922c3bc1ccc41c3e8b0c25136b9100459eb",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/b2/b27b1922c3bc1ccc41c3e8b0c25136b9100459eb",
+    "sha1": "b27b1922c3bc1ccc41c3e8b0c25136b9100459eb",
+    "size": 607480,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/la_la.json",
+    "actual_size": 607480,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/42/42cd82fdcff0a7165d50b2a02ff4b0e8ae509acc",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/42/42cd82fdcff0a7165d50b2a02ff4b0e8ae509acc",
+    "sha1": "42cd82fdcff0a7165d50b2a02ff4b0e8ae509acc",
+    "size": 613079,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/lb_lu.json",
+    "actual_size": 613079,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/d3/d32796d99d5f27f662d872277690ee4f0a834bca",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/d3/d32796d99d5f27f662d872277690ee4f0a834bca",
+    "sha1": "d32796d99d5f27f662d872277690ee4f0a834bca",
+    "size": 597864,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/li_li.json",
+    "actual_size": 597864,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/e5/e541c29d4239740d254970eeb0cac13407197f8d",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/e5/e541c29d4239740d254970eeb0cac13407197f8d",
+    "sha1": "e541c29d4239740d254970eeb0cac13407197f8d",
+    "size": 619204,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/lmo.json",
+    "actual_size": 619204,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/80/80c29215a55bf5053e8b39234ec7cdfacae0d20e",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/80/80c29215a55bf5053e8b39234ec7cdfacae0d20e",
+    "sha1": "80c29215a55bf5053e8b39234ec7cdfacae0d20e",
+    "size": 798237,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/lo_la.json",
+    "actual_size": 798237,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/c0/c00e94fa4362b6396e11db4864ed5c33b50bd059",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/c0/c00e94fa4362b6396e11db4864ed5c33b50bd059",
+    "sha1": "c00e94fa4362b6396e11db4864ed5c33b50bd059",
+    "size": 579623,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/lol_us.json",
+    "actual_size": 579623,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/4e/4e331cde29836e97878b061401c83b74f30e28b8",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/4e/4e331cde29836e97878b061401c83b74f30e28b8",
+    "sha1": "4e331cde29836e97878b061401c83b74f30e28b8",
+    "size": 628584,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/lt_lt.json",
+    "actual_size": 628584,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/c8/c8f54ccb0cbfb6c0376986c515e10e79507608f6",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/c8/c8f54ccb0cbfb6c0376986c515e10e79507608f6",
+    "sha1": "c8f54ccb0cbfb6c0376986c515e10e79507608f6",
+    "size": 626032,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/lv_lv.json",
+    "actual_size": 626032,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/27/2714a6ed5695b4bf4f6e2a14f90e8040dc3b3805",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/27/2714a6ed5695b4bf4f6e2a14f90e8040dc3b3805",
+    "sha1": "2714a6ed5695b4bf4f6e2a14f90e8040dc3b3805",
+    "size": 513639,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/lzh.json",
+    "actual_size": 513639,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/b4/b4ae66d3360bbd43c29d63b98ce1254158629571",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/b4/b4ae66d3360bbd43c29d63b98ce1254158629571",
+    "sha1": "b4ae66d3360bbd43c29d63b98ce1254158629571",
+    "size": 714127,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/mk_mk.json",
+    "actual_size": 714127,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/bf/bf2a6bd1433c176c73bf2ee5d9e1d2f7b9cb65ee",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/bf/bf2a6bd1433c176c73bf2ee5d9e1d2f7b9cb65ee",
+    "sha1": "bf2a6bd1433c176c73bf2ee5d9e1d2f7b9cb65ee",
+    "size": 747517,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/mn_mn.json",
+    "actual_size": 747517,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/0e/0e273b161551939c1805d1a8c5deed7e95b69841",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/0e/0e273b161551939c1805d1a8c5deed7e95b69841",
+    "sha1": "0e273b161551939c1805d1a8c5deed7e95b69841",
+    "size": 613660,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/ms_my.json",
+    "actual_size": 613660,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/04/04dafdc59c6bd41a4512efa29e8c3416b60c09da",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/04/04dafdc59c6bd41a4512efa29e8c3416b60c09da",
+    "sha1": "04dafdc59c6bd41a4512efa29e8c3416b60c09da",
+    "size": 611326,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/mt_mt.json",
+    "actual_size": 611326,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/4a/4ad681819b93e80bc0bea8469b86b6e07d8f4a22",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/4a/4ad681819b93e80bc0bea8469b86b6e07d8f4a22",
+    "sha1": "4ad681819b93e80bc0bea8469b86b6e07d8f4a22",
+    "size": 662431,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/nah.json",
+    "actual_size": 662431,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/16/167fe50dc699dadc4e907d9f239fc7e8ebc06c09",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/16/167fe50dc699dadc4e907d9f239fc7e8ebc06c09",
+    "sha1": "167fe50dc699dadc4e907d9f239fc7e8ebc06c09",
+    "size": 597808,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/nds_de.json",
+    "actual_size": 597808,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/2b/2bc3955d74f250fcdb5f343b9d74c9e92fc78e4c",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/2b/2bc3955d74f250fcdb5f343b9d74c9e92fc78e4c",
+    "sha1": "2bc3955d74f250fcdb5f343b9d74c9e92fc78e4c",
+    "size": 606606,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/nl_be.json",
+    "actual_size": 606606,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/44/44817547b868b2d94e7465fad7788c412806aaed",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/44/44817547b868b2d94e7465fad7788c412806aaed",
+    "sha1": "44817547b868b2d94e7465fad7788c412806aaed",
+    "size": 607533,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/nl_nl.json",
+    "actual_size": 607533,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/9e/9ee2e71a98a68172f1388ffb027a4afa3447044c",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/9e/9ee2e71a98a68172f1388ffb027a4afa3447044c",
+    "sha1": "9ee2e71a98a68172f1388ffb027a4afa3447044c",
+    "size": 589730,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/nn_no.json",
+    "actual_size": 589730,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/cd/cd95b2e2fe708c33c217bffc897793394bef4a93",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/cd/cd95b2e2fe708c33c217bffc897793394bef4a93",
+    "sha1": "cd95b2e2fe708c33c217bffc897793394bef4a93",
+    "size": 593242,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/no_no.json",
+    "actual_size": 593242,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/ac/ac109704aa4ace3c810344af3a11d1499da09fe6",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/ac/ac109704aa4ace3c810344af3a11d1499da09fe6",
+    "sha1": "ac109704aa4ace3c810344af3a11d1499da09fe6",
+    "size": 626673,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/oc_fr.json",
+    "actual_size": 626673,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/13/13d9798d5cb0aa9de9a64008899b6ad41f924064",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/13/13d9798d5cb0aa9de9a64008899b6ad41f924064",
+    "sha1": "13d9798d5cb0aa9de9a64008899b6ad41f924064",
+    "size": 607772,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/ovd.json",
+    "actual_size": 607772,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/d7/d75d0f2b838c8d664bb5adfba29970995a93fc1d",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/d7/d75d0f2b838c8d664bb5adfba29970995a93fc1d",
+    "sha1": "d75d0f2b838c8d664bb5adfba29970995a93fc1d",
+    "size": 629910,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/pl_pl.json",
+    "actual_size": 629910,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/6b/6bf396f06d05927a5c7319b07861ea7446ad2a39",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/6b/6bf396f06d05927a5c7319b07861ea7446ad2a39",
+    "sha1": "6bf396f06d05927a5c7319b07861ea7446ad2a39",
+    "size": 651233,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/pls.json",
+    "actual_size": 651233,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/c2/c2a6272082b01ecbb312d531017709e7dc72adaf",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/c2/c2a6272082b01ecbb312d531017709e7dc72adaf",
+    "sha1": "c2a6272082b01ecbb312d531017709e7dc72adaf",
+    "size": 614556,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/pt_br.json",
+    "actual_size": 614556,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/39/39ce4dd672054c886b870609a1de0f732efde494",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/39/39ce4dd672054c886b870609a1de0f732efde494",
+    "sha1": "39ce4dd672054c886b870609a1de0f732efde494",
+    "size": 615098,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/pt_pt.json",
+    "actual_size": 615098,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/d8/d8f1686aa1236bc853eaec7655b3eb4e7c5263e9",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/d8/d8f1686aa1236bc853eaec7655b3eb4e7c5263e9",
+    "sha1": "d8f1686aa1236bc853eaec7655b3eb4e7c5263e9",
+    "size": 619954,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/qcb_es.json",
+    "actual_size": 619954,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/c9/c9d706eb0ede0edad592cdf70cc7c356dcf6fe64",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/c9/c9d706eb0ede0edad592cdf70cc7c356dcf6fe64",
+    "sha1": "c9d706eb0ede0edad592cdf70cc7c356dcf6fe64",
+    "size": 617010,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/qid.json",
+    "actual_size": 617010,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/67/67a33b94b3fc8873ba60f9370f746e05f4638676",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/67/67a33b94b3fc8873ba60f9370f746e05f4638676",
+    "sha1": "67a33b94b3fc8873ba60f9370f746e05f4638676",
+    "size": 583990,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/qya_aa.json",
+    "actual_size": 583990,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/21/213c7deda456737bdf2d952ca4f9eb61d4ead45c",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/21/213c7deda456737bdf2d952ca4f9eb61d4ead45c",
+    "sha1": "213c7deda456737bdf2d952ca4f9eb61d4ead45c",
+    "size": 631593,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/ro_ro.json",
+    "actual_size": 631593,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/c4/c424377aff418ed223aaf3919dd8751844168bdd",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/c4/c424377aff418ed223aaf3919dd8751844168bdd",
+    "sha1": "c424377aff418ed223aaf3919dd8751844168bdd",
+    "size": 804171,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/rpr.json",
+    "actual_size": 804171,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/6d/6daa46d0e8f5cbaa19d34002cb291ffc48a2a220",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/6d/6daa46d0e8f5cbaa19d34002cb291ffc48a2a220",
+    "sha1": "6daa46d0e8f5cbaa19d34002cb291ffc48a2a220",
+    "size": 788847,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/ru_ru.json",
+    "actual_size": 788847,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/7b/7b3f08b18977cdd95a844fda4168f3ea8dc2b2df",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/7b/7b3f08b18977cdd95a844fda4168f3ea8dc2b2df",
+    "sha1": "7b3f08b18977cdd95a844fda4168f3ea8dc2b2df",
+    "size": 760735,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/ry_ua.json",
+    "actual_size": 760735,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/29/297f20dba14cb03148bffc577efdf135d62b7f2d",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/29/297f20dba14cb03148bffc577efdf135d62b7f2d",
+    "sha1": "297f20dba14cb03148bffc577efdf135d62b7f2d",
+    "size": 753987,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/sah_sah.json",
+    "actual_size": 753987,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/40/40c8a135c1b4419f16e06fec0ba44aaa885f03c8",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/40/40c8a135c1b4419f16e06fec0ba44aaa885f03c8",
+    "sha1": "40c8a135c1b4419f16e06fec0ba44aaa885f03c8",
+    "size": 620352,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/se_no.json",
+    "actual_size": 620352,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/30/30ef1ef05f3faaeba98e4a7420c6caba77fc78e1",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/30/30ef1ef05f3faaeba98e4a7420c6caba77fc78e1",
+    "sha1": "30ef1ef05f3faaeba98e4a7420c6caba77fc78e1",
+    "size": 619172,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/sk_sk.json",
+    "actual_size": 619172,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/db/db6e5238f66ae6ce1d0b9bf787e72d74feea644d",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/db/db6e5238f66ae6ce1d0b9bf787e72d74feea644d",
+    "sha1": "db6e5238f66ae6ce1d0b9bf787e72d74feea644d",
+    "size": 604698,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/sl_si.json",
+    "actual_size": 604698,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/90/904b9e2bc2614432063f876619b3dcb0ce22cd27",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/90/904b9e2bc2614432063f876619b3dcb0ce22cd27",
+    "sha1": "904b9e2bc2614432063f876619b3dcb0ce22cd27",
+    "size": 604457,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/so_so.json",
+    "actual_size": 604457,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/80/803a186d6505682822c44918e4c5e41f8c4e9f40",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/80/803a186d6505682822c44918e4c5e41f8c4e9f40",
+    "sha1": "803a186d6505682822c44918e4c5e41f8c4e9f40",
+    "size": 641883,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/sq_al.json",
+    "actual_size": 641883,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/4d/4dbaab0928d01b3bbe54ab4b252afa01a2eaac34",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/4d/4dbaab0928d01b3bbe54ab4b252afa01a2eaac34",
+    "sha1": "4dbaab0928d01b3bbe54ab4b252afa01a2eaac34",
+    "size": 599932,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/sr_cs.json",
+    "actual_size": 599932,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/47/4746ba8805d094c1e6be56827662d5742205ca1e",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/47/4746ba8805d094c1e6be56827662d5742205ca1e",
+    "sha1": "4746ba8805d094c1e6be56827662d5742205ca1e",
+    "size": 737717,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/sr_sp.json",
+    "actual_size": 737717,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/08/08c24cce1aff7c25a0dba80445b444db2f3ffe26",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/08/08c24cce1aff7c25a0dba80445b444db2f3ffe26",
+    "sha1": "08c24cce1aff7c25a0dba80445b444db2f3ffe26",
+    "size": 606119,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/sv_se.json",
+    "status": "FAILED",
+    "error": "<HTTPError 503: 'Service Unavailable'>"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/97/97e626ce464dfdbb7d2a31e50d56804d5931bff8",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/97/97e626ce464dfdbb7d2a31e50d56804d5931bff8",
+    "sha1": "97e626ce464dfdbb7d2a31e50d56804d5931bff8",
+    "size": 630189,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/sxu.json",
+    "status": "FAILED",
+    "error": "<HTTPError 503: 'Service Unavailable'>"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/49/491b63cb49aaf7e9f2193de905dd8fe3e03900f8",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/49/491b63cb49aaf7e9f2193de905dd8fe3e03900f8",
+    "sha1": "491b63cb49aaf7e9f2193de905dd8fe3e03900f8",
+    "size": 625646,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/szl.json",
+    "actual_size": 625646,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/bd/bdaebaf6a162dc9dfaa1caad6cbc3902ad8de15f",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/bd/bdaebaf6a162dc9dfaa1caad6cbc3902ad8de15f",
+    "sha1": "bdaebaf6a162dc9dfaa1caad6cbc3902ad8de15f",
+    "size": 865677,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/ta_in.json",
+    "actual_size": 865677,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/5b/5be6942153a318b1e97148369298d59360b79053",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/5b/5be6942153a318b1e97148369298d59360b79053",
+    "sha1": "5be6942153a318b1e97148369298d59360b79053",
+    "size": 917790,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/th_th.json",
+    "actual_size": 917790,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/93/93bab33fbb750d836ccd8363353e84a295550927",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/93/93bab33fbb750d836ccd8363353e84a295550927",
+    "sha1": "93bab33fbb750d836ccd8363353e84a295550927",
+    "size": 637393,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/tl_ph.json",
+    "actual_size": 637393,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/3f/3fa575339fae6025f313be459ab9b4e9b1c69a5d",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/3f/3fa575339fae6025f313be459ab9b4e9b1c69a5d",
+    "sha1": "3fa575339fae6025f313be459ab9b4e9b1c69a5d",
+    "size": 592983,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/tlh_aa.json",
+    "actual_size": 592983,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/34/34a3d07c1e71aa5943d41c12b7d58dd6498ca03d",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/34/34a3d07c1e71aa5943d41c12b7d58dd6498ca03d",
+    "sha1": "34a3d07c1e71aa5943d41c12b7d58dd6498ca03d",
+    "size": 612604,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/tok.json",
+    "actual_size": 612604,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/f0/f0a6cb46354574c830d6542b80ba50b62ab625ba",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/f0/f0a6cb46354574c830d6542b80ba50b62ab625ba",
+    "sha1": "f0a6cb46354574c830d6542b80ba50b62ab625ba",
+    "size": 622920,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/tr_tr.json",
+    "actual_size": 622920,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/df/df780f3fe01e32c0d29f1e231f4ce0ec9a450c89",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/df/df780f3fe01e32c0d29f1e231f4ce0ec9a450c89",
+    "sha1": "df780f3fe01e32c0d29f1e231f4ce0ec9a450c89",
+    "size": 732490,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/tt_ru.json",
+    "actual_size": 732490,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/d3/d395ce11b7abe06e8c3356360296621d8b984837",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/d3/d395ce11b7abe06e8c3356360296621d8b984837",
+    "sha1": "d395ce11b7abe06e8c3356360296621d8b984837",
+    "size": 619106,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/tzo_mx.json",
+    "actual_size": 619106,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/0a/0ae0843e737378cda174673984bfd6b97a2a48bc",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/0a/0ae0843e737378cda174673984bfd6b97a2a48bc",
+    "sha1": "0ae0843e737378cda174673984bfd6b97a2a48bc",
+    "size": 788429,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/uk_ua.json",
+    "actual_size": 788429,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/1c/1ce69eab05951ec05501906aa7baaf49240fb523",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/1c/1ce69eab05951ec05501906aa7baaf49240fb523",
+    "sha1": "1ce69eab05951ec05501906aa7baaf49240fb523",
+    "size": 614399,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/uz_uz.json",
+    "actual_size": 614399,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/44/4492a559daec4b45d45134ba4f665e53960ea513",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/44/4492a559daec4b45d45134ba4f665e53960ea513",
+    "sha1": "4492a559daec4b45d45134ba4f665e53960ea513",
+    "size": 628392,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/val_es.json",
+    "actual_size": 628392,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/d4/d438020af9481cf43a20fadbae329b2274c3b35f",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/d4/d438020af9481cf43a20fadbae329b2274c3b35f",
+    "sha1": "d438020af9481cf43a20fadbae329b2274c3b35f",
+    "size": 609660,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/vec_it.json",
+    "actual_size": 609660,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/06/06b1a020ea2660e095835574a85f8401aef5aa2c",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/06/06b1a020ea2660e095835574a85f8401aef5aa2c",
+    "sha1": "06b1a020ea2660e095835574a85f8401aef5aa2c",
+    "size": 681380,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/vi_vn.json",
+    "actual_size": 681380,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/f3/f35d05ae0eb57f67cd91d67e0654dfb1050f0139",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/f3/f35d05ae0eb57f67cd91d67e0654dfb1050f0139",
+    "sha1": "f35d05ae0eb57f67cd91d67e0654dfb1050f0139",
+    "size": 575380,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/vp_vl.json",
+    "actual_size": 575380,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/40/404447bcee6769feac995220742f8a0e03328aef",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/40/404447bcee6769feac995220742f8a0e03328aef",
+    "sha1": "404447bcee6769feac995220742f8a0e03328aef",
+    "size": 611863,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/vro.json",
+    "actual_size": 611863,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/79/79683c1fc210812a5da1e174b670fd754b8409a6",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/79/79683c1fc210812a5da1e174b670fd754b8409a6",
+    "sha1": "79683c1fc210812a5da1e174b670fd754b8409a6",
+    "size": 725783,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/yi_de.json",
+    "actual_size": 725783,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/a8/a89942236e6f7ae9aed16cb6e4522090d953b4b3",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/a8/a89942236e6f7ae9aed16cb6e4522090d953b4b3",
+    "sha1": "a89942236e6f7ae9aed16cb6e4522090d953b4b3",
+    "size": 598346,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/yo_ng.json",
+    "actual_size": 598346,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/de/de1ae476a280886cd270351333c1f05e4ee9c5a5",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/de/de1ae476a280886cd270351333c1f05e4ee9c5a5",
+    "sha1": "de1ae476a280886cd270351333c1f05e4ee9c5a5",
+    "size": 572722,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/zh_cn.json",
+    "actual_size": 572722,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/0c/0c63da38a62f3dcb1137edffd7b55b9dfb52a75c",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/0c/0c63da38a62f3dcb1137edffd7b55b9dfb52a75c",
+    "sha1": "0c63da38a62f3dcb1137edffd7b55b9dfb52a75c",
+    "size": 573560,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/zh_hk.json",
+    "actual_size": 573560,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/a2/a2b1d5a1ba3db3a00f8faed1a648627cbbbe585a",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/a2/a2b1d5a1ba3db3a00f8faed1a648627cbbbe585a",
+    "sha1": "a2b1d5a1ba3db3a00f8faed1a648627cbbbe585a",
+    "size": 576492,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/zh_tw.json",
+    "actual_size": 576492,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/3e/3e7c89add2e7837467b03d2bcaaa1e45f434217d",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/3e/3e7c89add2e7837467b03d2bcaaa1e45f434217d",
+    "sha1": "3e7c89add2e7837467b03d2bcaaa1e45f434217d",
+    "size": 728896,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/zlm_arab.json",
+    "actual_size": 728896,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/f2/f262efb6e4797419f8e998db5330c3b006dd6283",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/f2/f262efb6e4797419f8e998db5330c3b006dd6283",
+    "sha1": "f262efb6e4797419f8e998db5330c3b006dd6283",
+    "size": 24466,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/resourcepacks/high_contrast.zip",
+    "actual_size": 24466,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/70/703c3ac27bdea2798e46ae5fb93666e670373af1",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/70/703c3ac27bdea2798e46ae5fb93666e670373af1",
+    "sha1": "703c3ac27bdea2798e46ae5fb93666e670373af1",
+    "size": 660465,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/resourcepacks/programmer_art.zip",
+    "actual_size": 660465,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/12/123370fbb15bf1e85cf5038b3e8ca719ad391dfb",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/12/123370fbb15bf1e85cf5038b3e8ca719ad391dfb",
+    "sha1": "123370fbb15bf1e85cf5038b3e8ca719ad391dfb",
+    "size": 581030,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/sounds.json",
+    "actual_size": 581030,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/af/af28e43df0b60875348cecd1c1f65e2325b54204",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/af/af28e43df0b60875348cecd1c1f65e2325b54204",
+    "sha1": "af28e43df0b60875348cecd1c1f65e2325b54204",
+    "size": 625075,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/textures/gui/title/background/panorama_0.png",
+    "actual_size": 625075,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/15/15e3d77a4555455d752fde55b2661c159bee59ba",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/15/15e3d77a4555455d752fde55b2661c159bee59ba",
+    "sha1": "15e3d77a4555455d752fde55b2661c159bee59ba",
+    "size": 693845,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/textures/gui/title/background/panorama_1.png",
+    "actual_size": 693845,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/bc/bc648a153191d8490fbaaa49e89c62240c6b2936",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/bc/bc648a153191d8490fbaaa49e89c62240c6b2936",
+    "sha1": "bc648a153191d8490fbaaa49e89c62240c6b2936",
+    "size": 510165,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/textures/gui/title/background/panorama_2.png",
+    "actual_size": 510165,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/79/79795659716b1f0ad2b2b3078933acb7c86327d9",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/79/79795659716b1f0ad2b2b3078933acb7c86327d9",
+    "sha1": "79795659716b1f0ad2b2b3078933acb7c86327d9",
+    "size": 460570,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/textures/gui/title/background/panorama_3.png",
+    "actual_size": 460570,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/64/64d2b763bb3bcfcaee67ba1b9351b0a83c209ae7",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/64/64d2b763bb3bcfcaee67ba1b9351b0a83c209ae7",
+    "sha1": "64d2b763bb3bcfcaee67ba1b9351b0a83c209ae7",
+    "size": 247400,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/textures/gui/title/background/panorama_4.png",
+    "actual_size": 247400,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/4e/4ef46fd3165dcd588f4b2d945d4aacca9ad90d42",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/4e/4ef46fd3165dcd588f4b2d945d4aacca9ad90d42",
+    "sha1": "4ef46fd3165dcd588f4b2d945d4aacca9ad90d42",
+    "size": 201079,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/textures/gui/title/background/panorama_5.png",
+    "actual_size": 201079,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/9d/9dd32387135eefa7ab95996d52a5ca4cec8a3b30",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/9d/9dd32387135eefa7ab95996d52a5ca4cec8a3b30",
+    "sha1": "9dd32387135eefa7ab95996d52a5ca4cec8a3b30",
+    "size": 86,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/textures/gui/title/background/panorama_overlay.png",
+    "actual_size": 86,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/14/144191232b81d0fb1c4f9a7206f7e3fc0d4a2b94",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/14/144191232b81d0fb1c4f9a7206f7e3fc0d4a2b94",
+    "sha1": "144191232b81d0fb1c4f9a7206f7e3fc0d4a2b94",
+    "size": 19950,
+    "kind": "nonaudio-asset",
+    "key": "pack.mcmeta",
+    "actual_size": 19950,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/a1/a1260ad0107b49e9ea070a1ed87934b50d6caefd",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/a1/a1260ad0107b49e9ea070a1ed87934b50d6caefd",
+    "sha1": "a1260ad0107b49e9ea070a1ed87934b50d6caefd",
+    "size": 674,
+    "kind": "nonaudio-asset",
+    "key": "realms/lang/en_us.json",
+    "actual_size": 674,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/45/4574e4b3a592117b019e05088947ee26bc55e697",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/45/4574e4b3a592117b019e05088947ee26bc55e697",
+    "sha1": "4574e4b3a592117b019e05088947ee26bc55e697",
+    "size": 633331,
+    "kind": "nonaudio-asset",
+    "key": "realms/textures/gui/images/1.png",
+    "actual_size": 633331,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/fd/fdf18a3512fd1d2ce62b19865d4312fcc343cd36",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/fd/fdf18a3512fd1d2ce62b19865d4312fcc343cd36",
+    "sha1": "fdf18a3512fd1d2ce62b19865d4312fcc343cd36",
+    "size": 756488,
+    "kind": "nonaudio-asset",
+    "key": "realms/textures/gui/images/10.png",
+    "actual_size": 756488,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/1d/1d8eb3f824e8e17c0834a17cf39b9e55b8479c2e",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/1d/1d8eb3f824e8e17c0834a17cf39b9e55b8479c2e",
+    "sha1": "1d8eb3f824e8e17c0834a17cf39b9e55b8479c2e",
+    "size": 459345,
+    "kind": "nonaudio-asset",
+    "key": "realms/textures/gui/images/11.png",
+    "actual_size": 459345,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/2d/2d888ac14e51d7cab64b5e735456d25bf000720e",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/2d/2d888ac14e51d7cab64b5e735456d25bf000720e",
+    "sha1": "2d888ac14e51d7cab64b5e735456d25bf000720e",
+    "size": 605451,
+    "kind": "nonaudio-asset",
+    "key": "realms/textures/gui/images/12.png",
+    "actual_size": 605451,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/de/deba0627f49ca561aaec8b61057dac00deb83fe2",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/de/deba0627f49ca561aaec8b61057dac00deb83fe2",
+    "sha1": "deba0627f49ca561aaec8b61057dac00deb83fe2",
+    "size": 646764,
+    "kind": "nonaudio-asset",
+    "key": "realms/textures/gui/images/13.png",
+    "actual_size": 646764,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/4a/4a101c336082c530e93945b0e31ac818cfbf78a0",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/4a/4a101c336082c530e93945b0e31ac818cfbf78a0",
+    "sha1": "4a101c336082c530e93945b0e31ac818cfbf78a0",
+    "size": 775103,
+    "kind": "nonaudio-asset",
+    "key": "realms/textures/gui/images/14.png",
+    "actual_size": 775103,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/52/529e4602466f3752d66bf34eb8e5b92f7d602ccc",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/52/529e4602466f3752d66bf34eb8e5b92f7d602ccc",
+    "sha1": "529e4602466f3752d66bf34eb8e5b92f7d602ccc",
+    "size": 538830,
+    "kind": "nonaudio-asset",
+    "key": "realms/textures/gui/images/15.png",
+    "actual_size": 538830,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/15/15c8e87c9ace8c279dffaf86d05dda43dd51d933",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/15/15c8e87c9ace8c279dffaf86d05dda43dd51d933",
+    "sha1": "15c8e87c9ace8c279dffaf86d05dda43dd51d933",
+    "size": 714339,
+    "kind": "nonaudio-asset",
+    "key": "realms/textures/gui/images/2.png",
+    "actual_size": 714339,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/01/01564e4a93458fdc78544743528f31bd0ee1335e",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/01/01564e4a93458fdc78544743528f31bd0ee1335e",
+    "sha1": "01564e4a93458fdc78544743528f31bd0ee1335e",
+    "size": 664321,
+    "kind": "nonaudio-asset",
+    "key": "realms/textures/gui/images/3.png",
+    "actual_size": 664321,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/44/44f46567ae7329a71a2e9bfa8702662ba9e8be38",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/44/44f46567ae7329a71a2e9bfa8702662ba9e8be38",
+    "sha1": "44f46567ae7329a71a2e9bfa8702662ba9e8be38",
+    "size": 671260,
+    "kind": "nonaudio-asset",
+    "key": "realms/textures/gui/images/4.png",
+    "actual_size": 671260,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/ee/eed3b961158ebeae781e6c737ee55a1f5e8f6c9d",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/ee/eed3b961158ebeae781e6c737ee55a1f5e8f6c9d",
+    "sha1": "eed3b961158ebeae781e6c737ee55a1f5e8f6c9d",
+    "size": 233738,
+    "kind": "nonaudio-asset",
+    "key": "realms/textures/gui/images/5.png",
+    "actual_size": 233738,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/c0/c05cbd8c88b5878703898150e157af88a29d8091",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/c0/c05cbd8c88b5878703898150e157af88a29d8091",
+    "sha1": "c05cbd8c88b5878703898150e157af88a29d8091",
+    "size": 771033,
+    "kind": "nonaudio-asset",
+    "key": "realms/textures/gui/images/6.png",
+    "actual_size": 771033,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/09/09fc4bb8b59416d1bd941aa1f3cda0e58d8b1e38",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/09/09fc4bb8b59416d1bd941aa1f3cda0e58d8b1e38",
+    "sha1": "09fc4bb8b59416d1bd941aa1f3cda0e58d8b1e38",
+    "size": 507741,
+    "kind": "nonaudio-asset",
+    "key": "realms/textures/gui/images/7.png",
+    "actual_size": 507741,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/a4/a449a2395b194c67b17ce2cba15b1e2958130f11",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/a4/a449a2395b194c67b17ce2cba15b1e2958130f11",
+    "sha1": "a449a2395b194c67b17ce2cba15b1e2958130f11",
+    "size": 502037,
+    "kind": "nonaudio-asset",
+    "key": "realms/textures/gui/images/8.png",
+    "actual_size": 502037,
+    "status": "verified downloaded"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/c1/c106e5ef000809049ce7d56e858898255cff9223",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/c1/c106e5ef000809049ce7d56e858898255cff9223",
+    "sha1": "c106e5ef000809049ce7d56e858898255cff9223",
+    "size": 867285,
+    "kind": "nonaudio-asset",
+    "key": "realms/textures/gui/images/9.png",
+    "actual_size": 867285,
+    "status": "verified downloaded"
+  }
+]
