@@ -1,0 +1,38 @@
+{
+  "MYTH_Map_Pack_v3.zip": {
+    "size": 7634689,
+    "sha256": "f38527d770d2e5aa72d06b25603359962b6a67ac462213fed75c345c9611e7a6"
+  },
+  "ashen_skin_pack.zip": {
+    "size": 25826,
+    "sha256": "14f716fb108745c15edd617afdfac25546a2238022c41eec78c0dcb632a185f3"
+  },
+  "film_remapped.jar": {
+    "size": 26859,
+    "sha256": "df0222caebca59817852f23ff9b9b757c28e3b1ebbea298a659ed22e2bcc1197"
+  },
+  "vexbot-3.3.55+mc1.21.11.jar": {
+    "size": 6738144,
+    "sha256": "174969496d925668f9d893e84d85fff932db63fc0c24ebd93c875a3f2e37a1f0"
+  },
+  "fabric-api-0.141.7+1.21.11.jar": {
+    "size": 2426111,
+    "sha256": "63bcf20cf433fd6eade427be0303827b0b84c2bc48669a40037276c5e339c6be"
+  },
+  "sodium.jar": {
+    "size": 1915377,
+    "sha256": "ebacdddfc49336bfceea2ce09b8993a4d35708b0d3a1acd409d2fc2d44070026"
+  },
+  "lithium.jar": {
+    "size": 900462,
+    "sha256": "5135c41da5b43cbdcb29424bde65195143ac4084e23834c8eac065942201c78b"
+  },
+  "ferritecore.jar": {
+    "size": 80138,
+    "sha256": "f76bd760cbf48280cc7c43180f5089a46235fa24d934a8acf3da04a664c2c715"
+  },
+  "fabric-loader-0.20.1.jar": {
+    "size": 1988880,
+    "sha256": "d0c5a082e07410aaff9de7ab196aa6b4236002870f9ba3ad5c1260fcce5110ad"
+  }
+}

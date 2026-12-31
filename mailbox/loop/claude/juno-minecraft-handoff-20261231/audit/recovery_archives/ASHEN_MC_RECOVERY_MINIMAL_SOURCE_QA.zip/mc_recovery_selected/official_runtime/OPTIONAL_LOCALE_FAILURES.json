@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://resources.download.minecraft.net/03/0310b152fd2ad5fd73fd102d29c717ac6c77dfdf",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/03/0310b152fd2ad5fd73fd102d29c717ac6c77dfdf",
+    "sha1": "0310b152fd2ad5fd73fd102d29c717ac6c77dfdf",
+    "size": 634060,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/haw_us.json",
+    "status": "FAILED",
+    "error": "<HTTPError 503: 'Service Unavailable'>"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/08/08c24cce1aff7c25a0dba80445b444db2f3ffe26",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/08/08c24cce1aff7c25a0dba80445b444db2f3ffe26",
+    "sha1": "08c24cce1aff7c25a0dba80445b444db2f3ffe26",
+    "size": 606119,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/sv_se.json",
+    "status": "FAILED",
+    "error": "<HTTPError 503: 'Service Unavailable'>"
+  },
+  {
+    "url": "https://resources.download.minecraft.net/97/97e626ce464dfdbb7d2a31e50d56804d5931bff8",
+    "dest": "mc_recovery_selected/official_runtime/mc/assets/objects/97/97e626ce464dfdbb7d2a31e50d56804d5931bff8",
+    "sha1": "97e626ce464dfdbb7d2a31e50d56804d5931bff8",
+    "size": 630189,
+    "kind": "nonaudio-asset",
+    "key": "minecraft/lang/sxu.json",
+    "status": "FAILED",
+    "error": "<HTTPError 503: 'Service Unavailable'>"
+  }
+]
