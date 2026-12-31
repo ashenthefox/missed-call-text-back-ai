@@ -1,0 +1,5 @@
+quarter	all	eligible_text_cues	explicit_music	question_mark	negation	uncertainty	first_person	verification	causal	temporal	explicit_speaker	question_mark_per_100_eligible	negation_per_100_eligible	uncertainty_per_100_eligible	first_person_per_100_eligible	verification_per_100_eligible	causal_per_100_eligible	temporal_per_100_eligible	explicit_speaker_per_100_eligible
+1	121	110	11	0	28	10	74	2	11	29	0	0.000	25.455	9.091	67.273	1.818	10.000	26.364	0.000
+2	114	113	1	0	43	11	62	2	16	25	0	0.000	38.053	9.735	54.867	1.770	14.159	22.124	0.000
+3	109	109	0	0	50	13	59	4	12	40	0	0.000	45.872	11.927	54.128	3.670	11.009	36.697	0.000
+4	115	85	15	0	24	12	42	1	8	25	0	0.000	28.235	14.118	49.412	1.176	9.412	29.412	0.000

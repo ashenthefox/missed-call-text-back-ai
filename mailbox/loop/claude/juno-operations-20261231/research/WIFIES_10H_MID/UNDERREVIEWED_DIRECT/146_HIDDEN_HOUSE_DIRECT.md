@@ -1,0 +1,11 @@
+# Building The Most Secret House Hidden Lake Entrance to Water Slide Underground Pool (in Minecraft) — full available caption panel
+Source https://www.youtube.com/watch?v=Ogj4wVQQuEw; native Wifies Apr2 2020, 3,557 views, 275 likes, 105 comments; listing14:37. Entire native UI panel 76 timestamped controls+1 chapter, 0:01–14:31. 49 explicit music-marker controls; after intro 70 remaining timestamped controls are predominantly music/nonverbal or isolated ambiguous ASR fragments. Entire panel examined/classified, no protected musical material reproduced. No video playback or actual visual construction analysis. Limited substantive spoken opening only, not full oral script.
+
+## Direct source findings
+- 0:07–0:40 five substantive opening cues: creator describes this as requested parody of primitive-build survival channels, openly credits format category, says will restrict to basic resources. This is an explicit creative experiment in format/presentation, not serious documentary or verified completion. User serious Ashen should not borrow the parody premise or imitate particular creator expression.
+- 0:55–14:31 panel largely music labels, nonverbal cues and ambiguous short ASR artifacts. No reliable detailed narrated construction or result. Title's most-secret superlative and actual primitive-resource compliance cannot be verified by captions; mark not available for narrative-causal/AV determination.
+- This 2020 source is a strong format-diversity data point: creator experimented with montage/parody, not only spoken investigative storytelling. But do not infer exact shot cadence or music choice/tempo from caption labels. 
+- Original FAR: if choosing silent visual demonstration, preserve actual source and add independently verified technical context where necessary. Silent montage can be stylistic but not evidence by itself. Do not inflate subtitle control totals into actual script utterances.
+
+## Count scope
+Quarter bins219.25s. Cues22/32/3/19. Music-marker cues12/20/3/14 (49), other explicit nonverbal0/2/0/0. Five substantive opening spoken controls. No comparative lexical or token counts due possible unmarked musical transcription, no audio/lyrics included. Status full available caption UI read/classification, substantive script limited.

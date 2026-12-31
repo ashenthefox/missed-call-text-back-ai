@@ -1,0 +1,29 @@
+{
+  "video_id": "Ogj4wVQQuEw",
+  "listing_seconds": 877,
+  "cue_controls": 76,
+  "chapter_labels": 1,
+  "first_seconds": 1,
+  "last_seconds": 871,
+  "quarter_counts": [
+    22,
+    32,
+    3,
+    19
+  ],
+  "quarter_explicit_music": [
+    12,
+    20,
+    3,
+    14
+  ],
+  "quarter_other_nonverbal": [
+    0,
+    2,
+    0,
+    0
+  ],
+  "early_substantive_spoken_controls": 5,
+  "remaining_controls_after_opening": 70,
+  "scope": "full native available UI controls examined; music-dominant; substantive opening only; no AV; no words or comparative lexical counts; no source music copied"
+}

@@ -1,0 +1,64 @@
+{
+  "video_id": "oecJxDLg_10",
+  "listing_seconds": 391,
+  "cue_controls": 51,
+  "chapter_labels": 6,
+  "first_seconds": 0,
+  "last_seconds": 386,
+  "quarters": [
+    {
+      "all": 13,
+      "eligible_text_cues": 12,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 1,
+      "uncertainty": 1,
+      "first_person": 9,
+      "verification": 0,
+      "causal": 0,
+      "temporal": 3,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 12,
+      "eligible_text_cues": 12,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 2,
+      "uncertainty": 1,
+      "first_person": 3,
+      "verification": 0,
+      "causal": 1,
+      "temporal": 4,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 12,
+      "eligible_text_cues": 12,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 3,
+      "uncertainty": 1,
+      "first_person": 3,
+      "verification": 2,
+      "causal": 1,
+      "temporal": 4,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 14,
+      "eligible_text_cues": 10,
+      "explicit_music": 2,
+      "question_mark": 0,
+      "negation": 5,
+      "uncertainty": 1,
+      "first_person": 5,
+      "verification": 0,
+      "causal": 1,
+      "temporal": 1,
+      "explicit_speaker": 0
+    }
+  ],
+  "nonincreasing_starts": 0,
+  "scope": "all native UI captions, Wifies historical story opinion; underlying episodes/AV not reviewed"
+}

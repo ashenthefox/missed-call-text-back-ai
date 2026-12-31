@@ -1,0 +1,19 @@
+# HermitCraft Season 6 - Sahara Overview [Part 6] — complete native caption panel
+Source https://www.youtube.com/watch?v=vHdxcDdZ5Jg; native player10:37 versus catalogue listing10:38 (one-second metadata difference); exact native duration used. All 81 timestamp controls and six chapter labels, 0:00–10:33. **Speaker-source caution: appears to be compilation of Hermitcraft collaborators talking in first person, not clearly Wifies' own narration.** Unlabeled ASR source, no AV, source clips not independently assigned; use to study editorial selection/context, not Wifies linguistic authorship. No dialogue or media reproduction.
+
+## Selection and collaboration structure
+- 0:16–1:23: opens mid-sentence with ongoing lobby construction, function and aesthetics; reports significant materials and explicit visible arrows. Caption begins in medias res, an indicator that standalone segment depends on earlier context. No proof of actual build geometry from caption.
+- 1:32–2:57: boardroom introduced explicitly by insufficiency of previous infinity meeting room and need for coordinated marketing. Speaker distinguishes skills, says redstone system is not within expertise, and identifies own marketing responsibility. Three collaborators later coordinate. Good separation of accountable capability from total project competence; not independent proof of marketing results.
+- 3:05–4:15: aesthetic feature and mechanism details, concern about signal timing and distance, then explicitly announces third-person time-lapse. First-person content likely from creator clips; exact clip boundaries not established, no actual edit rhythm or construction time measured.
+- 4:23–6:15: creator credits community submissions and reports building own design, compares old and external comparator; expresses subjective preference, collaborator unavailable so leaves copies for later reaction. A comparison includes independent reference rather than only old/new self-approval. No actual vote/sample evaluation or verified visual design quality.
+- 6:24–8:07: collaborative meeting explicitly distinguished from side gag. Returning participant admits absent and working on separate house; role accountability, shared workspace and rediscovery create human agency without manufactured suspense. Background noise/music discussed, not independently observed.
+- 8:15–9:54: attempted presentation confounded by wrong displayed material and seating controls; participants react and resolve at least one interface mistake. This illustrates failure in presentation control versus underlying project state; no final architecture status established. Ends with private meeting cue and nonverbal outro. Do not interpret compilation ending as Wifies' own spoken emotional payoff.
+
+## Original FAR transfer
+- Verify source authorship before analyzing prose: clip discussion and Wifies editorial framing are different objects. Mixed-source caption metrics must stay separate from narrator-specific lexicon aggregates.
+- Keep collaborators' goals and expertise distinct; one controls measurement, another independently validates, neither claims knowledge beyond evidence.
+- Show stable landmarks or orientation marks when environment confusing. Distinguish intended activation from wrong interface/seat or configuration; UI failures may be mundane, not fictional anomaly.
+- Early context may be absent in compilation; standalone current Ashen film must reconstruct only its own evidence chain, not require older episodes or copy source events.
+
+## Language metrics (mixed speaker compilation only)
+637s, quarter controls20/19/20/22; eligible19/19/20/16; music1/0/0/4; negation5/6/5/6; uncertainty1/4/2/0; first-person19/17/18/12; verification1/2/1/1; causal2/3/3/2; temporal5/5/3/0; question marks and explicit speaker labels0 despite mixed dialogue. No Wifies authorship inference, no AV/sound metrics.

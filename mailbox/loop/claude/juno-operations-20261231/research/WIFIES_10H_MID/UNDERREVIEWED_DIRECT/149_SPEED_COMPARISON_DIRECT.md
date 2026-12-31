@@ -1,0 +1,6 @@
+# Minecraft Speed Comparison (2023) — full caption availability audit
+Source https://www.youtube.com/watch?v=eBcPFPw2g1E; native Wifies Mar26 2020, 107,510 views, 3,315 likes, 271 comments; listing4:05. Current title says2023 while native date2020, apparent retitling or title/date mismatch; original title at upload not established. All 8 available timestamped UI controls, 0:01–4:01, 7 explicit music +1 applause marker, no chapter controls and no substantive speech. Full available panel read, NOT full script or AV. No musical material retained or reproduced.
+
+## Meaningful scope
+Caption panel cannot validate measured speeds, test units, native version conditions, on-screen visual comparisons, source video edit or final claim. It only verifies available caption control count and no exposed speech. Historical format appears likely visual comparison, but without AV cannot claim actual shot/action. A numeric comparison requires native measurement, actual units and verified source configuration, not title/date or nonverbal captions. Current 2023 title on 2020 source reinforces metadata may shift retroactively; do not infer chronological version from title alone. 
+No language metrics (all cues nonverbal); do not include in spoken corpus. This does not establish actual audio silence or absence of dialogue not represented in captions. No source media retreived.

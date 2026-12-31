@@ -1,0 +1,7 @@
+# The Weird World of HermitCraft Fan Accounts — native caption availability / quality failure
+https://www.youtube.com/watch?v=hVlMpM6kg3A; verified native title, player duration11:34. Native Show transcript control opened successfully; 86 timestamp controls from0:00 to11:12, no chapter labels. All available controls inspected, but cross-language, unrelated and internally incoherent word sequences throughout. They cannot support reliable source reconstruction or Wifies language analysis. No actual speaker words/AV decoded. Transcript settings inspected; no alternate language track exposed in retrieved accessibility view. No lexical analysis performed to avoid treating defective ASR as source content. No video/audio downloaded.
+
+## Scope
+- Mark this video **unavailable_unusable_caption_panel**, not full substantive script review. Native source panel exists; access to intelligible dialogue is absent in this attempt, not proof video lacks speech.
+- Prior fan-account source W0xce-1o1Xs mentions previous categorization but cannot reconstruct this missing source. Do not infer particular accounts, sequence, or actual claims from title or corrupt tokens.
+- Evidence integrity gate: success means source text meaningful and attributable, not merely a transcript button, timestamp count, or plausible words. Wrong-language/garbled ASR counts enable false metrics; exclude and preserve exact availability receipt. FAR production must inspect actual source text and decoded AV independently before any evidentiary claim.

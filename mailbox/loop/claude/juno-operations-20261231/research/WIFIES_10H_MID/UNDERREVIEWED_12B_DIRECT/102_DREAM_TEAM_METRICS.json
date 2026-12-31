@@ -1,0 +1,119 @@
+{
+  "video_id": "hFRTtyRGyTk",
+  "listing_seconds": 718,
+  "cue_controls": 92,
+  "chapter_labels": 7,
+  "first_seconds": 0,
+  "last_seconds": 718,
+  "quarters": [
+    {
+      "all": 24,
+      "eligible_text_cues": 23,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 4,
+      "uncertainty": 1,
+      "first_person": 4,
+      "verification": 0,
+      "causal": 3,
+      "temporal": 9,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 21,
+      "eligible_text_cues": 21,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 3,
+      "uncertainty": 0,
+      "first_person": 6,
+      "verification": 0,
+      "causal": 1,
+      "temporal": 8,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 25,
+      "eligible_text_cues": 21,
+      "explicit_music": 3,
+      "question_mark": 0,
+      "negation": 5,
+      "uncertainty": 1,
+      "first_person": 6,
+      "verification": 2,
+      "causal": 0,
+      "temporal": 7,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 22,
+      "eligible_text_cues": 18,
+      "explicit_music": 2,
+      "question_mark": 0,
+      "negation": 2,
+      "uncertainty": 1,
+      "first_person": 4,
+      "verification": 1,
+      "causal": 2,
+      "temporal": 5,
+      "explicit_speaker": 0
+    }
+  ],
+  "nonincreasing_starts": 1,
+  "sensitivity_conservative_nonclip_quarters": [
+    {
+      "all": 24,
+      "eligible_text_cues": 23,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 4,
+      "uncertainty": 1,
+      "first_person": 4,
+      "verification": 0,
+      "causal": 3,
+      "temporal": 9,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 21,
+      "eligible_text_cues": 21,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 3,
+      "uncertainty": 0,
+      "first_person": 6,
+      "verification": 0,
+      "causal": 1,
+      "temporal": 8,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 15,
+      "eligible_text_cues": 15,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 3,
+      "uncertainty": 0,
+      "first_person": 3,
+      "verification": 1,
+      "causal": 0,
+      "temporal": 5,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 21,
+      "eligible_text_cues": 18,
+      "explicit_music": 2,
+      "question_mark": 0,
+      "negation": 2,
+      "uncertainty": 1,
+      "first_person": 4,
+      "verification": 1,
+      "causal": 2,
+      "temporal": 5,
+      "explicit_speaker": 0
+    }
+  ],
+  "embedded_clip_controls_excluded": 10,
+  "scope": "all native UI captions; mixed-source clip; exact end ambiguous outro excluded from text, no AV"
+}

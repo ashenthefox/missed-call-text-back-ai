@@ -1,0 +1,4 @@
+# Don't Get SCAMMED By This USELESS Minecraft Block — native availability only
+https://www.youtube.com/watch?v=6Hc1NGKTjOM; native displayed date Jul3 2019,1,446 views,3:49 duration. Watch page reached and description expanded (Show less visible). Player explicitly displayed subtitles/closed captions unavailable, and expanded description lacked Show transcript control. No caption controls acquired and no AV read.
+
+This likely precedes rank278 Jul24 2019 cauldron correction (creator references earlier cauldron-useless statement). Date/title support plausibility, but source missing dialogue prevents direct confirmation of exact original claim or even exact topic from caption. Rank278 speaker's retrospective statement is evidence for their own report, not recoverable earlier script. Mark unavailable_native_transcript_not_offered and do not reconstruct. No lexical or speaker metrics. Retain title, date and availability observations only.

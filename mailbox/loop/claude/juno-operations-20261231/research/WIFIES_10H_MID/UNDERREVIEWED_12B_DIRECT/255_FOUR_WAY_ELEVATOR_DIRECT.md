@@ -1,0 +1,22 @@
+# FLUSH & TINY 4 WAY WATER ELEVATOR TUTORIAL + Huge Showcase (1.14.4) — complete native captions
+https://www.youtube.com/watch?v=EnUo2J9ki_U; native10:08 after temporary preceding ad cleared. All78 timestamp controls and5 chapters from0:01–10:04. Captions-only; technical build not recreated, native gameplay or placement not independently verified. Historical version1.14.4, current mechanics not inferred.
+
+## Time-indexed design and evidence sequence
+- 0:06–0:52: creator return to technical tutorial, explains self-originating practical need: symmetric base required four entrances, could not find existing design. Gives constrained problem and three alternatives, states tutorial only one. No claim exhaustive search or unique invention. Clear deliverable scope before showcase.
+- 0:59–1:47: largest design claims historical world build-height scope from0 to256; mechanism-specific transport distance adjustable and distinct physical footprints related to trigger distance. States will not explain some mechanical rationale. Actual endpoint and timing not independently tested. Quantitative capacity and demonstration range are different claims.
+- 1:56–3:16: describes output from each side for largest but later says only one trigger connected in smallest at2:50–2:59 (others could be). Explicit verbal self-correction about timing parameter direction at2:27–2:35. Quotes rough90-block and45-block distances, and comparative speed subjective. **Claimed direction capability is not evidence all four are currently connected/tested across every design.** Distinguish observed one case, stated capability, and untested endpoints.
+- 3:24–3:54: tutorial begins after completed showcase, explicitly lets viewers stop if only interested in larger designs. Creator says highlights required footprint unlike other creators; problem-first design guide and optional secondary tutorial are separable content. No actual placement geometry independently observed.
+- 4:02–5:31: defines 9×9 broader footprint and 5×5 internal area, main input versus added connections, describes resources and variation with elevator height. Multiple denominators and configuration conditions explicitly scoped; material count uncertain where height variable. Do not copy circuit design; FAR similarly separate tested coordinate range, internal artifact and overall world area.
+- 5:39–7:52: live build explanation contains self-corrections and forgotten step, advises timing/state before placement; notes texture representation obscures direction. A correction should remain in record rather than silently restart. ASR cannot validate alignment or exact placement; current guide not reproduced.
+- 8:00–8:16: states trigger requires solid substrate and narrates single actuation/retraction; mechanism is a transient state change, not permanent environment. Actual input/output state not seen in caption-only review.
+- 8:24–9:26: narrates connecting other inputs and boundary conditions; calls build completed then notes water configuration incomplete, leaves simple task to viewer and says source blocks necessary. A completed circuit is not identical to verified deployed system; final fluid/activation prerequisites must be independently tested. No all-four repeated result log in caption.
+- 9:33–10:04: closes with CTA and nonverbal outro. Isolated10:04 token excluded from speech metric.
+
+## Original FAR technical gates
+1. State design capability separately from current measured state. Test all directions and exact edges individually; preserve native coordinates and version rather than infer symmetry from intended layout.
+2. Distinguish operational capacity, observed range, configured trigger duration and environmental prerequisite; don't treat a control parameter as physical world bound.
+3. Log setup, corrections, incomplete prerequisites and final independent end-to-end verification. Do not claim completed because particular component is built.
+4. Keep optional tutorial/sequel separate from title-specific actual result. Creator's early tutorial allows early exit after core showcase; Ashen should earn viewer continuation via new evidence rather than procedural padding.
+
+## Language metrics
+608s; quarter controls20/19/20/19, eligible19/19/20/16; music1/0/0/1; first-person10/10/7/7; negation7/6/7/6; uncertainty2/1/2/1; verification0/1/1/1; causal3/1/0/0; temporal4/3/11/8; question/speaker0. Temporal markers surge in explicit procedural tutorial, whereas causal mechanisms not sufficiently articulated there. No AV, native validation or audience claim.

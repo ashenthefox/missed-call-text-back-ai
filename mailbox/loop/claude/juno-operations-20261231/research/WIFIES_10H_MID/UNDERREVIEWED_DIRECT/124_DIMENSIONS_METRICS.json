@@ -1,0 +1,64 @@
+{
+  "video_id": "J9Bajsrx9wk",
+  "listing_seconds": 888,
+  "cue_controls": 113,
+  "chapter_labels": 6,
+  "first_seconds": 1,
+  "last_seconds": 884,
+  "quarters": [
+    {
+      "all": 28,
+      "eligible_text_cues": 27,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 12,
+      "uncertainty": 6,
+      "first_person": 23,
+      "verification": 0,
+      "causal": 6,
+      "temporal": 13,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 27,
+      "eligible_text_cues": 27,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 15,
+      "uncertainty": 6,
+      "first_person": 27,
+      "verification": 0,
+      "causal": 9,
+      "temporal": 15,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 28,
+      "eligible_text_cues": 28,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 12,
+      "uncertainty": 3,
+      "first_person": 25,
+      "verification": 0,
+      "causal": 7,
+      "temporal": 13,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 30,
+      "eligible_text_cues": 26,
+      "explicit_music": 2,
+      "question_mark": 0,
+      "negation": 14,
+      "uncertainty": 11,
+      "first_person": 23,
+      "verification": 0,
+      "causal": 9,
+      "temporal": 7,
+      "explicit_speaker": 0
+    }
+  ],
+  "nonincreasing_starts": 0,
+  "scope": "whole available native caption UI; no AV; cue-level lexical method"
+}

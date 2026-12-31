@@ -1,0 +1,64 @@
+{
+  "video_id": "u00pLolYAFU",
+  "listing_seconds": 378,
+  "cue_controls": 41,
+  "chapter_labels": 6,
+  "first_seconds": 1,
+  "last_seconds": 373,
+  "quarters": [
+    {
+      "all": 13,
+      "eligible_text_cues": 12,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 4,
+      "uncertainty": 3,
+      "first_person": 10,
+      "verification": 0,
+      "causal": 2,
+      "temporal": 4,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 8,
+      "eligible_text_cues": 6,
+      "explicit_music": 2,
+      "question_mark": 0,
+      "negation": 1,
+      "uncertainty": 0,
+      "first_person": 3,
+      "verification": 0,
+      "causal": 1,
+      "temporal": 2,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 9,
+      "eligible_text_cues": 7,
+      "explicit_music": 2,
+      "question_mark": 0,
+      "negation": 1,
+      "uncertainty": 2,
+      "first_person": 3,
+      "verification": 0,
+      "causal": 0,
+      "temporal": 1,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 11,
+      "eligible_text_cues": 7,
+      "explicit_music": 3,
+      "question_mark": 0,
+      "negation": 1,
+      "uncertainty": 0,
+      "first_person": 6,
+      "verification": 1,
+      "causal": 0,
+      "temporal": 1,
+      "explicit_speaker": 0
+    }
+  ],
+  "nonincreasing_starts": 0,
+  "scope": "all native UI caption controls, visual-led quiz; no AV; lexical counts only"
+}
