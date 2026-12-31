@@ -1,0 +1,27 @@
+{
+ "engine": "UNSTABLE SMP EDIT ENGINE",
+ "version": "E7",
+ "files": {
+  "scripts/common.py": "4dfa513b02e310d05958d4547586442961b1ba1953c6e6a8b91398f04728b0d0",
+  "scripts/fx.py": "cae54d8123c6b6477d7d33e727e06d374afa9311fa7f292978cddd0f354bd64d",
+  "scripts/style.py": "d6ce1cd3f033499a4d6c6c1594a131d7ed349972b6f1052a360cb885c9086be4",
+  "scripts/ingest.py": "40c0ed2fc928f4bc5f92097ec3799afc48ca573b76d39c02762a2cb3bcecbced",
+  "scripts/moments.py": "c89b2176ca9b237042caf94b0b2560b35e7cfa1ca7cc81730ce527bc9531599e",
+  "scripts/spot.py": "262557ad3c8a4d0c3586c04f49335bfb91259ef9825d8c60727942d0c492b8a5",
+  "scripts/wordmark.py": "d8c04ec8277af18cd70a47d6b6a014cccb1016738f84f0a4e2403d24b447ab0a",
+  "scripts/songs.py": "e637f2311598bdaaea7e91a16d9b9013d728e5524d743ebd93dc251dfc023f89",
+  "scripts/plan.py": "0ad8146d4d21e2b79b032b90ecd49eeb65185e36dc6e21aa60311f882c97aa08",
+  "scripts/render.py": "cd5b6ea40200819b2bb682836063505152f5dc4082ca837bbb0c2df73cfc26b0",
+  "scripts/qa.py": "e5ded7c66ad3302ab7eb843c0f4563d60b6016dd76d3f223d1b531fa6b1860fd",
+  "scripts/ideas.py": "f671e33ed902b02b3863c874eef8214b24109a037f3dedf7ef5e25ad7f373c9d",
+  "scripts/auto.py": "ade26566b88e240f1ec7d8c209025b55f29a6c626787fa2e6b8aa3d49ecfaa83",
+  "scripts/doctor.py": "c56e74d5fded797b9f900cc1409f9b1ea37b8d9cfa90770dc5f12387166753aa",
+  "scripts/next_step.py": "49df68ade452af484a2e314646475e0913e214b521ba2bb9b12c1103c708d9ac",
+  "scripts/floors.py": "f24b3b7607ea8bd258f56165413dee178b30ff004c912dd300711e82325913c2",
+  "scripts/review.py": "a3ca58e41b8409f4aef2c5917a037b1442861f4f9c14433ee3b00bcf681ce658",
+  "tests/selftest.py": "23efe5df618d3cdd058baa68b8031ae6b850fd8fa421d3e627be0558087e10f6",
+  "config/engine.json": "5a8e618811a4c2df29095db95cb3ee0f5c00f6386a6df16736ee907dab8a40ac",
+  "config/reference_fingerprint.json": "eda79ae52827f3208eff02fa40b9824b7f7ac13b52de3fae0791b2bdb706b0df",
+  "fonts/LICENSE_NOTE.txt": "c4179248dfd136ff0e1013589eb2f1f3d6486b537e887376dadc5a260939a678"
+ }
+}

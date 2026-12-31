@@ -1,0 +1,40 @@
+{
+ "hook_text": "UNSTABLE'S LAST HOPE",
+ "palette": "red",
+ "hero": [
+  "H003",
+  "H007",
+  "H011",
+  "H002"
+ ],
+ "action": [
+  "A004",
+  "A001",
+  "A010",
+  "A006",
+  "A002",
+  "A015"
+ ],
+ "exclude": [
+  "A009"
+ ],
+ "caption_lines": [
+  "EVERYTHING IS FINE",
+  "UNTIL IT IS NOT",
+  "ONE LAST CHANCE",
+  "HERE IT COMES"
+ ],
+ "drop_word": "UNSTABLE",
+ "labels": [
+  {
+   "text": "SPOKE",
+   "t0": 1.2,
+   "t1": 3.0
+  }
+ ],
+ "title_parts": {
+  "hero": "Spoke",
+  "verb": "Will End",
+  "target": "Unstable SMP"
+ }
+}

@@ -1,0 +1,575 @@
+{
+  "source": "Actual owner Windows Chrome directory index; read-only, no audio and blank tab restored. Browser text is rendered; only E7 member hashes are byte exact. No native OS shell available.",
+  "direct_text_files_read": 42,
+  "rendered_characters": 484819,
+  "directory_listings": [
+    {
+      "relative_directory": "root",
+      "entries_observed": 50,
+      "directory_entries": 21,
+      "file_entries": 29
+    },
+    {
+      "relative_directory": "00_START_HERE/",
+      "entries_observed": 107,
+      "directory_entries": 9,
+      "file_entries": 98
+    },
+    {
+      "relative_directory": "03_WORK/",
+      "entries_observed": 4,
+      "directory_entries": 3,
+      "file_entries": 1
+    },
+    {
+      "relative_directory": "GasArrow-2026-12-26/",
+      "entries_observed": 43,
+      "directory_entries": 0,
+      "file_entries": 43
+    },
+    {
+      "relative_directory": "Handoff-2026-12-24/",
+      "entries_observed": 15,
+      "directory_entries": 0,
+      "file_entries": 15
+    },
+    {
+      "relative_directory": "Jobs_V10_4/",
+      "entries_observed": 3,
+      "directory_entries": 3,
+      "file_entries": 0
+    },
+    {
+      "relative_directory": "JUNO_V10_4/",
+      "entries_observed": 13,
+      "directory_entries": 3,
+      "file_entries": 10
+    },
+    {
+      "relative_directory": "MASTER READY/",
+      "entries_observed": 79,
+      "directory_entries": 5,
+      "file_entries": 74
+    },
+    {
+      "relative_directory": "Chrome-Bridge-Source/",
+      "entries_observed": 0,
+      "directory_entries": 0,
+      "file_entries": 0
+    },
+    {
+      "relative_directory": "Jobs/",
+      "entries_observed": 7,
+      "directory_entries": 7,
+      "file_entries": 0
+    },
+    {
+      "relative_directory": "JUNO_V10_1/",
+      "entries_observed": 0,
+      "directory_entries": 0,
+      "file_entries": 0
+    },
+    {
+      "relative_directory": "JUNO_V10_1_ACCEPTANCE_27DEC/",
+      "entries_observed": 0,
+      "directory_entries": 0,
+      "file_entries": 0
+    },
+    {
+      "relative_directory": "JUNO_V10_1_FINAL_ACCEPTANCE_27DEC/",
+      "entries_observed": 4,
+      "directory_entries": 0,
+      "file_entries": 4
+    },
+    {
+      "relative_directory": "JUNO_V10_1_PATCH_27DEC/",
+      "entries_observed": 2,
+      "directory_entries": 0,
+      "file_entries": 2
+    },
+    {
+      "relative_directory": "JUNO_V10_1_SOURCE_REVIEW_27DEC/",
+      "entries_observed": 0,
+      "directory_entries": 0,
+      "file_entries": 0
+    },
+    {
+      "relative_directory": "MASTER-Transport/",
+      "entries_observed": 4,
+      "directory_entries": 0,
+      "file_entries": 4
+    },
+    {
+      "relative_directory": "Port-24-Dec/",
+      "entries_observed": 55,
+      "directory_entries": 16,
+      "file_entries": 39
+    },
+    {
+      "relative_directory": "RECOVER_OCTOPUS/",
+      "entries_observed": 12,
+      "directory_entries": 3,
+      "file_entries": 9
+    },
+    {
+      "relative_directory": "V104_INSTALL_99927b7ee3784803a803e6ca6844a769/",
+      "entries_observed": 0,
+      "directory_entries": 0,
+      "file_entries": 0
+    },
+    {
+      "relative_directory": "JUNO_V10_4/tests/",
+      "entries_observed": 23,
+      "directory_entries": 0,
+      "file_entries": 23
+    },
+    {
+      "relative_directory": "03_WORK/JUNO_NATIVE_RUNTIME_26DEC/",
+      "entries_observed": 16,
+      "directory_entries": 6,
+      "file_entries": 10
+    },
+    {
+      "relative_directory": "03_WORK/JUNO_NATIVE_RUNTIME_V10_4/",
+      "entries_observed": 15,
+      "directory_entries": 7,
+      "file_entries": 8
+    },
+    {
+      "relative_directory": "03_WORK/SPOKE_EDIT/",
+      "entries_observed": 7,
+      "directory_entries": 1,
+      "file_entries": 6
+    }
+  ],
+  "safe_rendered_text_sources": [
+    {
+      "origin": "WORKSPACE-INDEX.txt",
+      "rendered_text_sha256": "ada03ed5fa7a828cb190db705cbbdece9423461e74ea2d83c241056d8a342057",
+      "characters": 1481,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "NEXT_VIDEO_27DEC_NATIVE_STATUS.md",
+      "rendered_text_sha256": "7905a28aa06569e96b232b7e9c40b259b02c8f1239f4099ff8e0725ff55f6fc3",
+      "characters": 3868,
+      "disposition": "private or historical source retained; no raw copy"
+    },
+    {
+      "origin": "NEXT_VIDEO_27DEC_STATUS.md",
+      "rendered_text_sha256": "9d4e22e6b8795dc210cd5fe618a7e2a5cf0a005342efc717c5bc5c902db0415d",
+      "characters": 2761,
+      "disposition": "private or historical source retained; no raw copy"
+    },
+    {
+      "origin": "00_START_HERE/READ_FIRST.txt",
+      "rendered_text_sha256": "f6989c7f0b599763f16dd2744fdc564ad576a287bc2755c17956a9baac3301e6",
+      "characters": 4293,
+      "disposition": "private or historical source retained; no raw copy"
+    },
+    {
+      "origin": "00_START_HERE/JUNO_E7_CODE_CAVEATS_27DEC_2106.txt",
+      "rendered_text_sha256": "f8ea6da87469665c0cf96e945c639a2ffa422eb467d5816ad05d6a2e0df9e6f9",
+      "characters": 758,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "00_START_HERE/JUNO_E7_CONFIG_ADDENDUM_27DEC_2105.txt",
+      "rendered_text_sha256": "99e565b9cf0e9e273dac084131cb6d81df89baefef585986756df34e289173ba",
+      "characters": 700,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "00_START_HERE/JUNO_E7_REVIEW_FIELDS_V1.txt",
+      "rendered_text_sha256": "98f7fbef9fc933c7d9f40658dbdeabcd8b278b53add9d1f65386ca4c5400dd2f",
+      "characters": 2768,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "00_START_HERE/JUNO_ENGINE_SOURCE_EVIDENCE_27DEC_2106.txt",
+      "rendered_text_sha256": "a355e824ef0a9acaf7d89935bb3e9950fd9491bae8a252bb0de900200c300b05",
+      "characters": 1438,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "00_START_HERE/NATIVE_ACCEPTANCE_V104_NEWPC.txt",
+      "rendered_text_sha256": "557d79b28dfa9d04590df1a2d19899bccedac855ee1b43803b2a5b2550fa027d",
+      "characters": 3768,
+      "disposition": "private or historical source retained; no raw copy"
+    },
+    {
+      "origin": "JUNO_V10_4/README.md",
+      "rendered_text_sha256": "2eda43724623b9a9a9c2d68f6845b1ae9eeae4a897bab3bb646275a74b7f1123",
+      "characters": 7363,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/VERIFICATION.md",
+      "rendered_text_sha256": "45a72b435a77f1a375fb9525172377fe2eea747347d2087a9fc00b27769eee53",
+      "characters": 3885,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/START_JUNO.cmd",
+      "rendered_text_sha256": "469bf984850b6558aae183b9a69bfdaa9060e26a1a553fd68377877d43c6c689",
+      "characters": 1773,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/build_local.py",
+      "rendered_text_sha256": "33e97ff25c7becb6a32969111035424a406d5fae2034390f1bb617305e75bb80",
+      "characters": 4814,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/run_regressions.py",
+      "rendered_text_sha256": "eb608a32ad65f74f39f8e3066d1d27fb6bd3bc35e817bac62a83e8eb0614d4fc",
+      "characters": 1965,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "Handoff-2026-12-24/START HERE.txt",
+      "rendered_text_sha256": "c2468f3c7a5dad1dd5216370e241f5f15b92ce0508957eb520b862aca772f9a2",
+      "characters": 2541,
+      "disposition": "private or historical source retained; no raw copy"
+    },
+    {
+      "origin": "Handoff-2026-12-24/LATEST DELTA.txt",
+      "rendered_text_sha256": "b9d4824e6c2cc4c1b3f14f57104bcf86e2d7c6a6e3f8c730d046db7cf9261a66",
+      "characters": 1144,
+      "disposition": "private or historical source retained; no raw copy"
+    },
+    {
+      "origin": "MASTER READY/START HERE.txt",
+      "rendered_text_sha256": "f7f08312f2fe30fd4b1c6dfd5e69ea6c38a0c323debb3494f6a0d453e786d261",
+      "characters": 560,
+      "disposition": "private or historical source retained; no raw copy"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/boot_common.py",
+      "rendered_text_sha256": "999a39b1558144e9a263c06fd46379587b894f998fd3916bfda718dc9ee4987c",
+      "characters": 2685,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/make_fixtures.py",
+      "rendered_text_sha256": "54f2a207755c75c6c3b4232622254125ec6584223b2e9b8e9c600600534f8f69",
+      "characters": 1269,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/reference_gate60.py",
+      "rendered_text_sha256": "9e6a22a86173234d7839a45d2788122482da369db3e25fde3f796bf48c907970",
+      "characters": 3365,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/source_audit.py",
+      "rendered_text_sha256": "4de78c1438db2ffdbdbd0099f2589676a39f73154aec2d5f3836e7612bcc17ba",
+      "characters": 4581,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/test_bootstrap_retry.py",
+      "rendered_text_sha256": "7074ce2fcde392e344b7c0f696815a5ac5108af1a7d34ba54244909a2f4d4459",
+      "characters": 3053,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/test_build_local.py",
+      "rendered_text_sha256": "b6325629368219d920184572b57b7f1979c10b783b7876230d37df8dcc278d75",
+      "characters": 2154,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/test_crash_and_meter.py",
+      "rendered_text_sha256": "5f3f1715113ae626ef55ec7075a4c88f90d1bddcaa65639db6da7d16706f8b17",
+      "characters": 2120,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/test_dashboard_security.py",
+      "rendered_text_sha256": "9815cc86d5c3358392929fb6ac4d0d39e61c8948cb5e34b1a7d3af0e9a5b8380",
+      "characters": 6351,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/test_disk.py",
+      "rendered_text_sha256": "317729afc1e882a7eb01df983235e8c25fdd2f3c3d7b42e36de8e15016b556d7",
+      "characters": 1457,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/test_faults.py",
+      "rendered_text_sha256": "ee9b7948e42e3c2394666f5afde3eb5444a93fdd5a8f152f72bb69deb7a3ce29",
+      "characters": 8347,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/test_final_sheets.py",
+      "rendered_text_sha256": "ab6968492403416afabcd9f6b553e3676431da966093b3f7588ca1652acac88d",
+      "characters": 2096,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/test_graceful_shutdown.py",
+      "rendered_text_sha256": "8aefcaa0477e1f06e88fbf230f2e67361e433704c1ae7ca3695d8fafae85e1fe",
+      "characters": 3095,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/test_hardening.py",
+      "rendered_text_sha256": "e9447227552d1dd622d57daff741ab5da2467777f1331e50f69a738777950e26",
+      "characters": 4278,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/test_lifecycle_hardening.py",
+      "rendered_text_sha256": "f22cd3e6584c43bc9b1323e2dddcb7c4cdc147722bdf1418e8175ac50074e3e7",
+      "characters": 3856,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/test_media.py",
+      "rendered_text_sha256": "337db0a96c43fea8133c3983ff4f95c5887454cf76819a660e789e3b540d1503",
+      "characters": 1689,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/test_queue_journal.py",
+      "rendered_text_sha256": "e7a71655aa08c437201220b8c0786ce19fcfa5b2f72cc6fbd35a4dbd647fcda6",
+      "characters": 1898,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/test_real_preflight.py",
+      "rendered_text_sha256": "38705bf08461e69d5c964a727eacac17e741950ff6ce93ea8bc7ce093514de39",
+      "characters": 2984,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/test_recovery.py",
+      "rendered_text_sha256": "bc5146da4d3c2dbcb7468fd283ea4c893598a768e551b4a2d2f6f9e403e71a91",
+      "characters": 7979,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/test_upstream_dashboard_load.py",
+      "rendered_text_sha256": "106c9ba079cbcebb6fae963c89272f7d588001e6024389aadde326607c006d59",
+      "characters": 2460,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/test_upstream_fuzz.py",
+      "rendered_text_sha256": "853e852bc6dafa292387d4a31df4319785f17658e3b7ee0b904a9bb359a1f706",
+      "characters": 1804,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/test_upstream_p0.py",
+      "rendered_text_sha256": "05d1f936ccb4a7598a3edf9574eae921445528d1df8e1a8ffc2c7ab821f517e6",
+      "characters": 6608,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/test_upstream_sim_setup.py",
+      "rendered_text_sha256": "a978eef1cc233ffc18b6484e47545d776edd66bd498d30ede47514fc030c44c3",
+      "characters": 4438,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "JUNO_V10_4/tests/test_venv_version.py",
+      "rendered_text_sha256": "18d2e01fa50415c21a059ca7d881c7351364ba3774247a603b34a6bfd71b2a57",
+      "characters": 1516,
+      "disposition": "browser-rendered text copied; not independently byte-exact"
+    },
+    {
+      "origin": "UNSTABLE_SMP_EDIT_ENGINE_ALL_IN_ONE(20261222-140150).txt",
+      "rendered_text_sha256": "77a3f4a83597a8d29263daa8555622c496c92281f25feefa136e5cb0b78d1528",
+      "characters": 350483,
+      "disposition": "private or historical source retained; no raw copy"
+    },
+    {
+      "origin": "NEXT_VIDEO.md",
+      "rendered_text_sha256": "861d8a76eeaf321e61970b0550ae803972a91942ae6957d5d201088d985f9de4",
+      "characters": 8373,
+      "disposition": "private or historical source retained; no raw copy"
+    }
+  ],
+  "verified_e7_member_manifest": [
+    {
+      "path": "scripts/common.py",
+      "bytes": 6621,
+      "sha256": "4dfa513b02e310d05958d4547586442961b1ba1953c6e6a8b91398f04728b0d0",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "scripts/fx.py",
+      "bytes": 15401,
+      "sha256": "cae54d8123c6b6477d7d33e727e06d374afa9311fa7f292978cddd0f354bd64d",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "scripts/style.py",
+      "bytes": 28266,
+      "sha256": "d6ce1cd3f033499a4d6c6c1594a131d7ed349972b6f1052a360cb885c9086be4",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "scripts/ingest.py",
+      "bytes": 5756,
+      "sha256": "40c0ed2fc928f4bc5f92097ec3799afc48ca573b76d39c02762a2cb3bcecbced",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "scripts/moments.py",
+      "bytes": 12080,
+      "sha256": "c89b2176ca9b237042caf94b0b2560b35e7cfa1ca7cc81730ce527bc9531599e",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "scripts/spot.py",
+      "bytes": 22548,
+      "sha256": "262557ad3c8a4d0c3586c04f49335bfb91259ef9825d8c60727942d0c492b8a5",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "scripts/wordmark.py",
+      "bytes": 10280,
+      "sha256": "d8c04ec8277af18cd70a47d6b6a014cccb1016738f84f0a4e2403d24b447ab0a",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "scripts/songs.py",
+      "bytes": 11685,
+      "sha256": "e637f2311598bdaaea7e91a16d9b9013d728e5524d743ebd93dc251dfc023f89",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "scripts/plan.py",
+      "bytes": 35097,
+      "sha256": "0ad8146d4d21e2b79b032b90ecd49eeb65185e36dc6e21aa60311f882c97aa08",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "scripts/render.py",
+      "bytes": 23089,
+      "sha256": "cd5b6ea40200819b2bb682836063505152f5dc4082ca837bbb0c2df73cfc26b0",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "scripts/qa.py",
+      "bytes": 11266,
+      "sha256": "e5ded7c66ad3302ab7eb843c0f4563d60b6016dd76d3f223d1b531fa6b1860fd",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "scripts/ideas.py",
+      "bytes": 13578,
+      "sha256": "f671e33ed902b02b3863c874eef8214b24109a037f3dedf7ef5e25ad7f373c9d",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "scripts/auto.py",
+      "bytes": 9336,
+      "sha256": "ade26566b88e240f1ec7d8c209025b55f29a6c626787fa2e6b8aa3d49ecfaa83",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "scripts/doctor.py",
+      "bytes": 3174,
+      "sha256": "c56e74d5fded797b9f900cc1409f9b1ea37b8d9cfa90770dc5f12387166753aa",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "scripts/next_step.py",
+      "bytes": 285,
+      "sha256": "49df68ade452af484a2e314646475e0913e214b521ba2bb9b12c1103c708d9ac",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "scripts/floors.py",
+      "bytes": 5741,
+      "sha256": "f24b3b7607ea8bd258f56165413dee178b30ff004c912dd300711e82325913c2",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "scripts/review.py",
+      "bytes": 27289,
+      "sha256": "a3ca58e41b8409f4aef2c5917a037b1442861f4f9c14433ee3b00bcf681ce658",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "tests/selftest.py",
+      "bytes": 10078,
+      "sha256": "23efe5df618d3cdd058baa68b8031ae6b850fd8fa421d3e627be0558087e10f6",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "config/engine.json",
+      "bytes": 810,
+      "sha256": "5a8e618811a4c2df29095db95cb3ee0f5c00f6386a6df16736ee907dab8a40ac",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "config/reference_fingerprint.json",
+      "bytes": 6866,
+      "sha256": "eda79ae52827f3208eff02fa40b9824b7f7ac13b52de3fae0791b2bdb706b0df",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "fonts/hook.ttf.b64",
+      "bytes": 10675,
+      "sha256": "e0410bcf37f173808c9b6b81d04a579a293c4ed40795193f44b150b31c396b06",
+      "disposition": "font binary payload excluded; restore legitimate font locally"
+    },
+    {
+      "path": "fonts/condensed.ttf.b64",
+      "bytes": 8616,
+      "sha256": "e48e74b838c72e0cdfe8037f558b8b2d0a878833b83a8bb0117e1d773e8c5219",
+      "disposition": "font binary payload excluded; restore legitimate font locally"
+    },
+    {
+      "path": "fonts/caption.ttf.b64",
+      "bytes": 17646,
+      "sha256": "5e6781d8531f91e21bad17546f9a2b4277004b8c463a1f547bd38afe119bfae8",
+      "disposition": "font binary payload excluded; restore legitimate font locally"
+    },
+    {
+      "path": "fonts/pixel.ttf.b64",
+      "bytes": 15802,
+      "sha256": "bada4204c82ef1628ec1a9c71f41d529e8a2b53f2cbf54f996da98fe5335db3d",
+      "disposition": "font binary payload excluded; restore legitimate font locally"
+    },
+    {
+      "path": "fonts/LICENSE_NOTE.txt",
+      "bytes": 180,
+      "sha256": "c4179248dfd136ff0e1013589eb2f1f3d6486b537e887376dadc5a260939a678",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 1997,
+      "sha256": "1a93f029c0dc1fae39ebfcad73afbd38641cf8725ce6ed50671dcf9c360b5100",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "config/user.json",
+      "bytes": 133,
+      "sha256": "dcae516786ff6a28351eb9ab7167c3a872cb527876c2ce021f8c853a9af1facf",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "work/picks.flamefrags_example.json",
+      "bytes": 394,
+      "sha256": "fe30872563b106467a84ca3b7a30310f1cd957752d4ab68d923ddb4070d278a2",
+      "disposition": "exact original member copied"
+    },
+    {
+      "path": "work/picks.example.json",
+      "bytes": 513,
+      "sha256": "985c5aee38147149c6c8c4ac23f4a5bd73d478792da65eaa5c289a437fcd833a",
+      "disposition": "exact original member copied"
+    }
+  ]
+}

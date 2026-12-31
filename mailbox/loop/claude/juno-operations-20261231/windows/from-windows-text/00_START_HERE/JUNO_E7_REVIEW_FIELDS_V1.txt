@@ -1,0 +1,37 @@
+JUNO E7 REVIEW.JSON — EXACT FIELD CONTRACT (PRIVATE)
+Generated from exact protected E7 review.py read; does not change engine or authorize release.
+
+DO NOT create synthetic entries in a real job. Only assign confirmed actual sheets/drafts.
+The full_index.json map has _sig, _fps, then full_NNNN entries:
+  {file: source numeric index, t0: start seconds, t1: end seconds, code: SHA256 hash}
+Open each actual JPG and read its printed six-character CODE. Alphabet: ACDEFHJKLMNPRTUVWXY34679.
+In review.json use the literal printed code, NOT the hash. The engine uppercases/trims then hashes it.
+
+review.json is an object keyed by every actual full_NNNN sheet name:
+  code: literal CODE shown on that sheet.
+  notes: unique >=20-word observations about the actual contents; never fabricate or copy notes.
+  draft: object keyed by every actual DNNN draft assigned to this sheet. Value integer 0..5
+         (0 reject, 1..5 retain), or {rating: integer, box: actual corrected keyframes} when appropriate.
+         Draft belongs by ORIGINAL source index and t0 in [sheet.t0-0.000001, sheet.t1).
+  keep: array of genuinely reviewed extra ranges that the engine missed.
+    t0, t1: seconds. Start >= sheet.t0-0.3 and < sheet.t1. Duration 0.5–8 s.
+            End <= same source duration+0.1; never credit unavailable material.
+    role: intro | third | fight.
+    rating: integer 1–5.
+    who: actual name/description. Third-person non-scene requires nonblank identity.
+    what: >=3 real descriptive words.
+    box: nonempty ordered keyframes [[second,left,top,right,bottom], ...].
+         x positions within -0.2..1.2, y within -0.3..1.3, left<right, top<bottom.
+         Character box width>=0.03 and height>=0.10. Cover start/end within 0.35s,
+         keyframes no more than 1.05s apart; use tighter steps for movement.
+    scene: optional true only for a genuine wide scene, not a claimed close character.
+           Scene box may have one keyframe; does not establish hero identity.
+
+Merge only actual assigned draft IDs and distinct actual sheet keys. Duplicate raw JSON keys may be
+silently lost by ordinary JSON.parse. Keep distinct real notes; verify source-time union, not raw sum.
+Native check_full permits overlap <=0.2s and checks pool floors before trimming. Postconversion audit
+checks unique union >=90s, max strictly disjoint ranges>=40, role floors 5 intro/8 third/15 fight;
+real hero evidence needs >=8 clear star moments across >=4 distinct fights, verified by actual pictures
+and episode context. Scene-only thirds or matching name strings do not prove this.
+Read actual generated sheets at required fps, exact printed codes, then native gate and full shot/final QA.
+Metadata PASS is not release approval. Use no no-eyes, fresh, or below-floor override.

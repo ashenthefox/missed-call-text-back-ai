@@ -1,0 +1,28 @@
+JUNO WORKSPACE — 23 DECEMBER 2026
+
+Footage/ — full existing episodes (9), all original byte lengths verified.
+  Flame-10000Army-3Uhv1tJo7gc.mp4 | 1930827217 bytes
+  Flame-2v1000-YCxuX6G7FcA.mp4 | 1894719942 bytes
+  Flame-ExposingFakeDeath-rDMwg4wtbjs.mp4 | 1882685014 bytes
+  Parrot-BountyHunters-4JyJCTNUEAc.mp4 | 1444986722 bytes
+  Parrot-Paragon-CNzhqZu3DIs.mp4 | 1410004381 bytes
+  Spoke-Manipulated1000-09kYLH4QQ24.mp4 | 1880545019 bytes
+  Wemmbu-FakedDeath-j1cyBXZhqTs.mp4 | 2067396348 bytes
+  Wemmbu-HUNTED-u2CxccaHBhM.mp4 | 1465858563 bytes
+  Wemmbu-Identity-8cUugaivbew.mp4 | 1629277130 bytes
+
+Music/ — six approved full-song sources, all SHA-256 verified.
+  X-COOL!.mp3 | 1648990 bytes
+  YARA YARA FUNK.mp3 | 3292056 bytes
+  NO BATIDAO.mp3 | 4696044 bytes
+  ELECTROSOULS-full.opus | 2817617 bytes
+  Sia-Snowman-full.opus | 3318471 bytes
+  Estilo-Horizonte-Diamante-Super-Slowed-full.opus | 4028026 bytes
+  Additional original WebM captures are preserved.
+
+Engine — authoritative TXT remains in Juno root: UNSTABLE_SMP_EDIT_ENGINE_ALL_IN_ONE(20261222-140150).txt
+Exports/ and Review/ are reserved for checked future edits and QA. No new Wemmbu edit has been uploaded.
+
+Latest four Spoke full-length episodes queued for acquisition: END vs NETHER FZcTjE_PdBU, WORLD WAR qvR50Jh7OmU, COLD WAR y5IdSoHdkgg, Greatest Empire IOS7FKtiyxE.
+
+Private Library holds the full source archive/index and E7 recovery ZIP. Do not delete original media or overwrite the authoritative TXT.

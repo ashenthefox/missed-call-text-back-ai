@@ -1,0 +1,1 @@
+hook = League Spartan 900, condensed = Anton, caption = Montserrat 900, pixel = Pixelify Sans 700. All SIL Open Font License 1.1 (openfontlicense.org), subset to Latin characters.

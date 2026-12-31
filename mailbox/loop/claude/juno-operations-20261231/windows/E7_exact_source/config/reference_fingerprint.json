@@ -1,0 +1,208 @@
+{
+ "_source": "MEASURED from the user's screen recording ScreenRecording_12-20-2026_20-42-45_1.mp4 (10 shorts by @Jettstream4ever, Unstable SMP edits). Method: per-frame diff, audio STFT, librosa beat/onset. n=10.",
+ "frame_aspect": "about 1:1 (video window 592 x 586-590 px inside the recording)",
+ "fps_observed": "about 60 (no duplicate-frame parity in any short)",
+ "durations_s": [
+  25.0,
+  31.7,
+  24.0,
+  18.4,
+  21.7,
+  33.2,
+  22.9,
+  21.7,
+  15.7,
+  24.2
+ ],
+ "duration_range_s": [
+  15.7,
+  33.2
+ ],
+ "duration_median_s": 23.5,
+ "audio_drop_position_frac": [
+  0.46,
+  0.41,
+  0.65,
+  0.53,
+  0.84,
+  0.84,
+  0.5,
+  0.56,
+  0.58,
+  0.6
+ ],
+ "audio_drop_median_frac": 0.57,
+ "motion_last_third_over_first_third": [
+  1.72,
+  3.43,
+  3.38,
+  1.0,
+  1.31,
+  1.07,
+  5.53,
+  1.92,
+  2.72,
+  3.94
+ ],
+ "motion_ratio_median": 2.2,
+ "visual_event_within_0p25s_of_drop": "8 of 10 shorts",
+ "mean_rms_dbfs_of_recording": [
+  -17.0,
+  -16.7,
+  -17.6,
+  -14.7,
+  -17.2,
+  -16.6,
+  -16.7,
+  -18.4,
+  -17.1,
+  -16.9
+ ],
+ "hook_bar": {
+  "present_in": "9 of 10 shorts (not the dialogue short)",
+  "height_frac_of_width_one_line": "0.074 (long hook) to 0.165 (short hook like WHAT IF...): the bar height follows the text, text fills ~93% of the width",
+  "visible_s": [
+   0.7,
+   7.0
+  ],
+  "text": "black heavy condensed caps (Impact/Anton style) on white",
+  "fonts": "heavy bold caps, font changes from short to short (condensed, wide sans, rounded, blocky); POV hooks use a thin pixel font on two lines",
+  "ocr_verified_hooks": [
+   "HOW UNSTABLE WILL END",
+   "PARROT IS SO COOKED",
+   "MISSION: FIND THE TOMB",
+   "THE OVERWORLD IS COOKED",
+   "THE ONLY PERSON WHO CAN STOP SPOKE",
+   "POV: YOUR ABOUT TO WITNESS THE NEXT TRAINING ARC",
+   "UNSTABLE'S LAST HOPE",
+   "WHAT IF..."
+  ]
+ },
+ "watermark": {
+  "text_style": "white bold italic caps, typed in letter by letter with a blinking block cursor, bottom centre (y about 0.87 of frame height), flips to red",
+  "first_seen_s": [
+   0.0,
+   1.2
+  ]
+ },
+ "gate_thresholds": {
+  "min_motion_ratio": 1.5,
+  "min_cuts_per_s_after_drop_over_before": 1.6,
+  "duration_s": [
+   15.0,
+   35.0
+  ],
+  "lufs": [
+   -16.0,
+   -12.0
+  ],
+  "max_stutter_fraction": 0.08,
+  "max_mean_saturation": 175,
+  "min_mean_brightness": 62,
+  "max_red_blue_ratio": 2.0,
+  "min_red_blue_ratio": 0.5
+ },
+ "frame_level_60fps": {
+  "n_shorts": 10,
+  "method": "per-frame analysis at 60 fps of the recording: hard cuts, bright flash frames, global zoom/rotation/shift (LK flow + affine), luminance, audio onsets",
+  "zoom_rms_pct_pre_drop": "0.2-3.9 (median ~1.3)",
+  "zoom_rms_pct_post_drop": "0.2-5.4 (median ~4.1)",
+  "shift_rms_px_of_96_post": "2.9-8.5",
+  "per_frame_rotation_std_deg_post": "1.0-5.5 (median ~1.3)",
+  "pre_drop_cuts_per_s_median": 0.97,
+  "post_drop_cuts_per_s": "1.4-2.8",
+  "flash_events_per_short": "0-9 (median ~3)",
+  "dark_dip_before_drop": "5 of 10 shorts, 14-45% below pre-drop mean",
+  "beat_locked_zoom_punch": "NOT measured (onset-locked zoom pulse ~0%)",
+  "beat_locked_brightness_pulse": "weak: mean +1%, range -7..+10%",
+  "drop_frac_note": "median 0.56 (detector noisy on screen-recorded audio)",
+  "stutter_fraction_reference": "2.0-14.8% per short, median 4.9% (same metric as qa.py); the FlameFrags edit measured 18.6% before the interpolation fix, 4.6% after on the stand-in footage"
+ },
+ "caption_ocr": {
+  "cap_height_frac_of_video_h_median": 0.047,
+  "centre_y_median": 0.61,
+  "colours": "mostly white, some orange/red/purple second lines, glow",
+  "per_short_loudness_lufs_median": -14.1
+ },
+ "transitions_measured_167_cuts": {
+  "note": "corrected: 311 cuts, window +-12 frames",
+  "hard": 0.26,
+  "flash": 0.11,
+  "blur": 0.37,
+  "blur_plus_flash": 0.27
+ },
+ "colour_60fps_video_area": {
+  "saturation_median": 114,
+  "saturation_p10": 66,
+  "saturation_p90": 194,
+  "brightness_median": 77
+ },
+ "feed_recording_2": {
+  "source": "ScreenRecording_12-21-2026_18-46-21_1.mp4, 378.7 s, 22,701 frames at 59.94 fps, a Shorts FEED of ~15 shorts by ~14 different Unstable SMP creators (square video, y 270-870 of 1280; UI shows channel, title, hashtags, sound, counters)",
+  "cuts_284_across_15_shorts": {
+   "hard": 0.38,
+   "flash": 0.23,
+   "blur": 0.23,
+   "blur_flash": 0.15,
+   "note": "mixed creators: blur-heavy creators (Jettstream style, S01/S09/S13) vs hard-cut creators (S04, S14); the 10-short Jettstream measurement (64% blur) stays the default style"
+  },
+  "cut_rate_per_s_median": 1.0,
+  "cut_rate_range": [
+   0.44,
+   1.67
+  ],
+  "post_drop_faster": true,
+  "plots": {
+   "whole_vs": "hook WHOLE UNSTABLE SMP AGAINST then one character card per name",
+   "greatest_king": "{N} THE GREATEST KING/LEADER + epic portrait art, quotes, glory text, crowd and city",
+   "is_figure": "{N} is Napoleon/Gojo of Unstable SMP, stylised portrait art",
+   "start_end": "hook text changes HOW IT ALL STARTED... -> ENDED...: statue, army, spiral explosion, arena, armies, nameplates",
+   "countdown": "10K VS 10K -> 30 VS 10K -> 6 VS 10K -> 1 VS 10K: army shrinking to one fighter",
+   "monster": "THE MONSTER bar over villain portrait, red title The Psychopath He Created over sunset",
+   "fav_char": "WHO'S YOUR FAVORITE CHARACTER, one character close-up per cut with nameplate, ends with SUBSCRIBE overlay",
+   "best_player": "BEST PLAYER IN THE MULTIDIMENSIONAL WAR?",
+   "best_pvp": "BEST SWORD PVPERS ON UNSTABLE, nameplate captions that swap (ItzRealMe -> ItzFakeYou, ManeFear -> ManeApple), golden apple fights",
+   "aura": "No one can match his aura | {N} X ...",
+   "comeback": "narrative word-chunk captions in the centre (now wemmbu / village is one of / on the server)"
+  },
+  "titles_seen": [
+   "Spoke is Napoleon of Unstable SMP",
+   "ParrotX2 The Greatest King of Unstable SMP",
+   "ClownPierce The Greatest Leader",
+   "The psychopath he created",
+   "How it all ended | Unstable SMP",
+   "This is the Unstable Smp #edit",
+   "BEST PLAYER IN THE MULTIDIMENSIONAL WAR?",
+   "Best Pvpers On Unstable | PvP Edit | #minecraft",
+   "The Unstable SMP Villains",
+   "No one can match his aura | FlameFrags X ...",
+   "The Smartest Player on the Unstable SMP",
+   "best goat horns on the unstable smp",
+   "No need for Wemmbu, we got FLAME",
+   "The Biggest Unstable Editors Collab",
+   "1 vs 10k players .. Wemmbu edit | Unstable SMP",
+   "The Greatest Comeback In All Of Minecraft",
+   "Wemmbu: The Honoured One",
+   "Wemmbu Unlocked his Full Potential",
+   "Saddest deaths On Unstable SMP",
+   "hamburger trend x unstable smp"
+  ],
+  "hashtags_seen": [
+   "#unstablesmp",
+   "#edit",
+   "#minecraft",
+   "#foryou",
+   "#gaming",
+   "#minecraftedit"
+  ],
+  "sounds_seen": [
+   "Montagem / Funk phonk",
+   "Funk Taka",
+   "Tseluy Funk",
+   "Fenomenal (Ultra Slowed)",
+   "Check It Out (Kyau & Albert Remix)",
+   "Come & Go - Juice WRLD",
+   "Original sound with film score"
+  ]
+ }
+}
