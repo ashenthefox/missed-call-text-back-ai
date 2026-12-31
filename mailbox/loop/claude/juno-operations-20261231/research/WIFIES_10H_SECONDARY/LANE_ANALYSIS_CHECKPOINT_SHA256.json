@@ -1,0 +1,406 @@
+{
+  "scope": "Original ledgers and metadata; excludes raw third-party captions and AV assets",
+  "coverage": {
+    "FOUNDATIONS_CURRENT_LANE_COVERAGE_240.tsv": {
+      "full_available_export_read": 14,
+      "metadata_only": 215,
+      "full_available_ui_panel_read": 7,
+      "unavailable_observed_export_timeout": 2,
+      "music_only_ui_panel_no_narration": 1,
+      "browser_timeout_not_verified": 1
+    },
+    "TWIFIES_CURRENT_LANE_COVERAGE.tsv": {
+      "full_available_export_read": 8,
+      "full_available_ui_panel_read": 22,
+      "short_native_description_no_transcript_control": 7
+    }
+  },
+  "extra_unlisted_full_QA": 1,
+  "files": [
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/FOUNDATIONS_CURRENT_LANE_COVERAGE_240.tsv",
+      "bytes": 33913,
+      "sha256": "218afc7d7908aa266be0e9dd7b594133c598868f9e72ea75a505d6da7ff9c49c"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/FOUNDATIONS_EARLY_STRATEGY_EVIDENCE.md",
+      "bytes": 2276,
+      "sha256": "2fac2bd8d0c8e5d53c80441cb555aa8da8799c8c0e8b2045e1748199c768fb43"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/FOUNDATIONS_EARLY_STRATEGY_FAMILIES.json",
+      "bytes": 1671,
+      "sha256": "fb13211e34695cb1779ded8d9f338094a1883dd08441f2f02a5ea6075b27f770"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/FOUNDATIONS_EARLY_STRATEGY_FAMILIES.tsv",
+      "bytes": 29630,
+      "sha256": "ffa910a049184b1346b1e6b494fc129889d97efbac16a9229311a611716fac8c"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/analyze_early_strategy.py",
+      "bytes": 4458,
+      "sha256": "462292b330e2fa49389cc65308a7f7a3c46649f633f17a0bdb8f29d37b1dd3c1"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/assigned_catalogue_301_540.tsv",
+      "bytes": 25201,
+      "sha256": "1dc5018e7316c960b67f28958353a1eb64595a65dae8029825e5884124f72d74"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/301_MOBS_SPAWN_BLOCKS.md",
+      "bytes": 4887,
+      "sha256": "764fc79ef0412e8a2a5259203b2d2fbe337b45e9d203e8633f4e950e009e8622"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/321_ENGINEERING_MODULES.md",
+      "bytes": 2010,
+      "sha256": "aa42613e65e6263d81a509bbf8f55c2abf621486d46409d1af8d42aa24642edb"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/327_HISTORICAL_GLITCH_DISCOVERY.md",
+      "bytes": 1872,
+      "sha256": "4d3c11d3f4f8c8c5825cc14d731061e1de7a56dd034446c5b3f3670b751bed5b"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/335_NATIVE_GREEN_SCREEN.md",
+      "bytes": 3089,
+      "sha256": "f74363edaa25abf503605e4300ba112bf1e6be844a498d531db8ad5a06036937"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/349_EARLY_QA_CREATOR_PLANS.md",
+      "bytes": 2407,
+      "sha256": "876f21b1b23e54c997fdbc1dd90328e5bce76fb5ace071e32add414967b05c4b"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/361_356_352_HISTORICAL_CORRECTION_TRILOGY.md",
+      "bytes": 7060,
+      "sha256": "73499bb520b9d10744508abf18fe107b36dcff07b22667bfb313cfa534708515"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/387_SCHEDULED_UPLOADS_2019.md",
+      "bytes": 3013,
+      "sha256": "35ac4b467884d367514727e1d78c71a0fca094fa33e6b41786baf39b002f4ade"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/390_DRAGON_EGG_TEST_MATRIX.md",
+      "bytes": 1916,
+      "sha256": "528c0fad79a8d4027a21cb85120fad14eac61a37c0b2af4a7212724b3aa82405"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/396_CHANNEL_FUTURE_PLANS_2018.md",
+      "bytes": 2592,
+      "sha256": "4b90e3108b79f3626d8558a85584bb573d4c34999224e19ddbea2cdbb1c20579"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/398_FIRST_YEAR_MILESTONE_METADATA.md",
+      "bytes": 524,
+      "sha256": "dcb1418005fc33e7d1c869273a64b9550b96b80583d240488cd4ac23f54abc8c"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/419_WALKING_FOR_ICE.md",
+      "bytes": 3124,
+      "sha256": "745ad79dc304554e8ea2f10294a6935794ae5e7a956b8aa3492d6d5462746a62"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/421_INVENTORY_TECHNICAL_TUTORIAL.md",
+      "bytes": 1971,
+      "sha256": "9665d69f0e654161e4f4be379e8a37f79cc690b280b19eb7d736035a548c1690"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/423_EARLY_NAME_AND_FAILED_CHANNEL.md",
+      "bytes": 2248,
+      "sha256": "e4c19a895241da244d55417ce07b973ac4eac8882a89cb26224fd2cccf62213f"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/442_HERMITCRAFT_FORMAT_METADATA.md",
+      "bytes": 1187,
+      "sha256": "0dabbfda6ac10a4ced57cf166bbe4f290af8977d5d5cb0c537b824efec1a402c"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/449_UPLOAD_PROBLEM_2018.md",
+      "bytes": 2927,
+      "sha256": "42e13313c9addca756545efca74ffe8bb3602750b776c6ca09530886fe07b0d0"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/450_OLD_CHANNEL_RETROSPECTIVE.md",
+      "bytes": 2246,
+      "sha256": "8c247665360291dca4b9a2d02b1e7a767938300c42920b5f7dfd2395f746245f"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/451_MY_BIGGEST_REGRET_2018.md",
+      "bytes": 2831,
+      "sha256": "bbca57b120a84f0a3dabcd2ec86cf8584dea3744107f7acf3f93604fb08875ec"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/505_BEDWARS_SHORT_MOVIE.md",
+      "bytes": 4288,
+      "sha256": "ba31c0400e8d7f1fc3c8b7bb3ab290a9930f669611042380c48d665e6b111681"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/529_SNAPSHOT_ANOMALY_METADATA.md",
+      "bytes": 800,
+      "sha256": "ef98deb850e194bdb60f776b499a0a64544bec1683da8851766175b246e4f3d8"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/530_LOCK_BLOCK_APRIL_FOOLS_DISCLOSURE.md",
+      "bytes": 1446,
+      "sha256": "f73325f67b1087428401693cac1c57d1d0054f9bf572f0dbe7687a0e2d1baa80"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/531_ORIGINAL_LOCK_BLOCK_SATIRE.md",
+      "bytes": 1478,
+      "sha256": "d0ed85429eaac609f811aa7e6d7c23526165316a51e72d928b5c805e6f1f2d92"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/539_EARLIEST_SELF_BUILDING_CONTRAPTION.md",
+      "bytes": 1507,
+      "sha256": "77907283e0a7e4fcbc62aba6cb8d0227e8b3266f05a3fab0b7c40ee44040add3"
+    },
+    {
+      "path": "WIFIES_10H_FOUNDATIONS/ledgers/540_LIVESTREAM_ACCESS.md",
+      "bytes": 583,
+      "sha256": "eceb8f99c0fb33361b387bb9b07738a2232d95e0b5618588837425cd96ae1113"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/CATALOGUE_LANE_ORIGINAL_ASHEN_ACCEPTANCE_TESTS.json",
+      "bytes": 12435,
+      "sha256": "be97124d3dd5b4ae5782c625d16586e6fad385ab1942346481b2a9ace5b3fdcb"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/CURRENT_FARLANDS_SCRIPT_SOURCE_CROSSCHECK.md",
+      "bytes": 2505,
+      "sha256": "e72a60a4cf1fde5a563874ae884c2995df03b71f8d7a8dfd897f5ddb540b662d"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/EXTRA_LIVE_QA_RECEIPT.json",
+      "bytes": 1069,
+      "sha256": "e253bf84d35e9eb613bd121e816ebb7c30e8bfd21fd42d2bcaa136572511480f"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/TWIFIES_CURRENT_LANE_COVERAGE.tsv",
+      "bytes": 7554,
+      "sha256": "68cc5eb482e303a289ceda6ea43aebcd3ae65bb6bd8919d082b1e530a975203f"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/TWIFIES_NATIVE_RECONCILIATION.json",
+      "bytes": 657,
+      "sha256": "91a59561331abfbabaa716e6a36b6908ee61c7e6689fe7bb4cc5b16f4eb477f4"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/TWIFIES_NATIVE_SHORTS.tsv",
+      "bytes": 425,
+      "sha256": "87ecc05b9544a74691844a8dd0464e04032fad0f4c13675f01a200880f178bfc"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/TWIFIES_NATIVE_VIDEOS.tsv",
+      "bytes": 2317,
+      "sha256": "26dcd3b6af1bbd6e343db87f4d196b681cfe8febfe3824eb749d24e91365ff96"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/TWIFIES_PACKAGING_EVIDENCE.md",
+      "bytes": 1446,
+      "sha256": "8cfa0301f2311727a62a4040d808ffd42370bf6876b9b236d92af2bf3274c2e2"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/TWIFIES_PACKAGING_FAMILIES.json",
+      "bytes": 745,
+      "sha256": "8ebd03e156df78ec47307e2bbe46793460a77786048b2b9f1676e139aad68f06"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/TWIFIES_PACKAGING_FAMILIES.tsv",
+      "bytes": 2781,
+      "sha256": "ff8f77370adc1c5c0b1bccd29ecb90430e243a3d939013921327f4088d054c13"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/001_KANE204_BEHIND_SCENES.md",
+      "bytes": 4934,
+      "sha256": "c50cfcf3dc419e557083c621cf9484b5fb940948b226463b493d549b911fdaa1"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/002_HALLOWEEN_SELF_PARODY.md",
+      "bytes": 4040,
+      "sha256": "0ad1b326c25775ea9a768fac850df7d97520794a49a97c90b2c87357a6bf5d0d"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/003_FOUR_MILLION_REVEAL.md",
+      "bytes": 1381,
+      "sha256": "1e6bae515b71cb905e3af371cf2dc18f689978c39089c2a82ea859e449cf424b"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/004_LEVIATHAN_BEHIND_SCENES.md",
+      "bytes": 5902,
+      "sha256": "e89ac1100fd02c5f56612e0f46e79edfc6f43f995ab81bd136dfdce2a0c4a6e6"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/005_CREATING_WORLD_PRODUCTION_AUTOPSY.md",
+      "bytes": 10917,
+      "sha256": "f7652322b76ada05071470cf531d4c56f42b64d4635bbda92b1d57a74ccf1f33"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/006_CHRISTMAS_SELF_PARODY.md",
+      "bytes": 3900,
+      "sha256": "8ac897f9065192d83da032152be43f396cd6d439708e4bded54a9490ce57dcac"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/007_THREE_MILLION_REVEAL.md",
+      "bytes": 1021,
+      "sha256": "879cc180f5a6480f8d54048fe08f16836cb1f6d0d016ef3dfaffa60d323610b5"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/008_SPIRE_COOPERATIVE_PUZZLE.md",
+      "bytes": 4404,
+      "sha256": "32c15e22cf94d0f244c986bd5e10aff851de0209603a2d6abfd8338d3d8f157c"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/009_TWO_MILLION_VOICE_REVEAL.md",
+      "bytes": 1148,
+      "sha256": "e2e5dfc5b0f9cfef9a78e7b7535d7855d760a22d5866fb06472eef670b9187ef"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/010_TRIVIA8_SOURCE_CONTROL.md",
+      "bytes": 2541,
+      "sha256": "0e8cbbd51882b67d84e98c906415863e7bfdda0995874bac1478b8e5bea289ab"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/011_TRIVIA_TOURNAMENT_SCOPE.md",
+      "bytes": 2800,
+      "sha256": "39f8e8b261e36e4492ef8443e9604db9c6bc67fd34bbde63ad6138954b2e92e2"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/012_AI_SIM_OUTTAKES.md",
+      "bytes": 1534,
+      "sha256": "2759fa1de7720a5c8fe6ab017299e4ff17e1dd39a9d7b517e58db223deb36668"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/013_DEADLIEST_EXPERIMENT.md",
+      "bytes": 3621,
+      "sha256": "bc3390cebc566e999589776de8dbc8d1de8be603835d51ee98a93297145166e0"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/014_OLD_ESCAPE_ROOM.md",
+      "bytes": 3161,
+      "sha256": "b19564ad0b07a49598a481cdb418afc338807de5ea725b313418590f33eee330"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/015_SELF_DEBUNK_ESCAPE_ROOM.md",
+      "bytes": 3022,
+      "sha256": "b26134532082787d2e0bc5839d8de1bf3cf3eba5b6e59b8e5a72d561322632f6"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/017_TRIVIA6_TEST_SCOPE.md",
+      "bytes": 1985,
+      "sha256": "77131b4c7931d5671ddac786bd9e536aa4c6d117fe9238e6566120a0e2ad68aa"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/018_TRIVIA5_IMPOSSIBLE_VS_RARE.md",
+      "bytes": 1935,
+      "sha256": "f839deab8125b8e30b1bee9ea54d2431439046e4259c991982798546dcdcfdb1"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/019_TRIVIA4_LIVE_COUNTERCHECK.md",
+      "bytes": 1840,
+      "sha256": "b04f4f51bbd21dffb76a9e6773c8899a12d7f77b2541b59a93279df51998ae1d"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/020_TRIVIA3_AI_CLAIM_VERIFICATION.md",
+      "bytes": 2232,
+      "sha256": "4db7cfa0719e799f591aa5302752a29954d79f614a986a107f3d36b2165f08b2"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/021_TRIVIA2_RULE_EXCEPTIONS.md",
+      "bytes": 2017,
+      "sha256": "75a0b0039530a83d59c3c9b9077063928c61daa465e831f06e9f8e1d42a92f30"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/022_TRIVIA1_FORMAT_ORIGIN.md",
+      "bytes": 2268,
+      "sha256": "6c0ac6456b818f30948eccd34bb72c157aaddde7a91ea083a796e224da1e43f1"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/023_BUILD_ON_AIR.md",
+      "bytes": 3170,
+      "sha256": "79b16cc429fb16577ce1179bdcbcd14daa1d5efa88acd23c5d651efe5891c5ea"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/024_EASTER_EGG.md",
+      "bytes": 3160,
+      "sha256": "232db48e148607bf722b8855212d665aeae8e7493913a5d8afe89970e50b17ef"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/025_HARDEST_TASK.md",
+      "bytes": 2711,
+      "sha256": "c277646251abe06ce4bc751487a9ece9a6bfadbce1839e1c7f9005c272c03880"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/026_ESCAPE_2022_AUG_DIRECT.md",
+      "bytes": 3948,
+      "sha256": "334bc400a7c8fd4878a7acbb52be703a2a6ba5c1151defa634ed051321df2373"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/027_ESCAPE_2022_MAR_DIRECT.md",
+      "bytes": 3493,
+      "sha256": "ddacfe0c89687ab667bf943fa45c0f36bd067ecbccf0fe337719f791a52fb8f1"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/028_ESCAPE_2022_FEB16_DIRECT.md",
+      "bytes": 3508,
+      "sha256": "5a5f00f54e160e22afadc5f01e208e1620fd1af2a7eded451734c2bfc6abfd6d"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/029_ESCAPE_2022_JAN_DIRECT.md",
+      "bytes": 3645,
+      "sha256": "20a4167a61a51a62f8f1af59aaeb7bfc8c5b0afc16558027f05c881c21ae9a5c"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/030_ZX_LAW.md",
+      "bytes": 6325,
+      "sha256": "1fe2c21d0c1805ad9acffbc9963b17bb5fa4513455db85bf5a6b620423641032"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/EXTRA_COMPETITION_V0XrWi3845M.md",
+      "bytes": 1870,
+      "sha256": "87b12eef547209b96bb5ee499d9948012511057b4a623698b076db4cd6cd43c8"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/EXTRA_LIVE_QA_gCvGC6QrTB8.md",
+      "bytes": 27322,
+      "sha256": "8503e46ffb4e64902c21eb3d6992149294adb72989afe817555b319fe845e2ef"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/SHORT_50dUJtTzi18_ACCESS.md",
+      "bytes": 599,
+      "sha256": "8dbb1ac1059db9f4142acfd3034a694d822485966ad67fd53519f09dd33dbe15"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/SHORT_BWKfyyy4zWU_ACCESS.md",
+      "bytes": 608,
+      "sha256": "499250c11889471aa8706d44052fa9265d7f3bcd8fd94d761dbdb50e0f42646b"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/SHORT_D59WCvMXmQ4_ACCESS.md",
+      "bytes": 562,
+      "sha256": "4fcbc07c86525c2b05b8587066a83ae1c0bb6396e25a4f4f1827a7e460b10fb5"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/SHORT_LRz0HQzqjOw_ACCESS.md",
+      "bytes": 786,
+      "sha256": "04a15952039a58540d336750aa4acc4284f3f03fdbc491d2dc3ccdf6b9ed69b9"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/SHORT_kG8UDQsJ9bM_ACCESS.md",
+      "bytes": 592,
+      "sha256": "242f95095615d0acbe4d5bd57e18463641ff55fb2ed45a9f971004a4dcdd94bc"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/SHORT_kogOxElaJ2I_ACCESS.md",
+      "bytes": 613,
+      "sha256": "ab10a9b9c763d24b6332bf848322e9bf382a84fd93e5fc1015ad1f7ae284a06e"
+    },
+    {
+      "path": "WIFIES_10H_SECONDARY/ledgers/SHORT_ps4teFq6f2o_ACCESS.md",
+      "bytes": 574,
+      "sha256": "59611a0088ff76974f3eb21f29d5e4a15bd95335b712bf9e856aa2028b46ee88"
+    }
+  ]
+}

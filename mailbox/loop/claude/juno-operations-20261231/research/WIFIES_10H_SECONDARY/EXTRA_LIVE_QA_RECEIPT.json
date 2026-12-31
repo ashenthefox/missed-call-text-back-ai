@@ -1,0 +1,45 @@
+{
+  "video_id": "gCvGC6QrTB8",
+  "url": "https://www.youtube.com/watch?v=gCvGC6QrTB8",
+  "source_type": "unlisted creator linked Q&A, not in 37 public video/short rows",
+  "native_duration_seconds": 9404,
+  "caption_lines": 3863,
+  "timestamped_cues": 3858,
+  "first_timestamp": "[0:00]",
+  "last_timestamp": "[2:36:40]",
+  "text_words_incl_timecodes": 29518,
+  "ordered_read_batches": [
+    [
+      1,
+      540
+    ],
+    [
+      541,
+      1080
+    ],
+    [
+      1081,
+      1620
+    ],
+    [
+      1621,
+      2160
+    ],
+    [
+      2161,
+      2700
+    ],
+    [
+      2701,
+      3240
+    ],
+    [
+      3241,
+      3863
+    ]
+  ],
+  "caption_sha256": "3424f851b584616f383b5477089703624bf932b498a15273d5891ac6ac13f2fb",
+  "ledger": "WIFIES_10H_SECONDARY/ledgers/EXTRA_LIVE_QA_gCvGC6QrTB8.md",
+  "ledger_sha256": "8503e46ffb4e64902c21eb3d6992149294adb72989afe817555b319fe845e2ef",
+  "scope": "All available source caption lines read, AV not verified. Raw transcript private research only; export package should include analysis and receipt, not raw transcript."
+}

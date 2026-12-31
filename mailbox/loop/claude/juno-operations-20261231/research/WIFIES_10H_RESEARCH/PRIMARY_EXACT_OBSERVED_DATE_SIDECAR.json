@@ -1,0 +1,3409 @@
+{
+  "scope": "Exact observed dates only from primary public native direct source/date fields. Not all catalogue rows have exact dates; no inference from relative ages and no original-title-at-publication claims. Current rank order is current platform listing; conflicts remain explicit.",
+  "exact_unique_sources": 186,
+  "conflicts": [],
+  "current_rank_adjacent_exact_date_inversions": [],
+  "counts_by_year_of_exact_subset": {
+    "2018": 47,
+    "2019": 57,
+    "2020": 39,
+    "2021": 13,
+    "2022": 5,
+    "2023": 3,
+    "2024": 12,
+    "2025": 7,
+    "2026": 3
+  },
+  "rows": [
+    {
+      "video_id": "0cq6v-GxwlA",
+      "current_rank": "2",
+      "exact_date": "2026-12-07",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2026-12-07",
+          "source": "WIFIES_10H_MODERN/ledgers/002_KANE204_DIRECT.md",
+          "source_sha256": "e5ce89e371c0fe0c6f3dddcaa07c2ef17cf2139bfb538fcee11bee9171f3dbcd",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "izNezNuv9sU",
+      "current_rank": "3",
+      "exact_date": "2026-08-03",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2026-08-03",
+          "source": "WIFIES_10H_MODERN/ledgers/003_LEVIATHAN_DIRECT.md",
+          "source_sha256": "9588d7b24ca10006aae5b8e28b77e2004e51c6fbbebb25140fecac729a40e10f",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "NnTycJg1MIo",
+      "current_rank": "4",
+      "exact_date": "2026-03-30",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2026-03-30",
+          "source": "WIFIES_10H_MODERN/ledgers/004_DESTROYING_WORLD_DIRECT.md",
+          "source_sha256": "c3aaf7b262fbf6b99d9cf8907ad4868e71b1a18030883e654debb76f30abc10a",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "3V7Rvo4Gvic",
+      "current_rank": "5",
+      "exact_date": "2025-10-25",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2025-10-25",
+          "source": "WIFIES_10H_MODERN/ledgers/005_SEARCHING_WORLD_DIRECT.md",
+          "source_sha256": "97ea5981f7921bf3e3463084c2af1a5fe3bddae36cf05196c5eb501839e3535b",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "II5h5V1Cov0",
+      "current_rank": "6",
+      "exact_date": "2025-08-07",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2025-08-07",
+          "source": "WIFIES_10H_MODERN/ledgers/006_MATCHBOX1_DIRECT.md",
+          "source_sha256": "75b50b15e6f244ada785d1ac2001b4b58fca088a7cfec922c712932516418220",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "9sMV5edAZPs",
+      "current_rank": "7",
+      "exact_date": "2025-06-20",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2025-06-20",
+          "source": "WIFIES_10H_MODERN/CONTROL_7_DIRECT/007_AI_SOLVE_ESCAPE_METRICS.json",
+          "source_sha256": "e50720dae18e072a709619f7f2b985f949e6eb49cb45957d2e2fe766e68973c6",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2025-06-20",
+          "source": "WIFIES_10H_MODERN/CONTROL_7_DIRECT/007_AI_SOLVE_ESCAPE_DIRECT.md",
+          "source_sha256": "bda4028f4b7e8d97d1457b399e3e2ecca0cb86640986df61b4e8c00a82feff3f",
+          "explicit_observation_type": "explicit_source_native_metadata_sentence"
+        }
+      ]
+    },
+    {
+      "video_id": "YhFHoat4PCY",
+      "current_rank": "8",
+      "exact_date": "2025-05-12",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2025-05-12",
+          "source": "WIFIES_10H_MODERN/ledgers/007_WATCHING_DIRECT.md",
+          "source_sha256": "58e2fe71dc00a9a3202ddf1932af27157df15c8e085307090d7d8d9aa96632ef",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "N3wUqKHtBP0",
+      "current_rank": "9",
+      "exact_date": "2025-04-02",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2025-04-02",
+          "source": "WIFIES_10H_MODERN/ledgers/008_SPOOKY_SCARIES_DIRECT.md",
+          "source_sha256": "9ed780b8f9ff6917f5bfc3c8ee78e60029149dccb39384e7787657f5efb871f3",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "mmL4kosieGs",
+      "current_rank": "10",
+      "exact_date": "2025-03-10",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2025-03-10",
+          "source": "WIFIES_10H_MODERN/ledgers/009_FINDING_PLAYER_DIRECT.md",
+          "source_sha256": "f603ebb2ebc7aa8372a6e3b1bead73a2ade1809e0352035a8e91519073739d89",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "BUPd3Qqfc1A",
+      "current_rank": "11",
+      "exact_date": "2025-02-12",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2025-02-12",
+          "source": "WIFIES_10H_MODERN/CONTROL_7_DIRECT/011_THREE_PLAYER_ESCAPE_METRICS.json",
+          "source_sha256": "fc54b91e1eb41c338258a5e8331f75abe679c9ba85c176b27c5564ca42fefddb",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2025-02-12",
+          "source": "WIFIES_10H_MODERN/CONTROL_7_DIRECT/011_THREE_PLAYER_ESCAPE_DIRECT.md",
+          "source_sha256": "3b9a30d31afa05d7ee8898efce7b158b6ca5c84f872b0cfe9a821ccc76825260",
+          "explicit_observation_type": "explicit_source_native_metadata_sentence"
+        }
+      ]
+    },
+    {
+      "video_id": "FaUewQqahA4",
+      "current_rank": "12",
+      "exact_date": "2024-12-12",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2024-12-12",
+          "source": "WIFIES_10H_MODERN/CONTROL_7_DIRECT/012_CREAKING_LORE_METRICS.json",
+          "source_sha256": "9a3abf5a112c8bcbc1aac821ac35b16709089d74bfbfd4bdfdb0ff5566b44ff6",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2024-12-12",
+          "source": "WIFIES_10H_MODERN/CONTROL_7_DIRECT/012_CREAKING_LORE_DIRECT.md",
+          "source_sha256": "2090327a960376f06449aab901b7b1245969bbeb54532c90cd21ea86d678b733",
+          "explicit_observation_type": "explicit_source_native_metadata_sentence"
+        }
+      ]
+    },
+    {
+      "video_id": "J5HVis7SmP4",
+      "current_rank": "13",
+      "exact_date": "2024-11-16",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2024-11-16",
+          "source": "WIFIES_10H_MODERN/ledgers/010_WORLD_DELETING_DIRECT.md",
+          "source_sha256": "0a3b4a5ac0b7e89e09a1e796cc926fd76ce14b4f7d15237a61f33b634be00136",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "-dMFUM0mU10",
+      "current_rank": "14",
+      "exact_date": "2024-11-01",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2024-11-01",
+          "source": "WIFIES_10H_MODERN/ledgers/011_DISTURBING_FOOTAGE_DIRECT.md",
+          "source_sha256": "74ce1c05d90c172987f76ed7aac4712282780294dd2dc725e75a5c05a3825dc3",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "1Sf437NKUPs",
+      "current_rank": "15",
+      "exact_date": "2024-10-01",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2024-10-01",
+          "source": "WIFIES_10H_MODERN/CONTROL_7_DIRECT/015_AI_SPEEDRUN_METRICS.json",
+          "source_sha256": "9716b0d3f0f9f0a7710a55ee8167692b4653181d91ee8339132bf54c42b9f2a2",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2024-10-01",
+          "source": "WIFIES_10H_MODERN/CONTROL_7_DIRECT/015_AI_SPEEDRUN_DIRECT.md",
+          "source_sha256": "0d6f0cf9dbe9e3ad38918b8e178131e0793b45c14ae614579e6d91c8eef70c27",
+          "explicit_observation_type": "explicit_source_native_metadata_sentence"
+        }
+      ]
+    },
+    {
+      "video_id": "OSGSROIs8cI",
+      "current_rank": "16",
+      "exact_date": "2024-08-19",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2024-08-19",
+          "source": "WIFIES_10H_MODERN/CONTROL_7_DIRECT/016_AI_CIVILIZATION_METRICS.json",
+          "source_sha256": "6776356ee20663fd159ec5c5484b1956d64449fe5eaa6b6a8f46217445124b72",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2024-08-19",
+          "source": "WIFIES_10H_MODERN/CONTROL_7_DIRECT/016_AI_CIVILIZATION_DIRECT.md",
+          "source_sha256": "69dc09dba9cf1502b4099b90ef5a3c83f7d32ae1cc440ad472784c9adb5435b6",
+          "explicit_observation_type": "explicit_source_native_metadata_sentence"
+        }
+      ]
+    },
+    {
+      "video_id": "YISnxMg1nNM",
+      "current_rank": "17",
+      "exact_date": "2024-07-20",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2024-07-20",
+          "source": "WIFIES_10H_MODERN/ledgers/012_XTREMEGAMER_DIRECT.md",
+          "source_sha256": "b4ee88e3c671b84c67896f6168a5c6f19165ce09af51e9be8d8326df760fcb02",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "xORJ6sQsMbE",
+      "current_rank": "18",
+      "exact_date": "2024-06-30",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2024-06-30",
+          "source": "WIFIES_10H_MODERN/CONTROL_7_DIRECT/018_OWN_ESCAPE_HYBRID_METRICS.json",
+          "source_sha256": "35ab0d9f8a70b015b6096a8997e01d5c29ab45d051d1655409f9c4934464fe58",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2024-06-30",
+          "source": "WIFIES_10H_MODERN/CONTROL_7_DIRECT/018_OWN_ESCAPE_HYBRID_DIRECT.md",
+          "source_sha256": "68b65ca120c73e43fe932e12b20948f9f9bb6a7537d6e89acf5734022611ac47",
+          "explicit_observation_type": "explicit_source_native_metadata_sentence"
+        }
+      ]
+    },
+    {
+      "video_id": "HZtjpxO5rm8",
+      "current_rank": "19",
+      "exact_date": "2024-06-18",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2024-06-18",
+          "source": "WIFIES_10H_MODERN/ledgers/019_LIVING_DIRECT.md",
+          "source_sha256": "8796b962a354c3fefee10589009c89e4bf966da0277900f989ed915238f80b19",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "hFspcEWAf-8",
+      "current_rank": "20",
+      "exact_date": "2024-05-16",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2024-05-16",
+          "source": "WIFIES_10H_MODERN/ledgers/013_NICK56_DIRECT.md",
+          "source_sha256": "1e7c32fd2efb3c01dc491ca1301b68bc6348eb2f402e9acd747ab10e5c4fca16",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "jtqXrhX8_DU",
+      "current_rank": "21",
+      "exact_date": "2024-03-16",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2024-03-16",
+          "source": "WIFIES_10H_MODERN/ledgers/014_BETA_FOOTAGE_DIRECT.md",
+          "source_sha256": "338229418d682fd489649e0d8c232e178852588abcb8fc29fe2ba6ba5cd67f52",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "vjKwaLwX8Yo",
+      "current_rank": "22",
+      "exact_date": "2024-02-13",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2024-02-13",
+          "source": "WIFIES_10H_MODERN/ledgers/015_ALPHA_FOOTAGE_DIRECT.md",
+          "source_sha256": "ae5f9cc7800b9f86da0ca98aee526ad3bb057631635f37841caa6abbd59199af",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "oOqDCfPZhIc",
+      "current_rank": "23",
+      "exact_date": "2024-01-24",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2024-01-24",
+          "source": "WIFIES_10H_MODERN/CONTROL_7_DIRECT/023_TIME_TRAVEL_ESCAPE_METRICS.json",
+          "source_sha256": "7c564f0d7be1839de6cab6277deb6ccb15d5ebb614612d342f86d073e3c47ae6",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2024-01-24",
+          "source": "WIFIES_10H_MODERN/CONTROL_7_DIRECT/023_TIME_TRAVEL_ESCAPE_DIRECT.md",
+          "source_sha256": "b7d315963b281034b38576992d70ebc01cda6ce63966d10e6522c03cf01009a3",
+          "explicit_observation_type": "explicit_source_native_metadata_sentence"
+        }
+      ]
+    },
+    {
+      "video_id": "iSrVBF5X74I",
+      "current_rank": "30",
+      "exact_date": "2023-06-29",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2023-06-29",
+          "source": "WIFIES_10H_MID/NEXT_DIVERSE_30_DIRECT/030_SELF_TRAP_METRICS.json",
+          "source_sha256": "ff57e084df886b82f95a47a43f53451b6cff64df9e92e2bb0b5cfced56c60135",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2023-06-29",
+          "source": "WIFIES_10H_MID/NEXT_DIVERSE_30_DIRECT/030_SELF_TRAP_DIRECT.md",
+          "source_sha256": "524f67f8d7ce993c03d8eb9e0c8eb0725adc928aa917cc5138f75c481148490c",
+          "explicit_observation_type": "explicit_source_native_metadata_sentence"
+        }
+      ]
+    },
+    {
+      "video_id": "IlOAhDY97Ac",
+      "current_rank": "31",
+      "exact_date": "2023-06-07",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2023-06-07",
+          "source": "WIFIES_10H_MID/NEXT_DIVERSE_30_DIRECT/031_28_FEATURES_HISTORICAL_METRICS.json",
+          "source_sha256": "7aad4b1a74a78a90b00c98b6c2f1c8fd9052f350130c90ad2015ea6d3abbcfcd",
+          "explicit_observation_type": "explicit_metric_native_date"
+        }
+      ]
+    },
+    {
+      "video_id": "UfRPFirdlvI",
+      "current_rank": "34",
+      "exact_date": "2023-03-07",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2023-03-07",
+          "source": "WIFIES_10H_MID/TRANCHE_DIRECT/034_HIDDEN_BASE_DIRECT.md",
+          "source_sha256": "1376de335b9b9dad8eaba888527748b981e8b2c08b6a1bdad375d4d86224b5d1",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "6o7_WQotMrg",
+      "current_rank": "37",
+      "exact_date": "2022-08-31",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2022-08-31",
+          "source": "WIFIES_10H_MID/TRANCHE_DIRECT/037_ESCAPE_119_DIRECT.md",
+          "source_sha256": "524a4f2a90411a52e5d698688eef5b36aba4c96f03e91050a24e6f43c43b3908",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "eoTEOuZ2Hxo",
+      "current_rank": "38",
+      "exact_date": "2022-07-21",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2022-07-21",
+          "source": "WIFIES_10H_MID/TRANCHE_DIRECT/038_BEST_TRAP_DIRECT.md",
+          "source_sha256": "4f6cc0c6b316d925412dc0f8c21676c1ebaccf7c11f8c3fb6720de3f0e06a317",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "xL88BdxM34A",
+      "current_rank": "42",
+      "exact_date": "2022-03-21",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2022-03-21",
+          "source": "WIFIES_10H_MID/TRANCHE_DIRECT/042_HARDEST_ESCAPE_DIRECT.md",
+          "source_sha256": "ac095c07f18db7bc7226ee53d8ac1bc47bb127fec1ad3730b1a4947e0109d99c",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "uNI8ZRkgpT8",
+      "current_rank": "43",
+      "exact_date": "2022-02-12",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2022-02-12",
+          "source": "WIFIES_10H_MID/TRANCHE_DIRECT/043_ESCAPE_FEBRUARY_DIRECT.md",
+          "source_sha256": "2645cec8beea8e4cfc1cc5a6b8571b301cdd180ac2d4ce58efba04435dbd1647",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "aVAMeAyWfHo",
+      "current_rank": "44",
+      "exact_date": "2022-01-01",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2022-01-01",
+          "source": "WIFIES_10H_MID/TRANCHE_DIRECT/044_ESCAPE_JANUARY_DIRECT.md",
+          "source_sha256": "5d7ab381e1d198d69d8152894a3328ddc6c5e889391a8abc17d87610ff4e79ee",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "QGetF8q2Cag",
+      "current_rank": "45",
+      "exact_date": "2021-11-21",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2021-11-21",
+          "source": "WIFIES_10H_MID/TRANCHE_DIRECT/045_BREAK_MINECRAFT_DIRECT.md",
+          "source_sha256": "d4393593c9deadfabf7750673e0e78ffb77696b7a29274db6458465cb64c8efe",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "WMrj90EplYY",
+      "current_rank": "48",
+      "exact_date": "2021-09-14",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2021-09-14",
+          "source": "WIFIES_10H_MID/NEXT_DIVERSE_30_DIRECT/048_SECRET_FEATURES_METRICS.json",
+          "source_sha256": "f4ae9a4168ec101f400012d1c24f16ffce0a88c89933b8fd88f5f6b4bd7df9d0",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2021-09-14",
+          "source": "WIFIES_10H_MID/NEXT_DIVERSE_30_DIRECT/048_SECRET_FEATURES_DIRECT.md",
+          "source_sha256": "3f6834a31885269444185610e624a5eacacba1e8e68177e02a323040008f20ea",
+          "explicit_observation_type": "explicit_source_native_metadata_sentence"
+        }
+      ]
+    },
+    {
+      "video_id": "lWBQKX71Ke4",
+      "current_rank": "49",
+      "exact_date": "2021-09-07",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2021-09-07",
+          "source": "WIFIES_10H_MID/TRANCHE_DIRECT/049_ANCIENT_BUILDERS_DIRECT.md",
+          "source_sha256": "05d3a0ff7f85b2236adc33096eed9025f539fba801c43b4853d10c6b74b76747",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "w2__eJq5A-Q",
+      "current_rank": "51",
+      "exact_date": "2021-08-10",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2021-08-10",
+          "source": "WIFIES_10H_MID/TRANCHE_DIRECT/051_NETHER_FORTRESS_DIRECT.md",
+          "source_sha256": "6d61c32b129b3cb4eb63fdd3b730411df94910b019a12e9af07d132bc897800a",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "7xvwB2keXmI",
+      "current_rank": "52",
+      "exact_date": "2021-07-27",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2021-07-27",
+          "source": "WIFIES_10H_MID/NEXT_DIVERSE_30_DIRECT/052_29_PRACTICAL_TIPS_METRICS.json",
+          "source_sha256": "bd6cd0009aaf4d10ce7b7c46a5f7334d45a346723e475d692f5c05193c9eedce",
+          "explicit_observation_type": "explicit_metric_native_date"
+        }
+      ]
+    },
+    {
+      "video_id": "89NJ-z1Lv_U",
+      "current_rank": "53",
+      "exact_date": "2021-07-20",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2021-07-20",
+          "source": "WIFIES_10H_MID/TRANCHE_DIRECT/053_ENDERMEN_DIRECT.md",
+          "source_sha256": "bec2763ee853de938f9927f93b067de5a4ebfd7a44da7f9a448bf37101d35bbe",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "p32SFEmQ6eU",
+      "current_rank": "54",
+      "exact_date": "2021-07-13",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2021-07-13",
+          "source": "WIFIES_10H_MID/NEXT_DIVERSE_30_DIRECT/054_MINING_METHOD_SNAPSHOT_METRICS.json",
+          "source_sha256": "93c7817a054d253cea349b599681223408c52459b462df641d87b91bfdf484f2",
+          "explicit_observation_type": "explicit_metric_native_date"
+        }
+      ]
+    },
+    {
+      "video_id": "Rk6GpvyxLpc",
+      "current_rank": "55",
+      "exact_date": "2021-07-06",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2021-07-06",
+          "source": "WIFIES_10H_MID/NEXT_DIVERSE_30_DIRECT/055_30_SECRET_FEATURES_METRICS.json",
+          "source_sha256": "18495e101ccf8c567b373c8d74c0c01b3f4bea76cb8eaa8a30ec354edd649792",
+          "explicit_observation_type": "explicit_metric_native_date"
+        }
+      ]
+    },
+    {
+      "video_id": "AbfVDcZwNnU",
+      "current_rank": "58",
+      "exact_date": "2021-06-15",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2021-06-15",
+          "source": "WIFIES_10H_MID/NEXT_DIVERSE_30_DIRECT/058_ARMOR_MATHEMATICAL_METRICS.json",
+          "source_sha256": "badcb0f51ea520f22c2f8a59fefb605ae7e700355d267fe5cedac5f3253cae30",
+          "explicit_observation_type": "explicit_metric_native_date"
+        }
+      ]
+    },
+    {
+      "video_id": "V0xVDGaML-E",
+      "current_rank": "62",
+      "exact_date": "2021-05-11",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2021-05-11",
+          "source": "WIFIES_10H_MID/NEXT_DIVERSE_30_DIRECT/062_BUILDS_SHOWCASE_METRICS.json",
+          "source_sha256": "594d7959fba60ddf679594c1126baa61e3ed356788edb24c19ff7d5d31c51667",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2021-05-11",
+          "source": "WIFIES_10H_MID/NEXT_DIVERSE_30_DIRECT/062_BUILDS_SHOWCASE_DIRECT.md",
+          "source_sha256": "7cc2055fb368f90b2ed094ea1304d42156c8353dd8e60a96d3e3320117595801",
+          "explicit_observation_type": "explicit_source_native_metadata_sentence"
+        }
+      ]
+    },
+    {
+      "video_id": "HYx8lQofTIM",
+      "current_rank": "64",
+      "exact_date": "2021-04-27",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2021-04-27",
+          "source": "WIFIES_10H_MID/NEXT_DIVERSE_30_DIRECT/064_WORLD_VALUE_THOUGHT_EXPERIMENT_METRICS.json",
+          "source_sha256": "af9605839624b58520be4bc424655972bfa938b45d0a9eb98542ce72af5398e8",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2021-04-27",
+          "source": "WIFIES_10H_MID/NEXT_DIVERSE_30_DIRECT/064_WORLD_VALUE_THOUGHT_EXPERIMENT_DIRECT.md",
+          "source_sha256": "0dd1a1b05dcc2a062eeab938203c3e52fed24b5216d58619d6e3e5a899ad8044",
+          "explicit_observation_type": "explicit_source_native_metadata_sentence"
+        }
+      ]
+    },
+    {
+      "video_id": "mnZB_ozHwpg",
+      "current_rank": "65",
+      "exact_date": "2021-04-20",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2021-04-20",
+          "source": "WIFIES_10H_MID/NEXT_DIVERSE_30_DIRECT/065_SPEEDRUN_HISTORY_METRICS.json",
+          "source_sha256": "7fdf4fd6860b7a43c1b7653991792673592599abdec05e01216a7644b3b55ed4",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2021-04-20",
+          "source": "WIFIES_10H_MID/NEXT_DIVERSE_30_DIRECT/065_SPEEDRUN_HISTORY_DIRECT.md",
+          "source_sha256": "6f90f2d1c45416bd0247446d9ad373ef38240379befdfd54c2cb2cd10c9f2b3d",
+          "explicit_observation_type": "explicit_source_native_metadata_sentence"
+        }
+      ]
+    },
+    {
+      "video_id": "wL29zuHt4CU",
+      "current_rank": "72",
+      "exact_date": "2021-03-02",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2021-03-02",
+          "source": "WIFIES_10H_MID/TRANCHE_DIRECT/072_HOW_BIG_DIRECT.md",
+          "source_sha256": "8cf440a7c30053b04e0d1ab304d708e198660110d46bbf6f8773b0a065ee1800",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "836B1J_gkl4",
+      "current_rank": "90",
+      "exact_date": "2020-10-20",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2020-10-20",
+          "source": "WIFIES_10H_MID/TRANCHE_DIRECT/090_IDENTICAL_WORLDS_DIRECT.md",
+          "source_sha256": "e91d1fd21720af6dd7a25e13fc55db949e45a565da3fffb9e7402a821f898906",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "FIbgbmE8Ao4",
+      "current_rank": "91",
+      "exact_date": "2020-10-13",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2020-10-13",
+          "source": "WIFIES_10H_BROADER/CREATOR_CRAFT_DIRECT/091_TOMMY_RISE_DIRECT.md",
+          "source_sha256": "954bff16b2c672e4ee96a6d8ad33eaa26704a1b6517b2677741039e6bbdcac85",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "m9_YEaX7G7A",
+      "current_rank": "99",
+      "exact_date": "2020-08-18",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2020-08-18",
+          "source": "WIFIES_10H_BROADER/CREATOR_CRAFT_DIRECT/099_CREATORS_2023_SATIRE_DIRECT.md",
+          "source_sha256": "e24b5e76a587cb6927c0c370b748d9dc772a0f45a110f25a8da974cf8d551364",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "kLoqsYSQYw0",
+      "current_rank": "105",
+      "exact_date": "2020-07-18",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-07-18",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2020-07-18",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "dADRa4H1g5Y",
+      "current_rank": "106",
+      "exact_date": "2020-07-14",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-07-14",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2020-07-14",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "NpVBeG2fv8Y",
+      "current_rank": "109",
+      "exact_date": "2020-07-04",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-07-04",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2020-07-04",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "c5-HjAIzGBU",
+      "current_rank": "110",
+      "exact_date": "2020-06-30",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-06-30",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2020-06-30",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "EYTfSCT4NaY",
+      "current_rank": "111",
+      "exact_date": "2020-06-27",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-06-27",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2020-06-27",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "4gi_9AWAOpQ",
+      "current_rank": "112",
+      "exact_date": "2020-06-23",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-06-23",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2020-06-23",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "_NEgXl4dzb4",
+      "current_rank": "113",
+      "exact_date": "2020-06-20",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-06-20",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2020-06-20",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "UO1sL66fqoM",
+      "current_rank": "115",
+      "exact_date": "2020-06-13",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2020-06-13",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/115_MEME_FINALE_DIRECT.md",
+          "source_sha256": "a909e381277ee070df77458a2e565a0cc8128f0aea0d61baa9e17ffe7bf9028a",
+          "explicit_observation_type": "explicit_source_native_metadata_sentence"
+        }
+      ]
+    },
+    {
+      "video_id": "E3zNzD6Ar2o",
+      "current_rank": "116",
+      "exact_date": "2020-06-11",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-06-11",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2020-06-11",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "aDgONXaRFRY",
+      "current_rank": "119",
+      "exact_date": "2020-06-04",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-06-04",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2020-06-04",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "NEBxbkFGDIs",
+      "current_rank": "120",
+      "exact_date": "2020-05-30",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2020-05-30",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/120_MEME_V28_DIRECT.md",
+          "source_sha256": "46ca65a5e47033839769749efd3ed16a7419eead037cb81878a706c431c5090b",
+          "explicit_observation_type": "explicit_source_native_metadata_sentence"
+        }
+      ]
+    },
+    {
+      "video_id": "ukUTpZFekIs",
+      "current_rank": "122",
+      "exact_date": "2020-05-26",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-05-26",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2020-05-26",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "J9Bajsrx9wk",
+      "current_rank": "124",
+      "exact_date": "2020-05-21",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2020-05-21",
+          "source": "WIFIES_10H_MID/UNDERREVIEWED_DIRECT/124_DIMENSIONS_DIRECT.md",
+          "source_sha256": "c8927db947fdeaf5015df6b75bb5e3a67162a29c4f761ad0790d8b2a5b0311be",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "IudOqHgXu6M",
+      "current_rank": "127",
+      "exact_date": "2020-05-14",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2020-05-14",
+          "source": "WIFIES_10H_MID/UNDERREVIEWED_DIRECT/127_TEAM_HUNT_DIRECT.md",
+          "source_sha256": "a96b2f582b5069da95c8774a73e3261b89b16b2e042c7ac9a9bd467aadd426db",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "vFHeZRwA45A",
+      "current_rank": "128",
+      "exact_date": "2020-05-12",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-05-12",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/128_XISUMA_SKIN_METRICS.json",
+          "source_sha256": "84d7aeac6345b5d9c3eeceb5f1288147cb45826f1e9d6d2cf1991a92e94a2e10",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2020-05-12",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/128_XISUMA_SKIN_DIRECT.md",
+          "source_sha256": "cb4c778102e6635aa8c0e58878b9ac5a59f21911d94daf33a2dbbffb4ed37619",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "AHawodd8GeU",
+      "current_rank": "130",
+      "exact_date": "2020-05-07",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-05-07",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2020-05-07",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "ixamIYgUQrk",
+      "current_rank": "131",
+      "exact_date": "2020-05-05",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-05-05",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2020-05-05",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "8h8p3o45-rg",
+      "current_rank": "132",
+      "exact_date": "2020-05-02",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2020-05-02",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/132_MEME_V24_DIRECT.md",
+          "source_sha256": "afb3d9c48619e765b262e6d3b20cffc04921db0d97811dcdc8b15301b85200a7",
+          "explicit_observation_type": "explicit_source_native_metadata_sentence"
+        }
+      ]
+    },
+    {
+      "video_id": "ctoZQGSQcFk",
+      "current_rank": "133",
+      "exact_date": "2020-04-30",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-04-30",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2020-04-30",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "xX_XnUAdnsU",
+      "current_rank": "134",
+      "exact_date": "2020-04-28",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-04-28",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/134_SCAR_SKIN_METRICS.json",
+          "source_sha256": "86a620e6410bc33892b5cb631242e9bf90d5f53ca2fc492d69573261eae251d5",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2020-04-28",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/134_SCAR_SKIN_DIRECT.md",
+          "source_sha256": "7a3cf74363210765783a47d19274535f4adf1f121d9f4e96a899f5eaa539ab2e",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "LdadVQauqPI",
+      "current_rank": "135",
+      "exact_date": "2020-04-25",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2020-04-25",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/135_MEME_V23_DIRECT.md",
+          "source_sha256": "29f59c98ad21aae18b526a093efd784da6a5cbdad8c1326a3f57a54bb65b256a",
+          "explicit_observation_type": "explicit_source_native_metadata_sentence"
+        }
+      ]
+    },
+    {
+      "video_id": "_mKtCfaGqk8",
+      "current_rank": "136",
+      "exact_date": "2020-04-23",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2020-04-23",
+          "source": "WIFIES_10H_MID/UNDERREVIEWED_DIRECT/136_OBSTACLE_DIRECT.md",
+          "source_sha256": "3ee32788f4eb5e9459d4cfe5567b1a6c3c10aaa33f66d1e1ca89b6bf4466ade0",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "RdXiqkVnTqI",
+      "current_rank": "137",
+      "exact_date": "2020-04-21",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-04-21",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/137_HERMIT_SKIN_TIER_METRICS.json",
+          "source_sha256": "2578b7817780d766775998bca9433e1fb99f0653e69847af59d0449d2b403d80",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2020-04-21",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/137_HERMIT_SKIN_TIER_DIRECT.md",
+          "source_sha256": "ddb606f1a05a354c075ebceb7a1f8699172b1787e24ec73275829418d339d6c4",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "_2ucLNiJWVg",
+      "current_rank": "139",
+      "exact_date": "2020-04-16",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-04-16",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2020-04-16",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "3_JwhW5TkN8",
+      "current_rank": "143",
+      "exact_date": "2020-04-09",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2020-04-09",
+          "source": "WIFIES_10H_MID/UNDERREVIEWED_DIRECT/143_BUNKER_DIRECT.md",
+          "source_sha256": "af42253b867de18c5f0b247bfda1ad834fcac311cd44ad94865722ec739d8aa0",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "Ogj4wVQQuEw",
+      "current_rank": "146",
+      "exact_date": "2020-04-02",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2020-04-02",
+          "source": "WIFIES_10H_MID/UNDERREVIEWED_DIRECT/146_HIDDEN_HOUSE_DIRECT.md",
+          "source_sha256": "0508ad4a7ef9fccd57459a6938ebee0fcdcdacef0362f143981ec7c6f99a3fbd",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "fgaALf4MAwc",
+      "current_rank": "147",
+      "exact_date": "2020-03-31",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-03-31",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/147_ISKALL_SKIN_METRICS.json",
+          "source_sha256": "b835b1f4bc44b5d8313be0100443b3024fa35d6458d607308549db7a1c1b0b36",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2020-03-31",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/147_ISKALL_SKIN_DIRECT.md",
+          "source_sha256": "e712b52f37da397279fc6f44b6ba1d1fb5809b7720ef2123746d68fd0f4db78e",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "eBcPFPw2g1E",
+      "current_rank": "149",
+      "exact_date": "2020-03-26",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2020-03-26",
+          "source": "WIFIES_10H_MID/UNDERREVIEWED_DIRECT/149_SPEED_COMPARISON_DIRECT.md",
+          "source_sha256": "f572429192babe6f329f488c429ec5d5ebad21271b5b2f82928132ada592e55d",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "PQEZU5jZ3xc",
+      "current_rank": "153",
+      "exact_date": "2020-03-17",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-03-17",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/153_MUMBO_SKIN_METRICS.json",
+          "source_sha256": "e141c2863f8152195ee4beed7795f0c9d29640ad4b88c847cf730f00bc8740d5",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2020-03-17",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/153_MUMBO_SKIN_DIRECT.md",
+          "source_sha256": "bd0107e3745971961808f813758523f236e67900eb8a78c8c0ebcca401273c6a",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "ZLiMU3_egBY",
+      "current_rank": "154",
+      "exact_date": "2020-03-16",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-03-16",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2020-03-16",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "8_dm-OyrnNc",
+      "current_rank": "155",
+      "exact_date": "2020-03-14",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-03-14",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2020-03-14",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "yl5TteOUmq0",
+      "current_rank": "159",
+      "exact_date": "2020-03-05",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-03-05",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/159_GRIAN_SKIN_METRICS.json",
+          "source_sha256": "d6dd3c42b91aff8275a4c8265394c166d04f98b7636be6f8f744ae86401381fa",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2020-03-05",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/159_GRIAN_SKIN_DIRECT.md",
+          "source_sha256": "5e1edf8c7e4b7326d247bba19eb05ef1ac876995bf876c132458b22359dde1dd",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "33HUpqGH9n0",
+      "current_rank": "163",
+      "exact_date": "2020-02-18",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2020-02-18",
+          "source": "WIFIES_10H_MID/UNDERREVIEWED_DIRECT/163_RANDOMIZER_DIRECT.md",
+          "source_sha256": "2f88566e25d0be9b7c8a13dc0ddc99527f7cec406856d1b2e23f8570f1a844a4",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "u00pLolYAFU",
+      "current_rank": "167",
+      "exact_date": "2020-02-06",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2020-02-06",
+          "source": "WIFIES_10H_MID/UNDERREVIEWED_DIRECT/167_BLURRING_QUIZ_DIRECT.md",
+          "source_sha256": "1392db5e85ce1472075c7376b2108b685df2df05902db7a7538a8a8065b39bc3",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "2HF7RQiQZQ0",
+      "current_rank": "173",
+      "exact_date": "2020-01-11",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-01-11",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2020-01-11",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "EzTzOGd4CPo",
+      "current_rank": "174",
+      "exact_date": "2020-01-04",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2020-01-04",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/174_HYPIXEL_BEST_METRICS.json",
+          "source_sha256": "f86288b900137418a886cb6d17aa3e9c9721fae1b1d680be8239d4ba1c231fc4",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2020-01-04",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/174_HYPIXEL_BEST_DIRECT.md",
+          "source_sha256": "a9f8bb366e715da496ca030f461c6bdd30d2aed4d0cbb6116b0835532b5413a2",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "JOBujZyQyPw",
+      "current_rank": "193",
+      "exact_date": "2019-11-29",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-11-29",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-11-29",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "tU9-kgnqsrM",
+      "current_rank": "199",
+      "exact_date": "2019-11-18",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-11-18",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-11-18",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "JrjRWZasxUk",
+      "current_rank": "206",
+      "exact_date": "2019-11-04",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-11-04",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-11-04",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "zhYl6no9X8M",
+      "current_rank": "222",
+      "exact_date": "2019-10-09",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-10-09",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-10-09",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "ONL41HcaV4Q",
+      "current_rank": "223",
+      "exact_date": "2019-10-07",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-10-07",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/223_HYPIXEL_LEAST_METRICS.json",
+          "source_sha256": "b25c2f882761cb6b07584c0aab81925bd8a1de5d3fc013c29131ace992f1c5b6",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2019-10-07",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/223_HYPIXEL_LEAST_DIRECT.md",
+          "source_sha256": "43eb502b8405b33b4b1774a930e47bdcbdbe0dbbcd8b22753f9719a7ef1747fd",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "11zNjxKw2VU",
+      "current_rank": "225",
+      "exact_date": "2019-10-05",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-10-05",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-10-05",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "Kggrs_JfgXM",
+      "current_rank": "228",
+      "exact_date": "2019-09-30",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-09-30",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-09-30",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "J9DtTMtKH5k",
+      "current_rank": "239",
+      "exact_date": "2019-09-16",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-09-16",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-09-16",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "x7TIOLKUmms",
+      "current_rank": "244",
+      "exact_date": "2019-09-07",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-09-07",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-09-07",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "6nEJmc3Hf8g",
+      "current_rank": "253",
+      "exact_date": "2019-08-25",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-08-25",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-08-25",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "LEYVbDHW20c",
+      "current_rank": "268",
+      "exact_date": "2019-08-05",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-08-05",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-08-05",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "Nr9nJd-QP90",
+      "current_rank": "270",
+      "exact_date": "2019-08-03",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-08-03",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/270_LOGCRAFT_S2E9_METRICS.json",
+          "source_sha256": "1c7e655d4e9cf0aba3d93e3a02ca0118e116ca75afe9a0cd86566f59f42c5651",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2019-08-03",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/270_LOGCRAFT_S2E9_DIRECT.md",
+          "source_sha256": "4730a3bcba605cf38cf888ff54890f93474bff353f6296d5eb42dda698060c2a",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "d4sv-YblCYU",
+      "current_rank": "277",
+      "exact_date": "2019-07-26",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-07-26",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/277_LOGCRAFT_S2E8_METRICS.json",
+          "source_sha256": "06dc01def767c75d03a86197fa8e2c045eda84acdc2f686e87f388bb4478a73e",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2019-07-26",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/277_LOGCRAFT_S2E8_DIRECT.md",
+          "source_sha256": "4c76f77615bfe2b21bd9b80e0225898cd470ddbd242859b1f9abe4d90a6c2584",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "_hA1vk6fHzs",
+      "current_rank": "278",
+      "exact_date": "2019-07-24",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2019-07-24",
+          "source": "WIFIES_10H_MID/UNDERREVIEWED_12B_DIRECT/278_CAULDRON_CORRECTION_DIRECT.md",
+          "source_sha256": "759af7db81a9844c522aab8e0a25175ec3718a8559c6c14ee5676d38e865d17e",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "39h_DrWZ1n4",
+      "current_rank": "283",
+      "exact_date": "2019-07-19",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-07-19",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/283_LOGCRAFT_S2E7_METRICS.json",
+          "source_sha256": "5de84a092a38ae68432ceb03624736fbd1b08b1e60b952f340d8f7f02f7c9769",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2019-07-19",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/283_LOGCRAFT_S2E7_DIRECT.md",
+          "source_sha256": "2921e029bd28975939fde1810410c19ca2b57d5057055f257a9dbd20e780f86d",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "KynUj4AYcoU",
+      "current_rank": "285",
+      "exact_date": "2019-07-15",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-07-15",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-07-15",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "c-ELOs6mrI4",
+      "current_rank": "287",
+      "exact_date": "2019-07-12",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-07-12",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/287_LOGCRAFT_S2E6_METRICS.json",
+          "source_sha256": "39db60ee3c3fc1cc179d0fc1fd1f9009081107ed023f45e8ae7961975d928563",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2019-07-12",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/287_LOGCRAFT_S2E6_DIRECT.md",
+          "source_sha256": "f45705fad2cda3a75a081f1ff6878e5ad0337166f5601f18add6f27dbeff1df6",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "0o5I9susADk",
+      "current_rank": "291",
+      "exact_date": "2019-07-05",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-07-05",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/291_LOGCRAFT_S2E5_METRICS.json",
+          "source_sha256": "f94d8aa85551b672327f5aa285201e04f1bf2676ebd27c0dc67cf8c2cb3cd155",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2019-07-05",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/291_LOGCRAFT_S2E5_DIRECT.md",
+          "source_sha256": "a88560c0a5f09391a8f414952f92a5a3b225b63d546de905cda4b23ec5d268a1",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "6Hc1NGKTjOM",
+      "current_rank": "292",
+      "exact_date": "2019-07-03",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2019-07-03",
+          "source": "WIFIES_10H_MID/UNDERREVIEWED_12B_DIRECT/292_USELESS_BLOCK_ACCESS.md",
+          "source_sha256": "98ee54fc1d38155d0a8219f2f48fe45047b6548cbce816ac2b80e1ba64b389f5",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "EESJRCLdJUM",
+      "current_rank": "294",
+      "exact_date": "2019-06-29",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2019-06-29",
+          "source": "WIFIES_10H_MID/UNDERREVIEWED_12B_DIRECT/294_LOGCRAFT_REQUIREMENTS_DIRECT.md",
+          "source_sha256": "360f1b45b5902e7eeee86eea79f6145b0ea5d76e229427180e76c14fa0618e41",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "ATHn3uQHO8g",
+      "current_rank": "295",
+      "exact_date": "2019-06-28",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-06-28",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/295_LOGCRAFT_S2E4_METRICS.json",
+          "source_sha256": "d47c32ecd7000adaa7d5eb0f631656f2cd4769125699c5ade2378fdc24571f88",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2019-06-28",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/295_LOGCRAFT_S2E4_DIRECT.md",
+          "source_sha256": "9fb70e942c2f1dd50858566ce2013766c8810e73e876f36a5f607fdc35895676",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "BCTSj2DrBRM",
+      "current_rank": "296",
+      "exact_date": "2019-06-26",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-06-26",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-06-26",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "h68WufObOWU",
+      "current_rank": "297",
+      "exact_date": "2019-06-23",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2019-06-23",
+          "source": "WIFIES_10H_BROADER/CREATOR_CRAFT_DIRECT/297_CHANNEL_SHUTDOWN_DIRECT.md",
+          "source_sha256": "667138763fb33fb9ca138f705e3bc5ac8f1f4677cb7bb6580c2ca3d80add99bf",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "u9wdPO2-BTQ",
+      "current_rank": "298",
+      "exact_date": "2019-06-23",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-06-23",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/298_LOGCRAFT_S2E3_METRICS.json",
+          "source_sha256": "ccd634ffd138a9284adfb5dacfadd5207a20e8496b94e46a8db99c0834102e28",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2019-06-23",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/298_LOGCRAFT_S2E3_DIRECT.md",
+          "source_sha256": "ba6b0362262f635d93617b73cf9b8beb273fcb721ec7be440f21105225894a91",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "q6upL78ZLSU",
+      "current_rank": "300",
+      "exact_date": "2019-06-21",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-06-21",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/300_LOGCRAFT_S2E2_METRICS.json",
+          "source_sha256": "7f9f22221d6ad5c6fd8c09c116685e2fd622cbdefa3f04300bfba32f44434175",
+          "explicit_observation_type": "explicit_metric_native_date"
+        },
+        {
+          "date": "2019-06-21",
+          "source": "WIFIES_10H_MID/ROUTINE_25_DIRECT/300_LOGCRAFT_S2E2_DIRECT.md",
+          "source_sha256": "b77613a9c676f5eb98f97e914e7fb62dcf41c5d17b5016b85691ec12e3261f9c",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "AtMXkAKnOcU",
+      "current_rank": "304",
+      "exact_date": "2019-06-16",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-06-16",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-06-16",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "IK5FI1QH-jY",
+      "current_rank": "312",
+      "exact_date": "2019-05-26",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-05-26",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-05-26",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "yStxmhuGolY",
+      "current_rank": "319",
+      "exact_date": "2019-05-08",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-05-08",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-05-08",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "3EawscXweX0",
+      "current_rank": "320",
+      "exact_date": "2019-05-03",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-05-03",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-05-03",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "nSeLHGlVMqk",
+      "current_rank": "330",
+      "exact_date": "2019-04-17",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-04-17",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-04-17",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "jKY3UpkQEI8",
+      "current_rank": "334",
+      "exact_date": "2019-04-12",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-04-12",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-04-12",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "0CHWVSUtMTQ",
+      "current_rank": "338",
+      "exact_date": "2019-04-05",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-04-05",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-04-05",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "46TesSfFmnc",
+      "current_rank": "341",
+      "exact_date": "2019-03-31",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-03-31",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-03-31",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "x8Kv1N3qkvU",
+      "current_rank": "342",
+      "exact_date": "2019-03-30",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-03-30",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-03-30",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "ujHOHeI7qzc",
+      "current_rank": "343",
+      "exact_date": "2019-03-29",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-03-29",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-03-29",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "fqj-N3wfCZw",
+      "current_rank": "346",
+      "exact_date": "2019-03-23",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-03-23",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-03-23",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "l-AmGEWj_TA",
+      "current_rank": "347",
+      "exact_date": "2019-03-22",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-03-22",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-03-22",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "zZLPKTZ5tdk",
+      "current_rank": "349",
+      "exact_date": "2019-03-17",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2019-03-17",
+          "source": "WIFIES_10H_FOUNDATIONS/ledgers/349_EARLY_QA_CREATOR_PLANS.md",
+          "source_sha256": "876f21b1b23e54c997fdbc1dd90328e5bce76fb5ace071e32add414967b05c4b",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "JOlezvs2Vdk",
+      "current_rank": "352",
+      "exact_date": "2019-03-13",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2019-03-13",
+          "source": "WIFIES_10H_FOUNDATIONS/ledgers/361_356_352_HISTORICAL_CORRECTION_TRILOGY.md",
+          "source_sha256": "73499bb520b9d10744508abf18fe107b36dcff07b22667bfb313cfa534708515",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "4mfHHbz-VYs",
+      "current_rank": "354",
+      "exact_date": "2019-03-09",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-03-09",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-03-09",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "V4pzxRWwilM",
+      "current_rank": "355",
+      "exact_date": "2019-03-08",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-03-08",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-03-08",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "Ka-7aji-tn4",
+      "current_rank": "356",
+      "exact_date": "2019-03-06",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2019-03-06",
+          "source": "WIFIES_10H_FOUNDATIONS/ledgers/361_356_352_HISTORICAL_CORRECTION_TRILOGY.md",
+          "source_sha256": "73499bb520b9d10744508abf18fe107b36dcff07b22667bfb313cfa534708515",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "GrcskYmeQV8",
+      "current_rank": "359",
+      "exact_date": "2019-03-02",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-03-02",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-03-02",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "v4NavezXT4E",
+      "current_rank": "360",
+      "exact_date": "2019-03-01",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-03-01",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-03-01",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "FVHSJEXOCEo",
+      "current_rank": "361",
+      "exact_date": "2019-02-27",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2019-02-27",
+          "source": "WIFIES_10H_FOUNDATIONS/ledgers/361_356_352_HISTORICAL_CORRECTION_TRILOGY.md",
+          "source_sha256": "73499bb520b9d10744508abf18fe107b36dcff07b22667bfb313cfa534708515",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "5KHtmwwwibg",
+      "current_rank": "363",
+      "exact_date": "2019-02-24",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-02-24",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-02-24",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "jiZ9hFUtoAs",
+      "current_rank": "364",
+      "exact_date": "2019-02-23",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-02-23",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-02-23",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "_K_pSygjrC8",
+      "current_rank": "365",
+      "exact_date": "2019-02-22",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-02-22",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-02-22",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "aihYOMgyLtI",
+      "current_rank": "373",
+      "exact_date": "2019-02-08",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-02-08",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-02-08",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "JMr1n6vX8Yc",
+      "current_rank": "377",
+      "exact_date": "2019-02-01",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-02-01",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-02-01",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "eC9ZV_dug28",
+      "current_rank": "380",
+      "exact_date": "2019-01-26",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-01-26",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-01-26",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "YvAeu9KSSLg",
+      "current_rank": "381",
+      "exact_date": "2019-01-25",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-01-25",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-01-25",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "7dM0vLwbhJQ",
+      "current_rank": "384",
+      "exact_date": "2019-01-19",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-01-19",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-01-19",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "VurdeUJoz2Y",
+      "current_rank": "385",
+      "exact_date": "2019-01-18",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-01-18",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-01-18",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "xG6IaWoI6M8",
+      "current_rank": "389",
+      "exact_date": "2019-01-11",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-01-11",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-01-11",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "TEQj2dB9ZgQ",
+      "current_rank": "391",
+      "exact_date": "2019-01-07",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-01-07",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-01-07",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "P3R8jxGBU_s",
+      "current_rank": "393",
+      "exact_date": "2019-01-04",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2019-01-04",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2019-01-04",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "VGlk7Iu86w8",
+      "current_rank": "399",
+      "exact_date": "2018-12-28",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-12-28",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-12-28",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "PKDSaUt74e0",
+      "current_rank": "403",
+      "exact_date": "2018-12-23",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-12-23",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-12-23",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "YkoSRuPjSUc",
+      "current_rank": "404",
+      "exact_date": "2018-12-22",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-12-22",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-12-22",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "TSSefqtz5VA",
+      "current_rank": "405",
+      "exact_date": "2018-12-21",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-12-21",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-12-21",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "hSX6d4H_yFU",
+      "current_rank": "407",
+      "exact_date": "2018-12-17",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-12-17",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-12-17",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "Ivpquzl0o1o",
+      "current_rank": "408",
+      "exact_date": "2018-12-15",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-12-15",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-12-15",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "KlbMjMp2BoQ",
+      "current_rank": "409",
+      "exact_date": "2018-12-14",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-12-14",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-12-14",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "n6IcSVWkyuk",
+      "current_rank": "412",
+      "exact_date": "2018-12-10",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-12-10",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-12-10",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "lnU7bQBiYBo",
+      "current_rank": "413",
+      "exact_date": "2018-12-08",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-12-08",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-12-08",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "41hO5CqXbow",
+      "current_rank": "414",
+      "exact_date": "2018-12-07",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-12-07",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-12-07",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "SI0kfEh-cVo",
+      "current_rank": "416",
+      "exact_date": "2018-12-03",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-12-03",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_COVERAGE.tsv",
+          "source_sha256": "fa69740a51c358042053cadeaa9a0744f19dafda86299ca3803f754f8cce2e33",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-12-03",
+          "source": "WIFIES_10H_VISUAL/WIFIES_NEXT_BALANCED_40_CAPTION_CRAFT.md",
+          "source_sha256": "867358eb47e510f79af9dbb5e58822ccd8d4b3dba09d6d04c5627c768d6b32b8",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "JkS3Ii0orh4",
+      "current_rank": "417",
+      "exact_date": "2018-12-02",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-12-02",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-12-02",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "wMHFAOcktcQ",
+      "current_rank": "420",
+      "exact_date": "2018-11-29",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-11-29",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-11-29",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "Za1hQkvz_z8",
+      "current_rank": "428",
+      "exact_date": "2018-11-20",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-11-20",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-11-20",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "PiWmCXS6Jrk",
+      "current_rank": "429",
+      "exact_date": "2018-11-19",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-11-19",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-11-19",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "S0zHJWERac0",
+      "current_rank": "430",
+      "exact_date": "2018-11-18",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-11-18",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-11-18",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "dbAedD8rrgY",
+      "current_rank": "433",
+      "exact_date": "2018-11-15",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-11-15",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-11-15",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "J2eumVDDx7I",
+      "current_rank": "437",
+      "exact_date": "2018-11-11",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-11-11",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-11-11",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "8As4MrSIJLs",
+      "current_rank": "439",
+      "exact_date": "2018-11-09",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-11-09",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-11-09",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "1RMy9LX6sgk",
+      "current_rank": "440",
+      "exact_date": "2018-11-08",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-11-08",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-11-08",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "YcZLLCDjByU",
+      "current_rank": "441",
+      "exact_date": "2018-11-07",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-11-07",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-11-07",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "BTP3GJ82nCg",
+      "current_rank": "444",
+      "exact_date": "2018-11-04",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-11-04",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-11-04",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "bJJKK1Uze-o",
+      "current_rank": "445",
+      "exact_date": "2018-11-02",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-11-02",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-11-02",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "6qboYfV6Y_k",
+      "current_rank": "446",
+      "exact_date": "2018-11-01",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-11-01",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-11-01",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "KP9zEO0o23k",
+      "current_rank": "448",
+      "exact_date": "2018-10-30",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-10-30",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-10-30",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "hKJVMDm2Yns",
+      "current_rank": "453",
+      "exact_date": "2018-10-24",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-10-24",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-10-24",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "I2tMTETxe3A",
+      "current_rank": "457",
+      "exact_date": "2018-10-20",
+      "source_count": 1,
+      "observations": [
+        {
+          "date": "2018-10-20",
+          "source": "WIFIES_10H_BROADER/CREATOR_CRAFT_DIRECT/457_CHANNEL_NEWS_DIRECT.md",
+          "source_sha256": "1d10f7dc28d66d78199b3862b31874992dcd1ff2a5b5e41f7f19f0b411a5e506",
+          "explicit_observation_type": "explicit_linked_source_metadata_date"
+        }
+      ]
+    },
+    {
+      "video_id": "FBeri7nMn80",
+      "current_rank": "458",
+      "exact_date": "2018-10-20",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-10-20",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-10-20",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "Vhpatr9bAY8",
+      "current_rank": "462",
+      "exact_date": "2018-10-17",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-10-17",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-10-17",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "BU_GiUXYAi0",
+      "current_rank": "463",
+      "exact_date": "2018-10-16",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-10-16",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-10-16",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "orXpxzh_sOM",
+      "current_rank": "466",
+      "exact_date": "2018-10-12",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-10-12",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-10-12",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "F3aeb0QNYm0",
+      "current_rank": "467",
+      "exact_date": "2018-10-11",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-10-11",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-10-11",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "iBW5-OtjYYg",
+      "current_rank": "470",
+      "exact_date": "2018-10-09",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-10-09",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-10-09",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "pOnQ6dhl8Vg",
+      "current_rank": "474",
+      "exact_date": "2018-10-04",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-10-04",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-10-04",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "Rfu0fXhtcqE",
+      "current_rank": "475",
+      "exact_date": "2018-10-04",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-10-04",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-10-04",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "kaEzCry5eeM",
+      "current_rank": "476",
+      "exact_date": "2018-10-03",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-10-03",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-10-03",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "-GwK6gWTJm4",
+      "current_rank": "477",
+      "exact_date": "2018-10-02",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-10-02",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-10-02",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "YN-AUULEaRk",
+      "current_rank": "480",
+      "exact_date": "2018-09-25",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-09-25",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-09-25",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "M1jTcYUCZSQ",
+      "current_rank": "481",
+      "exact_date": "2018-09-24",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-09-24",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-09-24",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "kqMw9jkuAPY",
+      "current_rank": "483",
+      "exact_date": "2018-09-23",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-09-23",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_COVERAGE.tsv",
+          "source_sha256": "99c4843883ca8d312c3db0ef943c7961399cf3c9316470cd8a9196d792bb74db",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-09-23",
+          "source": "WIFIES_10H_VISUAL/WIFIES_HERMIT_LOG_35_CAPTION_CRAFT.md",
+          "source_sha256": "c0401a276521e3006eab4da8771215e37a9491ed9b9fb5d775b89d07140d2d60",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "YNJVcd9w3HA",
+      "current_rank": "507",
+      "exact_date": "2018-07-26",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-07-26",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-07-26",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "4kkXi_aHsvg",
+      "current_rank": "527",
+      "exact_date": "2018-04-30",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-04-30",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-04-30",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "1FVo1Tn6yZY",
+      "current_rank": "528",
+      "exact_date": "2018-04-23",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-04-23",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-04-23",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "wo65sAw9sM4",
+      "current_rank": "535",
+      "exact_date": "2018-03-13",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-03-13",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-03-13",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "_bnXnH_8eT8",
+      "current_rank": "536",
+      "exact_date": "2018-03-07",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-03-07",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-03-07",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "PbEPu8PT5RE",
+      "current_rank": "537",
+      "exact_date": "2018-03-06",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-03-06",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-03-06",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    },
+    {
+      "video_id": "9f9GKHWTnXk",
+      "current_rank": "538",
+      "exact_date": "2018-03-06",
+      "source_count": 2,
+      "observations": [
+        {
+          "date": "2018-03-06",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_COVERAGE.tsv",
+          "source_sha256": "069747291d861c6c98c2d00bf25534b7d925e37701742799dbff0359ac214699",
+          "explicit_observation_type": "explicit_native_date_column"
+        },
+        {
+          "date": "2018-03-06",
+          "source": "WIFIES_10H_VISUAL/WIFIES_EARLY_REMAINING_30_CAPTION_CRAFT.md",
+          "source_sha256": "8a259cacc5401753ddd48d7bf3739b208321a8a1566137afee2c615d3fd367ba",
+          "explicit_observation_type": "explicit_source_heading_date"
+        }
+      ]
+    }
+  ]
+}

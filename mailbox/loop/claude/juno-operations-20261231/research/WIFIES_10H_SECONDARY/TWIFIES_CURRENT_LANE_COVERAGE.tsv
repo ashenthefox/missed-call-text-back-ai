@@ -1,0 +1,38 @@
+type	rank	id	title	caption_status	scope	analysis_file	av_status	exported_cue_count
+regular	1	TAiWNRpfpU4	The Vanishing of Bloopers204	full_available_export_read	all available 0:00–14:37; listing 14:44	001_KANE204_BEHIND_SCENES.md	not_verified	402
+regular	2	1SBK9aVDbLg	Searching For A Halloween That Doesn't Exist	full_available_ui_panel_read	161 cues; 11 chapters; 0:03–28:48; music excluded from analysis	002_HALLOWEEN_SELF_PARODY.md	not_verified	
+regular	3	MzsgHFaQYE8	4 million subscriber subcount reveal	full_available_export_read	all available 0:06–3:26; listing 3:47	003_FOUR_MILLION_REVEAL.md	not_verified	82
+regular	4	APoPXKHo3H4	The Search For The Bloopers	full_available_export_read	all available 0:00–17:36; listing 17:41	004_LEVIATHAN_BEHIND_SCENES.md	not_verified	497
+regular	5	fJbIrnW6GiM	Creating A World That Doesn't Exist	full_available_export_read	645 timestamped cues 0:21–25:10; player 27:31	005_CREATING_WORLD_PRODUCTION_AUTOPSY.md	not_verified	646
+regular	6	UmN-fEEkg4k	Searching For A Christmas That Doesn't Exist	full_available_ui_panel_read	184 cues; nine chapters; 0:00–29:18; listing 29:37; music excluded	006_CHRISTMAS_SELF_PARODY.md	not_verified	
+regular	7	wgqbQ7OpHwE	3 million subscriber channel reveal	full_available_ui_panel_read	13 cues; three chapters; 0:01–1:42; listing 2:03	007_THREE_MILLION_REVEAL.md	not_verified	
+regular	8	FlapnpKa35o	Smartest Minecraft Players VS Hardest Escape Room	full_available_ui_panel_read	277 cues; nine chapters; 0:00–27:46; listing 27:58	008_SPIRE_COOPERATIVE_PUZZLE.md	not_verified	
+regular	9	r0-IPQy7chQ	2 million subscriber voice reveal	full_available_ui_panel_read	14 cues; two chapters; 0:01–1:54; listing 1:58	009_TWO_MILLION_VOICE_REVEAL.md	not_verified	
+regular	10	wPbyHEXPCqY	Minecraft Trivia #8 - How Well Do YOU Know Minecraft?	full_available_ui_panel_read	74 cues; 11 chapters; 0:00–9:39; listing 9:44	010_TRIVIA8_SOURCE_CONTROL.md	not_verified	
+regular	11	vkz5bYe5mdE	Minecraft Trivia! - How Well Do YOU Know Minecraft? (ft. Kenadian, CraftyMasterman, Purplers)	full_available_ui_panel_read	110 cues; 13 chapters; 0:00–14:36; listing 14:44	011_TRIVIA_TOURNAMENT_SCOPE.md	not_verified	
+regular	12	mc_zNSfEwPU	AI Simulates Civilization in Minecraft (BLOOPERS)	full_available_ui_panel_read	20 cues; five chapters; 0:00–2:05; listing 2:18	012_AI_SIM_OUTTAKES.md	not_verified	
+regular	13	rFKkT7ya1AY	Surviving Minecraft's Deadliest Experiment	full_available_ui_panel_read	164 cues; 17 chapters; 0:00–23:20; listing 23:34	013_DEADLIEST_EXPERIMENT.md	not_verified	
+regular	14	S1NTC6iVm08	Can I Beat An Escape Room I Made 8 Years Ago?	full_available_export_read	all available 0:00–7:59; listing 8:02	014_OLD_ESCAPE_ROOM.md	not_verified	221
+regular	15	tJOgHTTZQWA	Debunking Wifies HORRIBLE Escape Room	full_available_export_read	all available 0:00–9:41; listing 9:43	015_SELF_DEBUNK_ESCAPE_ROOM.md	not_verified	180
+regular	16	V0XrWi3845M	Can You Beat Minecraft's Hardest Escape Room Competition?	full_available_ui_panel_read	58 cues; six chapters; 0:00–7:30; export EROFS after maintenance	EXTRA_COMPETITION_V0XrWi3845M.md	not_verified	
+regular	17	cKJjh_AGu1U	Minecraft Trivia #6 - How Well Do YOU Know Minecraft?	full_available_ui_panel_read	73 cues; 16 chapters; 0:00–9:44; listing 9:47	017_TRIVIA6_TEST_SCOPE.md	not_verified	
+regular	18	4gSpEpTwtEY	Minecraft Trivia #5 - How Well Do YOU Know Minecraft?	full_available_ui_panel_read	65 cues; 16 chapters; 0:00–7:40; listing 7:43	018_TRIVIA5_IMPOSSIBLE_VS_RARE.md	not_verified	
+regular	19	g-28UHHBZcw	Minecraft Trivia #4 - How Well Do YOU Know Minecraft?	full_available_ui_panel_read	69 cues; seven chapters; 0:00–9:12; listing 9:19	019_TRIVIA4_LIVE_COUNTERCHECK.md	not_verified	
+regular	20	6dtLrxiXIro	Minecraft Trivia #3 - How Well Do YOU Know Minecraft?	full_available_ui_panel_read	62 cues; eight chapters; 0:00–8:16; listing 8:19	020_TRIVIA3_AI_CLAIM_VERIFICATION.md	not_verified	
+regular	21	E4nsu5JhfOU	Minecraft Trivia #2 - How Well Do YOU Know Minecraft?	full_available_ui_panel_read	70 cues; six chapters; 0:00–9:10; listing 9:15	021_TRIVIA2_RULE_EXCEPTIONS.md	not_verified	
+regular	22	_KXVQ6RM1eY	Minecraft Trivia! - How Well Do YOU Know Minecraft?	full_available_ui_panel_read	69 cues; 16 chapters; 0:00–9:22; listing 9:30	022_TRIVIA1_FORMAT_ORIGIN.md	not_verified	
+regular	23	xfcTOnbljW0	Impossible Minecraft Puzzle (can you build on air)	full_available_export_read	all available 0:00–6:33; listing 6:35	023_BUILD_ON_AIR.md	not_verified	182
+regular	24	XLlN9vfPKdg	The Strangest Minecraft Easter Egg Ever	full_available_export_read	all available 0:00–5:17; player 5:22	024_EASTER_EGG.md	not_verified	153
+regular	25	dw8bqmnLQmw	What is the hardest thing to do in Minecraft?	full_available_ui_panel_read	65 cues; six chapters; 0:00–8:01; listing 8:11	025_HARDEST_TASK.md	not_verified	
+regular	26	o0QzPC78gjY	YouTubers VS Hardest Minecraft 1.19 Escape Room	full_available_ui_panel_read	370 cues; 12 chapters; 0:03–47:11; listing 47:15	026_ESCAPE_2022_AUG_DIRECT.md	not_verified	
+regular	27	vm8LfUvV6B0	Youtubers VS Hardest Minecraft Escape Room	full_available_ui_panel_read	275 cues; five chapters; 0:00–37:14; listing 37:21	027_ESCAPE_2022_MAR_DIRECT.md	not_verified	
+regular	28	-pYMVUi4CXg	Youtubers VS Hardest Escape Room in Minecraft	full_available_ui_panel_read	333 cues; five chapters; 0:02–46:16; listing 46:21	028_ESCAPE_2022_FEB16_DIRECT.md	not_verified	
+regular	29	CZqCQSvS1AM	Youtubers VS Minecraft's Hardest Escape Room	full_available_ui_panel_read	295 cues; ten chapters; 0:00–37:57; listing 38:00	029_ESCAPE_2022_JAN_DIRECT.md	not_verified	
+regular	30	ehNQTwr2qbA	Minecraft's Mysterious Z-X Law	full_available_ui_panel_read	export unavailable before hydration; panel showed all available 0:00–8:46	030_ZX_LAW.md	not_verified	
+short	1	BWKfyyy4zWU	This Minecraft short will READ YOUR MIND	short_native_description_no_transcript_control	native Shorts title+description panel; exact date/views; no transcript control or AV verified	SHORT_BWKfyyy4zWU_ACCESS.md	not_verified	
+short	2	LRz0HQzqjOw	What is the longest death message in Minecraft?	short_native_description_no_transcript_control	native Shorts title+description panel; exact date/views; automatic watch redirection; no AV or transcript available	SHORT_LRz0HQzqjOw_ACCESS.md	not_verified	
+short	3	ps4teFq6f2o	What is the best way to mine in Minecraft?	short_native_description_no_transcript_control	native Shorts title+description panel; exact date/views; no transcript control or AV verified	SHORT_ps4teFq6f2o_ACCESS.md	not_verified	
+short	4	D59WCvMXmQ4	Should you dig straight down?	short_native_description_no_transcript_control	native Shorts title+description panel; exact date/views; no transcript control or AV verified	SHORT_D59WCvMXmQ4_ACCESS.md	not_verified	
+short	5	50dUJtTzi18	Impossible Minecraft prison challenge	short_native_description_no_transcript_control	native Shorts title+description panel; exact date/views; no transcript control or AV verified	SHORT_50dUJtTzi18_ACCESS.md	not_verified	
+short	6	kogOxElaJ2I	this potion can kill you in creative mode	short_native_description_no_transcript_control	native Shorts title+description panel; exact date/views; no transcript control or AV verified	SHORT_kogOxElaJ2I_ACCESS.md	not_verified	
+short	7	kG8UDQsJ9bM	What is the rarest ore in Minecraft?	short_native_description_no_transcript_control	native Shorts title+description panel; exact date/views; no transcript control or AV verified	SHORT_kG8UDQsJ9bM_ACCESS.md	not_verified	

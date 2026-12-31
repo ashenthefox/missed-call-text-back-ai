@@ -1,0 +1,16 @@
+{
+  "source": "https://www.youtube.com/@Wifies/videos",
+  "header_video_count": 540,
+  "actual_unique_videos_tab_ids": 539,
+  "end_confirmed_no_change": true,
+  "last_id": "Mql3lP0-uMU",
+  "first_300_prefix_matches": true,
+  "ids_sha256": "46749db4ac08fee11a72efdb674ee5c6da027004f3f7d694c6d29c4c35e35bfb",
+  "scope": "Public Videos tab order and separate Live row, exact displayed titles, accessibility durations (some rounded), rounded view counts, relative publication ages, not exact date/AV/transcript. No Shorts tab shown.",
+  "live_tab_url": "https://www.youtube.com/@Wifies/streams",
+  "live_tab_rows": 1,
+  "live_id": "7ybQrFQBx7s",
+  "combined_unique_public_catalogue": 540,
+  "header_reconciled": true,
+  "metadata_sha256": "77cde0dbfce0f87f40cfc8a9af9b63e5ece4fe8d8800ff6b60d8666a734e345f"
+}
