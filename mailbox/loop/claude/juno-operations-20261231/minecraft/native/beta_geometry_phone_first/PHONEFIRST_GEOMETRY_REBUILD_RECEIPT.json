@@ -1,0 +1,14 @@
+{
+  "scope": "Rebuilt all PNGs and receipt from frozen high-resolution source rasters; exact hash equality. No prior source files written.",
+  "rebuild_hashes": {
+    "compose_phone.py": "0c0f863d426c3b45ea3c35e2525ad49fc684c457001ae76bf0d7e83c285b46d2",
+    "PHONEFIRST_GEOMETRY_RECEIPT.json": "9612c033c28d2e2d0f6cbc5ebd92abff05c4c748780e4fa38ae3365f4b001088",
+    "distant_phonefirst_1920x1080.png": "ff2389c66c65a96594dad9b54ab39cebbfd70b9345f0776513ba784b41350b78",
+    "distant_phonefirst_320x180.png": "ed3a1632206f6cf671c1b4be574f0de5d8105407a7939b5ccbfc95dafcefe1d5",
+    "onset_phonefirst_1920x1080.png": "fac349b8c23377567cdbc6a6a31d76bc09acd5f37bd09372ef4687dfc763c3fc",
+    "onset_phonefirst_320x180.png": "7331e5eb38a2beff29bfd0b51f8f4f013798184609f85888f9a470ba9e831019"
+  },
+  "all_equal": true,
+  "phone_visual_inspection": "Actual 320x180 Lanczos images visually inspected in tool; axes/coordinates, seed, diagnostic header, counts and legend readable.",
+  "S04_recommendation": "Onset graphic as supplemental distinct native source comparison, not as replacement for existing seed42 exact S04 pair. Its seed987654321 and signed axes are different. Use only if narration distinguishes same-seed X/Z proxy observations."
+}

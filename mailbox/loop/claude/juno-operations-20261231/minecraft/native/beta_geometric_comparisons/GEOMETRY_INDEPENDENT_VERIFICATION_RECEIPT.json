@@ -1,0 +1,171 @@
+{
+  "scope": "Independent raw native ID array verification, exact unit voxel-face topology, orthographic nearest-face ray audit and final PNG visible pixel mapping. Original false-color diagnostic graphics only, no Minecraft render or interpolated distant terrain. Mobile graphics are dedicated small composition/resampling.",
+  "parent_native_raw_receipt_sha256": "1bb260a63bfff1b75a79618dda9450e357dc9759ca4547ccecb2be82db05b80d",
+  "build_receipt_sha256": "97b2c35dcafbe0114e918168ba76e2d00da606ca78a3987365a5864df455d84f",
+  "verifier_sha256": "882685f2f8bcbd8b711a965f9bc914bf40669718481b448e4346330b3c78095e",
+  "meshes": [
+    {
+      "name": "onset_x",
+      "raw_native_bytes_verified": 229376,
+      "mesh_faces_verified": 42800,
+      "mesh_vertices_verified": 41486,
+      "face_kind_counts": {
+        "1": 20673,
+        "2": 8921,
+        "3": 13206
+      },
+      "exact_native_face_mapping": true
+    },
+    {
+      "name": "onset_z",
+      "raw_native_bytes_verified": 229376,
+      "mesh_faces_verified": 47617,
+      "mesh_vertices_verified": 46841,
+      "face_kind_counts": {
+        "1": 23748,
+        "2": 12856,
+        "3": 11013
+      },
+      "exact_native_face_mapping": true
+    },
+    {
+      "name": "far_tall",
+      "raw_native_bytes_verified": 32768,
+      "mesh_faces_verified": 13519,
+      "mesh_vertices_verified": 13169,
+      "face_kind_counts": {
+        "1": 6247,
+        "3": 3369,
+        "2": 3903
+      },
+      "exact_native_face_mapping": true
+    },
+    {
+      "name": "far_no_tall",
+      "raw_native_bytes_verified": 32768,
+      "mesh_faces_verified": 12725,
+      "mesh_vertices_verified": 12397,
+      "face_kind_counts": {
+        "1": 6163,
+        "3": 3185,
+        "2": 3377
+      },
+      "exact_native_face_mapping": true
+    }
+  ],
+  "raster_checks": [
+    {
+      "tag": "onset_x",
+      "pixels_color_and_face_id_verified": 206714,
+      "native_geometry_depth_ray_sample_pixels": 128,
+      "all_depth_samples_verified": true
+    },
+    {
+      "tag": "onset_z",
+      "pixels_color_and_face_id_verified": 220804,
+      "native_geometry_depth_ray_sample_pixels": 128,
+      "all_depth_samples_verified": true
+    },
+    {
+      "tag": "far_tall",
+      "pixels_color_and_face_id_verified": 56561,
+      "native_geometry_depth_ray_sample_pixels": 128,
+      "all_depth_samples_verified": true
+    },
+    {
+      "tag": "far_tall_zoom",
+      "pixels_color_and_face_id_verified": 60875,
+      "native_geometry_depth_ray_sample_pixels": 128,
+      "all_depth_samples_verified": true
+    },
+    {
+      "tag": "far_no_tall",
+      "pixels_color_and_face_id_verified": 53549,
+      "native_geometry_depth_ray_sample_pixels": 128,
+      "all_depth_samples_verified": true
+    },
+    {
+      "tag": "far_no_tall_zoom",
+      "pixels_color_and_face_id_verified": 48394,
+      "native_geometry_depth_ray_sample_pixels": 128,
+      "all_depth_samples_verified": true
+    }
+  ],
+  "composition_checks": [
+    {
+      "image": "onset_1920x1080.png",
+      "raster": "onset_x",
+      "native_visible_geometry_pixels": 206714,
+      "pixels_preserved_in_final_composition": 206648
+    },
+    {
+      "image": "onset_1920x1080.png",
+      "raster": "onset_z",
+      "native_visible_geometry_pixels": 220804,
+      "pixels_preserved_in_final_composition": 220744
+    },
+    {
+      "image": "distant_1920x1080.png",
+      "raster": "far_tall",
+      "native_visible_geometry_pixels": 56561,
+      "pixels_preserved_in_final_composition": 56561
+    },
+    {
+      "image": "distant_1920x1080.png",
+      "raster": "far_no_tall",
+      "native_visible_geometry_pixels": 53549,
+      "pixels_preserved_in_final_composition": 53549
+    },
+    {
+      "image": "distant_1920x1080.png",
+      "raster": "far_tall_zoom",
+      "native_visible_geometry_pixels": 60875,
+      "pixels_preserved_in_final_composition": 60875
+    },
+    {
+      "image": "distant_1920x1080.png",
+      "raster": "far_no_tall_zoom",
+      "native_visible_geometry_pixels": 48394,
+      "pixels_preserved_in_final_composition": 48394
+    }
+  ],
+  "output_visuals": [
+    {
+      "file": "onset_1920x1080.png",
+      "sha256": "26583399ae1883d175514e5ddb331b108304afefa532d67c1c977edb78f7121c",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "file": "onset_320x180.png",
+      "sha256": "8a373b95b1aae28f532519348922aacd650dbda4cee4be118e8af76f2c47cbfc",
+      "size": [
+        320,
+        180
+      ]
+    },
+    {
+      "file": "distant_1920x1080.png",
+      "sha256": "46992e5960cc995c855fac0ed0713dcce44b3fbf6774e2c985ab791d19128ef7",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "file": "distant_320x180.png",
+      "sha256": "4b2ed7b30c15f06f78b87fed598099cf9616ffa458a6126880ec1bc9f44b8dfb",
+      "size": [
+        320,
+        180
+      ]
+    }
+  ],
+  "native_raw_voxels_verified": 524288,
+  "exact_mesh_faces_verified": 116661,
+  "raster_visible_pixels_verified": 646897,
+  "independent_ray_pixels_verified": 768,
+  "actual_client_or_gameplay": false
+}

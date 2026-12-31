@@ -1,0 +1,347 @@
+{
+  "scope": "Native raw voxel geometry false-color explanatory images; not a gameplay screenshot, not a client; diagnostic first sampled y127 proxy and separate distant raw chunks. Cut surfaces are artificial sampled region boundaries. Frozen parents unchanged.",
+  "source_file": "compose_phone.py",
+  "source_sha256": "0c0f863d426c3b45ea3c35e2525ad49fc684c457001ae76bf0d7e83c285b46d2",
+  "parent_receipts": {
+    "GEOMETRY_BUILD_RECEIPT.json": "97b2c35dcafbe0114e918168ba76e2d00da606ca78a3987365a5864df455d84f",
+    "GEOMETRY_INDEPENDENT_VERIFICATION_RECEIPT.json": "a8348c9379ba3b7cf2c1160dbff6936c74a3866c4c64eff6588419b0e96bc324"
+  },
+  "outputs": [
+    {
+      "kind": "onset",
+      "full": {
+        "file": "onset_phonefirst_1920x1080.png",
+        "sha256": "fac349b8c23377567cdbc6a6a31d76bc09acd5f37bd09372ef4687dfc763c3fc"
+      },
+      "phone": {
+        "file": "onset_phonefirst_320x180.png",
+        "sha256": "7331e5eb38a2beff29bfd0b51f8f4f013798184609f85888f9a470ba9e831019",
+        "method": "Lanczos exact 1/6 downsample from own full HD composition"
+      },
+      "sources": [
+        {
+          "tag": "onset_x",
+          "raw_mesh_sha256": "9e5a85cfcaa3a7b93be5fe54f519813f0596292fef739888ac8f005deca0bd23",
+          "source_raster_sha256": "03798d6b44aaaa369a07b073cd4db54555c8b2bbf337d3afcd3524d58a45753c",
+          "source_pixelmap_sha256": "bd4ed68b391d91f78ea92112f15307ed7991e754255c0d56a33bc334fc6b0006",
+          "source_size": [
+            680,
+            630
+          ],
+          "target_size": [
+            561,
+            520
+          ],
+          "xy": [
+            214,
+            410
+          ],
+          "source_visible_pixels": 206714,
+          "composition_visible_pixels": 140651,
+          "method": "isotropic nearest-neighbor"
+        },
+        {
+          "tag": "onset_z",
+          "raw_mesh_sha256": "e83c53d4635a22c39695da4ad2248462af03aebf40cebe0aca50ef5a2f1a2dc1",
+          "source_raster_sha256": "e9879daf0770463318fab535f265f15e673fd7d344caf7c90e46de58606b7920",
+          "source_pixelmap_sha256": "ace0f083df9ce06a4c6899dbedb8b1a788a71fc08d215fee1a0fbc89d5451d1c",
+          "source_size": [
+            680,
+            630
+          ],
+          "target_size": [
+            561,
+            520
+          ],
+          "xy": [
+            1144,
+            410
+          ],
+          "source_visible_pixels": 220804,
+          "composition_visible_pixels": 150205,
+          "method": "isotropic nearest-neighbor"
+        }
+      ],
+      "text_boxes": [
+        {
+          "text": "BETA 1.7.3  /  NATIVE VOXEL DATA  /  NOT GAMEPLAY",
+          "font_size": 49,
+          "box": [
+            54,
+            16,
+            1505,
+            66
+          ]
+        },
+        {
+          "text": "First sampled Y127: 4 blocks apart",
+          "font_size": 76,
+          "box": [
+            54,
+            82,
+            1547,
+            169
+          ]
+        },
+        {
+          "text": "Same seed: 987654321  \u2022  7 chunks per axis",
+          "font_size": 55,
+          "box": [
+            54,
+            177,
+            1431,
+            241
+          ]
+        },
+        {
+          "text": "+X  12,550,821",
+          "font_size": 68,
+          "box": [
+            202,
+            273,
+            789,
+            347
+          ]
+        },
+        {
+          "text": "172 ceiling columns",
+          "font_size": 52,
+          "box": [
+            204,
+            348,
+            786,
+            408
+          ]
+        },
+        {
+          "text": "+Z  12,550,825",
+          "font_size": 68,
+          "box": [
+            1133,
+            273,
+            1717,
+            347
+          ]
+        },
+        {
+          "text": "159 ceiling columns",
+          "font_size": 52,
+          "box": [
+            1134,
+            348,
+            1716,
+            408
+          ]
+        },
+        {
+          "text": "SOLID",
+          "font_size": 56,
+          "box": [
+            54,
+            961,
+            245,
+            1014
+          ]
+        },
+        {
+          "text": "WATER",
+          "font_size": 56,
+          "box": [
+            270,
+            961,
+            488,
+            1013
+          ]
+        },
+        {
+          "text": "LAVA",
+          "font_size": 56,
+          "box": [
+            520,
+            961,
+            679,
+            1013
+          ]
+        },
+        {
+          "text": "Sampled Y127 proxy; not universal onset",
+          "font_size": 49,
+          "box": [
+            735,
+            966,
+            1875,
+            1023
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "distant",
+      "full": {
+        "file": "distant_phonefirst_1920x1080.png",
+        "sha256": "ff2389c66c65a96594dad9b54ab39cebbfd70b9345f0776513ba784b41350b78"
+      },
+      "phone": {
+        "file": "distant_phonefirst_320x180.png",
+        "sha256": "ed3a1632206f6cf671c1b4be574f0de5d8105407a7939b5ccbfc95dafcefe1d5",
+        "method": "Lanczos exact 1/6 downsample from own full HD composition"
+      },
+      "sources": [
+        {
+          "tag": "far_tall_zoom",
+          "raw_mesh_sha256": "63b06a617740150d7d000521db3cbdde19c6500fe14508d2d55e4480779b0458",
+          "source_raster_sha256": "6ba561c53183a2b61c1efd28eac8504cd86c2cee3ab0ff01aee71509831d31e6",
+          "source_pixelmap_sha256": "e2e8d4554b6f646075cf13bab6b26399de17c458791edfa3c6417d31faf37439",
+          "source_size": [
+            350,
+            365
+          ],
+          "target_size": [
+            499,
+            520
+          ],
+          "xy": [
+            245,
+            410
+          ],
+          "source_visible_pixels": 60875,
+          "composition_visible_pixels": 123322,
+          "method": "isotropic nearest-neighbor"
+        },
+        {
+          "tag": "far_no_tall_zoom",
+          "raw_mesh_sha256": "4905bda8622edfa410a6093b86c03661b1e629d2127a03b54074397dc74a0557",
+          "source_raster_sha256": "14e3f61a009a6fc157f10f26a7f5d4c0081c9c2cc12bd57c32b9bbfd2bedf0e0",
+          "source_pixelmap_sha256": "5a7f81d6b28bd6085e696ac0a86254294a9dd58d5cb1a346b1461c562df11423",
+          "source_size": [
+            350,
+            365
+          ],
+          "target_size": [
+            499,
+            520
+          ],
+          "xy": [
+            1175,
+            410
+          ],
+          "source_visible_pixels": 48394,
+          "composition_visible_pixels": 98093,
+          "method": "isotropic nearest-neighbor"
+        }
+      ],
+      "text_boxes": [
+        {
+          "text": "BETA 1.7.3  /  NATIVE VOXEL DATA  /  NOT GAMEPLAY",
+          "font_size": 49,
+          "box": [
+            54,
+            16,
+            1505,
+            66
+          ]
+        },
+        {
+          "text": "440,000 blocks apart",
+          "font_size": 76,
+          "box": [
+            54,
+            82,
+            957,
+            169
+          ]
+        },
+        {
+          "text": "Same seed: 1  \u2022  +X axis  \u2022  top frame Y96\u2013127",
+          "font_size": 55,
+          "box": [
+            54,
+            177,
+            1509,
+            241
+          ]
+        },
+        {
+          "text": "+X 12,560,000",
+          "font_size": 68,
+          "box": [
+            214,
+            273,
+            777,
+            347
+          ]
+        },
+        {
+          "text": "Max Y127  \u2022  117 at Y127",
+          "font_size": 52,
+          "box": [
+            125,
+            348,
+            866,
+            398
+          ]
+        },
+        {
+          "text": "+X 13,000,000",
+          "font_size": 68,
+          "box": [
+            1144,
+            273,
+            1707,
+            347
+          ]
+        },
+        {
+          "text": "Max Y117  \u2022  0 at Y127",
+          "font_size": 52,
+          "box": [
+            1091,
+            348,
+            1760,
+            398
+          ]
+        },
+        {
+          "text": "SOLID",
+          "font_size": 56,
+          "box": [
+            54,
+            961,
+            245,
+            1014
+          ]
+        },
+        {
+          "text": "WATER",
+          "font_size": 56,
+          "box": [
+            270,
+            961,
+            488,
+            1013
+          ]
+        },
+        {
+          "text": "LAVA",
+          "font_size": 56,
+          "box": [
+            520,
+            961,
+            679,
+            1013
+          ]
+        },
+        {
+          "text": "Separate chunks; no interpolation",
+          "font_size": 49,
+          "box": [
+            735,
+            966,
+            1680,
+            1022
+          ]
+        }
+      ]
+    }
+  ]
+}

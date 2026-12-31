@@ -1,0 +1,45 @@
+{
+  "world_archive": "RECOVERED_30DEC/ASHEN_BETA_NEG1_FINITE_BOUNDARY_STAGED_SAVES_30DEC.zip",
+  "bytes": 353682,
+  "sha256": "2061b6f01d5bc04753133bf9c688f8dec1b2c36d72c2f0a32bd3aac200ca8228",
+  "exact_members": {
+    "ASHEN_BETA_NEG1_BOUNDARY_NEG_X/level.dat": "f683f3dd5ac03a117f6aa410c9294ea39d4c20b11c693543686c6658ccb328f0",
+    "ASHEN_BETA_NEG1_BOUNDARY_NEG_X/region/r.-1.-1.mcr": "d4e902fa59a15fdc582d9afaa447ff5cbb3edffdcf3863f5b7177560b0e91039",
+    "ASHEN_BETA_NEG1_BOUNDARY_NEG_X/region/r.-1.0.mcr": "bba206a0c30e17b0e4165983f48398be1dd4b0bd81554a1311b8d38987d97654",
+    "ASHEN_BETA_NEG1_BOUNDARY_NEG_X/region/r.-62500.-1.mcr": "3903dcc30ab99bbe3dc58ff180d0330416be6f81d7549339f6836609265d4932",
+    "ASHEN_BETA_NEG1_BOUNDARY_NEG_X/region/r.-62500.0.mcr": "46bad971758b5c4d452b36d1cb63f38f9bf90548e6a51c3f2641a76b0083811c",
+    "ASHEN_BETA_NEG1_BOUNDARY_NEG_X/region/r.-62501.-1.mcr": "df8fabb9bd864164e483129a93c29e1bdb726849e93c82e9aa0508ca7d277837",
+    "ASHEN_BETA_NEG1_BOUNDARY_NEG_X/region/r.-62501.0.mcr": "3f626715e064fc61019440834f64b857236f422fff8ae358f24f674966489037",
+    "ASHEN_BETA_NEG1_BOUNDARY_NEG_X/region/r.0.0.mcr": "d31c56dd3fd9f4f0a370e7cd0ff78e9318ac33c6babbdf1a527a75a5fbb7b321",
+    "ASHEN_BETA_NEG1_BOUNDARY_NEG_X/session.lock": "7f9ffbc167bf554b5dd229f7dc87380f7d5ef7b058e91adf4d0b1e0e35a22caf",
+    "ASHEN_BETA_NEG1_BOUNDARY_POS_X/level.dat": "65c3575163da182111f7d6872686161f79be7454eec04df1d98f0518959f8c38",
+    "ASHEN_BETA_NEG1_BOUNDARY_POS_X/region/r.-1.0.mcr": "e44af2cfc236c2d3aa77ac66f539e27de92d12f212df91c4bf9ba1f62e4fd048",
+    "ASHEN_BETA_NEG1_BOUNDARY_POS_X/region/r.0.0.mcr": "71fce6b68f75261844830401b6a36ef5ae606a23ee1c465f84ccb6c7067e6be8",
+    "ASHEN_BETA_NEG1_BOUNDARY_POS_X/region/r.62499.-1.mcr": "662c90eee16f675ae7f56e21f8396e8d718591001256fbd8e4750bbd586d6cb0",
+    "ASHEN_BETA_NEG1_BOUNDARY_POS_X/region/r.62499.0.mcr": "7eec46a421f29a677c4476380cfd138f2068c11dfa2d810de785f3c57def47fc",
+    "ASHEN_BETA_NEG1_BOUNDARY_POS_X/region/r.62500.-1.mcr": "3dd135c3e20cbb5848eaec192d4393e2062003a5628862050b461297ac5f7a1d",
+    "ASHEN_BETA_NEG1_BOUNDARY_POS_X/region/r.62500.0.mcr": "5c1c9682caf1d7aefeb1b06950b1e1d7688d315608129eeb01b1e309ce09483c",
+    "ASHEN_BETA_NEG1_BOUNDARY_POS_X/session.lock": "44ce9db3c0120f3b3e5f83bb2def159c43b2a2c1d0f7ceec5e304d647fae497d"
+  },
+  "cold_native_readback_identical": true,
+  "cold_independent_receipt_identical": true,
+  "cold_material_registry_identical": true,
+  "cold_reverse_native_raw_replay_exact_5": {
+    "-1_-1999999_0.bin": "06d2da2588125af30ed63e2f10df933a93e2b075194a60e543aaea9ef38f9d1c",
+    "-1_-2000000_0.bin": "b1671ef3bf039ce5c0d26914b13c542a756ed2c6c2d759bf440050afd0bd68e2",
+    "-1_-2000001_0.bin": "6c79d7f3c0db53057a602308d8334675f73bbfa34c3b142b4002b0dca9157893",
+    "-1_1999999_0.bin": "fe5f3a5e743a02fda7b275550cf183773a373b662e02200e6daae3768a294dd6",
+    "-1_2000000_0.bin": "5e850dfab3bf30ec97b28be03151c728daaeed6eeb85b243cdd410b8d8613456"
+  },
+  "raw_replay_log_sha256": "1571c3e6ee51704d2566dc506391c395f7ade9efd3267c909c114f8dcac68ea4",
+  "frozen_world_files_unchanged": true,
+  "native_official_client_sha256": "af1fa04b8006d3ef78c7e24f8de4aa56f439a74d7f314827529062d5bab6db4c",
+  "native_read_log_sha256": "eeaa40cf1d44e985175dd9dd7d1fa473e0850bcdfeea81d83c32a991aed848bf",
+  "primary_receipt_sha256": "a6891705b433546b316a36e49cce0d2fd05a355460d5a833d44902f3c1e2dc5f",
+  "exact_prior_source_lookup_hashes": {
+    "prior/ExpandedBetaGeneratorProbe.java": "ab754635c94b6c55d2a9156d27b374d0f7fd34b6d4d56b1bf132f4c005c368d2",
+    "prior/NATIVE_BETA_EXPANDED_GRID_RECEIPT.json": "1bb260a63bfff1b75a79618dda9450e357dc9759ca4547ccecb2be82db05b80d",
+    "prior/ROOT_BETA_FINITE_LOOKUP_DOMAIN_RECEIPT.json": "4f603f504349f0cf845ea06e330a3dbb5c7d3502fa6d93d67a11bc70f332ded6"
+  },
+  "previous_first_film_saves_not_modified_or_replaced": true
+}

@@ -1,0 +1,87 @@
+{
+  "scope": "Optional stock native Beta finite normal lookup boundary stage, no real player/client/visibility/travel/FPS; raw chunk provider may generate outside normal lookup domain, no Player metadata outside",
+  "source_receipt_sha256": "1bb260a63bfff1b75a79618dda9450e357dc9759ca4547ccecb2be82db05b80d",
+  "selection_scores": [
+    {
+      "seed": 0,
+      "positive_last_raw_safe_candidates": 157,
+      "negative_inner_raw_safe_candidates": 96,
+      "minimum": 96
+    },
+    {
+      "seed": 1,
+      "positive_last_raw_safe_candidates": 0,
+      "negative_inner_raw_safe_candidates": 256,
+      "minimum": 0
+    },
+    {
+      "seed": -1,
+      "positive_last_raw_safe_candidates": 237,
+      "negative_inner_raw_safe_candidates": 236,
+      "minimum": 236
+    },
+    {
+      "seed": 20261230,
+      "positive_last_raw_safe_candidates": 5,
+      "negative_inner_raw_safe_candidates": 16,
+      "minimum": 5
+    },
+    {
+      "seed": 987654321,
+      "positive_last_raw_safe_candidates": 160,
+      "negative_inner_raw_safe_candidates": 0,
+      "minimum": 0
+    },
+    {
+      "seed": -987654321,
+      "positive_last_raw_safe_candidates": 233,
+      "negative_inner_raw_safe_candidates": 40,
+      "minimum": 40
+    },
+    {
+      "seed": 2147483647,
+      "positive_last_raw_safe_candidates": 31,
+      "negative_inner_raw_safe_candidates": 84,
+      "minimum": 31
+    },
+    {
+      "seed": -2147483648,
+      "positive_last_raw_safe_candidates": 30,
+      "negative_inner_raw_safe_candidates": 32,
+      "minimum": 30
+    }
+  ],
+  "selected_seed": -1,
+  "selection_rule": "robust matched seed maximum minimum of prior raw top stable nonfluid ID1/2/3 y<=124 candidate counts in positive last chunk1999999 and negative inner chunk-1999999; not representative or chosen from actual camera",
+  "edge_chunks": [
+    1999999,
+    -2000000
+  ],
+  "raw_chunks": [
+    [
+      1999999,
+      0
+    ],
+    [
+      -1999999,
+      0
+    ],
+    [
+      -2000000,
+      0
+    ],
+    [
+      2000000,
+      0
+    ],
+    [
+      -2000001,
+      0
+    ]
+  ],
+  "native_candidate_order": "all actual populated edge chunk positions with explicit four-block inward buffer from last valid X, rank nearest to boundary then |z-8| then z; actual top ID1/2/3 and y<=124 and inert native body/support/air; no fallback after exhaustive failure",
+  "buffer": "positive last valid31999999, candidate max31999995; negative first valid-32000000, candidate min-31999996; actual center at least4.5 blocks from excluded domain, not guarantee travel safety",
+  "actual_stage": "bounded 7x7 stock provider around edge chunk; some out-of-range raw chunks may be stock population dependencies, record exact persisted coords, never stage metadata there; no normal lookup outside accepted X",
+  "normal_accessor_queries": "full128 Y vector at last valid X and first excluded X at chosen Z, compare actual direct stock provider chunk vectors inside/outside, verify outside lookup zero and no provider cache change, extreme Y guards. Source finite fd.a not formation endpoint",
+  "pose": "native inert serialization metadata only, +X yaw-90/-X yaw90, pitch0, no registered player entity"
+}

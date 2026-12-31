@@ -1,0 +1,120 @@
+{
+  "scope": "Fresh source+derived arrays archive extraction, original source rebuilt from frozen native raw parent arrays, independent topology/pixel/depth audit rerun. All derived mesh arrays, pixel maps, raster images, final images and both receipts byte-identical. No gameplay/capture.",
+  "archive_sha256": "6b936c83ab5c3bd81d19c35c9003d57a77eb05ebeec3fac8910ef4b16a8f2cdb",
+  "native_parent_receipt_sha256": "1bb260a63bfff1b75a79618dda9450e357dc9759ca4547ccecb2be82db05b80d",
+  "regenerated_files_identical": 22,
+  "regenerated_bytes_identical": 3678790,
+  "all_identical": true,
+  "files": [
+    {
+      "name": "GEOMETRY_BUILD_RECEIPT.json",
+      "sha256": "97b2c35dcafbe0114e918168ba76e2d00da606ca78a3987365a5864df455d84f",
+      "bytes": 15773
+    },
+    {
+      "name": "GEOMETRY_INDEPENDENT_VERIFICATION_RECEIPT.json",
+      "sha256": "a8348c9379ba3b7cf2c1160dbff6936c74a3866c4c64eff6588419b0e96bc324",
+      "bytes": 5033
+    },
+    {
+      "name": "distant_1920x1080.png",
+      "sha256": "46992e5960cc995c855fac0ed0713dcce44b3fbf6774e2c985ab791d19128ef7",
+      "bytes": 75869
+    },
+    {
+      "name": "distant_320x180.png",
+      "sha256": "4b2ed7b30c15f06f78b87fed598099cf9616ffa458a6126880ec1bc9f44b8dfb",
+      "bytes": 28240
+    },
+    {
+      "name": "far_no_tall_data.npz",
+      "sha256": "4905bda8622edfa410a6093b86c03661b1e629d2127a03b54074397dc74a0557",
+      "bytes": 113723
+    },
+    {
+      "name": "far_no_tall_pixelmap.npz",
+      "sha256": "e03c178a5e5cbbb6918e1a8440aa2531be6515fc96d7235c23a5d9735f319c27",
+      "bytes": 202579
+    },
+    {
+      "name": "far_no_tall_raster.png",
+      "sha256": "f59a9a28a20fbc32751d809c97035c47ef9caf49939cca78f2e83cc7a257ab5a",
+      "bytes": 4484
+    },
+    {
+      "name": "far_no_tall_zoom_pixelmap.npz",
+      "sha256": "5a7f81d6b28bd6085e696ac0a86254294a9dd58d5cb1a346b1461c562df11423",
+      "bytes": 152753
+    },
+    {
+      "name": "far_no_tall_zoom_raster.png",
+      "sha256": "14e3f61a009a6fc157f10f26a7f5d4c0081c9c2cc12bd57c32b9bbfd2bedf0e0",
+      "bytes": 2249
+    },
+    {
+      "name": "far_tall_data.npz",
+      "sha256": "63b06a617740150d7d000521db3cbdde19c6500fe14508d2d55e4480779b0458",
+      "bytes": 123659
+    },
+    {
+      "name": "far_tall_pixelmap.npz",
+      "sha256": "79b5c62eefaff919e5a32a75d1a6e502134fba6bf9e164587980d3e36056412e",
+      "bytes": 216564
+    },
+    {
+      "name": "far_tall_raster.png",
+      "sha256": "03b625f1de745ae2c2d28959dbcd6af6bbb080a34c2496894360d75b1f87132d",
+      "bytes": 5052
+    },
+    {
+      "name": "far_tall_zoom_pixelmap.npz",
+      "sha256": "e2e8d4554b6f646075cf13bab6b26399de17c458791edfa3c6417d31faf37439",
+      "bytes": 200398
+    },
+    {
+      "name": "far_tall_zoom_raster.png",
+      "sha256": "6ba561c53183a2b61c1efd28eac8504cd86c2cee3ab0ff01aee71509831d31e6",
+      "bytes": 3311
+    },
+    {
+      "name": "onset_1920x1080.png",
+      "sha256": "26583399ae1883d175514e5ddb331b108304afefa532d67c1c977edb78f7121c",
+      "bytes": 73250
+    },
+    {
+      "name": "onset_320x180.png",
+      "sha256": "8a373b95b1aae28f532519348922aacd650dbda4cee4be118e8af76f2c47cbfc",
+      "bytes": 30045
+    },
+    {
+      "name": "onset_x_data.npz",
+      "sha256": "9e5a85cfcaa3a7b93be5fe54f519813f0596292fef739888ac8f005deca0bd23",
+      "bytes": 389985
+    },
+    {
+      "name": "onset_x_pixelmap.npz",
+      "sha256": "bd4ed68b391d91f78ea92112f15307ed7991e754255c0d56a33bc334fc6b0006",
+      "bytes": 758873
+    },
+    {
+      "name": "onset_x_raster.png",
+      "sha256": "03798d6b44aaaa369a07b073cd4db54555c8b2bbf337d3afcd3524d58a45753c",
+      "bytes": 6913
+    },
+    {
+      "name": "onset_z_data.npz",
+      "sha256": "e83c53d4635a22c39695da4ad2248462af03aebf40cebe0aca50ef5a2f1a2dc1",
+      "bytes": 438801
+    },
+    {
+      "name": "onset_z_pixelmap.npz",
+      "sha256": "ace0f083df9ce06a4c6899dbedb8b1a788a71fc08d215fee1a0fbc89d5451d1c",
+      "bytes": 821680
+    },
+    {
+      "name": "onset_z_raster.png",
+      "sha256": "e9879daf0770463318fab535f265f15e673fd7d344caf7c90e46de58606b7920",
+      "bytes": 9556
+    }
+  ]
+}
