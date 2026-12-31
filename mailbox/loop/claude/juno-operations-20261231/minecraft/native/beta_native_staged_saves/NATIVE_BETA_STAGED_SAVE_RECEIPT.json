@@ -1,0 +1,3379 @@
+{
+  "scope": "Actual native Beta 1.7.3 McRegion save manager/world generator/stock save + direct native disk readback on fresh copies; no game/client/login/traversal. Native synthetic Player metadata only, authored stage, not real account. Source initial ordinary leafy position held, explicit nearest safe ordinary fallback in same chunk. Near exact chosen coordinate retained. Bytewise independent NBT region arrays compared to native pre-save/source hashes and native direct disk readback. lm.o ephemeral flag not serialized; actual TerrainPopulated from lm.n verified. No final loaded world/renderer/visual/performance proof.",
+  "official_client_sha256": "af1fa04b8006d3ef78c7e24f8de4aa56f439a74d7f314827529062d5bab6db4c",
+  "source_sha256": "f0cd1aed4da32f66342814511ce22c0a738b00f144417c818c22725bb5d4e35d",
+  "verifier_sha256": "b17c8fe1ede1437bc6274f41d84e7ff0dd0f7111b8019f245c9e95ab33560254",
+  "plans": {
+    "PLAN.json": "53250e2f878488e8689974773e24e7bd9d7a302eb282dc9358b8f4a3033af2f8",
+    "PLAN_V2.json": "e068320175bc7a7aaa194e25deb0605cc487318f817ba2d32a2ffa556c7487bf"
+  },
+  "build_logs": {
+    "initial_hold.log": "0e292c8e614605c02663304ad19ae607f23ed589aa0a689b178b98e1db3bb7e2",
+    "build_v2.log": "174cdcbbd1e050e4b20ee5b6ebc1e102f06d5e7c87419b0f994c8438f369a614",
+    "readback_initial_hold.log": "401e89b7ca3b7a90e47a243397caeef8e96c87c350795849f24097b396c199fa",
+    "readback_v2_corrected.log": "96e2c4fc345260de9878b72eb20e1fb0c6f044cf88b4f2f01d078fa055de85ec"
+  },
+  "worlds": [
+    {
+      "world": "ASHEN_BETA42_ORDINARY_STAGED",
+      "seed": 42,
+      "spawn": [
+        8,
+        68,
+        10
+      ],
+      "native_player_pos": [
+        8.5,
+        70.62000000476837,
+        10.5
+      ],
+      "native_rotation": [
+        -90.0,
+        0.0
+      ],
+      "native_feet_y": 69.0,
+      "native_head_y": 70.79999995231628,
+      "native_ground_id": 2,
+      "player_tag_is_synthetic_inert_native_stage_record": true,
+      "player_tag_keys": [
+        "Air",
+        "AttackTime",
+        "DeathTime",
+        "Dimension",
+        "FallDistance",
+        "Fire",
+        "Health",
+        "HurtTime",
+        "Inventory",
+        "Motion",
+        "OnGround",
+        "Pos",
+        "Rotation",
+        "SleepTimer",
+        "Sleeping"
+      ],
+      "world_time": 6000,
+      "save_version": 19132,
+      "persisted_chunk_count": 69,
+      "terrain_populated_chunk_count": 40,
+      "all_49_requested_stage_halo_chunks_saved": true,
+      "region_files": 4,
+      "chunks": [
+        {
+          "cx": -4,
+          "cz": -1,
+          "region": "r.-1.-1.mcr",
+          "sector_start": 2,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "8f7a471349fcaf099035ea15bd7078a3163e1e0b06f62d478bdd433192e35296",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "c36288784dcfeaf57a021d196d48963c7e2f05025898efd96217546863a68034",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "6b3aa58838947d1fbed890e519e2c30c596a69120f54b93511eb4a7a9d40d107",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "7e9e24a98d84d1f6e3dc7d55e5a0e833decc809911193eb86cd5a680c94258aa"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": -4,
+          "cz": 0,
+          "region": "r.-1.0.mcr",
+          "sector_start": 4,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "32b5f35f75bc9c16002b066e7f5a245c1d243500e4b21efa65ff4dde0b7158b8",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "0a30ae52a0307bafa6545572d619d64e1ec9641e3352f8ae116258a44ab8174c",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "7df0b1bb19ffa3fa950d68cd6d4db0870a66b2ce0790d682fac5e82c424016ab",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "7bec4e41ed6efa8a42374f37b2b5f0dfebe5af4b81d7dfa60ab3f0838127e208"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": -4,
+          "cz": 1,
+          "region": "r.-1.0.mcr",
+          "sector_start": 3,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "0b5a811c197682efdb08b9e48827cddb5b2fec9e03ac6b75f2cd5647149a645c",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "a53522cc0433bfa1273d84b8c8add1fa05e17fa75c7733ba49f7dc26d979b6a9",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "0b7e158034a53c52bc212c6dfa2078e8b8131a055c141ad7d223c907ddd495e3",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "7bec4e41ed6efa8a42374f37b2b5f0dfebe5af4b81d7dfa60ab3f0838127e208"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": -3,
+          "cz": -3,
+          "region": "r.-1.-1.mcr",
+          "sector_start": 3,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "f302e1283da9c0bbeb68cebd78c4577bf6df6d1655165d0755425032da56c320",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "498e66d08e904c3fae861453149077cc275e210e763edffbae0aa3e8142fcd22",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "0142fe0d4a539cbd546ad838e47b637e80ab407a96cd280320e9c74adf8415fb",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "1c46c395afdb96cdd0212b01d377d462c3244acd3be40dd2a9349d84badd9fff"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": -3,
+          "cz": -2,
+          "region": "r.-1.-1.mcr",
+          "sector_start": 4,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "e2a33f6669b8ed25cf8a970fb8413f6f716dcb40b99e4c106e3eacc49979b9db",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "af9fff180aeaf339265dc6a3c5058f77c50ea59274001e1a22c917ab192b22a8",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "cb48afcc7b48a88db623aa35a9af9249ea072313a2403bb3f93c486ec1c56e67",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "2c3605e556d7345d0c6eff7623277a86e7ce52d917ffce927bf8bbd6709ae235"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": -3,
+          "cz": -1,
+          "region": "r.-1.-1.mcr",
+          "sector_start": 5,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "bc292fbfe5d8a43ee9019f7bd9c9e6a82734ca5a1821eb7eef863baf01bcccd5",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "d0e67c0e837f73155db6aa86e8c35e03ef44f496331f496e38745cdd280c3c3d",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "daae6fee7952cddc42f6154d5a5b4aec10e28a8572ed6fa7f32f0a7127daa28c",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "6c0e43044ac05090d1a4433a9d0964fdb26ac8e4583ea74beca051b7ad634939"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": -3,
+          "cz": 0,
+          "region": "r.-1.0.mcr",
+          "sector_start": 13,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "5fc5a12e9a317d636940b9857a5c2034ffccfa339eb834fde965be67a0ee5d66",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "98e31832b2a79739d9df0e6371bd0f52fb2b9abbc094a5316742952d98c2fe70",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "f0f2c64c8bcd396d54d1adec6503e6f2663793073f1eec47886b0af220afed12",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "7bec4e41ed6efa8a42374f37b2b5f0dfebe5af4b81d7dfa60ab3f0838127e208"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": -3,
+          "cz": 1,
+          "region": "r.-1.0.mcr",
+          "sector_start": 10,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "4511a7c018f3f595bd5aa35708ad9a6d96ad7cc7eb31a3b9187f929373b1c685",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "fdf5b58e8bd26f3e1412b5ee83ea9c795b0ec268b8b47ab1540ac8a4fc3dc6fd",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "ec66d31bb45bd438a39e74f3f92a90dd033186c7b9c1601bd3cc2793a883fc58",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "7bec4e41ed6efa8a42374f37b2b5f0dfebe5af4b81d7dfa60ab3f0838127e208"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": -3,
+          "cz": 2,
+          "region": "r.-1.0.mcr",
+          "sector_start": 9,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "2f29713c8e32395dd6e96b19b91dbd099ccf4f070052efbf8a171becb1926f3c",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "7274e2c3af3b262c74a78db56ea71fa04c0634286ac7a4505fab3ac637dbc227",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "fe573b4723e395bea960a2da58b8ed180c5741f39b356de4065e34ccc11f8002",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "7bec4e41ed6efa8a42374f37b2b5f0dfebe5af4b81d7dfa60ab3f0838127e208"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": -3,
+          "cz": 3,
+          "region": "r.-1.0.mcr",
+          "sector_start": 14,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "689526440e1f5df738311a7f8d0670cc2626896adad295b1cf7fb27ad1521454",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "50e91752b54b1e1768458fe080e2a0959c5614bbae48b950c1bc1c7e844a5508",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "fe573b4723e395bea960a2da58b8ed180c5741f39b356de4065e34ccc11f8002",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "7bec4e41ed6efa8a42374f37b2b5f0dfebe5af4b81d7dfa60ab3f0838127e208"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": -3,
+          "cz": 4,
+          "region": "r.-1.0.mcr",
+          "sector_start": 7,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "a51f4402a053d74484dd870045b4ceb767d54394b58e5574639dcdb2fe416804",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "f879514e27dbd7be633f4fa6c53216b4a15749f72edf115f9f145e08099699fb",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "fe573b4723e395bea960a2da58b8ed180c5741f39b356de4065e34ccc11f8002",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "7bec4e41ed6efa8a42374f37b2b5f0dfebe5af4b81d7dfa60ab3f0838127e208"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": -3,
+          "cz": 5,
+          "region": "r.-1.0.mcr",
+          "sector_start": 8,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "32530087db6725d5724fdf143cc779587188bc976fa8ebe571d280c3b701e9c4",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "874158e839cd004b8ad56bc475e194aa1ceb04b0637d1ae9af7e9d799ca126b1",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "fe573b4723e395bea960a2da58b8ed180c5741f39b356de4065e34ccc11f8002",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "7bec4e41ed6efa8a42374f37b2b5f0dfebe5af4b81d7dfa60ab3f0838127e208"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": -2,
+          "cz": -3,
+          "region": "r.-1.-1.mcr",
+          "sector_start": 6,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "eaf086127802b3133c848f2a9792761d9ff26d3b77f70cf594680e9ca4fde204",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "9f6cf2bd18974fc7d61bd1c222b79199a9bc6961844961f50dafbf08442750a3",
+            "Data": "3abd8db7232e8762222d90349791328311d97223502cf5fadb07d0bb9f0ec68b",
+            "SkyLight": "487c2f930959392499cb73b8e6985030a24dfb167a6a428b4852cdaeb8938acd",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "6097c7c52eb25de384ca77c9ed604237e70d9d80edab0f3610b42c80b2657f9b"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": -2,
+          "cz": -2,
+          "region": "r.-1.-1.mcr",
+          "sector_start": 7,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "3529338cd1e9c2a087fe95c1f60bd18ee3252979032aa072c1e75011c8fc7c47",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "d3aa12043d64eaed30e1f7d51839157999680cbc160ecab2155404067cb491ff",
+            "Data": "ab1fb51ff6748a29d7ee93f9bea74c06b829a9fcc7a3eb5ddb1358fe9dfd1ee2",
+            "SkyLight": "903b67ef93e034ad282b13f591f3e409791638a683bfff5b360c7dd755424eab",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "22d288867e3454ede2d6fd5c17f8cb6062230a87994a2302c38cd0b385682805"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": -2,
+          "cz": -1,
+          "region": "r.-1.-1.mcr",
+          "sector_start": 8,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "4862249a192d14ab4455bb8abadde37ed5ea5fc84ed01187cc386ac225a894b4",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "e7276b120c9ffa814f4c3304d88f64bd0619157b592e352d52e1b0c76d96f0ff",
+            "Data": "549ddd422bc83ee53c1db3c16ae989d1b1360fbbc29cebfd6564cab045bddb55",
+            "SkyLight": "228b0b27103acde52a476e3b378ec434461782305ca4ec8aa3c0f81a6772179e",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "d341c194cffd0acfa5a0bcf5e506ae9c70d3652e16957e71a7ccefbec1cb475e"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": -2,
+          "cz": 0,
+          "region": "r.-1.0.mcr",
+          "sector_start": 15,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "e69905e6fa48c506b6d84a223766239d39fe454aa0d1772a8903691b204319e0",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "c219a1d0aa77cdaf61e098d32532c3c5ef5ec6069a10700cbd2986baf1104b4a",
+            "Data": "689216697fb3ff2166179e9edc81d4a1ac444069790ec5fab942dd5c82674a48",
+            "SkyLight": "a24c978ecda6ab4d25ed0e3c698651b3cccfb41b184a02f700ddf97ef8ba9a86",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "279d0bf9b4b01924093dc914a140a5de823d5c1b2b64103a4dc7affa1526be91"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": -2,
+          "cz": 1,
+          "region": "r.-1.0.mcr",
+          "sector_start": 16,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "1ffe4fbd49229e1ae51929fbb60c1a5b0dcef856aab5dce1e4e63c01f1d3846d",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "f700b88c8e0c380b603600814d0754b08cc114ccd2d693873c1ef689bf6fb3e5",
+            "Data": "59891a2431dafe994bd24aa2265460422791c862d6f9596eb0e401047a9cce7f",
+            "SkyLight": "d40fcb31208ab4f34b2af4e3dae6e50a9f766a9ef7df7342e29fb80723bcb705",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "607cf120c58136c56717ce7f92843ad006b6edf35173fc41982ad69626895228"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": -2,
+          "cz": 2,
+          "region": "r.-1.0.mcr",
+          "sector_start": 11,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "d22919b15c30593eab3ac3a16ae2972d4535bbe9df704a07bf2f8a2b14c7ba71",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "ae1720d5b2423c154d14a5b7b0199fa9221789082a31f180ff5158d32a5b2862",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "b7298dedb2bc6ecf638df3c37ff089f77db33e6dbcd048adab3cfaf35c3d0fb5",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "1cfe1c41c0fd4e951069004e7de30be020d7a8437efcf06f1816660c625d9479"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": -2,
+          "cz": 3,
+          "region": "r.-1.0.mcr",
+          "sector_start": 6,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "a0cf0b4ea913befd7d14e2f1284332356028934dc12c12001197358fe12f5c07",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "3aa6f840a82fb30f1bc2f47e2cc03a9d9d0274e47cd7f1a8f5e3b11357d82770",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "afd0224ceee83b965ec991a6ce438d2bed4449361de881d9e0cc758ae4da2414",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "7bec4e41ed6efa8a42374f37b2b5f0dfebe5af4b81d7dfa60ab3f0838127e208"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": -1,
+          "cz": -3,
+          "region": "r.-1.-1.mcr",
+          "sector_start": 9,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "b067acbf181c0220007714d34b3deaaad5cd7a88208384cb0f8a28846eddf2e4",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "0033160e9d60df8f039634176529a16043e842bfae11eb43e146796e19be5ec9",
+            "Data": "26acc95de0c7f807d32123bb7df6338a70ce15157943d80a037c33c2b095f6c4",
+            "SkyLight": "3b71a6f29c129d510d513a14f244c3ee868264a1702c2a374907dd2cbb49d105",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "606d32f15ecfac87b43e8f59a488d83f8e84e0633c3498385f1d00729575caa7"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": -1,
+          "cz": -2,
+          "region": "r.-1.-1.mcr",
+          "sector_start": 10,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "fe515054f6472830e49ee2b32668439ea0229cb0ce20e4f70d30719eb8667776",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "ef4e324396719a65241c8103d0ebd803caa892713c532ad70a40959e8e5bde20",
+            "Data": "61acc6ce2eed394b0fdc9e4fcdbfb27e7d80f4ee0f94eaee2f7f763dc1042d68",
+            "SkyLight": "4af3cc7bf94229c6521e5eb9e35122efbf01430cefcfbc6132d0acac2d13ab5e",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "e54ec8dd35b8e3e0868521ffc0b3e405d857075560701b5250214d6dadfadfbb"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": -1,
+          "cz": -1,
+          "region": "r.-1.-1.mcr",
+          "sector_start": 11,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "986ab1af2d4ebe4609a6b1aab78137f140a3f22a2f37609706b07bed52ccaee3",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "80c91d0b5b1c48f5273b29e1302a79ea95e77928e768aa280e8150c5d4b72660",
+            "Data": "c381645b8b9283e6bd7cb290783a260da713724c6b4459dd75f6778e695bb462",
+            "SkyLight": "345224a78bf6dd1db3b9ffd8079e673a068ebc52d37681d7094ada626938a95a",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "5c32f3fc5e587e6192e5b117882edca9d9024ad43baf3e3e4c7a00a2d74edb48"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": -1,
+          "cz": 0,
+          "region": "r.-1.0.mcr",
+          "sector_start": 12,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "4a63129f9aee2d747b89aafbc48a8152779049696fc8ae46ae4a715fed899e30",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "72a2ea227d9f9a884e772191d2f0114e7b31ed19e2f5d0fcc493b09a04cb9a5e",
+            "Data": "e167567dcacbd40c794d33d0f7adb24092733c7df73c2208c41181371f8cd58a",
+            "SkyLight": "58d5086e107e323183c922280ec0d8052cf7043db707dac0092635bb23abd571",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "c219d2a447e237134b4222cab15331ac7537479be099e003496545dc87cf87f9"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": -1,
+          "cz": 1,
+          "region": "r.-1.0.mcr",
+          "sector_start": 5,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "7a1cdb03c55a483a6e493c703409dc4b2ca9675f42c3aa57aecfef9624f393ad",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "aefe7f27914ff6dd137712904f28276da96883586727db7e0c81789dddb6c8d9",
+            "Data": "361b7e25505bc9c78136e03ea492ed39b5cb791092d55814935132ca8811ae27",
+            "SkyLight": "5ff2b153f7007f0b846eaca8b8c4af27c52ea2a73646d0982d48a67544f3cd22",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "5135d50fff922803c95cb3cdeec839585d2633137825f15ad3dd8df5cab66a1a"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": -1,
+          "cz": 2,
+          "region": "r.-1.0.mcr",
+          "sector_start": 2,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "d0dc50039e351d6be10e1b420229497cfc152f7db93570aed22451ddc27db252",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "cf21fcb96a50775c08cd0dd34b93be280dcf2c039c89c2e5f4c486c219a9635a",
+            "Data": "caeeeb47f1373765bd7a9e035e5f21505d77c54d8ae4caae4b14ea32011c56f9",
+            "SkyLight": "040229c0c98032ee6ac1d5dddfb96517f2b8dffa8e4f7b45a543c54d2f3c16a4",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "b15cfe1c24a99045b7d0426a3a15242d612295c221b8384eb713688369fe15e7"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": -1,
+          "cz": 3,
+          "region": "r.-1.0.mcr",
+          "sector_start": 17,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "e1ec289550b7bd555433c44b7d9435cf966c5bcd4b942b6a0f202cadd03fc0b2",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "be71cee1409f7ac911321ab6fdac117be1327f60e0c27c63887a9629f05eb970",
+            "Data": "0091f4b0b54f8f93b5a9b4153ed4c06fcab059af50ec180a117306a0a1204edb",
+            "SkyLight": "108ef7da514d115b3c0f1a577c64a96d1b50908807ce59b7eb09941581af5ff7",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "ec3cca40b7dda91e4ef889c7b0a17f9bcaa1506e490dbcd4528fbedf44c7c3bf"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 0,
+          "cz": -3,
+          "region": "r.0.-1.mcr",
+          "sector_start": 4,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "89196da796224b88c3bd8c44e13061e205ec570f9dfd0e484d506def0062b02b",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "9743cd0880aec3f42bbd817639ce1b0918bf16231e4ff5bc49bf7d04cc28f817",
+            "Data": "993fff8babd4dfb0f82568684e670c2dc2a33093b9dda38baf2b65f1410536c3",
+            "SkyLight": "8109762862cbaea88fde4e0819bd27b341423ae87af5108fdcbed17db451c52b",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "748302177378facce4bd5017b0c461aa6e7235c0ad43925b12dc9261af89aa51"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 0,
+          "cz": -2,
+          "region": "r.0.-1.mcr",
+          "sector_start": 5,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "b8d63a2cd2bdb0319af6d83bf236113b875976e207c2d5e6905064dd69336239",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "62ab67b178bcedec1a66c06c2faf5e2f70c56be84d631c04df75464ae0e618ac",
+            "Data": "798d85364714a3fb79c07affbdf22cd99ccf2d15c7875675e48eac4b3962619d",
+            "SkyLight": "4eb6d2b84226088e5a2c5212f8cab806c07a5668e2393caeeb8575c4c49f3bce",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "76b32ed4e8c5c62d83be287d36cfcf7a27b3d5cf785f7b8f9172c8bafefeb1e1"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 0,
+          "cz": -1,
+          "region": "r.0.-1.mcr",
+          "sector_start": 6,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "6e563e8e4fceb0c481ad28fd78a37f61fcc1db18d9400cb707a0c1ed4a3344d9",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "7bced354939e4c19b2f4f6401994536b3ab639f1c51bd8e2fec48a8a3fda967a",
+            "Data": "e41d5b070d30f66e816053f81bb564222bdc5501919e8ac7ff2b774ce7be2102",
+            "SkyLight": "302ab8513c8e1398ab91d3e82fc6537ba8c0a2a87448c9b5d7b981ace48a9733",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "041108a61a0e92d0236be66f2347f5691f9ed583863fb03f72d2ad8f7ac63bf1"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 0,
+          "cz": 0,
+          "region": "r.0.0.mcr",
+          "sector_start": 2,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "6311c701df5d22ef0fc782c04a13e743fe13a60b8ca5f86b7cec39a2b75933ec",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "cbe9cb82f092c8616c4411f9bd955c45fe53cbddbee9cff7691ea38abea33867",
+            "Data": "f3a134db736817b0df5147bf9adf05cd74fe4100cca65eba829d38edc972c597",
+            "SkyLight": "80bd6ad4fe360935a2f90d1139f0bde54437f2f724d43a89dde78263db0f6bf1",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "86a05d852fa371280729973a5cee329260186623f74a4efcf95afec253f9a5b9"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 0,
+          "cz": 1,
+          "region": "r.0.0.mcr",
+          "sector_start": 23,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "f3b9bc31093e774e37e48d1b9f4d043477701a98273fa1dfdb2b76bf4529943a",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "b0b34a76267a1afdd6094112076a0f72334986424848a2706360be8bad3589c0",
+            "Data": "3a73e95207bc96a7c1b9140ccfaeaa60bd6ecf0dd942a43fe4555ad379a17b6a",
+            "SkyLight": "332cd844346e298ec7e2e75f60ad253ad59dadf3438e17e08b971fbd75875b46",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "191f8941f1ae5aabba940970e9194dac9cf116e42170574c70588542837095d9"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 0,
+          "cz": 2,
+          "region": "r.0.0.mcr",
+          "sector_start": 22,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "ccde5ae2e656aa34ab6bf13935150e1143fbaaabe96aa64ee3c02c06f10eb46f",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "aaed9294a2e3b40aa5bcc769d28846f33e8e83739d3e18d54bfaf9ac39dba78a",
+            "Data": "f334a15e26838428af85857556adcd442620b75ce6223022e9bb317e43a5a8ac",
+            "SkyLight": "764db974b96bd440907c6096df5a7b67af06d293985295a561412c1ef787d127",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "7dff967c109e1c63c833e3e6cbb0921cdbd963575ccb002fbb9c498d7a84232c"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 0,
+          "cz": 3,
+          "region": "r.0.0.mcr",
+          "sector_start": 17,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "561eb23f7b1bd8fc1ec3324b7ae608c27f35f7ed397e389189bd45785bfa1629",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "2d36624cb2893c162c4e1aeab3175ae14ea162e5bccafe1074b292b3612beecd",
+            "Data": "2fc016c9326c5c9533ece0d31ebc78513d2be9d6d9e42196b4e2614f6a01b201",
+            "SkyLight": "af0024d96d01a89fa8a1af7ba631f71487f96481b88f453f6b8e289f4f468a46",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "5c356cfc47e01eff526b755f65326630662013aff10c2790fed6363a0ef02640"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 0,
+          "cz": 4,
+          "region": "r.0.0.mcr",
+          "sector_start": 18,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "445df7056ab3cc5ca9ee0bbec0e0a66d96f9d498aa474e15de975279ecbb2735",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "6aa96f6ec4a1d60bba9d96b13c3e43f544540a5eff7085ef936f2f777431ad95",
+            "Data": "4ccc7d95f192fc4c9959344547938ac26468dbb50b3a411e080208f3136ba3d3",
+            "SkyLight": "50f67ca7c57b3297313797526b48faab42164210fc83067fa1eb9ef8ee6d3dfb",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "88d8da493014fe072ef94eae661ed1031cb5ed7b89768ef196c45796b3765d9e"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 1,
+          "cz": -3,
+          "region": "r.0.-1.mcr",
+          "sector_start": 7,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "aaf7cca8dba079f207fa9a1e87c8465f12b491b1adae977c0e8c122e1d344b6e",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "1f548b1230fa07008ae6300f0fee90ef8d0ff8f53d7a738e8a12642e22cdd714",
+            "Data": "5cc9f9356cd622ed470c30a3fde210ec629f72afebe516b619bd2939d67da3f5",
+            "SkyLight": "d201d6a899af1009d3ef032b8ca8ccc709a4a14905f5958f85bef7e315d7a297",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "9362e38947713e1550c300c4e3f0e105b8f15a00fb8617016cb6b69420ea5667"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 1,
+          "cz": -2,
+          "region": "r.0.-1.mcr",
+          "sector_start": 8,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "28f23716fb83f41ccd4b636dc5b08eca59781388ed94d036c83124c3d24391ca",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "8d9b1ba4bdb55054f1e1e6f5e9e7a7bfce0f02d7b184296e9c28c0797a46c902",
+            "Data": "c62d5d59f8dffff9ce76416ad0080ee69abc0f322c959564cf86f24fdc1c9a90",
+            "SkyLight": "c882086393eea2a05d060014375082a4a5cc4ee3c004382de0bc4bfed1837b04",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "d6134d8896e9155b89c665830c326d7478dceae1e75687b7f090a78633c44cb9"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 1,
+          "cz": -1,
+          "region": "r.0.-1.mcr",
+          "sector_start": 9,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "46e428e323583006f99e9a01e33feb6a68a812fed7d82a71e23415333726a0c6",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "2d716db0dfce0fec82fe23173abafb3e3b0d9489f1504dbfb895f6a68430bb36",
+            "Data": "2542f904f52998855482239801d1a8801bb21bc8535411036dd9588e430dc9d6",
+            "SkyLight": "8b5503e7ef16591957938a7a47e233f79d0d19a6be26e901951fd1eae76019de",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "6f78fc1b8eaec96e1dc675539af13c1d1b342b9537897222336231be8b0e2738"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 1,
+          "cz": 0,
+          "region": "r.0.0.mcr",
+          "sector_start": 24,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "866dc15fc1a3bdef393f803696cf8ee73fb5c8ce00a1c92e032bbe43a5645a8c",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "af1fdd75beb144e5c8ddec3f91919cb5c6f40fbc50b5e3d1e78f0311d211a566",
+            "Data": "dd712a21c56baf060d43f17a85c75ea7d654f9168951fbdeca687eee69b6467f",
+            "SkyLight": "d08536eb9ce777b3015c85d350fb88252ae4cf8d59adb03023f09b96a29c4bec",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "7a86bf57f7e449a4ad6d4c0abc568e7f173e22bf7aea71b2a171adef5827f0bd"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 1,
+          "cz": 1,
+          "region": "r.0.0.mcr",
+          "sector_start": 20,
+          "sector_count": 2,
+          "compression": 2,
+          "nbt_payload_sha256": "cba85a406e41a98671f1be238c9fe8491e43726a40b478285b594699367ef1f2",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "f6ca9c626899d2002a9c3986ecc4fa85ee17ea8e0d4ef99926e010969ae1a768",
+            "Data": "441cf6332faabeebf69cf00c2a38dfec11cf3a616450ff15356dd4c376442520",
+            "SkyLight": "05f2417e3b2ff5b8d8c7af710c714d08496076bd419450a52a0a8b762b33c30b",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "cb72b294dee9016e1e240c38dba65bc8d0f120dbc85e8560e7d64105198dea68"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 1,
+          "cz": 2,
+          "region": "r.0.0.mcr",
+          "sector_start": 25,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "9ada64b8d53af12867510f615cf23bb465e5f0371989f1c1ca5204fc36f631e0",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "085e39c605af1ee5ff117cafbbd2a18ccf920859566dcd708ad1a6a641f5d8a6",
+            "Data": "c8005ae2cbd1edb723395b8e032e158ca5dcc0b928459bf38ec6d9030d8c9aff",
+            "SkyLight": "11402fd86513f92a7f648865839b552e32cb6dc9179a1c030ec9e74404f7c54d",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "dcb5f23203338e4d87c7790b7cefc144ed0f7ea1227617e00bc97e6703addf96"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 1,
+          "cz": 3,
+          "region": "r.0.0.mcr",
+          "sector_start": 26,
+          "sector_count": 2,
+          "compression": 2,
+          "nbt_payload_sha256": "11df73615d616cfc389865ce3619cf97aab231a57b9639a8f531c59e51e7fb31",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "fe8612dc723a2abe857db1a0d6feb6eade45f2f1c363cf0c55ad33b9b3cd9ada",
+            "Data": "f64bf1cb0392a0eeff6b2286fc55bac59aab4a3e449319959f5be46f8c560c7a",
+            "SkyLight": "b1422c8fe0616df34a5e6fec54500aa8cfa293995ee6286dcac7e2e3669a5c6d",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "2a4a33b3bdb7ec5f0f6470677067e1fccc5ffdb0fc831cfbf3673772e4b73ca6"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 1,
+          "cz": 4,
+          "region": "r.0.0.mcr",
+          "sector_start": 19,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "0fe5a8a0db8cb5dfeacc380d3841cff029c404dca89823e2eb41c64664d0f3c8",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "38269f3e3bf45a54c77d0bf191551502101d7e4885e41119578bd02856650b1a",
+            "Data": "825e410f75406a01ce97907c423e5556d70de01fbb99ec2d1a1a48462526ffac",
+            "SkyLight": "01ced47bb20c8da36a6cca734eb2242e392fad632994ee6e6d6984216861f1a7",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "2296a68ecf04d6e88699776156818b8288c6bb483460ef3136dc572bf95df836"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 2,
+          "cz": -3,
+          "region": "r.0.-1.mcr",
+          "sector_start": 10,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "0230eca2fdbd65d5514cbfbb4fb3bf58cdc8306583dfcf9fb69342084f63f223",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "db066e6fe82615b966de711c04d4d1cdfe44a66bb220b2d1a707d6732af5d132",
+            "Data": "60bcaf24ec17ddedd4dd7222a9d03e9631e8d7273fe4039d1581fbc7fba6b2cf",
+            "SkyLight": "4b895d6e069f52d8d2f0f37ac5620b3c394c62b61e73453059bcbaed5bdb7855",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "3510596066ccb39832bc51108ebcb1cbc18aa43edb36109afb60254ec3fe64a6"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 2,
+          "cz": -2,
+          "region": "r.0.-1.mcr",
+          "sector_start": 11,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "38ab2f8917adb132b59ba6bb0687258c04e5ce61d75210dc425584c94442ffde",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "7d71782ebb331bc8022abb4babce76416110cc06dbc36427f5d557135f256a32",
+            "Data": "31a3926ca6aa9ecdfe572e79e595138ef68facaa731883c2c9dc68155ff2abe3",
+            "SkyLight": "54dc44f7158a25530d5067ac10a609a36f8da7b30a76f8e24f805226791fffb7",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "ee2a6f17b245ed1534c4bb2f22e0f68719098cd550ccffa2a1475e509075c99e"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 2,
+          "cz": -1,
+          "region": "r.0.-1.mcr",
+          "sector_start": 12,
+          "sector_count": 2,
+          "compression": 2,
+          "nbt_payload_sha256": "9b75fbc81c4d8fc0119d3c6d7903253360b2480ceefd5e1a6cab506472c753ed",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "e58b6f867cd0650e1ce4ffe50d7e649e86defcdb1dd739f01175344ea927ce63",
+            "Data": "ad44ab095b430d83f21d3160d06e000c43c8d1dbc73f7ec9c717125b6305fe63",
+            "SkyLight": "a36a2e29c484e0e505982bf9887efd1e70f60f20ed265b56b6ad95efc436ae98",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "68a076bc5b70cbee3cf44a9fe228d2b7be0af750b25ecde5af98a47eb307ec9e"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 2,
+          "cz": 0,
+          "region": "r.0.0.mcr",
+          "sector_start": 28,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "b0857a7e7265c72a838100657cbfe13f2bfe81e9f4b0d77515db2a15ac8fd0b5",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "2bbb902ddc865fc6c450807eecd5d352f7503fd231098125f75e35f043c8390c",
+            "Data": "a9f8318994fccc4c5d6643b6de231b1f6f0652e0c8bea1d01bcbd12418d760fb",
+            "SkyLight": "e847a1edcc63cd663b3fc5c9a4d3fd65ffae88c75b3deb313e949bc3753562ba",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "dd14089bfa1baad2808319f277f11aa051b3e70fb86b17544450e3c59575b6de"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 2,
+          "cz": 1,
+          "region": "r.0.0.mcr",
+          "sector_start": 29,
+          "sector_count": 2,
+          "compression": 2,
+          "nbt_payload_sha256": "7079c624ebeef53c89a52fb45c091462c6737849a7355c474b4b3722cbd63590",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "8eb691867b4a7512d494c30dd63a0b9cbcb70b05002d7ee362524e10024acf99",
+            "Data": "a30201028189e42f5c383e84abeacc3fd92ab5c633473334893a44907ba86812",
+            "SkyLight": "b2a5a3fc550384eb8e49ea6d878848b9b65310603531fd0222c5f4393318e8d7",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "1f1cad23c0cf59918ba31ca9b71168e56d4cece32348ba3c64e871e3f0bcf53a"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 2,
+          "cz": 2,
+          "region": "r.0.0.mcr",
+          "sector_start": 4,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "e2740e7ba5bd4666541823e80db91a0f7a6058d4d3d45ef6022ce1b396956687",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "013842f970aace05c3848be71b489aae0f5348fc6f49d20c08a70db6d9709843",
+            "Data": "b2fb4ecd0755d3fca35f7083e46593cb2860704cb6c88e3dc06442a4eda18852",
+            "SkyLight": "4a2180fd3b199b9293256f1c779a9f96997ccb03fd2c891eb08c1c2702b84f40",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "e15249e9098d64a7e2644c42b52db3462ec4cce4256b6e1c98513f2cc0609844"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 2,
+          "cz": 3,
+          "region": "r.0.0.mcr",
+          "sector_start": 3,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "d476a3c8eaa2450d048f58e83d5b3738302047537b981b7cafee331ce63b7f64",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "f669e9d84348f1ddafb7b2ac945bfdf1574294e9eda2f0346625fcc805a9d73c",
+            "Data": "e872f910a3118c21197e3b66b392455e6acc291f56f9268d58e9b5e02af66e38",
+            "SkyLight": "d34f0fd00fdc192461398e0e90d8b558c5c5be97800f8d86f3245bbb69365bc7",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "2a5a02c169bfea27f93f9a1c08a9597b56c8e77b26116d33a685ff3ec54979af"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 2,
+          "cz": 4,
+          "region": "r.0.0.mcr",
+          "sector_start": 16,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "d8d48c0aff5b575da642f29e84f084e54282abc03e957eddd8826a56fe104f74",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "ba39a25e25ef93372c5f2f14cb6cfeb460d2bbe8e60a96fe0c4557b8e390105c",
+            "Data": "4bebd9ce4e99c786af3253c40731101d5c484cadac6d1654cd722f0c294e65b0",
+            "SkyLight": "4a8594194fe13bb76103867361c1ef7715573f0aa5f95cc7ca83f08c20b7f51f",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "8533a462328ea6b371fe4e27bbf6de2e02f80174fd6b535397d415492c905d95"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 3,
+          "cz": -3,
+          "region": "r.0.-1.mcr",
+          "sector_start": 14,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "161156a3941a55cfbcb3dae2c336a051d3ead5ef4301394ee25c8895a9a3c9e9",
+          "nbt_payload_bytes": 82733,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "72e636697dbdb381e4a41058858ca7d7fec369501d0054a5e72dc61ad1aeec33",
+            "Data": "f939c62f99cc156d5ba93380a33febabe652cf37edbbbc0c73747015b32bae44",
+            "SkyLight": "058871dbe009a76d7489a6292ebb67a0c3d0618de31da911bdb89ccb4b212799",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "217d1aaad03bb256a48e356fc09b96bc03048e1c8d6ac9b0d54e5117370afff9"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 2,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 3,
+          "cz": -2,
+          "region": "r.0.-1.mcr",
+          "sector_start": 15,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "153aaae1e6b2be7b1aa3b919f436b5eceb39bd66f315bb815507e36cb0717a36",
+          "nbt_payload_bytes": 82662,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "e1aa5ff91a0780895e286d739dfb6e2ad8e8dea1c6d2f2842291522eebfdf615",
+            "Data": "4af52679bbfbc7e1f2597291fdc03c3b1d1f3d4f104ac37440f92b4729110d87",
+            "SkyLight": "5afdc8a58becceaa019ee92fd4f34b09d79821562fd758f5dd54af752104b45c",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "0a9e7d9e08cea3896f0b539d4e56dd52130e11599afc5e1b030d4acb49b94e95"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 1,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 3,
+          "cz": -1,
+          "region": "r.0.-1.mcr",
+          "sector_start": 16,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "10e6ca651a5f3ae7dffa7916ed8b6c0c5cacfda01d6be23b145e8d508d595011",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "36d68cdbc7ea2f199824c25c8c4ac42dda6a81e930dbf0fc9788d4e609cba37b",
+            "Data": "dfbb9d614c5588c388fecfe79f3b3f6b8882e87d2d2b724af22c0cc9773588b7",
+            "SkyLight": "447cf82e00b588b2f45bfd169c052d9a422c8153ad13850ee79f46d6fa30dd61",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "65a56079553bf6767b9266a157fcf5d2b80d33996eb9535e63d73f87692034bf"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 3,
+          "cz": 0,
+          "region": "r.0.0.mcr",
+          "sector_start": 31,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "1fa13adba4fbce71ae3a1051ec5411c8e3cc43e70578a081daf00ce5a9f66e5e",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "b76e1e73b5c467c73dbe5a767feb447868131b3523d32495d43cab5a66faa624",
+            "Data": "197b34ada86747c4e2a559643c7102f45372e4b7414fbeb87bac1ca2e872faa5",
+            "SkyLight": "4c176ac526d09d80b2f4b3a950f9a534361d7042ca77b2232fe25ef9c85a133e",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "d190b2be7281b0446137d8591b4a064606496483068c08190c84f05c239b75a1"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 3,
+          "cz": 1,
+          "region": "r.0.0.mcr",
+          "sector_start": 5,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "5a58be502dd75af3fc70cf8dfb688dc5e0a3afdeb6cd0a810702e92cf462b7e1",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "fbc64c48dcd17b2cf6b9e2cf24d6098d7d3cc6f8d7069f77cacfefad987ad846",
+            "Data": "1abd26aaee970e1e40e938ef53854701f6ca8ac9af14016dc1e6f167313d7399",
+            "SkyLight": "758bbbe143e7bce564ddeedadff13ed0fcbd8c1fe28aa9ac88d620d8b3dc8c72",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "2b38631d27c359f32acd70fc6783d8613c4e0688a917da2d83b2474dae91a16d"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 3,
+          "cz": 2,
+          "region": "r.0.0.mcr",
+          "sector_start": 32,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "8ae42f047c66d3401d6926890f93d82cb6b9501dd68aafc1c2f3e9bf3d2fafab",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "0cad51501ffa13771939e72fa535682d701afe87fcaadf83b38573e330022c48",
+            "Data": "c4f2659e10e092800d7a17b01d7d309d6d9db2e86719738e650cf7e1084134e6",
+            "SkyLight": "dcaafce119adc16e44007094fd6a5a7176bb693dd14e74c555ac07f90df1d230",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "f2ebd0ee7ee274b8ab96475073e13b913bfd3c60ce377b22e034a028630d6243"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 3,
+          "cz": 3,
+          "region": "r.0.0.mcr",
+          "sector_start": 33,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "7fc27bdb6ee84fe1514630741f6b01862c9644fd2f9c555b663938a1653d6f6c",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659242,
+          "array_sha256": {
+            "Blocks": "7a6005ab5fa80dd33803edf5e46fa318b527909402e14b613a407530108e9230",
+            "Data": "3cd31cdc3358563d6edb88e14fa52fc4ff16d638aca385b0985caf288c573cac",
+            "SkyLight": "aecb490543298543d90d66cd3958cdfbc5805a0a96d56889500098d9f035b8dd",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "c23a39a18ae3bcbc5995ca2dcf091a31c75bb6eedd79a0045565bb0f126215ea"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 3,
+          "cz": 5,
+          "region": "r.0.0.mcr",
+          "sector_start": 15,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "ec808eaaff6e5ea9aba1d947498b3e6ed79d0f9681d12079cfd4fc12e8bf50bf",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "566acd58c397530aae73a45c044b7ba1609c11b295534ec396dbbe1b3f594f26",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "254e206e1526752902ec0c240293c8b0ed99f39d047486bd8631e641b1518d8f",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "af2d4a18400d7c5bbd9b4fa0119ae9acf82d1f669057fa7daac98c497cd3fe85"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 4,
+          "cz": 5,
+          "region": "r.0.0.mcr",
+          "sector_start": 14,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "af5714b807d6e8733d62f759916e4d71581f4bcf49c2eca37eababba09cea0ae",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "daf7d51af0c97ca823913f7070a66af60175f80dca66049d270a04f62529b8d5",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "6b0e8a2d0ad9a6a7c12d19b9bdfa5571aea34d3203a5f2647a27d8705cb5924a",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "fe1ae3682d2c462871bbcdd90489df1fb90e5544ad0ef1f2adbbff7e490bcb32"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 5,
+          "cz": 5,
+          "region": "r.0.0.mcr",
+          "sector_start": 13,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "24995a5c80d3508586e47896cd3fb9d10fa122d9d8e667b41ef16adedfc24627",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "432f4a766a2e75dfa8f2946b7beec4b8ed9e82759f27f66b758a6b3224bc37c2",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "f5f9867bf1a9811c5f17bf88e6886890776f895651e45ef7386f8f0c9cb7075a",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "0caa63b13ad5494dabfd6a685f7ba41ad085d40b0c41f8626bcb341abe1fb2f8"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 6,
+          "cz": -1,
+          "region": "r.0.-1.mcr",
+          "sector_start": 2,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "59ff8e8d413b59f8733eb866685d1dcdb32a64d1997ecad29f1a108e5fe081f4",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "dfd2f8d2aa5f06428511f821d010fe9826dae1f2ab26fae4e13aba0407073b6e",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "2e925cb924daab3a4156dc4fc14c4a361dec0a9bd5276cdde93ac3e03c094075",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "f8f29a6478d43e1a0a0222ea2cde62c5cb02efc0ff5efa3893a1c8a890d86ec3"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 6,
+          "cz": 2,
+          "region": "r.0.0.mcr",
+          "sector_start": 6,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "8b7df49abdc6612f6c565aa1cdf7d695d70c5bc31f53e0bc6e2e65b1bb2b4f9f",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "62194b4042b78e1229cb6fadda530a2e09e87709d8fac71e3c225a5cdbec9c71",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "c70d2e25d6f7b507d8e34e02536272807d73d59c1df6fa8378a4ed672164c45a",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "60b89c530457e25fe70cbaa589198e2d858ec11f5b6b311358e60dad4f18ea4c"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 6,
+          "cz": 6,
+          "region": "r.0.0.mcr",
+          "sector_start": 12,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "bb3d74bcac22b5924428cf3bce77e6d544b23458c786f05ef3021c525f19f12f",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "d74fad7b581f6d63b5395aa4fe8be204c49d5a520509d2bfc9b6259202ffb0d9",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "24f02af688419cb7a0f778736e887bc2f34393b3bd090f79e38d9a9ec783d9d7",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "cfab13fbabce533f4c9e88d3520308023e6ec638469f38fe5d4dcff9a0ff4cff"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 8,
+          "cz": 2,
+          "region": "r.0.0.mcr",
+          "sector_start": 9,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "40b5433ae5b4315aecfa9f6b6cc6072fa42943b2313a1c45b500699e34b1485e",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "acff1378f18732c51b4f604348ddd07ccbe60f97c911348f60278e1747fdc527",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "5583fb99c10289755f4c9c04789d0126940e79ab03389b4b27872dadf6cb4fb2",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "5e615b4d07b75a184714cf3b91ae121d1acc2942fd3f6b0f38afcea2f1432e23"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 9,
+          "cz": -1,
+          "region": "r.0.-1.mcr",
+          "sector_start": 3,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "55bff7e10ebb3c0a612833eb85880a9e2173fa4b271b859053ce68f1800bc5e2",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "0fec62dbb2498d5c207c80e61f6f89b98be5b38a6625e4551d84e6d73d8bca26",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "986e1a030a32ef60ef4096f639f9131e35249f3e2c349327cbe01aa7ea54a641",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "922ef2c408e7fe00c4fbe6f435532fc9ccb2b85b0126256ced9365188ffc5477"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 9,
+          "cz": 5,
+          "region": "r.0.0.mcr",
+          "sector_start": 10,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "87b4243bd31b0a0cc07649451f9bb185d7f70619dbb14bb662b00e336449283e",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "f10d110e28e2d2bf6558da10251de647b38f1080dae8240d5dd23c331f52f9d7",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "bf3503e17b5cd59eb49a7b80d4d72b7438d3e5e769d4eb7c6c241d3ed6b33870",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "23f7d6a891b7bd3f64012ec877dfba9ee5de92fdef956a7589b83cea17df3e43"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 9,
+          "cz": 6,
+          "region": "r.0.0.mcr",
+          "sector_start": 11,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "8a9128c5800e50e5533598667dfc323414b95a21bc57664d11158927cf9ff882",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "a2287304cb8f59cd8a2789fa3df896da47e04b08be0822223820e617d938250d",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "0ed760566676bb25b8066f36893ed95fd2e47a65df5dcc2918f2625173efbe37",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "edaaca3e391e86e88e5452e72986910e2ea4c5d1caf34a6ba93b0aa143ecabc7"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 11,
+          "cz": 2,
+          "region": "r.0.0.mcr",
+          "sector_start": 8,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "7e3e1db4d0f93ffc5bb54401913e6a756e3dc49e7ebe96dbe66b0564eb02d6ab",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "9c4208d87a9fcfadbbec0d62c1d0370eeacde8340ab96e06daa2a4bf0929a86e",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "fcdaa30cded0202de5d89aef87f12084f7283cbfe90449dff7228d21dce53caf",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "4255b8ad126ae185787c327635dee3d301195fd59d24d6eb35050e487f9c81b1"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 12,
+          "cz": 0,
+          "region": "r.0.0.mcr",
+          "sector_start": 7,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "71f5f3809c53e010e52f22c03229545b2b77df4605ddf4475e53639fe15279c8",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659241,
+          "array_sha256": {
+            "Blocks": "6b0f1b18c0d8613a19019dfd34c4baa9b77ac759af7a99c647cb372aac6c2973",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "d69bc1497f6bf472fa67fa0c9da936c2de536a3c85b463efcdbba63db56259b1",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "18a50cb69fc435c44c5bf20a01d43e4d1de51589e03c0fdcf2255e173f4b9880"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        }
+      ],
+      "actual_frozen_files": [
+        {
+          "path": "ASHEN_BETA42_ORDINARY_STAGED/level.dat",
+          "sha256": "7e1bdfdd66435cbc298159c767b6829d5a5b9247cbc7411d29c23bc405279ecb",
+          "bytes": 360
+        },
+        {
+          "path": "ASHEN_BETA42_ORDINARY_STAGED/region/r.-1.-1.mcr",
+          "sha256": "45a32e8c34e06190f4dfb636d321189e20b0fd3420e579c87e2a93bcceb225d7",
+          "bytes": 49152
+        },
+        {
+          "path": "ASHEN_BETA42_ORDINARY_STAGED/region/r.-1.0.mcr",
+          "sha256": "03ea9579325dc64206fc622fe9f9ce1e40947efd1da5c4540fd2d2c5c1f8e17d",
+          "bytes": 73728
+        },
+        {
+          "path": "ASHEN_BETA42_ORDINARY_STAGED/region/r.0.-1.mcr",
+          "sha256": "b3339adf6ef468c0afff6c8aa6804815148fc5ec51bfaffb86b2e85373bc3b71",
+          "bytes": 69632
+        },
+        {
+          "path": "ASHEN_BETA42_ORDINARY_STAGED/region/r.0.0.mcr",
+          "sha256": "6a37835216b37e50e5228470c891a830df19a84519caaa948a2ee50962c2b1e7",
+          "bytes": 139264
+        },
+        {
+          "path": "ASHEN_BETA42_ORDINARY_STAGED/session.lock",
+          "sha256": "19a01918418cc83802e6b19cb65d380129417d33491691ca86de3ed99b3e4263",
+          "bytes": 8
+        }
+      ]
+    },
+    {
+      "world": "ASHEN_BETA42_ONSET_STAGED",
+      "seed": 42,
+      "spawn": [
+        12550808,
+        63,
+        0
+      ],
+      "native_player_pos": [
+        12550808.5,
+        65.62000000476837,
+        0.5
+      ],
+      "native_rotation": [
+        -90.0,
+        0.0
+      ],
+      "native_feet_y": 64.0,
+      "native_head_y": 65.79999995231628,
+      "native_ground_id": 2,
+      "player_tag_is_synthetic_inert_native_stage_record": true,
+      "player_tag_keys": [
+        "Air",
+        "AttackTime",
+        "DeathTime",
+        "Dimension",
+        "FallDistance",
+        "Fire",
+        "Health",
+        "HurtTime",
+        "Inventory",
+        "Motion",
+        "OnGround",
+        "Pos",
+        "Rotation",
+        "SleepTimer",
+        "Sleeping"
+      ],
+      "world_time": 6000,
+      "save_version": 19132,
+      "persisted_chunk_count": 54,
+      "terrain_populated_chunk_count": 36,
+      "all_49_requested_stage_halo_chunks_saved": true,
+      "region_files": 5,
+      "chunks": [
+        {
+          "cx": -1,
+          "cz": -4,
+          "region": "r.-1.-1.mcr",
+          "sector_start": 2,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "85722930d390a0dcf79c9138fe2a5f9d05f3055911e0c9e97f38571ddde24cb7",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "6ab28ee0f129f2b256accf4a73598816fc40da59f4e37b602be78323310f7aa1",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "d291f58b324c5f54789007fbe5fdc64c61549481bfeb0db1a8c6f43f36221f6b",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "7441600658c8c712d1ec86d22933df3ce3452ca60a556d3ff2c3214578c7420e"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 0,
+          "cz": -3,
+          "region": "r.0.-1.mcr",
+          "sector_start": 2,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "d304b834e19759c819336cbee0bbd0e8628308e2968e4938441e2dfd3eeed18d",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "8d614e1852b24fbd7136b2f453364aef2a37dab6a70c3225cbf77d58b46f8b67",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "09bc1273deffc802018393ffde68fa804c0870b716f213c1dd4b00b30c042d75",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "3e3d93dcb0a922fff0e9c711df690ea0e28ade49edbfd427e72644be82d7394c"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 0,
+          "cz": 0,
+          "region": "r.0.0.mcr",
+          "sector_start": 2,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "fb569b0ba21d265e1a85a71fb4a10541b56a0ae3bd0962f77583b1c767a4ce32",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "b0cd01e50a24811b9e87bb2e3254808d579b51b86384cf4d82bfa8ada5fb977b",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "b3f5d6a1928a74986a9c761782742e770cf3ce5e249d269afcb6e61913ec593d",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "b406f10041ec0870eca69bd2931651013ad833777f2f24e7bbe23ba0e9160f5c"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 2,
+          "cz": -4,
+          "region": "r.0.-1.mcr",
+          "sector_start": 3,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "aad3adf7c997e25b1708d08123ad42c9a7e5a39ca45e0c66915f6c2ec41ad977",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "f870c0c1ffbf512325daaa9a5e5c2cfa34f7c20f08ef54207ac1d1279ca4a835",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "ea1e54aa8137cfec19a59af0c9f6c911c2b921fe11f2aa35b2de4b3382bb3496",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "f9d2d28c1309db177b91a395f20bb53f343908a14b0057d2fbcdbf71c6e8f7e9"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 3,
+          "cz": -4,
+          "region": "r.0.-1.mcr",
+          "sector_start": 4,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "5594296aede5e4377f4de8a49d9a0b50f850a28831a356a09092f300a160018c",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "7a3c22d591e6fe0570b29efc513d5958317d260a1005ea21a4a3c7e587dc71ec",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "3525b2ae25b9bd3b1b533968a2e7db9f47c4c6c08ac0845ed07504c14df97394",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "18059c21d83c2a0842c885d6d02a49b63886c6410ceaec7b40599d42b4be29a2"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 784422,
+          "cz": -3,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 2,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "dbf7b3ae01c4a7cd8a75e92ff56de45e814d4f5ccc06022a03f228921371d00a",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "da4afadc107f406607017d53b108956a1ffa33c729a50c1b5bc0736383be30a9",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "a947f4f06360fe1464936ef148a13fde0273080f05fac6c8db4eb14382bd23e6",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "ef32fe0b1582f558eeb55e0bcb50ea9c714230df61352c7c7e2bbe72c7b9b519"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784422,
+          "cz": -2,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 3,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "0f9d112518eedebb8887a4fb76107680973f0ba330014743f1973d611da8e0fa",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "d685db1b599c8505e224f54e43d457920e36ec735e6c2e17b97f61726d54b54b",
+            "Data": "1563062c02e3d9e40adce6061a68c6f78033cd365a46dfdcd8778023787c8598",
+            "SkyLight": "476b5fe7b73ba81ea4025dbe8f957ef371724ce47f4049bce53b90d3f6d79025",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "f647c9f8fa38ca4545013a69ff97aaae10f411636905d26cda1ecd56738db1e9"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784422,
+          "cz": -1,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 4,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "7c6597f4367b9f2612ab8de7e379735d5d8118e69b61f128d34980e03e46a95e",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "f73219e505a9e4a34c8afd55d38cb5917b2a16c779ec1d85382e65e0045b941e",
+            "Data": "e72768c2767a08f7dd22ca7edd4ac63aaa5d40abb7252a4b9079e20e0d66f85a",
+            "SkyLight": "fa0e9dccf845106bd0cd33531e5bc2ebae38a8799bc81e895c674c7628695b3d",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "c1b4362ccccfc8dc29ec7388abdfb92bcca612f26890a5f7d259f2c8bc7f72da"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784422,
+          "cz": 0,
+          "region": "r.24513.0.mcr",
+          "sector_start": 2,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "afd82874d76d80ee567e46d5b1519d08a9b670e8bd55384b58d676aa6f9fa98b",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "8bafb28e44693deddc98010a33c0456edf1b13a9282a4de48e5cd87ecaf6e153",
+            "Data": "ba83332005829d3ba94ce15c0c76bd1e029cff6ed442a59267e993e7fb9db98e",
+            "SkyLight": "0e5c32bf4cacb5afbf63e1ba28d61ac957c81e775bccfa4dc2f7754f985954e3",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "505c1162eacf089a8c4c4bd551ba34bae850739d9ed36d9af86b0f522f51902f"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784422,
+          "cz": 1,
+          "region": "r.24513.0.mcr",
+          "sector_start": 3,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "8e5a419093b23b9fcf70bc6d763df1737eeaef2c12c8f81d5f705016bc990174",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "3dc836bc77d5d6058c50a624933a59c7b86d3a8ef15dbf80a8466615d6c46f69",
+            "Data": "f2ba2f98495be993f2cbd37ad9451fd02ef99b709edca4c12e9057678fab7251",
+            "SkyLight": "e272db9f1f190299f3581485f293097bd79c3c9275cfc523931411b3cedc4adc",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "fc84e3fdd5a69c1138a49ff7ff0c6f29976832d0bbb6d81c2a96778c9768f472"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784422,
+          "cz": 2,
+          "region": "r.24513.0.mcr",
+          "sector_start": 4,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "bf03749577e97c63757a29b26e592d8453adc5b1c4c61ceaa08df803dcdfaaf2",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "6198ecd4ecde450cee1ba50f1979d6d2576edd2c2724acb7d29656224f8a9ab7",
+            "Data": "1431ef3c55719e968af3d1d51646db720c1c082d401a3e7cee88dc0868dcc157",
+            "SkyLight": "57a62ee02ab1d829038d9affca95ba637d3cc7df569da42a728027ef8ab9d9fa",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "8aa02620c5d23250cd62cbaf3f447ebffb82defcb5d25add64838fe9e9b548cf"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784422,
+          "cz": 3,
+          "region": "r.24513.0.mcr",
+          "sector_start": 5,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "73bdf9ee274e9675f59bfd1cc74eab68bc5f46501fcf25cda9a895284cc6a3c6",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "929b8867ed536cf399d05734858789d106b711f1edca66793ed17f5d2fd8771e",
+            "Data": "e2e245b685a714ad4755a41be0b2334ce45f485cb0baedefffb02d40958fd4e4",
+            "SkyLight": "f089a2bbb2a8c9bc173a0663408d970f0f5dd807a328942858c3fa4d2fcba40c",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "11587e870181c86efdb3b025ccaa76fef58bda6a04dcd70a8fa193109d1a57a4"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 784423,
+          "cz": -3,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 5,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "e9b44a17749ec816db1db1c737d635c9cdf1e016750f9e1d6917dabeb04cd3ca",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "e027144de7e78ea7b73299467c5ea06ee39488e261a856dd03fe2878d424e5d9",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "7a1c0f898600d7eed59d3a594b1976d9b5923d523b4b802cddcef53f28a086d5",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "a13571bf4d7d7b22a12214d24ea126f3a5d7cb0aad56a000cd410d61e141609b"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784423,
+          "cz": -2,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 6,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "235203840d4e63eef4a8dcfde54805590f961a1b1c47be61d9a2c86984d87c64",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "4461e223b538fa7301df073e0ca17e976232fd37a52848a680aa8d86cefe6f29",
+            "Data": "0a3e39c5061d11672c7e59e846c0653c1cdfe29baf39b985c1e28825a9d6bdc3",
+            "SkyLight": "39d71d1896cecc7bcf44e9552490edebecd6c77fbba707108d4c050b01af214f",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "4bed8606fa9df0a2d393700e7d4324c9a1d42ab015e64098df3b34374128d26f"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784423,
+          "cz": -1,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 7,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "e279cff986d537e63f75506648a02ab79c8bed3990f712b5514d17e321a94f3b",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "99cdd591391a0fc4c4c76794d9dd0e8d5bcdef6242d31fc149bcb1f46cfdeeaa",
+            "Data": "7c342da3483d9efe3b381555c891cb9dbceb8895bd993fcb9e261aa4d737411a",
+            "SkyLight": "1673a7986e874295cc3cf7ad18fe42c69b57b9a1f1115fb6e91b0609781fcebb",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "0b57cca6250914f9996d16b5037ff414a14c9b411412fce9fc5caa1d05bcb19f"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784423,
+          "cz": 0,
+          "region": "r.24513.0.mcr",
+          "sector_start": 6,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "a86fe65b7356cadd4e3e9e3950cae2f42553d58de23c92b8ef21a4f839a85a55",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "a9631c5f254deef410fa3654158bafd258a94ee3d124d727f3fca639df62e501",
+            "Data": "57c6e6b23335b0118de17bd541d5fcd53384924867053093e010afdd9df10f5d",
+            "SkyLight": "5a2149630d4921777996d16df5ab1a1e9404905e6af36cd82524f258d82cf1a3",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "7bec4e41ed6efa8a42374f37b2b5f0dfebe5af4b81d7dfa60ab3f0838127e208"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784423,
+          "cz": 1,
+          "region": "r.24513.0.mcr",
+          "sector_start": 7,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "43cf7cbadd7cb8ce7b9244f0b9a03f6f1222faddb2119a4b83d60c980f0beefe",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "31ffb66542fcc2c08793e45a50c48bdfe40fb18f1fdb5a6c1e7aab2b8e4e896b",
+            "Data": "dd8176fc6a5a9ff880228b09b7e613cfa2fe2d80c11be94035aa444e27996a49",
+            "SkyLight": "34a3930916fcd76845180b70d57d0f1bd3db83f8e153c538ad25d5c4d1ffd3ae",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "94e52056825db7e6941421b8587cde067ecfdc6211b755543e056996a1076f84"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784423,
+          "cz": 2,
+          "region": "r.24513.0.mcr",
+          "sector_start": 8,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "7a8e756c81b893fc3ebe7249e15589fa3f202b2395ceb85554b2d3b8b90ea106",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "537d4e442caceaba122fefe2365652cb38b70ba16071eb6d55719b5d84af6155",
+            "Data": "34f0641952b41e4f2cf7c500b5e8df902d13724c30fb8d169785ab23c79d7946",
+            "SkyLight": "0261721275c0ba74406b5071c8687cbafc6be1f76695d34a7842a88fab08ab06",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "07838a33d8b3c6242a74fc1e2798a932b1ea4a4a973b50326b4a3f84dbaefa7b"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784423,
+          "cz": 3,
+          "region": "r.24513.0.mcr",
+          "sector_start": 9,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "c0885982c87c138b0cc2fa33a99a1412720db1bceb7cd88d8fa0344aa34359cc",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "eefb34fc5b20c0ad1a20da9a9291b0ecd9f8b4066c841fb386e1c7cb37c46ed0",
+            "Data": "54dccb0f929d74a09860e88613ac38a94576870de0d441ffdab52bc0f277ed5c",
+            "SkyLight": "6cf40f718466c569e2e7cd567c5740fdd81c78d7fc01721781e23f700825a66e",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "63609617d73b0ced239f9b3364f1be1a3fbdc126d3ab5cb52e35222c964e3d08"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 784424,
+          "cz": -3,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 8,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "cd8e31c078ae17558a8175205bfca7819deb2d3a75b0545e6e2574f77f8e05f0",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "d94e7c0f2dbfa88f5c8ae9d16513928591748c0d5cdd163c72b34ccad3ab591d",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "226a555a17f5b096c01d4c6200f0d5ea1139967c67e61efeeffc9de46c89dbdb",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "3f99f0165e8c0b053faaa9286bd8c564a85a754ab8fab6a92d6ad518f5d92434"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784424,
+          "cz": -2,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 9,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "553fc9d027357685eab3d1e0c1d743c8af5beacfc216958cdcc1596930c10137",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "373a8bee9c9bf6f1081271cf44fd011ac603d6cb6328193fb643340054e8e4d8",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "2a49e35efc135241cba9531c4b9a87c4dc1e6b5ac44262747323995f52858aa1",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "725f8309ea474b0806cd789e25904ce78f335302c0d8c91c680d8a8905d6f8eb"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784424,
+          "cz": -1,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 10,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "26106729ef3e011d0173272f076976230fb33047d8580fb02f4c7d9eb0e5b774",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "6ed628922a5688a4d744d297fad9da5104937a011640549091fa1f699be9f6d6",
+            "Data": "251826d964ef1dcd54a65766bb2b0fd8f264169fe9f57a6dff98f13cd86d190e",
+            "SkyLight": "c9f5d0e6bac05037030735924f0113c2c9fd6af74640e86a637ac50d35b76c86",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "1e2ddc5d7713a8fa9a051707045542853ee96767e368ff4a6f4c8244ef5331d7"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784424,
+          "cz": 0,
+          "region": "r.24513.0.mcr",
+          "sector_start": 10,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "68ea3a2c4c0d0d34909f52df8059bdb0bc81c184de70d541262041e22b027ad3",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "f5b3438e475bf5fcf2f8f71388b47341888694a424d22a2bbd9e7556206d5f95",
+            "Data": "9d82df4a79f8f9cb5607afc69b5e5b49b7f976a19cfe0f1b4c407bfae4613060",
+            "SkyLight": "821ed542aaee4e56f28e469d7c0baa54f220b0eda2f3167765d3a784ed0b6d21",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "7bec4e41ed6efa8a42374f37b2b5f0dfebe5af4b81d7dfa60ab3f0838127e208"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784424,
+          "cz": 1,
+          "region": "r.24513.0.mcr",
+          "sector_start": 11,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "24d69971cad5ca389bdfa7ea0b43c06d6f11d0c8e6fe3a38eea2711775881f3f",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "d6e94019cbd0c7ab55cadfe7e05ef86faf42db288f11920408126b2c0bbc19d0",
+            "Data": "4a59632e76c8e6d77993f364fcefba7197e1ce7071e9d7585ccbe4ba7bad64ce",
+            "SkyLight": "8ed00de5cacec9d3002e7e5aa6b38b991d56ef609983afe80b39a71e21000538",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "a446f87782c8bba38a562aca568fac265c01d39aee4a52bd488230f02e4651bc"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784424,
+          "cz": 2,
+          "region": "r.24513.0.mcr",
+          "sector_start": 12,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "13cf8f896d0cb4dcd349d8c6bb2f494c5f60ec4fdc78e79730732681d3eb9d03",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "96f6eadb40a842c19aeee833d7e362f0ea58a06828881780ab6fb7fe020476af",
+            "Data": "3e6d1d904bb3b06497259d5bd92bce4c9376824745aad3615fda71dce400b320",
+            "SkyLight": "2fd127868f9806c05d0736b322f7ad634b97a1eb6b6b2852a3f642cc630548d9",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "3204e2f29fdbfe7ae1634e321ca851349449b313c4b07fd30018469edda98dc2"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784424,
+          "cz": 3,
+          "region": "r.24513.0.mcr",
+          "sector_start": 13,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "b85d4a5143fbf1bfbf9b64b00f43b3548badefd023a3001fb0d0373e1af747cd",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "7cbed29d8bad61e0ff183799d7f2b7941904d42a062b06e56d923f2841074b4e",
+            "Data": "68500721e21a2001d5773f76fb7f24cd1ea6604c5327b6b664a3a29e406969c5",
+            "SkyLight": "6787abac6982c0919e28d4030016b891a947d55d8e3201d0982966e46232d3b0",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "5ba7e504dbf62e4c3719a5f02af81bcafec496a97cdd9a23fdbe06f2d1495104"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 784425,
+          "cz": -3,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 11,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "607e35c1114778dd1029f75a27d515dede08b2cbb661018636f6dcae5caf4539",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "6b6884c98ca99b18a999a27c06164ef842f229ad0899fd337da94ea8d900ebe7",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "5bfa1a091aa76695e8385a6b9b9518d9bcfaf1c18c9d696fb9e300b1113ad4e4",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "94a5645891de9d59db28873e9179b74babfc5688f7e0d63a89cb083d2bb54ddd"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784425,
+          "cz": -2,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 12,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "bc84df95c775c78887a255ee81aed0b6199593749ffc3a08dc01676d87c5a0bf",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "4420db0fbce4db676d159783eb97b1dd4b6fe5907ee7692ea9b87bcab009d346",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "494e44574b264459e77ed266e7c3d8470143df0b205783456d748caa557f9dcc",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "e748311f112be26eec5009d6a05ef9fc8e67bcf5a577a9611fcdf90353a1c999"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784425,
+          "cz": -1,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 13,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "3999e27d0e1a30c3f33777af21106b9d1bdcc79c12f3cb0b61ad97bc3f124821",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "18577fc7621f500e6a6a1c0a2be25604649eefc43264b3b77b34d5c9cfcea3bb",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "9337c90526bd0bdfeb4702750430160f0298397701e10123eda50cbb24892c0d",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "912e74742c58bf3becea90ccafd82419161823a512fb5b54155536698ef661a4"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784425,
+          "cz": 0,
+          "region": "r.24513.0.mcr",
+          "sector_start": 14,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "afbe33f4c05f078b2281d912ba3633c7a5a9fa4dba7f8928c385a84715e37dcb",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "4e437dcf00a5fb8fe43e2dad5f35d3d33814660f0d034967a17e91a3ae7d17c0",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "d1db2617e64f7ea906d54bf950ace92b247a4dfb67fe1f96411ca4927b7a8f1b",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "7bec4e41ed6efa8a42374f37b2b5f0dfebe5af4b81d7dfa60ab3f0838127e208"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784425,
+          "cz": 1,
+          "region": "r.24513.0.mcr",
+          "sector_start": 15,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "46a8599c623657d83ef82a4e9291f15ed04bc8280a93dca0112684bed4900c4b",
+          "nbt_payload_bytes": 83034,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "973bab5a8bd4eebc9847de419ee195de793d4464e37e9288ee4d9e9f0a4424f4",
+            "Data": "7e25dcc64303c31d547c6ae18fd33be8c77fc1d63993db388bf9191553a63961",
+            "SkyLight": "9128a423c7574ee8aa14f2276fff581c11edf3a347b92d541bbb9a052cdfa9a7",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "7bec4e41ed6efa8a42374f37b2b5f0dfebe5af4b81d7dfa60ab3f0838127e208"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 4,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784425,
+          "cz": 2,
+          "region": "r.24513.0.mcr",
+          "sector_start": 16,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "4dcef85c89910a84d252729ea67320eed4eabfcad658cce39a414b7ce5dcf595",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "bfff1ee87b2dc6a8445fd6fa78fbb196dbf2c9c5b7a76b841ca0b2da845be939",
+            "Data": "b40a2389599e0ea89f43fe7f3800041c72db82c5c977405a14802a26c6d7c5ea",
+            "SkyLight": "24cb58152a571d3c97c964d008f6288035d42ba5cec91589ee8db6550e0bba94",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "e976ad86723a4c667b56e7ab010b87617c3377448856cc17e600d96e1d03b9da"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784425,
+          "cz": 3,
+          "region": "r.24513.0.mcr",
+          "sector_start": 17,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "20ca54470fcaf2f1defbd0d1b40921dab9eb1796506c98ed293bb99610bb2aa7",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "64d7bb1f1c3a44fb86704180de9620f41e93dfd55a5baa862b7e166321ea5971",
+            "Data": "78aa5f671afdccecc0836faa5b9df2c40057d24ed0676524ba0252e67585df53",
+            "SkyLight": "ee41bab78e6064e9ee28453b41fe8464e970e73d5e9639e4a1dd4f4b777ecaac",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "19048b90b6150743a29f8e15d719d0c9adff8fbb06567c300484955f2d1cf910"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 784426,
+          "cz": -3,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 14,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "8a8962c288d21fb13238694db3c61cbb4ab1c5ee7f9ecb6f5f3d5327fb174560",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "e69a59558ae6095db213828da22ab17c8b626825a2246575b6454eb2ce9d845a",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "a81f5f210ecb9c179e832de1a1836d94a11c78fecd48e1fff54ce6a227479f05",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "d0ea3e73bc0abc81ec53a90baa390f27a44f895b8deed1c1ee09e5dcb0c6fe39"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784426,
+          "cz": -2,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 15,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "ace958e5937c63ecdaab6b7838c0c7895c13f85389949b11206821f7928afeb0",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "b99551ce1a79d5803c4a99405c3ea2b31b6057276ec347207c5ef1d7abb7ea46",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "1a72d52263ce2d0705856607141c9aaae453e7ac83468e632c030476eaa77cdc",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "1580cbd80e120262a3deb340bd049bc42013f7f3d16764df9b9b50ed32bfd784"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784426,
+          "cz": -1,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 16,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "e41828267fc3775cc15fa54775f25fb36da2faf9a7ff56705fb8c4cf24e2261f",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "bab28909ed0aaa644398540873945f808ec90bee98f2541f6b810215ac3570c3",
+            "Data": "208c151ac876c99df0ec9917b4751d27d35f7b98afc5ea66b4e0c4864ed4d6ed",
+            "SkyLight": "41cf2e53b347e6b48316389b5bcb1ed73103b4e20d71782957b0a7c333df5876",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "eec0a0da8822e284775dc55a56eee60f5e15012d6514d4656f4dd627e7f01a5a"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784426,
+          "cz": 0,
+          "region": "r.24513.0.mcr",
+          "sector_start": 18,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "8b4df2c27e96a37f0832923fa733ccadc719b8935962aaa5ad5cab94343ee6f2",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "e2dac386136dc0f8d255e58561f554eac017c9cb7294f2910686be055417fc94",
+            "Data": "6ddb2d633ac800d6b4efe3f353d1ba98809bc66c443c13d37c16b3ff1db3d39a",
+            "SkyLight": "999b32ebf85d3b24686d746c6cc4058193183af6cdf6e4ca597d9edb1ce55df8",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "47ac13408965c454b9e7b298410bb4aeb6f41d15e73e7e61460907a633962ce8"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784426,
+          "cz": 1,
+          "region": "r.24513.0.mcr",
+          "sector_start": 19,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "172f6fcb82749696cd3f1be9ab9240e9cc0a543893f0861e78fb38d49e6c3bb5",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "a0e4f9403d7a3ca4ff4c6709b6e6b09a147d9286e1e3e05026634b4d067b8524",
+            "Data": "b9d34bffbb3d46f63e4da3691d6393860ded520cc71e1f060b34cfce07ddd731",
+            "SkyLight": "c3930d96e54538fb0630be6c20d209341fba1622bce0bfee68f927b909ca1202",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "97e4a6e9dda6f0413e1d8b88d32580fdcb7529a0bfb79b054f30150c252c4678"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784426,
+          "cz": 2,
+          "region": "r.24513.0.mcr",
+          "sector_start": 20,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "abbaf6d5cb3514fda04ee0d77f4471c71d3865c1e526891c1d8738d5785a7043",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "2a1a046f303b8ccea741a47bc20437a44e8e3b8b86691206a5041d7a773c0d3b",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "d8b1b0f00f6109724583630cc4ac0662b3c09942aca0f5c31f9d9b765d2c80cc",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "dae1185cf2df5375623886494ae53d1aea5f676c45d5cf8cb65da60b1d1180d0"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784426,
+          "cz": 3,
+          "region": "r.24513.0.mcr",
+          "sector_start": 21,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "16674056168e564a8ebc4d9943fd10f21c0666435f38605e53142040d7bf4c85",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "f16e7bfb1eead6d1c9585808e2bf379fa5c1e4b7fb91b9651e803fe6b7042a0b",
+            "Data": "4bcf98abf68643d0e0e37a464bd0f487242ce9d63eb73c8b712cb86c8d947ef2",
+            "SkyLight": "e8dc3a8ac727c39dac7eb10c7babbc4b2715dd33697ab5743a1853722c39f728",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "485a29c5e14f53629a5156c3f2296ec031d4f7c603db89164a5d0f463d48c4c6"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 784427,
+          "cz": -3,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 17,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "be447c5da8e1cc60efa3c5d0634c9a87e568b8b904f91841e0d10825975c77bc",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "73c7a9bf33618241821178805968e7be3b9cdcc0f8e9795e0fe362ccb4a2d238",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "5e52f7f6b8778e8df3a8ee875f464e7a0db8cbb8e3a8371fd4ccff1438298b6d",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "96fb7d593b4871bbd9364f9eedcd7bb07496e1ea81df52dfbd414b8669eb5e19"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784427,
+          "cz": -2,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 18,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "50b17fa3ff7498536dd856f340537176a7a9a80b8531000944dd1207f4f31788",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "721fb105b8d24c0ba5dc9aa72990f5e688cff6902f27f07349d6dda087882776",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "b64162cc782061c84ecf6f5ec545de164e141002fe309be55198fb0300345b45",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "ae492eb883b2c0533b0315cdab897c5045df6e4afa8918a97a62471b9536acb6"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784427,
+          "cz": -1,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 19,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "5738c77a67526ad146997b638d91fb36643ee9a6887db50c1d7eb4c1c78635c2",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "0df6538e57aafabbc8afe1d833a7470816f3de8161cc6f327dce0bff323077b2",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "631001542973cbc76cc6dc779c4aa9988b4d9d92d4752852cf340f5a4f0a54e9",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "0378a58378c4918e1263d610f43676ea3ee77aebe193256590c493471fa709b8"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784427,
+          "cz": 0,
+          "region": "r.24513.0.mcr",
+          "sector_start": 22,
+          "sector_count": 2,
+          "compression": 2,
+          "nbt_payload_sha256": "8dca509d057615e1ad65d8cd4043a52dde345aa04ce3c6beb0c81a6241cec213",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "e4edca700694a3983d25acdce849e796ac37ee084261cd9b0b4dc4f618c1351a",
+            "Data": "2bbe6f14982969eb0973ce3253f9b324be248c75b57e94901c9ce1d39fe93da8",
+            "SkyLight": "a1ab69cb7df0d6cfa82ad169e8cee30f308d4973f0460cd17aef1d42e7193c1f",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "d7e65c49b4998436da43581dcb96fd7894e1ecf2dacecf5112d27caea6cbd8a8"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784427,
+          "cz": 1,
+          "region": "r.24513.0.mcr",
+          "sector_start": 24,
+          "sector_count": 2,
+          "compression": 2,
+          "nbt_payload_sha256": "2d20fae15041d82f60d0510d787075303a1639fca2b0615b4f7f379ff153a66b",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "df65b86ad923200cb80a482ab7d0e8cd3f3799ab54bfa789e8fd8236685ac762",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "10842ebc745c9fdfe4df69ad3970c8e0c93770e18ceb50eee343b07fdaa5d2ba",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "84d58f772534db66b6806f09aa167fa662766c8858d1fb71a0f024c43500d58b"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784427,
+          "cz": 2,
+          "region": "r.24513.0.mcr",
+          "sector_start": 26,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "d2dc2772899460c953361f480c317e5f3a45abbd2f5f8c89f3f1beeaf8ef7bf8",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "36584ee52aa2b2504a9bc4a1b7ecf3fdd0ce4d76ee58c17451dbc5aff6895b26",
+            "Data": "ab72d4ac501dcfbe50061b2602114d312759e3e32e740a0bbe5a501dc1b5d6d8",
+            "SkyLight": "ca63dec3a99586a5ec5061e7f1643519d70456f18ab8915438dba5018ff1766e",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "072619f8cb620c1fc417e42830339ffb863f89f8f44ed0231ba2c1148748fb29"
+          },
+          "terrain_populated": true,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": true
+          }
+        },
+        {
+          "cx": 784427,
+          "cz": 3,
+          "region": "r.24513.0.mcr",
+          "sector_start": 27,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "dd9e6fd0bf27f2dcd19c16ed42ecc0be7f15cdaa6890a84492b79512ac664a47",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "a06e620579dbf868e6dde1d70da1684da9ffeb3d5c3c17147a2845480bdc863b",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "1ce1ff6340a332e5c3496f8c478f7eed2ece537207744e35f81e82f9b151fe53",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "230d468cd56e0144ce92aa9df60494687068864126bd4284e4faf78b95e35d70"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 784428,
+          "cz": -3,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 20,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "651b3ae652b4a8cd7393a557e2db9cbc472e6b131ef22944ce3e57938f6306b5",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "0a37fa531b44148257103b52aa83074647503c8bde281aad184222aff8605596",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "412fd329264679e2ca653e349627bcf3e82def6180efca3af021430e1964621e",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "c243dab1994f4273da47d7f66ea51317f6a9c57bdf38165cf5e51586711507ed"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 784428,
+          "cz": -2,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 21,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "1de1252463b62885a0c3d5df387c2664428893e8a5afe612354bd0fcd7cb6f78",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "3080a3a42ec0594a92b433140309c8d53659f683b8a0b19677734b97f9e78ba5",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "e7360a613dc802fd26f8566b8f67cdfcfd6a9a72ffc35835aa98072c07fb2dad",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "01675cf3c0a2567fb0733bcaa86ef643b8babea867018b0b2e19678f33119a78"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 784428,
+          "cz": -1,
+          "region": "r.24513.-1.mcr",
+          "sector_start": 22,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "7302a329eaf4e59f513d2688848af767cfb608eea6790966fc2dada6fa099c02",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "5261dd458934001c192ea5ae82a580f9da1f54d121bd8cb958085e22ef78baa4",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "453723f149a826d51e7f8da5222c55f35455a3ede1779e3d8ee7f913d65468b5",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "7bf4180c17bbb4f93a8009b711cabfacb91ecceb28cbd4a346804e08b4c416a9"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 784428,
+          "cz": 0,
+          "region": "r.24513.0.mcr",
+          "sector_start": 28,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "2b09f409daed259b6f194fcd255678eff0d8d40acd32cc926b3152a6925a8ac6",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "e3a27fe8c183b1337456c6534a604c583c6fbeafa9cc0754bb71e2c279f61995",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "996a16f0b2a4748f16866c2b69b385951dd63b77c929ec8ac9afb27d6b2252b6",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "86c816dcae9d6ef8928a8da5a0f5172a6025ae20a8b4ee7f04d90941abf433dc"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 784428,
+          "cz": 1,
+          "region": "r.24513.0.mcr",
+          "sector_start": 29,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "31dc892898556bfae23387e4101cf58f9c7d1222db1cb7d18bec7e3ab5fceda3",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "73bb68962d417055459635cec7510582b579062e877f670eefda2ab7e38eee79",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "a56b640398b4f05d13679b770ea3e065623a223b53f102003fb8d43baf48dcd7",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "a08f7ddd9e8dc90318eb217f77c7246258929e0dd1e82043ca8d8b30804a4450"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 784428,
+          "cz": 2,
+          "region": "r.24513.0.mcr",
+          "sector_start": 30,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "7f0dc2805b9380b0bf9a6c91cd0b3c62604dc6868823c2c0dc96652e2094a9e4",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "3931fa365e9df8a761fa5c997344b549788b0d303747aa879e59af3ad895eb26",
+            "Data": "e2ffc6598981e314cf26ab1acddeb0b8b1d722861ee7f95fc6de8a93d8c42fe6",
+            "SkyLight": "d41ac5f0add9f33cf0f47626cab2bd856492e288ee44488c36968afaa233c813",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "87f3f631d9aa1c3cab3fc698f8534e8097e96aec05cab0ab4154e2857ad46d9f"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        },
+        {
+          "cx": 784428,
+          "cz": 3,
+          "region": "r.24513.0.mcr",
+          "sector_start": 31,
+          "sector_count": 1,
+          "compression": 2,
+          "nbt_payload_sha256": "bec22228593f0130f4b2ea40b286c86368cdef2d24d585a4f66a171ecf10b73a",
+          "nbt_payload_bytes": 82360,
+          "timestamp": 1798659243,
+          "array_sha256": {
+            "Blocks": "0cfc011ebc43001250ec4db1f86b60f81f170ad0c6893c84d9377f8734a990fc",
+            "Data": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "SkyLight": "1b6c03db4e0fb4fb12f6d15bc9c492dbab29365d5d45cff858a0d27af7abc56a",
+            "BlockLight": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "HeightMap": "24f599da43950173e1d55fa04b1c97f22e0a7193ea7d782b407cf3de5f90506c"
+          },
+          "terrain_populated": false,
+          "entities_count": 0,
+          "tile_entities_count": 0,
+          "native_flags": {
+            "initial_ephemeral_o": true,
+            "read_ephemeral_o": false,
+            "native_persisted_terrain_populated": false
+          }
+        }
+      ],
+      "actual_frozen_files": [
+        {
+          "path": "ASHEN_BETA42_ONSET_STAGED/level.dat",
+          "sha256": "c913e375e9176989881126b4e1055091f7163115f6832edbe08a00f7c8b14e76",
+          "bytes": 365
+        },
+        {
+          "path": "ASHEN_BETA42_ONSET_STAGED/region/r.-1.-1.mcr",
+          "sha256": "19e431d638bf82a53c615c1260dda833e1d37f1eac4bad242810f2345004633a",
+          "bytes": 12288
+        },
+        {
+          "path": "ASHEN_BETA42_ONSET_STAGED/region/r.0.-1.mcr",
+          "sha256": "034ab4120369914259cfbd849e59ee7e996c26db0c2f54bac16a77a4c8fb0408",
+          "bytes": 20480
+        },
+        {
+          "path": "ASHEN_BETA42_ONSET_STAGED/region/r.0.0.mcr",
+          "sha256": "63b7c397e5d436be6bc0af1672bc416e88f84a86ad2bf1c8daf4886e5f0e14a8",
+          "bytes": 12288
+        },
+        {
+          "path": "ASHEN_BETA42_ONSET_STAGED/region/r.24513.-1.mcr",
+          "sha256": "ded4a6a815382b7d05670e1bb79b2d02c515fbd8a57cb1e83d48e8c0548c3b47",
+          "bytes": 94208
+        },
+        {
+          "path": "ASHEN_BETA42_ONSET_STAGED/region/r.24513.0.mcr",
+          "sha256": "d30ddaffe42fb159a00e7c67a9551a7254438333309fe0befb1af6b5efb0f5a8",
+          "bytes": 131072
+        },
+        {
+          "path": "ASHEN_BETA42_ONSET_STAGED/session.lock",
+          "sha256": "42291a600fd7e753006307d853330c215630da464d5d4e1830beebf79329b33a",
+          "bytes": 8
+        }
+      ]
+    }
+  ]
+}
