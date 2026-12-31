@@ -1,0 +1,29 @@
+{
+  "scope": "Fresh source/raw archive extraction, exact independent verifier reproduction, JDK25 recompilation, actual native reverse-grid order base-column queries all eight seeds and both matched-debug condition JVMs, exact raw byte and sorted native result-row comparison. No actual client/render/full chunk/collision claim.",
+  "source_archive_sha256": "5303c51e6199787703acaa496cc27c01d345cdaaad63de31bd616f764fb97c7a",
+  "raw_archive_sha256": "fc16a4f38effa8a340803dd8d93a665052148d8a3c142b5ffec98bc04ed6813e",
+  "reproduced_receipt_sha256": "ffa5113675101d598a72c651c14d9081ee52a9eaa62033d32677c4ebb8579e47",
+  "total_regenerated_columns": 3120,
+  "total_identical_raw_bytes": 3727360,
+  "all_identical": true,
+  "runs": [
+    {
+      "condition": "debug_control",
+      "regenerated_columns": 1560,
+      "identical_raw_bytes": 1863680,
+      "all_raw_byte_identical": true,
+      "sorted_native_rows_identical": true,
+      "forward_log_sha256": "fb891669e2437ce715b4eb3a89b2076828037a07fb6492e34f01370e4f7b6535",
+      "reverse_log_sha256": "d866231d195b74e377cd568df051fea02e9ccbfac4575c728775eeb08a27088b"
+    },
+    {
+      "condition": "farlands_debug",
+      "regenerated_columns": 1560,
+      "identical_raw_bytes": 1863680,
+      "all_raw_byte_identical": true,
+      "sorted_native_rows_identical": true,
+      "forward_log_sha256": "639478f826170151083e91a61ca25eed97edd22844f69022431bbb19f6ddf012",
+      "reverse_log_sha256": "cd492e92756f96d31a0a4fbba763c4fbe8f6c968d036faa2e59961c5be42019c"
+    }
+  ]
+}

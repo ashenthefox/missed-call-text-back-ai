@@ -1,0 +1,1595 @@
+{
+  "scope": "Fixed preregistered exact native official 26.3-pre2 getBaseColumn grid for eight new disjoint seeds, signed X/Z axes in three dimensions. Same DEBUG_ENABLED true in both conditions, Farlands debug property only treatment; no actual game launch. The sampling is finite and not proof transition at every nearby coordinate.",
+  "seeds": [
+    0,
+    1,
+    -1,
+    20261230,
+    987654321,
+    -987654321,
+    2147483647,
+    -2147483648
+  ],
+  "conditions": [
+    "debug_control",
+    "farlands_debug"
+  ],
+  "condition_jvm_flags": {
+    "debug_control": [
+      "-DMC_DEBUG_ENABLED"
+    ],
+    "farlands_debug": [
+      "-DMC_DEBUG_ENABLED",
+      "-DMC_DEBUG_ENABLE_FARLANDS"
+    ]
+  },
+  "coordinates": [
+    {
+      "dimension": "overworld",
+      "axis": "ORIGIN",
+      "radius": 0,
+      "x": 0,
+      "z": 0,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 1024,
+      "x": 1024,
+      "z": 0,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 1024,
+      "x": -1024,
+      "z": 0,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 1024,
+      "x": 0,
+      "z": 1024,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 1024,
+      "x": 0,
+      "z": -1024,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 2700000,
+      "x": 2700000,
+      "z": 0,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 2700000,
+      "x": -2700000,
+      "z": 0,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 2700000,
+      "x": 0,
+      "z": 2700000,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 2700000,
+      "x": 0,
+      "z": -2700000,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 2799999,
+      "x": 2799999,
+      "z": 0,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 2799999,
+      "x": -2799999,
+      "z": 0,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 2799999,
+      "x": 0,
+      "z": 2799999,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 2799999,
+      "x": 0,
+      "z": -2799999,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 2800000,
+      "x": 2800000,
+      "z": 0,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 2800000,
+      "x": -2800000,
+      "z": 0,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 2800000,
+      "x": 0,
+      "z": 2800000,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 2800000,
+      "x": 0,
+      "z": -2800000,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 2810000,
+      "x": 2810000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 2810000,
+      "x": -2810000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 2810000,
+      "x": 0,
+      "z": 2810000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 2810000,
+      "x": 0,
+      "z": -2810000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 2819999,
+      "x": 2819999,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 2819999,
+      "x": -2819999,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 2819999,
+      "x": 0,
+      "z": 2819999,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 2819999,
+      "x": 0,
+      "z": -2819999,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 2820000,
+      "x": 2820000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 2820000,
+      "x": -2820000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 2820000,
+      "x": 0,
+      "z": 2820000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 2820000,
+      "x": 0,
+      "z": -2820000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 2820001,
+      "x": 2820001,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 2820001,
+      "x": -2820001,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 2820001,
+      "x": 0,
+      "z": 2820001,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 2820001,
+      "x": 0,
+      "z": -2820001,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 2850000,
+      "x": 2850000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 2850000,
+      "x": -2850000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 2850000,
+      "x": 0,
+      "z": 2850000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 2850000,
+      "x": 0,
+      "z": -2850000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 2900000,
+      "x": 2900000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 2900000,
+      "x": -2900000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 2900000,
+      "x": 0,
+      "z": 2900000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 2900000,
+      "x": 0,
+      "z": -2900000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 3000000,
+      "x": 3000000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 3000000,
+      "x": -3000000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 3000000,
+      "x": 0,
+      "z": 3000000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 3000000,
+      "x": 0,
+      "z": -3000000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 3200000,
+      "x": 3200000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 3200000,
+      "x": -3200000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 3200000,
+      "x": 0,
+      "z": 3200000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 3200000,
+      "x": 0,
+      "z": -3200000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 12550824,
+      "x": 12550824,
+      "z": 0,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 12550824,
+      "x": -12550824,
+      "z": 0,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 12550824,
+      "x": 0,
+      "z": 12550824,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 12550824,
+      "x": 0,
+      "z": -12550824,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 12600000,
+      "x": 12600000,
+      "z": 0,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 12600000,
+      "x": -12600000,
+      "z": 0,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 12600000,
+      "x": 0,
+      "z": 12600000,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 12600000,
+      "x": 0,
+      "z": -12600000,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 20000000,
+      "x": 20000000,
+      "z": 0,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 20000000,
+      "x": -20000000,
+      "z": 0,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 20000000,
+      "x": 0,
+      "z": 20000000,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 20000000,
+      "x": 0,
+      "z": -20000000,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 29999984,
+      "x": 29999984,
+      "z": 0,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 29999984,
+      "x": -29999984,
+      "z": 0,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 29999984,
+      "x": 0,
+      "z": 29999984,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 29999984,
+      "x": 0,
+      "z": -29999984,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "ORIGIN",
+      "radius": 0,
+      "x": 0,
+      "z": 0,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 1024,
+      "x": 1024,
+      "z": 0,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 1024,
+      "x": -1024,
+      "z": 0,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 1024,
+      "x": 0,
+      "z": 1024,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 1024,
+      "x": 0,
+      "z": -1024,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 2700000,
+      "x": 2700000,
+      "z": 0,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 2700000,
+      "x": -2700000,
+      "z": 0,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 2700000,
+      "x": 0,
+      "z": 2700000,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 2700000,
+      "x": 0,
+      "z": -2700000,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 3000000,
+      "x": 3000000,
+      "z": 0,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 3000000,
+      "x": -3000000,
+      "z": 0,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 3000000,
+      "x": 0,
+      "z": 3000000,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 3000000,
+      "x": 0,
+      "z": -3000000,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 12540000,
+      "x": 12540000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 12540000,
+      "x": -12540000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 12540000,
+      "x": 0,
+      "z": 12540000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 12540000,
+      "x": 0,
+      "z": -12540000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 12550000,
+      "x": 12550000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 12550000,
+      "x": -12550000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 12550000,
+      "x": 0,
+      "z": 12550000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 12550000,
+      "x": 0,
+      "z": -12550000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 12550816,
+      "x": 12550816,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 12550816,
+      "x": -12550816,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 12550816,
+      "x": 0,
+      "z": 12550816,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 12550816,
+      "x": 0,
+      "z": -12550816,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 12550824,
+      "x": 12550824,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 12550824,
+      "x": -12550824,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 12550824,
+      "x": 0,
+      "z": 12550824,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 12550824,
+      "x": 0,
+      "z": -12550824,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 12550832,
+      "x": 12550832,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 12550832,
+      "x": -12550832,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 12550832,
+      "x": 0,
+      "z": 12550832,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 12550832,
+      "x": 0,
+      "z": -12550832,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 12552000,
+      "x": 12552000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 12552000,
+      "x": -12552000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 12552000,
+      "x": 0,
+      "z": 12552000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 12552000,
+      "x": 0,
+      "z": -12552000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 12560000,
+      "x": 12560000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 12560000,
+      "x": -12560000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 12560000,
+      "x": 0,
+      "z": 12560000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 12560000,
+      "x": 0,
+      "z": -12560000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 12600000,
+      "x": 12600000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 12600000,
+      "x": -12600000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 12600000,
+      "x": 0,
+      "z": 12600000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 12600000,
+      "x": 0,
+      "z": -12600000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 12700000,
+      "x": 12700000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 12700000,
+      "x": -12700000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 12700000,
+      "x": 0,
+      "z": 12700000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 12700000,
+      "x": 0,
+      "z": -12700000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 12800000,
+      "x": 12800000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 12800000,
+      "x": -12800000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 12800000,
+      "x": 0,
+      "z": 12800000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 12800000,
+      "x": 0,
+      "z": -12800000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 13000000,
+      "x": 13000000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 13000000,
+      "x": -13000000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 13000000,
+      "x": 0,
+      "z": 13000000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 13000000,
+      "x": 0,
+      "z": -13000000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 20000000,
+      "x": 20000000,
+      "z": 0,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 20000000,
+      "x": -20000000,
+      "z": 0,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 20000000,
+      "x": 0,
+      "z": 20000000,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 20000000,
+      "x": 0,
+      "z": -20000000,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 29999984,
+      "x": 29999984,
+      "z": 0,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 29999984,
+      "x": -29999984,
+      "z": 0,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 29999984,
+      "x": 0,
+      "z": 29999984,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 29999984,
+      "x": 0,
+      "z": -29999984,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "ORIGIN",
+      "radius": 0,
+      "x": 0,
+      "z": 0,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 1024,
+      "x": 1024,
+      "z": 0,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 1024,
+      "x": -1024,
+      "z": 0,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 1024,
+      "x": 0,
+      "z": 1024,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 1024,
+      "x": 0,
+      "z": -1024,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 2700000,
+      "x": 2700000,
+      "z": 0,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 2700000,
+      "x": -2700000,
+      "z": 0,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 2700000,
+      "x": 0,
+      "z": 2700000,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 2700000,
+      "x": 0,
+      "z": -2700000,
+      "phase": "NORMAL_CONTROL"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 3000000,
+      "x": 3000000,
+      "z": 0,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 3000000,
+      "x": -3000000,
+      "z": 0,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 3000000,
+      "x": 0,
+      "z": 3000000,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 3000000,
+      "x": 0,
+      "z": -3000000,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 12540000,
+      "x": 12540000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 12540000,
+      "x": -12540000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 12540000,
+      "x": 0,
+      "z": 12540000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 12540000,
+      "x": 0,
+      "z": -12540000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 12550000,
+      "x": 12550000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 12550000,
+      "x": -12550000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 12550000,
+      "x": 0,
+      "z": 12550000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 12550000,
+      "x": 0,
+      "z": -12550000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 12550816,
+      "x": 12550816,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 12550816,
+      "x": -12550816,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 12550816,
+      "x": 0,
+      "z": 12550816,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 12550816,
+      "x": 0,
+      "z": -12550816,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 12550824,
+      "x": 12550824,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 12550824,
+      "x": -12550824,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 12550824,
+      "x": 0,
+      "z": 12550824,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 12550824,
+      "x": 0,
+      "z": -12550824,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 12550832,
+      "x": 12550832,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 12550832,
+      "x": -12550832,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 12550832,
+      "x": 0,
+      "z": 12550832,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 12550832,
+      "x": 0,
+      "z": -12550832,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 12552000,
+      "x": 12552000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 12552000,
+      "x": -12552000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 12552000,
+      "x": 0,
+      "z": 12552000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 12552000,
+      "x": 0,
+      "z": -12552000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 12560000,
+      "x": 12560000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 12560000,
+      "x": -12560000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 12560000,
+      "x": 0,
+      "z": 12560000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 12560000,
+      "x": 0,
+      "z": -12560000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 12600000,
+      "x": 12600000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 12600000,
+      "x": -12600000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 12600000,
+      "x": 0,
+      "z": 12600000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 12600000,
+      "x": 0,
+      "z": -12600000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 12700000,
+      "x": 12700000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 12700000,
+      "x": -12700000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 12700000,
+      "x": 0,
+      "z": 12700000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 12700000,
+      "x": 0,
+      "z": -12700000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 12800000,
+      "x": 12800000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 12800000,
+      "x": -12800000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 12800000,
+      "x": 0,
+      "z": 12800000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 12800000,
+      "x": 0,
+      "z": -12800000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 13000000,
+      "x": 13000000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 13000000,
+      "x": -13000000,
+      "z": 0,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 13000000,
+      "x": 0,
+      "z": 13000000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 13000000,
+      "x": 0,
+      "z": -13000000,
+      "phase": "ONSET_WINDOW"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 20000000,
+      "x": 20000000,
+      "z": 0,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 20000000,
+      "x": -20000000,
+      "z": 0,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 20000000,
+      "x": 0,
+      "z": 20000000,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 20000000,
+      "x": 0,
+      "z": -20000000,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 29999984,
+      "x": 29999984,
+      "z": 0,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 29999984,
+      "x": -29999984,
+      "z": 0,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 29999984,
+      "x": 0,
+      "z": 29999984,
+      "phase": "DISTANT_SAMPLING"
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 29999984,
+      "x": 0,
+      "z": -29999984,
+      "phase": "DISTANT_SAMPLING"
+    }
+  ],
+  "paired_coordinates": 1560,
+  "native_query_rows": 3120,
+  "dimension_height": "native DimensionType minY/height, exact NoiseColumn internal native returned minY/length read-only reflection; native getBlock fallback air outside returned noise interval explicitly marked. Full requested native accessor state IDs exported with active interval.",
+  "prior_seeds_excluded": [
+    42,
+    1337
+  ]
+}

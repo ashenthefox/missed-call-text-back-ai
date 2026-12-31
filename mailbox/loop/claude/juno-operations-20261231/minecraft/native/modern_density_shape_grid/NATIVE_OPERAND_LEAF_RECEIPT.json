@@ -1,0 +1,656 @@
+{
+  "scope": "Targeted extension from previously measured cache node 35, actual native individual density-function binding/sampling, exact support lattice x0/x4 and Y\u221264..320 step8 plus singleton point controls Y\u221264/0. Source-mapped native NoiseFunction jagged leaf first directly measured nonfinite in this bounded path; not runtime stack or proof of internal arithmetic producing infinities/NaN. Shared shift constants deduplicated, no claim all shift operands separately sampled. Parent cache array exact. No game/client or terrain rendering.",
+  "parent_operand_receipt_sha256": "0b4e3bbe7fc836ccb1ad448602742a1fd62f6fd2e930ed0e599121f75cd7ec36",
+  "official_server_jar_sha256": "18d6ad2986227ea55eb18f8ee6929999a4c48c0bbd623c36af3d2f64d3180e4a",
+  "source_sha256": "fc2e6dee735f2aadb67c55ff1851d1c34cb806bb16254b08cc8842325543bad0",
+  "source_helper_sha256": "9e98c6d6af4bd09c392b55fda2b85843db462bb7cabf211210038141c3e39d0f",
+  "verifier_sha256": "4056df0e0d35927f7bba93362a713a2922b1717365880c2a0bafa591fb403e66",
+  "source_data_hashes": {
+    "final_density.json": "a7e6b9f4618e27cb08ec37a294d8ca2a96747128a8d65d788dc418fda372cfb1",
+    "sloped_cheese.json": "5e2e7756881a4f2acf2e8c8dc826a04681939ff1dc7508ce868e865e92a069d7"
+  },
+  "source_noise_function": {
+    "type": "minecraft:noise",
+    "noise": "minecraft:jagged",
+    "xz_scale": 1500.0,
+    "y_scale": 0.0
+  },
+  "raw_files": {
+    "0.lattice": {
+      "sha256": "4106b34e11793574f3017df600e0809b6431307069c942309721f55746a69174",
+      "bytes": 392
+    },
+    "0.points": {
+      "sha256": "88ffecdb3fe5ec5449100f20365b570159df3da7f4fb3d3be8cdf948b5c588b6",
+      "bytes": 16
+    },
+    "1.lattice": {
+      "sha256": "4106b34e11793574f3017df600e0809b6431307069c942309721f55746a69174",
+      "bytes": 392
+    },
+    "1.points": {
+      "sha256": "88ffecdb3fe5ec5449100f20365b570159df3da7f4fb3d3be8cdf948b5c588b6",
+      "bytes": 16
+    },
+    "2.lattice": {
+      "sha256": "9e20d25e48e5b28886443808efb4508a3c2a8bac92fec66b6e1286f87e07d5a6",
+      "bytes": 392
+    },
+    "2.points": {
+      "sha256": "1343fc25f23bfe591f84a64f8492bf0fd734b949cdb224408524786e0494270a",
+      "bytes": 16
+    },
+    "3.lattice": {
+      "sha256": "4106b34e11793574f3017df600e0809b6431307069c942309721f55746a69174",
+      "bytes": 392
+    },
+    "3.points": {
+      "sha256": "88ffecdb3fe5ec5449100f20365b570159df3da7f4fb3d3be8cdf948b5c588b6",
+      "bytes": 16
+    },
+    "4.lattice": {
+      "sha256": "4106b34e11793574f3017df600e0809b6431307069c942309721f55746a69174",
+      "bytes": 392
+    },
+    "4.points": {
+      "sha256": "88ffecdb3fe5ec5449100f20365b570159df3da7f4fb3d3be8cdf948b5c588b6",
+      "bytes": 16
+    },
+    "5.lattice": {
+      "sha256": "3eefc4790b52024832ea4c03c6e7a781f3ef9416866a959b2777fce101ad9d61",
+      "bytes": 392
+    },
+    "5.points": {
+      "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "bytes": 16
+    }
+  },
+  "nodes": [
+    {
+      "index": 0,
+      "path": "supportInput.left.input.second.second.input.function.input.left.left.input.left.right",
+      "class": "net.minecraft.world.level.levelgen.densityfunction.op.CacheFunction",
+      "depth": 0,
+      "reflected_child_count": 1,
+      "lattice_x_counts": [
+        {
+          "x": 0,
+          "values": [
+            {
+              "bits": "ff800000",
+              "classification": "negative infinity",
+              "finite_value": null,
+              "count": 49
+            }
+          ]
+        },
+        {
+          "x": 4,
+          "values": [
+            {
+              "bits": "ffc00000",
+              "classification": "NaN",
+              "finite_value": null,
+              "count": 49
+            }
+          ]
+        }
+      ],
+      "point_controls": [
+        {
+          "x": 0,
+          "y": -64,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "ff800000",
+            "classification": "negative infinity",
+            "finite_value": null
+          },
+          "singleton_point": {
+            "bits": "ff800000",
+            "classification": "negative infinity",
+            "finite_value": null
+          },
+          "exact_bits_equal": true
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "ff800000",
+            "classification": "negative infinity",
+            "finite_value": null
+          },
+          "singleton_point": {
+            "bits": "ff800000",
+            "classification": "negative infinity",
+            "finite_value": null
+          },
+          "exact_bits_equal": true
+        },
+        {
+          "x": 4,
+          "y": -64,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "ffc00000",
+            "classification": "NaN",
+            "finite_value": null
+          },
+          "singleton_point": {
+            "bits": "ffc00000",
+            "classification": "NaN",
+            "finite_value": null
+          },
+          "exact_bits_equal": true
+        },
+        {
+          "x": 4,
+          "y": 0,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "ffc00000",
+            "classification": "NaN",
+            "finite_value": null
+          },
+          "singleton_point": {
+            "bits": "ffc00000",
+            "classification": "NaN",
+            "finite_value": null
+          },
+          "exact_bits_equal": true
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "path": "supportInput.left.input.second.second.input.function.input.left.left.input.left.right.input",
+      "class": "net.minecraft.world.level.levelgen.densityfunction.op.BinaryFunction",
+      "depth": 1,
+      "reflected_child_count": 2,
+      "lattice_x_counts": [
+        {
+          "x": 0,
+          "values": [
+            {
+              "bits": "ff800000",
+              "classification": "negative infinity",
+              "finite_value": null,
+              "count": 49
+            }
+          ]
+        },
+        {
+          "x": 4,
+          "values": [
+            {
+              "bits": "ffc00000",
+              "classification": "NaN",
+              "finite_value": null,
+              "count": 49
+            }
+          ]
+        }
+      ],
+      "point_controls": [
+        {
+          "x": 0,
+          "y": -64,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "ff800000",
+            "classification": "negative infinity",
+            "finite_value": null
+          },
+          "singleton_point": {
+            "bits": "ff800000",
+            "classification": "negative infinity",
+            "finite_value": null
+          },
+          "exact_bits_equal": true
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "ff800000",
+            "classification": "negative infinity",
+            "finite_value": null
+          },
+          "singleton_point": {
+            "bits": "ff800000",
+            "classification": "negative infinity",
+            "finite_value": null
+          },
+          "exact_bits_equal": true
+        },
+        {
+          "x": 4,
+          "y": -64,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "ffc00000",
+            "classification": "NaN",
+            "finite_value": null
+          },
+          "singleton_point": {
+            "bits": "ffc00000",
+            "classification": "NaN",
+            "finite_value": null
+          },
+          "exact_bits_equal": true
+        },
+        {
+          "x": 4,
+          "y": 0,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "ffc00000",
+            "classification": "NaN",
+            "finite_value": null
+          },
+          "singleton_point": {
+            "bits": "ffc00000",
+            "classification": "NaN",
+            "finite_value": null
+          },
+          "exact_bits_equal": true
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "path": "supportInput.left.input.second.second.input.function.input.left.left.input.left.right.input.left",
+      "class": "net.minecraft.world.level.levelgen.densityfunction.DensityFunctions$HolderHolder",
+      "depth": 2,
+      "reflected_child_count": 1,
+      "lattice_x_counts": [
+        {
+          "x": 0,
+          "values": [
+            {
+              "bits": "3cdc0368",
+              "classification": "finite",
+              "finite_value": 0.02685709297657013,
+              "count": 49
+            }
+          ]
+        },
+        {
+          "x": 4,
+          "values": [
+            {
+              "bits": "3d0075e3",
+              "classification": "finite",
+              "finite_value": 0.03136242553591728,
+              "count": 49
+            }
+          ]
+        }
+      ],
+      "point_controls": [
+        {
+          "x": 0,
+          "y": -64,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "3cdc0368",
+            "classification": "finite",
+            "finite_value": 0.02685709297657013
+          },
+          "singleton_point": {
+            "bits": "3cdc0368",
+            "classification": "finite",
+            "finite_value": 0.02685709297657013
+          },
+          "exact_bits_equal": true
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "3cdc0368",
+            "classification": "finite",
+            "finite_value": 0.02685709297657013
+          },
+          "singleton_point": {
+            "bits": "3cdc0368",
+            "classification": "finite",
+            "finite_value": 0.02685709297657013
+          },
+          "exact_bits_equal": true
+        },
+        {
+          "x": 4,
+          "y": -64,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "3d0075e3",
+            "classification": "finite",
+            "finite_value": 0.03136242553591728
+          },
+          "singleton_point": {
+            "bits": "3d0075e3",
+            "classification": "finite",
+            "finite_value": 0.03136242553591728
+          },
+          "exact_bits_equal": true
+        },
+        {
+          "x": 4,
+          "y": 0,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "3d0075e3",
+            "classification": "finite",
+            "finite_value": 0.03136242553591728
+          },
+          "singleton_point": {
+            "bits": "3d0075e3",
+            "classification": "finite",
+            "finite_value": 0.03136242553591728
+          },
+          "exact_bits_equal": true
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "path": "supportInput.left.input.second.second.input.function.input.left.left.input.left.right.input.right",
+      "class": "net.minecraft.world.level.levelgen.densityfunction.op.UnaryFunction",
+      "depth": 2,
+      "reflected_child_count": 1,
+      "lattice_x_counts": [
+        {
+          "x": 0,
+          "values": [
+            {
+              "bits": "ff800000",
+              "classification": "negative infinity",
+              "finite_value": null,
+              "count": 49
+            }
+          ]
+        },
+        {
+          "x": 4,
+          "values": [
+            {
+              "bits": "ffc00000",
+              "classification": "NaN",
+              "finite_value": null,
+              "count": 49
+            }
+          ]
+        }
+      ],
+      "point_controls": [
+        {
+          "x": 0,
+          "y": -64,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "ff800000",
+            "classification": "negative infinity",
+            "finite_value": null
+          },
+          "singleton_point": {
+            "bits": "ff800000",
+            "classification": "negative infinity",
+            "finite_value": null
+          },
+          "exact_bits_equal": true
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "ff800000",
+            "classification": "negative infinity",
+            "finite_value": null
+          },
+          "singleton_point": {
+            "bits": "ff800000",
+            "classification": "negative infinity",
+            "finite_value": null
+          },
+          "exact_bits_equal": true
+        },
+        {
+          "x": 4,
+          "y": -64,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "ffc00000",
+            "classification": "NaN",
+            "finite_value": null
+          },
+          "singleton_point": {
+            "bits": "ffc00000",
+            "classification": "NaN",
+            "finite_value": null
+          },
+          "exact_bits_equal": true
+        },
+        {
+          "x": 4,
+          "y": 0,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "ffc00000",
+            "classification": "NaN",
+            "finite_value": null
+          },
+          "singleton_point": {
+            "bits": "ffc00000",
+            "classification": "NaN",
+            "finite_value": null
+          },
+          "exact_bits_equal": true
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "path": "supportInput.left.input.second.second.input.function.input.left.left.input.left.right.input.right.input",
+      "class": "net.minecraft.world.level.levelgen.densityfunction.generator.NoiseFunction",
+      "depth": 3,
+      "reflected_child_count": 3,
+      "lattice_x_counts": [
+        {
+          "x": 0,
+          "values": [
+            {
+              "bits": "ff800000",
+              "classification": "negative infinity",
+              "finite_value": null,
+              "count": 49
+            }
+          ]
+        },
+        {
+          "x": 4,
+          "values": [
+            {
+              "bits": "ffc00000",
+              "classification": "NaN",
+              "finite_value": null,
+              "count": 49
+            }
+          ]
+        }
+      ],
+      "point_controls": [
+        {
+          "x": 0,
+          "y": -64,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "ff800000",
+            "classification": "negative infinity",
+            "finite_value": null
+          },
+          "singleton_point": {
+            "bits": "ff800000",
+            "classification": "negative infinity",
+            "finite_value": null
+          },
+          "exact_bits_equal": true
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "ff800000",
+            "classification": "negative infinity",
+            "finite_value": null
+          },
+          "singleton_point": {
+            "bits": "ff800000",
+            "classification": "negative infinity",
+            "finite_value": null
+          },
+          "exact_bits_equal": true
+        },
+        {
+          "x": 4,
+          "y": -64,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "ffc00000",
+            "classification": "NaN",
+            "finite_value": null
+          },
+          "singleton_point": {
+            "bits": "ffc00000",
+            "classification": "NaN",
+            "finite_value": null
+          },
+          "exact_bits_equal": true
+        },
+        {
+          "x": 4,
+          "y": 0,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "ffc00000",
+            "classification": "NaN",
+            "finite_value": null
+          },
+          "singleton_point": {
+            "bits": "ffc00000",
+            "classification": "NaN",
+            "finite_value": null
+          },
+          "exact_bits_equal": true
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "path": "supportInput.left.input.second.second.input.function.input.left.left.input.left.right.input.right.input.shiftX",
+      "class": "net.minecraft.world.level.levelgen.densityfunction.generator.ConstantFunction",
+      "depth": 4,
+      "reflected_child_count": 0,
+      "lattice_x_counts": [
+        {
+          "x": 0,
+          "values": [
+            {
+              "bits": "00000000",
+              "classification": "finite",
+              "finite_value": 0.0,
+              "count": 49
+            }
+          ]
+        },
+        {
+          "x": 4,
+          "values": [
+            {
+              "bits": "00000000",
+              "classification": "finite",
+              "finite_value": 0.0,
+              "count": 49
+            }
+          ]
+        }
+      ],
+      "point_controls": [
+        {
+          "x": 0,
+          "y": -64,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "00000000",
+            "classification": "finite",
+            "finite_value": 0.0
+          },
+          "singleton_point": {
+            "bits": "00000000",
+            "classification": "finite",
+            "finite_value": 0.0
+          },
+          "exact_bits_equal": true
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "00000000",
+            "classification": "finite",
+            "finite_value": 0.0
+          },
+          "singleton_point": {
+            "bits": "00000000",
+            "classification": "finite",
+            "finite_value": 0.0
+          },
+          "exact_bits_equal": true
+        },
+        {
+          "x": 4,
+          "y": -64,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "00000000",
+            "classification": "finite",
+            "finite_value": 0.0
+          },
+          "singleton_point": {
+            "bits": "00000000",
+            "classification": "finite",
+            "finite_value": 0.0
+          },
+          "exact_bits_equal": true
+        },
+        {
+          "x": 4,
+          "y": 0,
+          "z": -3200000,
+          "stepped_lattice": {
+            "bits": "00000000",
+            "classification": "finite",
+            "finite_value": 0.0
+          },
+          "singleton_point": {
+            "bits": "00000000",
+            "classification": "finite",
+            "finite_value": 0.0
+          },
+          "exact_bits_equal": true
+        }
+      ]
+    }
+  ],
+  "cold_exact_files": 12,
+  "cold_exact_bytes": 2448,
+  "cold_exact_log_rows": 8,
+  "holds": []
+}

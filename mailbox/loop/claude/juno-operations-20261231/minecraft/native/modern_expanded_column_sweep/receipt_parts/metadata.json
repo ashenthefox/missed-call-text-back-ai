@@ -1,0 +1,7431 @@
+{
+  "scope": "Exact official modern26.3-pre2 native normal-preset getBaseColumn, matched debug master true with only Farlands toggle different; finite eight-new-seed signed-axis grid. Native full dimension accessor and active returned noise interval distinguished; exact raw uint32 big-endian state IDs; native state category predicates. No client/pixel/final surface/carver/feature/structure/full chunk save/collision/traversal/visual endpoint. No unsampled coordinate or exact transition claim.",
+  "summary": {
+    "new_seeds": 8,
+    "dimensions": 3,
+    "paired_coordinates": 1560,
+    "native_query_rows": 3120,
+    "raw_bytes": 3727360,
+    "exact_changed_pairs": 866,
+    "exact_equal_pairs": 694,
+    "changed_state_positions_total": 76512,
+    "native_debug_solid_adjacent_declines": 395,
+    "sampled_solid_reappearance_after_zero_with_prior_change": 1,
+    "sampled_changed_to_equal_pairs": 57,
+    "matched_debug_master_true": true
+  },
+  "plan_sha256": "f1459132ef946360fc3eaa71bcc3a0568055182395d968d37eaccb91ae319736",
+  "grid_sha256": "5dba43d166847d5ece5a2faf5b86d03b50b2746a884d47623b789c4c25eb6eb2",
+  "prior_flag_off_off_column_receipt_sha256": "9a5b831b0d93ebdf79f202b82b04503b60ec6180c40b8c6477e5d20cf522cab9",
+  "official_server_bundle_sha256": "5a737be8280dedc40832f92cc4c16b9d328a5bbc247f9a79f24cb72c3421253c",
+  "official_server_inner_sha256": "18d6ad2986227ea55eb18f8ee6929999a4c48c0bbd623c36af3d2f64d3180e4a",
+  "source_class_hashes": {
+    "net/minecraft/SharedConstants.class": "dd0dbc09f49cf98efbbeeea2695ef2defc13ff773d880f50ec1bf7810cfd8bc2",
+    "net/minecraft/world/level/levelgen/NoiseBasedChunkGenerator.class": "d25d8552be8b11a0481f409d4649da024a048488134cfb51c6e4664cf647a412",
+    "net/minecraft/world/level/NoiseColumn.class": "1b37d9dd8995184bb026a188832d3b949b0140d935c6a0c5c6566f892811cb38",
+    "net/minecraft/world/level/levelgen/RandomState.class": "f338f5b5b6c13f31dee349d668d6aa1722adcf3da64ec0ea152c7a96f11deec3",
+    "net/minecraft/world/level/levelgen/synth/GradientNoise.class": "b58e246ec5325384666ed2897e36c74229e990d6c9cb65c629cc540ad2cc3d27",
+    "net/minecraft/world/level/levelgen/synth/PerlinNoise.class": "d6201755718aaa7ba7de631b9f5801e29027096389d5172ce146c56f9b37d909",
+    "net/minecraft/world/level/levelgen/synth/BlendedNoise.class": "8a0a8ef62e605fdfde9a13253f7ad2efd3f342f3aac5d598e8573acf6c56674b",
+    "net/minecraft/world/level/levelgen/synth/SimplexNoise.class": "43bce6d60f9c61b7d6bb6043ac42045a711d79cf4fbfb4a3dfc35c36f2db9291"
+  },
+  "source_sha256": "83dd48528438bd63ccb343bad684da9b5609d4b019f313d2d99558bfa53b15f4",
+  "verifier_sha256": "86da810fbecfc24f440513f0e799bf671703922454cbe947b912dd4ccac869f6",
+  "native_log_sha256": {
+    "debug_control": "fb891669e2437ce715b4eb3a89b2076828037a07fb6492e34f01370e4f7b6535",
+    "farlands_debug": "639478f826170151083e91a61ca25eed97edd22844f69022431bbb19f6ddf012"
+  },
+  "native_encountered_state_registry": {
+    "0": {
+      "block": "minecraft:air",
+      "native_is_air": true,
+      "native_is_water": false,
+      "native_is_lava": false,
+      "native_is_solid": false,
+      "native_fluid_empty": true,
+      "category": "air"
+    },
+    "1": {
+      "block": "minecraft:stone",
+      "native_is_air": false,
+      "native_is_water": false,
+      "native_is_lava": false,
+      "native_is_solid": true,
+      "native_fluid_empty": true,
+      "category": "solid"
+    },
+    "89": {
+      "block": "minecraft:water",
+      "native_is_air": false,
+      "native_is_water": true,
+      "native_is_lava": false,
+      "native_is_solid": false,
+      "native_fluid_empty": false,
+      "category": "water"
+    },
+    "105": {
+      "block": "minecraft:lava",
+      "native_is_air": false,
+      "native_is_water": false,
+      "native_is_lava": true,
+      "native_is_solid": false,
+      "native_fluid_empty": false,
+      "category": "lava"
+    },
+    "8667": {
+      "block": "minecraft:netherrack",
+      "native_is_air": false,
+      "native_is_water": false,
+      "native_is_lava": false,
+      "native_is_solid": true,
+      "native_fluid_empty": true,
+      "category": "solid"
+    },
+    "11211": {
+      "block": "minecraft:end_stone",
+      "native_is_air": false,
+      "native_is_water": false,
+      "native_is_lava": false,
+      "native_is_solid": true,
+      "native_fluid_empty": true,
+      "category": "solid"
+    }
+  },
+  "phase_dimension_summary": [
+    {
+      "dimension": "overworld",
+      "phase": "DISTANT_SAMPLING",
+      "pairs": 128,
+      "changed_pairs": 128,
+      "changed_state_positions_total": 15847,
+      "control_no_solid": 0,
+      "farlands_no_solid": 128,
+      "control_solid_to_farlands_no_solid": 128,
+      "control_no_solid_to_farlands_solid": 0,
+      "farlands_all_air": 0,
+      "farlands_no_solid_but_fluid": 128,
+      "control_active_solid_mean": 123.8046875,
+      "farlands_active_solid_mean": 0
+    },
+    {
+      "dimension": "overworld",
+      "phase": "NORMAL_CONTROL",
+      "pairs": 136,
+      "changed_pairs": 0,
+      "changed_state_positions_total": 0,
+      "control_no_solid": 0,
+      "farlands_no_solid": 0,
+      "control_solid_to_farlands_no_solid": 0,
+      "control_no_solid_to_farlands_solid": 0,
+      "farlands_all_air": 0,
+      "farlands_no_solid_but_fluid": 0,
+      "control_active_solid_mean": 120.68382352941177,
+      "farlands_active_solid_mean": 120.68382352941177
+    },
+    {
+      "dimension": "overworld",
+      "phase": "ONSET_WINDOW",
+      "pairs": 256,
+      "changed_pairs": 224,
+      "changed_state_positions_total": 27245,
+      "control_no_solid": 0,
+      "farlands_no_solid": 223,
+      "control_solid_to_farlands_no_solid": 223,
+      "control_no_solid_to_farlands_solid": 0,
+      "farlands_all_air": 0,
+      "farlands_no_solid_but_fluid": 223,
+      "control_active_solid_mean": 122.44140625,
+      "farlands_active_solid_mean": 16.65625
+    },
+    {
+      "dimension": "the_end",
+      "phase": "DISTANT_SAMPLING",
+      "pairs": 96,
+      "changed_pairs": 27,
+      "changed_state_positions_total": 941,
+      "control_no_solid": 55,
+      "farlands_no_solid": 82,
+      "control_solid_to_farlands_no_solid": 27,
+      "control_no_solid_to_farlands_solid": 0,
+      "farlands_all_air": 82,
+      "farlands_no_solid_but_fluid": 0,
+      "control_active_solid_mean": 14.65625,
+      "farlands_active_solid_mean": 4.854166666666667
+    },
+    {
+      "dimension": "the_end",
+      "phase": "NORMAL_CONTROL",
+      "pairs": 72,
+      "changed_pairs": 0,
+      "changed_state_positions_total": 0,
+      "control_no_solid": 51,
+      "farlands_no_solid": 51,
+      "control_solid_to_farlands_no_solid": 0,
+      "control_no_solid_to_farlands_solid": 0,
+      "farlands_all_air": 51,
+      "farlands_no_solid_but_fluid": 0,
+      "control_active_solid_mean": 9.61111111111111,
+      "farlands_active_solid_mean": 9.61111111111111
+    },
+    {
+      "dimension": "the_end",
+      "phase": "ONSET_WINDOW",
+      "pairs": 352,
+      "changed_pairs": 183,
+      "changed_state_positions_total": 9392,
+      "control_no_solid": 183,
+      "farlands_no_solid": 186,
+      "control_solid_to_farlands_no_solid": 70,
+      "control_no_solid_to_farlands_solid": 67,
+      "farlands_all_air": 186,
+      "farlands_no_solid_but_fluid": 0,
+      "control_active_solid_mean": 16.801136363636363,
+      "farlands_active_solid_mean": 23.693181818181817
+    },
+    {
+      "dimension": "the_nether",
+      "phase": "DISTANT_SAMPLING",
+      "pairs": 96,
+      "changed_pairs": 64,
+      "changed_state_positions_total": 5243,
+      "control_no_solid": 0,
+      "farlands_no_solid": 64,
+      "control_solid_to_farlands_no_solid": 64,
+      "control_no_solid_to_farlands_solid": 0,
+      "farlands_all_air": 0,
+      "farlands_no_solid_but_fluid": 64,
+      "control_active_solid_mean": 83.55208333333333,
+      "farlands_active_solid_mean": 28.9375
+    },
+    {
+      "dimension": "the_nether",
+      "phase": "NORMAL_CONTROL",
+      "pairs": 72,
+      "changed_pairs": 0,
+      "changed_state_positions_total": 0,
+      "control_no_solid": 0,
+      "farlands_no_solid": 0,
+      "control_solid_to_farlands_no_solid": 0,
+      "control_no_solid_to_farlands_solid": 0,
+      "farlands_all_air": 0,
+      "farlands_no_solid_but_fluid": 0,
+      "control_active_solid_mean": 84.77777777777777,
+      "farlands_active_solid_mean": 84.77777777777777
+    },
+    {
+      "dimension": "the_nether",
+      "phase": "ONSET_WINDOW",
+      "pairs": 352,
+      "changed_pairs": 240,
+      "changed_state_positions_total": 17844,
+      "control_no_solid": 0,
+      "farlands_no_solid": 128,
+      "control_solid_to_farlands_no_solid": 128,
+      "control_no_solid_to_farlands_solid": 0,
+      "farlands_all_air": 0,
+      "farlands_no_solid_but_fluid": 128,
+      "control_active_solid_mean": 87.00852272727273,
+      "farlands_active_solid_mean": 48.03125
+    }
+  ],
+  "per_seed_dimension_axis_summary": [
+    {
+      "seed": -2147483648,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        -2819999,
+        0
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        0,
+        -2819999
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        2819999,
+        0
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        0,
+        2819999
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        -12550832,
+        0
+      ],
+      "changed_pairs": 4,
+      "farlands_solid_positive_columns": 7,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        0,
+        -12550832
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 4,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        12550824,
+        0
+      ],
+      "changed_pairs": 8,
+      "farlands_solid_positive_columns": 4,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        0,
+        12550824
+      ],
+      "changed_pairs": 6,
+      "farlands_solid_positive_columns": 6,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        -12550832,
+        0
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        0,
+        -12550832
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        12550824,
+        0
+      ],
+      "changed_pairs": 10,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        0,
+        12550824
+      ],
+      "changed_pairs": 10,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -987654321,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        -2819999,
+        0
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -987654321,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        0,
+        -2819999
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -987654321,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        2819999,
+        0
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -987654321,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        0,
+        2819999
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        -12550832,
+        0
+      ],
+      "changed_pairs": 4,
+      "farlands_solid_positive_columns": 6,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        0,
+        -12550832
+      ],
+      "changed_pairs": 5,
+      "farlands_solid_positive_columns": 3,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        12550824,
+        0
+      ],
+      "changed_pairs": 7,
+      "farlands_solid_positive_columns": 6,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        0,
+        12550824
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 7,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        -12550832,
+        0
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        0,
+        -12550832
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        12550824,
+        0
+      ],
+      "changed_pairs": 10,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        0,
+        12550824
+      ],
+      "changed_pairs": 10,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -1,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        -2819999,
+        0
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -1,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        0,
+        -2819999
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -1,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        2819999,
+        0
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -1,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        0,
+        2819999
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        -12550832,
+        0
+      ],
+      "changed_pairs": 5,
+      "farlands_solid_positive_columns": 6,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        0,
+        -12550832
+      ],
+      "changed_pairs": 5,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        12550824,
+        0
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 6,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        0,
+        12550824
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 7,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        -12550832,
+        0
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        0,
+        -12550832
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        12550824,
+        0
+      ],
+      "changed_pairs": 10,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        0,
+        12550824
+      ],
+      "changed_pairs": 10,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 0,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        -2819999,
+        0
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 0,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        0,
+        -2819999
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 0,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        2819999,
+        0
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 0,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        0,
+        2819999
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        -12550832,
+        0
+      ],
+      "changed_pairs": 6,
+      "farlands_solid_positive_columns": 8,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        0,
+        -12550832
+      ],
+      "changed_pairs": 5,
+      "farlands_solid_positive_columns": 7,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        12550824,
+        0
+      ],
+      "changed_pairs": 6,
+      "farlands_solid_positive_columns": 7,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        0,
+        12550824
+      ],
+      "changed_pairs": 6,
+      "farlands_solid_positive_columns": 6,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        -12550832,
+        0
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        0,
+        -12550832
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        12550824,
+        0
+      ],
+      "changed_pairs": 10,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        0,
+        12550824
+      ],
+      "changed_pairs": 10,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 1,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        -2819999,
+        0
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 1,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        0,
+        -2819999
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 1,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        2819999,
+        0
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 1,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        0,
+        2819999
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        -12550832,
+        0
+      ],
+      "changed_pairs": 6,
+      "farlands_solid_positive_columns": 4,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        0,
+        -12550832
+      ],
+      "changed_pairs": 7,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        12550824,
+        0
+      ],
+      "changed_pairs": 7,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        0,
+        12550824
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 8,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        -12550832,
+        0
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        0,
+        -12550832
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        12550824,
+        0
+      ],
+      "changed_pairs": 10,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        0,
+        12550824
+      ],
+      "changed_pairs": 10,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 20261230,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        -2819999,
+        0
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 20261230,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        0,
+        -2819999
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 6,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 20261230,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        2819999,
+        0
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 20261230,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        0,
+        2819999
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        -12550832,
+        0
+      ],
+      "changed_pairs": 8,
+      "farlands_solid_positive_columns": 7,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        0,
+        -12550832
+      ],
+      "changed_pairs": 7,
+      "farlands_solid_positive_columns": 7,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        12550824,
+        0
+      ],
+      "changed_pairs": 7,
+      "farlands_solid_positive_columns": 6,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        0,
+        12550824
+      ],
+      "changed_pairs": 6,
+      "farlands_solid_positive_columns": 7,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        -12550832,
+        0
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        0,
+        -12550832
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        12550824,
+        0
+      ],
+      "changed_pairs": 10,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        0,
+        12550824
+      ],
+      "changed_pairs": 10,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 987654321,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        -2819999,
+        0
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 987654321,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        0,
+        -2819999
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 987654321,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        2819999,
+        0
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 987654321,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        0,
+        2819999
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        -12550832,
+        0
+      ],
+      "changed_pairs": 7,
+      "farlands_solid_positive_columns": 7,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        0,
+        -12550832
+      ],
+      "changed_pairs": 7,
+      "farlands_solid_positive_columns": 6,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        12550824,
+        0
+      ],
+      "changed_pairs": 7,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        0,
+        12550824
+      ],
+      "changed_pairs": 5,
+      "farlands_solid_positive_columns": 7,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        -12550832,
+        0
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        0,
+        -12550832
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        12550824,
+        0
+      ],
+      "changed_pairs": 10,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        0,
+        12550824
+      ],
+      "changed_pairs": 10,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        -2819999,
+        0
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        0,
+        -2819999
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        2819999,
+        0
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 2819999,
+      "first_sampled_change_coord": [
+        0,
+        2819999
+      ],
+      "changed_pairs": 11,
+      "farlands_solid_positive_columns": 5,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        -12550832,
+        0
+      ],
+      "changed_pairs": 6,
+      "farlands_solid_positive_columns": 8,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        0,
+        -12550832
+      ],
+      "changed_pairs": 6,
+      "farlands_solid_positive_columns": 4,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        12550824,
+        0
+      ],
+      "changed_pairs": 5,
+      "farlands_solid_positive_columns": 6,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        0,
+        12550824
+      ],
+      "changed_pairs": 7,
+      "farlands_solid_positive_columns": 6,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        -12550832,
+        0
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "first_sampled_change_radius": 12550832,
+      "first_sampled_change_coord": [
+        0,
+        -12550832
+      ],
+      "changed_pairs": 9,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        12550824,
+        0
+      ],
+      "changed_pairs": 10,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "first_sampled_change_radius": 12550824,
+      "first_sampled_change_coord": [
+        0,
+        12550824
+      ],
+      "changed_pairs": 10,
+      "farlands_solid_positive_columns": 10,
+      "not_exact_continuous_threshold_claim": true
+    }
+  ],
+  "per_radius_dimension_axis_summary": [
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 1024,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 93,
+      "farlands_solid_max": 150
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 2700000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 109,
+      "farlands_solid_max": 158
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 2799999,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 111,
+      "farlands_solid_max": 157
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 2800000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 109,
+      "farlands_solid_max": 157
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 2810000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 114,
+      "farlands_solid_max": 159
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 2819999,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 2820000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 2820001,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 2850000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 2900000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 3000000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 3200000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 12550824,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 12600000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 20000000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "radius": 29999984,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 1024,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 88,
+      "farlands_solid_max": 179
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 2700000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 88,
+      "farlands_solid_max": 121
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 2799999,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 51,
+      "farlands_solid_max": 132
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 2800000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 51,
+      "farlands_solid_max": 133
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 2810000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 109,
+      "farlands_solid_max": 131
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 2819999,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 2820000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 2820001,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 2850000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 2900000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 3000000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 3200000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 7,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 299
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 12550824,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 12600000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 20000000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "radius": 29999984,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 1024,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 104,
+      "farlands_solid_max": 149
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 2700000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 91,
+      "farlands_solid_max": 186
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 2799999,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 85,
+      "farlands_solid_max": 156
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 2800000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 85,
+      "farlands_solid_max": 155
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 2810000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 76,
+      "farlands_solid_max": 180
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 2819999,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 2820000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 2820001,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 2850000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 2900000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 3000000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 3200000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 12550824,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 12600000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 20000000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "radius": 29999984,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 1024,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 92,
+      "farlands_solid_max": 168
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 2700000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 101,
+      "farlands_solid_max": 173
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 2799999,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 104,
+      "farlands_solid_max": 133
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 2800000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 103,
+      "farlands_solid_max": 134
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 2810000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 92,
+      "farlands_solid_max": 134
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 2819999,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 2820000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 2820001,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 2850000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 2900000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 3000000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 3200000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 12550824,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 12600000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 20000000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "radius": 29999984,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 1024,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 7,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 48
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 2700000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 5,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 33
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 3000000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 5,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 41
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 12540000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 4,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 30
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 12550000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 3,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 44
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 12550816,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 1,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 51
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 12550824,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 2,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 49
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 12550832,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 36,
+      "farlands_solid_max": 72
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 12552000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 37,
+      "farlands_solid_max": 76
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 12560000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 41,
+      "farlands_solid_max": 71
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 12600000,
+      "seeds": 8,
+      "changed_seeds": 4,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 12700000,
+      "seeds": 8,
+      "changed_seeds": 2,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 12800000,
+      "seeds": 8,
+      "changed_seeds": 5,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 13000000,
+      "seeds": 8,
+      "changed_seeds": 5,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 20000000,
+      "seeds": 8,
+      "changed_seeds": 3,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "radius": 29999984,
+      "seeds": 8,
+      "changed_seeds": 3,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 1024,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 6,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 40
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 2700000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 6,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 46
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 3000000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 6,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 51
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 12540000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 5,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 45
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 12550000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 3,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 39
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 12550816,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 7,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 40
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 12550824,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 7,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 21
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 12550832,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 46,
+      "farlands_solid_max": 75
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 12552000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 49,
+      "farlands_solid_max": 69
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 12560000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 54,
+      "farlands_solid_max": 82
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 12600000,
+      "seeds": 8,
+      "changed_seeds": 4,
+      "farlands_no_solid_seeds": 7,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 2
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 12700000,
+      "seeds": 8,
+      "changed_seeds": 4,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 12800000,
+      "seeds": 8,
+      "changed_seeds": 5,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 13000000,
+      "seeds": 8,
+      "changed_seeds": 6,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 20000000,
+      "seeds": 8,
+      "changed_seeds": 2,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "radius": 29999984,
+      "seeds": 8,
+      "changed_seeds": 6,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 1024,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 2700000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 3000000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 5,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 51
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 12540000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 6,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 47
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 12550000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 6,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 30
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 12550816,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 2,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 48
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 12550824,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 56,
+      "farlands_solid_max": 76
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 12550832,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 49,
+      "farlands_solid_max": 76
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 12552000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 55,
+      "farlands_solid_max": 78
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 12560000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 49,
+      "farlands_solid_max": 76
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 12600000,
+      "seeds": 8,
+      "changed_seeds": 4,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 12700000,
+      "seeds": 8,
+      "changed_seeds": 2,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 12800000,
+      "seeds": 8,
+      "changed_seeds": 4,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 13000000,
+      "seeds": 8,
+      "changed_seeds": 7,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 20000000,
+      "seeds": 8,
+      "changed_seeds": 2,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "radius": 29999984,
+      "seeds": 8,
+      "changed_seeds": 5,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 1024,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 7,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 26
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 2700000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 4,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 13
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 3000000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 2,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 40
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 12540000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 4,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 42
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 12550000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 3,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 38
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 12550816,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 6,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 43
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 12550824,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 7,
+      "farlands_solid_max": 74
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 12550832,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 47,
+      "farlands_solid_max": 76
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 12552000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 44,
+      "farlands_solid_max": 76
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 12560000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 42,
+      "farlands_solid_max": 69
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 12600000,
+      "seeds": 8,
+      "changed_seeds": 6,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 12700000,
+      "seeds": 8,
+      "changed_seeds": 2,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 12800000,
+      "seeds": 8,
+      "changed_seeds": 3,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 13000000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 20000000,
+      "seeds": 8,
+      "changed_seeds": 1,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "radius": 29999984,
+      "seeds": 8,
+      "changed_seeds": 5,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 1024,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 39,
+      "farlands_solid_max": 120
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 2700000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 43,
+      "farlands_solid_max": 128
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 3000000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 49,
+      "farlands_solid_max": 128
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 12540000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 42,
+      "farlands_solid_max": 107
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 12550000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 48,
+      "farlands_solid_max": 123
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 12550816,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 46,
+      "farlands_solid_max": 109
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 12550824,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 46,
+      "farlands_solid_max": 124
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 12550832,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 41,
+      "farlands_solid_max": 109
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 12552000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 25,
+      "farlands_solid_max": 97
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 12560000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 39,
+      "farlands_solid_max": 79
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 12600000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 12700000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 12800000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 13000000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 20000000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "radius": 29999984,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 1024,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 48,
+      "farlands_solid_max": 128
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 2700000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 53,
+      "farlands_solid_max": 128
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 3000000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 38,
+      "farlands_solid_max": 122
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 12540000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 40,
+      "farlands_solid_max": 127
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 12550000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 50,
+      "farlands_solid_max": 128
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 12550816,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 47,
+      "farlands_solid_max": 125
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 12550824,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 46,
+      "farlands_solid_max": 124
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 12550832,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 36,
+      "farlands_solid_max": 112
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 12552000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 27,
+      "farlands_solid_max": 94
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 12560000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 48,
+      "farlands_solid_max": 91
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 12600000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 12700000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 12800000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 13000000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 20000000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "radius": 29999984,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 1024,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 39,
+      "farlands_solid_max": 115
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 2700000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 41,
+      "farlands_solid_max": 128
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 3000000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 41,
+      "farlands_solid_max": 128
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 12540000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 46,
+      "farlands_solid_max": 126
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 12550000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 44,
+      "farlands_solid_max": 125
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 12550816,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 44,
+      "farlands_solid_max": 122
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 12550824,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 28,
+      "farlands_solid_max": 92
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 12550832,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 26,
+      "farlands_solid_max": 81
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 12552000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 50,
+      "farlands_solid_max": 78
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 12560000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 46,
+      "farlands_solid_max": 73
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 12600000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 12700000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 12800000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 13000000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 20000000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "radius": 29999984,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 1024,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 42,
+      "farlands_solid_max": 128
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 2700000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 42,
+      "farlands_solid_max": 117
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 3000000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 63,
+      "farlands_solid_max": 126
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 12540000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 43,
+      "farlands_solid_max": 103
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 12550000,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 39,
+      "farlands_solid_max": 128
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 12550816,
+      "seeds": 8,
+      "changed_seeds": 0,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 45,
+      "farlands_solid_max": 123
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 12550824,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 52,
+      "farlands_solid_max": 88
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 12550832,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 31,
+      "farlands_solid_max": 81
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 12552000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 38,
+      "farlands_solid_max": 105
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 12560000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 0,
+      "farlands_solid_min": 29,
+      "farlands_solid_max": 100
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 12600000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 12700000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 12800000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 13000000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 20000000,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    },
+    {
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "radius": 29999984,
+      "seeds": 8,
+      "changed_seeds": 8,
+      "farlands_no_solid_seeds": 8,
+      "farlands_solid_min": 0,
+      "farlands_solid_max": 0
+    }
+  ],
+  "sampled_solid_declines": [
+    {
+      "seed": -2147483648,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 150,
+      "to_solid": 125
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "from_radius": 2700000,
+      "to_radius": 2799999,
+      "from_solid": 125,
+      "to_solid": 117
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 135,
+      "to_solid": 0
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 179,
+      "to_solid": 104
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 2700000,
+      "to_radius": 2799999,
+      "from_solid": 104,
+      "to_solid": 103
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 131,
+      "to_solid": 0
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 137,
+      "to_solid": 127
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2700000,
+      "to_radius": 2799999,
+      "from_solid": 127,
+      "to_solid": 85
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 180,
+      "to_solid": 0
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 2700000,
+      "to_radius": 2799999,
+      "from_solid": 150,
+      "to_solid": 119
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 2799999,
+      "to_radius": 2800000,
+      "from_solid": 119,
+      "to_solid": 118
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 2800000,
+      "to_radius": 2810000,
+      "from_solid": 118,
+      "to_solid": 92
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 92,
+      "to_solid": 0
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 41,
+      "to_solid": 29
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 44,
+      "to_solid": 0
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 71,
+      "to_solid": 0
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 15,
+      "to_solid": 0
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 75,
+      "to_solid": 0
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 56,
+      "to_solid": 49
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 60,
+      "to_solid": 50
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 50,
+      "to_solid": 0
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 26,
+      "to_solid": 1
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 1,
+      "to_solid": 0
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 72,
+      "to_solid": 71
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 71,
+      "to_solid": 60
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 60,
+      "to_solid": 0
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 88,
+      "to_solid": 49
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 58,
+      "to_solid": 56
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 99,
+      "to_solid": 96
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 96,
+      "to_solid": 72
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 72,
+      "to_solid": 52
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 52,
+      "to_solid": 39
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 39,
+      "to_solid": 0
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 87,
+      "to_solid": 74
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 74,
+      "to_solid": 58
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 58,
+      "to_solid": 50
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 112,
+      "to_solid": 105
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 112,
+      "to_solid": 94
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 94,
+      "to_solid": 91
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 91,
+      "to_solid": 0
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 120,
+      "to_solid": 98
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 126,
+      "to_solid": 91
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 97,
+      "to_solid": 66
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 66,
+      "to_solid": 61
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 68,
+      "to_solid": 46
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 46,
+      "to_solid": 0
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 113,
+      "to_solid": 63
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 74,
+      "to_solid": 39
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 85,
+      "to_solid": 58
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 58,
+      "to_solid": 31
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 38,
+      "to_solid": 29
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 29,
+      "to_solid": 0
+    },
+    {
+      "seed": -987654321,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "from_radius": 2700000,
+      "to_radius": 2799999,
+      "from_solid": 143,
+      "to_solid": 111
+    },
+    {
+      "seed": -987654321,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "from_radius": 2799999,
+      "to_radius": 2800000,
+      "from_solid": 111,
+      "to_solid": 109
+    },
+    {
+      "seed": -987654321,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 118,
+      "to_solid": 0
+    },
+    {
+      "seed": -987654321,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 2700000,
+      "to_radius": 2799999,
+      "from_solid": 121,
+      "to_solid": 111
+    },
+    {
+      "seed": -987654321,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 2800000,
+      "to_radius": 2810000,
+      "from_solid": 111,
+      "to_solid": 109
+    },
+    {
+      "seed": -987654321,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 109,
+      "to_solid": 0
+    },
+    {
+      "seed": -987654321,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 127,
+      "to_solid": 91
+    },
+    {
+      "seed": -987654321,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2800000,
+      "to_radius": 2810000,
+      "from_solid": 125,
+      "to_solid": 114
+    },
+    {
+      "seed": -987654321,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 114,
+      "to_solid": 0
+    },
+    {
+      "seed": -987654321,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 2700000,
+      "to_radius": 2799999,
+      "from_solid": 120,
+      "to_solid": 104
+    },
+    {
+      "seed": -987654321,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 2799999,
+      "to_radius": 2800000,
+      "from_solid": 104,
+      "to_solid": 103
+    },
+    {
+      "seed": -987654321,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 107,
+      "to_solid": 0
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 41,
+      "to_solid": 34
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 64,
+      "to_solid": 50
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 67,
+      "to_solid": 0
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 72,
+      "to_solid": 63
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 63,
+      "to_solid": 57
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 57,
+      "to_solid": 0
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 65,
+      "to_solid": 61
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 67,
+      "to_solid": 49
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 49,
+      "to_solid": 0
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 42,
+      "to_solid": 19
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 19,
+      "to_solid": 0
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 50,
+      "to_solid": 42
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 42,
+      "to_solid": 0
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 89,
+      "to_solid": 43
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 77,
+      "to_solid": 76
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 78,
+      "to_solid": 72
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 72,
+      "to_solid": 62
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 79,
+      "to_solid": 0
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 98,
+      "to_solid": 96
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 96,
+      "to_solid": 68
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 114,
+      "to_solid": 78
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 78,
+      "to_solid": 65
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 65,
+      "to_solid": 50
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 73,
+      "to_solid": 48
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 48,
+      "to_solid": 0
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 124,
+      "to_solid": 74
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 74,
+      "to_solid": 46
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 110,
+      "to_solid": 75
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 75,
+      "to_solid": 70
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 81,
+      "to_solid": 65
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 69,
+      "to_solid": 0
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 117,
+      "to_solid": 99
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 103,
+      "to_solid": 66
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 66,
+      "to_solid": 59
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 86,
+      "to_solid": 81
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 81,
+      "to_solid": 63
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 66,
+      "to_solid": 0
+    },
+    {
+      "seed": -1,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 127,
+      "to_solid": 123
+    },
+    {
+      "seed": -1,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "from_radius": 2800000,
+      "to_radius": 2810000,
+      "from_solid": 124,
+      "to_solid": 114
+    },
+    {
+      "seed": -1,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 114,
+      "to_solid": 0
+    },
+    {
+      "seed": -1,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 2800000,
+      "to_radius": 2810000,
+      "from_solid": 133,
+      "to_solid": 118
+    },
+    {
+      "seed": -1,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 118,
+      "to_solid": 0
+    },
+    {
+      "seed": -1,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 149,
+      "to_solid": 119
+    },
+    {
+      "seed": -1,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2799999,
+      "to_radius": 2800000,
+      "from_solid": 128,
+      "to_solid": 127
+    },
+    {
+      "seed": -1,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2800000,
+      "to_radius": 2810000,
+      "from_solid": 127,
+      "to_solid": 126
+    },
+    {
+      "seed": -1,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 126,
+      "to_solid": 0
+    },
+    {
+      "seed": -1,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 110,
+      "to_solid": 103
+    },
+    {
+      "seed": -1,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 2800000,
+      "to_radius": 2810000,
+      "from_solid": 131,
+      "to_solid": 128
+    },
+    {
+      "seed": -1,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 128,
+      "to_solid": 0
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 32,
+      "to_solid": 0
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 21,
+      "to_solid": 11
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 72,
+      "to_solid": 66
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 66,
+      "to_solid": 0
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 51,
+      "to_solid": 0
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 36,
+      "to_solid": 0
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 57,
+      "to_solid": 53
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 73,
+      "to_solid": 0
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 51,
+      "to_solid": 0
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 78,
+      "to_solid": 76
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 76,
+      "to_solid": 0
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 40,
+      "to_solid": 12
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 12,
+      "to_solid": 0
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 61,
+      "to_solid": 56
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 69,
+      "to_solid": 0
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 94,
+      "to_solid": 78
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 123,
+      "to_solid": 93
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 93,
+      "to_solid": 92
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 92,
+      "to_solid": 68
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 82,
+      "to_solid": 70
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 70,
+      "to_solid": 0
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 122,
+      "to_solid": 74
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 123,
+      "to_solid": 46
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 46,
+      "to_solid": 27
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 69,
+      "to_solid": 0
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 115,
+      "to_solid": 49
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 125,
+      "to_solid": 82
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 88,
+      "to_solid": 70
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 70,
+      "to_solid": 51
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 59,
+      "to_solid": 0
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 102,
+      "to_solid": 84
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 84,
+      "to_solid": 59
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 59,
+      "to_solid": 53
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 98,
+      "to_solid": 67
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 67,
+      "to_solid": 53
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 74,
+      "to_solid": 71
+    },
+    {
+      "seed": -1,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 71,
+      "to_solid": 0
+    },
+    {
+      "seed": 0,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 112,
+      "to_solid": 110
+    },
+    {
+      "seed": 0,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 116,
+      "to_solid": 0
+    },
+    {
+      "seed": 0,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 113,
+      "to_solid": 112
+    },
+    {
+      "seed": 0,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 129,
+      "to_solid": 0
+    },
+    {
+      "seed": 0,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2700000,
+      "to_radius": 2799999,
+      "from_solid": 139,
+      "to_solid": 87
+    },
+    {
+      "seed": 0,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2800000,
+      "to_radius": 2810000,
+      "from_solid": 89,
+      "to_solid": 76
+    },
+    {
+      "seed": 0,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 76,
+      "to_solid": 0
+    },
+    {
+      "seed": 0,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 2700000,
+      "to_radius": 2799999,
+      "from_solid": 173,
+      "to_solid": 119
+    },
+    {
+      "seed": 0,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 2800000,
+      "to_radius": 2810000,
+      "from_solid": 126,
+      "to_solid": 121
+    },
+    {
+      "seed": 0,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 121,
+      "to_solid": 0
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 48,
+      "to_solid": 22
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 22,
+      "to_solid": 0
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 26,
+      "to_solid": 0
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 51,
+      "to_solid": 49
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 65,
+      "to_solid": 41
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 41,
+      "to_solid": 0
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 45,
+      "to_solid": 39
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 40,
+      "to_solid": 21
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 75,
+      "to_solid": 69
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 71,
+      "to_solid": 0
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 47,
+      "to_solid": 0
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 70,
+      "to_solid": 55
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 62,
+      "to_solid": 0
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 4,
+      "to_solid": 0
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 2,
+      "to_solid": 0
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 55,
+      "to_solid": 51
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 51,
+      "to_solid": 44
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 46,
+      "to_solid": 0
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 128,
+      "to_solid": 42
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 111,
+      "to_solid": 65
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 65,
+      "to_solid": 56
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 56,
+      "to_solid": 0
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 82,
+      "to_solid": 70
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 104,
+      "to_solid": 62
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 128,
+      "to_solid": 93
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 93,
+      "to_solid": 84
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 84,
+      "to_solid": 53
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 60,
+      "to_solid": 0
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 128,
+      "to_solid": 112
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 122,
+      "to_solid": 94
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 94,
+      "to_solid": 79
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 79,
+      "to_solid": 73
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 73,
+      "to_solid": 0
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 72,
+      "to_solid": 67
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 81,
+      "to_solid": 72
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 112,
+      "to_solid": 52
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 52,
+      "to_solid": 51
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 51,
+      "to_solid": 47
+    },
+    {
+      "seed": 0,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 52,
+      "to_solid": 0
+    },
+    {
+      "seed": 1,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 128,
+      "to_solid": 0
+    },
+    {
+      "seed": 1,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 140,
+      "to_solid": 116
+    },
+    {
+      "seed": 1,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 2700000,
+      "to_radius": 2799999,
+      "from_solid": 116,
+      "to_solid": 111
+    },
+    {
+      "seed": 1,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 124,
+      "to_solid": 0
+    },
+    {
+      "seed": 1,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 129,
+      "to_solid": 100
+    },
+    {
+      "seed": 1,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2799999,
+      "to_radius": 2800000,
+      "from_solid": 150,
+      "to_solid": 149
+    },
+    {
+      "seed": 1,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2800000,
+      "to_radius": 2810000,
+      "from_solid": 149,
+      "to_solid": 145
+    },
+    {
+      "seed": 1,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 145,
+      "to_solid": 0
+    },
+    {
+      "seed": 1,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 114,
+      "to_solid": 111
+    },
+    {
+      "seed": 1,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 134,
+      "to_solid": 0
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 8,
+      "to_solid": 0
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 72,
+      "to_solid": 70
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 70,
+      "to_solid": 55
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 55,
+      "to_solid": 0
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 46,
+      "to_solid": 0
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 56,
+      "to_solid": 52
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 54,
+      "to_solid": 0
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 76,
+      "to_solid": 59
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 63,
+      "to_solid": 0
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 40,
+      "to_solid": 0
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 23,
+      "to_solid": 6
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 76,
+      "to_solid": 66
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 66,
+      "to_solid": 0
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 91,
+      "to_solid": 81
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 81,
+      "to_solid": 51
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 114,
+      "to_solid": 46
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 46,
+      "to_solid": 45
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 63,
+      "to_solid": 49
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 49,
+      "to_solid": 0
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 118,
+      "to_solid": 78
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 78,
+      "to_solid": 40
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 76,
+      "to_solid": 47
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 47,
+      "to_solid": 46
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 46,
+      "to_solid": 36
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 52,
+      "to_solid": 0
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 85,
+      "to_solid": 59
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 92,
+      "to_solid": 44
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 92,
+      "to_solid": 73
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 76,
+      "to_solid": 51
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 51,
+      "to_solid": 0
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 128,
+      "to_solid": 55
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 82,
+      "to_solid": 43
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 64,
+      "to_solid": 45
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 88,
+      "to_solid": 79
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 105,
+      "to_solid": 100
+    },
+    {
+      "seed": 1,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 100,
+      "to_solid": 0
+    },
+    {
+      "seed": 20261230,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 122,
+      "to_solid": 109
+    },
+    {
+      "seed": 20261230,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 159,
+      "to_solid": 0
+    },
+    {
+      "seed": 20261230,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 118,
+      "to_solid": 112
+    },
+    {
+      "seed": 20261230,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 2700000,
+      "to_radius": 2799999,
+      "from_solid": 112,
+      "to_solid": 51
+    },
+    {
+      "seed": 20261230,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 119,
+      "to_solid": 0
+    },
+    {
+      "seed": 20261230,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 3200000,
+      "to_radius": 12550824,
+      "from_solid": 299,
+      "to_solid": 0
+    },
+    {
+      "seed": 20261230,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2700000,
+      "to_radius": 2799999,
+      "from_solid": 186,
+      "to_solid": 112
+    },
+    {
+      "seed": 20261230,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2800000,
+      "to_radius": 2810000,
+      "from_solid": 112,
+      "to_solid": 105
+    },
+    {
+      "seed": 20261230,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 105,
+      "to_solid": 0
+    },
+    {
+      "seed": 20261230,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 127,
+      "to_solid": 101
+    },
+    {
+      "seed": 20261230,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 132,
+      "to_solid": 0
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 66,
+      "to_solid": 65
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 65,
+      "to_solid": 47
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 47,
+      "to_solid": 0
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 20,
+      "to_solid": 0
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 38,
+      "to_solid": 16
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 16,
+      "to_solid": 0
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 61,
+      "to_solid": 2
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12600000,
+      "to_radius": 12700000,
+      "from_solid": 2,
+      "to_solid": 0
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 36,
+      "to_solid": 35
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 35,
+      "to_solid": 0
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 63,
+      "to_solid": 61
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 61,
+      "to_solid": 60
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 60,
+      "to_solid": 59
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 59,
+      "to_solid": 0
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 38,
+      "to_solid": 2
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 2,
+      "to_solid": 0
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 72,
+      "to_solid": 66
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 66,
+      "to_solid": 62
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 67,
+      "to_solid": 0
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 115,
+      "to_solid": 93
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 107,
+      "to_solid": 51
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 109,
+      "to_solid": 97
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 97,
+      "to_solid": 56
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 56,
+      "to_solid": 0
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 125,
+      "to_solid": 80
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 80,
+      "to_solid": 38
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 127,
+      "to_solid": 66
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 102,
+      "to_solid": 77
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 77,
+      "to_solid": 55
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 70,
+      "to_solid": 0
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 94,
+      "to_solid": 46
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 125,
+      "to_solid": 58
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 75,
+      "to_solid": 66
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 78,
+      "to_solid": 55
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 55,
+      "to_solid": 0
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 111,
+      "to_solid": 72
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 87,
+      "to_solid": 83
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 83,
+      "to_solid": 74
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 74,
+      "to_solid": 65
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 91,
+      "to_solid": 56
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 56,
+      "to_solid": 0
+    },
+    {
+      "seed": 987654321,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "from_radius": 2700000,
+      "to_radius": 2799999,
+      "from_solid": 158,
+      "to_solid": 157
+    },
+    {
+      "seed": 987654321,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "from_radius": 2800000,
+      "to_radius": 2810000,
+      "from_solid": 157,
+      "to_solid": 124
+    },
+    {
+      "seed": 987654321,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 124,
+      "to_solid": 0
+    },
+    {
+      "seed": 987654321,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 2700000,
+      "to_radius": 2799999,
+      "from_solid": 115,
+      "to_solid": 94
+    },
+    {
+      "seed": 987654321,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 111,
+      "to_solid": 0
+    },
+    {
+      "seed": 987654321,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2800000,
+      "to_radius": 2810000,
+      "from_solid": 130,
+      "to_solid": 111
+    },
+    {
+      "seed": 987654321,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 111,
+      "to_solid": 0
+    },
+    {
+      "seed": 987654321,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 130,
+      "to_solid": 125
+    },
+    {
+      "seed": 987654321,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 2800000,
+      "to_radius": 2810000,
+      "from_solid": 126,
+      "to_solid": 113
+    },
+    {
+      "seed": 987654321,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 113,
+      "to_solid": 0
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 3,
+      "to_solid": 0
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 14,
+      "to_solid": 9
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 76,
+      "to_solid": 58
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 58,
+      "to_solid": 0
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 40,
+      "to_solid": 0
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 35,
+      "to_solid": 17
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 17,
+      "to_solid": 0
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 82,
+      "to_solid": 0
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 65,
+      "to_solid": 59
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 59,
+      "to_solid": 0
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 39,
+      "to_solid": 38
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 38,
+      "to_solid": 0
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 61,
+      "to_solid": 47
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 47,
+      "to_solid": 0
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 107,
+      "to_solid": 105
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 105,
+      "to_solid": 59
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 101,
+      "to_solid": 60
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 74,
+      "to_solid": 53
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 53,
+      "to_solid": 0
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 128,
+      "to_solid": 59
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 59,
+      "to_solid": 44
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 111,
+      "to_solid": 108
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 113,
+      "to_solid": 60
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 60,
+      "to_solid": 58
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 74,
+      "to_solid": 0
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 113,
+      "to_solid": 93
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 93,
+      "to_solid": 41
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 117,
+      "to_solid": 44
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 99,
+      "to_solid": 28
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 28,
+      "to_solid": 26
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 62,
+      "to_solid": 51
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 51,
+      "to_solid": 0
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 74,
+      "to_solid": 42
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 126,
+      "to_solid": 82
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 128,
+      "to_solid": 64
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 64,
+      "to_solid": 55
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 96,
+      "to_solid": 71
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 71,
+      "to_solid": 0
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "overworld",
+      "axis": "NEG_X",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 151,
+      "to_solid": 0
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 122,
+      "to_solid": 88
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 127,
+      "to_solid": 0
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2799999,
+      "to_radius": 2800000,
+      "from_solid": 156,
+      "to_solid": 155
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2800000,
+      "to_radius": 2810000,
+      "from_solid": 155,
+      "to_solid": 151
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "overworld",
+      "axis": "POS_X",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 151,
+      "to_solid": 0
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 2700000,
+      "to_radius": 2799999,
+      "from_solid": 123,
+      "to_solid": 111
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "overworld",
+      "axis": "POS_Z",
+      "from_radius": 2810000,
+      "to_radius": 2819999,
+      "from_solid": 117,
+      "to_solid": 0
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 30,
+      "to_solid": 16
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 46,
+      "to_solid": 43
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 43,
+      "to_solid": 36
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 61,
+      "to_solid": 0
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 8,
+      "to_solid": 0
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 60,
+      "to_solid": 58
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 58,
+      "to_solid": 55
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 55,
+      "to_solid": 0
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12550000,
+      "to_radius": 12550816,
+      "from_solid": 30,
+      "to_solid": 8
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 78,
+      "to_solid": 72
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 72,
+      "to_solid": 0
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 33,
+      "to_solid": 0
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 74,
+      "to_solid": 71
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 71,
+      "to_solid": 65
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 65,
+      "to_solid": 60
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 60,
+      "to_solid": 0
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 98,
+      "to_solid": 89
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 89,
+      "to_solid": 58
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 82,
+      "to_solid": 48
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 124,
+      "to_solid": 41
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 41,
+      "to_solid": 25
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "NEG_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 45,
+      "to_solid": 0
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 2700000,
+      "to_radius": 3000000,
+      "from_solid": 128,
+      "to_solid": 70
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 98,
+      "to_solid": 69
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 125,
+      "to_solid": 124
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 124,
+      "to_solid": 84
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 84,
+      "to_solid": 71
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 71,
+      "to_solid": 57
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "NEG_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 57,
+      "to_solid": 0
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 71,
+      "to_solid": 57
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 128,
+      "to_solid": 117
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12540000,
+      "to_radius": 12550000,
+      "from_solid": 117,
+      "to_solid": 113
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 122,
+      "to_solid": 90
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12550824,
+      "to_radius": 12550832,
+      "from_solid": 90,
+      "to_solid": 75
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 75,
+      "to_solid": 50
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "POS_X",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 52,
+      "to_solid": 0
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 1024,
+      "to_radius": 2700000,
+      "from_solid": 120,
+      "to_solid": 76
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 3000000,
+      "to_radius": 12540000,
+      "from_solid": 83,
+      "to_solid": 44
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12550816,
+      "to_radius": 12550824,
+      "from_solid": 123,
+      "to_solid": 75
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12550832,
+      "to_radius": 12552000,
+      "from_solid": 76,
+      "to_solid": 73
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12552000,
+      "to_radius": 12560000,
+      "from_solid": 73,
+      "to_solid": 35
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_nether",
+      "axis": "POS_Z",
+      "from_radius": 12560000,
+      "to_radius": 12600000,
+      "from_solid": 35,
+      "to_solid": 0
+    }
+  ],
+  "sampled_zero_to_solid_reappearances_after_change": [
+    {
+      "seed": 20261230,
+      "dimension": "overworld",
+      "axis": "NEG_Z",
+      "no_solid_at": 3000000,
+      "solid_reappears_at": 3200000,
+      "farlands_solid_count": 299,
+      "control_solid_at_no_solid": 121,
+      "control_solid_at_reappear": 217
+    }
+  ],
+  "sampled_change_to_equal": [
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "changed_radius": 12560000,
+      "equal_radius": 12600000,
+      "both_empty_at_equal": false
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "changed_radius": 13000000,
+      "equal_radius": 20000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "changed_radius": 12560000,
+      "equal_radius": 12600000,
+      "both_empty_at_equal": false
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "changed_radius": 13000000,
+      "equal_radius": 20000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "changed_radius": 12600000,
+      "equal_radius": 12700000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": -2147483648,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "changed_radius": 13000000,
+      "equal_radius": 20000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "changed_radius": 12560000,
+      "equal_radius": 12600000,
+      "both_empty_at_equal": false
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "changed_radius": 12800000,
+      "equal_radius": 13000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "changed_radius": 12600000,
+      "equal_radius": 12700000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "changed_radius": 13000000,
+      "equal_radius": 20000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "changed_radius": 12560000,
+      "equal_radius": 12600000,
+      "both_empty_at_equal": false
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "changed_radius": 12700000,
+      "equal_radius": 12800000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "changed_radius": 13000000,
+      "equal_radius": 20000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": -987654321,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "changed_radius": 13000000,
+      "equal_radius": 20000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "changed_radius": 12560000,
+      "equal_radius": 12600000,
+      "both_empty_at_equal": false
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "changed_radius": 12800000,
+      "equal_radius": 13000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "changed_radius": 20000000,
+      "equal_radius": 29999984,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "changed_radius": 12560000,
+      "equal_radius": 12600000,
+      "both_empty_at_equal": false
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "changed_radius": 12800000,
+      "equal_radius": 13000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "changed_radius": 12600000,
+      "equal_radius": 12700000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": -1,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "changed_radius": 12600000,
+      "equal_radius": 12700000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "changed_radius": 12600000,
+      "equal_radius": 12700000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "changed_radius": 20000000,
+      "equal_radius": 29999984,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "changed_radius": 12600000,
+      "equal_radius": 12700000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "changed_radius": 12560000,
+      "equal_radius": 12600000,
+      "both_empty_at_equal": false
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "changed_radius": 13000000,
+      "equal_radius": 20000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "changed_radius": 12560000,
+      "equal_radius": 12600000,
+      "both_empty_at_equal": false
+    },
+    {
+      "seed": 0,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "changed_radius": 13000000,
+      "equal_radius": 20000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "changed_radius": 12600000,
+      "equal_radius": 12700000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "changed_radius": 12800000,
+      "equal_radius": 13000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "changed_radius": 12560000,
+      "equal_radius": 12600000,
+      "both_empty_at_equal": false
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "changed_radius": 13000000,
+      "equal_radius": 20000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "changed_radius": 12600000,
+      "equal_radius": 12700000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "changed_radius": 12800000,
+      "equal_radius": 13000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 1,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "changed_radius": 13000000,
+      "equal_radius": 20000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "changed_radius": 13000000,
+      "equal_radius": 20000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "changed_radius": 13000000,
+      "equal_radius": 20000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "changed_radius": 12600000,
+      "equal_radius": 12700000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "changed_radius": 20000000,
+      "equal_radius": 29999984,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "changed_radius": 12600000,
+      "equal_radius": 12700000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 20261230,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "changed_radius": 13000000,
+      "equal_radius": 20000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "changed_radius": 12600000,
+      "equal_radius": 12700000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "changed_radius": 20000000,
+      "equal_radius": 29999984,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "changed_radius": 12560000,
+      "equal_radius": 12600000,
+      "both_empty_at_equal": false
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "changed_radius": 13000000,
+      "equal_radius": 20000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "changed_radius": 12600000,
+      "equal_radius": 12700000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "changed_radius": 13000000,
+      "equal_radius": 20000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "changed_radius": 12560000,
+      "equal_radius": 12600000,
+      "both_empty_at_equal": false
+    },
+    {
+      "seed": 987654321,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "changed_radius": 13000000,
+      "equal_radius": 20000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "changed_radius": 12560000,
+      "equal_radius": 12600000,
+      "both_empty_at_equal": false
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "changed_radius": 12700000,
+      "equal_radius": 12800000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "NEG_X",
+      "changed_radius": 13000000,
+      "equal_radius": 20000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "NEG_Z",
+      "changed_radius": 12560000,
+      "equal_radius": 12600000,
+      "both_empty_at_equal": false
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "changed_radius": 12560000,
+      "equal_radius": 12600000,
+      "both_empty_at_equal": false
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "POS_X",
+      "changed_radius": 13000000,
+      "equal_radius": 20000000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "changed_radius": 12600000,
+      "equal_radius": 12700000,
+      "both_empty_at_equal": true
+    },
+    {
+      "seed": 2147483647,
+      "dimension": "the_end",
+      "axis": "POS_Z",
+      "changed_radius": 13000000,
+      "equal_radius": 20000000,
+      "both_empty_at_equal": true
+    }
+  ],
+  "actual_gameplay_verified": false
+}
