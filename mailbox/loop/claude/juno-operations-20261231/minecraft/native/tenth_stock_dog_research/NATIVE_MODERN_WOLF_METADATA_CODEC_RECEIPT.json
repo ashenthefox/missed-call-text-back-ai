@@ -1,0 +1,183 @@
+{
+  "scope": "Native modern26.3-pre2 metadata codec and storage API probe; actual stock EntityReference, UUIDUtil, DyeColor, ComponentSerialization, native NBT input/output. Synthetic records explicitly authored from known source field names, NOT serialized actual Wolf entity. No modern entity/player/Level/ServerLevel/client/real account lookup or actual renderer execution. Empty native EntityLookup separate. Source-derived Wolf load and renderer semantics only.",
+  "summary": {
+    "native_metadata_codec_records": 5,
+    "same_name_and_color_distinct_animal_uuid_distinct_owner_uuid": true,
+    "same_owner_uuid_distinct_animal_uuid": true,
+    "same_animal_uuid_and_owner_with_changed_name_and_color": true,
+    "missing_owner_ref_and_collar_defaults_to_red_source": true,
+    "independent_empty_lookup_unresolved_owner_ref": true,
+    "actual_modern_wolf_entity_instantiated": false,
+    "actual_modern_wolf_tame_flag_observed": false,
+    "actual_gameplay_verified": false
+  },
+  "source_semantics": [
+    "Entity saves entity UUID via UUIDUtil.CODEC and custom name via ComponentSerialization.CODEC separately.",
+    "TamableAnimal saves owner EntityReference separately and orderedToSit boolean; load valid owner reference sets tame bit, missing owner clears owner/tame. No claim this Wolf load executed in codec-only test.",
+    "Wolf saves CollarColor via DyeColor.LEGACY_ID_CODEC, load absent default RED, distinct variant and sound variant. Renderer extracts collar only when isTame, separately from entity name or owner.",
+    "Native owner reference UUID can exist while independent empty lookup resolves no owner; self/owner actual presence cannot be inferred solely from metadata. Actual isOwnedBy source compares resolved owner entity object; not invoked.",
+    "Do not use legacy conversion old string owner path (would involve level/server); codec test uses modern UUID or missing field only."
+  ],
+  "official_server_inner_sha256": "18d6ad2986227ea55eb18f8ee6929999a4c48c0bbd623c36af3d2f64d3180e4a",
+  "official_client_sha256": "f5ec060c533e6dd77bd906aac77aee9c0cb515f1b1da8304925765f65923824b",
+  "server_source_classes": {
+    "net/minecraft/world/entity/TamableAnimal.class": "055e0638384fa1d83e707abb47aeb15ae034d94eb7f556bc04fbe3c2fe2219ea",
+    "net/minecraft/world/entity/animal/wolf/Wolf.class": "a62cdade7cabf41e6b3e102a2a77b48519a63ac5df63c6734922f67438ad3f07",
+    "net/minecraft/world/entity/Entity.class": "7ac5f6a929abbf4fa00f0a87ad530669f7d96c8ee2bb86a5076ab1fab352fb3c",
+    "net/minecraft/world/entity/EntityReference.class": "871f3cd31994c9ca83e3ebde4c4efb48ccacf77168d4962f6cd49c96be002980",
+    "net/minecraft/world/item/DyeColor.class": "988176a50e7036d29cb32e1eb5c115d82c06f3ceeb44473ca398a1374713c898",
+    "net/minecraft/network/chat/ComponentSerialization.class": "3fd0ac72deaabd00d64a2e85b80a3874a8881be41add1481d115a1e23fe725bf",
+    "net/minecraft/core/UUIDUtil.class": "d54235ea98e2dafd535212645d9152b9f38aa3d6d062d9d831b1cb08114fddf5"
+  },
+  "client_source_classes": {
+    "net/minecraft/client/renderer/entity/WolfRenderer.class": "40d4622fcdecc8b4e14a60683c051b7e7ba57d2ec1a3db704e3864f0a3e7c405",
+    "net/minecraft/client/renderer/entity/layers/WolfCollarLayer.class": "6c0ea498442d957f3b34921b21b7b6a2194d5196c2e1e45c4a1e7c3e45be293d"
+  },
+  "probe_source_sha256": "a7c9de4c52542e6970dd92629e3f452bd06d37887a5f94259927ef3ce9e9cd21",
+  "verifier_sha256": "cde7535ae4f93594c54ddc93ff4aa51840b0d0e9547334dcb6e3cb06b5b2aa8d",
+  "native_log_sha256": "11ed39132008499b7a5c7d57fe5a1783956962fc47e00876c786ba5b9eefde95",
+  "rows": [
+    {
+      "scenario": "same_name_collar_a",
+      "synthetic_animal_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "synthetic_owner_uuid": "00000000-0000-0000-0000-000000000065",
+      "native_collar_codec_name": "blue",
+      "native_collar_codec_id": 11,
+      "native_name_component": "GardenDogFixture",
+      "native_sitting_value": true,
+      "owner_reference_present": true,
+      "independent_empty_native_entity_index": 0,
+      "native_codec_nbt_file": "modern_codec_data/same_name_collar_a.dat",
+      "native_codec_nbt_sha256": "9bcf6106122f9bd859e1e88cb830b6d25906ef918a6543c22cffc46228ecb689",
+      "raw_fields": {
+        "Owner": [
+          0,
+          0,
+          0,
+          101
+        ],
+        "CustomName": "GardenDogFixture",
+        "Sitting": 1,
+        "UUID": [
+          0,
+          0,
+          0,
+          201
+        ],
+        "CollarColor": 11
+      }
+    },
+    {
+      "scenario": "same_name_collar_b",
+      "synthetic_animal_uuid": "00000000-0000-0000-0000-0000000000ca",
+      "synthetic_owner_uuid": "00000000-0000-0000-0000-000000000066",
+      "native_collar_codec_name": "blue",
+      "native_collar_codec_id": 11,
+      "native_name_component": "GardenDogFixture",
+      "native_sitting_value": true,
+      "owner_reference_present": true,
+      "independent_empty_native_entity_index": 0,
+      "native_codec_nbt_file": "modern_codec_data/same_name_collar_b.dat",
+      "native_codec_nbt_sha256": "c8bce9edf4b2fd48a4d2a43af029b75828e1f1d33622dee513ed3864a393abb7",
+      "raw_fields": {
+        "Owner": [
+          0,
+          0,
+          0,
+          102
+        ],
+        "CustomName": "GardenDogFixture",
+        "Sitting": 1,
+        "UUID": [
+          0,
+          0,
+          0,
+          202
+        ],
+        "CollarColor": 11
+      }
+    },
+    {
+      "scenario": "same_owner_distinct_dog",
+      "synthetic_animal_uuid": "00000000-0000-0000-0000-0000000000cb",
+      "synthetic_owner_uuid": "00000000-0000-0000-0000-000000000065",
+      "native_collar_codec_name": "blue",
+      "native_collar_codec_id": 11,
+      "native_name_component": "GardenDogFixture",
+      "native_sitting_value": true,
+      "owner_reference_present": true,
+      "independent_empty_native_entity_index": 0,
+      "native_codec_nbt_file": "modern_codec_data/same_owner_distinct_dog.dat",
+      "native_codec_nbt_sha256": "656e94751947b27424e5817d4177ccdd8700290806c1b2ffceb7fac5c847bcf8",
+      "raw_fields": {
+        "Owner": [
+          0,
+          0,
+          0,
+          101
+        ],
+        "CustomName": "GardenDogFixture",
+        "Sitting": 1,
+        "UUID": [
+          0,
+          0,
+          0,
+          203
+        ],
+        "CollarColor": 11
+      }
+    },
+    {
+      "scenario": "same_dog_recolored_renamed",
+      "synthetic_animal_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "synthetic_owner_uuid": "00000000-0000-0000-0000-000000000065",
+      "native_collar_codec_name": "green",
+      "native_collar_codec_id": 13,
+      "native_name_component": "RenamedDogFixture",
+      "native_sitting_value": false,
+      "owner_reference_present": true,
+      "independent_empty_native_entity_index": 0,
+      "native_codec_nbt_file": "modern_codec_data/same_dog_recolored_renamed.dat",
+      "native_codec_nbt_sha256": "fef90af58573df7d0392fb8dea66c95517f5304edc43fef4fbc77b2fcf11b5bb",
+      "raw_fields": {
+        "Owner": [
+          0,
+          0,
+          0,
+          101
+        ],
+        "CustomName": "RenamedDogFixture",
+        "Sitting": 0,
+        "UUID": [
+          0,
+          0,
+          0,
+          201
+        ],
+        "CollarColor": 13
+      }
+    },
+    {
+      "scenario": "missing_owner_default_collar",
+      "synthetic_animal_uuid": "00000000-0000-0000-0000-0000000000cc",
+      "synthetic_owner_uuid": "-",
+      "native_collar_codec_name": "red",
+      "native_collar_codec_id": 14,
+      "native_name_component": "-",
+      "native_sitting_value": false,
+      "owner_reference_present": false,
+      "independent_empty_native_entity_index": 0,
+      "native_codec_nbt_file": "modern_codec_data/missing_owner_default_collar.dat",
+      "native_codec_nbt_sha256": "09fc084052307c549298e338ed7a61b2d047d6c5f4526faa3e330ee1e7444166",
+      "raw_fields": {
+        "Sitting": 0,
+        "UUID": [
+          0,
+          0,
+          0,
+          204
+        ]
+      }
+    }
+  ]
+}

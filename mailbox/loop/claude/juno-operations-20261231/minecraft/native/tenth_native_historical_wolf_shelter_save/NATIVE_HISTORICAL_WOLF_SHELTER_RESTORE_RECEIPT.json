@@ -1,0 +1,28 @@
+{
+  "world_archive": "RECOVERED_30DEC/ASHEN_TENTH_BETA_NATIVE_HISTORICAL_WOLF_SHELTER_SAVE_30DEC.zip",
+  "bytes": 246852,
+  "sha256": "8b2fd1b00752de9f08f6164c20e44bcfa8b89a623c52f5ce9fb61f134bc2902c",
+  "exact_members": {
+    "ASHEN_AUTHORED_HISTORICAL_WOLF_SHELTER/level.dat": "e7d1a8f826224e884c5aafbcddc1218f70b379c7297c80695bb8ef21e8b22c54",
+    "ASHEN_AUTHORED_HISTORICAL_WOLF_SHELTER/region/r.-1.-1.mcr": "0769afa98364d6cfd1dd11e44fd1fc9fe7745cf9f7352126a63c1fda7798b3e3",
+    "ASHEN_AUTHORED_HISTORICAL_WOLF_SHELTER/region/r.-1.0.mcr": "275b20dbe9a7d5514a0c7762517e9d6a73bef63fc90b3cc39d9c99f8ea9639e7",
+    "ASHEN_AUTHORED_HISTORICAL_WOLF_SHELTER/region/r.0.-1.mcr": "11aef564b3aea146d3d5fce887325cacb38d2c4c369cde356677ae7bebc88dc4",
+    "ASHEN_AUTHORED_HISTORICAL_WOLF_SHELTER/region/r.0.0.mcr": "37654306e0862d8dc221ed52e56172956bc09aa1c228cc8aefca4a7393e331db",
+    "ASHEN_AUTHORED_HISTORICAL_WOLF_SHELTER/session.lock": "e7cbce4ea1229c0dc5bd7938a12878d7bea81fcf98f751f32bc9cc2c35e3f4ca"
+  },
+  "cold_native_readback_identical": true,
+  "cold_independent_receipt_identical": true,
+  "frozen_world_files_unchanged": true,
+  "native_official_client_sha256": "af1fa04b8006d3ef78c7e24f8de4aa56f439a74d7f314827529062d5bab6db4c",
+  "native_read_log_sha256": "c1c8494f27f8f0566014ba5c5572681a70e1b504dd0016e86cf0c0754eb2a7e7",
+  "primary_receipt_sha256": "af2376fdb382460db3d73a853c2903899c11371402437847811678e64d3a97ff",
+  "prior_exact_historical_source_hashes": {
+    "prior/NativeBetaWolfProbe.java": "b8fd805b50cc0de177e34d5b8ac0861126b17e7323fa01eef16bf1587eb47b4a",
+    "prior/beta_seed42.log": "6c9ecee25c93501cb429a8334a0b7f3d4f2332097d49d55241db68cdfd22d341",
+    "prior/beta_seed1337.log": "7bb7cbbbdfbec0ac10640d3434f0f1ea74e2927a191ebbcadcbbb70cc78cd006",
+    "prior/NATIVE_BETA_WOLF_RECEIPT.json": "b451eb8a577e65c9f024e2385c267e68a29246d601e7747d8ef96a00e26af2b5"
+  },
+  "modern_codec_receipt_separate_sha256": "907100c5c8d91edfa2baf3c17810ce681fc4c9ea1422f9f9496887c31c106f31",
+  "original_script_sha256": "82834d260ed475b1f5a598658d06372917e0629497db5b8dc57dce0235a9c004",
+  "modern_actor_scene_hold": true
+}

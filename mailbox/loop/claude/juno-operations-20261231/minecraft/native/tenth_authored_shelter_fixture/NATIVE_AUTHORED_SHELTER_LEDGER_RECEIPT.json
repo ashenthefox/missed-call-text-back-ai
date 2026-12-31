@@ -1,0 +1,1246 @@
+{
+  "scope": "AUTHORED_FICTION_SHELTER_LEDGER using exact prior synthetic native modern codec data, actual native codec NBT persistence/readback of fictional pen assignment changes, no actual animal/entity/owner movement, no real people, harm, player, client or gameplay. Authorization is an explicit fictional parameter, not real permission or cryptographic signature. Native wolf behavior not tested.",
+  "summary": {
+    "independent_replicates": 2,
+    "actual_native_codec_ledger_records": 50,
+    "authorized_explicit_fictional_moves": 6,
+    "rejected_events": 14,
+    "unchanged_owner_animal_name_collar_metadata": true,
+    "same_appearance_rest_a_different_uuid_after_authorized_move": true,
+    "both_animals_always_represented_in_ledger": true,
+    "normalized_repeated_trace_identical": true
+  },
+  "prior_modern_native_codec_receipt_sha256": "907100c5c8d91edfa2baf3c17810ce681fc4c9ea1422f9f9496887c31c106f31",
+  "prior_raw_native_codec_files": {
+    "same_name_collar_a.dat": "9bcf6106122f9bd859e1e88cb830b6d25906ef918a6543c22cffc46228ecb689",
+    "same_name_collar_b.dat": "c8bce9edf4b2fd48a4d2a43af029b75828e1f1d33622dee513ed3864a393abb7"
+  },
+  "source_sha256": "03347cdeeacd0944c595b2058f3f063a68ad92572fe259f8eb340298f627cf3c",
+  "verifier_sha256": "24c8eab48244c95c5b4148f293822a04b5095bf77589e5de5fb2a886c0b0a2a4",
+  "native_log_sha256": "911a30acff91e2acb4b1f4a822537913849e6db8fd720b21840410fefc925698",
+  "trials": [
+    {
+      "run": "run1",
+      "authored_move_count": 3,
+      "native_codec_records": 25,
+      "events": [
+        {
+          "event": "no_permission",
+          "reason": "fictional_authorization_required",
+          "native_pens_after": [
+            "00000000-0000-0000-0000-0000000000c9",
+            "00000000-0000-0000-0000-0000000000ca",
+            "-"
+          ],
+          "fictional_move": false
+        },
+        {
+          "event": "wrong_identity",
+          "reason": "identity_or_source_mismatch",
+          "native_pens_after": [
+            "00000000-0000-0000-0000-0000000000c9",
+            "00000000-0000-0000-0000-0000000000ca",
+            "-"
+          ],
+          "fictional_move": false
+        },
+        {
+          "event": "occupied",
+          "reason": "destination_occupied",
+          "native_pens_after": [
+            "00000000-0000-0000-0000-0000000000c9",
+            "00000000-0000-0000-0000-0000000000ca",
+            "-"
+          ],
+          "fictional_move": false
+        },
+        {
+          "event": "move1",
+          "reason": "authorized_recorded_move",
+          "native_pens_after": [
+            "-",
+            "00000000-0000-0000-0000-0000000000ca",
+            "00000000-0000-0000-0000-0000000000c9"
+          ],
+          "fictional_move": true
+        },
+        {
+          "event": "move1",
+          "reason": "duplicate_event",
+          "native_pens_after": [
+            "-",
+            "00000000-0000-0000-0000-0000000000ca",
+            "00000000-0000-0000-0000-0000000000c9"
+          ],
+          "fictional_move": false
+        },
+        {
+          "event": "stale_source",
+          "reason": "identity_or_source_mismatch",
+          "native_pens_after": [
+            "-",
+            "00000000-0000-0000-0000-0000000000ca",
+            "00000000-0000-0000-0000-0000000000c9"
+          ],
+          "fictional_move": false
+        },
+        {
+          "event": "move2",
+          "reason": "authorized_recorded_move",
+          "native_pens_after": [
+            "00000000-0000-0000-0000-0000000000ca",
+            "-",
+            "00000000-0000-0000-0000-0000000000c9"
+          ],
+          "fictional_move": true
+        },
+        {
+          "event": "invalid_same_pen",
+          "reason": "invalid_pen",
+          "native_pens_after": [
+            "00000000-0000-0000-0000-0000000000ca",
+            "-",
+            "00000000-0000-0000-0000-0000000000c9"
+          ],
+          "fictional_move": false
+        },
+        {
+          "event": "move3",
+          "reason": "authorized_recorded_move",
+          "native_pens_after": [
+            "00000000-0000-0000-0000-0000000000ca",
+            "00000000-0000-0000-0000-0000000000c9",
+            "-"
+          ],
+          "fictional_move": true
+        },
+        {
+          "event": "move3",
+          "reason": "duplicate_event",
+          "native_pens_after": [
+            "00000000-0000-0000-0000-0000000000ca",
+            "00000000-0000-0000-0000-0000000000c9",
+            "-"
+          ],
+          "fictional_move": false
+        }
+      ],
+      "initial_rest_a": "00000000-0000-0000-0000-0000000000c9",
+      "final_rest_a": "00000000-0000-0000-0000-0000000000ca",
+      "final_rest_b": "00000000-0000-0000-0000-0000000000c9"
+    },
+    {
+      "run": "run2",
+      "authored_move_count": 3,
+      "native_codec_records": 25,
+      "events": [
+        {
+          "event": "no_permission",
+          "reason": "fictional_authorization_required",
+          "native_pens_after": [
+            "00000000-0000-0000-0000-0000000000c9",
+            "00000000-0000-0000-0000-0000000000ca",
+            "-"
+          ],
+          "fictional_move": false
+        },
+        {
+          "event": "wrong_identity",
+          "reason": "identity_or_source_mismatch",
+          "native_pens_after": [
+            "00000000-0000-0000-0000-0000000000c9",
+            "00000000-0000-0000-0000-0000000000ca",
+            "-"
+          ],
+          "fictional_move": false
+        },
+        {
+          "event": "occupied",
+          "reason": "destination_occupied",
+          "native_pens_after": [
+            "00000000-0000-0000-0000-0000000000c9",
+            "00000000-0000-0000-0000-0000000000ca",
+            "-"
+          ],
+          "fictional_move": false
+        },
+        {
+          "event": "move1",
+          "reason": "authorized_recorded_move",
+          "native_pens_after": [
+            "-",
+            "00000000-0000-0000-0000-0000000000ca",
+            "00000000-0000-0000-0000-0000000000c9"
+          ],
+          "fictional_move": true
+        },
+        {
+          "event": "move1",
+          "reason": "duplicate_event",
+          "native_pens_after": [
+            "-",
+            "00000000-0000-0000-0000-0000000000ca",
+            "00000000-0000-0000-0000-0000000000c9"
+          ],
+          "fictional_move": false
+        },
+        {
+          "event": "stale_source",
+          "reason": "identity_or_source_mismatch",
+          "native_pens_after": [
+            "-",
+            "00000000-0000-0000-0000-0000000000ca",
+            "00000000-0000-0000-0000-0000000000c9"
+          ],
+          "fictional_move": false
+        },
+        {
+          "event": "move2",
+          "reason": "authorized_recorded_move",
+          "native_pens_after": [
+            "00000000-0000-0000-0000-0000000000ca",
+            "-",
+            "00000000-0000-0000-0000-0000000000c9"
+          ],
+          "fictional_move": true
+        },
+        {
+          "event": "invalid_same_pen",
+          "reason": "invalid_pen",
+          "native_pens_after": [
+            "00000000-0000-0000-0000-0000000000ca",
+            "-",
+            "00000000-0000-0000-0000-0000000000c9"
+          ],
+          "fictional_move": false
+        },
+        {
+          "event": "move3",
+          "reason": "authorized_recorded_move",
+          "native_pens_after": [
+            "00000000-0000-0000-0000-0000000000ca",
+            "00000000-0000-0000-0000-0000000000c9",
+            "-"
+          ],
+          "fictional_move": true
+        },
+        {
+          "event": "move3",
+          "reason": "duplicate_event",
+          "native_pens_after": [
+            "00000000-0000-0000-0000-0000000000ca",
+            "00000000-0000-0000-0000-0000000000c9",
+            "-"
+          ],
+          "fictional_move": false
+        }
+      ],
+      "initial_rest_a": "00000000-0000-0000-0000-0000000000c9",
+      "final_rest_a": "00000000-0000-0000-0000-0000000000ca",
+      "final_rest_b": "00000000-0000-0000-0000-0000000000c9"
+    }
+  ],
+  "rows": [
+    {
+      "run": "run1",
+      "seq": 0,
+      "phase": "AUTHORED_SHELTER_SETUP",
+      "event": "-",
+      "authorized_fictional": false,
+      "dog_uuid": "-",
+      "source_pen": -1,
+      "destination_pen": -1,
+      "reason": "setup",
+      "predicted_move": false,
+      "authored_moves_total": 0,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000c9",
+        "00000000-0000-0000-0000-0000000000ca",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run1/000.dat",
+      "native_record_sha256": "c07b5c0eeb61f4c9b94e428d05534ed7ff8dda573782ce15d9c568f1422ed358"
+    },
+    {
+      "run": "run1",
+      "seq": 1,
+      "phase": "PREDICT_BEFORE_AUTHORED_MOVE",
+      "event": "no_permission",
+      "authorized_fictional": false,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 0,
+      "destination_pen": 2,
+      "reason": "fictional_authorization_required",
+      "predicted_move": false,
+      "authored_moves_total": 0,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000c9",
+        "00000000-0000-0000-0000-0000000000ca",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run1/001.dat",
+      "native_record_sha256": "5135ea260b2153349ec28828c6d993698b7fa82b2c88e245257229e65238ead7"
+    },
+    {
+      "run": "run1",
+      "seq": 2,
+      "phase": "OBSERVED_NATIVE_CODEC_LEDGER_READBACK",
+      "event": "no_permission",
+      "authorized_fictional": false,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 0,
+      "destination_pen": 2,
+      "reason": "fictional_authorization_required",
+      "predicted_move": false,
+      "authored_moves_total": 0,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000c9",
+        "00000000-0000-0000-0000-0000000000ca",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run1/002.dat",
+      "native_record_sha256": "d926fd62b3d1bdc041de61c1519d1f9bc475ed608d6b0b2457bb955478993aaa"
+    },
+    {
+      "run": "run1",
+      "seq": 3,
+      "phase": "PREDICT_BEFORE_AUTHORED_MOVE",
+      "event": "wrong_identity",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000ca",
+      "source_pen": 0,
+      "destination_pen": 2,
+      "reason": "identity_or_source_mismatch",
+      "predicted_move": false,
+      "authored_moves_total": 0,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000c9",
+        "00000000-0000-0000-0000-0000000000ca",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run1/003.dat",
+      "native_record_sha256": "9a7a222af7c2b983d568658600789ab5b1866e728fb17147fd27ea3279f88e7b"
+    },
+    {
+      "run": "run1",
+      "seq": 4,
+      "phase": "OBSERVED_NATIVE_CODEC_LEDGER_READBACK",
+      "event": "wrong_identity",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000ca",
+      "source_pen": 0,
+      "destination_pen": 2,
+      "reason": "identity_or_source_mismatch",
+      "predicted_move": false,
+      "authored_moves_total": 0,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000c9",
+        "00000000-0000-0000-0000-0000000000ca",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run1/004.dat",
+      "native_record_sha256": "9bbb7e8f1258fa7d250238b31ce66ba2407cadc3c3a447d2b7440be0b03cb03d"
+    },
+    {
+      "run": "run1",
+      "seq": 5,
+      "phase": "PREDICT_BEFORE_AUTHORED_MOVE",
+      "event": "occupied",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 0,
+      "destination_pen": 1,
+      "reason": "destination_occupied",
+      "predicted_move": false,
+      "authored_moves_total": 0,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000c9",
+        "00000000-0000-0000-0000-0000000000ca",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run1/005.dat",
+      "native_record_sha256": "ea3246bd7607fafc1da61801cdc4dfa7c37213f32d4991404e174663bb7ec396"
+    },
+    {
+      "run": "run1",
+      "seq": 6,
+      "phase": "OBSERVED_NATIVE_CODEC_LEDGER_READBACK",
+      "event": "occupied",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 0,
+      "destination_pen": 1,
+      "reason": "destination_occupied",
+      "predicted_move": false,
+      "authored_moves_total": 0,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000c9",
+        "00000000-0000-0000-0000-0000000000ca",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run1/006.dat",
+      "native_record_sha256": "472d0ea73ea426ae0d04f2f6982884971b4c8899607a7eb4bf9b983cee843197"
+    },
+    {
+      "run": "run1",
+      "seq": 7,
+      "phase": "PREDICT_BEFORE_AUTHORED_MOVE",
+      "event": "move1",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 0,
+      "destination_pen": 2,
+      "reason": "authorized_recorded_move",
+      "predicted_move": true,
+      "authored_moves_total": 0,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000c9",
+        "00000000-0000-0000-0000-0000000000ca",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run1/007.dat",
+      "native_record_sha256": "418705d914382b5093ea68738478d7b7ea75988042467aaba2101cd6e1ebf9d7"
+    },
+    {
+      "run": "run1",
+      "seq": 8,
+      "phase": "AUTHORED_EXPLICIT_LEDGER_MOVE",
+      "event": "move1",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 0,
+      "destination_pen": 2,
+      "reason": "authorized_recorded_move",
+      "predicted_move": true,
+      "authored_moves_total": 1,
+      "native_codec_pen_uuid": [
+        "-",
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run1/008.dat",
+      "native_record_sha256": "cb965dbef57e30202a42254e24692af321eca7e0698cfab3add9f5b6411442e8"
+    },
+    {
+      "run": "run1",
+      "seq": 9,
+      "phase": "OBSERVED_NATIVE_CODEC_LEDGER_READBACK",
+      "event": "move1",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 0,
+      "destination_pen": 2,
+      "reason": "authorized_recorded_move",
+      "predicted_move": true,
+      "authored_moves_total": 1,
+      "native_codec_pen_uuid": [
+        "-",
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run1/009.dat",
+      "native_record_sha256": "3f8eef0f30da46ca6fd62cc1851c9b8d0b3246696f9f2f786bacedb9bf34b1a2"
+    },
+    {
+      "run": "run1",
+      "seq": 10,
+      "phase": "PREDICT_BEFORE_AUTHORED_MOVE",
+      "event": "move1",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000ca",
+      "source_pen": 1,
+      "destination_pen": 0,
+      "reason": "duplicate_event",
+      "predicted_move": false,
+      "authored_moves_total": 1,
+      "native_codec_pen_uuid": [
+        "-",
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run1/010.dat",
+      "native_record_sha256": "f59966f9c647bfff3dc3287555791851aa1356882e59f87950bc854893294bbf"
+    },
+    {
+      "run": "run1",
+      "seq": 11,
+      "phase": "OBSERVED_NATIVE_CODEC_LEDGER_READBACK",
+      "event": "move1",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000ca",
+      "source_pen": 1,
+      "destination_pen": 0,
+      "reason": "duplicate_event",
+      "predicted_move": false,
+      "authored_moves_total": 1,
+      "native_codec_pen_uuid": [
+        "-",
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run1/011.dat",
+      "native_record_sha256": "3ecf5116ee03a7ecaa96971ac22d3b111b00d2bc2c92f3a26897a74af6a8e76d"
+    },
+    {
+      "run": "run1",
+      "seq": 12,
+      "phase": "PREDICT_BEFORE_AUTHORED_MOVE",
+      "event": "stale_source",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 0,
+      "destination_pen": 1,
+      "reason": "identity_or_source_mismatch",
+      "predicted_move": false,
+      "authored_moves_total": 1,
+      "native_codec_pen_uuid": [
+        "-",
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run1/012.dat",
+      "native_record_sha256": "d03414f26e78d32d7e736a348eccae886da5b3ae66e45f83bc81ac4d7a52d2a2"
+    },
+    {
+      "run": "run1",
+      "seq": 13,
+      "phase": "OBSERVED_NATIVE_CODEC_LEDGER_READBACK",
+      "event": "stale_source",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 0,
+      "destination_pen": 1,
+      "reason": "identity_or_source_mismatch",
+      "predicted_move": false,
+      "authored_moves_total": 1,
+      "native_codec_pen_uuid": [
+        "-",
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run1/013.dat",
+      "native_record_sha256": "84fe6f0738e796719c7c19df7a9041368225dfc042dc690f526e0c8a29889a31"
+    },
+    {
+      "run": "run1",
+      "seq": 14,
+      "phase": "PREDICT_BEFORE_AUTHORED_MOVE",
+      "event": "move2",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000ca",
+      "source_pen": 1,
+      "destination_pen": 0,
+      "reason": "authorized_recorded_move",
+      "predicted_move": true,
+      "authored_moves_total": 1,
+      "native_codec_pen_uuid": [
+        "-",
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run1/014.dat",
+      "native_record_sha256": "605d08615fcbec369f3883360563038ab579d8aa8ffc0f4b768b7dc41d47ceb3"
+    },
+    {
+      "run": "run1",
+      "seq": 15,
+      "phase": "AUTHORED_EXPLICIT_LEDGER_MOVE",
+      "event": "move2",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000ca",
+      "source_pen": 1,
+      "destination_pen": 0,
+      "reason": "authorized_recorded_move",
+      "predicted_move": true,
+      "authored_moves_total": 2,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000ca",
+        "-",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run1/015.dat",
+      "native_record_sha256": "907827c0b140d91f9eb377135c7982d49b1d90387a8dba174ebcbe6f7c33353f"
+    },
+    {
+      "run": "run1",
+      "seq": 16,
+      "phase": "OBSERVED_NATIVE_CODEC_LEDGER_READBACK",
+      "event": "move2",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000ca",
+      "source_pen": 1,
+      "destination_pen": 0,
+      "reason": "authorized_recorded_move",
+      "predicted_move": true,
+      "authored_moves_total": 2,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000ca",
+        "-",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run1/016.dat",
+      "native_record_sha256": "9f78a64cda95097d7ef62acf2799d346cd29e6135eb8506e339c57bcdfa8c3fc"
+    },
+    {
+      "run": "run1",
+      "seq": 17,
+      "phase": "PREDICT_BEFORE_AUTHORED_MOVE",
+      "event": "invalid_same_pen",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000ca",
+      "source_pen": 0,
+      "destination_pen": 0,
+      "reason": "invalid_pen",
+      "predicted_move": false,
+      "authored_moves_total": 2,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000ca",
+        "-",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run1/017.dat",
+      "native_record_sha256": "e3847ee698980db88b6b5b641234596868c72a1f56c49e3bc0643fc8a86dd4f7"
+    },
+    {
+      "run": "run1",
+      "seq": 18,
+      "phase": "OBSERVED_NATIVE_CODEC_LEDGER_READBACK",
+      "event": "invalid_same_pen",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000ca",
+      "source_pen": 0,
+      "destination_pen": 0,
+      "reason": "invalid_pen",
+      "predicted_move": false,
+      "authored_moves_total": 2,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000ca",
+        "-",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run1/018.dat",
+      "native_record_sha256": "a7e4e7c0a08b46c23260e383871d5f90ae97b3b673c11917a9d7a9d0f87cc6f7"
+    },
+    {
+      "run": "run1",
+      "seq": 19,
+      "phase": "PREDICT_BEFORE_AUTHORED_MOVE",
+      "event": "move3",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 2,
+      "destination_pen": 1,
+      "reason": "authorized_recorded_move",
+      "predicted_move": true,
+      "authored_moves_total": 2,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000ca",
+        "-",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run1/019.dat",
+      "native_record_sha256": "ab19b00d7e1be414a4f167204de02d9f279e814c9d75eeaf0b370f956bd3cc8b"
+    },
+    {
+      "run": "run1",
+      "seq": 20,
+      "phase": "AUTHORED_EXPLICIT_LEDGER_MOVE",
+      "event": "move3",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 2,
+      "destination_pen": 1,
+      "reason": "authorized_recorded_move",
+      "predicted_move": true,
+      "authored_moves_total": 3,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run1/020.dat",
+      "native_record_sha256": "a2e96ce0db8801d1ef7b42957f1447f7cb4d0c2eeb0eb57ad21caf57cab54a44"
+    },
+    {
+      "run": "run1",
+      "seq": 21,
+      "phase": "OBSERVED_NATIVE_CODEC_LEDGER_READBACK",
+      "event": "move3",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 2,
+      "destination_pen": 1,
+      "reason": "authorized_recorded_move",
+      "predicted_move": true,
+      "authored_moves_total": 3,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run1/021.dat",
+      "native_record_sha256": "700d2bd01942cb7283a89347647a542ab2c7e0a1b2074342e5b46dc063bf2aa3"
+    },
+    {
+      "run": "run1",
+      "seq": 22,
+      "phase": "PREDICT_BEFORE_AUTHORED_MOVE",
+      "event": "move3",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 1,
+      "destination_pen": 2,
+      "reason": "duplicate_event",
+      "predicted_move": false,
+      "authored_moves_total": 3,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run1/022.dat",
+      "native_record_sha256": "5c2bce188d3253366d263f153954d1f6a7467d309d7511a703d2bac8971c4867"
+    },
+    {
+      "run": "run1",
+      "seq": 23,
+      "phase": "OBSERVED_NATIVE_CODEC_LEDGER_READBACK",
+      "event": "move3",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 1,
+      "destination_pen": 2,
+      "reason": "duplicate_event",
+      "predicted_move": false,
+      "authored_moves_total": 3,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run1/023.dat",
+      "native_record_sha256": "0c3b344e91329b57eefea62df8238626125fe618f0590806f4d94759db490f14"
+    },
+    {
+      "run": "run1",
+      "seq": 24,
+      "phase": "FIXTURE_COMPLETE",
+      "event": "-",
+      "authorized_fictional": false,
+      "dog_uuid": "-",
+      "source_pen": -1,
+      "destination_pen": -1,
+      "reason": "complete",
+      "predicted_move": false,
+      "authored_moves_total": 3,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run1/024.dat",
+      "native_record_sha256": "bc6603ef658d89c3f0800608bc7a1a94885ea89214b07ceddb4460bf9a09a30e"
+    },
+    {
+      "run": "run2",
+      "seq": 0,
+      "phase": "AUTHORED_SHELTER_SETUP",
+      "event": "-",
+      "authorized_fictional": false,
+      "dog_uuid": "-",
+      "source_pen": -1,
+      "destination_pen": -1,
+      "reason": "setup",
+      "predicted_move": false,
+      "authored_moves_total": 0,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000c9",
+        "00000000-0000-0000-0000-0000000000ca",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run2/000.dat",
+      "native_record_sha256": "e05a6f9e77ce2d3d0fa4ede4a3338f8b7c77acb079b78d6246ec8a71c91248f8"
+    },
+    {
+      "run": "run2",
+      "seq": 1,
+      "phase": "PREDICT_BEFORE_AUTHORED_MOVE",
+      "event": "no_permission",
+      "authorized_fictional": false,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 0,
+      "destination_pen": 2,
+      "reason": "fictional_authorization_required",
+      "predicted_move": false,
+      "authored_moves_total": 0,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000c9",
+        "00000000-0000-0000-0000-0000000000ca",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run2/001.dat",
+      "native_record_sha256": "ccb1c5cd785c74fc2a7cb7844664c927ae10e4177f09b63032f8288033a66887"
+    },
+    {
+      "run": "run2",
+      "seq": 2,
+      "phase": "OBSERVED_NATIVE_CODEC_LEDGER_READBACK",
+      "event": "no_permission",
+      "authorized_fictional": false,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 0,
+      "destination_pen": 2,
+      "reason": "fictional_authorization_required",
+      "predicted_move": false,
+      "authored_moves_total": 0,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000c9",
+        "00000000-0000-0000-0000-0000000000ca",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run2/002.dat",
+      "native_record_sha256": "87426f54e77b623f4da365b20da74e3d832ddd8f8ad266a3870d701cd9549a88"
+    },
+    {
+      "run": "run2",
+      "seq": 3,
+      "phase": "PREDICT_BEFORE_AUTHORED_MOVE",
+      "event": "wrong_identity",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000ca",
+      "source_pen": 0,
+      "destination_pen": 2,
+      "reason": "identity_or_source_mismatch",
+      "predicted_move": false,
+      "authored_moves_total": 0,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000c9",
+        "00000000-0000-0000-0000-0000000000ca",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run2/003.dat",
+      "native_record_sha256": "4f07ffffe776a9bbf94e26850f71bb6b3cf0f1c3a39342e4ca4c28e856a54592"
+    },
+    {
+      "run": "run2",
+      "seq": 4,
+      "phase": "OBSERVED_NATIVE_CODEC_LEDGER_READBACK",
+      "event": "wrong_identity",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000ca",
+      "source_pen": 0,
+      "destination_pen": 2,
+      "reason": "identity_or_source_mismatch",
+      "predicted_move": false,
+      "authored_moves_total": 0,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000c9",
+        "00000000-0000-0000-0000-0000000000ca",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run2/004.dat",
+      "native_record_sha256": "01f96221663e1ad6e82fb1759600d5987ff813e1ef995c21a7fd3292f57da182"
+    },
+    {
+      "run": "run2",
+      "seq": 5,
+      "phase": "PREDICT_BEFORE_AUTHORED_MOVE",
+      "event": "occupied",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 0,
+      "destination_pen": 1,
+      "reason": "destination_occupied",
+      "predicted_move": false,
+      "authored_moves_total": 0,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000c9",
+        "00000000-0000-0000-0000-0000000000ca",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run2/005.dat",
+      "native_record_sha256": "aca1a93e01978d93470e1ab0343fe29c1f95a69864d561ad588fd42045e6c940"
+    },
+    {
+      "run": "run2",
+      "seq": 6,
+      "phase": "OBSERVED_NATIVE_CODEC_LEDGER_READBACK",
+      "event": "occupied",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 0,
+      "destination_pen": 1,
+      "reason": "destination_occupied",
+      "predicted_move": false,
+      "authored_moves_total": 0,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000c9",
+        "00000000-0000-0000-0000-0000000000ca",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run2/006.dat",
+      "native_record_sha256": "b8e7b2afb698dd9da3e0e52aee67e64d965ac82830566c4bb300f7d4589f67d1"
+    },
+    {
+      "run": "run2",
+      "seq": 7,
+      "phase": "PREDICT_BEFORE_AUTHORED_MOVE",
+      "event": "move1",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 0,
+      "destination_pen": 2,
+      "reason": "authorized_recorded_move",
+      "predicted_move": true,
+      "authored_moves_total": 0,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000c9",
+        "00000000-0000-0000-0000-0000000000ca",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run2/007.dat",
+      "native_record_sha256": "f1fbf67ded432635c6f3eab5a31a9b24ab33dbca1e57cad361d1a8d5e5b132a7"
+    },
+    {
+      "run": "run2",
+      "seq": 8,
+      "phase": "AUTHORED_EXPLICIT_LEDGER_MOVE",
+      "event": "move1",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 0,
+      "destination_pen": 2,
+      "reason": "authorized_recorded_move",
+      "predicted_move": true,
+      "authored_moves_total": 1,
+      "native_codec_pen_uuid": [
+        "-",
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run2/008.dat",
+      "native_record_sha256": "71b63674dbeada499f97c4f8de7dac7219eb0e525c30f242a95cb21402228d23"
+    },
+    {
+      "run": "run2",
+      "seq": 9,
+      "phase": "OBSERVED_NATIVE_CODEC_LEDGER_READBACK",
+      "event": "move1",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 0,
+      "destination_pen": 2,
+      "reason": "authorized_recorded_move",
+      "predicted_move": true,
+      "authored_moves_total": 1,
+      "native_codec_pen_uuid": [
+        "-",
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run2/009.dat",
+      "native_record_sha256": "8611df38bdee0471aea9b4fcfd9cc2246efa06924140a7d4c5dda1a111315ee1"
+    },
+    {
+      "run": "run2",
+      "seq": 10,
+      "phase": "PREDICT_BEFORE_AUTHORED_MOVE",
+      "event": "move1",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000ca",
+      "source_pen": 1,
+      "destination_pen": 0,
+      "reason": "duplicate_event",
+      "predicted_move": false,
+      "authored_moves_total": 1,
+      "native_codec_pen_uuid": [
+        "-",
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run2/010.dat",
+      "native_record_sha256": "6329cd26e151230a8b783dac26592f0cfca7f4721f6b75bb3156f73115223326"
+    },
+    {
+      "run": "run2",
+      "seq": 11,
+      "phase": "OBSERVED_NATIVE_CODEC_LEDGER_READBACK",
+      "event": "move1",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000ca",
+      "source_pen": 1,
+      "destination_pen": 0,
+      "reason": "duplicate_event",
+      "predicted_move": false,
+      "authored_moves_total": 1,
+      "native_codec_pen_uuid": [
+        "-",
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run2/011.dat",
+      "native_record_sha256": "61621cf9fbb16f8a1c38988fc4a68f523a0f2bca0934dd8420ac42d2c95f0a04"
+    },
+    {
+      "run": "run2",
+      "seq": 12,
+      "phase": "PREDICT_BEFORE_AUTHORED_MOVE",
+      "event": "stale_source",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 0,
+      "destination_pen": 1,
+      "reason": "identity_or_source_mismatch",
+      "predicted_move": false,
+      "authored_moves_total": 1,
+      "native_codec_pen_uuid": [
+        "-",
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run2/012.dat",
+      "native_record_sha256": "4bc1d54ec4f94f0e7bd7d6a6cda7d53bc3c291e8fb987b7de1ab80267823f28d"
+    },
+    {
+      "run": "run2",
+      "seq": 13,
+      "phase": "OBSERVED_NATIVE_CODEC_LEDGER_READBACK",
+      "event": "stale_source",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 0,
+      "destination_pen": 1,
+      "reason": "identity_or_source_mismatch",
+      "predicted_move": false,
+      "authored_moves_total": 1,
+      "native_codec_pen_uuid": [
+        "-",
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run2/013.dat",
+      "native_record_sha256": "cf00fb069592a97c349a131d12f9e5aef551c6a9db9b33068c64520a00335890"
+    },
+    {
+      "run": "run2",
+      "seq": 14,
+      "phase": "PREDICT_BEFORE_AUTHORED_MOVE",
+      "event": "move2",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000ca",
+      "source_pen": 1,
+      "destination_pen": 0,
+      "reason": "authorized_recorded_move",
+      "predicted_move": true,
+      "authored_moves_total": 1,
+      "native_codec_pen_uuid": [
+        "-",
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run2/014.dat",
+      "native_record_sha256": "d6d13dfd9e9ea19432ab297f8377387645e1d21a9711fe5ce7368dc98d561cf8"
+    },
+    {
+      "run": "run2",
+      "seq": 15,
+      "phase": "AUTHORED_EXPLICIT_LEDGER_MOVE",
+      "event": "move2",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000ca",
+      "source_pen": 1,
+      "destination_pen": 0,
+      "reason": "authorized_recorded_move",
+      "predicted_move": true,
+      "authored_moves_total": 2,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000ca",
+        "-",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run2/015.dat",
+      "native_record_sha256": "6e2481a35ccc0a84f56b96d8c68c31436e771c7f58e88b33d94a70bc9b4f1fa2"
+    },
+    {
+      "run": "run2",
+      "seq": 16,
+      "phase": "OBSERVED_NATIVE_CODEC_LEDGER_READBACK",
+      "event": "move2",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000ca",
+      "source_pen": 1,
+      "destination_pen": 0,
+      "reason": "authorized_recorded_move",
+      "predicted_move": true,
+      "authored_moves_total": 2,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000ca",
+        "-",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run2/016.dat",
+      "native_record_sha256": "ec0a8151cec390a64fb02d636694c9583b1db761a5061837fea0219e706777ee"
+    },
+    {
+      "run": "run2",
+      "seq": 17,
+      "phase": "PREDICT_BEFORE_AUTHORED_MOVE",
+      "event": "invalid_same_pen",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000ca",
+      "source_pen": 0,
+      "destination_pen": 0,
+      "reason": "invalid_pen",
+      "predicted_move": false,
+      "authored_moves_total": 2,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000ca",
+        "-",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run2/017.dat",
+      "native_record_sha256": "18355b51a595085ba76376baf1ebe7a8d5ad5f8e1738242575b31271b9e23ba7"
+    },
+    {
+      "run": "run2",
+      "seq": 18,
+      "phase": "OBSERVED_NATIVE_CODEC_LEDGER_READBACK",
+      "event": "invalid_same_pen",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000ca",
+      "source_pen": 0,
+      "destination_pen": 0,
+      "reason": "invalid_pen",
+      "predicted_move": false,
+      "authored_moves_total": 2,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000ca",
+        "-",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run2/018.dat",
+      "native_record_sha256": "47486831637cbfc1c02c53418b51da4afbeafc5232ccabc2e1976c20471b55f1"
+    },
+    {
+      "run": "run2",
+      "seq": 19,
+      "phase": "PREDICT_BEFORE_AUTHORED_MOVE",
+      "event": "move3",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 2,
+      "destination_pen": 1,
+      "reason": "authorized_recorded_move",
+      "predicted_move": true,
+      "authored_moves_total": 2,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000ca",
+        "-",
+        "00000000-0000-0000-0000-0000000000c9"
+      ],
+      "native_record_file": "native_shelter_records/run2/019.dat",
+      "native_record_sha256": "67469e16504f693d08c3560ab8c16937e7e968cee176df388ade63210d057a94"
+    },
+    {
+      "run": "run2",
+      "seq": 20,
+      "phase": "AUTHORED_EXPLICIT_LEDGER_MOVE",
+      "event": "move3",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 2,
+      "destination_pen": 1,
+      "reason": "authorized_recorded_move",
+      "predicted_move": true,
+      "authored_moves_total": 3,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run2/020.dat",
+      "native_record_sha256": "35f2db6a0a31b3fa75318c34a8cf7e4480ad297548d6978107d0e49b61040a18"
+    },
+    {
+      "run": "run2",
+      "seq": 21,
+      "phase": "OBSERVED_NATIVE_CODEC_LEDGER_READBACK",
+      "event": "move3",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 2,
+      "destination_pen": 1,
+      "reason": "authorized_recorded_move",
+      "predicted_move": true,
+      "authored_moves_total": 3,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run2/021.dat",
+      "native_record_sha256": "e2dd7c3e813e51f479b18dcef646a3e79b2d50bc387c12d52a8c7578fe61f270"
+    },
+    {
+      "run": "run2",
+      "seq": 22,
+      "phase": "PREDICT_BEFORE_AUTHORED_MOVE",
+      "event": "move3",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 1,
+      "destination_pen": 2,
+      "reason": "duplicate_event",
+      "predicted_move": false,
+      "authored_moves_total": 3,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run2/022.dat",
+      "native_record_sha256": "ebe520c97be7c0b96be44fb152b0310032909d2d9722d5cdc01819d08658d37a"
+    },
+    {
+      "run": "run2",
+      "seq": 23,
+      "phase": "OBSERVED_NATIVE_CODEC_LEDGER_READBACK",
+      "event": "move3",
+      "authorized_fictional": true,
+      "dog_uuid": "00000000-0000-0000-0000-0000000000c9",
+      "source_pen": 1,
+      "destination_pen": 2,
+      "reason": "duplicate_event",
+      "predicted_move": false,
+      "authored_moves_total": 3,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run2/023.dat",
+      "native_record_sha256": "f2f3b197c6ee13460c364ad31d378900a3bec60d3c5966ba682772408ddb7207"
+    },
+    {
+      "run": "run2",
+      "seq": 24,
+      "phase": "FIXTURE_COMPLETE",
+      "event": "-",
+      "authorized_fictional": false,
+      "dog_uuid": "-",
+      "source_pen": -1,
+      "destination_pen": -1,
+      "reason": "complete",
+      "predicted_move": false,
+      "authored_moves_total": 3,
+      "native_codec_pen_uuid": [
+        "00000000-0000-0000-0000-0000000000ca",
+        "00000000-0000-0000-0000-0000000000c9",
+        "-"
+      ],
+      "native_record_file": "native_shelter_records/run2/024.dat",
+      "native_record_sha256": "d8da47d29c6e320f1d0103d35b77c63f665a12d0f3cef087dfb2d201959c51a9"
+    }
+  ],
+  "actual_gameplay_verified": false
+}
