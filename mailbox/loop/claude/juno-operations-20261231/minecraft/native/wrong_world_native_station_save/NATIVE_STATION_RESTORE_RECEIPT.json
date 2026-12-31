@@ -1,0 +1,22 @@
+{
+  "world_archive": "RECOVERED_30DEC/ASHEN_WRONG_WORLD_BETA_NATIVE_STATION_SAVE_30DEC.zip",
+  "bytes": 202280,
+  "sha256": "55755b55b33a21e7ebd951f2ac732ca3160b728adb0a70b8bb5a8b541533f4a9",
+  "exact_members": {
+    "ASHEN_AUTHORED_WRONG_WORLD_STATION/level.dat": "293b2033892ef5e0af134d1e7303c496cf9c9607fbf0f0d2ac4332bd001f802f",
+    "ASHEN_AUTHORED_WRONG_WORLD_STATION/region/r.-1.-1.mcr": "049b2bc841b97fe7ee41bfc46ea5d23690b2181fede72b113e73b4f77e92a12a",
+    "ASHEN_AUTHORED_WRONG_WORLD_STATION/region/r.-1.0.mcr": "31dcb225b7168d3b817e67c19d3469d2e840e4d5020de1d2f02cbd3b7209f772",
+    "ASHEN_AUTHORED_WRONG_WORLD_STATION/region/r.0.-1.mcr": "229d9c7e71008db337c7de2f06939ad66248441fdb89d0f07ff5a409f89c5206",
+    "ASHEN_AUTHORED_WRONG_WORLD_STATION/region/r.0.0.mcr": "e952bdf1c1591fd2404395835fa90c6f8a35c4b5e1a26ebaed2e2e38f13d8597",
+    "ASHEN_AUTHORED_WRONG_WORLD_STATION/session.lock": "bddadc7ce031abeb7bbaff16d716552a7412f81db759cb854b0696150d2486a8"
+  },
+  "fresh_archive_native_replay_log_sha256": "37b44b1333f8dd79738230843f0500ccec4e0407890f1bf21296a559147e9d3b",
+  "cold_native_replay_log_byte_identical": true,
+  "original_frozen_world_files_unchanged": true,
+  "native_official_client_sha256": "af1fa04b8006d3ef78c7e24f8de4aa56f439a74d7f314827529062d5bab6db4c",
+  "primary_receipt_sha256": "0472929869237ff96466a6c73268fc9000323d9acbc0f9fc57fe972fa753598b",
+  "prior_ordinary_mechanics_receipt_sha256": "471a0e4661357471a9cf06dc68e1e77ed5faeb3418e75ba49bd5c8d264a003b9",
+  "prior_distinct_authored_replay_receipt_sha256": "59b75e72ae75f09eed818dcf1eeb723b95cfebfb6bcf698799333827cf09c461",
+  "original_script_sha256": "8076dd9486c8246e016475f5119325ce48b9da1445bc1217b6206dc708618e5a",
+  "scope": "Stock physical authored set; exterior route and fiction replay/client/actors/actual visibility remain absent; native generated nonplayer falling sand records present"
+}
