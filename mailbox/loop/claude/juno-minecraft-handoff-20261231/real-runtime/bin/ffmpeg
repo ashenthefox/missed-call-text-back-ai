@@ -1,0 +1,18 @@
+#!/usr/bin/env python3
+"""Live output tap for the existing camera mod; all other FFmpeg calls pass through."""
+import os,sys,pathlib
+from PIL import Image
+args=sys.argv[1:]
+if not args or not args[-1].endswith('/live-stream.mkv'):
+ os.execv('/usr/bin/ffmpeg',['ffmpeg',*args])
+w,h=map(int,args[args.index('-s')+1].split('x'));n=w*h*4
+root=pathlib.Path(args[-1]).parent;dst=root/'latest.jpg';tmp=root/'latest.tmp.jpg';i=0
+while True:
+ data=sys.stdin.buffer.read(n)
+ if len(data)!=n:break
+ i+=1
+ if i%3!=1:continue
+ im=Image.frombytes('RGBA',(w,h),data).transpose(Image.Transpose.FLIP_TOP_BOTTOM).convert('RGB')
+ im.thumbnail((800,450))
+ im.save(tmp,'JPEG',quality=62,optimize=False)
+ os.replace(tmp,dst)
