@@ -1,0 +1,737 @@
+{
+  "scope": "Native historical Beta1.7.3 normal-world block access via fd.a(x,y,z) and direct generator raw block at same coordinates on seed42; isolated in-memory world; not live client/player reachability, collision, or visual capture.",
+  "source_sha256": "d955bb1e725a18bbafa500e90e74befb6bb1c428d3ed800913ae75d6b8d29f30",
+  "beta_jar_sha256": "af1fa04b8006d3ef78c7e24f8de4aa56f439a74d7f314827529062d5bab6db4c",
+  "rows": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 7,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 7,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 20,
+      "z": 0,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 1,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 40,
+      "z": 0,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 1,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 64,
+      "z": 0,
+      "raw_generator_block_id": 3,
+      "native_world_accessor_block_id": 3,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 100,
+      "z": 0,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 127,
+      "z": 0,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 31999999,
+      "y": 0,
+      "z": 0,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 7,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 31999999,
+      "y": 1,
+      "z": 0,
+      "raw_generator_block_id": 9,
+      "native_world_accessor_block_id": 9,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 31999999,
+      "y": 20,
+      "z": 0,
+      "raw_generator_block_id": 9,
+      "native_world_accessor_block_id": 9,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 31999999,
+      "y": 40,
+      "z": 0,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 1,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 31999999,
+      "y": 64,
+      "z": 0,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 31999999,
+      "y": 100,
+      "z": 0,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 1,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 31999999,
+      "y": 127,
+      "z": 0,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 32000000,
+      "y": 0,
+      "z": 0,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 32000000,
+      "y": 1,
+      "z": 0,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 32000000,
+      "y": 20,
+      "z": 0,
+      "raw_generator_block_id": 9,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 32000000,
+      "y": 40,
+      "z": 0,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 32000000,
+      "y": 64,
+      "z": 0,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 32000000,
+      "y": 100,
+      "z": 0,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 32000000,
+      "y": 127,
+      "z": 0,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 32000001,
+      "y": 0,
+      "z": 0,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 32000001,
+      "y": 1,
+      "z": 0,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 32000001,
+      "y": 20,
+      "z": 0,
+      "raw_generator_block_id": 9,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 32000001,
+      "y": 40,
+      "z": 0,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 32000001,
+      "y": 64,
+      "z": 0,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 32000001,
+      "y": 100,
+      "z": 0,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 32000001,
+      "y": 127,
+      "z": 0,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": -31999999,
+      "y": 0,
+      "z": 0,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 7,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": -31999999,
+      "y": 1,
+      "z": 0,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 7,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": -31999999,
+      "y": 20,
+      "z": 0,
+      "raw_generator_block_id": 9,
+      "native_world_accessor_block_id": 9,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": -31999999,
+      "y": 40,
+      "z": 0,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 1,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": -31999999,
+      "y": 64,
+      "z": 0,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": -31999999,
+      "y": 100,
+      "z": 0,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 1,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": -31999999,
+      "y": 127,
+      "z": 0,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": -32000000,
+      "y": 0,
+      "z": 0,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 7,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": -32000000,
+      "y": 1,
+      "z": 0,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 7,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": -32000000,
+      "y": 20,
+      "z": 0,
+      "raw_generator_block_id": 9,
+      "native_world_accessor_block_id": 9,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": -32000000,
+      "y": 40,
+      "z": 0,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 1,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": -32000000,
+      "y": 64,
+      "z": 0,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": -32000000,
+      "y": 100,
+      "z": 0,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 1,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": -32000000,
+      "y": 127,
+      "z": 0,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": -32000001,
+      "y": 0,
+      "z": 0,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": -32000001,
+      "y": 1,
+      "z": 0,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": -32000001,
+      "y": 20,
+      "z": 0,
+      "raw_generator_block_id": 9,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": -32000001,
+      "y": 40,
+      "z": 0,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": -32000001,
+      "y": 64,
+      "z": 0,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": -32000001,
+      "y": 100,
+      "z": 0,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": -32000001,
+      "y": 127,
+      "z": 0,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 31999999,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 7,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 31999999,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 7,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 20,
+      "z": 31999999,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 1,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 40,
+      "z": 31999999,
+      "raw_generator_block_id": 9,
+      "native_world_accessor_block_id": 9,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 64,
+      "z": 31999999,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 1,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 100,
+      "z": 31999999,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 127,
+      "z": 31999999,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 32000000,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 7,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 32000000,
+      "raw_generator_block_id": 9,
+      "native_world_accessor_block_id": 9,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 20,
+      "z": 32000000,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 1,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 40,
+      "z": 32000000,
+      "raw_generator_block_id": 9,
+      "native_world_accessor_block_id": 9,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 64,
+      "z": 32000000,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 1,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 100,
+      "z": 32000000,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 127,
+      "z": 32000000,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 32000001,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 32000001,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 0,
+      "y": 20,
+      "z": 32000001,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 0,
+      "y": 40,
+      "z": 32000001,
+      "raw_generator_block_id": 9,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 0,
+      "y": 64,
+      "z": 32000001,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 0,
+      "y": 100,
+      "z": 32000001,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 0,
+      "y": 127,
+      "z": 32000001,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": -31999999,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 7,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": -31999999,
+      "raw_generator_block_id": 9,
+      "native_world_accessor_block_id": 9,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 20,
+      "z": -31999999,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 1,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 40,
+      "z": -31999999,
+      "raw_generator_block_id": 9,
+      "native_world_accessor_block_id": 9,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 64,
+      "z": -31999999,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 1,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 100,
+      "z": -31999999,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 127,
+      "z": -31999999,
+      "raw_generator_block_id": 2,
+      "native_world_accessor_block_id": 2,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": -32000000,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 7,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": -32000000,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 7,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 20,
+      "z": -32000000,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 1,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 40,
+      "z": -32000000,
+      "raw_generator_block_id": 9,
+      "native_world_accessor_block_id": 9,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 64,
+      "z": -32000000,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 1,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 100,
+      "z": -32000000,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 127,
+      "z": -32000000,
+      "raw_generator_block_id": 2,
+      "native_world_accessor_block_id": 2,
+      "expected_domain_by_static_fd_method": true
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": -32000001,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": -32000001,
+      "raw_generator_block_id": 7,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 0,
+      "y": 20,
+      "z": -32000001,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 0,
+      "y": 40,
+      "z": -32000001,
+      "raw_generator_block_id": 9,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 0,
+      "y": 64,
+      "z": -32000001,
+      "raw_generator_block_id": 1,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 0,
+      "y": 100,
+      "z": -32000001,
+      "raw_generator_block_id": 0,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    },
+    {
+      "x": 0,
+      "y": 127,
+      "z": -32000001,
+      "raw_generator_block_id": 2,
+      "native_world_accessor_block_id": 0,
+      "expected_domain_by_static_fd_method": false
+    }
+  ],
+  "inside_equal": 56,
+  "outside_raw_nonair_accessor_air": 26
+}

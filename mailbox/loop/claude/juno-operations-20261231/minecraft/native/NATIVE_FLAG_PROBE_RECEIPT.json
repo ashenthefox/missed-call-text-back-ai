@@ -1,0 +1,63 @@
+{
+  "status": "4/4 direct native exact class invocation assertions passed; no game or terrain generated",
+  "official_server_bundle_sha256": "5a737be8280dedc40832f92cc4c16b9d328a5bbc247f9a79f24cb72c3421253c",
+  "source_sha256": "40f6aea0a94af8b030e8e85401b43205c64efa2b63d5dc94f5aa000c455c7669",
+  "portable_java_sha256": "a9671e22d7a1e033d7018d0259ba3853ca5a83f0292e0e6805bcf39cac9abf47",
+  "results": [
+    {
+      "condition": "baseline",
+      "flags": [],
+      "result": {
+        "debug": false,
+        "farlands": false,
+        "input": 67108865.0,
+        "wrapped": 1.0,
+        "game_started": false,
+        "terrain_measured": false
+      }
+    },
+    {
+      "condition": "debug_only",
+      "flags": [
+        "-DMC_DEBUG_ENABLED"
+      ],
+      "result": {
+        "debug": true,
+        "farlands": false,
+        "input": 67108865.0,
+        "wrapped": 1.0,
+        "game_started": false,
+        "terrain_measured": false
+      }
+    },
+    {
+      "condition": "farlands_only",
+      "flags": [
+        "-DMC_DEBUG_ENABLE_FARLANDS"
+      ],
+      "result": {
+        "debug": false,
+        "farlands": false,
+        "input": 67108865.0,
+        "wrapped": 1.0,
+        "game_started": false,
+        "terrain_measured": false
+      }
+    },
+    {
+      "condition": "both",
+      "flags": [
+        "-DMC_DEBUG_ENABLED",
+        "-DMC_DEBUG_ENABLE_FARLANDS"
+      ],
+      "result": {
+        "debug": true,
+        "farlands": true,
+        "input": 67108865.0,
+        "wrapped": 67108865.0,
+        "game_started": false,
+        "terrain_measured": false
+      }
+    }
+  ]
+}

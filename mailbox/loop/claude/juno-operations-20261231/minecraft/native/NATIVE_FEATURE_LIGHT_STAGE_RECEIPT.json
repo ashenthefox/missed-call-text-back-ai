@@ -1,0 +1,201 @@
+{
+  "scope": "Actual official 26.3-pre2 native terrain/optional decoration, bounded native light, native MCA serialization and readback via isolated adapter. No structures, authentic complete WorldGenRegion/ServerLevel, FULL status, final lighting correctness flag, client footage or global endpoint.",
+  "variants": [
+    {
+      "variant": "debug",
+      "receipt": "NATIVE_FEATURE_LIGHT_DEBUG_INDEPENDENT.json",
+      "native_log_sha256": "6e8343a1ecada159faffc9f4ec35f419bc7b2fcfa06f7d3cd3d87c1d7b5679c2",
+      "independent_sha256": "a230a9009d7d71a4a358c488e77987803576373fdd7814a2febc90b35b65c73c",
+      "cases": {
+        "42_overworld_2820000_0": {
+          "chunks": 9,
+          "non_air_nonfluid": 0,
+          "fluid": 55069,
+          "changed_native_ids": 0,
+          "status": "minecraft:terrain"
+        },
+        "42_overworld_0_-3000000": {
+          "chunks": 9,
+          "non_air_nonfluid": 0,
+          "fluid": 51069,
+          "changed_native_ids": 0,
+          "status": "minecraft:features"
+        },
+        "1337_overworld_0_-3000000": {
+          "chunks": 9,
+          "non_air_nonfluid": 145596,
+          "fluid": 17357,
+          "changed_native_ids": 0,
+          "status": "minecraft:terrain"
+        },
+        "42_the_end_12564992_0": {
+          "chunks": 9,
+          "non_air_nonfluid": 153,
+          "fluid": 0,
+          "changed_native_ids": 153,
+          "status": "minecraft:features"
+        },
+        "42_the_nether_12564992_0": {
+          "chunks": 9,
+          "non_air_nonfluid": 0,
+          "fluid": 73728,
+          "changed_native_ids": 0,
+          "status": "minecraft:terrain"
+        }
+      },
+      "prior_native_carved_raw_byte_identical_chunks": 45,
+      "counts": {
+        "chunks": 45,
+        "state_names_checked": 3833856,
+        "state_properties_checked": 3833856,
+        "light_nibbles_checked": 2945024
+      }
+    },
+    {
+      "variant": "control",
+      "receipt": "NATIVE_FEATURE_LIGHT_CONTROL_INDEPENDENT.json",
+      "native_log_sha256": "b81a0a282b3b709c32b49efdb69b465448dd2879307dd4a03e86b229e836dbbd",
+      "independent_sha256": "95f3e7053f84e874fdee0ed4fe675e2ea071b389eaed78421a18e00890577063",
+      "cases": {
+        "42_overworld_2820000_0": {
+          "chunks": 9,
+          "non_air_nonfluid": 302966,
+          "fluid": 1550,
+          "changed_native_ids": 0,
+          "status": "minecraft:terrain"
+        },
+        "42_overworld_0_-3000000": {
+          "chunks": 9,
+          "non_air_nonfluid": 314325,
+          "fluid": 956,
+          "changed_native_ids": 65717,
+          "status": "minecraft:features"
+        },
+        "1337_overworld_0_-3000000": {
+          "chunks": 9,
+          "non_air_nonfluid": 313059,
+          "fluid": 29,
+          "changed_native_ids": 58070,
+          "status": "minecraft:features"
+        },
+        "42_the_end_12564992_0": {
+          "chunks": 9,
+          "non_air_nonfluid": 75390,
+          "fluid": 0,
+          "changed_native_ids": 179,
+          "status": "minecraft:features"
+        },
+        "42_the_nether_12564992_0": {
+          "chunks": 9,
+          "non_air_nonfluid": 289673,
+          "fluid": 4421,
+          "changed_native_ids": 0,
+          "status": "minecraft:terrain"
+        }
+      },
+      "prior_native_carved_raw_byte_identical_chunks": 45,
+      "counts": {
+        "chunks": 45,
+        "state_names_checked": 3833856,
+        "state_properties_checked": 3833856,
+        "light_nibbles_checked": 3215360
+      }
+    },
+    {
+      "variant": "emptyengine_debug",
+      "receipt": "NATIVE_FEATURE_LIGHT_EMPTYENGINE_DEBUG_INDEPENDENT.json",
+      "native_log_sha256": "447c44f1702236d7c3961421e1498a6a45867e4e612f45328c1372c8e96504de",
+      "independent_sha256": "32743a4b73a8df6c1e9445768bb8193c3ed601941bad659074308dfed88d682c",
+      "cases": {
+        "42_overworld_2820000_0": {
+          "chunks": 9,
+          "non_air_nonfluid": 1,
+          "fluid": 55069,
+          "changed_native_ids": 1,
+          "status": "minecraft:features"
+        },
+        "1337_overworld_0_-3000000": {
+          "chunks": 9,
+          "non_air_nonfluid": 145596,
+          "fluid": 17357,
+          "changed_native_ids": 0,
+          "status": "minecraft:terrain"
+        },
+        "42_the_nether_12564992_0": {
+          "chunks": 9,
+          "non_air_nonfluid": 0,
+          "fluid": 73728,
+          "changed_native_ids": 0,
+          "status": "minecraft:features"
+        }
+      },
+      "prior_native_carved_raw_byte_identical_chunks": 27,
+      "counts": {
+        "chunks": 27,
+        "state_names_checked": 2359296,
+        "state_properties_checked": 2359296,
+        "light_nibbles_checked": 2281472
+      }
+    },
+    {
+      "variant": "emptyengine_control",
+      "receipt": "NATIVE_FEATURE_LIGHT_EMPTYENGINE_CONTROL_INDEPENDENT.json",
+      "native_log_sha256": "be9484f97abf154aa6a9a798230b1978029d1d10939e7903fed6fa5c66b4481a",
+      "independent_sha256": "46e288cb1a1c5fbc7ee85fb346d8a2ae42aa3af0e034d14dfd2c2b9180f1c97f",
+      "cases": {
+        "42_overworld_2820000_0": {
+          "chunks": 9,
+          "non_air_nonfluid": 303183,
+          "fluid": 2173,
+          "changed_native_ids": 39265,
+          "status": "minecraft:features"
+        },
+        "1337_overworld_0_-3000000": {
+          "chunks": 9,
+          "non_air_nonfluid": 313059,
+          "fluid": 29,
+          "changed_native_ids": 58070,
+          "status": "minecraft:features"
+        },
+        "42_the_nether_12564992_0": {
+          "chunks": 9,
+          "non_air_nonfluid": 289673,
+          "fluid": 4421,
+          "changed_native_ids": 0,
+          "status": "minecraft:terrain"
+        }
+      },
+      "prior_native_carved_raw_byte_identical_chunks": 27,
+      "counts": {
+        "chunks": 27,
+        "state_names_checked": 2359296,
+        "state_properties_checked": 2359296,
+        "light_nibbles_checked": 1970176
+      }
+    }
+  ],
+  "total_chunks": 144,
+  "total_state_names": 12386304,
+  "total_state_properties": 12386304,
+  "total_stored_light_nibbles": 10412032,
+  "source_hashes": {
+    "ModernNativeFeatureLightRegionProbe.java": "ba4cd19320a989b53d7f9319e2cb0fc14a5dbbe868618b569ff559e1869bd440",
+    "ModernNativeStatePropertyRegistry.java": "2798e3e0f0166ce9f54515dad8457fd9624bc9d577a62fc31dab138f443d6ece",
+    "NATIVE_MODERN_STATE_PROPERTY_REGISTRY.log": "707269fdbac5402ced869b8cbc4ad032c6284900bf59b4fd7c58dac8016b500f",
+    "ModernNativeFeatureLightRegionProbe_v1.java.source": "7d7f1736d2f8ce2e2f6c01dd21b69256c909accd968b01dfd4dd17dc17c2a5d7",
+    "read_native_chunks.py": "8ff165e9ab14d59cd82370575fcf4d028d23d47df268c8f0fb1db2f4ef18421d",
+    "test_native_chunk_gate.py": "0dd06066b5f85d3ba9f9d0b0e2986b839a4fdd820e2cd7c9a5cd35892836fc14",
+    "verify_modern_feature_light_regions.py": "c51dbc41690e39d3fba53064fdfb0085e62f5f9a9f1740afd162b45d4bea5b89",
+    "native_chunk_gate_compact_palette_test.log": "b81550c8ee926f7440b65dca9890f3f80cfd87363fdab9426e19c841b34c3e73",
+    "package_feature_light_stage_checkpoint.py": "6f1ddbbe9edebecc14627ee4a15d03b288d2737f540187519bdc9788d2a5df89",
+    "NATIVE_FEATURE_LIGHT_STAGE_NOTES.md": "9d734199f65053186acbf77ece1a3fa03ee021b0b257e764016de517307d3336",
+    "native_modern_feature_light_debug.log": "6e8343a1ecada159faffc9f4ec35f419bc7b2fcfa06f7d3cd3d87c1d7b5679c2",
+    "NATIVE_FEATURE_LIGHT_DEBUG_INDEPENDENT.json": "a230a9009d7d71a4a358c488e77987803576373fdd7814a2febc90b35b65c73c",
+    "native_modern_feature_light_control.log": "b81a0a282b3b709c32b49efdb69b465448dd2879307dd4a03e86b229e836dbbd",
+    "NATIVE_FEATURE_LIGHT_CONTROL_INDEPENDENT.json": "95f3e7053f84e874fdee0ed4fe675e2ea071b389eaed78421a18e00890577063",
+    "native_modern_feature_light_emptyengine_debug.log": "447c44f1702236d7c3961421e1498a6a45867e4e612f45328c1372c8e96504de",
+    "NATIVE_FEATURE_LIGHT_EMPTYENGINE_DEBUG_INDEPENDENT.json": "32743a4b73a8df6c1e9445768bb8193c3ed601941bad659074308dfed88d682c",
+    "native_modern_feature_light_emptyengine_control.log": "be9484f97abf154aa6a9a798230b1978029d1d10939e7903fed6fa5c66b4481a",
+    "NATIVE_FEATURE_LIGHT_EMPTYENGINE_CONTROL_INDEPENDENT.json": "46e288cb1a1c5fbc7ee85fb346d8a2ae42aa3af0e034d14dfd2c2b9180f1c97f"
+  }
+}

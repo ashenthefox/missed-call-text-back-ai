@@ -1,0 +1,20 @@
+{
+  "status": "NATIVE_GENERATOR_RECEIPT_CONSISTENCY_PASS",
+  "beta_unique_chunks": 216,
+  "beta_raw_bytes": 7077888,
+  "beta_reverse_repeat_chunks": 108,
+  "beta_JRE8_exact_replay_chunks": 216,
+  "beta_world_accessor_paired_reads": 91,
+  "modern_matched_protochunks": 524,
+  "modern_noise_fill_block_states": 28966912,
+  "modern_initial_protochunk_states": 425984,
+  "modern_actual_predecoration_carved_region_chunks": 288,
+  "modern_actual_predecoration_carved_region_states": 23592960,
+  "modern_complete_sampled_48x48_regions": 32,
+  "negative_z_reappearance_verified": true,
+  "native_playback_verified": false,
+  "native_graphics_verified": false,
+  "full_saved_chunk_verified": false,
+  "render_distance_runtime_stability_verified": false,
+  "release_authorized": false
+}
