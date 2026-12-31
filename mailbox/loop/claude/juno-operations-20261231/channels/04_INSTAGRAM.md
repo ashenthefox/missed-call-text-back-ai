@@ -1,0 +1,10 @@
+# Instagram — Ashen social handoff
+Handle @ashenthefoxy. Historical connection disconnected and Studio redirected to sign-in; current status unverified. No account login, posting, scheduling, deletion, DMs or profile edits from this handoff. Never store/share credentials or imply cross-post happened.
+## Workflow
+1. If later authorized, use connected app's exact verified account or native page; before publication confirm handle, enabled capability, post/reel/draft list, current scheduled queue and owner scope. Do not bypass account/login controls or switch profiles without authority.
+2. Maintain separate original asset package for Instagram. Cross-post only finished original owned footage or rights-cleared content explicitly accepted for platform. Ashen serious Minecraft hold applies to related public promotion/reels; do not use obsolete remix/shorts queue as substitute. Prepare non-public caption, cover and crop examples only.
+3. Reels: 1080×1920 vertical H264, full safe-area check using actual current platform UI, legible subject/cover crop, one self-contained promise, captions synced to approved audio, no unlicensed music or third-party asset transfers. Platform-specific availability/format and music rights must be freshly verified; prior YouTube checks do not transfer.
+4. Write concise subject-specific description, accurate original credit, relevant tags; no generic spam, fake interactions or personal/health data. No exaggerated performance claims. Collaborator obtains current account/queue read-back before any later release instruction.
+5. Record actual media ID, caption hash, cover hash, publication status and metrics only when independently observed. Keep no schedule assumptions; post at approved ICT time if applicable. Check actual reach, plays, watch time/engagement and comparable period, not YouTube metrics by analogy.
+## Next
+Read-only connection/account availability when appropriate. While unavailable, hold release and prepare original rights-cleared asset inventory. No user credentials or external raw source in shared handoff.
