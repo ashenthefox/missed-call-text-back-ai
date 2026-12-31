@@ -1,0 +1,19 @@
+{
+  "video_id": "WN2_NQb_yfU",
+  "title": "Solving The Wifies Minecraft Live Mystery",
+  "source": "Freshi; native description explicitly labels Wifies interview at 27:29",
+  "listing_seconds": 2190,
+  "native_panel_total_controls": 296,
+  "chapter_labels": 7,
+  "interview_scope_start_seconds": 1649,
+  "first_control_at_or_after_seconds": 1653,
+  "last_available_interview_control_seconds": 2187,
+  "interview_controls_at_or_after_start": 79,
+  "boundary_overlap_control_seconds": 1648,
+  "boundary_controls_read": 1,
+  "segment_cue_controls_read_total": 80,
+  "status": "full_available_interview_ui_panel_read_only",
+  "av_status": "not_verified",
+  "ledger": "17_FRESHI_WIFIES_INTERVIEW_DIRECT_2026_03_30.md",
+  "sha256": "958f756efc5afc263d5077a48b023f10f9e57abca5ce653ffd717a7dfb0cabf1"
+}

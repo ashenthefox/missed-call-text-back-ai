@@ -1,0 +1,24 @@
+# Rank 301—What Blocks Can Mobs Not Spawn On? [1.17]
+https://www.youtube.com/watch?v=SeQPTQxM_io
+Observed native watch metadata: Jun 19, 2019; 6:52 duration; 230,963 views; 3,741 likes; 479 comments. Current title suggests 1.17 but original publication precedes 1.17; do not infer original title or technical version from present title. Creator-authored description promises a complete list plus a predictive test; broad weekly schedule across multiple formats then. Player reported 0s / readyState=0; no full audiovisual claims. Caption button initially appeared unavailable despite actual Show Transcript panel and successful English auto-caption export; complete 185 timestamped cues read (first 0:00, last 6:48). This is a UI distinction important to catalogue exhaustiveness: don't classify availability from playback subtitles indicator alone. The provided chapter cards may be service generated, not authored.
+
+## Scene-level audit
+- 0:00–0:43: introductory greeting and an explicit practical promise (complete classification and an empirical shortcut), followed by numerical guessing prompt and an early lower bound. Old-era style addresses viewers directly, whereas Ashen's serious film should replace the comment challenge with a question that materially motivates the next native test. 
+- 0:45–1:51: partitions examples into several categories, states totals for categories, flags exceptions before they are addressed. The first recurring mechanism already resembles a controlled mystery: start with predictable instances, then explicitly retain a contradiction for later. Ashen Farlands analog: flat baseline and known terrain pattern before boundary test, not a rapid reel of identical features.
+- 1:53–2:58: conditional block state cases (light, dimension, orientation, partial shape and occupation) undermine a simplistic category rule; revises a spoken error. Technical facts here are historical and ASR is noisy. Transfer procedure only: separate dimension, build, coordinates and state; acknowledge correction in the same section instead of silently replacing a bad result.
+- 3:02–3:47: resumes ordered categories, then natural/plant examples. No fabricated cut or camera count. Use sectional transitions to orient the audience: each scene has one new condition, not redundant visual texture.
+- 3:48–4:26: returns to opening audience prediction; declares a total of 272 and explicitly invites correction. The result is traceable: stated major category counts 34+34+31+16+26+19+29+42 sum 231, so remaining small category would contribute 41 if categories partition the total. That's an inference, not an independently transcribed count. Main lesson: do not promise exhaustive terrain proof if the sample is incomplete; quantify bracketing and disclose unsampled space.
+- 4:30–4:52: introduces an accessible proxy test, explicitly not guaranteed. An unfamiliar mechanism is rendered as a simple action with readable output. Use one immediate native observable to demonstrate Farlands geometry to a casual viewer, but label proxy vs actual geometry.
+- 4:54–5:50: immediately provides counterexamples to proxy, including state-dependent behavior and apparently transparent blocks. The epistemological priority is avoiding false equivalence (predicate A implies B only conditionally). Ashen must separately test client visibility, actual sampled columns/chunks, and coordinate limits; no client unload artifact treated as proof.
+- 5:52–6:30: applies classification to player use, gives personal preference, and checks one last object without forcing a positive result. Close the core question in a useful way; residual mystery must be real, not another false conclusion.
+- 6:31–6:48: captions indicate music/applause only; no identity, footage, staging, or transition claimed.
+
+## Publication and reception
+Later viewer comments dispute historical mechanics, including patch/state-dependent behavior. One viewer describes utility for nether construction; another praises the format. These are individual qualitative observations, not representative outcomes. Original 2019 description's planned 7-day mixed cadence establishes creator trajectory rather than justification for an Ashen schedule. Publishing version-bound facts requires explicit tested version even if title was later altered. Audio credit text is present but no audio obtained.
+
+## Transfer into original Farlands
+1. A proxy may help explain the weird feature but must be cross-checked with direct voxel/chunk geometry.
+2. Distinguish actual terrain generation, view distance, and world border on the first conflicting result.
+3. Reserve one explicit counterexample test rather than hiding exceptions in description.
+4. Scope each conclusion to measured build/seed/axis, and quantify tested samples.
+5. Acknowledge error openly if a negative observation challenges the first explanation.

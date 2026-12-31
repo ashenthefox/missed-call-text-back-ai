@@ -1,0 +1,65 @@
+{
+  "video_id": "I2tMTETxe3A",
+  "native_date": "2018-10-20",
+  "listing_seconds": 270,
+  "cue_controls": 35,
+  "chapter_labels": 0,
+  "first_seconds": 0,
+  "last_seconds": 266,
+  "quarters": [
+    {
+      "all": 10,
+      "eligible_text_cues": 9,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 4,
+      "uncertainty": 3,
+      "first_person": 6,
+      "verification": 1,
+      "causal": 2,
+      "temporal": 2,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 8,
+      "eligible_text_cues": 8,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 2,
+      "uncertainty": 0,
+      "first_person": 6,
+      "verification": 0,
+      "causal": 4,
+      "temporal": 5,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 9,
+      "eligible_text_cues": 9,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 5,
+      "uncertainty": 1,
+      "first_person": 8,
+      "verification": 1,
+      "causal": 1,
+      "temporal": 5,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 8,
+      "eligible_text_cues": 6,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 2,
+      "uncertainty": 1,
+      "first_person": 6,
+      "verification": 1,
+      "causal": 0,
+      "temporal": 2,
+      "explicit_speaker": 0
+    }
+  ],
+  "nonincreasing_starts": 0,
+  "scope": "all native UI captions; firsthand creator planned community evidence collection, announced brand changes and reported numbers; no AV"
+}

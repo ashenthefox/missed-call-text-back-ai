@@ -1,0 +1,17 @@
+{
+  "rows": 200,
+  "unique_ids": 200,
+  "polls_with_vote_count": 133,
+  "age_buckets": {
+    "1y": 5,
+    "2y": 4,
+    "3y": 2,
+    "4y": 4,
+    "5y": 11,
+    "6y": 68,
+    "7y": 104,
+    "8y": 2
+  },
+  "scope": "Native public posts tab exact ordered ID/rounded-count observations, normalized age labels, manually transcribed from actual returned DOM. 200 visible items and zero continuation observed; no claim deleted/private posts or exact vote percentages. Public comments not all read.",
+  "sha256": "7ef6ba04ae5bcfc5a2fd403f667488978e805240cc4f2917f2253cd515375cf5"
+}

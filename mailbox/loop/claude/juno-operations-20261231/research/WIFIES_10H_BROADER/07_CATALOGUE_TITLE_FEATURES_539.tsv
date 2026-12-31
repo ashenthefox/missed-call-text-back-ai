@@ -1,0 +1,540 @@
+ordinal	video_id	age_display	age_group	views_display	views_approx	duration_display	duration_seconds_display	title_chars	title_words	extra	question_mark	question_opener	declarative_anomaly	investigation_verb	numbered_list	recurring_series_token	explicit_tutorial	first_person_subject	minecraft_word	named_mumbo	named_hermitcraft	brackets	ellipsis	quote
+1	Ex6voZc-T8g	9d ago	under_1y	4.7M	4700000	51 minutes	3060	30	5		False	False	True	True	False	False	False	False	False	False	False	False	False	False
+2	0cq6v-GxwlA	3w ago	under_1y	8.5M	8500000	1 hour, 29 minutes	5340	24	4		False	False	True	False	False	False	False	False	False	False	False	False	False	False
+3	izNezNuv9sU	4mo ago	under_1y	17M	17000000	1 hour, 28 minutes	5280	28	5		False	False	False	True	False	False	False	False	False	False	False	False	False	False
+4	NnTycJg1MIo	9mo ago	under_1y	31M	31000000	2 hours, 2 minutes	7320	37	6		False	False	True	False	False	False	False	False	False	False	False	False	False	False
+5	3V7Rvo4Gvic	1y ago	1y	34M	34000000	41 minutes	2460	40	7		False	False	True	True	False	False	False	False	False	False	False	False	False	False
+6	II5h5V1Cov0	1y ago	1y	9.1M	9100000	36 minutes	2160	28	4		False	False	True	True	False	False	False	False	False	False	False	False	False	False
+7	9sMV5edAZPs	1y ago	1y	1.4M	1400000	38 minutes	2280	37	7		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+8	YhFHoat4PCY	1y ago	1y	6M	6000000	47 minutes	2820	34	4		False	False	True	False	False	False	False	False	False	False	False	False	True	True
+9	N3wUqKHtBP0	1y ago	1y	1.2M	1200000	15 minutes	900	48	8		False	False	True	False	False	False	False	False	True	False	False	False	False	False
+10	mmL4kosieGs	1y ago	1y	14M	14000000	32 minutes	1920	34	6		False	False	True	True	False	False	False	False	False	False	False	False	False	False
+11	BUPd3Qqfc1A	1y ago	1y	1.9M	1900000	30 minutes	1800	54	9		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+12	FaUewQqahA4	2y ago	2y	1.9M	1900000	16 minutes	960	33	5		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+13	J5HVis7SmP4	2y ago	2y	9.9M	9900000	27 minutes	1620	42	6		False	False	True	False	False	False	False	False	True	False	False	False	True	True
+14	-dMFUM0mU10	2y ago	2y	5M	5000000	29 minutes	1740	46	6		False	False	True	False	False	False	False	False	True	False	False	False	False	False
+15	1Sf437NKUPs	2y ago	2y	3.5M	3500000	21 minutes	1260	30	5		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+16	OSGSROIs8cI	2y ago	2y	3.9M	3900000	27 minutes	1620	38	5		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+17	YISnxMg1nNM	2y ago	2y	6.3M	6300000	28 minutes	1680	31	4		True	True	False	True	False	False	False	False	False	False	False	False	False	False
+18	xORJ6sQsMbE	2y ago	2y	2.8M	2800000	46 minutes	2760	30	7		True	True	False	False	False	False	False	False	False	False	False	False	False	False
+19	HZtjpxO5rm8	2y ago	2y	10M	10000000	1 hour, 27 minutes	5220	41	6		False	False	True	False	False	False	False	False	False	False	False	False	True	True
+20	hFspcEWAf-8	2y ago	2y	3.5M	3500000	33 minutes	1980	27	4		True	True	False	True	False	False	False	False	False	False	False	False	False	False
+21	jtqXrhX8_DU	2y ago	2y	5.1M	5100000	27 minutes	1620	48	6		False	False	True	True	False	False	False	False	True	False	False	False	False	False
+22	vjKwaLwX8Yo	2y ago	2y	8.1M	8100000	24 minutes	1440	52	7		False	False	True	False	False	False	False	False	True	False	False	False	False	False
+23	oOqDCfPZhIc	2y ago	2y	1.2M	1200000	20 minutes	1200	39	8		True	True	False	False	False	False	False	False	False	False	False	False	False	False
+24	q4kF83sWp0I	3y ago	3y	2.7M	2700000	22 minutes	1320	41	8		True	True	False	False	False	False	False	False	False	False	False	False	False	False
+25	BfjcjSh-u2A	3y ago	3y	762K	762000	15 minutes	900	31	5		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+26	JEYNkKeS9dc	3y ago	3y	1.1M	1100000	14 minutes, 10 seconds	850	32	5		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+27	Zr-9J5ZS7xA	3y ago	3y	535K	535000	12 minutes, 20 seconds	740	33	5		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+28	TDoQUC-iA8M	3y ago	3y	1.4M	1400000	23 minutes	1380	48	7		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+29	1Ws4Qtu4TVY	3y ago	3y	1.6M	1600000	12 minutes, 55 seconds	775	24	4		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+30	iSrVBF5X74I	3y ago	3y	2.1M	2100000	14 minutes, 23 seconds	863	18	4		True	True	False	False	False	False	False	False	False	False	False	False	False	False
+31	IlOAhDY97Ac	3y ago	3y	229K	229000	8 minutes, 46 seconds	526	46	8		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+32	Cm9yAkPqqig	3y ago	3y	583K	583000	11 minutes, 4 seconds	664	36	6		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+33	GMr5Id1IxBw	3y ago	3y	2.4M	2400000	30 minutes	1800	47	8		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+34	UfRPFirdlvI	3y ago	3y	1.7M	1700000	13 minutes, 43 seconds	823	35	5		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+35	vK7_UvzKFC4	4y ago	4y	3.2M	3200000	18 minutes	1080	35	4		False	False	True	True	False	False	False	False	True	False	False	False	False	False
+36	5mnbYTb49_8	4y ago	4y	4.3M	4300000	13 minutes, 50 seconds	830	52	8	Fundraiser	False	False	False	False	True	False	False	False	True	False	False	False	False	False
+37	6o7_WQotMrg	4y ago	4y	3.1M	3100000	22 minutes	1320	52	9	Fundraiser	True	True	False	False	False	False	False	False	True	False	False	False	False	False
+38	eoTEOuZ2Hxo	4y ago	4y	3.9M	3900000	13 minutes, 33 seconds	813	33	6		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+39	SxgXWiqdE7g	4y ago	4y	2.3M	2300000	13 minutes, 32 seconds	812	34	6		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+40	v8W8OtCDm0Q	4y ago	4y	3.9M	3900000	17 minutes	1020	28	4		False	False	False	True	False	False	False	False	True	False	False	False	False	False
+41	zDRjXA8Oqvk	4y ago	4y	2.7M	2700000	11 minutes, 6 seconds	666	65	12		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+42	xL88BdxM34A	4y ago	4y	6M	6000000	19 minutes	1140	47	8		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+43	uNI8ZRkgpT8	4y ago	4y	5.1M	5100000	22 minutes	1320	50	9		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+44	aVAMeAyWfHo	4y ago	4y	5.8M	5800000	18 minutes	1080	45	7		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+45	QGetF8q2Cag	5y ago	5y	2.6M	2600000	12 minutes, 11 seconds	731	26	5		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+46	usb4QrK2VhU	5y ago	5y	5.3M	5300000	13 minutes, 52 seconds	832	47	8		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+47	XgZcEO3JKHk	5y ago	5y	5.7M	5700000	13 minutes, 21 seconds	801	46	8		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+48	WMrj90EplYY	5y ago	5y	2.1M	2100000	17 minutes	1020	52	9		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+49	lWBQKX71Ke4	5y ago	5y	2.1M	2100000	14 minutes, 42 seconds	882	46	6		True	True	False	True	False	False	False	False	True	False	False	False	False	False
+50	HSnajSNvUOM	5y ago	5y	5M	5000000	14 minutes, 41 seconds	881	47	8		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+51	w2__eJq5A-Q	5y ago	5y	1.9M	1900000	14 minutes, 27 seconds	867	47	7		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+52	7xvwB2keXmI	5y ago	5y	1.7M	1700000	15 minutes	900	42	7		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+53	89NJ-z1Lv_U	5y ago	5y	1.9M	1900000	15 minutes	900	40	5		False	False	True	False	False	False	False	False	True	False	False	False	False	False
+54	p32SFEmQ6eU	5y ago	5y	842K	842000	14 minutes, 1 second	841	42	9		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+55	Rk6GpvyxLpc	5y ago	5y	3.6M	3600000	16 minutes	960	42	7		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+56	ZHV5EdC2AKk	5y ago	5y	2.5M	2500000	13 minutes, 23 seconds	803	24	4		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+57	FhaZqDk5-wI	5y ago	5y	5.1M	5100000	13 minutes, 46 seconds	826	28	4		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+58	AbfVDcZwNnU	5y ago	5y	759K	759000	11 minutes, 56 seconds	716	36	7		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+59	tPHfekoOWf0	5y ago	5y	1.7M	1700000	10 minutes, 40 seconds	640	25	4		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+60	MD_lxVIwO2Y	5y ago	5y	5.6M	5600000	15 minutes	900	42	7		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+61	co16pyBQHzo	5y ago	5y	15M	15000000	13 minutes, 50 seconds	830	42	7		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+62	V0xVDGaML-E	5y ago	5y	909K	909000	11 minutes, 1 second	661	34	4		False	False	False	False	False	False	False	False	True	False	False	False	True	False
+63	OfZ0kgiousA	5y ago	5y	5M	5000000	16 minutes	960	38	4		False	False	True	False	False	False	False	False	True	False	False	False	False	False
+64	HYx8lQofTIM	5y ago	5y	1M	1000000	16 minutes	960	36	7		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+65	mnZB_ozHwpg	5y ago	5y	616K	616000	10 minutes, 44 seconds	644	37	4		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+66	84N55jsSBWg	5y ago	5y	4.2M	4200000	10 minutes, 3 seconds	603	34	6		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+67	gHmWp1efepg	5y ago	5y	1.3M	1300000	14 minutes, 45 seconds	885	43	7		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+68	1C8PKsAZ4Bw	5y ago	5y	1M	1000000	13 minutes, 22 seconds	802	33	7		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+69	hj1PQzxPzPk	5y ago	5y	4.8M	4800000	20 minutes	1200	39	6		False	False	True	False	False	False	False	False	True	False	False	False	False	False
+70	cQMnezYozKw	5y ago	5y	5.1M	5100000	13 minutes, 36 seconds	816	41	6		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+71	a0lVCqAVrGw	5y ago	5y	891K	891000	15 minutes	900	56	10		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+72	wL29zuHt4CU	5y ago	5y	2.1M	2100000	14 minutes, 6 seconds	846	26	5		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+73	Dfbsk60KGb0	5y ago	5y	2.2M	2200000	13 minutes, 1 second	781	39	5		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+74	_fqjDAR6MNI	5y ago	5y	4.4M	4400000	12 minutes, 46 seconds	766	34	5		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+75	r2SeZwH7KE4	5y ago	5y	4.5M	4500000	17 minutes	1020	44	9		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+76	4D-FF2BQE80	5y ago	5y	4.5M	4500000	19 minutes	1140	45	5		False	False	False	False	False	False	False	False	True	False	False	True	False	False
+77	6A3Tp-O392M	5y ago	5y	3.2M	3200000	16 minutes	960	44	10		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+78	Y225lroIKoY	5y ago	5y	574K	574000	12 minutes, 40 seconds	760	37	8		True	True	False	False	False	False	False	False	False	False	False	False	False	False
+79	hc4phBmksms	5y ago	5y	806K	806000	12 minutes, 11 seconds	731	42	9		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+80	_HN8b-8403Q	6y ago	6y	535K	535000	9 minutes, 55 seconds	595	38	7		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+81	9qr08hhzIfg	6y ago	6y	214K	214000	10 minutes, 31 seconds	631	35	7		False	False	False	False	False	False	False	True	True	False	False	False	False	False
+82	C3VKBQxe2do	6y ago	6y	2.4M	2400000	10 minutes, 52 seconds	652	47	8		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+83	5uHQmT98gxM	6y ago	6y	294K	294000	13 minutes, 2 seconds	782	48	7		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+84	4f5M1fHxRrQ	6y ago	6y	1.6M	1600000	12 minutes, 15 seconds	735	5	3		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+85	Vip25Tet4tA	6y ago	6y	432K	432000	14 minutes, 27 seconds	867	23	4		False	True	False	False	False	False	True	False	False	False	False	False	False	False
+86	XUg2u329Uq4	6y ago	6y	2.6M	2600000	13 minutes, 28 seconds	808	21	4		False	True	False	False	False	False	True	False	False	False	False	False	False	False
+87	0rYSehH4k5Q	6y ago	6y	723K	723000	18 minutes	1080	35	7		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+88	ua3YotfDqQw	6y ago	6y	1.5M	1500000	12 minutes, 42 seconds	762	11	2		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+89	PQa9Zzr59Ik	6y ago	6y	2.6M	2600000	19 minutes	1140	34	7		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+90	836B1J_gkl4	6y ago	6y	1.2M	1200000	17 minutes	1020	48	6		False	False	True	False	False	False	False	False	True	False	False	False	False	False
+91	FIbgbmE8Ao4	6y ago	6y	58K	58000	8 minutes, 47 seconds	527	62	9		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+92	bgdVbOJNbi8	6y ago	6y	78K	78000	6 minutes	360	37	7		True	False	False	False	False	False	False	False	False	False	False	False	False	False
+93	PRp-IS9GPtk	6y ago	6y	574K	574000	8 minutes, 55 seconds	535	33	4		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+94	tZmIi1hC2og	6y ago	6y	178K	178000	8 minutes, 50 seconds	530	37	7		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+95	5rQW5mKzt0o	6y ago	6y	221K	221000	13 minutes, 53 seconds	833	47	7		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+96	anYT3-9iwEY	6y ago	6y	493K	493000	14 minutes, 54 seconds	894	46	10		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+97	TsyceMA6KRo	6y ago	6y	127K	127000	7 minutes, 27 seconds	447	44	6		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+98	VNxEkUzTj84	6y ago	6y	1M	1000000	12 minutes, 27 seconds	747	57	9		False	False	True	False	False	False	False	False	True	False	False	False	False	False
+99	m9_YEaX7G7A	6y ago	6y	151K	151000	5 minutes, 34 seconds	334	27	4		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+100	LHcATLp480s	6y ago	6y	589K	589000	14 minutes, 24 seconds	864	65	13		True	False	False	True	False	False	False	False	False	False	False	False	False	False
+101	KWDMsohE2wE	6y ago	6y	663K	663000	13 minutes, 44 seconds	824	35	8		False	False	False	False	True	False	False	False	False	False	False	False	False	False
+102	hFRTtyRGyTk	6y ago	6y	372K	372000	11 minutes, 59 seconds	719	96	14		False	True	False	False	False	False	False	False	True	False	False	False	False	False
+103	iBclUolVLIY	6y ago	6y	1.5M	1500000	8 minutes, 44 seconds	524	26	5		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+104	c65raCmA3yE	6y ago	6y	1.1M	1100000	12 minutes, 38 seconds	758	35	7		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+105	kLoqsYSQYw0	6y ago	6y	59K	59000	3 minutes, 12 seconds	192	44	7		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+106	dADRa4H1g5Y	6y ago	6y	12K	12000	22 minutes	1320	46	6		False	False	False	False	False	False	False	False	True	False	False	False	True	False
+107	W0xce-1o1Xs	6y ago	6y	35K	35000	10 minutes, 56 seconds	656	38	7		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+108	zL7qRxllwVk	6y ago	6y	1.2M	1200000	5 minutes, 41 seconds	341	38	5		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+109	NpVBeG2fv8Y	6y ago	6y	34K	34000	26 minutes	1560	42	5		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+110	c5-HjAIzGBU	6y ago	6y	16K	16000	12 minutes, 20 seconds	740	37	8		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+111	EYTfSCT4NaY	6y ago	6y	57K	57000	17 minutes	1020	30	5		False	False	False	False	False	False	False	False	False	True	False	False	False	False
+112	4gi_9AWAOpQ	6y ago	6y	18K	18000	12 minutes, 54 seconds	774	57	9		False	False	True	False	False	False	False	False	False	False	False	False	False	False
+113	_NEgXl4dzb4	6y ago	6y	26K	26000	29 minutes	1740	29	3		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+114	SIPXw6rNYqM	6y ago	6y	37K	37000	3 minutes, 58 seconds	238	53	7		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+115	UO1sL66fqoM	6y ago	6y	25K	25000	11 minutes, 34 seconds	694	33	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+116	E3zNzD6Ar2o	6y ago	6y	54K	54000	32 minutes	1920	42	6		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+117	WguZJ2iqzJg	6y ago	6y	2.1M	2100000	10 minutes, 53 seconds	653	40	7		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+118	z3Dv3Q2BrO4	6y ago	6y	12K	12000	12 minutes, 5 seconds	725	30	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+119	aDgONXaRFRY	6y ago	6y	31K	31000	23 minutes	1380	62	10		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+120	NEBxbkFGDIs	6y ago	6y	11K	11000	12 minutes, 38 seconds	758	30	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+121	3N7jHzv5Ov8	6y ago	6y	94K	94000	42 minutes	2520	60	10		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+122	ukUTpZFekIs	6y ago	6y	126K	126000	12 minutes, 30 seconds	750	42	6		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+123	xqnqppo-nkg	6y ago	6y	19K	19000	12 minutes, 36 seconds	756	30	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+124	J9Bajsrx9wk	6y ago	6y	302K	302000	14 minutes, 48 seconds	888	48	8		False	False	False	False	False	False	False	True	True	False	False	False	False	False
+125	hVlMpM6kg3A	6y ago	6y	44K	44000	11 minutes, 34 seconds	694	43	7		False	False	False	False	False	False	False	False	False	False	True	False	False	False
+126	zlotc9vOLTU	6y ago	6y	10K	10000	15 minutes	900	30	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+127	IudOqHgXu6M	6y ago	6y	143K	143000	31 minutes	1860	37	6		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+128	vFHeZRwA45A	6y ago	6y	10K	10000	15 minutes	900	60	11		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+129	gMwkmCNCXMY	6y ago	6y	24K	24000	10 minutes, 9 seconds	609	30	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+130	AHawodd8GeU	6y ago	6y	290K	290000	35 minutes	2100	37	6		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+131	ixamIYgUQrk	6y ago	6y	89K	89000	4 minutes, 58 seconds	298	43	5		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+132	8h8p3o45-rg	6y ago	6y	7.7K	7700	13 minutes, 28 seconds	808	30	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+133	ctoZQGSQcFk	6y ago	6y	655K	655000	24 minutes	1440	34	5		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+134	xX_XnUAdnsU	6y ago	6y	18K	18000	14 minutes, 46 seconds	886	67	11		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+135	LdadVQauqPI	6y ago	6y	14K	14000	12 minutes, 58 seconds	778	32	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+136	_mKtCfaGqk8	6y ago	6y	7.2K	7200	22 minutes	1320	56	10		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+137	RdXiqkVnTqI	6y ago	6y	30K	30000	14 minutes, 18 seconds	858	67	11		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+138	0wsY-isIEvM	6y ago	6y	12K	12000	11 minutes, 27 seconds	687	30	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+139	_2ucLNiJWVg	6y ago	6y	214K	214000	23 minutes	1380	34	5		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+140	S_1vjOdr6Q4	6y ago	6y	148K	148000	4 minutes, 59 seconds	299	30	6		False	False	False	False	False	False	False	False	False	True	False	False	False	False
+141	iIod41RKur0	6y ago	6y	10K	10000	12 minutes, 33 seconds	753	30	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+142	oN6M80UAu5w	6y ago	6y	66K	66000	10 minutes, 52 seconds	652	30	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+143	3_JwhW5TkN8	6y ago	6y	5.7K	5700	26 minutes	1560	53	8		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+144	c9pUwappOxk	6y ago	6y	10K	10000	7 minutes, 13 seconds	433	97	12		False	False	False	False	False	False	False	False	False	False	True	True	False	False
+145	0u7wAft4V7Q	6y ago	6y	22K	22000	12 minutes, 8 seconds	728	50	9		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+146	Ogj4wVQQuEw	6y ago	6y	3.5K	3500	14 minutes, 37 seconds	877	99	15		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+147	fgaALf4MAwc	6y ago	6y	9.7K	9700	14 minutes, 33 seconds	873	56	11		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+148	JWivc_eIz0w	6y ago	6y	25K	25000	13 minutes, 10 seconds	790	30	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+149	eBcPFPw2g1E	6y ago	6y	107K	107000	4 minutes, 5 seconds	245	33	4		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+150	l4dzDlGJXGo	6y ago	6y	189K	189000	5 minutes, 13 seconds	313	25	4		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+151	W1bOfQJcjzg	6y ago	6y	27K	27000	12 minutes, 34 seconds	754	30	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+152	75POu1HF6Xg	6y ago	6y	4.8K	4800	16 minutes	960	42	8		False	False	False	False	False	True	False	False	False	False	False	True	False	False
+153	PQEZU5jZ3xc	6y ago	6y	27K	27000	12 minutes, 6 seconds	726	61	12		True	True	False	False	False	False	False	False	False	True	True	True	False	False
+154	ZLiMU3_egBY	6y ago	6y	5.8K	5800	12 minutes, 46 seconds	766	43	8		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+155	8_dm-OyrnNc	6y ago	6y	547K	547000	6 minutes, 17 seconds	377	39	5		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+156	jz4NKO-Jxqs	6y ago	6y	15K	15000	13 minutes, 4 seconds	784	30	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+157	oecJxDLg_10	6y ago	6y	14K	14000	6 minutes, 31 seconds	391	42	8		False	False	False	False	False	False	False	False	False	False	True	False	False	False
+158	j6zrDxRe95g	6y ago	6y	27K	27000	5 minutes, 51 seconds	351	30	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+159	yl5TteOUmq0	6y ago	6y	47K	47000	8 minutes, 45 seconds	525	55	11		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+160	zXMElxTXjjM	6y ago	6y	11K	11000	13 minutes, 41 seconds	821	30	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+161	YRg0uvWxzuk	6y ago	6y	99K	99000	8 minutes, 32 seconds	512	34	6		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+162	CY3qGx-346g	6y ago	6y	86K	86000	9 minutes, 52 seconds	592	30	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+163	33HUpqGH9n0	6y ago	6y	2.9K	2900	11 minutes, 31 seconds	691	54	10		False	False	False	False	False	False	False	True	False	False	False	False	False	False
+164	xRtQ8ALNiaA	6y ago	6y	7.5K	7500	6 minutes, 4 seconds	364	30	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+165	Mo_EIrKzEpY	6y ago	6y	3.1K	3100	2 minutes, 23 seconds	143	45	7		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+166	Y-RdSX3ZM_I	6y ago	6y	64K	64000	4 minutes, 59 seconds	299	23	4		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+167	u00pLolYAFU	6y ago	6y	6.9K	6900	6 minutes, 18 seconds	378	31	5		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+168	9AOUNDe6iaw	6y ago	6y	12K	12000	3 minutes, 32 seconds	212	21	5		False	False	False	False	False	False	False	False	False	True	False	False	False	False
+169	76ekwKl38ro	6y ago	6y	5.7K	5700	12 minutes, 44 seconds	764	39	7		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+170	Nx5951p9Bgk	6y ago	6y	5.5K	5500	6 minutes, 34 seconds	394	29	4		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+171	2bqzSS30A_M	6y ago	6y	8.4K	8400	7 minutes, 42 seconds	462	30	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+172	Uwacej5zpy0	6y ago	6y	1.1M	1100000	5 minutes, 42 seconds	342	20	4		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+173	2HF7RQiQZQ0	6y ago	6y	5.5K	5500	11 minutes, 33 seconds	693	83	14		False	True	False	False	False	False	False	False	False	False	False	False	False	False
+174	EzTzOGd4CPo	6y ago	6y	6.5K	6500	13 minutes, 15 seconds	795	39	8		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+175	5eKIkJ5jlo4	6y ago	6y	68K	68000	18 minutes	1080	57	9		False	False	False	False	False	False	False	False	False	False	True	True	False	False
+176	6zhki16kQR0	7y ago	7y	412K	412000	4 minutes, 27 seconds	267	26	5		False	False	False	False	False	False	False	False	False	True	False	False	False	False
+177	eff9_p-jSzE	7y ago	7y	7.1K	7100	8 minutes, 4 seconds	484	37	6		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+178	A88YmJfe-Uo	7y ago	7y	1.7K	1700	10 minutes, 14 seconds	614	49	7		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+179	JmmmKzZtUDM	7y ago	7y	1K	1000	3 minutes, 28 seconds	208	45	7		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+180	F5R6xfi6lIw	7y ago	7y	1.4K	1400	2 minutes, 15 seconds	135	52	8		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+181	Tddf1WUaAEA	7y ago	7y	3.7K	3700	6 minutes, 19 seconds	379	30	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+182	E5j-6qAVSrY	7y ago	7y	2.2K	2200	10 minutes, 1 second	601	46	7		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+183	qQgIt6ap89U	7y ago	7y	4.8K	4800	5 minutes, 50 seconds	350	40	8		False	False	False	False	False	False	False	True	True	False	False	False	False	False
+184	pYNYYHMVXXE	7y ago	7y	4.7K	4700	2 minutes, 37 seconds	157	27	5		True	True	False	False	False	False	False	False	False	False	False	False	False	False
+185	1MTH_Ei3xmw	7y ago	7y	4K	4000	2 minutes	120	55	8		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+186	bFYiJY8QCNk	7y ago	7y	5.3K	5300	11 minutes, 5 seconds	665	46	8		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+187	pW1kd8exTx4	7y ago	7y	7K	7000	3 minutes, 37 seconds	217	35	7		False	False	False	False	False	False	False	False	False	True	False	False	False	False
+188	SpdAQm3jtFY	7y ago	7y	232K	232000	9 minutes, 32 seconds	572	68	11		True	False	False	False	False	False	False	False	False	False	False	False	False	False
+189	CtqIGLQ1MnM	7y ago	7y	12K	12000	12 minutes, 11 seconds	731	29	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+190	s6oAE1iXalA	7y ago	7y	1.9K	1900	10 minutes, 34 seconds	634	46	8		False	False	False	False	False	True	False	False	True	False	False	False	False	False
+191	IOd6u1_CvW8	7y ago	7y	1.5K	1500	8 minutes, 56 seconds	536	57	12		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+192	kxRONW2Twgk	7y ago	7y	11K	11000	11 minutes, 53 seconds	713	29	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+193	JOBujZyQyPw	7y ago	7y	2.8K	2800	10 minutes, 38 seconds	638	46	8		False	False	False	False	False	True	False	False	True	False	False	False	False	False
+194	hFGQHyoGMh8	7y ago	7y	18K	18000	14 minutes, 18 seconds	858	65	9		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+195	07uC5G9XSsw	7y ago	7y	2K	2000	7 minutes, 53 seconds	473	47	8		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+196	pRGFvYmfh8Q	7y ago	7y	11K	11000	7 minutes, 50 seconds	470	29	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+197	yWzQBlgeiRs	7y ago	7y	5.6K	5600	16 minutes	960	62	12		False	False	False	False	False	False	False	True	True	True	False	False	False	False
+198	JDPuolKHYf8	7y ago	7y	2.2K	2200	11 minutes, 23 seconds	683	68	10		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+199	tU9-kgnqsrM	7y ago	7y	1.7K	1700	7 minutes, 44 seconds	464	31	4		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+200	D5KhLapGTCg	7y ago	7y	4K	4000	11 minutes, 8 seconds	668	33	4		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+201	rKJBnT8mV1s	7y ago	7y	189K	189000	6 minutes, 6 seconds	366	85	15		False	False	False	False	False	False	True	False	True	False	False	False	False	False
+202	S1IvPWUUETE	7y ago	7y	4K	4000	12 minutes, 6 seconds	726	29	4		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+203	kcapTj_z6Pw	7y ago	7y	70K	70000	10 minutes, 44 seconds	644	29	5		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+204	XonpZvO0fe8	7y ago	7y	7K	7000	10 minutes, 16 seconds	616	27	5		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+205	HYEpnyzjhJw	7y ago	7y	2.6K	2600	13 minutes, 29 seconds	809	73	11		False	False	False	False	False	False	True	False	False	False	False	True	False	False
+206	JrjRWZasxUk	7y ago	7y	3.2K	3200	9 minutes, 23 seconds	563	25	5		False	False	False	False	False	False	False	True	False	False	False	False	False	False
+207	EJdwc0SgOXI	7y ago	7y	1.5K	1500	9 minutes, 45 seconds	585	42	7		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+208	W0i5egUpAck	7y ago	7y	6.1K	6100	14 minutes, 19 seconds	859	50	9		True	True	False	False	False	True	False	False	True	False	False	False	False	False
+209	aAm6PjCVwKE	7y ago	7y	53K	53000	8 minutes, 2 seconds	482	45	10		False	True	False	False	False	False	True	False	False	False	False	False	False	False
+210	7b-7uiBZ6AM	7y ago	7y	1.8K	1800	7 minutes, 20 seconds	440	56	10		False	True	False	False	False	False	True	False	False	False	False	False	True	False
+211	HZlO3K7DG1k	7y ago	7y	18K	18000	12 minutes, 42 seconds	762	33	6		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+212	c_SXzhrrHnU	7y ago	7y	12K	12000	13 minutes, 27 seconds	807	35	6		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+213	4Cs1hI6Cptc	7y ago	7y	96K	96000	7 minutes, 54 seconds	474	69	13		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+214	UKhOOUt3k7s	7y ago	7y	5.5K	5500	1 minute, 45 seconds	105	79	13		False	True	True	False	False	False	True	False	False	False	False	False	False	False
+215	02X9eFzJZbM	7y ago	7y	2.3K	2300	14 minutes, 58 seconds	898	72	14		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+216	eUHC__2Vzvk	7y ago	7y	21K	21000	10 minutes, 41 seconds	641	49	9		True	True	False	False	False	True	False	False	True	False	False	False	False	False
+217	XOhBZz8vfcE	7y ago	7y	2K	2000	14 minutes, 31 seconds	871	53	8		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+218	Siz2gm57Lks	7y ago	7y	878	878	6 minutes, 33 seconds	393	46	9		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+219	Y5zAM1v3ccI	7y ago	7y	2.9K	2900	4 minutes, 48 seconds	288	74	15		True	True	False	False	False	False	False	False	False	False	False	False	False	False
+220	RB2oAKYXVgg	7y ago	7y	12K	12000	13 minutes, 14 seconds	794	33	6		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+221	V-KVdenZebI	7y ago	7y	59K	59000	15 minutes	900	40	7		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+222	zhYl6no9X8M	7y ago	7y	25K	25000	11 minutes, 26 seconds	686	44	7		False	False	False	False	False	True	False	False	True	False	False	False	False	False
+223	ONL41HcaV4Q	7y ago	7y	2.1K	2100	7 minutes, 59 seconds	479	40	7		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+224	S0U_Tg51fPU	7y ago	7y	195K	195000	10 minutes, 25 seconds	625	33	6		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+225	11zNjxKw2VU	7y ago	7y	18K	18000	15 minutes	900	77	11		False	False	False	False	False	False	False	False	True	False	False	True	False	False
+226	trnLZ8KViok	7y ago	7y	1.2K	1200	23 minutes	1380	61	9		False	False	False	False	False	False	False	True	True	False	False	False	True	False
+227	HmcO4PYlz_4	7y ago	7y	3.4K	3400	4 minutes, 44 seconds	284	41	7		False	True	False	False	False	False	False	False	True	False	False	False	False	False
+228	Kggrs_JfgXM	7y ago	7y	1.8K	1800	11 minutes, 21 seconds	681	54	10		False	False	False	False	False	False	False	True	False	False	False	False	True	False
+229	NhmX280C1hw	7y ago	7y	8.3K	8300	11 minutes, 45 seconds	705	92	15		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+230	db73lug3AhY	7y ago	7y	15K	15000	3 minutes, 47 seconds	227	58	7		False	False	False	False	False	False	False	False	False	False	True	False	False	False
+231	JRdtm0SZBI8	7y ago	7y	1.7K	1700	8 minutes, 56 seconds	536	45	8		False	False	False	False	False	False	False	True	True	False	False	False	True	False
+232	8xZJi4oIb6Y	7y ago	7y	21K	21000	33 minutes	1980	47	7		False	False	False	False	False	False	False	False	False	False	True	True	False	False
+233	l2opytsrfDY	7y ago	7y	159K	159000	14 minutes, 22 seconds	862	31	4		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+234	vHdxcDdZ5Jg	7y ago	7y	7.9K	7900	10 minutes, 38 seconds	638	47	8		False	False	False	False	False	True	False	False	False	False	True	True	False	False
+235	lfUx73hsDmk	7y ago	7y	23K	23000	10 minutes, 23 seconds	623	55	13		False	False	False	False	False	False	False	True	False	False	False	False	False	False
+236	Lw1P4dKQa1E	7y ago	7y	65K	65000	9 minutes, 20 seconds	560	24	4		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+237	E2xVoFNqeck	7y ago	7y	1.8K	1800	22 minutes	1320	54	10		False	False	False	False	False	False	False	True	True	False	False	False	False	False
+238	-vZpELElkjE	7y ago	7y	3.2K	3200	3 minutes, 31 seconds	211	44	6		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+239	J9DtTMtKH5k	7y ago	7y	2K	2000	11 minutes, 45 seconds	705	43	8		False	False	False	False	False	False	False	True	False	False	False	False	False	False
+240	bQqeRkJWzIM	7y ago	7y	24K	24000	3 minutes, 21 seconds	201	52	6		False	False	False	False	False	False	False	False	False	True	False	True	False	False
+241	TVsxyj0od9c	7y ago	7y	1.1K	1100	25 minutes	1500	53	9		False	False	False	False	False	False	False	True	True	False	False	False	False	False
+242	RbOzoEzsvdk	7y ago	7y	7.6K	7600	3 minutes, 56 seconds	236	47	5		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+243	f1MkqYGD2qw	7y ago	7y	1.1K	1100	12 minutes, 26 seconds	746	74	12		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+244	x7TIOLKUmms	7y ago	7y	504K	504000	11 minutes, 27 seconds	687	42	7		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+245	616ef-bjwYE	7y ago	7y	2.4K	2400	23 minutes	1380	62	11		False	False	False	False	False	False	False	True	True	False	False	False	False	False
+246	6CX23tydq3s	7y ago	7y	4.7K	4700	9 minutes, 19 seconds	559	59	9		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+247	KvegluPsSVY	7y ago	7y	1K	1000	8 minutes, 24 seconds	504	54	9		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+248	VQ4hQzZCJlY	7y ago	7y	835	835	7 minutes, 3 seconds	423	81	13		False	False	False	False	False	False	False	True	False	False	False	False	False	False
+249	LMRpHHyvi_w	7y ago	7y	123K	123000	8 minutes, 40 seconds	520	26	4		False	False	False	False	False	True	False	False	False	False	True	False	False	False
+250	aAFNlaxbL_4	7y ago	7y	1.6K	1600	24 minutes	1440	43	10		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+251	yRUwcb3SfIU	7y ago	7y	4.4K	4400	6 minutes, 57 seconds	417	70	13		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+252	5UfYvOvEJlA	7y ago	7y	886	886	6 minutes, 31 seconds	391	39	6		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+253	6nEJmc3Hf8g	7y ago	7y	2.1K	2100	17 minutes	1020	23	3		False	False	False	False	False	True	False	True	False	False	False	False	False	False
+254	gP4jncpmDcc	7y ago	7y	3.4K	3400	10 minutes, 37 seconds	637	76	13		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+255	EnUo2J9ki_U	7y ago	7y	1.2K	1200	10 minutes, 9 seconds	609	67	12		False	False	False	False	False	False	True	False	False	False	False	False	False	False
+256	dy86hx5IZic	7y ago	7y	32K	32000	12 minutes, 53 seconds	773	46	8		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+257	xWq7VB6FZRM	7y ago	7y	3.1K	3100	13 minutes, 7 seconds	787	47	8		False	False	False	False	False	True	False	False	False	False	True	True	False	False
+258	bMeeNiyXTJI	7y ago	7y	879	879	7 minutes, 1 second	421	53	7		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+259	VIS-kxFbT-Q	7y ago	7y	3.8K	3800	2 minutes, 33 seconds	153	73	13		False	False	True	False	False	False	False	False	False	False	False	False	False	False
+260	e1SeqUj59VY	7y ago	7y	1.2K	1200	2 minutes, 3 seconds	123	46	7		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+261	L77N0qL0fJI	7y ago	7y	7.6K	7600	2 minutes, 7 seconds	127	33	7		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+262	-bwHtzsmXtA	7y ago	7y	22K	22000	4 minutes, 26 seconds	266	48	5		False	False	False	False	False	False	False	False	True	False	False	True	False	False
+263	9rTcOtgmDHM	7y ago	7y	21K	21000	10 minutes, 26 seconds	626	36	5		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+264	Eo_3s81tOx4	7y ago	7y	2.2K	2200	11 minutes, 29 seconds	689	47	8		False	False	False	False	False	True	False	False	False	False	True	True	False	False
+265	zUJFqpJnGA8	7y ago	7y	1K	1000	3 minutes, 32 seconds	212	42	6		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+266	FpuWZZ0vw0Y	7y ago	7y	2K	2000	4 minutes, 23 seconds	263	32	6		False	True	False	False	False	False	False	False	False	False	False	False	False	False
+267	cP5u-Co0gVc	7y ago	7y	1.8K	1800	13 minutes, 49 seconds	829	47	8		False	False	False	False	False	True	False	False	False	False	True	True	False	False
+268	LEYVbDHW20c	7y ago	7y	4.2K	4200	10 minutes, 49 seconds	649	28	4		False	False	False	False	False	False	False	True	False	False	False	False	False	False
+269	GI1uHMKE_hk	7y ago	7y	6.4K	6400	2 minutes, 31 seconds	151	36	5		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+270	Nr9nJd-QP90	7y ago	7y	1K	1000	10 minutes, 17 seconds	617	64	12		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+271	Fi7eXwBAIn4	7y ago	7y	1.2K	1200	3 minutes, 28 seconds	208	34	4		False	False	False	False	False	False	False	False	False	False	False	False	False	True
+272	f_GMFE-q_KA	7y ago	7y	18K	18000	3 minutes, 11 seconds	191	31	6		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+273	_u1manAEmZo	7y ago	7y	7.5K	7500	4 minutes, 15 seconds	255	61	10		False	False	False	False	False	False	False	False	False	False	True	False	False	False
+274	4gtq9cfXnAk	7y ago	7y	1K	1000	5 minutes, 19 seconds	319	66	8		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+275	FfgL7GX8DgM	7y ago	7y	1.1K	1100	8 minutes	480	47	10		False	False	False	False	False	False	False	True	False	False	False	False	False	False
+276	heallnjvTFQ	7y ago	7y	2.5K	2500	7 minutes, 28 seconds	448	42	5		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+277	d4sv-YblCYU	7y ago	7y	897	897	16 minutes	960	75	13		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+278	_hA1vk6fHzs	7y ago	7y	150K	150000	8 minutes, 16 seconds	496	56	10		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+279	Jmp79q7bQV8	7y ago	7y	10K	10000	11 minutes, 3 seconds	663	48	8		False	False	False	False	False	True	False	False	False	False	True	True	False	False
+280	0zvTn7FB4Ck	7y ago	7y	850K	850000	5 minutes, 24 seconds	324	46	8		False	True	False	False	False	False	True	False	True	False	False	False	False	False
+281	RY7V_joV8eE	7y ago	7y	1.8K	1800	13 minutes, 58 seconds	838	48	8		False	False	False	False	False	True	False	False	False	False	True	True	False	False
+282	vqYTCIt7BKQ	7y ago	7y	225K	225000	5 minutes, 40 seconds	340	25	3		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+283	39h_DrWZ1n4	7y ago	7y	902	902	16 minutes	960	55	10		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+284	5lM-XSqWYGs	7y ago	7y	4.5K	4500	2 minutes, 55 seconds	175	46	5		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+285	KynUj4AYcoU	7y ago	7y	14K	14000	7 minutes, 11 seconds	431	64	12		False	False	False	False	False	False	False	True	False	True	False	True	False	False
+286	xxcFG6NLjE0	7y ago	7y	1.6M	1600000	5 minutes, 14 seconds	314	43	6		False	False	False	False	False	False	False	False	False	True	False	True	False	False
+287	c-ELOs6mrI4	7y ago	7y	2.7K	2700	13 minutes, 3 seconds	783	35	7		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+288	nocWncNKBs0	7y ago	7y	33K	33000	8 minutes, 23 seconds	503	44	9		False	True	False	False	False	False	False	False	True	False	False	False	False	False
+289	Mgdo3v1qDkc	7y ago	7y	2K	2000	10 minutes, 23 seconds	623	74	13		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+290	uck2CdGhHKM	7y ago	7y	1.2M	1200000	4 minutes, 36 seconds	276	42	6		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+291	0o5I9susADk	7y ago	7y	1K	1000	13 minutes, 49 seconds	829	38	7		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+292	6Hc1NGKTjOM	7y ago	7y	1.4K	1400	3 minutes, 50 seconds	230	49	8		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+293	lXndUEw-Rfs	7y ago	7y	2.6K	2600	6 minutes, 38 seconds	398	36	7		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+294	EESJRCLdJUM	7y ago	7y	1K	1000	3 minutes, 36 seconds	216	48	7		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+295	ATHn3uQHO8g	7y ago	7y	655	655	12 minutes, 42 seconds	762	45	10		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+296	BCTSj2DrBRM	7y ago	7y	174K	174000	6 minutes, 56 seconds	416	31	5		True	True	False	False	False	False	False	False	False	False	False	False	False	False
+297	h68WufObOWU	7y ago	7y	4K	4000	5 minutes, 41 seconds	341	42	7		False	False	False	False	False	False	False	True	False	False	False	False	True	False
+298	u9wdPO2-BTQ	7y ago	7y	871	871	12 minutes, 39 seconds	759	41	8		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+299	CEmLWVe47bs	7y ago	7y	1.5K	1500	10 minutes, 24 seconds	624	45	10		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+300	q6upL78ZLSU	7y ago	7y	699	699	17 minutes	1020	41	8		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+301	SeQPTQxM_io	7y ago	7y	230K	230000	6 minutes, 52 seconds	412	41	8		True	True	False	False	False	False	False	False	False	False	False	True	False	False
+302	0RBPI0T1ToQ	7y ago	7y	1.4K	1400	13 minutes, 31 seconds	811	43	8		False	False	False	False	False	False	False	True	False	False	False	False	False	False
+303	N2tgS2GqGY0	7y ago	7y	30K	30000	6 minutes, 16 seconds	376	52	6		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+304	AtMXkAKnOcU	7y ago	7y	1.8K	1800	13 minutes, 16 seconds	796	31	7		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+305	nUXryKB8kEc	7y ago	7y	56K	56000	9 minutes, 5 seconds	545	57	8		False	False	False	False	False	False	True	False	True	False	False	False	False	False
+306	q8ZuvVZw2nk	7y ago	7y	1.6K	1600	10 minutes, 3 seconds	603	41	5		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+307	yXFGdKvhfn8	7y ago	7y	600	600	15 minutes	900	27	4		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+308	lunYv9uGDY0	7y ago	7y	28K	28000	2 minutes, 45 seconds	165	17	2		False	False	False	False	False	False	False	False	False	False	False	False	True	False
+309	UurOvvkfMfw	7y ago	7y	2.7K	2700	2 minutes, 9 seconds	129	13	1		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+310	_dCKDti_K3I	7y ago	7y	16K	16000	9 minutes, 8 seconds	548	39	5		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+311	3lDjE8AVAP8	7y ago	7y	932	932	13 minutes, 58 seconds	838	30	6		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+312	IK5FI1QH-jY	7y ago	7y	2.3K	2300	2 minutes, 42 seconds	162	54	11		False	False	False	False	False	False	False	False	False	True	False	False	False	False
+313	-1lz8xRH0QA	7y ago	7y	593	593	8 minutes, 26 seconds	506	60	11		True	False	False	False	False	False	False	False	False	False	False	False	False	False
+314	TX68NnMUXB8	7y ago	7y	690	690	11 minutes, 4 seconds	664	23	4		False	False	False	False	False	False	False	True	False	False	False	False	True	False
+315	8ZGPRySZLBM	7y ago	7y	819K	819000	18 seconds	18	10	2		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+316	ZVquqzvOkog	7y ago	7y	6.1K	6100	10 minutes, 39 seconds	639	41	7		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+317	7pJj0qQo9zk	7y ago	7y	1.3K	1300	8 minutes, 45 seconds	525	25	4		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+318	OkTn9fkfWho	7y ago	7y	1.6K	1600	11 minutes, 46 seconds	706	59	12		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+319	yStxmhuGolY	7y ago	7y	6.8K	6800	9 minutes, 31 seconds	571	37	6		False	False	False	False	False	False	True	False	False	False	False	True	False	False
+320	3EawscXweX0	7y ago	7y	595	595	12 minutes, 12 seconds	732	76	12		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+321	8zUnhKIJmMk	7y ago	7y	1.5K	1500	5 minutes, 38 seconds	338	40	6		False	False	False	False	True	False	True	False	False	False	False	True	False	False
+322	riQJQMy7uWE	7y ago	7y	4K	4000	11 minutes, 43 seconds	703	28	5		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+323	J03W0E4aBFQ	7y ago	7y	604	604	7 minutes, 50 seconds	470	39	9		False	False	False	False	False	True	False	True	False	False	False	False	False	False
+324	KmneeFqvYK0	7y ago	7y	3.3K	3300	4 minutes, 4 seconds	244	27	4		False	False	False	False	False	False	False	True	False	False	False	False	True	False
+325	yfDUD0_CKWc	7y ago	7y	626	626	13 minutes, 42 seconds	822	73	13		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+326	cnWrQ45QgUE	7y ago	7y	5K	5000	13 minutes, 14 seconds	794	44	8		False	False	False	False	True	False	False	False	True	False	False	True	False	False
+327	ZB7xk4VIz6Y	7y ago	7y	11K	11000	8 minutes, 10 seconds	490	48	7		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+328	g3cYANVpCBc	7y ago	7y	894	894	11 minutes, 17 seconds	677	55	11		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+329	TEJqk5dove0	7y ago	7y	625	625	12 minutes, 54 seconds	774	63	11		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+330	nSeLHGlVMqk	7y ago	7y	1.1K	1100	3 minutes, 44 seconds	224	41	8		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+331	XmvQ6cT3MPA	7y ago	7y	1.5K	1500	13 minutes, 23 seconds	803	54	11		False	False	False	False	False	False	False	True	False	False	False	False	False	False
+332	ajHW8cG8tfw	7y ago	7y	740	740	12 minutes, 46 seconds	766	47	10		False	False	False	False	False	False	False	True	False	False	False	False	False	False
+333	fiRLGmuSQpQ	7y ago	7y	593	593	11 minutes, 1 second	661	64	11		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+334	jKY3UpkQEI8	7y ago	7y	688	688	13 minutes, 59 seconds	839	72	12		False	False	False	False	False	True	False	False	True	False	False	True	True	False
+335	nM7HTlGSct4	7y ago	7y	27K	27000	9 minutes, 39 seconds	579	49	9		False	True	False	False	False	False	True	False	True	False	False	False	False	False
+336	eaFItxSP45U	7y ago	7y	174K	174000	3 minutes, 2 seconds	182	45	7		False	False	False	False	False	False	False	False	False	False	True	True	False	False
+337	MJ0sfUepBYA	7y ago	7y	600	600	11 minutes, 24 seconds	684	40	7		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+338	0CHWVSUtMTQ	7y ago	7y	593	593	11 minutes, 13 seconds	673	74	12		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+339	eCxLvj92wfY	7y ago	7y	7.2K	7200	12 minutes, 15 seconds	735	73	12		False	False	False	False	False	False	True	False	False	True	False	False	False	False
+340	zzEbMTfF3ls	7y ago	7y	10K	10000	10 minutes, 22 seconds	622	44	8		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+341	46TesSfFmnc	7y ago	7y	600	600	10 minutes, 1 second	601	33	6		True	True	False	False	False	True	False	False	False	False	False	False	False	False
+342	x8Kv1N3qkvU	7y ago	7y	626	626	11 minutes, 22 seconds	682	44	8		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+343	ujHOHeI7qzc	7y ago	7y	591	591	10 minutes, 57 seconds	657	64	11		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+344	84u1rkPGrFQ	7y ago	7y	626	626	6 minutes, 49 seconds	409	31	6		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+345	vH2JPJEJPpc	7y ago	7y	7.7K	7700	12 minutes, 8 seconds	728	38	6		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+346	fqj-N3wfCZw	7y ago	7y	608	608	9 minutes, 54 seconds	594	49	7		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+347	l-AmGEWj_TA	7y ago	7y	592	592	13 minutes, 43 seconds	823	84	14		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+348	q2TzT6oiP_M	7y ago	7y	658	658	13 minutes, 36 seconds	816	35	6		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+349	zZLPKTZ5tdk	7y ago	7y	51K	51000	13 minutes, 18 seconds	798	59	11		False	False	False	False	True	False	False	False	False	False	False	True	False	False
+350	epEvZkSVqok	7y ago	7y	914	914	14 minutes, 30 seconds	870	88	14		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+351	2nM96C12WZw	7y ago	7y	598	598	12 minutes, 34 seconds	754	76	14		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+352	JOlezvs2Vdk	7y ago	7y	887	887	14 minutes, 30 seconds	870	65	11		False	False	False	False	False	False	False	False	False	True	False	False	False	False
+353	Nv5k-_RPkRY	7y ago	7y	608	608	1 minute, 14 seconds	74	26	5		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+354	4mfHHbz-VYs	7y ago	7y	687	687	17 minutes	1020	44	8		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+355	V4pzxRWwilM	7y ago	7y	591	591	13 minutes, 13 seconds	793	72	11		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+356	Ka-7aji-tn4	7y ago	7y	1.5K	1500	11 minutes, 20 seconds	680	88	15		False	False	False	False	False	False	False	False	False	True	False	False	False	False
+357	HSu4FcMq3s0	7y ago	7y	1.7K	1700	2 minutes, 20 seconds	140	29	5		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+358	d8tm86FtzSo	7y ago	7y	21K	21000	1 minute, 46 seconds	106	65	9		False	False	False	False	False	False	False	False	False	False	True	True	False	False
+359	GrcskYmeQV8	7y ago	7y	592	592	14 minutes, 25 seconds	865	79	12		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+360	v4NavezXT4E	7y ago	7y	742	742	10 minutes, 15 seconds	615	70	12		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+361	FVHSJEXOCEo	7y ago	7y	3.8K	3800	8 minutes, 51 seconds	531	44	6		False	False	False	False	False	False	False	False	False	True	False	False	True	False
+362	yOa1Wga6ZJg	7y ago	7y	1.4K	1400	13 minutes, 39 seconds	819	43	9		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+363	5KHtmwwwibg	7y ago	7y	1.7K	1700	8 minutes, 58 seconds	538	63	11		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+364	jiZ9hFUtoAs	7y ago	7y	593	593	14 minutes, 9 seconds	849	71	12		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+365	_K_pSygjrC8	7y ago	7y	663	663	10 minutes, 55 seconds	655	69	11		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+366	tJ4P0KEJu2k	7y ago	7y	2.2K	2200	13 minutes, 59 seconds	839	50	6		False	False	False	False	False	False	True	False	False	False	True	True	False	False
+367	BlTYGiTaa2g	7y ago	7y	681	681	14 minutes, 4 seconds	844	78	15		False	False	False	False	False	False	False	True	False	False	False	False	True	False
+368	Ts2r0sIcVY4	7y ago	7y	607	607	10 minutes, 6 seconds	606	51	10		False	False	False	False	False	False	False	True	False	False	False	False	False	False
+369	Qlb4NrTgdi0	7y ago	7y	682	682	11 minutes, 21 seconds	681	76	11		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+370	nSzVeCkNDco	7y ago	7y	612	612	7 minutes, 25 seconds	445	58	12		False	False	False	False	False	False	False	True	False	False	False	False	False	False
+371	d3FU65aaJY4	7y ago	7y	2.4K	2400	1 minute	60	11	2		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+372	WDWQsQHKjqM	7y ago	7y	1.4K	1400	14 minutes, 12 seconds	852	39	8		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+373	aihYOMgyLtI	7y ago	7y	601	601	10 minutes, 39 seconds	639	60	10		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+374	mEE_Xim9k9c	7y ago	7y	596	596	10 minutes, 56 seconds	656	36	8		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+375	l8zEl13TT94	7y ago	7y	917	917	8 minutes, 3 seconds	483	29	4		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+376	GfAspAnRT0w	7y ago	7y	655	655	11 minutes, 55 seconds	715	81	14		False	False	False	False	False	False	False	True	False	False	False	False	False	False
+377	JMr1n6vX8Yc	7y ago	7y	595	595	10 minutes, 24 seconds	624	61	10		False	False	False	False	False	True	False	False	True	False	False	False	False	False
+378	SpgUFEA682w	7y ago	7y	601	601	11 minutes, 53 seconds	713	61	9		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+379	Vut-hUxRymc	7y ago	7y	690	690	10 minutes, 7 seconds	607	55	8		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+380	eC9ZV_dug28	7y ago	7y	1K	1000	10 minutes, 13 seconds	613	62	11		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+381	YvAeu9KSSLg	7y ago	7y	596	596	12 minutes, 2 seconds	722	73	13		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+382	2Ww4U_wxsUs	7y ago	7y	595	595	17 minutes	1020	50	6		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+383	hjCuNYEAdAY	7y ago	7y	599	599	10 minutes, 23 seconds	623	66	9		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+384	7dM0vLwbhJQ	7y ago	7y	1.2K	1200	11 minutes	660	65	11		False	False	False	False	False	False	True	False	False	False	False	False	False	False
+385	VurdeUJoz2Y	7y ago	7y	630	630	10 minutes, 32 seconds	632	50	10		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+386	1EiEh9lQyJc	7y ago	7y	1.5K	1500	14 minutes, 36 seconds	876	66	9		False	False	False	False	False	False	True	False	True	False	False	True	False	False
+387	2c4tekuNgA0	7y ago	7y	1.1K	1100	17 minutes	1020	47	8		False	True	False	False	False	False	False	False	False	False	False	False	False	False
+388	fYVM_GoPgqs	7y ago	7y	619	619	8 minutes, 42 seconds	522	59	10		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+389	xG6IaWoI6M8	7y ago	7y	615	615	11 minutes, 45 seconds	705	84	15		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+390	rhEX9Sc3rJk	7y ago	7y	8.8K	8800	4 minutes, 58 seconds	298	61	12		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+391	TEQj2dB9ZgQ	7y ago	7y	1K	1000	6 minutes, 42 seconds	402	56	12		False	False	False	False	False	False	True	True	False	False	False	False	False	False
+392	OK39MYt9IN8	7y ago	7y	1.6K	1600	1 minute, 41 seconds	101	43	7		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+393	P3R8jxGBU_s	7y ago	7y	1.2K	1200	13 minutes, 42 seconds	822	61	11		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+394	1uzGFoYUi8A	7y ago	7y	1.6K	1600	10 minutes, 12 seconds	612	52	9		False	False	False	False	False	False	False	False	True	False	False	True	False	False
+395	s8CQfEHDj1g	7y ago	7y	2K	2000	1 minute, 39 seconds	99	59	8		False	False	False	False	False	False	False	False	False	False	True	True	False	False
+396	rXpNYYfxSek	7y ago	7y	1.4K	1400	9 minutes, 31 seconds	571	82	12		False	False	False	False	False	False	False	True	True	False	False	True	False	False
+397	F9I3otRqrQg	8y ago	8y	1K	1000	8 minutes, 41 seconds	521	66	10		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+398	Hr6Ivdf7Ssw	8y ago	8y	3.7K	3700	3 minutes, 19 seconds	199	85	14		False	False	False	False	True	False	False	False	False	False	False	True	False	False
+399	VGlk7Iu86w8	8y ago	8y	749	749	3 minutes, 4 seconds	184	62	13		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+400	fwSZdnBJu1E	8y ago	8y	20K	20000	2 minutes, 29 seconds	149	45	7		False	False	False	False	False	False	False	False	False	False	True	True	False	False
+401	7W8fq3vlTHg	8y ago	8y	741	741	6 minutes, 50 seconds	410	55	8		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+402	uAxDlevTk_A	8y ago	8y	1.6K	1600	9 minutes, 23 seconds	563	75	11		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+403	PKDSaUt74e0	8y ago	8y	1.8K	1800	8 minutes, 20 seconds	500	60	9		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+404	YkoSRuPjSUc	8y ago	8y	624	624	12 minutes, 28 seconds	748	62	11		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+405	TSSefqtz5VA	8y ago	8y	788	788	13 minutes, 5 seconds	785	66	11		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+406	6KTXbvPhtVE	8y ago	8y	601	601	9 minutes, 19 seconds	559	69	11		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+407	hSX6d4H_yFU	8y ago	8y	626	626	12 minutes, 1 second	721	58	10		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+408	Ivpquzl0o1o	8y ago	8y	731	731	14 minutes, 9 seconds	849	57	10		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+409	KlbMjMp2BoQ	8y ago	8y	786	786	14 minutes, 30 seconds	870	67	12		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+410	cgBNcJvD9ns	8y ago	8y	599	599	16 minutes	960	32	6		False	False	False	False	False	False	False	True	False	False	False	False	False	False
+411	HHu_Au-EWnY	8y ago	8y	292K	292000	7 minutes, 46 seconds	466	81	13		False	False	False	False	False	True	False	False	False	True	True	True	False	False
+412	n6IcSVWkyuk	8y ago	8y	1.1K	1100	11 minutes, 21 seconds	681	47	9		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+413	lnU7bQBiYBo	8y ago	8y	860	860	18 minutes	1080	51	10		False	False	False	False	False	True	False	False	False	False	False	False	True	False
+414	41hO5CqXbow	8y ago	8y	858	858	15 minutes	900	40	7		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+415	pXVcLJZKCoo	8y ago	8y	1.2K	1200	4 minutes, 42 seconds	282	51	9		False	False	False	False	True	False	False	False	True	False	False	True	False	False
+416	SI0kfEh-cVo	8y ago	8y	866	866	9 minutes, 27 seconds	567	62	11		False	False	False	False	False	True	False	False	True	False	False	True	False	False
+417	JkS3Ii0orh4	8y ago	8y	1K	1000	5 minutes, 7 seconds	307	59	10		False	True	False	False	False	True	True	False	False	False	False	True	False	False
+418	lO4S_ms0_rQ	8y ago	8y	1K	1000	11 minutes, 3 seconds	663	39	9		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+419	ubc16VBKypA	8y ago	8y	1.7K	1700	11 minutes, 12 seconds	672	45	9		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+420	wMHFAOcktcQ	8y ago	8y	5.6K	5600	4 minutes, 55 seconds	295	71	11		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+421	SvtLw8OWsqI	8y ago	8y	777K	777000	6 minutes, 3 seconds	363	64	10		False	True	False	False	False	False	True	False	True	False	False	True	False	False
+422	TKv38gLtO4k	8y ago	8y	46K	46000	2 minutes, 20 seconds	140	53	6		False	False	False	False	False	False	False	False	False	False	True	True	False	False
+423	UjXQqCDfSKM	8y ago	8y	7.3K	7300	18 minutes	1080	57	12		False	True	False	False	False	False	False	False	False	False	False	False	False	False
+424	4qEtXOYq2x0	8y ago	8y	1.3K	1300	5 minutes, 21 seconds	321	58	10		True	False	False	False	False	False	False	True	False	False	False	True	False	False
+425	jrKTUmQ9vwo	8y ago	8y	1.1K	1100	14 minutes, 7 seconds	847	42	8		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+426	GLxZH9ABPwA	8y ago	8y	1.7K	1700	9 minutes, 50 seconds	590	57	11		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+427	vghku0RDLME	8y ago	8y	27K	27000	8 minutes, 10 seconds	490	54	10		False	False	False	False	True	False	False	False	True	False	False	True	False	False
+428	Za1hQkvz_z8	8y ago	8y	3.1K	3100	2 minutes, 39 seconds	159	71	10		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+429	PiWmCXS6Jrk	8y ago	8y	1.4K	1400	10 minutes, 46 seconds	646	40	7		False	False	False	True	False	True	False	False	False	False	False	False	False	False
+430	S0zHJWERac0	8y ago	8y	1.3K	1300	4 minutes, 26 seconds	266	55	9		False	False	False	False	False	False	False	False	False	False	False	False	True	False
+431	b8nQTr9Me6M	8y ago	8y	1.1K	1100	14 minutes, 11 seconds	851	35	6		False	False	False	False	False	False	False	True	False	False	False	True	False	False
+432	mX4eHGSLeYc	8y ago	8y	3.5K	3500	15 minutes	900	44	10		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+433	dbAedD8rrgY	8y ago	8y	5.5K	5500	4 minutes, 30 seconds	270	75	11		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+434	h31e8aAA3IY	8y ago	8y	85K	85000	6 minutes, 9 seconds	369	45	8		False	False	False	False	True	False	False	False	False	False	False	True	False	False
+435	7nuJO9_A_A8	8y ago	8y	14K	14000	11 minutes, 17 seconds	677	38	9		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+436	pGtVEvVSquI	8y ago	8y	70K	70000	9 minutes, 54 seconds	594	50	8		False	True	False	False	False	False	True	False	False	False	False	True	False	False
+437	J2eumVDDx7I	8y ago	8y	2.1K	2100	6 minutes, 5 seconds	365	57	9		False	False	False	False	False	False	True	True	False	False	False	True	True	False
+438	avIBDvKUCTw	8y ago	8y	60K	60000	14 minutes, 58 seconds	898	51	10		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+439	8As4MrSIJLs	8y ago	8y	1.8K	1800	5 minutes, 36 seconds	336	68	11		False	False	False	False	False	False	False	False	False	False	True	True	False	False
+440	1RMy9LX6sgk	8y ago	8y	2.4K	2400	2 minutes, 18 seconds	138	63	8		False	False	False	False	False	False	False	False	False	False	True	True	False	False
+441	YcZLLCDjByU	8y ago	8y	2.2K	2200	3 minutes, 35 seconds	215	47	10		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+442	dh8tJv06JhE	8y ago	8y	1.2M	1200000	3 minutes, 35 seconds	215	70	9		False	False	False	False	False	False	False	False	False	False	True	True	False	False
+443	OXMmWjh8M3Q	8y ago	8y	1.2K	1200	44 seconds	44	43	6		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+444	BTP3GJ82nCg	8y ago	8y	1.7K	1700	7 minutes, 15 seconds	435	46	9		False	False	False	False	False	False	False	True	False	False	False	True	False	False
+445	bJJKK1Uze-o	8y ago	8y	2.8K	2800	4 minutes, 15 seconds	255	72	10		False	False	False	False	False	False	False	False	False	False	True	True	False	False
+446	6qboYfV6Y_k	8y ago	8y	5.4K	5400	3 minutes, 13 seconds	193	61	9		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+447	YZQuTu_e6DU	8y ago	8y	67K	67000	6 minutes, 36 seconds	396	66	10		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+448	KP9zEO0o23k	8y ago	8y	6.9K	6900	4 minutes, 17 seconds	257	82	12		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+449	b_7AZG6TBdA	8y ago	8y	666	666	19 minutes	1140	51	8		False	False	False	False	False	False	False	True	False	False	False	False	False	False
+450	o1hCQ47E4RU	8y ago	8y	3.1K	3100	7 minutes, 26 seconds	446	54	10		False	False	False	False	False	True	False	False	False	False	False	True	False	False
+451	Ju3s6Q5dK-I	8y ago	8y	2.5K	2500	5 minutes, 54 seconds	354	28	5		False	False	False	False	False	False	False	True	False	False	False	False	False	False
+452	duqMAjFCfAQ	8y ago	8y	2.4K	2400	2 minutes, 1 second	121	42	7		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+453	hKJVMDm2Yns	8y ago	8y	31K	31000	3 minutes, 55 seconds	235	64	9		False	False	False	False	False	False	False	False	False	False	True	True	False	False
+454	_D665whONqA	8y ago	8y	977	977	9 minutes, 26 seconds	566	49	9		False	False	True	False	False	True	False	False	False	True	False	True	False	False
+455	Hp0kN7CsuxE	8y ago	8y	13K	13000	4 minutes, 29 seconds	269	55	8		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+456	7KnyaHpZCm8	8y ago	8y	4.9K	4900	50 seconds	50	52	10		False	False	False	False	False	False	False	True	False	False	False	True	True	False
+457	I2tMTETxe3A	8y ago	8y	1.5K	1500	4 minutes, 30 seconds	270	66	10		False	False	False	False	False	False	False	True	False	False	True	True	False	False
+458	FBeri7nMn80	8y ago	8y	19K	19000	3 minutes, 48 seconds	228	59	8		False	False	False	False	False	False	False	False	False	False	True	True	False	False
+459	mitZ7BI6ZKA	8y ago	8y	407K	407000	3 minutes, 19 seconds	199	53	7		False	False	False	False	False	False	False	False	False	False	True	True	False	False
+460	9LeGpY32vDg	8y ago	8y	3.3K	3300	5 minutes, 37 seconds	337	52	9		False	False	True	False	False	False	False	False	False	True	False	True	False	False
+461	RL1b9hr_mic	8y ago	8y	614	614	8 minutes, 6 seconds	486	48	10		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+462	Vhpatr9bAY8	8y ago	8y	3.6K	3600	6 minutes, 36 seconds	396	49	8		False	False	False	False	False	False	False	False	False	True	True	True	False	False
+463	BU_GiUXYAi0	8y ago	8y	22K	22000	3 minutes, 30 seconds	210	72	10		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+464	kOrukeLNw9o	8y ago	8y	7K	7000	8 minutes, 36 seconds	516	43	8		False	True	False	False	False	False	True	False	False	False	False	False	False	False
+465	cQgdKw1AO20	8y ago	8y	122K	122000	2 minutes, 43 seconds	163	63	11		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+466	orXpxzh_sOM	8y ago	8y	1.5K	1500	4 minutes	240	61	8		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+467	F3aeb0QNYm0	8y ago	8y	10K	10000	4 minutes, 2 seconds	242	73	11		False	True	False	False	False	False	False	False	False	False	True	True	False	False
+468	mjZjaqmTKnI	8y ago	8y	620	620	8 minutes, 23 seconds	503	53	10		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+469	Cyf5TIOYzTY	8y ago	8y	35K	35000	3 minutes, 33 seconds	213	61	11		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+470	iBW5-OtjYYg	8y ago	8y	1.2K	1200	3 minutes, 41 seconds	221	62	10		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+471	i32OWFJf_XY	8y ago	8y	2K	2000	10 minutes, 16 seconds	616	53	9		False	False	False	False	True	False	False	False	False	False	False	False	False	False
+472	aIL5hCU5fvk	8y ago	8y	6.2K	6200	7 minutes, 49 seconds	469	52	6		False	False	False	False	False	False	False	False	False	False	True	True	False	False
+473	_ixvTgFWCag	8y ago	8y	4.8K	4800	4 minutes, 10 seconds	250	63	9		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+474	pOnQ6dhl8Vg	8y ago	8y	2.6K	2600	3 minutes, 16 seconds	196	40	7		True	True	False	False	False	False	False	False	False	False	True	False	False	False
+475	Rfu0fXhtcqE	8y ago	8y	706	706	11 minutes, 13 seconds	673	35	6		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+476	kaEzCry5eeM	8y ago	8y	971	971	3 minutes, 57 seconds	237	57	9		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+477	-GwK6gWTJm4	8y ago	8y	3.9K	3900	3 minutes, 44 seconds	224	68	10		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+478	vu06KtUtFaY	8y ago	8y	937	937	3 minutes, 16 seconds	196	60	10		False	True	False	False	False	False	True	False	True	False	False	False	False	False
+479	sgoohJm2qfA	8y ago	8y	682	682	3 minutes, 25 seconds	205	38	9		True	False	False	False	False	False	False	False	False	False	False	True	False	False
+480	YN-AUULEaRk	8y ago	8y	771	771	4 minutes, 59 seconds	299	57	9		False	True	False	False	False	False	False	False	False	False	True	True	False	False
+481	M1jTcYUCZSQ	8y ago	8y	3.8K	3800	4 minutes, 52 seconds	292	60	10		False	True	False	False	False	False	False	False	False	False	True	True	False	False
+482	1hwMswSz6YQ	8y ago	8y	2K	2000	4 minutes, 53 seconds	293	39	6		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+483	kqMw9jkuAPY	8y ago	8y	1K	1000	5 minutes, 5 seconds	305	56	9		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+484	xpDb_vFq_oQ	8y ago	8y	3.4K	3400	6 minutes, 15 seconds	375	74	11		False	True	False	False	False	False	False	False	False	False	True	True	False	False
+485	FmBxkpKVOaU	8y ago	8y	1K	1000	7 minutes, 47 seconds	467	38	6		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+486	ThREqdHdm6E	8y ago	8y	2.4K	2400	4 minutes, 47 seconds	287	63	10		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+487	Fp1TAhZCfUQ	8y ago	8y	12K	12000	5 minutes, 59 seconds	359	61	9		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+488	LhUC6sgdQC4	8y ago	8y	18K	18000	6 minutes, 19 seconds	379	54	9		False	True	False	False	False	False	False	False	False	False	True	True	False	False
+489	9U_hjcm7Jlw	8y ago	8y	3.8K	3800	5 minutes, 57 seconds	357	50	8		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+490	DG1q8QhLcWo	8y ago	8y	4.4K	4400	5 minutes, 19 seconds	319	59	10		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+491	MEKcxCrbk9M	8y ago	8y	2.8K	2800	7 minutes, 36 seconds	456	61	11		False	False	False	False	True	False	False	False	True	False	False	False	False	False
+492	ww3kx4YLf8M	8y ago	8y	6.2K	6200	4 minutes, 54 seconds	294	64	10		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+493	Tsr1LkdsKDg	8y ago	8y	5K	5000	4 minutes, 25 seconds	265	55	10		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+494	XQSE4jgk6_c	8y ago	8y	18K	18000	5 minutes, 53 seconds	353	53	9		True	True	False	False	False	False	False	False	False	False	True	True	False	False
+495	KBq83gRXN2o	8y ago	8y	2.6K	2600	12 minutes, 24 seconds	744	38	9		True	True	False	False	False	False	False	False	False	False	False	False	False	False
+496	UA9Caoauer8	8y ago	8y	879	879	6 minutes, 55 seconds	415	55	9		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+497	37Fsf3LG7vM	8y ago	8y	1.3K	1300	4 minutes, 2 seconds	242	50	8		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+498	pi3zOiLaT-A	8y ago	8y	715	715	5 minutes, 33 seconds	333	45	8		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+499	NTf9mWLp8OA	8y ago	8y	1.1K	1100	7 minutes, 39 seconds	459	32	5		True	False	False	False	False	False	False	False	False	False	False	True	False	False
+500	ug2QkP5de10	8y ago	8y	723	723	8 minutes, 51 seconds	531	44	7		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+501	biGxrPQ_7H8	8y ago	8y	1.1K	1100	6 minutes, 43 seconds	403	42	7		False	False	False	False	False	False	False	False	False	False	False	True	False	False
+502	GbRYfoYUJH0	8y ago	8y	1.5K	1500	5 minutes, 52 seconds	352	39	6		True	False	False	False	False	False	False	False	False	False	False	True	False	False
+503	arz134aO2cg	8y ago	8y	6K	6000	1 minute, 34 seconds	94	45	7		False	False	False	False	True	False	False	False	False	False	False	False	False	False
+504	3soM5qp3rJY	8y ago	8y	886	886	2 minutes, 10 seconds	130	66	12		True	False	False	False	False	False	False	False	False	False	False	True	False	False
+505	dPwbWx-DtHw	8y ago	8y	2.1K	2100	10 minutes, 4 seconds	604	23	5		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+506	AWdNMcVnPe8	8y ago	8y	1.9K	1900	3 minutes, 27 seconds	207	41	9		False	True	False	False	False	False	True	False	False	False	False	False	False	False
+507	YNJVcd9w3HA	8y ago	8y	1.1K	1100	3 minutes, 39 seconds	219	53	9		True	True	False	False	False	False	False	False	True	False	False	False	False	False
+508	hkmZg2KDcDE	8y ago	8y	1.9K	1900	7 minutes, 35 seconds	455	57	12		False	True	False	False	False	True	True	False	False	False	False	False	False	False
+509	1ihhCwWHvJA	8y ago	8y	3.9K	3900	6 minutes, 26 seconds	386	57	12		False	True	False	False	False	True	True	False	False	False	False	False	False	False
+510	sn0rJggmT3g	8y ago	8y	4.1K	4100	4 minutes, 22 seconds	262	51	7		True	False	False	False	False	False	False	False	False	False	False	False	False	False
+511	gBdcredQoHU	8y ago	8y	1.7K	1700	17 minutes	1020	42	10		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+512	p9jP7rShTCQ	8y ago	8y	1K	1000	3 minutes, 15 seconds	195	29	7		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+513	GYf0wQYgbkQ	8y ago	8y	946	946	12 minutes, 19 seconds	739	29	7		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+514	sa2jT8BuEj0	8y ago	8y	954	954	4 minutes, 32 seconds	272	29	7		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+515	O93E6ein8gs	8y ago	8y	939	939	10 minutes, 44 seconds	644	29	7		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+516	I_nJQUIU23k	8y ago	8y	932	932	8 minutes, 51 seconds	531	52	11		True	False	False	False	False	True	False	False	False	False	False	False	False	False
+517	uVOGIb7o8gA	8y ago	8y	1.7K	1700	9 minutes, 42 seconds	582	29	7		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+518	IWp2bOBmm0g	8y ago	8y	1.5K	1500	6 minutes, 2 seconds	362	47	8		True	False	False	False	False	False	False	False	False	True	False	False	False	False
+519	z_JTY81BO_E	8y ago	8y	1K	1000	2 minutes, 15 seconds	135	49	8		False	False	False	False	False	False	False	False	False	True	False	False	False	False
+520	Fk_hMaHb_Is	8y ago	8y	1.2K	1200	52 seconds	52	42	7		True	False	False	False	False	False	False	False	False	True	False	False	False	False
+521	-K8cH9iBAno	8y ago	8y	2.7K	2700	2 minutes, 57 seconds	177	37	7		True	False	False	False	False	False	False	False	False	True	False	False	False	False
+522	Go3HoEP1BtA	8y ago	8y	1.2K	1200	7 minutes, 26 seconds	446	48	9		True	False	False	False	False	True	False	False	False	False	False	False	False	False
+523	i_HOTj2yrRc	8y ago	8y	1.6K	1600	11 minutes, 52 seconds	712	29	7		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+524	0TFlNYuMC3I	8y ago	8y	4.3K	4300	9 minutes, 45 seconds	585	29	7		False	False	False	False	False	True	False	False	False	False	False	False	False	False
+525	qhnRsSMXEMQ	8y ago	8y	1.4K	1400	9 minutes, 54 seconds	594	41	5		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+526	i6EE6H1kzts	8y ago	8y	7.5K	7500	10 minutes, 7 seconds	607	58	8		False	False	False	False	False	False	False	False	False	True	False	False	False	False
+527	4kkXi_aHsvg	8y ago	8y	3.8K	3800	3 minutes, 15 seconds	195	30	7		False	True	False	False	False	False	True	False	False	False	False	False	False	False
+528	1FVo1Tn6yZY	8y ago	8y	7K	7000	7 minutes, 49 seconds	469	45	7		False	False	False	False	False	False	True	False	True	False	False	False	False	False
+529	KYlJ9s67k6E	8y ago	8y	4.5K	4500	1 minute, 27 seconds	87	46	7		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+530	0o2bkl6lVnc	8y ago	8y	2.2K	2200	2 minutes, 11 seconds	131	51	8		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+531	I7CbuH684yE	8y ago	8y	3K	3000	1 minute, 35 seconds	95	41	7		True	False	False	False	False	False	False	False	True	False	False	False	False	False
+532	BxaIBarDy3Y	8y ago	8y	2.1K	2100	3 minutes, 47 seconds	227	28	5		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+533	764DfrFQr0U	8y ago	8y	3.3K	3300	3 minutes, 35 seconds	215	39	7		False	False	False	False	False	False	False	False	True	False	False	False	False	False
+534	JUaiaki7IF8	8y ago	8y	13K	13000	2 minutes, 15 seconds	135	30	6		False	False	False	False	False	False	False	False	False	True	False	False	False	False
+535	wo65sAw9sM4	8y ago	8y	5.7K	5700	10 minutes, 40 seconds	640	73	9		False	False	False	False	False	False	True	False	False	True	False	False	False	False
+536	_bnXnH_8eT8	8y ago	8y	3.5K	3500	11 minutes, 23 seconds	683	22	5		False	True	False	False	False	False	True	False	False	False	False	False	False	False
+537	PbEPu8PT5RE	8y ago	8y	21K	21000	4 minutes, 9 seconds	249	34	6		False	True	False	False	False	False	True	False	False	False	False	False	False	False
+538	9f9GKHWTnXk	8y ago	8y	20K	20000	7 minutes, 17 seconds	437	50	8		False	False	False	False	False	False	False	False	False	False	False	False	False	False
+539	Mql3lP0-uMU	8y ago	8y	126K	126000	2 minutes, 50 seconds	170	63	8		False	False	False	False	False	False	False	False	False	True	False	False	False	False

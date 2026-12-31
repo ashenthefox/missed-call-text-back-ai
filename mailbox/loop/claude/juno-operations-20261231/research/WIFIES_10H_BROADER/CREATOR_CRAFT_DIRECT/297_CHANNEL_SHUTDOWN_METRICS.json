@@ -1,0 +1,65 @@
+{
+  "video_id": "h68WufObOWU",
+  "native_date": "2019-06-23",
+  "listing_seconds": 341,
+  "cue_controls": 43,
+  "chapter_labels": 4,
+  "first_seconds": 1,
+  "last_seconds": 337,
+  "quarters": [
+    {
+      "all": 11,
+      "eligible_text_cues": 10,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 6,
+      "uncertainty": 2,
+      "first_person": 9,
+      "verification": 0,
+      "causal": 2,
+      "temporal": 5,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 10,
+      "eligible_text_cues": 10,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 5,
+      "uncertainty": 4,
+      "first_person": 7,
+      "verification": 0,
+      "causal": 0,
+      "temporal": 4,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 11,
+      "eligible_text_cues": 11,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 5,
+      "uncertainty": 2,
+      "first_person": 6,
+      "verification": 1,
+      "causal": 3,
+      "temporal": 0,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 11,
+      "eligible_text_cues": 7,
+      "explicit_music": 3,
+      "question_mark": 0,
+      "negation": 5,
+      "uncertainty": 3,
+      "first_person": 6,
+      "verification": 0,
+      "causal": 0,
+      "temporal": 4,
+      "explicit_speaker": 0
+    }
+  ],
+  "nonincreasing_starts": 0,
+  "scope": "full native captions mixed narrator and quoted suspicious email; no actual shutdown verified; no AV"
+}

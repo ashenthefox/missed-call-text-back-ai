@@ -1,0 +1,14 @@
+# Wifies rank451—My Biggest Regret on YouTube
+https://www.youtube.com/watch?v=Ju3s6Q5dK-I
+Native watched metadata Oct 27, 2018, 2,530 views, 103 likes, display duration 5:54; actual English auto captions read entire available 0:06–5:53. No actual media playback verified. Creator self-report, not independent Studio analytics. Narration states recording Aug 26 and release around Oct 27; native date agrees release date. 
+## Complete source analysis
+- 0:06–0:26: discloses reused prior own footage and equipment/location issues. Important distinction between author-sourced footage and new evidence; new factual Ashen doc cannot present recycled footage as contemporary observation.
+- 0:27–1:12: explicitly rejects misleading implication of thumbnail (buying subscribers) and discusses unusually far-ahead scheduling. In current Ashen practice reject packaging that promises an unrelated scandal or incompatible film.
+- 1:15–2:49: identifies scheduled SkyWars upload with unintended audio cut. Says a viewer reported issue, received one dislike and lost four subscribers with ~106 remaining subscribers; took down flawed video. Numbers are self-report and do not prove causal mechanism. Creator struggles to recall exact video name and corrects repeatedly, weakening title specificity but not core claim.
+- 2:50–3:43: historically uploaded in July and scheduled release in August. Assumed editor playback correctness rather than checking actual published export, explicitly says this was a mistake; intends extra checking of audio bugs and planning. Direct QA principle: actual production file full decode and endpoint preview, not editor timeline success.
+- 3:45–4:28: revises schedule to format themes, three weekly with optional fourth. Not evidence of globally optimal posting cadence; directly indicates prioritizing planning and sustainable workflow after a QA failure.
+- 4:30–5:04: excessive backlog made topical content miss its topical window; aims to maintain enough lead time but not a long inflexible queue. Modern slow flagship mysteries need separate urgency logic from trends; schedule does not override readiness.
+- 5:07–5:53: creator thanks viewer and ends. Last caption isolated; no visual or music inference.
+
+## Direct strategic implication for Ashen
+This is especially relevant because creator's early QA failure caused him to hide flawed material and improve process. It is NOT evidence that hiding all videos restores channel reach, deleting a video improves recommendations, or forcing daily production is necessary. A short private hold can be used to finish/correct a strong flagship; then verify actual media playback, exact title promise, storage durability and release settings before the authorized release. Maintain a small verified backlog rather than a long inflexible calendar. 

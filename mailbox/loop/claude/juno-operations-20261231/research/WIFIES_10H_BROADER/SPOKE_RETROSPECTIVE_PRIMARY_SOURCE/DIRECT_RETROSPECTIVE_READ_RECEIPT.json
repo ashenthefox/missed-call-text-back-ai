@@ -1,0 +1,64 @@
+{
+  "source_id": "BVnk2k54B6s",
+  "public_source_date": "2025-01-09",
+  "narrated_period": "older Lifesteal; later creator retrospective",
+  "full_available_native_UI_rows_read": 1794,
+  "reported_whitespace_tokens_including_labels": 45548,
+  "runtime_seconds": 14266,
+  "nonspeech_labeled_rows": 18,
+  "exact_index_partition": [
+    [
+      0,
+      79
+    ],
+    [
+      80,
+      279
+    ],
+    [
+      280,
+      479
+    ],
+    [
+      480,
+      679
+    ],
+    [
+      680,
+      879
+    ],
+    [
+      880,
+      1079
+    ],
+    [
+      1080,
+      1279
+    ],
+    [
+      1280,
+      1479
+    ],
+    [
+      1480,
+      1739
+    ],
+    [
+      1740,
+      1793
+    ]
+  ],
+  "source_analysis_files": {
+    "complete_read_manifest.md": "322f414453631877dc7255e52479d5e8fbcbc28150788c94150ccbedede18ebf",
+    "native_index.md": "451a25c47cdbbaea54a0d648e32be8830927254418e0e619d05ba2e15d86b89e",
+    "ranges_0080_0279.md": "6766cd7d910a23cb56284bcfbeb061892d0c430cca45f430ec4ed8f7a5dbeccd",
+    "ranges_0280_0479.md": "bda6b6346076d4aa50bb993d406667f1edaee808e01a90b3e13deefa2e82ce1a",
+    "ranges_0480_0679.md": "158d6c9ffd1d12b4ac8f91767791c62f6f9898b91f086a85e0f0015e141faa01",
+    "ranges_0680_0879.md": "970bb8a365538d3cad0a778fce032a880e346086c052f2942506586f56281cba",
+    "ranges_0880_1079.md": "bde232bfdbfb59529d1e4949537aab888df925c6d00b361c40c95cede6b31959",
+    "ranges_1080_1279.md": "bab170bda61a22606ac5e50a10e35c718aef00de3a8db9620356b488763290a3",
+    "ranges_1280_1479.md": "525d13e06a6086f265d7aa21317c447b5a74a33c9ec317da510ff1435448065a",
+    "ranges_1480_1739.md": "ca59488388aa8fce14e84a625713a0c928377f52201e694fad13a90eda4abf44"
+  },
+  "scope": "Direct native caption UI source paraphrases and agent full-read manifest. No source text, music, audio or technical exploit procedure delivered. Not actual AV."
+}
