@@ -1,0 +1,27 @@
+{
+  "world_archive": "RECOVERED_30DEC/ASHEN_THIRTEENTH_BETA_NATIVE_ORIENTATION_STATION_SAVES_30DEC.zip",
+  "bytes": 413808,
+  "sha256": "464b12ce97b69eed5a123d14dcf138857b7b37e32d82d4ec56212a55272c2c0d",
+  "exact_members": {
+    "ASHEN_AUTHORED_ORIENTATION_BLOCKED/level.dat": "745c274d818cc69fd22141828849586976b52895a8cfc98afa9e909526d732cc",
+    "ASHEN_AUTHORED_ORIENTATION_BLOCKED/region/r.-1.-1.mcr": "5bd52264e30c93d7ed1aab4ac4aee5d565ed167ad2a8190efa2e521bc5de3058",
+    "ASHEN_AUTHORED_ORIENTATION_BLOCKED/region/r.-1.0.mcr": "286b70b5752f4f61d6ba13f3bc5c03c52296cd639eb40b94c4275153ed8c29e6",
+    "ASHEN_AUTHORED_ORIENTATION_BLOCKED/region/r.0.-1.mcr": "c44e8a4e4537a487ec1166da4988b0d4f88092488a83edee6084d8ec7b8ee45e",
+    "ASHEN_AUTHORED_ORIENTATION_BLOCKED/region/r.0.0.mcr": "08eed5c4a4fc55028e68827c4e6104a71ecdf81b3cd4008cbff48da2fc50cedf",
+    "ASHEN_AUTHORED_ORIENTATION_BLOCKED/session.lock": "ff859be33b19ecc0968e8b5c2f27457315699a8a2d7050aeda5699bb9f742e69",
+    "ASHEN_AUTHORED_ORIENTATION_CLEAR/level.dat": "343e2be96dc467d37cb3ecb8c87cd6f09b9fbb62bb475f7ec135a01ad0ef5cb6",
+    "ASHEN_AUTHORED_ORIENTATION_CLEAR/region/r.-1.-1.mcr": "476d088623ee4365cbde72fb0bf99d49d606d079a9b86593b61e5cff0a05b618",
+    "ASHEN_AUTHORED_ORIENTATION_CLEAR/region/r.-1.0.mcr": "00038d1850aab212d21f60392b8eab7a72065f8466b68b2ebd7c9a73fc082f99",
+    "ASHEN_AUTHORED_ORIENTATION_CLEAR/region/r.0.-1.mcr": "c77815ae38489511fbfc3b184d904db7e5c5b3706e30158cd7efd3e3b72a8d8d",
+    "ASHEN_AUTHORED_ORIENTATION_CLEAR/region/r.0.0.mcr": "8c9161b6f9735b75f52d814fcc63f78f5325de65b03372f231a4e31f5fe67daa",
+    "ASHEN_AUTHORED_ORIENTATION_CLEAR/session.lock": "e99ccefd65afce6c9fc5355664423ae3a00a08ebdcf6e2c8882235feb618b35c"
+  },
+  "cold_native_readback_identical": true,
+  "cold_independent_receipt_identical": true,
+  "frozen_world_files_unchanged": true,
+  "native_official_client_sha256": "af1fa04b8006d3ef78c7e24f8de4aa56f439a74d7f314827529062d5bab6db4c",
+  "native_read_log_sha256": "950cd0e975866aa9fa12b23c5bee859448f9b0e3ec5ff79296bbcc34dd37ce7f",
+  "primary_receipt_sha256": "eeee0d4bbd4462bb3461dc35c52d196c09ed9c29a50d953e2117bac302d27f32",
+  "prior_stock_orientation_receipt_sha256": "7ea7f33420fa12e12715ef2596e368c65e8413b43382b33c914fbe547fae1d55",
+  "original_script_sha256": "0371cdcc704d7467d3831adde7d7a796f31bae98e23a48196bc7d2ef7b7a5a9d"
+}

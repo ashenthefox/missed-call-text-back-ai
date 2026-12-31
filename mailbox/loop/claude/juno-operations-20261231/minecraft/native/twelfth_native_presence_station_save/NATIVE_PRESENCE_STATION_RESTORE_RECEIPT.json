@@ -1,0 +1,27 @@
+{
+  "world_archive": "RECOVERED_30DEC/ASHEN_TWELFTH_BETA_NATIVE_PRESENCE_STATION_SAVES_30DEC.zip",
+  "bytes": 484159,
+  "sha256": "8b36190431d93823ee44bc952bb2a95a1b13833777d0505a942847cff3b18f74",
+  "exact_members": {
+    "ASHEN_AUTHORED_PRESENCE_COW/level.dat": "8ae7057eb5427c30ad76ff5a22fc591f9f09e9d17d6c6f5b0f3541e8f329bb10",
+    "ASHEN_AUTHORED_PRESENCE_COW/region/r.-1.-1.mcr": "8d5fd257e588ae553c354239f32e29be954f3c6c0e2531998dc8ae3a9dfa9a5b",
+    "ASHEN_AUTHORED_PRESENCE_COW/region/r.-1.0.mcr": "d3259c628ccfb02b384d89f016374a23c765b772a5ffa23c0464cc68c9e501a6",
+    "ASHEN_AUTHORED_PRESENCE_COW/region/r.0.-1.mcr": "b1f0998525aa5b4fc78ed3b102def2cd830ba0e5d9828fdb132878dc713b380e",
+    "ASHEN_AUTHORED_PRESENCE_COW/region/r.0.0.mcr": "d82ac01e8bf83f4538351d4996b49bac4f654a9cb741ad7067e93b8432beaaf6",
+    "ASHEN_AUTHORED_PRESENCE_COW/session.lock": "c13fb5cff199e8590b6d5de3c4b2edc1affaff57d67c0a87234f014431f83b6c",
+    "ASHEN_AUTHORED_PRESENCE_EMPTY/level.dat": "89dbd9fdb673cb0d0c4179b45ed40dd2bd1bd5875cc32f34f445460c3103c5f4",
+    "ASHEN_AUTHORED_PRESENCE_EMPTY/region/r.-1.-1.mcr": "abf9c0015d97f3b42443efda775a439663ee28a4eee8f00f810746f2064cedb5",
+    "ASHEN_AUTHORED_PRESENCE_EMPTY/region/r.-1.0.mcr": "e8ba2b31399a1c5fe41d68aaf1986090ed590b278227df01a860bedebda7a420",
+    "ASHEN_AUTHORED_PRESENCE_EMPTY/region/r.0.-1.mcr": "c2ed9d69768391ac11c401359bd5c9f8a410bd72951bff6c780dc710ee103d8e",
+    "ASHEN_AUTHORED_PRESENCE_EMPTY/region/r.0.0.mcr": "2a0d423a28996d97973b4965a195dc424c2a0d101e24d97c7bb82f5b19191409",
+    "ASHEN_AUTHORED_PRESENCE_EMPTY/session.lock": "e6e292b075c538e6319402a243c74e44e6bd966f274b604fb5b0516110022b72"
+  },
+  "cold_native_readback_identical": true,
+  "cold_independent_receipt_identical": true,
+  "frozen_world_files_unchanged": true,
+  "native_official_client_sha256": "af1fa04b8006d3ef78c7e24f8de4aa56f439a74d7f314827529062d5bab6db4c",
+  "native_read_log_sha256": "49f74b01acc0031db7967d149188f1535672ecd6b7f2d808a383c093d7134e58",
+  "primary_receipt_sha256": "70e77ba43550cd930107008a5cd966414fcb25a4a5c35ce18d235e9cfc0a4df0",
+  "prior_stock_presence_listener_receipt_sha256": "f79a5007a77946e8373d67377d30515471bcda14846b0a862e5de0a5858e3993",
+  "original_script_sha256": "0e8a7b1f4cc8bac5ca3a05944b874c46bf19712b598b4e26ccc269d98ff60c6d"
+}

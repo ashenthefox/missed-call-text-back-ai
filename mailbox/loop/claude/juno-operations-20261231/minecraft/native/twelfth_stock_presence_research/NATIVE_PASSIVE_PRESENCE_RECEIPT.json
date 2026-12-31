@@ -1,0 +1,645 @@
+{
+  "scope": "Actual stock Beta1.7.3 native passive cow object construction and insertion into loaded native chunk of disposable ordinary memory world. Native bounded generic/class entity queries and native sound-dispatch listener callback, synthetic key only, explicit staged dispatch, no audio file/playback, natural animal sound, source inference, animal AI/world ticking, real player/client or harm. Listener records tuple not entity identity. No actual rendered imagery.",
+  "source_semantics": [
+    "fd.b(sn) inserts non-player into loaded chunk and native global entity list, forwards add callback. fd.a(sn) is separate queue operation not used.",
+    "fd.b(sn,eq) generic query scans loaded chunk range padded by2 and excludes specified entity; fd.a(Class,eq) class query distinct, no excluded entity parameter. Exact tested AABB faces touching produce zero; positive 0.01-block overlap produces one.",
+    "fd.a(sn,key,volume,pitch) sends pm sound listener key and entity x,y\u2212height offset,z, volume,pitch; coordinate overload sends same tuple with supplied coordinates. No registered-membership check in either dispatch branch, no entity identity in listener callback. Explicit synthetic dispatch performed both before and after actual native registration, no asset playback."
+  ],
+  "summary": {
+    "seeds": 2,
+    "actual_native_passive_cow_objects": 2,
+    "actual_native_chunk_insertions": 2,
+    "native_spatial_query_rows": 20,
+    "native_event_listener_callbacks": 8,
+    "same_native_listener_payload_when_no_registered_entity": true,
+    "same_native_listener_payload_after_registration": true,
+    "exact_bound_touch_zero_and_0_01_overlap_one": true,
+    "matched_far_region_empty": true,
+    "actual_native_player_class_count_zero_all_tests": true,
+    "normalized_traces_identical": true
+  },
+  "official_beta_jar_sha256": "af1fa04b8006d3ef78c7e24f8de4aa56f439a74d7f314827529062d5bab6db4c",
+  "source_class_hashes": {
+    "fd.class": "b91d4726c43ed2dad1a72fd8d925eaded8a7c365af5d9f37c3ad101b957a4100",
+    "lm.class": "ce93bdfff48935ca907ef111233cab0645dfb720ec9e9b5795fef65e9d093aa2",
+    "eq.class": "81a4cf4a682b2c830e78160d944aa71342e2f6b6d415863c9f18600b08cd191f",
+    "pm.class": "5447b004c64a52011e825ef19046a149b543c95d53984b864dbb12abb09785a1",
+    "bx.class": "b2623c9b8efb769a232d1971a0930b744dd7ecefb6f05743a94cbf36c4d858d2",
+    "sn.class": "b53107a5bdd5ff92637582aaed4fd49366443a11cba96cef0a6ad719e197b7be",
+    "jc.class": "2097eee35d1de249a4bb5fa097e54bed51783c04349f7d2907d6013a1a41da21"
+  },
+  "source_sha256": "6932b52f977b11fef816398b81aec86ceecc39ad677e78fa9b09b1f68f269d87",
+  "verifier_sha256": "bc6086e003b54d1f85f9f8324a4702430a907a0e915c3001b0388c2c0372931e",
+  "native_logs": {
+    "seed42.log": "23ec7eb0adf8fc3c018a36f4bdd3127fbc85c0b0b4c7ea9a45b335b80781df7f",
+    "seed1337.log": "193171e0cf9de4f5f95c18481ddeaab79196c20428443a091ec278b31809f62c"
+  },
+  "native_entity": [
+    {
+      "seed": 42,
+      "native_registry_type": "Cow",
+      "native_runtime_id": 0,
+      "native_position": [
+        8.5,
+        110,
+        8.5
+      ],
+      "native_bounding_box": [
+        8.05,
+        110.0,
+        8.05,
+        8.95,
+        111.3,
+        8.95
+      ]
+    },
+    {
+      "seed": 1337,
+      "native_registry_type": "Cow",
+      "native_runtime_id": 0,
+      "native_position": [
+        8.5,
+        110,
+        8.5
+      ],
+      "native_bounding_box": [
+        8.05,
+        110.0,
+        8.05,
+        8.95,
+        111.3,
+        8.95
+      ]
+    }
+  ],
+  "native_spatial_queries": [
+    {
+      "seed": 42,
+      "phase": "unregistered",
+      "test": "near",
+      "native_query_aabb": [
+        7.0,
+        109.0,
+        7.0,
+        10.0,
+        113.0,
+        10.0
+      ],
+      "excluded_cow_from_generic_query": false,
+      "native_generic_count": 0,
+      "native_cow_class_count": 0,
+      "native_sheep_class_count": 0,
+      "native_player_class_count": 0,
+      "native_world_registered_entity_count": 0,
+      "generic_contains_exact_native_cow": false,
+      "class_contains_exact_native_cow": false
+    },
+    {
+      "seed": 42,
+      "phase": "unregistered",
+      "test": "matched_far",
+      "native_query_aabb": [
+        39.0,
+        109.0,
+        7.0,
+        42.0,
+        113.0,
+        10.0
+      ],
+      "excluded_cow_from_generic_query": false,
+      "native_generic_count": 0,
+      "native_cow_class_count": 0,
+      "native_sheep_class_count": 0,
+      "native_player_class_count": 0,
+      "native_world_registered_entity_count": 0,
+      "generic_contains_exact_native_cow": false,
+      "class_contains_exact_native_cow": false
+    },
+    {
+      "seed": 42,
+      "phase": "registered",
+      "test": "near",
+      "native_query_aabb": [
+        7.0,
+        109.0,
+        7.0,
+        10.0,
+        113.0,
+        10.0
+      ],
+      "excluded_cow_from_generic_query": false,
+      "native_generic_count": 1,
+      "native_cow_class_count": 1,
+      "native_sheep_class_count": 0,
+      "native_player_class_count": 0,
+      "native_world_registered_entity_count": 1,
+      "generic_contains_exact_native_cow": true,
+      "class_contains_exact_native_cow": true
+    },
+    {
+      "seed": 42,
+      "phase": "registered",
+      "test": "matched_far",
+      "native_query_aabb": [
+        39.0,
+        109.0,
+        7.0,
+        42.0,
+        113.0,
+        10.0
+      ],
+      "excluded_cow_from_generic_query": false,
+      "native_generic_count": 0,
+      "native_cow_class_count": 0,
+      "native_sheep_class_count": 0,
+      "native_player_class_count": 0,
+      "native_world_registered_entity_count": 1,
+      "generic_contains_exact_native_cow": false,
+      "class_contains_exact_native_cow": false
+    },
+    {
+      "seed": 42,
+      "phase": "registered",
+      "test": "broad",
+      "native_query_aabb": [
+        7.0,
+        109.0,
+        7.0,
+        42.0,
+        113.0,
+        10.0
+      ],
+      "excluded_cow_from_generic_query": false,
+      "native_generic_count": 1,
+      "native_cow_class_count": 1,
+      "native_sheep_class_count": 0,
+      "native_player_class_count": 0,
+      "native_world_registered_entity_count": 1,
+      "generic_contains_exact_native_cow": true,
+      "class_contains_exact_native_cow": true
+    },
+    {
+      "seed": 42,
+      "phase": "registered",
+      "test": "exclude_self",
+      "native_query_aabb": [
+        7.0,
+        109.0,
+        7.0,
+        10.0,
+        113.0,
+        10.0
+      ],
+      "excluded_cow_from_generic_query": true,
+      "native_generic_count": 0,
+      "native_cow_class_count": 1,
+      "native_sheep_class_count": 0,
+      "native_player_class_count": 0,
+      "native_world_registered_entity_count": 1,
+      "generic_contains_exact_native_cow": false,
+      "class_contains_exact_native_cow": true
+    },
+    {
+      "seed": 42,
+      "phase": "registered",
+      "test": "x_exact_touch",
+      "native_query_aabb": [
+        8.95,
+        110.0,
+        8.05,
+        9.95,
+        111.3,
+        8.95
+      ],
+      "excluded_cow_from_generic_query": false,
+      "native_generic_count": 0,
+      "native_cow_class_count": 0,
+      "native_sheep_class_count": 0,
+      "native_player_class_count": 0,
+      "native_world_registered_entity_count": 1,
+      "generic_contains_exact_native_cow": false,
+      "class_contains_exact_native_cow": false
+    },
+    {
+      "seed": 42,
+      "phase": "registered",
+      "test": "x_overlap_0_01",
+      "native_query_aabb": [
+        8.94,
+        110.0,
+        8.05,
+        9.95,
+        111.3,
+        8.95
+      ],
+      "excluded_cow_from_generic_query": false,
+      "native_generic_count": 1,
+      "native_cow_class_count": 1,
+      "native_sheep_class_count": 0,
+      "native_player_class_count": 0,
+      "native_world_registered_entity_count": 1,
+      "generic_contains_exact_native_cow": true,
+      "class_contains_exact_native_cow": true
+    },
+    {
+      "seed": 42,
+      "phase": "registered",
+      "test": "y_exact_touch",
+      "native_query_aabb": [
+        8.05,
+        111.3,
+        8.05,
+        8.95,
+        112.3,
+        8.95
+      ],
+      "excluded_cow_from_generic_query": false,
+      "native_generic_count": 0,
+      "native_cow_class_count": 0,
+      "native_sheep_class_count": 0,
+      "native_player_class_count": 0,
+      "native_world_registered_entity_count": 1,
+      "generic_contains_exact_native_cow": false,
+      "class_contains_exact_native_cow": false
+    },
+    {
+      "seed": 42,
+      "phase": "registered",
+      "test": "y_overlap_0_01",
+      "native_query_aabb": [
+        8.05,
+        111.29,
+        8.05,
+        8.95,
+        112.3,
+        8.95
+      ],
+      "excluded_cow_from_generic_query": false,
+      "native_generic_count": 1,
+      "native_cow_class_count": 1,
+      "native_sheep_class_count": 0,
+      "native_player_class_count": 0,
+      "native_world_registered_entity_count": 1,
+      "generic_contains_exact_native_cow": true,
+      "class_contains_exact_native_cow": true
+    },
+    {
+      "seed": 1337,
+      "phase": "unregistered",
+      "test": "near",
+      "native_query_aabb": [
+        7.0,
+        109.0,
+        7.0,
+        10.0,
+        113.0,
+        10.0
+      ],
+      "excluded_cow_from_generic_query": false,
+      "native_generic_count": 0,
+      "native_cow_class_count": 0,
+      "native_sheep_class_count": 0,
+      "native_player_class_count": 0,
+      "native_world_registered_entity_count": 0,
+      "generic_contains_exact_native_cow": false,
+      "class_contains_exact_native_cow": false
+    },
+    {
+      "seed": 1337,
+      "phase": "unregistered",
+      "test": "matched_far",
+      "native_query_aabb": [
+        39.0,
+        109.0,
+        7.0,
+        42.0,
+        113.0,
+        10.0
+      ],
+      "excluded_cow_from_generic_query": false,
+      "native_generic_count": 0,
+      "native_cow_class_count": 0,
+      "native_sheep_class_count": 0,
+      "native_player_class_count": 0,
+      "native_world_registered_entity_count": 0,
+      "generic_contains_exact_native_cow": false,
+      "class_contains_exact_native_cow": false
+    },
+    {
+      "seed": 1337,
+      "phase": "registered",
+      "test": "near",
+      "native_query_aabb": [
+        7.0,
+        109.0,
+        7.0,
+        10.0,
+        113.0,
+        10.0
+      ],
+      "excluded_cow_from_generic_query": false,
+      "native_generic_count": 1,
+      "native_cow_class_count": 1,
+      "native_sheep_class_count": 0,
+      "native_player_class_count": 0,
+      "native_world_registered_entity_count": 1,
+      "generic_contains_exact_native_cow": true,
+      "class_contains_exact_native_cow": true
+    },
+    {
+      "seed": 1337,
+      "phase": "registered",
+      "test": "matched_far",
+      "native_query_aabb": [
+        39.0,
+        109.0,
+        7.0,
+        42.0,
+        113.0,
+        10.0
+      ],
+      "excluded_cow_from_generic_query": false,
+      "native_generic_count": 0,
+      "native_cow_class_count": 0,
+      "native_sheep_class_count": 0,
+      "native_player_class_count": 0,
+      "native_world_registered_entity_count": 1,
+      "generic_contains_exact_native_cow": false,
+      "class_contains_exact_native_cow": false
+    },
+    {
+      "seed": 1337,
+      "phase": "registered",
+      "test": "broad",
+      "native_query_aabb": [
+        7.0,
+        109.0,
+        7.0,
+        42.0,
+        113.0,
+        10.0
+      ],
+      "excluded_cow_from_generic_query": false,
+      "native_generic_count": 1,
+      "native_cow_class_count": 1,
+      "native_sheep_class_count": 0,
+      "native_player_class_count": 0,
+      "native_world_registered_entity_count": 1,
+      "generic_contains_exact_native_cow": true,
+      "class_contains_exact_native_cow": true
+    },
+    {
+      "seed": 1337,
+      "phase": "registered",
+      "test": "exclude_self",
+      "native_query_aabb": [
+        7.0,
+        109.0,
+        7.0,
+        10.0,
+        113.0,
+        10.0
+      ],
+      "excluded_cow_from_generic_query": true,
+      "native_generic_count": 0,
+      "native_cow_class_count": 1,
+      "native_sheep_class_count": 0,
+      "native_player_class_count": 0,
+      "native_world_registered_entity_count": 1,
+      "generic_contains_exact_native_cow": false,
+      "class_contains_exact_native_cow": true
+    },
+    {
+      "seed": 1337,
+      "phase": "registered",
+      "test": "x_exact_touch",
+      "native_query_aabb": [
+        8.95,
+        110.0,
+        8.05,
+        9.95,
+        111.3,
+        8.95
+      ],
+      "excluded_cow_from_generic_query": false,
+      "native_generic_count": 0,
+      "native_cow_class_count": 0,
+      "native_sheep_class_count": 0,
+      "native_player_class_count": 0,
+      "native_world_registered_entity_count": 1,
+      "generic_contains_exact_native_cow": false,
+      "class_contains_exact_native_cow": false
+    },
+    {
+      "seed": 1337,
+      "phase": "registered",
+      "test": "x_overlap_0_01",
+      "native_query_aabb": [
+        8.94,
+        110.0,
+        8.05,
+        9.95,
+        111.3,
+        8.95
+      ],
+      "excluded_cow_from_generic_query": false,
+      "native_generic_count": 1,
+      "native_cow_class_count": 1,
+      "native_sheep_class_count": 0,
+      "native_player_class_count": 0,
+      "native_world_registered_entity_count": 1,
+      "generic_contains_exact_native_cow": true,
+      "class_contains_exact_native_cow": true
+    },
+    {
+      "seed": 1337,
+      "phase": "registered",
+      "test": "y_exact_touch",
+      "native_query_aabb": [
+        8.05,
+        111.3,
+        8.05,
+        8.95,
+        112.3,
+        8.95
+      ],
+      "excluded_cow_from_generic_query": false,
+      "native_generic_count": 0,
+      "native_cow_class_count": 0,
+      "native_sheep_class_count": 0,
+      "native_player_class_count": 0,
+      "native_world_registered_entity_count": 1,
+      "generic_contains_exact_native_cow": false,
+      "class_contains_exact_native_cow": false
+    },
+    {
+      "seed": 1337,
+      "phase": "registered",
+      "test": "y_overlap_0_01",
+      "native_query_aabb": [
+        8.05,
+        111.29,
+        8.05,
+        8.95,
+        112.3,
+        8.95
+      ],
+      "excluded_cow_from_generic_query": false,
+      "native_generic_count": 1,
+      "native_cow_class_count": 1,
+      "native_sheep_class_count": 0,
+      "native_player_class_count": 0,
+      "native_world_registered_entity_count": 1,
+      "generic_contains_exact_native_cow": true,
+      "class_contains_exact_native_cow": true
+    }
+  ],
+  "native_listener_events": [
+    {
+      "seed": 42,
+      "phase": "unregistered_coordinate",
+      "native_dispatch_overload": "COORDINATE_OVERLOAD",
+      "native_world_registered_entity_count": 0,
+      "native_entity_added_listener_callbacks": 0,
+      "native_listener_payload": {
+        "synthetic_key": "fixture.presence_marker",
+        "position": [
+          8.5,
+          110.0,
+          8.5
+        ],
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      "actual_audio_playback": false
+    },
+    {
+      "seed": 42,
+      "phase": "unregistered_native_entity_overload",
+      "native_dispatch_overload": "ENTITY_OVERLOAD",
+      "native_world_registered_entity_count": 0,
+      "native_entity_added_listener_callbacks": 0,
+      "native_listener_payload": {
+        "synthetic_key": "fixture.presence_marker",
+        "position": [
+          8.5,
+          110.0,
+          8.5
+        ],
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      "actual_audio_playback": false
+    },
+    {
+      "seed": 42,
+      "phase": "registered_native_entity_overload",
+      "native_dispatch_overload": "ENTITY_OVERLOAD",
+      "native_world_registered_entity_count": 1,
+      "native_entity_added_listener_callbacks": 1,
+      "native_listener_payload": {
+        "synthetic_key": "fixture.presence_marker",
+        "position": [
+          8.5,
+          110.0,
+          8.5
+        ],
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      "actual_audio_playback": false
+    },
+    {
+      "seed": 42,
+      "phase": "registered_coordinate",
+      "native_dispatch_overload": "COORDINATE_OVERLOAD",
+      "native_world_registered_entity_count": 1,
+      "native_entity_added_listener_callbacks": 1,
+      "native_listener_payload": {
+        "synthetic_key": "fixture.presence_marker",
+        "position": [
+          8.5,
+          110.0,
+          8.5
+        ],
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      "actual_audio_playback": false
+    },
+    {
+      "seed": 1337,
+      "phase": "unregistered_coordinate",
+      "native_dispatch_overload": "COORDINATE_OVERLOAD",
+      "native_world_registered_entity_count": 0,
+      "native_entity_added_listener_callbacks": 0,
+      "native_listener_payload": {
+        "synthetic_key": "fixture.presence_marker",
+        "position": [
+          8.5,
+          110.0,
+          8.5
+        ],
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      "actual_audio_playback": false
+    },
+    {
+      "seed": 1337,
+      "phase": "unregistered_native_entity_overload",
+      "native_dispatch_overload": "ENTITY_OVERLOAD",
+      "native_world_registered_entity_count": 0,
+      "native_entity_added_listener_callbacks": 0,
+      "native_listener_payload": {
+        "synthetic_key": "fixture.presence_marker",
+        "position": [
+          8.5,
+          110.0,
+          8.5
+        ],
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      "actual_audio_playback": false
+    },
+    {
+      "seed": 1337,
+      "phase": "registered_native_entity_overload",
+      "native_dispatch_overload": "ENTITY_OVERLOAD",
+      "native_world_registered_entity_count": 1,
+      "native_entity_added_listener_callbacks": 1,
+      "native_listener_payload": {
+        "synthetic_key": "fixture.presence_marker",
+        "position": [
+          8.5,
+          110.0,
+          8.5
+        ],
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      "actual_audio_playback": false
+    },
+    {
+      "seed": 1337,
+      "phase": "registered_coordinate",
+      "native_dispatch_overload": "COORDINATE_OVERLOAD",
+      "native_world_registered_entity_count": 1,
+      "native_entity_added_listener_callbacks": 1,
+      "native_listener_payload": {
+        "synthetic_key": "fixture.presence_marker",
+        "position": [
+          8.5,
+          110.0,
+          8.5
+        ],
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      "actual_audio_playback": false
+    }
+  ],
+  "actual_player_presence_or_absence_in_live_world_verified": false,
+  "actual_gameplay_verified": false
+}
