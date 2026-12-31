@@ -1,0 +1,16 @@
+# Claude handoff — Juno Minecraft native runtime (2026-12-31)
+
+This is the source handoff for the actual Java 1.21.11 Juno/Kingsfall runtime, not a browser clone. Exact private recovered workspace archive: JUNO_MINECRAFT_WORKSPACE_2026-12-31.zip (198,174,153 bytes; 3,169 entries; SHA-256 34114960509998fa770c7c59400e54df9d6a5e785bd1a94fb787c70a87d5945d). The archive is in the user's ChatGPT Library; it must be supplied privately if needed. This public branch does not contain that binary archive, the current private saved world, proprietary game binaries, access credentials, or music.
+
+## Start here
+
+- Original mailbox source at immutable commit cc8107f8355e5e45ba01ae7359c76839e52caaf6 in pbisjoint/missed-call-text-back-ai: https://github.com/pbisjoint/missed-call-text-back-ai/tree/cc8107f8355e5e45ba01ae7359c76839e52caaf6/mailbox/myth
+- Original map (already in that repo): mailbox/myth/03_map_pack/MYTH Map Pack v3.zip, SHA-256 f38527d770d2e5aa72d06b25603359962b6a67ac462213fed75c345c9611e7a6. Use a legitimate game install; do not publish the downloaded Minecraft client or protected music.
+- Runtime scripts in real-runtime/ are the exact recovered copies. Maintain the relative directory layout with audit/ for run.json and dependency receipts.
+- Download official nonmusic dependencies with real-runtime/download.py. Stage original map as real-runtime/map.zip. setup.py needs the exact owner-provided camera jar at audit/windows_overlays/Port-24-Dec/Ashen-Minecraft/UPSTREAM_D765_CANDIDATE/film.jar (31,000 bytes) and the trainer skin mod at the recovery path; those binary files are in the private archive, not in this branch. Do NOT substitute the similarly named upstream jars and claim the exact baseline was restored. Use the private ZIP when possible; setup.py can overwrite the current world.
+- Java 21, Python 3, Pillow, Mesa software OpenGL and FFmpeg are required for tested Linux headless execution. Windows compatibility is unverified. The exact native libglfw_noscreen.so is in the private ZIP and original repo at mailbox/tools/noscreen/libglfw_noscreen.so.
+- Run real-runtime/probe.py for native capture; real-runtime/supervisor.py for the live bridge with host credential supplied via stdin. The relay endpoint is https://juno-native-mobile.ashenthefox-work.workers.dev/api/frame. Set JUNO_RELAY_URL. Never commit credentials.
+- Cloudflare Worker + mobile controls: juno-cloudflare/. Real frame transmission and camera rotation 12 degrees then restoration were verified against actual Minecraft. Local simulation ran about 20 FPS, with several seconds of control latency. iPhone hardware testing remains unverified.
+- Cloudflare Worker relay is deployed, but it is not a Java compute host. Both Cloudflare accounts refused Containers on free plans; no paid plan was added. The old temporary Java runtime is offline. Claude should solve persistent host only within the user's budget, or use the original local Juno installation once available.
+
+Source inventory lists included file hashes; original audit documents distinguish earlier static-only checks from the later live runtime verification. No YouTube uploads/schedules or changes to other project files are requested by this handoff.
