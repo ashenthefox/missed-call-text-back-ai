@@ -1,0 +1,31 @@
+{
+  "scope": "Exact official Beta1.7.3 fd.a(int,int,int) normal-world block lookup only. Outside this finite integer domain it returns numeric air ID 0 before chunk access. Not a finite loaded world, traversal proof, visible endpoint of formation, or a claim about raw generator function beyond it.",
+  "jar_sha256": "af1fa04b8006d3ef78c7e24f8de4aa56f439a74d7f314827529062d5bab6db4c",
+  "class_sha256": "b91d4726c43ed2dad1a72fd8d925eaded8a7c365af5d9f37c3ad101b957a4100",
+  "native_direct_91_receipt_sha256": "df1ba58a3fcc2f6f64c6d4f433dc47f92b61d5fad2328136f6aafb7fa5df74f5",
+  "bytecode_branch_patterns_verified": 7,
+  "native_rows_crosschecked": 91,
+  "symbolic_edge_combinations_checked": 100,
+  "accepted_coordinate_domain": {
+    "x_inclusive": [
+      -32000000,
+      31999999
+    ],
+    "y_inclusive": [
+      0,
+      127
+    ],
+    "z_inclusive": [
+      -32000000,
+      32000000
+    ]
+  },
+  "coordinate_counts": {
+    "x": 64000000,
+    "y": 128,
+    "z": 64000001
+  },
+  "finite_coordinate_slots_upper_bound": 524288008192000000,
+  "positive_axis_asymmetry": "X +32,000,000 excluded; Z +32,000,000 included. Negative edge inclusive on both.",
+  "narrative_claim": "The specific normal-world block lookup is bounded. A finite lookup domain is not proof that the Farlands formation itself stops at a single geometric distance."
+}

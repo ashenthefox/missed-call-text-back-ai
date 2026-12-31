@@ -1,0 +1,14 @@
+[
+  {
+    "path": "RECOVERED_30DEC/ASHEN_BETA_BEYOND_CACHE_LIFECYCLE_SOURCE_30DEC.zip",
+    "bytes": 19550,
+    "sha256": "92a5e608f2a4dc60d15ccc6423926d46aa77a9f0ff9ca4c34c48a1c0e5140c25",
+    "members": 9
+  },
+  {
+    "path": "RECOVERED_30DEC/ASHEN_BETA_BEYOND_CACHE_LIFECYCLE_RAW_30DEC.zip",
+    "bytes": 168794,
+    "sha256": "b215796a1a4e13fc9a156870f02d901fe3d3ee470954e7d6b9481ddad3edeab9",
+    "members": 115
+  }
+]

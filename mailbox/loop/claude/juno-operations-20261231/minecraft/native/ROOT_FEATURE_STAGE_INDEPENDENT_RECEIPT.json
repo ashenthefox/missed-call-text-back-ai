@@ -1,0 +1,29 @@
+{
+  "result": "verified raw pre/post/parsed state equality and MCA file SHA independently for all reported debug rows",
+  "rows": 45,
+  "native_state_ids": 3833856,
+  "changed_rows": [
+    {
+      "seed": 42,
+      "dimension": "the_end",
+      "x": 12564992,
+      "z": -16,
+      "status": "minecraft:features",
+      "non_air_nonfluid": 86,
+      "changed_native_ids": 86
+    },
+    {
+      "seed": 42,
+      "dimension": "the_end",
+      "x": 12565008,
+      "z": -16,
+      "status": "minecraft:features",
+      "non_air_nonfluid": 67,
+      "changed_native_ids": 67
+    }
+  ],
+  "source_sha256": "a230a9009d7d71a4a358c488e77987803576373fdd7814a2febc90b35b65c73c",
+  "scope": "Saved official terrain/feature diagnostic, not FULL, no live game/client visibility. Prior all-air End pre-feature claim cannot be final-stage absence.",
+  "previous_source_sha256": "98c5c70b82789406673b5774541380864972516a138f16da2682fb33553b74a0",
+  "exact_state_properties_verified_by_native_independent_decoder": 3833856
+}

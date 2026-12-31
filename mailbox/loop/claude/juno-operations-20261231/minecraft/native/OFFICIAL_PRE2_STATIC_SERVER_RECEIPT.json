@@ -1,0 +1,39 @@
+{
+  "status": "official server bundle downloaded and statically examined only; no Java launch, no terrain result",
+  "artifact_url": "https://piston-data.mojang.com/v1/objects/1dcf227881b28b21cc1d03ba830273f0d2d26319/server.jar",
+  "artifact_sha1": "1dcf227881b28b21cc1d03ba830273f0d2d26319",
+  "artifact_sha256": "5a737be8280dedc40832f92cc4c16b9d328a5bbc247f9a79f24cb72c3421253c",
+  "artifact_bytes": 62292880,
+  "nested_server_path": "META-INF/versions/26.3-pre-2/server-26.3-pre-2.jar",
+  "nested_server_sha256": "18d6ad2986227ea55eb18f8ee6929999a4c48c0bbd623c36af3d2f64d3180e4a",
+  "outeraudio": [],
+  "inneraudio_count": 0,
+  "class_evidence": [
+    {
+      "class_name": "net/minecraft/SharedConstants.class",
+      "bytes": 12980,
+      "sha256": "dd0dbc09f49cf98efbbeeea2695ef2defc13ff773d880f50ec1bf7810cfd8bc2",
+      "class_major": 69,
+      "literal_presence": [
+        "DEBUG_ENABLE_FARLANDS"
+      ]
+    },
+    {
+      "class_name": "net/minecraft/world/level/levelgen/synth/GradientNoise.class",
+      "bytes": 2649,
+      "sha256": "b58e246ec5325384666ed2897e36c74229e990d6c9cb65c629cc540ad2cc3d27",
+      "class_major": 69,
+      "literal_presence": [
+        "DEBUG_ENABLE_FARLANDS",
+        "wrap"
+      ]
+    },
+    {
+      "class_name": "net/minecraft/world/level/levelgen/synth/BlendedNoise.class",
+      "bytes": 11628,
+      "sha256": "8a0a8ef62e605fdfde9a13253f7ad2efd3f342f3aac5d598e8573acf6c56674b",
+      "class_major": 69,
+      "literal_presence": []
+    }
+  ]
+}

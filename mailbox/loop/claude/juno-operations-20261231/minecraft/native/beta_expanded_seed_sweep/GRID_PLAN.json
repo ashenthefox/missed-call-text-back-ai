@@ -1,0 +1,587 @@
+{
+  "scope": "Preregistered fixed grid of extra disjoint seeds and axes. Direct Beta1.7.3 pre-population generator chunk arrays, no world access/render/traversal. The onset window is around commonly discussed ~12.55 million block magnitude; these samples test morphology, not exact threshold proof. No posthoc seed selection.",
+  "seeds": [
+    0,
+    1,
+    -1,
+    20261230,
+    987654321,
+    -987654321,
+    2147483647,
+    -2147483648
+  ],
+  "coordinates": [
+    {
+      "cx": 0,
+      "cz": 0,
+      "phase": "NORMAL_CONTROL",
+      "axis": "ORIGIN",
+      "radius": 0
+    },
+    {
+      "cx": 1,
+      "cz": 0,
+      "phase": "NORMAL_CONTROL",
+      "axis": "POS_X",
+      "radius": 1
+    },
+    {
+      "cx": -1,
+      "cz": 0,
+      "phase": "NORMAL_CONTROL",
+      "axis": "NEG_X",
+      "radius": 1
+    },
+    {
+      "cx": 0,
+      "cz": 1,
+      "phase": "NORMAL_CONTROL",
+      "axis": "POS_Z",
+      "radius": 1
+    },
+    {
+      "cx": 0,
+      "cz": -1,
+      "phase": "NORMAL_CONTROL",
+      "axis": "NEG_Z",
+      "radius": 1
+    },
+    {
+      "cx": 1024,
+      "cz": 0,
+      "phase": "NORMAL_CONTROL",
+      "axis": "POS_X",
+      "radius": 1024
+    },
+    {
+      "cx": -1024,
+      "cz": 0,
+      "phase": "NORMAL_CONTROL",
+      "axis": "NEG_X",
+      "radius": 1024
+    },
+    {
+      "cx": 0,
+      "cz": 1024,
+      "phase": "NORMAL_CONTROL",
+      "axis": "POS_Z",
+      "radius": 1024
+    },
+    {
+      "cx": 0,
+      "cz": -1024,
+      "phase": "NORMAL_CONTROL",
+      "axis": "NEG_Z",
+      "radius": 1024
+    },
+    {
+      "cx": 784422,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_X",
+      "radius": 784422
+    },
+    {
+      "cx": -784422,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_X",
+      "radius": 784422
+    },
+    {
+      "cx": 0,
+      "cz": 784422,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_Z",
+      "radius": 784422
+    },
+    {
+      "cx": 0,
+      "cz": -784422,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_Z",
+      "radius": 784422
+    },
+    {
+      "cx": 784423,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_X",
+      "radius": 784423
+    },
+    {
+      "cx": -784423,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_X",
+      "radius": 784423
+    },
+    {
+      "cx": 0,
+      "cz": 784423,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_Z",
+      "radius": 784423
+    },
+    {
+      "cx": 0,
+      "cz": -784423,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_Z",
+      "radius": 784423
+    },
+    {
+      "cx": 784424,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_X",
+      "radius": 784424
+    },
+    {
+      "cx": -784424,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_X",
+      "radius": 784424
+    },
+    {
+      "cx": 0,
+      "cz": 784424,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_Z",
+      "radius": 784424
+    },
+    {
+      "cx": 0,
+      "cz": -784424,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_Z",
+      "radius": 784424
+    },
+    {
+      "cx": 784425,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_X",
+      "radius": 784425
+    },
+    {
+      "cx": -784425,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_X",
+      "radius": 784425
+    },
+    {
+      "cx": 0,
+      "cz": 784425,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_Z",
+      "radius": 784425
+    },
+    {
+      "cx": 0,
+      "cz": -784425,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_Z",
+      "radius": 784425
+    },
+    {
+      "cx": 784426,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_X",
+      "radius": 784426
+    },
+    {
+      "cx": -784426,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_X",
+      "radius": 784426
+    },
+    {
+      "cx": 0,
+      "cz": 784426,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_Z",
+      "radius": 784426
+    },
+    {
+      "cx": 0,
+      "cz": -784426,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_Z",
+      "radius": 784426
+    },
+    {
+      "cx": 784427,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_X",
+      "radius": 784427
+    },
+    {
+      "cx": -784427,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_X",
+      "radius": 784427
+    },
+    {
+      "cx": 0,
+      "cz": 784427,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_Z",
+      "radius": 784427
+    },
+    {
+      "cx": 0,
+      "cz": -784427,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_Z",
+      "radius": 784427
+    },
+    {
+      "cx": 784428,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_X",
+      "radius": 784428
+    },
+    {
+      "cx": -784428,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_X",
+      "radius": 784428
+    },
+    {
+      "cx": 0,
+      "cz": 784428,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_Z",
+      "radius": 784428
+    },
+    {
+      "cx": 0,
+      "cz": -784428,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_Z",
+      "radius": 784428
+    },
+    {
+      "cx": 784429,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_X",
+      "radius": 784429
+    },
+    {
+      "cx": -784429,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_X",
+      "radius": 784429
+    },
+    {
+      "cx": 0,
+      "cz": 784429,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_Z",
+      "radius": 784429
+    },
+    {
+      "cx": 0,
+      "cz": -784429,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_Z",
+      "radius": 784429
+    },
+    {
+      "cx": 784430,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_X",
+      "radius": 784430
+    },
+    {
+      "cx": -784430,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_X",
+      "radius": 784430
+    },
+    {
+      "cx": 0,
+      "cz": 784430,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_Z",
+      "radius": 784430
+    },
+    {
+      "cx": 0,
+      "cz": -784430,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_Z",
+      "radius": 784430
+    },
+    {
+      "cx": 784431,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_X",
+      "radius": 784431
+    },
+    {
+      "cx": -784431,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_X",
+      "radius": 784431
+    },
+    {
+      "cx": 0,
+      "cz": 784431,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_Z",
+      "radius": 784431
+    },
+    {
+      "cx": 0,
+      "cz": -784431,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_Z",
+      "radius": 784431
+    },
+    {
+      "cx": 784432,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_X",
+      "radius": 784432
+    },
+    {
+      "cx": -784432,
+      "cz": 0,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_X",
+      "radius": 784432
+    },
+    {
+      "cx": 0,
+      "cz": 784432,
+      "phase": "ONSET_WINDOW",
+      "axis": "POS_Z",
+      "radius": 784432
+    },
+    {
+      "cx": 0,
+      "cz": -784432,
+      "phase": "ONSET_WINDOW",
+      "axis": "NEG_Z",
+      "radius": 784432
+    },
+    {
+      "cx": 785000,
+      "cz": 0,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "POS_X",
+      "radius": 785000
+    },
+    {
+      "cx": -785000,
+      "cz": 0,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "NEG_X",
+      "radius": 785000
+    },
+    {
+      "cx": 0,
+      "cz": 785000,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "POS_Z",
+      "radius": 785000
+    },
+    {
+      "cx": 0,
+      "cz": -785000,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "NEG_Z",
+      "radius": 785000
+    },
+    {
+      "cx": 812500,
+      "cz": 0,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "POS_X",
+      "radius": 812500
+    },
+    {
+      "cx": -812500,
+      "cz": 0,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "NEG_X",
+      "radius": 812500
+    },
+    {
+      "cx": 0,
+      "cz": 812500,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "POS_Z",
+      "radius": 812500
+    },
+    {
+      "cx": 0,
+      "cz": -812500,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "NEG_Z",
+      "radius": 812500
+    },
+    {
+      "cx": 937500,
+      "cz": 0,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "POS_X",
+      "radius": 937500
+    },
+    {
+      "cx": -937500,
+      "cz": 0,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "NEG_X",
+      "radius": 937500
+    },
+    {
+      "cx": 0,
+      "cz": 937500,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "POS_Z",
+      "radius": 937500
+    },
+    {
+      "cx": 0,
+      "cz": -937500,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "NEG_Z",
+      "radius": 937500
+    },
+    {
+      "cx": 1250000,
+      "cz": 0,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "POS_X",
+      "radius": 1250000
+    },
+    {
+      "cx": -1250000,
+      "cz": 0,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "NEG_X",
+      "radius": 1250000
+    },
+    {
+      "cx": 0,
+      "cz": 1250000,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "POS_Z",
+      "radius": 1250000
+    },
+    {
+      "cx": 0,
+      "cz": -1250000,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "NEG_Z",
+      "radius": 1250000
+    },
+    {
+      "cx": 1562500,
+      "cz": 0,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "POS_X",
+      "radius": 1562500
+    },
+    {
+      "cx": -1562500,
+      "cz": 0,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "NEG_X",
+      "radius": 1562500
+    },
+    {
+      "cx": 0,
+      "cz": 1562500,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "POS_Z",
+      "radius": 1562500
+    },
+    {
+      "cx": 0,
+      "cz": -1562500,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "NEG_Z",
+      "radius": 1562500
+    },
+    {
+      "cx": 1874999,
+      "cz": 0,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "POS_X",
+      "radius": 1874999
+    },
+    {
+      "cx": -1874999,
+      "cz": 0,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "NEG_X",
+      "radius": 1874999
+    },
+    {
+      "cx": 0,
+      "cz": 1874999,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "POS_Z",
+      "radius": 1874999
+    },
+    {
+      "cx": 0,
+      "cz": -1874999,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "NEG_Z",
+      "radius": 1874999
+    },
+    {
+      "cx": 1999999,
+      "cz": 0,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "POS_X",
+      "radius": 1999999
+    },
+    {
+      "cx": -1999999,
+      "cz": 0,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "NEG_X",
+      "radius": 1999999
+    },
+    {
+      "cx": 0,
+      "cz": 1999999,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "POS_Z",
+      "radius": 1999999
+    },
+    {
+      "cx": 0,
+      "cz": -1999999,
+      "phase": "DISTANT_SAMPLING",
+      "axis": "NEG_Z",
+      "radius": 1999999
+    }
+  ],
+  "chunk_count": 648,
+  "raw_states": 21233664,
+  "axis_definition": "Radius is absolute signed chunk base index; negative chunk cells run base through base+15, not pointwise mirror. Perpendicular chunk0 spans0..15.",
+  "max_coordinate": "31,999,999 maximum positive block of +1,999,999 chunk, below positive X accessor cutoff 32,000,000. No world accessor called at sampled coordinates.",
+  "metrics": "Exact raw byte IDs, native ln.a solid material predicate and ln.d liquid predicate; remaining other separate. Highest native solid material y per xz-column, top nonair, top fluid, min/max/sum and geometric tall counts; not collision."
+}
