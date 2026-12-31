@@ -1,0 +1,57 @@
+{
+  "scope": "Official native exact class bytecode ranges and present/input hook static verification plus current tool availability; no actual client launch, account/session query, EULA acceptance, gameplay or input latency measured.",
+  "client_sha256": "f5ec060c533e6dd77bd906aac77aee9c0cb515f1b1da8304925765f65923824b",
+  "exact_class_hashes": {
+    "net/minecraft/client/Options.class": "d7422dae74d5cc66231b8f0a879a096939b4c62c974fe93409c2a4c0091d74aa",
+    "net/minecraft/client/MouseHandler.class": "3151e8826e8a8819521f364ef53c8c11bb7c2158b31c1a3b99a0aa2214b20071",
+    "net/minecraft/client/Minecraft.class": "df300ca9a875931d34a3dfadb546111e52eb0b131d3c76b38c2fcdaf5665715d",
+    "net/minecraft/client/Camera.class": "0e775d8e4358692db9395a4993b99ba675edb5f5e989b9aa3faf1d540b0c6e70",
+    "net/minecraft/client/renderer/state/level/CameraRenderState.class": "54fa9f9bfe797204f57fa09b6a5645e554afa8e5fccd57324bd06fa4b92af12c"
+  },
+  "range": {
+    "render_distance_chunks": {
+      "min": 2,
+      "max_if_runtime_maxheap_at_least_1000000000_bytes": 32,
+      "max_otherwise": 16,
+      "default": 12,
+      "effective": "min(configured, positive server cap) else configured"
+    },
+    "simulation_distance_chunks": {
+      "normal_min": 5,
+      "debug_low_sim_min": 2,
+      "same_heap_max": true,
+      "default": 12
+    },
+    "configured_fov_degrees": {
+      "min": 30,
+      "max": 110,
+      "default": 70
+    },
+    "native_presentation": "Minecraft.renderFrame(Z)V has exact GpuSurface.present() invoke after GameRenderer.render() and submit(), within surface acquired guard. Observer hook after return measures application-side present return, not photons.",
+    "mouse": "MouseHandler.onMove(JDDDD)V uses active-window and mouseGrabbed test before first accumulatedDY PUTFIELD. Observer logs only relative dx/dy after that exact accepted branch; ignores absolute cursor, keyboard, ignored first move."
+  },
+  "prior_preflight_sha256": "f095f005077f122ee542bd782311d08948287a9a1f772c64375f2db5e8566469",
+  "verified_existing_code_objects": {
+    "b1.7.3": 11,
+    "26.3-pre-2": 67
+  },
+  "prior_portable_java8": true,
+  "prior_portable_java25": true,
+  "prior_sdl3_offscreen_context_pass": true,
+  "display_variable_present": false,
+  "tool_availability": {
+    "ffmpeg": true,
+    "ffprobe": true,
+    "xwininfo": true,
+    "minecraft-launcher": false,
+    "prismlauncher": false,
+    "MultiMC": false
+  },
+  "ffmpeg_x11_window_capture_supported": true,
+  "actual_authorized_launcher_session_verified": false,
+  "actual_game_started": false,
+  "measured_native_render_distance": false,
+  "measured_input_to_present_latency": false,
+  "actual_native_capture": false,
+  "hold": "Existing official code and graphics prerequisites do not authorize fake username-only launch. Actual native owner-authorized launcher session remains absent, X11 display variable presently absent. No workaround changes credentials or accepts EULA."
+}

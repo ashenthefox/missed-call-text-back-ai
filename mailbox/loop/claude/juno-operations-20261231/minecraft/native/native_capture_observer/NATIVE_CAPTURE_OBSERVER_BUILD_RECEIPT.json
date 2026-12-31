@@ -1,0 +1,25 @@
+{
+  "scope": "Exact Java25 compile and source plan validation only. Mixin target descriptor/static native method validation. No Fabric/game launch, screenshot, FPS, auth or actual runtime compatibility verified. Source-only staged mod not installed.",
+  "official_client_sha256": "f5ec060c533e6dd77bd906aac77aee9c0cb515f1b1da8304925765f65923824b",
+  "built_jar_sha256": "9b3bb88cfc80962dcfc803c47d1cfba6d9e82d9a3a2739a2c1679def839875a1",
+  "built_jar_bytes": 12436,
+  "members": [
+    "fabric.mod.json",
+    "juno/farlands/CapturePlan.class",
+    "juno/farlands/GameRendererCaptureMixin.class",
+    "juno/farlands/NativeRenderObserver.class",
+    "juno_farlands_capture.mixins.json"
+  ],
+  "sources": {
+    "src/juno/farlands/CapturePlan.java": "8d3be9c4e74ab052bedff431b6e630f16df9e7f1fc14b2da99c3026923984a35",
+    "src/juno/farlands/CapturePlanSelfTest.java": "f7d751241d49c38c0b471403136a8732b6f288d0308e7cad109ffbf21845c7d6",
+    "src/juno/farlands/GameRendererCaptureMixin.java": "a758901e980cb85bed4cda54753eb44beb1864fb888d93b270891bc608b18cbb",
+    "src/juno/farlands/NativeRenderObserver.java": "aa073fc8c251f213778ce7c1a29fefc05cf2fa67f1caac3ceb8c5469d69234db"
+  },
+  "plan_self_test_output": "CAPTURE_PLAN_PASS 16 validation controls (no game or footage)",
+  "target_descriptor_check": true,
+  "mixin_java25_constant_exists": true,
+  "runtime_tested": false,
+  "actual_native_capture": false,
+  "release_authorized": false
+}

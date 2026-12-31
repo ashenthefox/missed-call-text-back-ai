@@ -1,0 +1,3866 @@
+{
+  "scope": "New seed-disjoint exact actual constituent helper calls, independent binary32 reconstruction; no live stack instrumentation, universal statement, FULL or client. Counterexamples retained, not asserted away.",
+  "official_server_sha256": "18d6ad2986227ea55eb18f8ee6929999a4c48c0bbd623c36af3d2f64d3180e4a",
+  "source_bytecode_receipt_sha256": "c5583aecff7d6337aa2f50b4bb163ef6708d7b2ebb6bd0da557e88a0eb635ea7",
+  "prior_receipt_sha256": "e9901f0de97170528b9bad4363ecee38bf7ce53ffba3d452d6a5257cc99c3245",
+  "prior_log_sha256": "68552ceae838a14c51e346c6ae0f1763dcb7a7e4c49c438a479f1964ad326e51",
+  "native_log_sha256": "018515cce573da0a960481868fc66f54d10f8f2d3cad49fdaaa0e15cf04fd275",
+  "native_layer_cases": 312,
+  "native_actual_corner_calls": 2496,
+  "native_actual_lerp_calls": 2184,
+  "native_fade_axes": 936,
+  "prior_nonfinite_fade_cases": [
+    {
+      "key": [
+        -1,
+        -4,
+        -2900000,
+        31
+      ],
+      "fade": "ff800000",
+      "lower": "46c1f618",
+      "upper": "cc7e9f03",
+      "delta": "cc7eb742",
+      "product": "7f800000",
+      "scalar": "7f800000",
+      "first_nonfinite": "native smoothstep fade before interpolation"
+    },
+    {
+      "key": [
+        -1,
+        -4,
+        2900000,
+        31
+      ],
+      "fade": "7f800000",
+      "lower": "478db43c",
+      "upper": "c6c1f754",
+      "delta": "c7be3211",
+      "product": "ff800000",
+      "scalar": "ff800000",
+      "first_nonfinite": "native smoothstep fade before interpolation"
+    },
+    {
+      "key": [
+        -1,
+        0,
+        -2900000,
+        31
+      ],
+      "fade": "ff800000",
+      "lower": "4c0b2eb4",
+      "upper": "4b183719",
+      "delta": "cbca41dc",
+      "product": "7f800000",
+      "scalar": "7f800000",
+      "first_nonfinite": "native smoothstep fade before interpolation"
+    },
+    {
+      "key": [
+        -1,
+        0,
+        2900000,
+        31
+      ],
+      "fade": "7f800000",
+      "lower": "cb823666",
+      "upper": "cc0b2ee3",
+      "delta": "cb942760",
+      "product": "ff800000",
+      "scalar": "ff800000",
+      "first_nonfinite": "native smoothstep fade before interpolation"
+    },
+    {
+      "key": [
+        -1,
+        4,
+        -2900000,
+        31
+      ],
+      "fade": "ff800000",
+      "lower": "ca1fffe4",
+      "upper": "4ba8a850",
+      "delta": "4bbca84c",
+      "product": "ff800000",
+      "scalar": "ff800000",
+      "first_nonfinite": "native smoothstep fade before interpolation"
+    },
+    {
+      "key": [
+        -1,
+        4,
+        2900000,
+        31
+      ],
+      "fade": "7f800000",
+      "lower": "cc072723",
+      "upper": "4a200012",
+      "delta": "4c112724",
+      "product": "7f800000",
+      "scalar": "7f800000",
+      "first_nonfinite": "native smoothstep fade before interpolation"
+    },
+    {
+      "key": [
+        987654321,
+        -4,
+        -2900000,
+        31
+      ],
+      "fade": "ff800000",
+      "lower": "cb8aca63",
+      "upper": "4c168d97",
+      "delta": "4c5bf2c8",
+      "product": "ff800000",
+      "scalar": "ff800000",
+      "first_nonfinite": "native smoothstep fade before interpolation"
+    },
+    {
+      "key": [
+        987654321,
+        -4,
+        2900000,
+        31
+      ],
+      "fade": "7f800000",
+      "lower": "4a9d9b7d",
+      "upper": "4b8aca77",
+      "delta": "4b46c730",
+      "product": "7f800000",
+      "scalar": "7f800000",
+      "first_nonfinite": "native smoothstep fade before interpolation"
+    },
+    {
+      "key": [
+        987654321,
+        0,
+        -2900000,
+        31
+      ],
+      "fade": "ff800000",
+      "lower": "caca3cbf",
+      "upper": "459cbff3",
+      "delta": "4aca63ef",
+      "product": "ff800000",
+      "scalar": "ff800000",
+      "first_nonfinite": "native smoothstep fade before interpolation"
+    },
+    {
+      "key": [
+        987654321,
+        0,
+        2900000,
+        31
+      ],
+      "fade": "7f800000",
+      "lower": "cc4cc46f",
+      "upper": "4aca3cdc",
+      "delta": "4c660c0a",
+      "product": "7f800000",
+      "scalar": "7f800000",
+      "first_nonfinite": "native smoothstep fade before interpolation"
+    },
+    {
+      "key": [
+        987654321,
+        4,
+        -2900000,
+        31
+      ],
+      "fade": "ff800000",
+      "lower": "4b1dfa0a",
+      "upper": "ca80b28e",
+      "delta": "cb5e5351",
+      "product": "7f800000",
+      "scalar": "7f800000",
+      "first_nonfinite": "native smoothstep fade before interpolation"
+    },
+    {
+      "key": [
+        987654321,
+        4,
+        2900000,
+        31
+      ],
+      "fade": "7f800000",
+      "lower": "4bb3b9c8",
+      "upper": "cb1dfa20",
+      "delta": "cc015b6c",
+      "product": "ff800000",
+      "scalar": "ff800000",
+      "first_nonfinite": "native smoothstep fade before interpolation"
+    }
+  ],
+  "finite_fade_exception_count": 94,
+  "final_z_multiply_only_count": 94,
+  "counterexample_count": 0,
+  "classification_counts": {
+    "all_fades_finite=False,scalar_finite=False": 96,
+    "all_fades_finite=True,scalar_finite=False": 94,
+    "all_fades_finite=True,scalar_finite=True": 122
+  },
+  "min_matching_product": 1.2839575471649279e+39,
+  "max_matching_product": 3.9439874555326585e+45,
+  "exceptions": [
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": -2900000,
+      "layer": 30,
+      "native_fade_z_bits": "fe8e6788",
+      "fade_z": -9.464397019279662e+37,
+      "lower_xy_native_bits": "4bd03b12",
+      "upper_xy_native_bits": "c5c9f000",
+      "delta_bits": "cbd047b1",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "495cf6ffeb134200",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": -2875000,
+      "layer": 30,
+      "native_fade_z_bits": "fa6f47c4",
+      "fade_z": -3.1060363224788397e+35,
+      "lower_xy_native_bits": "4b04ad76",
+      "upper_xy_native_bits": "c500b000",
+      "delta_bits": "cb04b581",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48bf02a9d82f7100",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": -2850000,
+      "layer": 31,
+      "native_fade_z_bits": "feb1b646",
+      "fade_z": -1.1810988652542785e+38,
+      "lower_xy_native_bits": "4b4defab",
+      "upper_xy_native_bits": "4aabe7be",
+      "delta_bits": "caeff798",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "4944d2a177787200",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": -2825000,
+      "layer": 31,
+      "native_fade_z_bits": "fac3ae45",
+      "fade_z": -5.080162467142701e+35,
+      "lower_xy_native_bits": "4a8a828b",
+      "upper_xy_native_bits": "49e73e0b",
+      "delta_bits": "ca216610",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48aed7a743d89400",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": 2825000,
+      "layer": 31,
+      "native_fade_z_bits": "7ac3b0f0",
+      "fade_z": 5.0804330313176875e+35,
+      "lower_xy_native_bits": "ca98e13b",
+      "upper_xy_native_bits": "ca8a82ec",
+      "delta_bits": "48e5e4f0",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "4885f788f7742000",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": 2850000,
+      "layer": 31,
+      "native_fade_z_bits": "7eb1b717",
+      "fade_z": 1.1811200603723143e+38,
+      "lower_xy_native_bits": "cb634cb7",
+      "upper_xy_native_bits": "cb4defdc",
+      "delta_bits": "49aae6d8",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "491da8f56dc95a00",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": 2875000,
+      "layer": 30,
+      "native_fade_z_bits": "7a6f52df",
+      "fade_z": 3.1065994366439098e+35,
+      "lower_xy_native_bits": "cb049e8c",
+      "upper_xy_native_bits": "cb04aeb1",
+      "delta_bits": "c5812800",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c80e2f89d4760000",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": 2900000,
+      "layer": 30,
+      "native_fade_z_bits": "7e8e69a5",
+      "fade_z": 9.46494565845944e+37,
+      "lower_xy_native_bits": "cbd02257",
+      "upper_xy_native_bits": "cbd03bb0",
+      "delta_bits": "c64ac800",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c8ac33a7aeba0000",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": -2900000,
+      "layer": 30,
+      "native_fade_z_bits": "fe8e6788",
+      "fade_z": -9.464397019279662e+37,
+      "lower_xy_native_bits": "45c9f000",
+      "upper_xy_native_bits": "cbd02e73",
+      "delta_bits": "cbd03b12",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "495cf53e97e7e400",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": -2875000,
+      "layer": 30,
+      "native_fade_z_bits": "fa6f47c4",
+      "fade_z": -3.1060363224788397e+35,
+      "lower_xy_native_bits": "4500b000",
+      "upper_xy_native_bits": "cb04a56c",
+      "delta_bits": "cb04ad77",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48bf00c8f2740700",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": -2850000,
+      "layer": 31,
+      "native_fade_z_bits": "feb1b646",
+      "fade_z": -1.1810988652542785e+38,
+      "lower_xy_native_bits": "ca1611e9",
+      "upper_xy_native_bits": "4bc11d5f",
+      "delta_bits": "4bd3df9c",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c962628eb8819500",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": -2825000,
+      "layer": 31,
+      "native_fade_z_bits": "fac3ae45",
+      "fade_z": -5.080162467142701e+35,
+      "lower_xy_native_bits": "c949dec0",
+      "upper_xy_native_bits": "4b01e2ec",
+      "delta_bits": "4b0e80d8",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c8cb3b49a0e28e00",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": 2825000,
+      "layer": 31,
+      "native_fade_z_bits": "7ac3b0f0",
+      "fade_z": 5.0804330313176875e+35,
+      "lower_xy_native_bits": "4af824c4",
+      "upper_xy_native_bits": "4949df4d",
+      "delta_bits": "cadee8da",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c8c54cade3c58c00",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": 2850000,
+      "layer": 31,
+      "native_fade_z_bits": "7eb1b717",
+      "fade_z": 1.1811200603723143e+38,
+      "lower_xy_native_bits": "4bb877e4",
+      "upper_xy_native_bits": "4a161208",
+      "delta_bits": "cba5b5a3",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c95cc2465b75a940",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": 2875000,
+      "layer": 30,
+      "native_fade_z_bits": "7a6f52df",
+      "fade_z": 3.1065994366439098e+35,
+      "lower_xy_native_bits": "478ab68a",
+      "upper_xy_native_bits": "c500b000",
+      "delta_bits": "c78ebc0a",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c850adf83ce016c0",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": 2900000,
+      "layer": 30,
+      "native_fade_z_bits": "7e8e69a5",
+      "fade_z": 9.46494565845944e+37,
+      "lower_xy_native_bits": "4859b293",
+      "upper_xy_native_bits": "c5c9f000",
+      "delta_bits": "c8600213",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c8ef2765f1484fc0",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": -2900000,
+      "layer": 30,
+      "native_fade_z_bits": "fe8e6788",
+      "fade_z": -9.464397019279662e+37,
+      "lower_xy_native_bits": "48600100",
+      "upper_xy_native_bits": "4bd1d502",
+      "delta_bits": "4bd01500",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c95ceff33f8a0000",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": -2875000,
+      "layer": 30,
+      "native_fade_z_bits": "fa6f47c4",
+      "fade_z": -3.1060363224788397e+35,
+      "lower_xy_native_bits": "478eba80",
+      "upper_xy_native_bits": "4b05b2a9",
+      "delta_bits": "4b049534",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c8befb1d9be9f400",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": -2850000,
+      "layer": 31,
+      "native_fade_z_bits": "feb1b646",
+      "fade_z": -1.1810988652542785e+38,
+      "lower_xy_native_bits": "48963a91",
+      "upper_xy_native_bits": "4bd68b90",
+      "delta_bits": "4bd432a6",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c96269c359bbac80",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": -2825000,
+      "layer": 31,
+      "native_fade_z_bits": "fac3ae45",
+      "fade_z": -5.080162467142701e+35,
+      "lower_xy_native_bits": "47ca1567",
+      "upper_xy_native_bits": "4b104cdc",
+      "delta_bits": "4b0eb8b1",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c8cb45f5b4c56d40",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": 2875000,
+      "layer": 30,
+      "native_fade_z_bits": "7a6f52df",
+      "fade_z": 3.1065994366439098e+35,
+      "lower_xy_native_bits": "3d9acc88",
+      "upper_xy_native_bits": "c78ebc00",
+      "delta_bits": "c78ebc0a",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c850adf83ce016c0",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": 2900000,
+      "layer": 30,
+      "native_fade_z_bits": "7e8e69a5",
+      "fade_z": 9.46494565845944e+37,
+      "lower_xy_native_bits": "3d9acc88",
+      "upper_xy_native_bits": "c8600200",
+      "delta_bits": "c8600205",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c8ef2763fed68e40",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": -2900000,
+      "layer": 30,
+      "native_fade_z_bits": "fe8e67bf",
+      "fade_z": -9.464452795906072e+37,
+      "lower_xy_native_bits": "c8ee5f8e",
+      "upper_xy_native_bits": "4b7eb8f6",
+      "delta_bits": "4b8315f9",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c9523ad3f0a4f1c0",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": -2875000,
+      "layer": 30,
+      "native_fade_z_bits": "fa6f48da",
+      "fade_z": -3.106091386051787e+35,
+      "lower_xy_native_bits": "c817e23c",
+      "upper_xy_native_bits": "4aa24d0c",
+      "delta_bits": "4aa70c1e",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c8b3847b35583180",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": -2850000,
+      "layer": 31,
+      "native_fade_z_bits": "feb1b673",
+      "fade_z": -1.1811034287964393e+38,
+      "lower_xy_native_bits": "ca2a8110",
+      "upper_xy_native_bits": "cb67244e",
+      "delta_bits": "cb3c840a",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "49505bb4af0d8fc0",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": -2825000,
+      "layer": 31,
+      "native_fade_z_bits": "fac3aede",
+      "fade_z": -5.080223076687025e+35,
+      "lower_xy_native_bits": "c9655bb0",
+      "upper_xy_native_bits": "ca9b7692",
+      "delta_bits": "ca7d9638",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48b83ad4954a9200",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": 2825000,
+      "layer": 31,
+      "native_fade_z_bits": "7ac3b056",
+      "fade_z": 5.0803720256325515e+35,
+      "lower_xy_native_bits": "49476590",
+      "upper_xy_native_bits": "49655bf0",
+      "delta_bits": "47efb300",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "4866e74e92c44000",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": 2850000,
+      "layer": 31,
+      "native_fade_z_bits": "7eb1b6e9",
+      "fade_z": 1.1811153954181055e+38,
+      "lower_xy_native_bits": "4a143b10",
+      "upper_xy_native_bits": "4a2a8120",
+      "delta_bits": "48b23080",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48feecb64a492000",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": 2875000,
+      "layer": 30,
+      "native_fade_z_bits": "7a6f51cc",
+      "fade_z": 3.1065449672821812e+35,
+      "lower_xy_native_bits": "3ce6cbf0",
+      "upper_xy_native_bits": "4817e362",
+      "delta_bits": "4817e360",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "4861bfb9d3521000",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": 2900000,
+      "layer": 30,
+      "native_fade_z_bits": "7e8e696e",
+      "fade_z": 9.46488988183303e+37,
+      "lower_xy_native_bits": "3ce6cbf0",
+      "upper_xy_native_bits": "48ee6022",
+      "delta_bits": "48ee6021",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "4900936fc51ae5c0",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": -2900000,
+      "layer": 30,
+      "native_fade_z_bits": "fe8e67bf",
+      "fade_z": -9.464452795906072e+37,
+      "lower_xy_native_bits": "4ace6768",
+      "upper_xy_native_bits": "cadd4d68",
+      "delta_bits": "cb55da68",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "494dbd740772e600",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": -2875000,
+      "layer": 30,
+      "native_fade_z_bits": "fa6f48da",
+      "fade_z": -3.106091386051787e+35,
+      "lower_xy_native_bits": "4a038390",
+      "upper_xy_native_bits": "ca0d01b8",
+      "delta_bits": "ca8842a4",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48afd73f78b7ea00",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": -2850000,
+      "layer": 31,
+      "native_fade_z_bits": "feb1b673",
+      "fade_z": -1.1811034287964393e+38,
+      "lower_xy_native_bits": "cb04a438",
+      "upper_xy_native_bits": "cb585a2a",
+      "delta_bits": "caa76be4",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "493d0e3aa363db00",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": -2825000,
+      "layer": 31,
+      "native_fade_z_bits": "fac3aede",
+      "fade_z": -5.080223076687025e+35,
+      "lower_xy_native_bits": "ca326d12",
+      "upper_xy_native_bits": "ca91840f",
+      "delta_bits": "c9e13618",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48a584c14b271a00",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": 2825000,
+      "layer": 31,
+      "native_fade_z_bits": "7ac3b056",
+      "fade_z": 5.0803720256325515e+35,
+      "lower_xy_native_bits": "4b139816",
+      "upper_xy_native_bits": "4a326d59",
+      "delta_bits": "cacdf980",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c8c3ae5da73a2000",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": 2850000,
+      "layer": 31,
+      "native_fade_z_bits": "7eb1b6e9",
+      "fade_z": 1.1811153954181055e+38,
+      "lower_xy_native_bits": "4bdb70f7",
+      "upper_xy_native_bits": "4b04a44a",
+      "delta_bits": "cb991ed2",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c95a92ed9e164880",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": 2875000,
+      "layer": 30,
+      "native_fade_z_bits": "7a6f51cc",
+      "fade_z": 3.1065449672821812e+35,
+      "lower_xy_native_bits": "be75f35e",
+      "upper_xy_native_bits": "ca03848c",
+      "delta_bits": "ca03848b",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c89ebcb0e0a67100",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": 2900000,
+      "layer": 30,
+      "native_fade_z_bits": "7e8e696e",
+      "fade_z": 9.46488988183303e+37,
+      "lower_xy_native_bits": "be75f35e",
+      "upper_xy_native_bits": "cace67e8",
+      "delta_bits": "cace67e8",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c93cb4a8ffb36c00",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": -2900000,
+      "layer": 30,
+      "native_fade_z_bits": "fe8e67bf",
+      "fade_z": -9.464452795906072e+37,
+      "lower_xy_native_bits": "cb012c4b",
+      "upper_xy_native_bits": "c964281b",
+      "delta_bits": "4ae5d393",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c93ff61fc8bfeb40",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": -2875000,
+      "layer": 30,
+      "native_fade_z_bits": "fa6f48da",
+      "fade_z": -3.106091386051787e+35,
+      "lower_xy_native_bits": "ca249c18",
+      "upper_xy_native_bits": "c8915fc7",
+      "delta_bits": "4a12701f",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c8a11c0b25a64cc0",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": -2850000,
+      "layer": 31,
+      "native_fade_z_bits": "feb1b673",
+      "fade_z": -1.1811034287964393e+38,
+      "lower_xy_native_bits": "47d04900",
+      "upper_xy_native_bits": "4b6eb6ec",
+      "delta_bits": "4b6d165a",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c95492ad93e0cdc0",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": -2825000,
+      "layer": 31,
+      "native_fade_z_bits": "fac3aede",
+      "fade_z": -5.080223076687025e+35,
+      "lower_xy_native_bits": "470c168b",
+      "upper_xy_native_bits": "4aa08e76",
+      "delta_bits": "4a9f7649",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c8be7901924c5380",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": 2825000,
+      "layer": 31,
+      "native_fade_z_bits": "7ac3b056",
+      "fade_z": 5.0803720256325515e+35,
+      "lower_xy_native_bits": "ca8689d3",
+      "upper_xy_native_bits": "c70c1775",
+      "delta_bits": "4a8571a4",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48b9805eb83b4600",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": 2850000,
+      "layer": 31,
+      "native_fade_z_bits": "7eb1b6e9",
+      "fade_z": 1.1811153954181055e+38,
+      "lower_xy_native_bits": "cb4807b6",
+      "upper_xy_native_bits": "c7d04900",
+      "delta_bits": "4b466724",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "49513762396ef880",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": 2875000,
+      "layer": 30,
+      "native_fade_z_bits": "7a6f51cc",
+      "fade_z": 3.1065449672821812e+35,
+      "lower_xy_native_bits": "4a4047a4",
+      "upper_xy_native_bits": "4a249d52",
+      "delta_bits": "c8dd5290",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c879dcd97dab5800",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": 2900000,
+      "layer": 30,
+      "native_fade_z_bits": "7e8e696e",
+      "fade_z": 9.46488988183303e+37,
+      "lower_xy_native_bits": "4b16e225",
+      "upper_xy_native_bits": "4b012c9a",
+      "delta_bits": "c9adac58",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c9182747c8097400",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": -2900000,
+      "layer": 30,
+      "native_fade_z_bits": "fe8e6849",
+      "fade_z": -9.464592744532337e+37,
+      "lower_xy_native_bits": "c8bebeea",
+      "upper_xy_native_bits": "4a61bac8",
+      "delta_bits": "4a7992a5",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c9315aa0487b21a0",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": -2875000,
+      "layer": 30,
+      "native_fade_z_bits": "fa6f4bb6",
+      "fade_z": -3.1062363735891882e+35,
+      "lower_xy_native_bits": "c7f31379",
+      "upper_xy_native_bits": "498fd414",
+      "delta_bits": "499f054c",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c892949f31e10100",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": -2850000,
+      "layer": 31,
+      "native_fade_z_bits": "feb1b5d6",
+      "fade_z": -1.1810875071049005e+38,
+      "lower_xy_native_bits": "4b63e4e0",
+      "upper_xy_native_bits": "4a442e68",
+      "delta_bits": "cb32d946",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "494f09d0a187a100",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": -2825000,
+      "layer": 31,
+      "native_fade_z_bits": "fac3acd2",
+      "fade_z": -5.080015498901237e+35,
+      "lower_xy_native_bits": "4a994724",
+      "upper_xy_native_bits": "4983f2c8",
+      "delta_bits": "ca7094e4",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48b6fc7a61ea6100",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": 2825000,
+      "layer": 31,
+      "native_fade_z_bits": "7ac3b263",
+      "fade_z": 5.0805799995591515e+35,
+      "lower_xy_native_bits": "c961b090",
+      "upper_xy_native_bits": "ca994802",
+      "delta_bits": "ca7a23e0",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c8b7e6f429b3f400",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": 2850000,
+      "layer": 31,
+      "native_fade_z_bits": "7eb1b787",
+      "fade_z": 1.1811314185216924e+38,
+      "lower_xy_native_bits": "ca27c688",
+      "upper_xy_native_bits": "cb63e550",
+      "delta_bits": "cb39f3ae",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c95022d951dc5840",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": 2875000,
+      "layer": 30,
+      "native_fade_z_bits": "7a6f4eec",
+      "fade_z": 3.106399187463155e+35,
+      "lower_xy_native_bits": "4983f92c",
+      "upper_xy_native_bits": "47f313c4",
+      "delta_bits": "c9698fe0",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c88b4aaa68dc5000",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": 2900000,
+      "layer": 30,
+      "native_fade_z_bits": "7e8e68e7",
+      "fade_z": 9.464752975568206e+37,
+      "lower_xy_native_bits": "4a4f1f50",
+      "upper_xy_native_bits": "48bebefd",
+      "delta_bits": "ca374770",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c9297d2ea1bd8400",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": -2900000,
+      "layer": 30,
+      "native_fade_z_bits": "fe8e6849",
+      "fade_z": -9.464592744532337e+37,
+      "lower_xy_native_bits": "cbd1eec9",
+      "upper_xy_native_bits": "cbc751ec",
+      "delta_bits": "49a9cdd0",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c9179d555a0c1400",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": -2875000,
+      "layer": 30,
+      "native_fade_z_bits": "fa6f4bb6",
+      "fade_z": -3.1062363735891882e+35,
+      "lower_xy_native_bits": "cb05c362",
+      "upper_xy_native_bits": "cafe008c",
+      "delta_bits": "48d86380",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c879489c6fa7a000",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": -2850000,
+      "layer": 31,
+      "native_fade_z_bits": "feb1b5d6",
+      "fade_z": -1.1810875071049005e+38,
+      "lower_xy_native_bits": "ca4fac78",
+      "upper_xy_native_bits": "cbc3192a",
+      "delta_bits": "cba9239b",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "495d5a706ed6a480",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": -2825000,
+      "layer": 31,
+      "native_fade_z_bits": "fac3acd2",
+      "fade_z": -5.080015498901237e+35,
+      "lower_xy_native_bits": "c98bad98",
+      "upper_xy_native_bits": "cb033853",
+      "delta_bits": "cae38540",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48c5bd02fd49d000",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": 2825000,
+      "layer": 31,
+      "native_fade_z_bits": "7ac3b263",
+      "fade_z": 5.0805799995591515e+35,
+      "lower_xy_native_bits": "cb11a9af",
+      "upper_xy_native_bits": "498bae58",
+      "delta_bits": "4b231f7a",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48cf2ca939800b80",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": 2850000,
+      "layer": 31,
+      "native_fade_z_bits": "7eb1b787",
+      "fade_z": 1.1811314185216924e+38,
+      "lower_xy_native_bits": "cbd89197",
+      "upper_xy_native_bits": "4a4face0",
+      "delta_bits": "4bf28733",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "49650bab19b81ca0",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": 2875000,
+      "layer": 30,
+      "native_fade_z_bits": "7a6f4eec",
+      "fade_z": 3.106399187463155e+35,
+      "lower_xy_native_bits": "47f313b9",
+      "upper_xy_native_bits": "4b05c3be",
+      "delta_bits": "4b03dd97",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48bed121c3524d00",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": 2900000,
+      "layer": 30,
+      "native_fade_z_bits": "7e8e68e7",
+      "fade_z": 9.464752975568206e+37,
+      "lower_xy_native_bits": "48bebefa",
+      "upper_xy_native_bits": "4bd1eef8",
+      "delta_bits": "4bcef3fc",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "495cc808e9221900",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": -2900000,
+      "layer": 30,
+      "native_fade_z_bits": "fe8e6849",
+      "fade_z": -9.464592744532337e+37,
+      "lower_xy_native_bits": "cbc9a55f",
+      "upper_xy_native_bits": "4a49e2e8",
+      "delta_bits": "4be2e1bc",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c95f8d68abafa700",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": -2875000,
+      "layer": 30,
+      "native_fade_z_bits": "fa6f4bb6",
+      "fade_z": -3.1062363735891882e+35,
+      "lower_xy_native_bits": "cb007bad",
+      "upper_xy_native_bits": "4980a2e4",
+      "delta_bits": "4b10900a",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c8c0e42749eaa380",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": -2850000,
+      "layer": 31,
+      "native_fade_z_bits": "feb1b5d6",
+      "fade_z": -1.1810875071049005e+38,
+      "lower_xy_native_bits": "4bc0abe8",
+      "upper_xy_native_bits": "4a20ca10",
+      "delta_bits": "cbac92a6",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "495df2fe2dfd3100",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": -2825000,
+      "layer": 31,
+      "native_fade_z_bits": "fac3acd2",
+      "fade_z": -5.080015498901237e+35,
+      "lower_xy_native_bits": "4b01967a",
+      "upper_xy_native_bits": "495849e0",
+      "delta_bits": "cae823b8",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48c62dfd729d9e00",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": 2825000,
+      "layer": 31,
+      "native_fade_z_bits": "7ac3b263",
+      "fade_z": 5.0805799995591515e+35,
+      "lower_xy_native_bits": "ca4a2da0",
+      "upper_xy_native_bits": "cb019736",
+      "delta_bits": "ca9e179c",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c8be368958665500",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": 2850000,
+      "layer": 31,
+      "native_fade_z_bits": "7eb1b787",
+      "fade_z": 1.1811314185216924e+38,
+      "lower_xy_native_bits": "cb164c20",
+      "upper_xy_native_bits": "cbc0ac47",
+      "delta_bits": "cb6b0c6e",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c95465833c860040",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": 2875000,
+      "layer": 30,
+      "native_fade_z_bits": "7a6f4eec",
+      "fade_z": 3.106399187463155e+35,
+      "lower_xy_native_bits": "4a6a8932",
+      "upper_xy_native_bits": "4b007c05",
+      "delta_bits": "4a8bb371",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48b052f2fe9b4580",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": 2900000,
+      "layer": 30,
+      "native_fade_z_bits": "7e8e68e7",
+      "fade_z": 9.464752975568206e+37,
+      "lower_xy_native_bits": "4b380b0e",
+      "upper_xy_native_bits": "4bc9a58b",
+      "delta_bits": "4b5b4008",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "494e7dd71281ce00",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": -2900000,
+      "layer": 30,
+      "native_fade_z_bits": "fe8e680c",
+      "fade_z": -9.464530883183046e+37,
+      "lower_xy_native_bits": "cb60ba90",
+      "upper_xy_native_bits": "cb8c2798",
+      "delta_bits": "ca5e5280",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "492eeb07bbf78000",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": -2875000,
+      "layer": 30,
+      "native_fade_z_bits": "fa6f4a7e",
+      "fade_z": -3.106174575622427e+35,
+      "lower_xy_native_bits": "ca8f30c2",
+      "upper_xy_native_bits": "cab29ace",
+      "delta_bits": "c98da830",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48908d27a4d4f400",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": -2850000,
+      "layer": 31,
+      "native_fade_z_bits": "feb1b5b7",
+      "fade_z": -1.181084363331412e+38,
+      "lower_xy_native_bits": "cabaaf71",
+      "upper_xy_native_bits": "cb7c27e5",
+      "delta_bits": "cb1ed02c",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "494b8faa487add00",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": -2825000,
+      "layer": 31,
+      "native_fade_z_bits": "fac3ac75",
+      "fade_z": -5.079978657805668e+35,
+      "lower_xy_native_bits": "c9fb1f73",
+      "upper_xy_native_bits": "caa9988a",
+      "delta_bits": "ca55a15a",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48b4693a3326c440",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": 2825000,
+      "layer": 31,
+      "native_fade_z_bits": "7ac3b2c0",
+      "fade_z": 5.0806168406547206e+35,
+      "lower_xy_native_bits": "4ae862cc",
+      "upper_xy_native_bits": "49fb211a",
+      "delta_bits": "caa99a86",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c8c034e416e21000",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": 2850000,
+      "layer": 31,
+      "native_fade_z_bits": "7eb1b7a4",
+      "fade_z": 1.181134359471085e+38,
+      "lower_xy_native_bits": "4bacc0db",
+      "upper_xy_native_bits": "4abaafda",
+      "delta_bits": "cb7c29c9",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c955e1b8ec4e7880",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": 2875000,
+      "layer": 30,
+      "native_fade_z_bits": "7a6f5025",
+      "fade_z": 3.1064611835003224e+35,
+      "lower_xy_native_bits": "cabce268",
+      "upper_xy_native_bits": "4a8f316c",
+      "delta_bits": "4b2609ea",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48c366e791d1da40",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": 2900000,
+      "layer": 30,
+      "native_fade_z_bits": "7e8e6920",
+      "fade_z": 9.464810780435576e+37,
+      "lower_xy_native_bits": "cb94382d",
+      "upper_xy_native_bits": "4b60bae8",
+      "delta_bits": "4c024ad0",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "49621ec0162a8000",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": -2900000,
+      "layer": 30,
+      "native_fade_z_bits": "fe8e680c",
+      "fade_z": -9.464530883183046e+37,
+      "lower_xy_native_bits": "cba5d7f1",
+      "upper_xy_native_bits": "4b60ba92",
+      "delta_bits": "4c0b1a9d",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c96358531ac1d700",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": -2875000,
+      "layer": 30,
+      "native_fade_z_bits": "fa6f4a7e",
+      "fade_z": -3.106174575622427e+35,
+      "lower_xy_native_bits": "cad3574f",
+      "upper_xy_native_bits": "4a8f30c2",
+      "delta_bits": "4b314408",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c8c4b6430c397e00",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": -2850000,
+      "layer": 31,
+      "native_fade_z_bits": "feb1b5b7",
+      "fade_z": -1.181084363331412e+38,
+      "lower_xy_native_bits": "cb6983ff",
+      "upper_xy_native_bits": "4b8a0294",
+      "delta_bits": "4bfec494",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c9661b582de53980",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": -2825000,
+      "layer": 31,
+      "native_fade_z_bits": "fac3ac75",
+      "fade_z": -5.079978657805668e+35,
+      "lower_xy_native_bits": "ca9d0f09",
+      "upper_xy_native_bits": "4ab9a586",
+      "delta_bits": "4b2b5a48",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c8d05f267a145d00",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": 2825000,
+      "layer": 31,
+      "native_fade_z_bits": "7ac3b2c0",
+      "fade_z": 5.0806168406547206e+35,
+      "lower_xy_native_bits": "4a437bac",
+      "upper_xy_native_bits": "4a9d100c",
+      "delta_bits": "49ed48d8",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48a6ac85649a4000",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": 2850000,
+      "layer": 31,
+      "native_fade_z_bits": "7eb1b7a4",
+      "fade_z": 1.181134359471085e+38,
+      "lower_xy_native_bits": "4b1151f4",
+      "upper_xy_native_bits": "4b698480",
+      "delta_bits": "4ab06518",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "493e9d1bb73ad800",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": 2875000,
+      "layer": 30,
+      "native_fade_z_bits": "7a6f5025",
+      "fade_z": 3.1064611835003224e+35,
+      "lower_xy_native_bits": "c95cca50",
+      "upper_xy_native_bits": "4ad3584e",
+      "delta_bits": "4aeef198",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48bbebcb5e0d5f00",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": 2900000,
+      "layer": 30,
+      "native_fade_z_bits": "7e8e6920",
+      "fade_z": 9.464810780435576e+37,
+      "lower_xy_native_bits": "ca2d41a2",
+      "upper_xy_native_bits": "4ba5d831",
+      "delta_bits": "4bbb8065",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "495a138dc7de6800",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": -2900000,
+      "layer": 30,
+      "native_fade_z_bits": "fe8e680c",
+      "fade_z": -9.464530883183046e+37,
+      "lower_xy_native_bits": "ca7e93ee",
+      "upper_xy_native_bits": "cb9249bc",
+      "delta_bits": "cb64ee7c",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "494fd65519637400",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": -2875000,
+      "layer": 30,
+      "native_fade_z_bits": "fa6f4a7e",
+      "fade_z": -3.106174575622427e+35,
+      "lower_xy_native_bits": "c9a23598",
+      "upper_xy_native_bits": "caba6bb2",
+      "delta_bits": "ca91de4c",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48b10b1f602c2d00",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": -2850000,
+      "layer": 31,
+      "native_fade_z_bits": "feb1b5b7",
+      "fade_z": -1.181084363331412e+38,
+      "lower_xy_native_bits": "cb83428d",
+      "upper_xy_native_bits": "ca18e2b4",
+      "delta_bits": "4b604c6d",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c9537681b7965d60",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": -2825000,
+      "layer": 31,
+      "native_fade_z_bits": "fac3ac75",
+      "fade_z": -5.079978657805668e+35,
+      "lower_xy_native_bits": "cab09109",
+      "upper_xy_native_bits": "c94da819",
+      "delta_bits": "4a96dc06",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c8bcd3ce5625af80",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": 2825000,
+      "layer": 31,
+      "native_fade_z_bits": "7ac3b2c0",
+      "fade_z": 5.0806168406547206e+35,
+      "lower_xy_native_bits": "c9df59cd",
+      "upper_xy_native_bits": "4ab0922c",
+      "delta_bits": "4ae8689f",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "48c6353f0540a800",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": 2850000,
+      "layer": 31,
+      "native_fade_z_bits": "7eb1b7a4",
+      "fade_z": 1.181134359471085e+38,
+      "lower_xy_native_bits": "caa60963",
+      "upper_xy_native_bits": "4b8342d6",
+      "delta_bits": "4bacc52f",
+      "mirror_float_product_bits": "7f800000",
+      "double_product_bits": "495dfc11487ac700",
+      "native_final_lerp_bits": "7f800000",
+      "native_scalar_bits": "7f800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": 2875000,
+      "layer": 30,
+      "native_fade_z_bits": "7a6f5025",
+      "fade_z": 3.1064611835003224e+35,
+      "lower_xy_native_bits": "4a084dc2",
+      "upper_xy_native_bits": "49a23660",
+      "delta_bits": "c95cca48",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c889ccbf0af78d00",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": 2900000,
+      "layer": 30,
+      "native_fade_z_bits": "7e8e6920",
+      "fade_z": 9.464810780435576e+37,
+      "lower_xy_native_bits": "4ad5eafa",
+      "upper_xy_native_bits": "4a7e9451",
+      "delta_bits": "ca2d41a3",
+      "mirror_float_product_bits": "ff800000",
+      "double_product_bits": "c92818637f83d800",
+      "native_final_lerp_bits": "ff800000",
+      "native_scalar_bits": "ff800000",
+      "matches_final_z_multiply_only": true
+    }
+  ],
+  "controls": [
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": -2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": -2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": -2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": -2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": -2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be5c0328",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": -2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bd8786ac",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": -2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bed7f33c",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": -2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3c4c7660",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": 0,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bed7f33d",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": 0,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3ec9d86d",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": 2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bed7f33c",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": 2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bf0b53c8",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": 2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e52ee4c",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": 2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bd3f1f00",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": 2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": 2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": 2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": -4,
+      "z": 2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": -2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": -2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": -2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": -2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": -2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e81414a",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": -2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3efe3450",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": -2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bf0dbc31",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": -2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e7c92e8",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": 0,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bf0dbc31",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": 0,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3f0169f3",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": 2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bf0dbc31",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": 2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bd8808f3",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": 2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bda62880",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": 2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3d8971c5",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": 2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": 2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": 2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": 0,
+      "z": 2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": -2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": -2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": -2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": -2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": -2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bea3faf6",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": -2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e32a91a",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": -2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "beac9a01",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": -2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bd89c48c",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": 0,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "beac9a02",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": 0,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e8f334a",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": 2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "beac9a01",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": 2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bd00e042",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": 2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bf06bfec",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": 2825000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "fa220e87",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": 2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3d97f5fd",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": 2850000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "fe054951",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": 2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": 2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": 2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": -98765,
+      "x": 4,
+      "z": 2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": -2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": -2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": -2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": -2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": -2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bf181a82",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": -2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bc746e80",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": -2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3ed349b6",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": -2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "beb43159",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": 0,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3ed349b6",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": 0,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be96580f",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": 2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3ed349b6",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": 2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "beb5b8ba",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": 2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be576160",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": 2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3c35d110",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": 2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": 2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": 2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": -4,
+      "z": 2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": -2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": -2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": -2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": -2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": -2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bda61658",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": -2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3c84fde8",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": -2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bdf9b4f0",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": -2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3b4ed970",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": 0,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bdf9b4f0",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": 0,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bdf1a180",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": 2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bdf9b4f0",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": 2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e879149",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": 2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e7102cf",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": 2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e577b90",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": 2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": 2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": 2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": 0,
+      "z": 2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": -2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": -2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": -2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": -2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": -2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e22f5a5",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": -2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bed4009d",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": -2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e0d1f20",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": -2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e7232ab",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": 0,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e0d1f20",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": 0,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be013d38",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": 2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e0d1f20",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": 2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3f012b33",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": 2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bc006600",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": 2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bdb9b632",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": 2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": 2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": 2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 17,
+      "x": 4,
+      "z": 2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": -2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": -2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": -2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": -2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": -2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e00084b",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": -2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bcdd1505",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": -2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3ce99bc4",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": -2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be5f105c",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": 0,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3ce99be5",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": 0,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e62c126",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": 2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3ce99bc4",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": 2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3ef269fe",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": 2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bee78499",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": 2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bf2608ea",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": 2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": 2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": 2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": -4,
+      "z": 2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": -2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": -2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": -2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": -2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": -2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3eae2c14",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": -2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3eecab81",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": -2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bf1979aa",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": -2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be162383",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": 0,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bf1979aa",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": 0,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bd52ec58",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": 2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bf1979aa",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": 2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be8461cc",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": 2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3ef697c3",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": 2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3aa5dc19",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": 2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": 2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": 2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": 0,
+      "z": 2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": -2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": -2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": -2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": -2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": -2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bef5e50d",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": -2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bede9a06",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": -2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3f14caa9",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": -2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e3bfd9b",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": 0,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3f14caa8",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": 0,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bedc562e",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": 2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3f14caa9",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": 2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be0f3000",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": 2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bd43b9af",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": 2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3d3a4fb3",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": 2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": 2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": 2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "x": 4,
+      "z": 2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": -2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": -2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": -2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": -2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": -2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be236b48",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": -2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e9b64bc",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": -2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3ea556ef",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": -2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3ecdb316",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": 0,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3ea556f1",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": 0,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3f00e78d",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": 2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3ea556ef",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": 2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3ed420da",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": 2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bcf641ba",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": 2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bee5c893",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": 2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": 2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": 2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": -4,
+      "z": 2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": -2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": -2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": -2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": -2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": -2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bf122e40",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": -2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bed6c017",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": -2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bea4c784",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": -2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be451f82",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": 0,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bea4c784",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": 0,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e55d002",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": 2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bea4c784",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": 2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3d85a720",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": 2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bef9b4df",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": 2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3ecbabcd",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": 2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": 2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": 2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 0,
+      "z": 2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": -2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": -2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": -2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": -2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": -2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be8f4cbd",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": -2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "beb1ac5a",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": -2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bf089191",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": -2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bdb2bb0c",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": 0,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bf089191",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": 0,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e8ebc44",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": 2800000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "bf089191",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": 2800000,
+      "layer": 31,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3e508372",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": 2825000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "3eaba28e",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": 2850000,
+      "layer": 30,
+      "all_fades_finite": true,
+      "native_scalar_bits": "be707dda",
+      "first_nonfinite_lerp_stages": []
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": 2875000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": 2900000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": 2950000,
+      "layer": 30,
+      "all_fades_finite": false,
+      "native_scalar_bits": "ff800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    },
+    {
+      "seed": 9223372036854775807,
+      "x": 4,
+      "z": 2950000,
+      "layer": 31,
+      "all_fades_finite": false,
+      "native_scalar_bits": "7f800000",
+      "first_nonfinite_lerp_stages": [
+        "Z"
+      ]
+    }
+  ]
+}

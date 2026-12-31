@@ -1,0 +1,17 @@
+{
+  "runId": "seed42_overworld_native_posX_control",
+  "build": "26.3-pre-2",
+  "dimension": "minecraft:overworld",
+  "seed": 42,
+  "x": 2800000.5,
+  "y": 200.0,
+  "z": 0.5,
+  "yaw": 90.0,
+  "pitch": 20.0,
+  "distances": [16,24,32],
+  "warmupFrames": 120,
+  "measureFrames": 300,
+  "trialTimeoutSeconds": 300,
+  "cameraToleranceBlocks": 0.03,
+  "cameraToleranceDegrees": 0.5
+}

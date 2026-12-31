@@ -1,0 +1,70 @@
+{
+  "AxisLerpProbe.java": {
+    "sha256": "91131bad8154cbc786814ff74fa0d7b31c44459631d7df70e7e14d89aeb9b362",
+    "bytes": 8209
+  },
+  "COLD_RESTORE_RECEIPT.json": {
+    "sha256": "54f1501ad38e62a4734e9b8d81ee7ebc1a60ea23d11303682f66cb3573efea58",
+    "bytes": 321
+  },
+  "JaggedNoiseProbe.java": {
+    "sha256": "938367ee3b12809a9a58150a6fe45fc0e2d461c055e784e92904df25ba3b35a1",
+    "bytes": 6526
+  },
+  "NATIVE_LERP_AXIS_FALSIFICATION_RECEIPT.json": {
+    "sha256": "0729caa09c59923230da93a23dd9b9254cc5ff66d6f627ba4940f3093de89ce4",
+    "bytes": 301210
+  },
+  "OperandChainProbe.java": {
+    "sha256": "9e98c6d6af4bd09c392b55fda2b85843db462bb7cabf211210038141c3e39d0f",
+    "bytes": 4747
+  },
+  "PLAN.md": {
+    "sha256": "8a32a6575c70f9e9aebee725fc3263df6c0f72f9252207e354562401a0b1e399",
+    "bytes": 518
+  },
+  "README.md": {
+    "sha256": "ce27726a5625b7750fc0313265034cc571489f19fa6b91f470851695764f0ffe",
+    "bytes": 1775
+  },
+  "ROOT_AXIS_LERP_FALSIFICATION_RECHECK.json": {
+    "sha256": "d8bc74830ff5f9db2633d7e277b6614707daadfa37f59ee04c06728fbcbc145c",
+    "bytes": 97479
+  },
+  "forward.log": {
+    "sha256": "53fe2d95fb1bde84651d95f1daa4590e48ca39853589a477fbb1c6783955c36a",
+    "bytes": 853476
+  },
+  "reverse.log": {
+    "sha256": "745d333e098fbd02e709fe192b55675f13f86fe915f7754733bfd9c455866303",
+    "bytes": 853476
+  },
+  "root_axis_falsification_recheck.py": {
+    "sha256": "db24aa0bb094a99dbe8089fe139334d60cb6ef857dc282153bfa4fb4c65bb95e",
+    "bytes": 3997
+  },
+  "source_bytecode/GradientNoise$Gradient.selected.javap.txt": {
+    "sha256": "f77481c5e1e631427de48169b06b066d3381accfb2be98286be38f9e3dae135a",
+    "bytes": 503
+  },
+  "source_bytecode/GradientNoise.selected.javap.txt": {
+    "sha256": "8b01aa9e874ac4dbd874e753283ea070fd791aead378586d938ff21b814446b3",
+    "bytes": 1751
+  },
+  "source_bytecode/Mth.selected.javap.txt": {
+    "sha256": "d02ff38cecd348fa65fb333faff8ec8ef48504878f652bb76cb99fe38be173bc",
+    "bytes": 2001
+  },
+  "source_bytecode/PerlinNoise.selected.javap.txt": {
+    "sha256": "3d506d44316e94cf9ff057ee389dfd9f4d0afa3556043bd339e9cf837bf5135a",
+    "bytes": 7316
+  },
+  "source_bytecode/SOURCE_BYTECODE_RECEIPT.json": {
+    "sha256": "c5583aecff7d6337aa2f50b4bb163ef6708d7b2ebb6bd0da557e88a0eb635ea7",
+    "bytes": 1941
+  },
+  "verify_axis_lerp.py": {
+    "sha256": "6aac97556491a1ff4152003a1a68c90799dec321b3fce3bd54c48dfbee70a035",
+    "bytes": 8319
+  }
+}

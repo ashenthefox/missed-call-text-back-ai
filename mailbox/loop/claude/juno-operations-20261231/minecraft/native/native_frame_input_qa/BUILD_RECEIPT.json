@@ -1,0 +1,18 @@
+{
+  "scope": "Verified exact official client source/disassembly and compiled observer only; no launch, actual native input, presentation, FPS, capture, photon or remote latency measured.",
+  "exact_client_sha256": "f5ec060c533e6dd77bd906aac77aee9c0cb515f1b1da8304925765f65923824b",
+  "jar_sha256": "cc1126bcd0c6fce49e8b4f5b694ccf57e7db0534da6bb5723699712fadd8f27d",
+  "sources": {
+    "src/juno/frameqa/AcceptedMouseMixin.java": "f5d83abd7c47d9008f3648b03a7ae1c575f89b16e768b81dc4f8e153c34046d4",
+    "src/juno/frameqa/FrameInputObserver.java": "5878550d321a9c7d10dd4de4e8cb005d0802ef9300d70b0bc6fead0ff5be8ec4",
+    "src/juno/frameqa/PresentMixin.java": "8e06cab9bee6194dc32c38e9dd952e1fc668a9e1a9949fad438083bda77a8fff"
+  },
+  "checks": [
+    "native onMove active-window grabbed branch first accumulatedDY PUTFIELD; x/y absolute not recorded",
+    "renderFrame invokes exactly one native GpuSurface.present after GameRenderer.render and submit",
+    "Options range 2..32 (heap>=1e9 bytes), else2..16; default12",
+    "actual Camera.getFov public"
+  ],
+  "actual_native_run": false,
+  "auth_bypass": false
+}

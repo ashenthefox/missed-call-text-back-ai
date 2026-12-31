@@ -1,0 +1,13 @@
+{
+  "source_log_hashes": {
+    "modern_finite_fade_lerp_isolation": "68552ceae838a14c51e346c6ae0f1763dcb7a7e4c49c438a479f1964ad326e51",
+    "modern_lerp_heldout_extension": "018515cce573da0a960481868fc66f54d10f8f2d3cad49fdaaa0e15cf04fd275",
+    "modern_lerp_axis_falsification": "53fe2d95fb1bde84651d95f1daa4590e48ca39853589a477fbb1c6783955c36a"
+  },
+  "measurement_observations_including_repeat": 788,
+  "exact_repeated_layers": 12,
+  "unique_coordinate_seed_layer_rows": 776,
+  "distinct_seeds": 8,
+  "all_repeat_native_result_fields_match": true,
+  "scope": "Raw actual scalar result row identity only; no population representativeness or whole-world claim."
+}

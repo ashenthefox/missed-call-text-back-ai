@@ -1,0 +1,9 @@
+{
+  "scope": "source-only native observer and synthetic QA; no actual game launch or native capture",
+  "path": "RECOVERED_30DEC/ASHEN_NATIVE_FRAME_INPUT_QA_SOURCE_ADDON_30DEC.zip",
+  "bytes": 26265,
+  "sha256": "a862bf1f3a61fab53b8fd10b4701705daa5ca283aa41ed1708c022c9febeab70",
+  "members": 20,
+  "actual_native_runtime": false,
+  "synthetic_tests_passed": 16
+}

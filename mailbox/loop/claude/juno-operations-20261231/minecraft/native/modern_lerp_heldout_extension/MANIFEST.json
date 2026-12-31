@@ -1,0 +1,58 @@
+{
+  "HeldoutLerpProbe.java": {
+    "sha256": "17d08631be3507ed9bcd055ac2f53814a4961ab0bc3ae55c47b3d68a5cc773e7",
+    "bytes": 8084
+  },
+  "JaggedNoiseProbe.java": {
+    "sha256": "938367ee3b12809a9a58150a6fe45fc0e2d461c055e784e92904df25ba3b35a1",
+    "bytes": 6526
+  },
+  "NATIVE_HELDOUT_LERP_EXTENSION_RECEIPT.json": {
+    "sha256": "7a768405eb8d923df94cd6eeabfba59f67496c401b766be3ee4a599cfdd0425e",
+    "bytes": 99536
+  },
+  "OperandChainProbe.java": {
+    "sha256": "9e98c6d6af4bd09c392b55fda2b85843db462bb7cabf211210038141c3e39d0f",
+    "bytes": 4747
+  },
+  "PLAN.md": {
+    "sha256": "5e1d0aebdad28900932424de6a423097d25322166c405f6a7233b2ee9f91e351",
+    "bytes": 556
+  },
+  "README.md": {
+    "sha256": "7169a3dd70d60eddf16f0336441455e59499dc673adc568eb52e3646ee0429bb",
+    "bytes": 1406
+  },
+  "forward.log": {
+    "sha256": "018515cce573da0a960481868fc66f54d10f8f2d3cad49fdaaa0e15cf04fd275",
+    "bytes": 686211
+  },
+  "reverse.log": {
+    "sha256": "2bd23c63cc56c5bb562c043be2f9d1e77d2247d54bda8f8f7189e57faf782cdc",
+    "bytes": 686211
+  },
+  "source_bytecode/GradientNoise$Gradient.selected.javap.txt": {
+    "sha256": "f77481c5e1e631427de48169b06b066d3381accfb2be98286be38f9e3dae135a",
+    "bytes": 503
+  },
+  "source_bytecode/GradientNoise.selected.javap.txt": {
+    "sha256": "8b01aa9e874ac4dbd874e753283ea070fd791aead378586d938ff21b814446b3",
+    "bytes": 1751
+  },
+  "source_bytecode/Mth.selected.javap.txt": {
+    "sha256": "d02ff38cecd348fa65fb333faff8ec8ef48504878f652bb76cb99fe38be173bc",
+    "bytes": 2001
+  },
+  "source_bytecode/PerlinNoise.selected.javap.txt": {
+    "sha256": "3d506d44316e94cf9ff057ee389dfd9f4d0afa3556043bd339e9cf837bf5135a",
+    "bytes": 7316
+  },
+  "source_bytecode/SOURCE_BYTECODE_RECEIPT.json": {
+    "sha256": "c5583aecff7d6337aa2f50b4bb163ef6708d7b2ebb6bd0da557e88a0eb635ea7",
+    "bytes": 1941
+  },
+  "verify_heldout_lerp.py": {
+    "sha256": "78e10201ad416ed320b96e46654410eeb486207eca99e23ce59a8e0a79ce8822",
+    "bytes": 8693
+  }
+}
