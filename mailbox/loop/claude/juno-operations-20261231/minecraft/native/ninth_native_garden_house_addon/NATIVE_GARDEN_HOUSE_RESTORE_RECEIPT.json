@@ -1,0 +1,33 @@
+{
+  "world_archive": "RECOVERED_30DEC/ASHEN_NINTH_BETA_NATIVE_GARDEN_HOUSE_SAVE_30DEC.zip",
+  "bytes": 261419,
+  "sha256": "9e9d1e196ebbb0fa1a9214528a15fd96f04070dde25a6e1a16521fb463c0fe56",
+  "exact_members": {
+    "ASHEN_AUTHORED_BALANCE_GARDEN_HOUSE/level.dat": "72e554f044ed016bfb086bc06f367d4a21f8b68b158bab7d62abaccc9d8e224e",
+    "ASHEN_AUTHORED_BALANCE_GARDEN_HOUSE/level.dat_old": "78107eac475d96faa49c67d0e812b050fe7611aeef755901a6edbf621e78e890",
+    "ASHEN_AUTHORED_BALANCE_GARDEN_HOUSE/region/r.-1.-1.mcr": "8e18ddb39ee2248dbb1e184ee5289efef6f1b289c6bd0dcf48d436cd235e03ab",
+    "ASHEN_AUTHORED_BALANCE_GARDEN_HOUSE/region/r.-1.0.mcr": "10d4475c348bb89ce665d2ee362794b16b41de248c64f1139cd4ec52acd49399",
+    "ASHEN_AUTHORED_BALANCE_GARDEN_HOUSE/region/r.0.-1.mcr": "0b21f94885839fb5a710733ec961f14ea8245b8e01df479e8f4e312fd7b42202",
+    "ASHEN_AUTHORED_BALANCE_GARDEN_HOUSE/region/r.0.0.mcr": "747ac912d883d1e2bdb9bed15df385e65522c236617fc7ce6887ff0d86971f33",
+    "ASHEN_AUTHORED_BALANCE_GARDEN_HOUSE/session.lock": "ed71b129fe425d1f5000df180f2a8286fcdb916666645197ca9494fa6d314c68"
+  },
+  "original_archive": "RECOVERED_30DEC/ASHEN_NINTH_BETA_NATIVE_GARDEN_SAVE_30DEC.zip",
+  "original_archive_sha256": "4718ed8fc0923b7aa3f7eefccbd1a358af2f4a756e7037934ab1eec4aa1ed3fe",
+  "original_archive_members": {
+    "ASHEN_AUTHORED_BALANCE_GARDEN/level.dat": "78107eac475d96faa49c67d0e812b050fe7611aeef755901a6edbf621e78e890",
+    "ASHEN_AUTHORED_BALANCE_GARDEN/region/r.-1.-1.mcr": "8e18ddb39ee2248dbb1e184ee5289efef6f1b289c6bd0dcf48d436cd235e03ab",
+    "ASHEN_AUTHORED_BALANCE_GARDEN/region/r.-1.0.mcr": "28b278476c25230517dd27f6ccf7262c343377e4feea35db820edd5c7ac603bc",
+    "ASHEN_AUTHORED_BALANCE_GARDEN/region/r.0.-1.mcr": "0b21f94885839fb5a710733ec961f14ea8245b8e01df479e8f4e312fd7b42202",
+    "ASHEN_AUTHORED_BALANCE_GARDEN/region/r.0.0.mcr": "65000cd479de5399844748040df25af8acf45ae4407330d712f855ce55da4d72",
+    "ASHEN_AUTHORED_BALANCE_GARDEN/session.lock": "64dae33b3a68e487e6f82ba725493ba7a5fc621c70a53f9654ed4b9f02ef4807"
+  },
+  "cold_native_readback_identical": true,
+  "cold_independent_receipt_identical": true,
+  "frozen_original_and_new_files_unchanged": true,
+  "native_official_client_sha256": "af1fa04b8006d3ef78c7e24f8de4aa56f439a74d7f314827529062d5bab6db4c",
+  "native_read_log_sha256": "129b6278708b4ac12da342e9348aa711d6da7b189d42458fe371145197a032d7",
+  "primary_receipt_sha256": "d01c7155d7537db567915d0f859f0ab2341eba3b77ecaad9daf24b9a459e8e41",
+  "original_garden_receipt_sha256": "4ba75c6ad67cb97f7fe8a6f9ede1efd135221b99ffb6585094d7aa1fca5cba23",
+  "original_capture_map_sha256": "83629252ea8443f7c7048db32e2fc1d21ad1d812cb80f748cd01c656988a171b",
+  "original_script_sha256": "80f17434cefe6d449909effd3f4fbf35207d8a55bd14df0483d07f69ab2f0d34"
+}

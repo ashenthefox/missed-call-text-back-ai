@@ -1,0 +1,1976 @@
+{
+  "scope": "AUTHORED_FICTION_FIXTURE. Actual native Beta1.7.3 source cover/light and distant wool indicator ID35 metadata, actual matched manual stock local grass callbacks, explicit fictional cross-plot controller reads selected source shade and writes indicator only. No stock remote connection, natural timing, consciousness, player, world save, client or gameplay. Explicit source changes and controller callbacks are diagnostic staged inputs.",
+  "prior_stock_receipt_sha256": "308cd78035740158bad986c517ff2f132a936a2b239cba4ca03afe262a5c894f",
+  "source_sha256": "7a4207d5ab8324911702e15aeb8e6067fdf684628e324307a85c0554b573dc86",
+  "verifier_sha256": "747098d55fe31fc5fa27cb657f78ff39e2c8db62156b7c49f11c8a8c3da51cb5",
+  "native_logs": {
+    "seed42.log": "70ecded84cab174e1226a1053255c8efb64ffad08121f5e1b822babac15d8b15",
+    "seed1337.log": "aa9242d20f6c687ac56496ec35008ebfb4d5a1b1710ea7be67a9e5f13218c35a"
+  },
+  "source_display_distance_blocks": 32,
+  "summary": {
+    "seeds": 2,
+    "native_readback_rows": 66,
+    "actual_matched_local_manual_stock_callbacks_total": 20,
+    "explicit_authored_cross_plot_transitions_total": 4,
+    "rejected_unmarked_unrelated_duplicate_or_unchanged_events_total": 14,
+    "each_local_grass_target_equal_after_paired_ticks": true,
+    "each_distant_display_light_15": true,
+    "untouched_matched_display_stays_meta5": true,
+    "marked_shade_then_no_callback_unchanged_before_explicit_transition": true,
+    "marked_reversal_wait_unchanged_then_explicit_return": true,
+    "normalized_trace_identical_across_seeds": true
+  },
+  "trials": [
+    {
+      "seed": 42,
+      "explicit_local_stock_callbacks_each_display": 5,
+      "authored_transitions": 2,
+      "before_authored_callback_and_expected_native_return": [
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          5,
+          7,
+          5
+        ]
+      ],
+      "events": [
+        {
+          "event": "initial_no_change",
+          "reason": "unchanged_marked_state",
+          "logical_tick": 1,
+          "native_display": 5,
+          "native_witness": 5
+        },
+        {
+          "event": "unmarked_shade",
+          "reason": "unmarked_plot_or_unrelated_action",
+          "logical_tick": 2,
+          "native_display": 5,
+          "native_witness": 5
+        },
+        {
+          "event": "unrelated",
+          "reason": "unmarked_plot_or_unrelated_action",
+          "logical_tick": 2,
+          "native_display": 5,
+          "native_witness": 5
+        },
+        {
+          "event": "event1",
+          "reason": "marked_native_shade_changed",
+          "logical_tick": 3,
+          "native_display": 7,
+          "native_witness": 5
+        },
+        {
+          "event": "event1",
+          "reason": "duplicate_event",
+          "logical_tick": 3,
+          "native_display": 7,
+          "native_witness": 5
+        },
+        {
+          "event": "distinct_same_state",
+          "reason": "unchanged_marked_state",
+          "logical_tick": 3,
+          "native_display": 7,
+          "native_witness": 5
+        },
+        {
+          "event": "unmarked_open",
+          "reason": "unmarked_plot_or_unrelated_action",
+          "logical_tick": 4,
+          "native_display": 7,
+          "native_witness": 5
+        },
+        {
+          "event": "event2",
+          "reason": "marked_native_shade_changed",
+          "logical_tick": 5,
+          "native_display": 5,
+          "native_witness": 5
+        },
+        {
+          "event": "event2",
+          "reason": "duplicate_event",
+          "logical_tick": 5,
+          "native_display": 5,
+          "native_witness": 5
+        }
+      ]
+    },
+    {
+      "seed": 1337,
+      "explicit_local_stock_callbacks_each_display": 5,
+      "authored_transitions": 2,
+      "before_authored_callback_and_expected_native_return": [
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          5,
+          7,
+          5
+        ]
+      ],
+      "events": [
+        {
+          "event": "initial_no_change",
+          "reason": "unchanged_marked_state",
+          "logical_tick": 1,
+          "native_display": 5,
+          "native_witness": 5
+        },
+        {
+          "event": "unmarked_shade",
+          "reason": "unmarked_plot_or_unrelated_action",
+          "logical_tick": 2,
+          "native_display": 5,
+          "native_witness": 5
+        },
+        {
+          "event": "unrelated",
+          "reason": "unmarked_plot_or_unrelated_action",
+          "logical_tick": 2,
+          "native_display": 5,
+          "native_witness": 5
+        },
+        {
+          "event": "event1",
+          "reason": "marked_native_shade_changed",
+          "logical_tick": 3,
+          "native_display": 7,
+          "native_witness": 5
+        },
+        {
+          "event": "event1",
+          "reason": "duplicate_event",
+          "logical_tick": 3,
+          "native_display": 7,
+          "native_witness": 5
+        },
+        {
+          "event": "distinct_same_state",
+          "reason": "unchanged_marked_state",
+          "logical_tick": 3,
+          "native_display": 7,
+          "native_witness": 5
+        },
+        {
+          "event": "unmarked_open",
+          "reason": "unmarked_plot_or_unrelated_action",
+          "logical_tick": 4,
+          "native_display": 7,
+          "native_witness": 5
+        },
+        {
+          "event": "event2",
+          "reason": "marked_native_shade_changed",
+          "logical_tick": 5,
+          "native_display": 5,
+          "native_witness": 5
+        },
+        {
+          "event": "event2",
+          "reason": "duplicate_event",
+          "logical_tick": 5,
+          "native_display": 5,
+          "native_witness": 5
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "seed": 42,
+      "sequence": 0,
+      "logical_tick": 0,
+      "actual_world_clock": 1000,
+      "phase": "STOCK_MATCHED_PLOTS_AND_AUTHORED_INITIAL_STATE",
+      "event": "-",
+      "zone": 0,
+      "reason": "setup",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        3,
+        3
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 42,
+      "sequence": 1,
+      "logical_tick": 1,
+      "actual_world_clock": 1001,
+      "phase": "PAIRED_MANUAL_LOCAL_STOCK_GRASS_CALLBACKS",
+      "event": "-",
+      "zone": 0,
+      "reason": "no_authored_callback",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 42,
+      "sequence": 2,
+      "logical_tick": 1,
+      "actual_world_clock": 1001,
+      "phase": "PREDICTION_BEFORE_AUTHORED_CALLBACK",
+      "event": "initial_no_change",
+      "zone": 1,
+      "reason": "unchanged_marked_state",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 42,
+      "sequence": 3,
+      "logical_tick": 1,
+      "actual_world_clock": 1001,
+      "phase": "OBSERVED_NATIVE_PLOT_READBACK",
+      "event": "initial_no_change",
+      "zone": 1,
+      "reason": "unchanged_marked_state",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 42,
+      "sequence": 4,
+      "logical_tick": 1,
+      "actual_world_clock": 1001,
+      "phase": "DIAGNOSTIC_NATIVE_SOURCE_MARKER_CHANGED",
+      "event": "-",
+      "zone": 2,
+      "reason": "shade",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 42,
+      "sequence": 5,
+      "logical_tick": 2,
+      "actual_world_clock": 1002,
+      "phase": "PAIRED_MANUAL_LOCAL_STOCK_GRASS_CALLBACKS",
+      "event": "-",
+      "zone": 0,
+      "reason": "no_authored_callback",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 42,
+      "sequence": 6,
+      "logical_tick": 2,
+      "actual_world_clock": 1002,
+      "phase": "PREDICTION_BEFORE_AUTHORED_CALLBACK",
+      "event": "unmarked_shade",
+      "zone": 2,
+      "reason": "unmarked_plot_or_unrelated_action",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 42,
+      "sequence": 7,
+      "logical_tick": 2,
+      "actual_world_clock": 1002,
+      "phase": "OBSERVED_NATIVE_PLOT_READBACK",
+      "event": "unmarked_shade",
+      "zone": 2,
+      "reason": "unmarked_plot_or_unrelated_action",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 42,
+      "sequence": 8,
+      "logical_tick": 2,
+      "actual_world_clock": 1002,
+      "phase": "PREDICTION_BEFORE_AUTHORED_CALLBACK",
+      "event": "unrelated",
+      "zone": 0,
+      "reason": "unmarked_plot_or_unrelated_action",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 42,
+      "sequence": 9,
+      "logical_tick": 2,
+      "actual_world_clock": 1002,
+      "phase": "OBSERVED_NATIVE_PLOT_READBACK",
+      "event": "unrelated",
+      "zone": 0,
+      "reason": "unmarked_plot_or_unrelated_action",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 42,
+      "sequence": 10,
+      "logical_tick": 2,
+      "actual_world_clock": 1002,
+      "phase": "DIAGNOSTIC_NATIVE_SOURCE_MARKER_CHANGED",
+      "event": "-",
+      "zone": 1,
+      "reason": "shade",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 42,
+      "sequence": 11,
+      "logical_tick": 3,
+      "actual_world_clock": 1003,
+      "phase": "PAIRED_MANUAL_LOCAL_STOCK_GRASS_CALLBACKS",
+      "event": "-",
+      "zone": 0,
+      "reason": "no_authored_callback",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 42,
+      "sequence": 12,
+      "logical_tick": 3,
+      "actual_world_clock": 1003,
+      "phase": "VIEW_ONLY_READBACK",
+      "event": "-",
+      "zone": 0,
+      "reason": "no_authored_callback",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 42,
+      "sequence": 13,
+      "logical_tick": 3,
+      "actual_world_clock": 1003,
+      "phase": "PREDICTION_BEFORE_AUTHORED_CALLBACK",
+      "event": "event1",
+      "zone": 1,
+      "reason": "marked_native_shade_changed",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 42,
+      "sequence": 14,
+      "logical_tick": 3,
+      "actual_world_clock": 1003,
+      "phase": "AUTHORED_EXPLICIT_NATIVE_DISPLAY_WRITE",
+      "event": "event1",
+      "zone": 1,
+      "reason": "marked_native_shade_changed",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 42,
+      "sequence": 15,
+      "logical_tick": 3,
+      "actual_world_clock": 1003,
+      "phase": "OBSERVED_NATIVE_PLOT_READBACK",
+      "event": "event1",
+      "zone": 1,
+      "reason": "marked_native_shade_changed",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 42,
+      "sequence": 16,
+      "logical_tick": 3,
+      "actual_world_clock": 1003,
+      "phase": "PREDICTION_BEFORE_AUTHORED_CALLBACK",
+      "event": "event1",
+      "zone": 1,
+      "reason": "duplicate_event",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 42,
+      "sequence": 17,
+      "logical_tick": 3,
+      "actual_world_clock": 1003,
+      "phase": "OBSERVED_NATIVE_PLOT_READBACK",
+      "event": "event1",
+      "zone": 1,
+      "reason": "duplicate_event",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 42,
+      "sequence": 18,
+      "logical_tick": 3,
+      "actual_world_clock": 1003,
+      "phase": "PREDICTION_BEFORE_AUTHORED_CALLBACK",
+      "event": "distinct_same_state",
+      "zone": 1,
+      "reason": "unchanged_marked_state",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 42,
+      "sequence": 19,
+      "logical_tick": 3,
+      "actual_world_clock": 1003,
+      "phase": "OBSERVED_NATIVE_PLOT_READBACK",
+      "event": "distinct_same_state",
+      "zone": 1,
+      "reason": "unchanged_marked_state",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 42,
+      "sequence": 20,
+      "logical_tick": 3,
+      "actual_world_clock": 1003,
+      "phase": "DIAGNOSTIC_NATIVE_SOURCE_MARKER_CHANGED",
+      "event": "-",
+      "zone": 2,
+      "reason": "open",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 42,
+      "sequence": 21,
+      "logical_tick": 4,
+      "actual_world_clock": 1004,
+      "phase": "PAIRED_MANUAL_LOCAL_STOCK_GRASS_CALLBACKS",
+      "event": "-",
+      "zone": 0,
+      "reason": "no_authored_callback",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 42,
+      "sequence": 22,
+      "logical_tick": 4,
+      "actual_world_clock": 1004,
+      "phase": "PREDICTION_BEFORE_AUTHORED_CALLBACK",
+      "event": "unmarked_open",
+      "zone": 2,
+      "reason": "unmarked_plot_or_unrelated_action",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 42,
+      "sequence": 23,
+      "logical_tick": 4,
+      "actual_world_clock": 1004,
+      "phase": "OBSERVED_NATIVE_PLOT_READBACK",
+      "event": "unmarked_open",
+      "zone": 2,
+      "reason": "unmarked_plot_or_unrelated_action",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 42,
+      "sequence": 24,
+      "logical_tick": 4,
+      "actual_world_clock": 1004,
+      "phase": "DIAGNOSTIC_NATIVE_SOURCE_MARKER_CHANGED",
+      "event": "-",
+      "zone": 1,
+      "reason": "open",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 42,
+      "sequence": 25,
+      "logical_tick": 5,
+      "actual_world_clock": 1005,
+      "phase": "PAIRED_MANUAL_LOCAL_STOCK_GRASS_CALLBACKS",
+      "event": "-",
+      "zone": 0,
+      "reason": "no_authored_callback",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 42,
+      "sequence": 26,
+      "logical_tick": 5,
+      "actual_world_clock": 1005,
+      "phase": "VIEW_ONLY_READBACK",
+      "event": "-",
+      "zone": 0,
+      "reason": "no_authored_callback",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 42,
+      "sequence": 27,
+      "logical_tick": 5,
+      "actual_world_clock": 1005,
+      "phase": "PREDICTION_BEFORE_AUTHORED_CALLBACK",
+      "event": "event2",
+      "zone": 1,
+      "reason": "marked_native_shade_changed",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 42,
+      "sequence": 28,
+      "logical_tick": 5,
+      "actual_world_clock": 1005,
+      "phase": "AUTHORED_EXPLICIT_NATIVE_DISPLAY_WRITE",
+      "event": "event2",
+      "zone": 1,
+      "reason": "marked_native_shade_changed",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 2,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 42,
+      "sequence": 29,
+      "logical_tick": 5,
+      "actual_world_clock": 1005,
+      "phase": "OBSERVED_NATIVE_PLOT_READBACK",
+      "event": "event2",
+      "zone": 1,
+      "reason": "marked_native_shade_changed",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 2,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 42,
+      "sequence": 30,
+      "logical_tick": 5,
+      "actual_world_clock": 1005,
+      "phase": "PREDICTION_BEFORE_AUTHORED_CALLBACK",
+      "event": "event2",
+      "zone": 1,
+      "reason": "duplicate_event",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 2,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 42,
+      "sequence": 31,
+      "logical_tick": 5,
+      "actual_world_clock": 1005,
+      "phase": "OBSERVED_NATIVE_PLOT_READBACK",
+      "event": "event2",
+      "zone": 1,
+      "reason": "duplicate_event",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 2,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 42,
+      "sequence": 32,
+      "logical_tick": 5,
+      "actual_world_clock": 1005,
+      "phase": "FIXTURE_COMPLETE",
+      "event": "-",
+      "zone": 0,
+      "reason": "complete",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 2,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 1337,
+      "sequence": 0,
+      "logical_tick": 0,
+      "actual_world_clock": 1000,
+      "phase": "STOCK_MATCHED_PLOTS_AND_AUTHORED_INITIAL_STATE",
+      "event": "-",
+      "zone": 0,
+      "reason": "setup",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        3,
+        3
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 1337,
+      "sequence": 1,
+      "logical_tick": 1,
+      "actual_world_clock": 1001,
+      "phase": "PAIRED_MANUAL_LOCAL_STOCK_GRASS_CALLBACKS",
+      "event": "-",
+      "zone": 0,
+      "reason": "no_authored_callback",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 1337,
+      "sequence": 2,
+      "logical_tick": 1,
+      "actual_world_clock": 1001,
+      "phase": "PREDICTION_BEFORE_AUTHORED_CALLBACK",
+      "event": "initial_no_change",
+      "zone": 1,
+      "reason": "unchanged_marked_state",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 1337,
+      "sequence": 3,
+      "logical_tick": 1,
+      "actual_world_clock": 1001,
+      "phase": "OBSERVED_NATIVE_PLOT_READBACK",
+      "event": "initial_no_change",
+      "zone": 1,
+      "reason": "unchanged_marked_state",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 1337,
+      "sequence": 4,
+      "logical_tick": 1,
+      "actual_world_clock": 1001,
+      "phase": "DIAGNOSTIC_NATIVE_SOURCE_MARKER_CHANGED",
+      "event": "-",
+      "zone": 2,
+      "reason": "shade",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 1337,
+      "sequence": 5,
+      "logical_tick": 2,
+      "actual_world_clock": 1002,
+      "phase": "PAIRED_MANUAL_LOCAL_STOCK_GRASS_CALLBACKS",
+      "event": "-",
+      "zone": 0,
+      "reason": "no_authored_callback",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 1337,
+      "sequence": 6,
+      "logical_tick": 2,
+      "actual_world_clock": 1002,
+      "phase": "PREDICTION_BEFORE_AUTHORED_CALLBACK",
+      "event": "unmarked_shade",
+      "zone": 2,
+      "reason": "unmarked_plot_or_unrelated_action",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 1337,
+      "sequence": 7,
+      "logical_tick": 2,
+      "actual_world_clock": 1002,
+      "phase": "OBSERVED_NATIVE_PLOT_READBACK",
+      "event": "unmarked_shade",
+      "zone": 2,
+      "reason": "unmarked_plot_or_unrelated_action",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 1337,
+      "sequence": 8,
+      "logical_tick": 2,
+      "actual_world_clock": 1002,
+      "phase": "PREDICTION_BEFORE_AUTHORED_CALLBACK",
+      "event": "unrelated",
+      "zone": 0,
+      "reason": "unmarked_plot_or_unrelated_action",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 1337,
+      "sequence": 9,
+      "logical_tick": 2,
+      "actual_world_clock": 1002,
+      "phase": "OBSERVED_NATIVE_PLOT_READBACK",
+      "event": "unrelated",
+      "zone": 0,
+      "reason": "unmarked_plot_or_unrelated_action",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 1337,
+      "sequence": 10,
+      "logical_tick": 2,
+      "actual_world_clock": 1002,
+      "phase": "DIAGNOSTIC_NATIVE_SOURCE_MARKER_CHANGED",
+      "event": "-",
+      "zone": 1,
+      "reason": "shade",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 1337,
+      "sequence": 11,
+      "logical_tick": 3,
+      "actual_world_clock": 1003,
+      "phase": "PAIRED_MANUAL_LOCAL_STOCK_GRASS_CALLBACKS",
+      "event": "-",
+      "zone": 0,
+      "reason": "no_authored_callback",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 1337,
+      "sequence": 12,
+      "logical_tick": 3,
+      "actual_world_clock": 1003,
+      "phase": "VIEW_ONLY_READBACK",
+      "event": "-",
+      "zone": 0,
+      "reason": "no_authored_callback",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 1337,
+      "sequence": 13,
+      "logical_tick": 3,
+      "actual_world_clock": 1003,
+      "phase": "PREDICTION_BEFORE_AUTHORED_CALLBACK",
+      "event": "event1",
+      "zone": 1,
+      "reason": "marked_native_shade_changed",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 0,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 1337,
+      "sequence": 14,
+      "logical_tick": 3,
+      "actual_world_clock": 1003,
+      "phase": "AUTHORED_EXPLICIT_NATIVE_DISPLAY_WRITE",
+      "event": "event1",
+      "zone": 1,
+      "reason": "marked_native_shade_changed",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 1337,
+      "sequence": 15,
+      "logical_tick": 3,
+      "actual_world_clock": 1003,
+      "phase": "OBSERVED_NATIVE_PLOT_READBACK",
+      "event": "event1",
+      "zone": 1,
+      "reason": "marked_native_shade_changed",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 1337,
+      "sequence": 16,
+      "logical_tick": 3,
+      "actual_world_clock": 1003,
+      "phase": "PREDICTION_BEFORE_AUTHORED_CALLBACK",
+      "event": "event1",
+      "zone": 1,
+      "reason": "duplicate_event",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 1337,
+      "sequence": 17,
+      "logical_tick": 3,
+      "actual_world_clock": 1003,
+      "phase": "OBSERVED_NATIVE_PLOT_READBACK",
+      "event": "event1",
+      "zone": 1,
+      "reason": "duplicate_event",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 1337,
+      "sequence": 18,
+      "logical_tick": 3,
+      "actual_world_clock": 1003,
+      "phase": "PREDICTION_BEFORE_AUTHORED_CALLBACK",
+      "event": "distinct_same_state",
+      "zone": 1,
+      "reason": "unchanged_marked_state",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 1337,
+      "sequence": 19,
+      "logical_tick": 3,
+      "actual_world_clock": 1003,
+      "phase": "OBSERVED_NATIVE_PLOT_READBACK",
+      "event": "distinct_same_state",
+      "zone": 1,
+      "reason": "unchanged_marked_state",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 1,
+      "unmarked_native_light": 0,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 1337,
+      "sequence": 20,
+      "logical_tick": 3,
+      "actual_world_clock": 1003,
+      "phase": "DIAGNOSTIC_NATIVE_SOURCE_MARKER_CHANGED",
+      "event": "-",
+      "zone": 2,
+      "reason": "open",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 1337,
+      "sequence": 21,
+      "logical_tick": 4,
+      "actual_world_clock": 1004,
+      "phase": "PAIRED_MANUAL_LOCAL_STOCK_GRASS_CALLBACKS",
+      "event": "-",
+      "zone": 0,
+      "reason": "no_authored_callback",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 1337,
+      "sequence": 22,
+      "logical_tick": 4,
+      "actual_world_clock": 1004,
+      "phase": "PREDICTION_BEFORE_AUTHORED_CALLBACK",
+      "event": "unmarked_open",
+      "zone": 2,
+      "reason": "unmarked_plot_or_unrelated_action",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 1337,
+      "sequence": 23,
+      "logical_tick": 4,
+      "actual_world_clock": 1004,
+      "phase": "OBSERVED_NATIVE_PLOT_READBACK",
+      "event": "unmarked_open",
+      "zone": 2,
+      "reason": "unmarked_plot_or_unrelated_action",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 1,
+      "marked_native_light": 0,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 1337,
+      "sequence": 24,
+      "logical_tick": 4,
+      "actual_world_clock": 1004,
+      "phase": "DIAGNOSTIC_NATIVE_SOURCE_MARKER_CHANGED",
+      "event": "-",
+      "zone": 1,
+      "reason": "open",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 1337,
+      "sequence": 25,
+      "logical_tick": 5,
+      "actual_world_clock": 1005,
+      "phase": "PAIRED_MANUAL_LOCAL_STOCK_GRASS_CALLBACKS",
+      "event": "-",
+      "zone": 0,
+      "reason": "no_authored_callback",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 1337,
+      "sequence": 26,
+      "logical_tick": 5,
+      "actual_world_clock": 1005,
+      "phase": "VIEW_ONLY_READBACK",
+      "event": "-",
+      "zone": 0,
+      "reason": "no_authored_callback",
+      "predicted_display": 7,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 1337,
+      "sequence": 27,
+      "logical_tick": 5,
+      "actual_world_clock": 1005,
+      "phase": "PREDICTION_BEFORE_AUTHORED_CALLBACK",
+      "event": "event2",
+      "zone": 1,
+      "reason": "marked_native_shade_changed",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 1,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 7,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": true
+    },
+    {
+      "seed": 1337,
+      "sequence": 28,
+      "logical_tick": 5,
+      "actual_world_clock": 1005,
+      "phase": "AUTHORED_EXPLICIT_NATIVE_DISPLAY_WRITE",
+      "event": "event2",
+      "zone": 1,
+      "reason": "marked_native_shade_changed",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 2,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 1337,
+      "sequence": 29,
+      "logical_tick": 5,
+      "actual_world_clock": 1005,
+      "phase": "OBSERVED_NATIVE_PLOT_READBACK",
+      "event": "event2",
+      "zone": 1,
+      "reason": "marked_native_shade_changed",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 2,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 1337,
+      "sequence": 30,
+      "logical_tick": 5,
+      "actual_world_clock": 1005,
+      "phase": "PREDICTION_BEFORE_AUTHORED_CALLBACK",
+      "event": "event2",
+      "zone": 1,
+      "reason": "duplicate_event",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 2,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 1337,
+      "sequence": 31,
+      "logical_tick": 5,
+      "actual_world_clock": 1005,
+      "phase": "OBSERVED_NATIVE_PLOT_READBACK",
+      "event": "event2",
+      "zone": 1,
+      "reason": "duplicate_event",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 2,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    },
+    {
+      "seed": 1337,
+      "sequence": 32,
+      "logical_tick": 5,
+      "actual_world_clock": 1005,
+      "phase": "FIXTURE_COMPLETE",
+      "event": "-",
+      "zone": 0,
+      "reason": "complete",
+      "predicted_display": 5,
+      "explicit_authored_transitions": 2,
+      "marked_native_cover": 0,
+      "marked_native_light": 15,
+      "unmarked_native_cover": 0,
+      "unmarked_native_light": 15,
+      "native_paired_display_meta": 5,
+      "native_witness_display_meta": 5,
+      "native_display_lights": [
+        15,
+        15
+      ],
+      "native_local_stock_grass_targets": [
+        2,
+        2
+      ],
+      "authored_accepted_shade": false
+    }
+  ],
+  "actual_gameplay_verified": false,
+  "world_consciousness_verified": false
+}
