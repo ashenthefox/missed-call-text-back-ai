@@ -1,0 +1,24 @@
+{
+  "slate_sha256": "b92a8581c0f029f222923ff6daa121ec41083b9139824c023b13748be5231b56",
+  "catalogue_sha256": "f2bc6a02c0681247950fd4dd81b4baae2bd0af9987405e229d6ff57b9be141aa",
+  "owner_titles": 13,
+  "base_stock_worlds": 13,
+  "optional_working_copy_worlds": 4,
+  "actual_client_films": 0,
+  "release": "HOLD",
+  "negative_tests_rejected": [
+    "wrong_parent",
+    "replace_old_variant",
+    "wrong_title",
+    "fake_client",
+    "fake_film",
+    "wrong_archive_sha",
+    "wrong_native_crc",
+    "wrong_map_sha",
+    "wrong_count",
+    "publish",
+    "wrong_order",
+    "extra_base"
+  ],
+  "scope": "Read-only archive byte/CRC/source and lineage integrity; overlapping variants not separate unique terrain or actual gameplay."
+}

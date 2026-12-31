@@ -1,0 +1,28 @@
+{
+  "slate_sha256": "0340da55e3904aacbbf60201a580bb8d96043799ec7366039cfb79779421ff61",
+  "catalogue_sha256": "008ad62a3ced2be53f2fc7c2794d9b4938abd181590c2f22a0c1e07618c0b468",
+  "original_base_worlds": 13,
+  "additional_historical_base_worlds": 1,
+  "current_base_worlds": 14,
+  "owner_titles_with_base_worlds": 9,
+  "optional_overlapping_worlds": 5,
+  "actual_client_films": 0,
+  "release": "HOLD",
+  "negative_tests_rejected": [
+    "wrong_parent",
+    "replace_original",
+    "remove_variant",
+    "misclassified_as_variant",
+    "wrong_title",
+    "fake_client",
+    "fake_player",
+    "fake_modern_scope",
+    "wrong_map",
+    "wrong_archive",
+    "wrong_receipt",
+    "count_overlap_as_base",
+    "fake_voice",
+    "publish"
+  ],
+  "scope": "Read-only additive source identity, preserved previous catalogue and exact new historical saved files. No modern actor or actual film."
+}

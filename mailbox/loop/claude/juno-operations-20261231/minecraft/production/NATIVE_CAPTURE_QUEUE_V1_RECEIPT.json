@@ -1,0 +1,28 @@
+{
+  "queue_sha256": "5c1693a8fec17b23ab935c4a4ed6fa786077f248e7cf856ead9e23ec3fe7a7ec",
+  "native_jobs": 12,
+  "captures_verified": 0,
+  "source_ledgers": {
+    "V11": {
+      "path": "11_SHOT_AND_MEDIA_LEDGER_V11_CANDIDATE.json",
+      "sha256": "376a2239fac509b537d86d37c0c4a48ac962556f9c723f0bb19e4acf27101a8d"
+    },
+    "V12": {
+      "path": "11_SHOT_AND_MEDIA_LEDGER_V12_CANDIDATE.json",
+      "sha256": "f50455da1258624a75e46432365c55c4843cb3b8c889bde17bc9f40fec40ea29"
+    }
+  },
+  "negative_tests": {
+    "fake_client": "rejected",
+    "fake_receipt": "rejected",
+    "publication": "rejected",
+    "wrong_version": "rejected",
+    "wrong_window": "rejected",
+    "dependency_change": "rejected",
+    "duplicate": "rejected",
+    "ledger_hash": "rejected",
+    "fake_complete": "rejected",
+    "launch_permission": "rejected"
+  },
+  "scope": "Private handoff planning; no native capture, no settings changes, no renderer/FPS or upload claim. This queue does not grant any authorization."
+}

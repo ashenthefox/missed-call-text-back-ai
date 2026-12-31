@@ -1,0 +1,9 @@
+{
+  "source_slate_sha256": "b92a8581c0f029f222923ff6daa121ec41083b9139824c023b13748be5231b56",
+  "director_plan_sha256": "43d5881e6c98ca510a057515fa67713493f727553c955b954f12c5d33d9a719e",
+  "exact_titles": 13,
+  "distinct_viewer_state_and_falsification_rows": 13,
+  "actual_accepted_films": 0,
+  "release": "HOLD",
+  "scope": "Exact title order and structural presence only, no evaluation of actual narrative quality or filmed proof."
+}

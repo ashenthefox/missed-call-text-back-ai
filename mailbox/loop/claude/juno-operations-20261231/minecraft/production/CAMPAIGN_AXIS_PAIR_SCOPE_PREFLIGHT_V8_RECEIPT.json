@@ -1,0 +1,31 @@
+{
+  "slate_sha256": "aff62d3d329da6b98917d29b51a076d3c5b60e539647c6ccb9602ec85b9c1df4",
+  "catalogue_sha256": "748cfbcbb30f5b1ca4219e4201cc2ef0354145d552f05a5a737718042a57221b",
+  "base_worlds": 14,
+  "optional_archive_count": 6,
+  "optional_overlapping_worlds": 7,
+  "additional_optional_pair_worlds": 2,
+  "same_native_seed": 20261230,
+  "native_biome_confound_disclosed": true,
+  "actual_client_films": 0,
+  "release": "HOLD",
+  "negative_tests_rejected": [
+    "wrong_parent",
+    "change_base",
+    "remove_prior_variant",
+    "missing_axis",
+    "wrong_title",
+    "fake_client",
+    "hide_inert_metadata",
+    "fake_actual_player",
+    "hide_biome_confound",
+    "wrong_archive",
+    "wrong_map",
+    "wrong_files",
+    "count_as_one_world",
+    "fake_film",
+    "replace_original_first_world",
+    "publish"
+  ],
+  "scope": "Read-only exact optional axis pair source checks; no default replacement, actual player/client, view, FPS or publication."
+}

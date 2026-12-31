@@ -1,0 +1,27 @@
+{
+  "source_anchor": "wL29zuHt4CU 12:19\u201313:27 caption-only",
+  "illustrative_only": true,
+  "square_ring_arithmetic": [
+    {
+      "outer_half_width": 30000000,
+      "inner_half_width": 12000000,
+      "outer_idealized_area": 3600000000000000,
+      "inner_idealized_area": 576000000000000,
+      "difference": 3024000000000000,
+      "percentage_exact_fraction": "84",
+      "percentage": 84.0
+    },
+    {
+      "outer_half_width": 30000000,
+      "inner_half_width": 12550821,
+      "outer_idealized_area": 3600000000000000,
+      "inner_idealized_area": 630092431096164,
+      "difference": 2969907568903836,
+      "percentage_exact_fraction": "82497432469551/1000000000000",
+      "percentage": 82.497432469551
+    }
+  ],
+  "stock_lookup_domain_slots": 524288008192000000,
+  "lookup_not_solid_or_traversal": true,
+  "note_sha256": "f4c9369c395d726eeb5f0d9b5da4481ee6e62c72459947832484fb51b5bf520f"
+}

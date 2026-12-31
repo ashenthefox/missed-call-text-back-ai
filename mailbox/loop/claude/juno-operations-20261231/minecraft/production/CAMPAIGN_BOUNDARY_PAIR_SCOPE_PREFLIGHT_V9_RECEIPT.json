@@ -1,0 +1,31 @@
+{
+  "slate_sha256": "284c4b71e673aafbbd654fedadc6bacb0dd12a81d109ac5d1ea8ce0b44a209a3",
+  "catalogue_sha256": "1d000981f187594895bbad8298a5ca4cd513f9dbd093dffefcf5d44ca43fd114",
+  "base_worlds": 14,
+  "optional_archive_count": 7,
+  "optional_overlapping_worlds": 9,
+  "additional_optional_pair_worlds": 2,
+  "same_native_seed": -1,
+  "native_biome_confound_disclosed": true,
+  "actual_client_films": 0,
+  "release": "HOLD",
+  "negative_tests_rejected": [
+    "wrong_parent",
+    "change_base",
+    "remove_prior_variant",
+    "missing_axis",
+    "wrong_title",
+    "fake_client",
+    "hide_inert_metadata",
+    "fake_actual_player",
+    "hide_biome_confound",
+    "wrong_archive",
+    "wrong_map",
+    "wrong_files",
+    "count_as_one_world",
+    "fake_film",
+    "replace_original_first_world",
+    "publish"
+  ],
+  "scope": "Read-only exact optional finite-boundary pair source checks; no default replacement, actual player/client, view, FPS or publication."
+}

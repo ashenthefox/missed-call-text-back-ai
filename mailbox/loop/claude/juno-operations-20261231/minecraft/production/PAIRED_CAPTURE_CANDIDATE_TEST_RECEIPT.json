@@ -1,0 +1,24 @@
+{
+  "actual_pair_records": 0,
+  "accepted_pairs": 0,
+  "synthetic_pass_is_not_capture": true,
+  "rejected_negative_tests": [
+    "duplicate_artifact",
+    "duplicate_session",
+    "wrong_seed",
+    "wrong_world",
+    "wrong_target",
+    "wrong_build",
+    "declared_reenactment",
+    "fake_verified",
+    "wrong_hash",
+    "path_escape",
+    "anchor_reversal",
+    "anchor_outside",
+    "anchor_drift",
+    "missing_observer",
+    "false_promotion",
+    "publication"
+  ],
+  "scope": "Temporary plain-text fixtures only exercise integrity, scope, and anchor arithmetic; no client recordings, no acceptance."
+}

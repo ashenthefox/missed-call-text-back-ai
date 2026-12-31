@@ -1,0 +1,277 @@
+{
+  "original_order_source_sha256": "ba0504310970191748efb7284c4962b26dfd85f4c3e9389d9f14f70293bbdeae",
+  "current_first_film_ledger_sha256": "9cb545d57235a6e22e311229fd9d8dd6ccaaf59e0f5cad2936c6afdf1a88b441",
+  "titles_and_current_evidence": [
+    {
+      "order": 1,
+      "exact_owner_title": "The Minecraft Farlands is Not Infinite",
+      "mode": "documentary conditional",
+      "distinct_causal_mechanism": "World generator versus normal world lookup, actual display and traversal",
+      "script_or_director_plan": "10_NARRATION_READABILITY_PASS.md",
+      "script_sha256": "ac4e08a5400f44c567a743ee356f201cce2e9de5b40346f78f2b2cec6b44f7d4",
+      "native_receipts": [
+        {
+          "path": "03_WORK/NATIVE_TECHNICAL/NATIVE_BETA_JAVA8_REPLAY_RECEIPT.json",
+          "sha256": "f6154ea71f697f15020f18c7adc742a0cb9757a97ffb38d1fe800fe047d90e97"
+        },
+        {
+          "path": "03_WORK/NATIVE_TECHNICAL/ROOT_BETA_FINITE_LOOKUP_DOMAIN_RECEIPT.json",
+          "sha256": "4f603f504349f0cf845ea06e330a3dbb5c7d3502fa6d93d67a11bc70f332ded6"
+        },
+        {
+          "path": "03_WORK/NATIVE_TECHNICAL/beta_render_history/NATIVE_BETA_RENDER_CACHE_HISTORY_RECEIPT.json",
+          "sha256": "4385b5279c428acbf3be7b4535709d7c9a84f799f2e8721e2460fd195a87fabc"
+        }
+      ],
+      "actual_client_footage_verified": false,
+      "actual_final_voice_verified": false,
+      "public_release": "HOLD"
+    },
+    {
+      "order": 2,
+      "exact_owner_title": "Beyond The Minecraft Farlands",
+      "mode": "documentary conditional",
+      "distinct_causal_mechanism": "Resident cache identity changes after explicit diagnostic unload",
+      "script_or_director_plan": "12_SEQUEL/BEYOND_NATIVE_CACHE_LIFECYCLE_REVISION.md",
+      "script_sha256": "839a40b281397af638f7b43f991f8f0c327008e2d4127e0a4bbda0d987701e7a",
+      "native_receipts": [
+        {
+          "path": "03_WORK/NATIVE_TECHNICAL/beta_beyond_lifecycle/NATIVE_BETA_BEYOND_CACHE_LIFECYCLE_RECEIPT.json",
+          "sha256": "265d8f92e7f222b7de60a77f6d20d3a28773b66e13d40abdb79907d80664d976"
+        }
+      ],
+      "actual_client_footage_verified": false,
+      "actual_final_voice_verified": false,
+      "public_release": "HOLD"
+    },
+    {
+      "order": 3,
+      "exact_owner_title": "Something is Wrong With My World",
+      "mode": "declared fiction + stock test",
+      "distinct_causal_mechanism": "One-use fictional event ticket creates a new native event, not old queue recovery",
+      "script_or_director_plan": "21_THIRD_FILM/02_ORIGINAL_SCRIPT_AND_CONDITIONAL_SHOTS.md",
+      "script_sha256": "8076dd9486c8246e016475f5119325ce48b9da1445bc1217b6206dc708618e5a",
+      "native_receipts": [
+        {
+          "path": "03_WORK/NATIVE_TECHNICAL/wrong_world_tick_research/NATIVE_WRONG_WORLD_TICK_MECHANICS_RECEIPT.json",
+          "sha256": "471a0e4661357471a9cf06dc68e1e77ed5faeb3418e75ba49bd5c8d264a003b9"
+        },
+        {
+          "path": "03_WORK/NATIVE_TECHNICAL/wrong_world_authored_fixture/NATIVE_AUTHORED_DISCARDED_SIGNAL_FIXTURE_RECEIPT.json",
+          "sha256": "59b75e72ae75f09eed818dcf1eeb723b95cfebfb6bcf698799333827cf09c461"
+        }
+      ],
+      "actual_client_footage_verified": false,
+      "actual_final_voice_verified": false,
+      "public_release": "HOLD"
+    },
+    {
+      "order": 4,
+      "exact_owner_title": "The Last Sightings of Halastair92",
+      "mode": "declared fiction + stock saved metadata",
+      "distinct_causal_mechanism": "Map ID archive namespace and edition/source provenance",
+      "script_or_director_plan": "23_FOURTH_FILM/02_ORIGINAL_ARCHIVE_SCRIPT_AND_SHOT_PLAN.md",
+      "script_sha256": "395e2fb5fc5c4834282221b66879f6a9179a4f8fa5940eb854070e90cd8283ce",
+      "native_receipts": [
+        {
+          "path": "03_WORK/NATIVE_TECHNICAL/halastair_map_research/NATIVE_MAP_ARCHIVE_IDENTITY_RECEIPT.json",
+          "sha256": "c6d602febaf3184748a6bf2184a94c802cf5e4b02ba0a908543531433bd5e809"
+        }
+      ],
+      "actual_client_footage_verified": false,
+      "actual_final_voice_verified": false,
+      "public_release": "HOLD"
+    },
+    {
+      "order": 5,
+      "exact_owner_title": "Finding a Player That Doesn\u2019t Exist",
+      "mode": "declared fiction + stock key store",
+      "distinct_causal_mechanism": "Record key vs absent live entity, explicit one-use authored tally",
+      "script_or_director_plan": "25_FIFTH_FILM/02_ORIGINAL_ROSTER_SCRIPT_AND_CONDITIONAL_SHOTS.md",
+      "script_sha256": "21dbeb39f4c607d86568d8ea9e4f8308967c158de3b79d87b1dbd4115ea1caf5",
+      "native_receipts": [
+        {
+          "path": "03_WORK/NATIVE_TECHNICAL/fifth_scoreboard_research/NATIVE_SCORE_HOLDER_ARCHIVE_RECEIPT.json",
+          "sha256": "e76a1452d71f2b457f81dbda6e4c9fdadaa6fbab8e6ac777da4e4183560b9144"
+        },
+        {
+          "path": "03_WORK/NATIVE_TECHNICAL/fifth_authored_ledger_fixture/NATIVE_AUTHORED_TWO_BIN_LEDGER_RECEIPT.json",
+          "sha256": "323e46b1b15b0de455d7f02f75750fcd8d14e37b33d71ca17a7e66e18a63b210"
+        }
+      ],
+      "actual_client_footage_verified": false,
+      "actual_final_voice_verified": false,
+      "public_release": "HOLD"
+    },
+    {
+      "order": 6,
+      "exact_owner_title": "Hunting a Player That Doesn\u2019t Exist",
+      "mode": "declared fiction + native authored block state",
+      "distinct_causal_mechanism": "Finite authored route rule responds to specific input rather than identity",
+      "script_or_director_plan": "27_SIXTH_FILM/02_ORIGINAL_ROUTE_SCRIPT_AND_CONDITIONAL_SHOTS.md",
+      "script_sha256": "2bd4db3a5e866317d3792411713411ddaeac07999c229f0ec12442da1d6410f9",
+      "native_receipts": [
+        {
+          "path": "03_WORK/NATIVE_TECHNICAL/sixth_authored_route_fixture/NATIVE_AUTHORED_ROUTE_FIXTURE_RECEIPT.json",
+          "sha256": "42900b37d94ab2a77f06ea49983dadc84dc68a234dad777af9bbea89ede6bdb0"
+        }
+      ],
+      "actual_client_footage_verified": false,
+      "actual_final_voice_verified": false,
+      "public_release": "HOLD"
+    },
+    {
+      "order": 7,
+      "exact_owner_title": "My Friend Is Tearing Herself Apart",
+      "mode": "declared fiction artwork metaphor",
+      "distinct_causal_mechanism": "Consent and conservation through marked artwork transfers; no physical injury",
+      "script_or_director_plan": "28_SEVENTH_FILM/02_ORIGINAL_MOSAIC_SCRIPT_AND_CONDITIONAL_SHOTS.md",
+      "script_sha256": "da7f5510692141be237e844896ddbdc6e02fd83b8ea0492eb9c1de5f82a49d99",
+      "native_receipts": [
+        {
+          "path": "03_WORK/NATIVE_TECHNICAL/seventh_authored_mosaic_fixture/NATIVE_AUTHORED_MOSAIC_FIXTURE_RECEIPT.json",
+          "sha256": "884b2fee538f634fa58c023f0dab4969b139dd93b6b1420e617f2ff9420c171d"
+        }
+      ],
+      "actual_client_footage_verified": false,
+      "actual_final_voice_verified": false,
+      "public_release": "HOLD"
+    },
+    {
+      "order": 8,
+      "exact_owner_title": "The Vanishing of Alyss2008_",
+      "mode": "declared fiction + stock source-derived branch",
+      "distinct_causal_mechanism": "Team rules change potential label display, not person or score existence",
+      "script_or_director_plan": "29_EIGHTH_FILM/02_ORIGINAL_VISIBILITY_SCRIPT_AND_CONDITIONAL_SHOTS.md",
+      "script_sha256": "2fa1d8b9d725cc95f832866fdc82e32b07798dd0e13e7dcbfa7d14da66f659e9",
+      "native_receipts": [
+        {
+          "path": "03_WORK/NATIVE_TECHNICAL/eighth_team_visibility_research/NATIVE_TEAM_VISIBILITY_RECEIPT.json",
+          "sha256": "00edccf2b5e0ce3799e1eac7885d2b12d8da094513dd3a4381699315e2a7c44e"
+        }
+      ],
+      "actual_client_footage_verified": false,
+      "actual_final_voice_verified": false,
+      "public_release": "HOLD"
+    },
+    {
+      "order": 9,
+      "exact_owner_title": "My Minecraft World is Alive",
+      "mode": "declared fiction + separate actual stock callback",
+      "distinct_causal_mechanism": "Ordinary grass locality vs explicit separate garden display controller",
+      "script_or_director_plan": "30_NINTH_FILM/02_ORIGINAL_GARDEN_SCRIPT_AND_CONDITIONAL_SHOTS.md",
+      "script_sha256": "80f17434cefe6d449909effd3f4fbf35207d8a55bd14df0483d07f69ab2f0d34",
+      "native_receipts": [
+        {
+          "path": "03_WORK/NATIVE_TECHNICAL/ninth_stock_ecology_research/NATIVE_GRASS_STOCK_RECEIPT.json",
+          "sha256": "308cd78035740158bad986c517ff2f132a936a2b239cba4ca03afe262a5c894f"
+        },
+        {
+          "path": "03_WORK/NATIVE_TECHNICAL/ninth_authored_ecology_fixture/NATIVE_AUTHORED_GARDEN_FIXTURE_RECEIPT.json",
+          "sha256": "fb33578fd500afb8212cfe0cfd4d4571e588520ddba881d4df3fcd27cac5e395"
+        }
+      ],
+      "actual_client_footage_verified": false,
+      "actual_final_voice_verified": false,
+      "public_release": "HOLD"
+    },
+    {
+      "order": 10,
+      "exact_owner_title": "This Isn\u2019t My Minecraft Dog\u2026",
+      "mode": "declared fiction + actual historical and staged modern codecs",
+      "distinct_causal_mechanism": "Pet owner and animal identity vs matched display fields and authored pen assignments",
+      "script_or_director_plan": "31_TENTH_FILM/02_ORIGINAL_DOG_PROVENANCE_SCRIPT_AND_CONDITIONAL_SHOTS.md",
+      "script_sha256": "82834d260ed475b1f5a598658d06372917e0629497db5b8dc57dce0235a9c004",
+      "native_receipts": [
+        {
+          "path": "03_WORK/NATIVE_TECHNICAL/tenth_stock_dog_research/NATIVE_BETA_WOLF_RECEIPT.json",
+          "sha256": "b451eb8a577e65c9f024e2385c267e68a29246d601e7747d8ef96a00e26af2b5"
+        },
+        {
+          "path": "03_WORK/NATIVE_TECHNICAL/tenth_stock_dog_research/NATIVE_MODERN_WOLF_METADATA_CODEC_RECEIPT.json",
+          "sha256": "907100c5c8d91edfa2baf3c17810ce681fc4c9ea1422f9f9496887c31c106f31"
+        },
+        {
+          "path": "03_WORK/NATIVE_TECHNICAL/tenth_authored_shelter_fixture/NATIVE_AUTHORED_SHELTER_LEDGER_RECEIPT.json",
+          "sha256": "0f8becffe0268ca7540496cc142164a9dbe8a9117b2c13a9e16e2b481913e80f"
+        }
+      ],
+      "actual_client_footage_verified": false,
+      "actual_final_voice_verified": false,
+      "public_release": "HOLD"
+    },
+    {
+      "order": 11,
+      "exact_owner_title": "The Minecraft Void Isn\u2019t Empty",
+      "mode": "documentary conditional",
+      "distinct_causal_mechanism": "Raw vertical light accessor clamped vs air and geometric queries",
+      "script_or_director_plan": "32_ELEVENTH_FILM/02_ORIGINAL_VOID_QUERY_SCRIPT_AND_CONDITIONAL_SHOTS.md",
+      "script_sha256": "aa13af4c23453c2bed1c47a0b1720f584ec3a0225ac3cf1ff62a1f4f2ad09f3e",
+      "native_receipts": [
+        {
+          "path": "03_WORK/NATIVE_TECHNICAL/eleventh_stock_void_research/NATIVE_VERTICAL_QUERY_RECEIPT.json",
+          "sha256": "027dd8846dc1a8e48fdba052e047a6d1b15f1eae38d244e400b074a34757af07"
+        }
+      ],
+      "actual_client_footage_verified": false,
+      "actual_final_voice_verified": false,
+      "public_release": "HOLD"
+    },
+    {
+      "order": 12,
+      "exact_owner_title": "You Are Not Alone\u2026",
+      "mode": "controlled stock diagnostic with optional declared fiction framing",
+      "distinct_causal_mechanism": "Native registered passive entity vs synthetic listener payload",
+      "script_or_director_plan": "33_TWELFTH_FILM/02_ORIGINAL_PRESENCE_SCRIPT_AND_CONDITIONAL_SHOTS.md",
+      "script_sha256": "0e8a7b1f4cc8bac5ca3a05944b874c46bf19712b598b4e26ccc269d98ff60c6d",
+      "native_receipts": [
+        {
+          "path": "03_WORK/NATIVE_TECHNICAL/twelfth_stock_presence_research/NATIVE_PASSIVE_PRESENCE_RECEIPT.json",
+          "sha256": "f79a5007a77946e8373d67377d30515471bcda14846b0a862e5de0a5858e3993"
+        }
+      ],
+      "actual_client_footage_verified": false,
+      "actual_final_voice_verified": false,
+      "public_release": "HOLD"
+    },
+    {
+      "order": 13,
+      "exact_owner_title": "Something is Watching Me\u2026",
+      "mode": "controlled stock diagnostic with optional declared fiction framing",
+      "distinct_causal_mechanism": "Direct look helper rotation vs separate clear/blocked eye ray and absent AI target",
+      "script_or_director_plan": "34_THIRTEENTH_FILM/02_ORIGINAL_ORIENTATION_SCRIPT_AND_CONDITIONAL_SHOTS.md",
+      "script_sha256": "0371cdcc704d7467d3831adde7d7a796f31bae98e23a48196bc7d2ef7b7a5a9d",
+      "native_receipts": [
+        {
+          "path": "03_WORK/NATIVE_TECHNICAL/thirteenth_stock_orientation_research/NATIVE_LOOK_ANGLE_RECEIPT.json",
+          "sha256": "7ea7f33420fa12e12715ef2596e368c65e8413b43382b33c914fbe547fae1d55"
+        }
+      ],
+      "actual_client_footage_verified": false,
+      "actual_final_voice_verified": false,
+      "public_release": "HOLD"
+    }
+  ],
+  "counts": {
+    "ordered_titles": 13,
+    "conditional_script_or_director_plan": 13,
+    "titles_with_some_native_diagnostic_receipts": 13,
+    "actual_client_films_accepted": 0,
+    "final_voice_accepted": 0,
+    "public_release": 0
+  },
+  "scope": "Private planning and native evidence status, not final films or completed title claims. First/second director plans include genuine client shots still missing. Fiction/controller/codec scope varies by title.",
+  "previous_slate_sha256": "a8c6775ebe1dec4a7a75ea78442465770a4bcf8952f9064c787e5d1c6d799526",
+  "additional_first_film_native_scope": {
+    "seed_grid_receipt": "03_WORK/NATIVE_TECHNICAL/beta_expanded_seed_sweep/NATIVE_BETA_EXPANDED_GRID_RECEIPT.json",
+    "extra_seeds": 8,
+    "extra_native_raw_chunks": 648,
+    "actual_client_verified": false
+  },
+  "additional_modern_native_scope": {
+    "receipt": "03_WORK/NATIVE_TECHNICAL/modern_expanded_column_sweep/NATIVE_MODERN_EXPANDED_COLUMN_RECEIPT.json",
+    "native_columns": 3120,
+    "only_toggle_varied": true,
+    "actual_client_verified": false
+  }
+}

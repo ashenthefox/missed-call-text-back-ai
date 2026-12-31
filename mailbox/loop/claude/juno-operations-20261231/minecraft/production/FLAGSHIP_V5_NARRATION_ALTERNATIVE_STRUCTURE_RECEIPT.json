@@ -1,0 +1,20 @@
+{
+  "candidate_sha256": "f51cdef6453dc412eb7cd71e2439e63fc1c1c139c17503406580f071d7d0ff45",
+  "chapters": 8,
+  "whitespace_words": 537,
+  "per_chapter_words": [
+    58,
+    65,
+    54,
+    93,
+    54,
+    52,
+    82,
+    79
+  ],
+  "estimated_145wpm_seconds": 222.20689655172413,
+  "actual_voice_recorded": false,
+  "actual_footage_accepted": false,
+  "default_changed": false,
+  "scope": "Own alternate compact narration grammar and factual phrase presence only. No linguistic imitation, timing/quality certification or actual film."
+}

@@ -1,0 +1,10 @@
+{
+  "order_preserved": true,
+  "distinct_titles": 13,
+  "question_motive_alternative_test_resolution_fields": 6,
+  "public_release_approved": false,
+  "native_proof_complete": false,
+  "negative_controls_rejected": 5,
+  "source_sha256": "ba0504310970191748efb7284c4962b26dfd85f4c3e9389d9f14f70293bbdeae",
+  "scope": "Metadata consistency, not a filmed or approved slate. Creative quality requires actual source, script and native evidence review."
+}

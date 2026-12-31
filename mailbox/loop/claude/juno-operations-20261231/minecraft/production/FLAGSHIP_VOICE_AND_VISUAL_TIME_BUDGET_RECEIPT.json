@@ -1,0 +1,137 @@
+{
+  "source_script_sha256": "2ffb46c2e31a2d1e94257fa92a23dc24527c1e07a91a312132b57e62cf3d5856",
+  "conditional_geometry_addendum": "47_FLAGSHIP_GEOMETRIC_INSERT_TIMING_AND_SCOPE.md",
+  "sections": [
+    {
+      "segment": 1,
+      "start": 0,
+      "end": 51,
+      "picture_seconds": 51,
+      "original_conditional_words": 69,
+      "voice_estimated_seconds_at_wpm": {
+        "130": 31.85,
+        "145": 28.55,
+        "170": 24.35
+      },
+      "unvoiced_visual_budget_145wpm": 22.45,
+      "picture_job": "Actual historical vista and comparison. One labeled native diagnostic result; then show ordinary terrain.",
+      "actual_voice": false,
+      "actual_client_verified": false
+    },
+    {
+      "segment": 2,
+      "start": 51,
+      "end": 102,
+      "picture_seconds": 51,
+      "original_conditional_words": 64,
+      "voice_estimated_seconds_at_wpm": {
+        "130": 29.54,
+        "145": 26.48,
+        "170": 22.59
+      },
+      "unvoiced_visual_budget_145wpm": 24.52,
+      "picture_job": "Existing adjacent native data, false-color models and separate axis comparison; remaining time requires actual client progression.",
+      "actual_voice": false,
+      "actual_client_verified": false
+    },
+    {
+      "segment": 3,
+      "start": 102,
+      "end": 124,
+      "picture_seconds": 22,
+      "original_conditional_words": 41,
+      "voice_estimated_seconds_at_wpm": {
+        "130": 18.92,
+        "145": 16.97,
+        "170": 14.47
+      },
+      "unvoiced_visual_budget_145wpm": 5.03,
+      "picture_job": "Four finite measured data phases; no simulated travel and no excessive still hold.",
+      "actual_voice": false,
+      "actual_client_verified": false
+    },
+    {
+      "segment": 4,
+      "start": 124,
+      "end": 194,
+      "picture_seconds": 70,
+      "original_conditional_words": 101,
+      "voice_estimated_seconds_at_wpm": {
+        "130": 46.62,
+        "145": 41.79,
+        "170": 35.65
+      },
+      "unvoiced_visual_budget_145wpm": 28.21,
+      "picture_job": "Actual historical client boundary setup and labeled one-block accessor insert, preserve true transition and collision/lookup uncertainty.",
+      "actual_voice": false,
+      "actual_client_verified": false
+    },
+    {
+      "segment": 5,
+      "start": 194,
+      "end": 275,
+      "picture_seconds": 81,
+      "original_conditional_words": 52,
+      "voice_estimated_seconds_at_wpm": {
+        "130": 24.0,
+        "145": 21.52,
+        "170": 18.35
+      },
+      "unvoiced_visual_budget_145wpm": 59.48,
+      "picture_job": "Separate actual modern version, distinguish native view and generator stage. Show ordinary empty End control only under correct labeled condition.",
+      "actual_voice": false,
+      "actual_client_verified": false
+    },
+    {
+      "segment": 6,
+      "start": 275,
+      "end": 322,
+      "picture_seconds": 47,
+      "original_conditional_words": 44,
+      "voice_estimated_seconds_at_wpm": {
+        "130": 20.31,
+        "145": 18.21,
+        "170": 15.53
+      },
+      "unvoiced_visual_budget_145wpm": 28.79,
+      "picture_job": "Actual matched rendering control plus toggle-only base-column comparison, not full world.",
+      "actual_voice": false,
+      "actual_client_verified": false
+    },
+    {
+      "segment": 7,
+      "start": 322,
+      "end": 382,
+      "picture_seconds": 60,
+      "original_conditional_words": 83,
+      "voice_estimated_seconds_at_wpm": {
+        "130": 38.31,
+        "145": 34.34,
+        "170": 29.29
+      },
+      "unvoiced_visual_budget_145wpm": 25.66,
+      "picture_job": "Actual native feature-stage and farther counterexample data, missing authentic same-axis view between inserts.",
+      "actual_voice": false,
+      "actual_client_verified": false
+    },
+    {
+      "segment": 8,
+      "start": 382,
+      "end": 451,
+      "picture_seconds": 69,
+      "original_conditional_words": 89,
+      "voice_estimated_seconds_at_wpm": {
+        "130": 41.08,
+        "145": 36.83,
+        "170": 31.41
+      },
+      "unvoiced_visual_budget_145wpm": 32.17,
+      "picture_job": "Actual client outcome if captured; concise positive scoped conclusion, optional earned sequel question and no generic outro.",
+      "actual_voice": false,
+      "actual_client_verified": false
+    }
+  ],
+  "total_picture_plan_s": 451,
+  "total_estimated_voice_s_145wpm": 224.69,
+  "scope": "Unrecorded original duration estimates. Real client movements/evidence holds use remaining visual time, not frozen frames or arbitrary padding. Measure actual voice and footage before EDL."
+}

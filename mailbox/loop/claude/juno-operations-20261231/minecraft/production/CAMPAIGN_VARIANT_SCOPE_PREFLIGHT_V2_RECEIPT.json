@@ -1,0 +1,22 @@
+{
+  "owner_titles": 13,
+  "base_actual_stock_worlds": 13,
+  "optional_working_copy_worlds": 1,
+  "actual_client_films": 0,
+  "release": "HOLD",
+  "scope": "Read-only variant integrity and scope. Counts include overlapping variant, not extra distinct story. No runtime, extraction or automatic selection.",
+  "slate_sha256": "e743241f0061552d94d819ffcb23c4694d61f2edfa554fdf40701a20dcf278f2",
+  "catalogue_sha256": "54081c7ff6101f4783d2e46a1e86ff94e6b3cc79d7abe1c255c34d7992dddc77",
+  "negative_tests_rejected": [
+    "wrong_base_hash",
+    "fake_base",
+    "wrong_variant_title",
+    "fake_variant_client",
+    "fake_film",
+    "wrong_variant_archive",
+    "wrong_map",
+    "wrong_total",
+    "wrong_order",
+    "publish"
+  ]
+}

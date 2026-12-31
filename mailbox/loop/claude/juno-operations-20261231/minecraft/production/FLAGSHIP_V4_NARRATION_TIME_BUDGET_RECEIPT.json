@@ -1,0 +1,67 @@
+{
+  "script_sha256": "d8c325a0782fc4d3eb76026cbf34a5cd13716327ff4a98812232ffbc6778e345",
+  "chunks_sha256": "072659a9f35f9547d6606bd412818885fc05be2ab30189cf049a086ba6f95cd5",
+  "sections": [
+    {
+      "section": 1,
+      "words": 69,
+      "window_seconds": 51,
+      "estimated_seconds_145wpm": 28.55,
+      "remaining_seconds": 22.45
+    },
+    {
+      "section": 2,
+      "words": 64,
+      "window_seconds": 51,
+      "estimated_seconds_145wpm": 26.48,
+      "remaining_seconds": 24.52
+    },
+    {
+      "section": 3,
+      "words": 41,
+      "window_seconds": 22,
+      "estimated_seconds_145wpm": 16.97,
+      "remaining_seconds": 5.03
+    },
+    {
+      "section": 4,
+      "words": 101,
+      "window_seconds": 70,
+      "estimated_seconds_145wpm": 41.79,
+      "remaining_seconds": 28.21
+    },
+    {
+      "section": 5,
+      "words": 52,
+      "window_seconds": 81,
+      "estimated_seconds_145wpm": 21.52,
+      "remaining_seconds": 59.48
+    },
+    {
+      "section": 6,
+      "words": 44,
+      "window_seconds": 47,
+      "estimated_seconds_145wpm": 18.21,
+      "remaining_seconds": 28.79
+    },
+    {
+      "section": 7,
+      "words": 136,
+      "window_seconds": 75,
+      "estimated_seconds_145wpm": 56.28,
+      "remaining_seconds": 18.72
+    },
+    {
+      "section": 8,
+      "words": 89,
+      "window_seconds": 69,
+      "estimated_seconds_145wpm": 36.83,
+      "remaining_seconds": 32.17
+    }
+  ],
+  "total_words": 596,
+  "estimated_145wpm_seconds": 246.6206896551724,
+  "window_seconds": 466,
+  "voice_recorded": false,
+  "scope": "Timing estimate only; genuine voice/footage and final editorial timing required."
+}

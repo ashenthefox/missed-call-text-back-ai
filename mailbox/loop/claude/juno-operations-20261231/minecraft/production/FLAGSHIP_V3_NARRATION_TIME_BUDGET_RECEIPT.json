@@ -1,0 +1,74 @@
+{
+  "exact_chunk_manifest_sha256": "871dce2acce7d594090c05c015fdf01486819e06eb43b85851fd4b93d2bab302",
+  "sections": [
+    {
+      "section": 1,
+      "exact_source_words": 69,
+      "estimated_voice_s_145wpm": 28.55,
+      "picture_window_s": 51,
+      "remaining_visual_time_estimate_s": 22.45,
+      "actual_audio": false
+    },
+    {
+      "section": 2,
+      "exact_source_words": 64,
+      "estimated_voice_s_145wpm": 26.48,
+      "picture_window_s": 51,
+      "remaining_visual_time_estimate_s": 24.52,
+      "actual_audio": false
+    },
+    {
+      "section": 3,
+      "exact_source_words": 41,
+      "estimated_voice_s_145wpm": 16.97,
+      "picture_window_s": 22,
+      "remaining_visual_time_estimate_s": 5.03,
+      "actual_audio": false
+    },
+    {
+      "section": 4,
+      "exact_source_words": 101,
+      "estimated_voice_s_145wpm": 41.79,
+      "picture_window_s": 70,
+      "remaining_visual_time_estimate_s": 28.21,
+      "actual_audio": false
+    },
+    {
+      "section": 5,
+      "exact_source_words": 52,
+      "estimated_voice_s_145wpm": 21.52,
+      "picture_window_s": 81,
+      "remaining_visual_time_estimate_s": 59.48,
+      "actual_audio": false
+    },
+    {
+      "section": 6,
+      "exact_source_words": 44,
+      "estimated_voice_s_145wpm": 18.21,
+      "picture_window_s": 47,
+      "remaining_visual_time_estimate_s": 28.79,
+      "actual_audio": false
+    },
+    {
+      "section": 7,
+      "exact_source_words": 120,
+      "estimated_voice_s_145wpm": 49.66,
+      "picture_window_s": 60,
+      "remaining_visual_time_estimate_s": 10.34,
+      "actual_audio": false
+    },
+    {
+      "section": 8,
+      "exact_source_words": 89,
+      "estimated_voice_s_145wpm": 36.83,
+      "picture_window_s": 69,
+      "remaining_visual_time_estimate_s": 32.17,
+      "actual_audio": false
+    }
+  ],
+  "total_words": 580,
+  "estimated_voice_s_145wpm": 240.01,
+  "total_picture_plan_s": 451,
+  "actual_recorded_voice": false,
+  "scope": "Planning only, genuine evidence/native actor action fills available picture time, no fabricated freeze or audio. Exact timings must be measured from actual authorized voice and footage."
+}

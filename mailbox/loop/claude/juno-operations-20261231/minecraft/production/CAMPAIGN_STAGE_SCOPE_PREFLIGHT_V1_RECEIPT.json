@@ -1,0 +1,157 @@
+{
+  "title_count": 13,
+  "native_source_receipts_hash_checked": 24,
+  "actual_authored_stock_worlds": 13,
+  "titles_with_stock_stage_worlds": 8,
+  "actual_accepted_client_films": 0,
+  "actual_final_voice": 0,
+  "release": "HOLD",
+  "rows": [
+    {
+      "order": 1,
+      "title": "The Minecraft Farlands is Not Infinite",
+      "authored_world_count": 4,
+      "native_source_receipts": 7,
+      "actual_client_footage": false,
+      "actual_final_voice": false,
+      "release": "HOLD",
+      "preparation_scope": "four real native stock Beta stage saves cold verified, not client footage"
+    },
+    {
+      "order": 2,
+      "title": "Beyond The Minecraft Farlands",
+      "authored_world_count": 0,
+      "native_source_receipts": 1,
+      "actual_client_footage": false,
+      "actual_final_voice": false,
+      "release": "HOLD",
+      "preparation_scope": "not_yet_available_or_not_applicable"
+    },
+    {
+      "order": 3,
+      "title": "Something is Wrong With My World",
+      "authored_world_count": 1,
+      "native_source_receipts": 2,
+      "actual_client_footage": false,
+      "actual_final_voice": false,
+      "release": "HOLD",
+      "preparation_scope": "original stock Beta authored physical station verified; separate ordinary repeater controls; no fictional replay/actor/client"
+    },
+    {
+      "order": 4,
+      "title": "The Last Sightings of Halastair92",
+      "authored_world_count": 0,
+      "native_source_receipts": 1,
+      "actual_client_footage": false,
+      "actual_final_voice": false,
+      "release": "HOLD",
+      "preparation_scope": "modern authentic FULL save/client unavailable; native diagnostics held at exact source scope"
+    },
+    {
+      "order": 5,
+      "title": "Finding a Player That Doesn\u2019t Exist",
+      "authored_world_count": 0,
+      "native_source_receipts": 2,
+      "actual_client_footage": false,
+      "actual_final_voice": false,
+      "release": "HOLD",
+      "preparation_scope": "modern authentic FULL save/client unavailable; native diagnostics held at exact source scope"
+    },
+    {
+      "order": 6,
+      "title": "Hunting a Player That Doesn\u2019t Exist",
+      "authored_world_count": 1,
+      "native_source_receipts": 1,
+      "actual_client_footage": false,
+      "actual_final_voice": false,
+      "release": "HOLD",
+      "preparation_scope": "Original stock native authored static route depot; ordinary lever callbacks verified, fictional controller and actor travel absent."
+    },
+    {
+      "order": 7,
+      "title": "My Friend Is Tearing Herself Apart",
+      "authored_world_count": 1,
+      "native_source_receipts": 1,
+      "actual_client_footage": false,
+      "actual_final_voice": false,
+      "release": "HOLD",
+      "preparation_scope": "Original calm authored native flat artwork gallery, exact static sample states, no actual consent, tags, controller, player or injury."
+    },
+    {
+      "order": 8,
+      "title": "The Vanishing of Alyss2008_",
+      "authored_world_count": 0,
+      "native_source_receipts": 1,
+      "actual_client_footage": false,
+      "actual_final_voice": false,
+      "release": "HOLD",
+      "preparation_scope": "modern authentic FULL save/client unavailable; native diagnostics held at exact source scope"
+    },
+    {
+      "order": 9,
+      "title": "My Minecraft World is Alive",
+      "authored_world_count": 1,
+      "native_source_receipts": 2,
+      "actual_client_footage": false,
+      "actual_final_voice": false,
+      "release": "HOLD",
+      "preparation_scope": "Original native stock static garden, verified exact source/display light and local controlled callbacks; no elapsed growth or fictional cross-plot controller, no client."
+    },
+    {
+      "order": 10,
+      "title": "This Isn\u2019t My Minecraft Dog\u2026",
+      "authored_world_count": 0,
+      "native_source_receipts": 3,
+      "actual_client_footage": false,
+      "actual_final_voice": false,
+      "release": "HOLD",
+      "preparation_scope": "not_yet_available_or_not_applicable"
+    },
+    {
+      "order": 11,
+      "title": "The Minecraft Void Isn\u2019t Empty",
+      "authored_world_count": 1,
+      "native_source_receipts": 1,
+      "actual_client_footage": false,
+      "actual_final_voice": false,
+      "release": "HOLD",
+      "preparation_scope": "Original stock protected vertical-query station, native lower room sealed and surface separate, actual raw light clamp/short rays, no descent/player/client/visible Void light."
+    },
+    {
+      "order": 12,
+      "title": "You Are Not Alone\u2026",
+      "authored_world_count": 2,
+      "native_source_receipts": 1,
+      "actual_client_footage": false,
+      "actual_final_voice": false,
+      "release": "HOLD",
+      "preparation_scope": "Two original stock-native authored enclosure saves, empty local and actual healthy passive Cow positive, native local query geometry verified. No actual sound/monitor/player/client."
+    },
+    {
+      "order": 13,
+      "title": "Something is Watching Me\u2026",
+      "authored_world_count": 2,
+      "native_source_receipts": 1,
+      "actual_client_footage": false,
+      "actual_final_voice": false,
+      "release": "HOLD",
+      "preparation_scope": "Two original stock-native clear/blocked orientation saves, identical saved two Cow records and four changed local stone cells, actual direct helper and eye-ray source. No autonomous tracking/client/player."
+    }
+  ],
+  "scope": "Exact local source, title order and stage archive hash checks. No physical client, actual shot, full modern world, actual player/voice or output publication certification.",
+  "slate_sha256": "f34950f6e02f9e19097e1a201eb52373ff0b6bed1c9882e8816406cf53179269",
+  "world_catalogue_sha256": "e805e6d485f892905277e4529c1d7c503968513301e2134fc95110bb5d4c0e9b",
+  "negative_tests_rejected": [
+    "title_order",
+    "title_text",
+    "script_hash",
+    "source_path",
+    "fake_client",
+    "fake_voice",
+    "release",
+    "archive_hash",
+    "fake_archive",
+    "fake_stage_client",
+    "fake_film_count"
+  ]
+}

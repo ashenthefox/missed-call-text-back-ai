@@ -1,0 +1,9 @@
+{
+  "ledger_sha256": "376a2239fac509b537d86d37c0c4a48ac962556f9c723f0bb19e4acf27101a8d",
+  "overlay_sha256": "64162a3ad0f22c7121dae67805b5c19838f1b0774c59fc99cef7bbba56edbf16",
+  "exact_shots": 19,
+  "actual_native_missing": 12,
+  "actual_film_accepted": false,
+  "release": "HOLD",
+  "scope": "Ordered local director overlay identity only, not creative or capture acceptance."
+}

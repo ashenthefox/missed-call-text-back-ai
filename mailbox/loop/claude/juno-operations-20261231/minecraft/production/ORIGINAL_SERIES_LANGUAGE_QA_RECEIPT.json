@@ -1,0 +1,173 @@
+{
+  "scope": "Rough extract of user-owned original conditional voice/script text; format differs (sequel only explicit quotes). Not actual recorded voice, not authoritative word counts, no source copied. Repeated generic phrases are not necessarily a defect; inspect meaningful motifs vs involuntary redundancy.",
+  "original_sources": [
+    {
+      "order": 1,
+      "title": "The Minecraft Farlands is Not Infinite",
+      "source": "43_FLAGSHIP_ORIGINAL_SERIOUS_VO_SCRIPT_V2_CONDITIONAL.md",
+      "approx_extracted_words": 528,
+      "sentence_line_count": 22,
+      "first_25_tokens": "at these two test positions the old minecraft terrain generator returns stone but the world's normal block lookup doesn't return stone at both there is",
+      "i_count": 13,
+      "we_count": 0,
+      "questions": 0
+    },
+    {
+      "order": 2,
+      "title": "Beyond The Minecraft Farlands",
+      "source": "12_SEQUEL/BEYOND_NATIVE_CACHE_LIFECYCLE_REVISION.md",
+      "approx_extracted_words": 55,
+      "sentence_line_count": 3,
+      "first_25_tokens": "if i ask this old world for the same chunk twice should i always get the same answer those two coordinates didn't produce identical raw",
+      "i_count": 3,
+      "we_count": 0,
+      "questions": 1
+    },
+    {
+      "order": 3,
+      "title": "Something is Wrong With My World",
+      "source": "21_THIRD_FILM/02_ORIGINAL_SCRIPT_AND_CONDITIONAL_SHOTS.md",
+      "approx_extracted_words": 405,
+      "sentence_line_count": 21,
+      "first_25_tokens": "this is where we keep the second entrance to our base from the inside it looks like an ordinary wall the point of that circuit",
+      "i_count": 5,
+      "we_count": 14,
+      "questions": 2
+    },
+    {
+      "order": 4,
+      "title": "The Last Sightings of Halastair92",
+      "source": "23_FOURTH_FILM/02_ORIGINAL_ARCHIVE_SCRIPT_AND_SHOT_PLAN.md",
+      "approx_extracted_words": 297,
+      "sentence_line_count": 15,
+      "first_25_tokens": "we were making a survey of the land around our base vale and i were going west halastair was going to choose the last point",
+      "i_count": 12,
+      "we_count": 8,
+      "questions": 1
+    },
+    {
+      "order": 5,
+      "title": "Finding a Player That Doesn\u2019t Exist",
+      "source": "25_FIFTH_FILM/02_ORIGINAL_ROSTER_SCRIPT_AND_CONDITIONAL_SHOTS.md",
+      "approx_extracted_words": 288,
+      "sentence_line_count": 14,
+      "first_25_tokens": "we were trying to restore the storehouse we made a tally so that neither of us had to keep asking whether the other one had",
+      "i_count": 4,
+      "we_count": 9,
+      "questions": 1
+    },
+    {
+      "order": 6,
+      "title": "Hunting a Player That Doesn\u2019t Exist",
+      "source": "27_SIXTH_FILM/02_ORIGINAL_ROUTE_SCRIPT_AND_CONDITIONAL_SHOTS.md",
+      "approx_extracted_words": 268,
+      "sentence_line_count": 14,
+      "first_25_tokens": "we built these junctions so we could get supplies back to the depot without carrying a separate map each junction was supposed to point to",
+      "i_count": 6,
+      "we_count": 8,
+      "questions": 0
+    },
+    {
+      "order": 7,
+      "title": "My Friend Is Tearing Herself Apart",
+      "source": "28_SEVENTH_FILM/02_ORIGINAL_MOSAIC_SCRIPT_AND_CONDITIONAL_SHOTS.md",
+      "approx_extracted_words": 218,
+      "sentence_line_count": 12,
+      "first_25_tokens": "fern was making a self portrait out of blocks for the exhibition i was helping with the room around it the mural next to it",
+      "i_count": 9,
+      "we_count": 3,
+      "questions": 0
+    },
+    {
+      "order": 8,
+      "title": "The Vanishing of Alyss2008_",
+      "source": "29_EIGHTH_FILM/02_ORIGINAL_VISIBILITY_SCRIPT_AND_CONDITIONAL_SHOTS.md",
+      "approx_extracted_words": 191,
+      "sentence_line_count": 12,
+      "first_25_tokens": "before the exhibition we were checking which parts each person had worked on we usually had our names visible while we were building i was",
+      "i_count": 5,
+      "we_count": 6,
+      "questions": 1
+    },
+    {
+      "order": 9,
+      "title": "My Minecraft World is Alive",
+      "source": "30_NINTH_FILM/02_ORIGINAL_GARDEN_SCRIPT_AND_CONDITIONAL_SHOTS.md",
+      "approx_extracted_words": 383,
+      "sentence_line_count": 6,
+      "first_25_tokens": "i had spent three evenings rebuilding this garden most of it needed nothing except light but there were two squares i could never get to",
+      "i_count": 23,
+      "we_count": 1,
+      "questions": 0
+    },
+    {
+      "order": 10,
+      "title": "This Isn\u2019t My Minecraft Dog\u2026",
+      "source": "31_TENTH_FILM/02_ORIGINAL_DOG_PROVENANCE_SCRIPT_AND_CONDITIONAL_SHOTS.md",
+      "approx_extracted_words": 380,
+      "sentence_line_count": 6,
+      "first_25_tokens": "this is the square where my dog waits when i come back to the shelter i recognize the collar and the name is the one",
+      "i_count": 15,
+      "we_count": 4,
+      "questions": 1
+    },
+    {
+      "order": 11,
+      "title": "The Minecraft Void Isn\u2019t Empty",
+      "source": "32_ELEVENTH_FILM/02_ORIGINAL_VOID_QUERY_SCRIPT_AND_CONDITIONAL_SHOTS.md",
+      "approx_extracted_words": 395,
+      "sentence_line_count": 6,
+      "first_25_tokens": "this is a block light reading from a coordinate below minecraft's lowest valid block layer it's fifteen but when i ask the very same world",
+      "i_count": 13,
+      "we_count": 1,
+      "questions": 0
+    },
+    {
+      "order": 12,
+      "title": "You Are Not Alone\u2026",
+      "source": "33_TWELFTH_FILM/02_ORIGINAL_PRESENCE_SCRIPT_AND_CONDITIONAL_SHOTS.md",
+      "approx_extracted_words": 336,
+      "sentence_line_count": 6,
+      "first_25_tokens": "i thought this room was empty on the little diagnostic monitor an event had appeared at this coordinate it looked like the kind of record",
+      "i_count": 17,
+      "we_count": 0,
+      "questions": 0
+    },
+    {
+      "order": 13,
+      "title": "Something is Watching Me\u2026",
+      "source": "34_THIRTEENTH_FILM/02_ORIGINAL_ORIENTATION_SCRIPT_AND_CONDITIONAL_SHOTS.md",
+      "approx_extracted_words": 349,
+      "sentence_line_count": 6,
+      "first_25_tokens": "when something turns in my direction i usually assume it has seen me it is such a familiar part of being in a world that",
+      "i_count": 14,
+      "we_count": 0,
+      "questions": 1
+    }
+  ],
+  "repeated_three_words_across_at_least_four_titles": [
+    {
+      "phrase": "i wanted to",
+      "distinct_original_titles": 5,
+      "total_occurrences": 5,
+      "orders": [
+        1,
+        7,
+        10,
+        11,
+        13
+      ]
+    },
+    {
+      "phrase": "the same thing",
+      "distinct_original_titles": 4,
+      "total_occurrences": 4,
+      "orders": [
+        1,
+        4,
+        5,
+        11
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "title": "The Minecraft Farlands is Not Infinite",
+  "claim_scope": "Actual local source diagnostic values only, not native client authenticity, narration, visual endpoint, movement, actual maximum stable render distance or release.",
+  "claims_verified_exact_local_values": [
+    {
+      "id": "HISTORICAL_ADJACENT_STONE_LOOKUP",
+      "source": "03_WORK/NATIVE_TECHNICAL/NATIVE_BETA_WORLD_COORDINATE_BOUNDARY_RECEIPT.json",
+      "sha256": "df1ba58a3fcc2f6f64c6d4f433dc47f92b61d5fad2328136f6aafb7fa5df74f5",
+      "positive_measured_predicate": "Seed42 X31,999,999/Y40/Z0 raw1 accessor1; X32,000,000 raw1 accessor0.",
+      "verification": "local_exact_value_check_passed",
+      "does_not_prove": "Actual camera, player access, universal visible edge."
+    },
+    {
+      "id": "FINITE_NORMAL_LOOKUP",
+      "source": "03_WORK/NATIVE_TECHNICAL/ROOT_BETA_FINITE_LOOKUP_DOMAIN_RECEIPT.json",
+      "sha256": "4f603f504349f0cf845ea06e330a3dbb5c7d3502fa6d93d67a11bc70f332ded6",
+      "positive_measured_predicate": "7 exact branch patterns/91 actual native rows, finite 64,000,000 \u00d764,000,001 \u00d7128 =524,288,008,192,000,000 slots.",
+      "verification": "local_exact_value_check_passed",
+      "does_not_prove": "Raw generator limit, solid block count, traversal, full loaded world."
+    },
+    {
+      "id": "ADJACENT_HISTORICAL_TERRAIN",
+      "source": "14_PHONE_READABLE_EVIDENCE/PHONE_EVIDENCE_BUILD_RECEIPT.json",
+      "sha256": "e6c3cc83358f58a0fafe4d6cc8091d0095d15fbaa087543e255e80014f7a5956",
+      "positive_measured_predicate": "Seed42 +X sampled chunk origins12,550,800 and12,550,816, top maximum63 versus127, second110 tall columns.",
+      "verification": "local_exact_value_check_passed",
+      "does_not_prove": "All formation onset, actual visible client geometry."
+    },
+    {
+      "id": "INITIAL_MODERN_END_SAMPLES",
+      "source": "14_PHONE_READABLE_EVIDENCE/PHONE_EVIDENCE_BUILD_RECEIPT.json",
+      "sha256": "e6c3cc83358f58a0fafe4d6cc8091d0095d15fbaa087543e255e80014f7a5956",
+      "positive_measured_predicate": "Seed42 End native initial noise-fill at12,560,000 solid8092 and12,600,000 solid0.",
+      "verification": "local_exact_value_check_passed",
+      "does_not_prove": "Full terrain or single monotonic experimental cutoff."
+    },
+    {
+      "id": "EXPANDED_EIGHT_SEED_TALL_PROXY",
+      "source": "03_WORK/NATIVE_TECHNICAL/beta_expanded_seed_sweep/ROOT_EXPANDED_GRID_RAW_RECHECK.json",
+      "sha256": "b4c9c82ca7df706452c037206744eaea4782db17271ed21ce66b6925f7ac2c20",
+      "positive_measured_predicate": "8 extra seeds648 chunks; normal0/72,onset204/352,distant217/224 tall solid proxy;7 distant no-tall and5 later returns.",
+      "verification": "local_exact_value_check_passed",
+      "does_not_prove": "Continuous geometry or visible end."
+    },
+    {
+      "id": "SIGNED_AXIS_GEOMETRY_VARIATION",
+      "source": "03_WORK/NATIVE_TECHNICAL/beta_geometric_comparisons/GEOMETRY_BUILD_RECEIPT.json",
+      "sha256": "97b2c35dcafbe0114e918168ba76e2d00da606ca78a3987365a5864df455d84f",
+      "positive_measured_predicate": "Same seed987654321 tested +X first Y127 coordinate12,550,821 vs +Z12,550,825.",
+      "verification": "local_exact_value_check_passed",
+      "does_not_prove": "Universal onset or native client image."
+    },
+    {
+      "id": "FAR_GEOMETRY_SEPARATE_SAMPLES",
+      "source": "03_WORK/NATIVE_TECHNICAL/beta_geometric_comparisons/GEOMETRY_BUILD_RECEIPT.json",
+      "sha256": "97b2c35dcafbe0114e918168ba76e2d00da606ca78a3987365a5864df455d84f",
+      "positive_measured_predicate": "Same seed1 +X two separate chunks X12,560,000 vs13,000,000; maximum solidY127 vs117; ceiling columns117 vs0.",
+      "verification": "local_exact_value_check_passed",
+      "does_not_prove": "Continuous gap geometry; no interpolation."
+    },
+    {
+      "id": "MATCHED_MODERN_TOGGLE_ONLY",
+      "source": "03_WORK/NATIVE_TECHNICAL/modern_expanded_column_sweep/ROOT_MODERN_EXPANDED_RAW_RECHECK.json",
+      "sha256": "3a2ac114b001eeab06c895264ea4013d26f7d527296301dffefc761ce5bfb18e",
+      "positive_measured_predicate": "Both master debug true; native toggle-only 1560 paired columns, End97 loss/67 gain, 866 changed/694 equal.",
+      "verification": "local_exact_value_check_passed",
+      "does_not_prove": "Actual rendered world, whole area proportion."
+    },
+    {
+      "id": "MODERN_NEGATIVE_AXIS_REAPPEARANCE",
+      "source": "03_WORK/NATIVE_TECHNICAL/modern_expanded_column_sweep/ROOT_MODERN_EXPANDED_RAW_RECHECK.json",
+      "sha256": "3a2ac114b001eeab06c895264ea4013d26f7d527296301dffefc761ce5bfb18e",
+      "positive_measured_predicate": "Seed20261230 negative Z actual matched base-column 0 then299 solid.",
+      "verification": "local_exact_value_check_passed",
+      "does_not_prove": "Continuous no-solid distance or full stage."
+    },
+    {
+      "id": "FEATURE_STAGE_COUNTEREXAMPLE",
+      "source": "05_EVIDENCE_VISUALS/MODERN_FEATURE_STAGE_PHONE_V2_RECEIPT.json",
+      "sha256": "7ec953a6eecdc29e3d6b894e5517d01bda6ce37dcf355084f110973ef752a625",
+      "positive_measured_predicate": "Separate native region earlier0 solids, feature-stage153 total across2 of9 chunks, center retains0.",
+      "verification": "local_exact_value_check_passed",
+      "does_not_prove": "Complete post-feature FULL world or client."
+    },
+    {
+      "id": "SEPARATE_INITIAL_NOISE_REAPPEARANCE",
+      "source": "03_WORK/NATIVE_TECHNICAL/NATIVE_MODERN_PROTOCHUNK_SWEEP_RECEIPT.json",
+      "sha256": "c388860e3f6255e6d0eeb451d6c3cff1acaf0c976aa58cb005f4176868691297",
+      "positive_measured_predicate": "Different seed1337 same initial noise-fill debug condition: solid0 atZ\u22122.9M and16209 atZ\u22123M.",
+      "verification": "local_exact_value_check_passed",
+      "does_not_prove": "Isolated base-column result or full stage equivalence, actual view."
+    }
+  ],
+  "open_claims": [
+    "Authentic historical and modern client footage",
+    "Actual camera/renderer/XZ view and stability",
+    "Actual input-to-frame and collision/traversal where claimed",
+    "Title visual feature endpoint if interpreted universally",
+    "Final original voice and finished movie"
+  ],
+  "publication_hold": true
+}

@@ -1,0 +1,17 @@
+{
+  "unit_test_fixture_only": true,
+  "negatives_rejected": [
+    "path_escape",
+    "changed_file_digest",
+    "false_verified",
+    "wrong_build",
+    "wrong_queue",
+    "wrong_release",
+    "invalid_time",
+    "bad_previous",
+    "chain_tamper",
+    "duplicate",
+    "extra_metadata"
+  ],
+  "native_captures_accepted": 0
+}
