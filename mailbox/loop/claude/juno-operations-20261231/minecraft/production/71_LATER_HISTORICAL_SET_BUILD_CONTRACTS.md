@@ -1,0 +1,21 @@
+# Later historical native set options (not yet built; distinct from modern FULL hold)
+
+Private owner-ordered Ashen slate. Stock Beta1.7.3 only where existing script/source explicitly specifies that version. Native authored disposable world and source test must be separate from actual authorized client capture. No real people/animals harmed, no frightening physical actor scenarios, no invented client views.
+
+## Ninth, My Minecraft World is Alive
+Two bright marker plots with equal actual local conditions, one marked shade bed and one unmarked control bed, source/display separated by exact earlier fixture's 32-block relationship. Ordinary path and small adjacent house/garden setting can be static original set. Native grass/dirt grow according to actual stock callback, not fictional cross-plot cause. If native light at supposedly bright cell is wrong, record exact failure and use source-derived bounded correction only; do not declare brightness from material/color. Fictional explicit wool metadata writes remain outside static stock save; actor must actually trigger them in declared authored world if filmed.
+
+## Tenth, This Isn’t My Minecraft Dog…
+Opening is explicitly actual modern actor/client scene, so do not replace it with historical Beta or claim same collar/name support. Existing Beta Wolf saved data and modern staged metadata codec are separate source records. A potential optional historical reference enclosure can show ordinary safe pet shelter only if it genuinely helps the earlier source test, not as modern footage. No harm, threatening animal behavior, false ownership transfer or real animal; controlled fictional synthetic owner labels/pen records only. No claim that matching texture proves animal identity. Modern FULL save currently blocked; future actual authorized client is necessary.
+
+## Eleventh, The Minecraft Void Isn’t Empty
+This is real historical diagnostic, not a supernatural authored event. Root stock Beta vertical accessor clamps raw block-light queries outside valid Y; that is not matter, entity occupancy, or traversable space. A future client composition may use an ordinary safe fixed platform/window in valid native terrain only. Never create a player spawn outside valid coordinates, forced falling, void travel or unsafe staging to dramatize it. If platform construction doesn't test the actual raw accessor, omit it and use exact diagnostic data rather than fabricate visible proof. Actual source rays and vertical range remain separate.
+
+## Twelfth, You Are Not Alone…
+A restrained authored test room with ordinary safe passive animal enclosure, distinct monitoring and observation stations. Stock actual registered Cow source probe and synthetic listener event callback are separate; an empty/opaque room itself proves nothing. If a physically persisted safe cow set is built via authorized historical stock source, do not claim it emitted the synthetic event or demonstrate natural voice/sound or actual actor. Preserve ordinary positive/negative geometric box controls, exact edge/intersection conditions, no hidden human or fake scare. A static save may load/simulate later; actual client never inferred.
+
+## Thirteenth, Something is Watching Me…
+Distinct original controlled observation corridor: two marked safe small animal locations at equal height, both test configurations clearly differentiated without secretly altering camera or view, one removable opaque stone blocker only if exact existing eye-ray geometry can be maintained. A native source-look helper directly invoked with angle cap is not autonomous behavior, perception, surveillance, or real person. If animals are authored stock entities, disclose staged context, no distress/harm; do not actually force AI or actor state unless separately legitimate and verified. Preserve direct-helper no-call control from prior exact source. A static set can help film later but cannot establish a creature chose to watch someone.
+
+## Common proof
+Use real previously authorized local native save and exact stock block states where feasible, no fabricated setup, no original files overwritten. Cold native readback / independent disk NBT and clearly listed unbuilt parts. Do not claim client runtime, game account, actual rendered scene, voice or final film. Owner title order and quiet publication hold remain intact.

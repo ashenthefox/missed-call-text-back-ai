@@ -1,0 +1,16 @@
+# Thirteenth original: actual stock-native orientation station pair
+
+Something is Watching Me… is the owner's exact title for an original scoped orientation/sight investigation. The two genuine native stock Beta1.7.3 authored station saves (seed42 format19132) contain two harmless passive Cow objects each at the same fixed equal-height positions, X8.5/Y76/Z8.5 and X12.5/Y76/Z8.5, four blocks apart east-west. Exact saved native Cow metadata identically matches across the two conditions, health10, no injury/motion, no Player tag, no actual AI tick or real observation. Actual future loaded animals may move; no real client or actor is claimed.
+
+Separate clear and blocked variants: only four exact authored block states and entire local chunk0,0 raw block array differ by actual stone ID1 at X10/Y76..79/Z8. Native Data and BlockLight arrays match; SkyLight and HeightMap differ as expected from the blocker. Broader saved world generation not identical:68/65 persisted chunks,49 populated each,16 differing shared chunks including actual blocker, four clear-only and one blocked-only. Actual open-sky 11×7 grass enclosure,40 fence collision cells each,195 supported foundation columns,2,888 actual authored positions in each save,126/125 inert body checks. Both have88 generated FallingSand and3 natural tile entities disclosed. No actual hidden human or real surveillance.
+
+Actual native cold source test:
+- Equal-height eye rays at Y77.105: clear native sight true / independent ray no hit; blocked sight false / independent ray hits actual stone at X10,Y77,Z8.
+- No direct look helper call: yaw remains0 in both.
+- Three explicit capped native helper invocations: yaw−30,−60,−90 with pitch0 in both, exact source unit-vector outputs checked within the source lookup tolerance, watch/path targets null and native object positions unchanged. This is only direct requested orientation, not autonomous target selection, conscious observation, natural fear, or a creature seeing through a wall.
+
+Root independent actual saved NBT and local raw array check:133 persisted chunks,665 native array digests,12 exact files, actual identical two Cow records per variant, exact four changed local blocks and native light/height fields, eight direct/no-call rows and separate eye conditions. Stock cold archive native replay byte-identical. Original diagram labels actual schematic source geometry, not Minecraft pixels.
+
+Future genuine historical client capture only when legitimately authorized: open separate fresh copies, verify actual current positions and harmless safe conditions, no forced actor/animal behavior. Show direct controlled source helper separately, actual gameplay may never reproduce autonomous behavior and must not be edited to imply it. Actual observer shelter, actor and camera footage remain missing. Central bounded answer is direct orientation versus separate visibility, not a hidden antagonist. No final voice or publication.
+
+World archive464b12ce97b69eed5a123d14dcf138857b7b37e32d82d4ec56212a55272c2c0d; sourcefe22ee228c6a7769c7b79a277fc2209ae98018e77895195d5c5647b8943748b1; receipt eeee0d4bbd4462bb3461dc35c52d196c09ed9c29a50d953e2117bac302d27f32; restore7d936238c8a63f166e9517f3a0e7d16aba5b55a958f30dcda7022329c741f0ed. Fresh authorized copies only, never overwrite original saves or bypass auth.

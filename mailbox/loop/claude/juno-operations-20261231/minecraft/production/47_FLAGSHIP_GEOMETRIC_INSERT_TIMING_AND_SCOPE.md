@@ -1,0 +1,10 @@
+# V11 original native geometry insert candidate
+Private source-only alternatives for S04 and S06. Existing V10 remains verified and rollback. Not gameplay or user film.
+
+**S04**: same earlier seed42 adjacent pair chart and own false-color 3D data representation remain; third stage adds a separate exact seven-chunk-per-axis comparison in seed987654321. Native measured first solid ceiling (Y127) appears at +X12,550,821 and +Z12,550,825 in the sampled strips, four blocks apart. The geometry is false-color raw IDs, not rendered Minecraft, and it is not a universal onset. The actor footage that may ultimately frame it still requires actual source. For original narration, append after the existing “It doesn't tell me how long the change lasts”: “Even in another seed, the first sampled ceiling-height column differed by four blocks between two axes.” Keep this clearly scoped and separate from adjacent seed42. The S04/S05 combined range allows space for the additional short line, but actual voice timing not recorded.
+
+**S06**: existing eight-seed table and distant no-tall/return evidence remain, with a separately labeled geometric illustration from seed1 +X. At X12,560,000: 117 ceiling-height columns, max solidY127. At X13,000,000: zero ceiling columns, max solidY117. These chunks are separated by 440,000 blocks: the graphic crops top Y96–127 and does not mesh or interpolate anything in the gap. It illustrates two measured samples, not a continuous disappearance. Do not imply the example itself proves the five later reappearances; that separate exact sample-statistics panel establishes the broader observed count.
+
+Exact geometry source: 524,288 frozen native raw voxel IDs, 116,661 source unit-grid faces, category/ray audit 646,897 pixels and 768 sampled independent depth checks; cold-derived meshes, raster and final original PNG byte-identical. Separate phone-first layouts from full exact native raster data were independently checked. No Minecraft textures, actual renderer, player, actor, voice or finished film.
+
+Do not replace any of the twelve genuine native client shots with the data render. No publication.

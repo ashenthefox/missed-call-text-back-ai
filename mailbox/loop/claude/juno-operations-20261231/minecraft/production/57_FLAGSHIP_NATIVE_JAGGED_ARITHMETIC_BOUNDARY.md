@@ -1,0 +1,14 @@
+# The sampled arithmetic failure (separate optional depth layer)
+
+The official 26.3-pre-2 native diagnostic bound the actual registered minecraft:jagged NoiseFunction for seed20261230 under matched master/debug-on conditions. Six samples compared X0 and X4 at Z0, −3,000,000 and −3,200,000. At Z0 all 32 constituent layers were finite. At the two distant Z values only layers 30 and 31 became nonfinite. All six direct scalar, direct 2D, uncached leaf, native volume and constituent weighted results matched their raw float bits.
+
+For the Z axis of these eight distant layer/sample records, the source-derived scaled native coordinate after wrapping/offset was less than the signed integer minimum. Native floor returned −2,147,483,648. The resulting supposed fraction was finite but enormous and negative (e.g. −252,516,144 at Z−3.2M, layer30). Native smoothstep then returned negative infinity. At X0 the two native layers returned negative infinity. At X4 one returned negative infinity, the other positive infinity; their native weighted sum was NaN (raw ffc00000). The same pattern was observed at both distant Z values. This is a bounded source arithmetic explanation, not a universal boundary, not the first position at which anything happens, and not an assertion that all output is always nonfinite.
+
+Fresh compilation reproduced 808 canonical native rows exactly. The independent root stdlib verifier recomputed all 576 axes and 192 layer accumulations, finite bits and NaN classification; native NaN bits separately match cold logs. Independent earlier support experiment reconstructs output bits and shows X4 nonfinite support can contaminate an X0 output even at zero interpolation weight. These are separate matching experiments, not a CPU SIMD runtime trace.
+
+Source native receipt e6f76ad9f6d8475e9994c2a2e066e31a0e7aad0052553bebd6410f3e6dd1599b. Cold archive 4873f15ea38d500df4e24aae7bbe509589b78792d897e56bbe37b344c6d9a1e8. Root verifier and receipt are adjacent to native source.
+
+Narration option for a separately timed technical appendix, not the flagship's human resolution:
+“In this tested version, the two highest-frequency noise layers received a coordinate outside the integer range used by their floor operation. The remaining fraction was no longer a normal fraction. That made their fade calculation non-finite. Four blocks away, two opposite infinities combined into something the interpolation couldn't recover from.”
+
+The on-screen card should name the exact version, seed, signed Z and X pair; show a normal control first; use native raw signs for the two layers. Never equate this explanation with the physical world border or the visible end. Preserve any held-out contradictory result. The main story need not spend time reciting integer numbers unless the viewer needs them to understand why the measurement changed.

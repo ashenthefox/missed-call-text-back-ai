@@ -1,0 +1,11 @@
+# Seventh film — separate authored final flat-gallery mosaic state
+
+A fresh copy of the original gallery has a distinctly labeled final artwork state. The prior source is an explicitly authored synthetic choice/provenance fixture, not a real person, consent or medical event. All visual objects are ordinary flat block artwork. No Player, real injury, actual actor action, actual client or footage.
+
+The independent root read of saved stock native NBT confirms all 11,839 other authored block/meta entries unchanged. Exactly four sample cells differ: green wool35:5 at (8,78,5) is removed and placed at (23,78,5); blue wool35:11 at (9,78,5) is removed and placed at (24,78,5). The total of these colors is unchanged, and the third control's count remains three. Before sample counts [3,1,3], after [1,3,3]; the two linked samples total four in both. Entity and tile lists, framing and backing remain exact. Only chunks (0,0),(1,0) changed Blocks/Data/SkyLight/BlockLight; HeightMap unchanged. Actual 80 persisted chunks, 400 native arrays, seven frozen files including metadata backup. All original 82 inert body/support checks and 77 unique safe cells unchanged.
+
+The separate explicit controller trace is the same 35 source rows as the prior authored seed42 fixture: two synthetic approved events, ten rejected events. No installed controller, authorizing tags or real consent are persisted. A fresh stock-copy read confirms the nine final sample states remain unchanged for 21 scheduler ticks without the controller. The fictional approval flag is a source annotation, never a real person's permission.
+
+Capture intent: in distinct actual authorized client copies, verify the ordinary source and final flat sample colors before accepting source shots. A paired static before/after proof may be presented as a declared authored set only; a continuous in-world transfer, character agency or injury cannot be inferred. The title remains conditional fictional narrative, not a claim about someone's body or suffering. Original source and first map stay immutable. Do not publish.
+
+Actual alternate save SHA80741be61040fc11de05f7832ed646740f4a487cf54013f95c37b1a9b7f663e2, source SHA50a13e7598b59ec4b083752adcecb8e887024d547d9441441194f88ddf2ec365, native source receipt fc9b2cfcb33eb44e1c9a0f999db10d300caf99842cf550daf82565170ca70d1b.

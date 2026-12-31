@@ -1,0 +1,11 @@
+# A sample outside the anchor changes the answer
+Exact official native pure sample fixture, seed20261230, X0/Z−3,200,000, same master-debug/experimental flags and source contexts. This is a more precise explanation of the measured discrepancy between a base column and actual isolated chunk fill. It is not an actual render or global cause of the Farlands.
+
+Native interpolation cell size is 4 horizontally and8 vertically in this source. At the fixed farther test anchor, the width 1×1 support lattice sampled only X0, with all49 vertical support points finite. Extending width in Z to1×2 added a Z+4 row at X0, still finite. Expanding X to2×1 added X4; X0 remained finite, but the new X4 support column had39 NaN native values between Y−56 and248 in steps of8. The actual anchor interpolation now returned320 NaN values among384 samples. The earlier Z−3M control already had nonfinite support in the tested rows.
+
+The exact stock interpolation arithmetic uses a + t × (b−a). Even at t=0, multiplying a NaN difference by zero does not make it a finite number. Native support values and raw output float bits were cold reproduced, and root independently reconstructed all384 values per case through explicit rounded float32 operations: 1,152 finite and1,920 NaN output bits across eight cases, exact match. This is the measured propagation mechanism. Upstream cause of the NaN within the child expression still needs its own separate controlled source analysis; do not call it an independently proven numeric overflow, physical terrain limit or rendered world feature.
+
+Original optional voice:
+“The position I asked for never changed. Enlarging the sample made the interpolation include another support column four blocks away. That column contained non-finite values. Even when the interpolation gave it zero weight, those values could still propagate into the result. In the test, the small query returned stone, and the actual chunk fill didn't.”
+
+The exact support sample and same-coordinate result should be drawn as diagnostic data, not fake footage. If the later source-backed upstream investigation can distinguish a further cause, present it separately without discarding the current measured result. Actual full client, GPU, visual endpoint, live movement and sound remain unverified. No public release.

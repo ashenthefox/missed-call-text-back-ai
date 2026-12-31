@@ -1,0 +1,13 @@
+# The calculation itself changed: original source-bound explanation
+Current V11 private media already shows matched base299 → actual chunk fill0, isolated stages only. Additional exact pure native density diagnosis explains why blindly treating a base-column query as a chunk is unreliable, while leaving actual internal NaN origin open.
+
+At fixed seed20261230 and exact tested X0, Z−3,200,000, with the Farlands experimental toggle and master-debug true, explicit test height384 native final-density sampling width1×1 returned299 positive finite values and 299 stone state IDs. Width16×16 returned320 NaN float values and64 finite negatives, with 0 stone, 374 air and10 lava. Those are actual raw native state/float bits, not infinities, missing data or a rendered shape. Null versus EMPTY Beardifier variants are identical in each tested shape.
+
+Widening the grid further, 50 pure shape fixtures (five X widths × five Z widths × two sampled Z positions) were cold byte-identical and root independently decoded all116 files. At the farther anchor, X width1 yields299 stone/no NaN in every tested Z width; X widths2,4,8,16 yield0 stone/320 NaN in every tested Z width. At the nearer anchor−3M, all25 tested shapes yield0 stone/320 NaN. This is a precisely bounded sampled width effect, not a universal world-coordinate threshold.
+
+Separate reflected evaluations of eight actual graph nodes localized observed divergence to the interpolation expression path. Its immediate BinaryFunction input **when separately sampled at the anchor** remained finite both widths. This does not prove the first internal arithmetic cause or the entire runtime stack. Support-lattice testing is a further separate native fixture, and source conclusion must wait for exact receipt.
+
+## Candidate original spoken extension
+“The two calls even sampled different-sized areas. In the smaller test, that column returned 299 stone states. In the larger test, the values changed, including 320 that weren't finite numbers. I varied the width independently. At this coordinate it was enough to reproduce the difference. I still had to find where that difference came from.”
+
+Keep the detailed chart labeled as a pure native sampler, not actual generated terrain or render. Present exact additional tested shape mechanism only after the earlier base→chunk contradiction, not as a claim that a visible Farlands wall exists. If the planning runtime cannot fit this extension and the eventual authentic visual scenes without rushing, extend original duration only as necessary rather than cut material proof. Current six source-video uses104s and 12 real-client shots missing remain unchanged until any separate new ledger. No final voice, gameplay or publication.

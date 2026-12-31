@@ -1,0 +1,11 @@
+# Farlands area arithmetic and evidential scope
+Direct reference source Wifies, “How Big Can Minecraft Get?” (wL29zuHt4CU; 12:19–13:27). The source panel discusses an assumed rough onset near twelve million and outer border, and later a modded extension/representable numerical maximum. Its stated surface-area/percentage does not follow from the idealized square-ring dimensions. This is an independent arithmetic check, not a claim that the old game generates a continuous square ring.
+
+A continuous **illustrative** region bounded by ±30,000,000 horizontally has square area (60,000,000)^2 = 3,600,000,000,000,000 square blocks. Subtracting an illustrative central square bounded by ±12,000,000 leaves 3,024,000,000,000,000 = 84%, not 95%. Replacing the interior half-width with illustrative 12,550,821 yields 2,969,907,568,903,836 square blocks or ~82.4974%. Neither illustrative threshold proves exact historical axis onset, shape, continuous terrain or physical accessibility.
+
+The actual historical Beta 1.7.3 stock normal-block-world lookup was separately measured and source-inspected, with asymmetric X upper exclusive and Z upper inclusive bounds. Its finite legal coordinate domain is a different quantity from this idealized ±30m ring and from a modern configured border. The exact legal lookup column count is 64,000,000 × 64,000,001 = 4,096,000,064,000,000; times 128 Y levels yields 524,288,008,192,000,000 possible coordinate slots, not actual solid blocks, space traversable or formation extent.
+
+Where a source mentions a modded extension or maximum numerical representation, treat it as a theoretical different setting. Native generator can output data beyond the world lookup domain and still does not prove the browser/client can render it or that a player can travel there. 
+   
+## Film consequence
+No giant percent or purported area estimate in final hook or marketing unless the exact region, coordinate semantics and sampled/observed scope support the measurement. The first film's title must ultimately answer finite in a clearly scoped way: sampled generation, world lookup, render distance and physical traversal all have independent gates. Keep the observed modern nonmonotonic counterexample and feature-stage correction, even if they complicate a dramatic ending.

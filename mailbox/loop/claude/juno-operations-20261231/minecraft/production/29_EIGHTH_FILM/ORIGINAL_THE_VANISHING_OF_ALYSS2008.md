@@ -1,0 +1,27 @@
+# The Vanishing of Alyss2008_ — original authored visibility mystery
+Eighth exact owner's title. Fictional username in a closed authored Minecraft world; no real account, external lookup, personal information or missing-person claim. Private HOLD. Different from fourth archival lineage, fifth score-holder identity and sixth responsive marker.
+
+## The missing label
+A small fictional community is finishing an exhibition. Alyss2008_ previously chose a specific recognizable skin and produced a recognizable contribution. When Ashen reviews an authored recording of the final construction, one familiar name label is not present where it was expected; the visual figure is still there, but observers disagree about whether it is the same participant. Some other figures look similar. The central question is how the source display condition changed, not whether a person has ceased to exist.
+
+Ordinary candidate: name-tag visibility settings or team visibility are observer/condition-dependent and may hide a label without removing underlying entity identity. Exact native chosen game version and renderer visibility code not yet verified. A genuine stock team/visibility-control source test can establish setting/state, not actual rendered pixels without client. Never infer real offline or disappearance from no tag, camera cut, or absent visual label.
+
+## Original fixture and human stakes
+The exhibition has two consenting fictional modes for how contributions are presented: named in a rehearsal, and intentionally anonymous during a display to avoid judging builds by author. The authored rule sets display eligibility separately from actual fictional participant record, with viewer perspectives in known teams/conditions. One recorded viewpoint omits Alyss's label under the agreed presentation condition; a separate source still identifies the same fictional participant through independently specified scene identity or participant record. No secret live-player stalking, no external metadata fabrication, no impersonation of a real username.
+
+Ashen wants to ensure the promised exhibition credit remains correct. A second fictional builder knows the anonymous display protocol and initially assumes Ashen understood it. Alyss's choice matters: she wants her work assessed before her identity is revealed. Both perception and consent have consequences. Narrator learns omission of a public label is not the same as a loss of identity, or authorization to expose private identity.
+
+## Seven original beats
+1. Normal exhibition rehearsal, two named fictional perspectives, unique actual in-game skins and agreed contributor ledger. Record baseline honestly.
+2. On one genuine authored viewpoint, the expected name label is missing; a visible figure remains. Pause on observable difference, no claim a person is gone.
+3. Ordinary matched control: name-tag settings or relevant team/observer state; test exact supported chosen stock version, same entity data with display rule changed. If no live native renderer, treat source and control state as technical data, not visual proof.
+4. Distinguish missing label from identity. Inspect actual fictional participant record/consented shot identities and independent source. Do not use similar skins or map markers alone as identity.
+5. Compare earlier rehearsal vs authorized anonymous display rule. The viewer now sees why one viewpoint lacks name label. The clue was an ordinary agreed presentation instruction, shown before payoff, not an arbitrary code or missing file.
+6. Character choice: do not expose anonymous contributor before the agreed reveal. Ask Alyss within the authored dialogue what she wants credited, and preserve that explicit choice rather than “solving” by violating a boundary. Actual native authored actor scene pending.
+7. Close visibility and consent question: the label vanished under a condition; no real person disappearance proved. Complete exhibit attribution as agreed. Next owner's “My Minecraft World is Alive” distinct setting, not a forced missing-person continuation.
+
+## Evidence and tone
+Original fictional concept, not a recreation of a creator's vanished-player story. No actual private user data or account lookup. No fabricated gameplay, no screenshots of real communications. Genuine stock visibility setting/renderer conditions may be tested in disposable source context; actual native scene and observer differences must be filmed and verified separately. No user world modification. Distinct role motives, avoid generic scares and meaningless walking. No publication until real accepted master and owner's direction.
+
+## Exact modern source nuance (before fixture final receipt)
+Candidate chosen exact 26.3-pre2 stock client source for team display control. HIDE_FOR_OTHER_TEAMS does not mean universally anonymous: an unteamed observer follows ordinary visibility, known same-team may see label where normal invisibility rules permit, explicitly other-team hides it. HIDE_FOR_OWN_TEAM reverses that team condition; NEVER hides in that branch, ALWAYS follows ordinary. AvatarRenderer has additional shouldShowName/custom-name and crosshair gate; distance and discrete/sneak conditions also matter. These are exact inspected source branches, not observed pixels. For original paired test fix actual same/different team, visibility, name/custom-name/crosshair, positions, views, distance and observer mode. Never infer connected participant or entity identity from absent label. Actual stock policy receipt and captured native views still pending.

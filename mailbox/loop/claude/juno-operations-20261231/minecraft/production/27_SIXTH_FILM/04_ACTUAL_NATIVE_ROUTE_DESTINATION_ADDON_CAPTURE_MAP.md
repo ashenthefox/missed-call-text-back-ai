@@ -1,0 +1,13 @@
+# Sixth film — separate explicitly authored route-destination native set
+
+This is a new disposable stock save working copy of the original route depot, not another naturally generated world or a replacement of its immutable starting-state archive. No Player tag, actual actor travel, inventory exchange, real delivery, ownership inference or client footage.
+
+The prior authored source fixture's exact seed42 left_action 30-row sequence is independently matched with only the clock origin changed from 1000 to 6000 and the row index omitted. At relative tick 20 ENTRY LEFT fresh event1 is explicitly accepted and moves the authored marker to WEST; tick21 duplicate,22 inactive,23 invalid/up or unpowered are rejected. At tick24 WEST LEFT fresh event2 is accepted and the authored marker is written to DEPOT. Native stock lever callbacks alone do not move this marker. This is a declared explicit authored source stage, not hidden vanilla logic.
+
+At the final saved state only ENTRY and DEPOT wool metadata change: (18,76,24) 5→7; (18,76,4) 7→5. Other 5,526 original authored positions are unchanged. Only the Data arrays in chunks (1,0) and (1,1) differ. One chest at (16,76,5) has three manually placed ordinary native item stacks: slot0 cobblestone 8, slot1 planks 4, slot2 stone 2 (damage 0 each). The other chest at (20,76,5) remains empty. All other tile and entity lists unchanged. The placement happens **after** the explicit authored terminal event, never by automatic route transport.
+
+Actual stock native save: 71 persisted chunks, 355 raw native array hashes, 7 files including metadata backup; 60 chunk LastUpdate values remain 6000 and 11 are 6024. All original67 inert geometry checks, 59 unique safe cells remain. Independent fresh native static baseline 21 ticks and eight levers ON/OFF (16 callbacks) leave marker and chest inventory unchanged with no controller installed. No hidden controller in the save.
+
+Capture intent when an actual authorized Beta client is available: open the separate starting-state and final-state copies in a controlled capture plan, check genuine loaded block markers and chest slots before approval. A truthful staged visual cut can show two explicitly authored states; a continuous route traversal, automatic shipment or gameplay causal sequence requires separate actual client recording and disclosure of authorship. Do not infer actor intention from these states or publish them as footage.
+
+Source raw SHA2020528847eb298260a74981392f5ba8975f1e9ed2e9e26092a13e2e9f4c27e5, source SHA201a364f011534c7665c45612c8a6b9c55251cca19ae10f436e13d316c4c4533, source receipt891e3f133937c158a9fb9b979851bb4e62eb04eecce1f8653c0615dcec6ef89c. Old depot archive remains exact.

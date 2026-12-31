@@ -1,0 +1,9 @@
+# The explanation that was not the whole explanation
+
+This separate evidence correction is essential to the flagship's scientific and narrative fairness. The earlier exact seed20261230, X0/X4 negative-Z measurements show native floor saturation, huge fraction, negative-infinite fade and nonfinite constituent samples. That remains an actual measured chain, not the only way to get a nonfinite constituent.
+
+A held-out signed grid (two additional seeds, both signs, three X values, three distant Z magnitudes and ordinary controls) produces 24 concrete cases in which a native constituent is infinite despite its fade being finite. For seed−1 x0 Z−2,850,000, the actual layer31 fade was finite at about −1.18×10³⁸, but native Perlin output +Inf. The later exact operation has not been isolated. The native pure width1/2 density/state pairs match at all42 sampled anchors; the earlier width discrepancy did not recur at these other conditions. Cold source and raw data independently verified.
+
+If the earlier detailed optional appendix is voiced at all, append this qualifier: “That explained those measurements, but it wasn't the whole explanation. In a different set of tests, the fade was still finite and the layer's answer was not. The earlier width difference didn't recur there either. I had a boundary in these measurements, not one rule for the entire world.”
+
+This is an original falsification beat, not a forced plot twist. The simpler V4 main voice only states the directly measured propagation at its exact support sample; it does not need an unproven generalized cause. This correction prevents presenting the optional technical appendix as comprehensive. Do not lengthen the main film merely to repeat technical facts. The final title stakes remain constrained by genuine client capture and exact known scope.

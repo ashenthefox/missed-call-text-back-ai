@@ -1,0 +1,12 @@
+# Beta raw onset topology and choice of a real future shot
+
+A new independent examination of all648 extra native raw chunk hashes (21,233,664 bytes) reconstructs each contiguous onset strip as 176 by16 horizontal cells at Y120 and Y127. The 32 strips comprise eight seeds × four signed directions; outward ordering is reversed for negative axes. Exactly72 ordinary control chunks have no solid material on either tested plane. This is a geometric 4-neighbor diagnostic over prepopulation native generator data, not the actual environment or client render.
+
+At Y127, 26,837 raw solid cells reconcile the original native tall-top count exactly. Every strip includes at least one cross-chunk connected component; only six have any fully solid 16-cell transverse row. Three strips have complete *interior* nonsolid rows between first and last solid, and five have nonsolid rows after first solid (including trailing rows). The largest components vary between141 and1,679 cells. At Y120, 26,953 actual solid cells, all32 cross-chunk, six full solid width, three interior-gap strips and four after-first-gap strips. Counts are per listed finite strips, not general world probabilities.
+
+Concrete raw comparison at Y127 (all transverse coordinates only 0..15):
+- seed20261230 +X: 1,679 solid cells, one component, 74 full solid rows, no interior gap; broad connected top-plane formation candidate.
+- seed1 +X: 361 solid cells, four components, 61 interior fully nonsolid rows, including interruption/reappearance; visually different candidate requiring real inspection.
+- seed20261230 +Z: 394 cells, four components and 22 interior gap rows. Same seed's two signed-direction samples have materially different topology.
+
+Do not say that the Farlands wall is continuously solid across all coordinates or that it ends at any tested gap: the narrow strip excludes the neighboring transverse cells and lower heights. A non-solid row could contain fluid, and solid topological connectivity is not camera visibility or walkability. Current staged populated Beta near/distant save candidates remain unchanged (the source raw seed20261230 is not an automatically staged new save). A film can present this as a bounded source diagram and use it to choose a genuine future capture, but actual build, seed, full camera surroundings, loading, performance and recorded footage must still pass. The original flagship V11 compact path and optional V12/V13 are unaffected; this is a separate evidence correction, not automatically added narration or a claim that extra time improves retention.

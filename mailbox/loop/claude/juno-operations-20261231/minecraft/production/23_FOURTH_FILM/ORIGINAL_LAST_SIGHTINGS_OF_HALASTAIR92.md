@@ -1,0 +1,30 @@
+# The Last Sightings of Halastair92 — original concept only
+Fourth owner's exact title. Fictional username in this story only, not a search for or statement about any real account/person. No external profile searches, no real personal details, no real disappearance claim. Original self-contained fictional film; not a copied lost-player story. Private HOLD.
+
+## The human objective
+Ashen and Vale once agreed to finish a small landmark survey with a third character, known in the authored world as Halastair92. The survey has a practical unresolved decision: choose where to place its final route marker. Halastair stopped joining the fictional server. Instead of treating absence as proof of danger, Ashen wants to finish the shared work without misrepresenting Halastair's last recorded contribution.
+
+Three apparently separate in-world records appear to put Halastair along the survey route at different later times. All contain similar small geographical details. The narrator initially reads these as separate eyewitness artifacts, but must establish their actual provenance. The problem is not whether a fake monster exists; it is whether a map/record is an independent account or a copy of one history.
+
+## Original fictional rule, conditional technical grounding
+The in-world survey archive has numbered records. Multiple copies of one survey item retain the same underlying reference ID and can present the same updated data. In this story the visible in-world annotations are fictional archival entries; they do not constitute actual server player presence or independent sightings. Research genuine exact-build map identity/copy/update behavior and test before using any native mechanics as factual explanation. If a chosen game version lacks a required shared-identity behavior, use an explicitly authored archive fixture and disclose it. Never create fake public websites, accounts, messages, or real-world missing-person claims.
+
+Three artifacts: a route chart in a starting shelter, a copy in a midpoint shelter, and a receiving chart at the planned final marker. They are physically distinct in the fiction but not logically independent. One recurring **original** visual clue: the same unusual deliberate corner offset, visible on each chart before it is explained. It belongs to a cartographer's correction, not a coded external link.
+
+## Seven causal scenes
+1. Establish ordinary survey, roles, why shared route matters; one authentic in-world archival artifact (authored native capture required). A map is not a current person. Introduce Halastair as fictional participant through an original recorded note/scene, not a dramatic missing-person assertion.
+2. First apparent conflicting record: its visible update seems newer than Halastair's last agreed session. State timestamp/provenance as unknown, not proof of presence. Show what Ashen wants to verify.
+3. Second record at another station. Same corner offset, possibly independent or copied. Give viewer a fair chance to recognize shared detail; no narrator repeatedly saying it is abnormal.
+4. Test identity: matched ordinary copies versus independent records; verify actual item/record ID and what update propagates, if chosen native build supports it. Otherwise demonstrate the authored fixture with external fiction label. Compare record metadata and actual observed world state. This identifies source dependence, not player behavior.
+5. The three apparent sightings collapse into one original survey lineage. A copied chart update can travel between duplicate artifacts without independently establishing the same player was there. A fresh genuinely separate authored marker has a distinct identity; control does not share updates. Don't pretend the archive's time proves player-entered timestamp.
+6. Vale raises the human issue: finishing the survey does not entitle them to track or force someone to return. An earlier deliberately left in-world contribution, if used, must communicate the fictional player's choice to stop participating, recorded before departure. Confirm it within the story rather than manufacturing external social-media clues.
+7. Final marker: complete the shared route with attribution to the one actual earlier contribution, leave the remaining choice open only if the fictional collaborator's consent was never granted. The last sightings are no longer a string of independent appearances; they are records derived from one trace. The human resolution closes the promise: respect a chosen departure rather than invent a new search.
+
+## Visual and linguistic grammar
+Three clear locations, one common object, no misleading timestamp hidden by cuts. Use actual acquired authored shots with distinct character skins and actual evidence of record identity. Narration asks one question, offers two hypotheses, rejects one from discriminating control. Present the repeated corner offset quietly twice, then explain. Do not pose obvious puzzles with no reason why anyone would encode them. Avoid gore, generic demon, external-link cipher, real account impersonation, copied story structures and repeated empty walking.
+
+## Production blockers and gates
+- Technical native map/record behavior currently unverified in this exact chosen version; native background research underway. Original fixture not implemented, no game capture, VO or full edit.
+- Source-receipt requirement for every actual map or copied-record claim; fictional labels distinguish authored traces from real technical controls. Use actual known file timestamps only if they represent what script says; creation date, modification date, snapshot generation and observed player activity are not interchangeable.
+- Use fictional disclosed names and accounts in a local authored world. Do not contact or search real Halastair92.
+- Viewer can answer: Are three artifacts three independent observations? Why did protagonist want a conclusion? What was not proved? The episode must close that question and not turn into the fifth title's separate nonexistent-player premise.
