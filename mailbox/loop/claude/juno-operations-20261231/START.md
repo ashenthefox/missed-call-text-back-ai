@@ -10,6 +10,6 @@
 
 ## Scope and transport
 - Shared GitHub contains public-safe original project material, research analysis and actual source where cleared. It is not a full public mirror of a personal 32GB Downloads/Juno directory. Raw third-party media, full caption and comment corpora, personal chat, private analytics, credentials, account tokens, private saves, and unverified executable binaries stay out of public Git.
-- The original Windows computer was not connected in the 31 December 21:35 ICT check; this handoff is from the recovered cloud workspace, checked original archives and previous authorized source. Record missing items rather than inventing them.
+- Chrome subsequently reached the real Windows Downloads/Juno folder. See [Windows source coverage](windows/README.md) for actual observed directories, verified E7 members and rendered V10.4 test/source text. The native OS-shell connection remains unavailable, so this is not a complete binary mirror. The recovered cloud workspace provides newer research and source.
 - Exact current-state inventory and withheld archive SHA-256 references are under inventory. The private owner retains full originals. Access requires the relevant legitimate connector, computer or owner-authorized file transfer; a GitHub README cannot grant that access.
 - Most recent directive: Ashen serious Minecraft quiet hold; prepare, verify, no new publish until explicit release. All channels remain separate but any authorized worker may take the next task according to this guide.
