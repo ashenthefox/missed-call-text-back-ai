@@ -1,0 +1,68 @@
+{
+  "video_id": "YISnxMg1nNM",
+  "scope": "whole native available caption UI; no AV",
+  "listing_seconds": 1738,
+  "cue_controls": 214,
+  "chapter_labels": 15,
+  "first_seconds": 3,
+  "last_seconds": 1733,
+  "quarter_seconds": 434.5,
+  "quarters": [
+    {
+      "all": 55,
+      "eligible_text_cues": 54,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 15,
+      "uncertainty": 8,
+      "first_person": 27,
+      "verification": 6,
+      "causal": 0,
+      "temporal": 27,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 54,
+      "eligible_text_cues": 53,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 19,
+      "uncertainty": 9,
+      "first_person": 32,
+      "verification": 1,
+      "causal": 0,
+      "temporal": 11,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 55,
+      "eligible_text_cues": 55,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 13,
+      "uncertainty": 5,
+      "first_person": 23,
+      "verification": 3,
+      "causal": 4,
+      "temporal": 15,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 50,
+      "eligible_text_cues": 40,
+      "explicit_music": 4,
+      "question_mark": 0,
+      "negation": 13,
+      "uncertainty": 4,
+      "first_person": 11,
+      "verification": 2,
+      "causal": 2,
+      "temporal": 13,
+      "explicit_speaker": 0
+    }
+  ],
+  "nonincreasing_starts": 0,
+  "lexical_excluded_epilogue_controls": 9,
+  "excluded_epilogue_start_seconds": 1666,
+  "count_method": "One hit per eligible displayed cue; no words; exclude quoted game epilogue and music ASR; see LEXICAL_CUE_METHOD.md."
+}

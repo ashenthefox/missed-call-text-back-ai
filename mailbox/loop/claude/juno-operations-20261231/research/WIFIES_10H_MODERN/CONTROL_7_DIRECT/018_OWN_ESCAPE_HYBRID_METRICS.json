@@ -1,0 +1,64 @@
+{
+  "video_id": "xORJ6sQsMbE",
+  "native_date": "2024-06-30",
+  "listing_seconds": 2779,
+  "cue_controls": 381,
+  "chapter_labels": 11,
+  "first_seconds": 0,
+  "last_seconds": 2777,
+  "scope": "technical narrative to explicit scripted fiction hybrid; mixed speaker; 28 music-marked spoken controls retained speech only, three marker-only plus one ambiguous trailing excluded, no AV or lyrics",
+  "quarters": [
+    {
+      "all": 92,
+      "eligible_text_cues": 91,
+      "explicit_music": 14,
+      "question_mark": 8,
+      "negation": 46,
+      "uncertainty": 28,
+      "first_person": 86,
+      "verification": 3,
+      "causal": 4,
+      "temporal": 47,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 89,
+      "eligible_text_cues": 89,
+      "explicit_music": 8,
+      "question_mark": 6,
+      "negation": 39,
+      "uncertainty": 29,
+      "first_person": 86,
+      "verification": 2,
+      "causal": 2,
+      "temporal": 44,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 109,
+      "eligible_text_cues": 109,
+      "explicit_music": 3,
+      "question_mark": 32,
+      "negation": 42,
+      "uncertainty": 22,
+      "first_person": 92,
+      "verification": 4,
+      "causal": 2,
+      "temporal": 30,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 91,
+      "eligible_text_cues": 88,
+      "explicit_music": 6,
+      "question_mark": 35,
+      "negation": 34,
+      "uncertainty": 8,
+      "first_person": 52,
+      "verification": 3,
+      "causal": 0,
+      "temporal": 19,
+      "explicit_speaker": 0
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "rows_checked": 577,
+  "actual_thumbnail_source_ids": 540,
+  "sparse_seek_previews": 214,
+  "negative_controls_rejected": 5,
+  "source_sha256": "284c46e60bb4f26019579497dbf9844073c30cc984dad248853632752bd5f6d0",
+  "scope": "File/hash/coverage integrity checks only; no audiovisual or caption correctness certification."
+}

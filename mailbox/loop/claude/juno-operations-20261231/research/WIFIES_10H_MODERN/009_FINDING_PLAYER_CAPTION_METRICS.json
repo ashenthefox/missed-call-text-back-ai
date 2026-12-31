@@ -1,0 +1,73 @@
+{
+  "video_id": "mmL4kosieGs",
+  "scope": "native public transcript UI, all available caption controls; no AV",
+  "listing_seconds": 1953,
+  "cue_controls": 228,
+  "chapter_labels": 12,
+  "first_seconds": 0,
+  "last_seconds": 1923,
+  "quarter_cues": [
+    63,
+    57,
+    58,
+    50
+  ],
+  "quarter_explicit_music_markers": [
+    0,
+    1,
+    0,
+    4
+  ],
+  "largest_start_gaps_seconds": [
+    [
+      1805,
+      1841,
+      36
+    ],
+    [
+      1841,
+      1874,
+      33
+    ],
+    [
+      665,
+      690,
+      25
+    ],
+    [
+      1772,
+      1796,
+      24
+    ],
+    [
+      893,
+      911,
+      18
+    ],
+    [
+      1384,
+      1401,
+      17
+    ],
+    [
+      1401,
+      1416,
+      15
+    ],
+    [
+      699,
+      713,
+      14
+    ],
+    [
+      1909,
+      1923,
+      14
+    ],
+    [
+      539,
+      552,
+      13
+    ]
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "scope": "Complete primary native channel catalogue; views rounded display, duration accessibility rounded downward where seconds suppressed, age relative; format labels heuristic overlapping, ranked eras are operational partitions not exact dates; no causal interpretation.",
+  "source_sha256": "77cde0dbfce0f87f40cfc8a9af9b63e5ece4fe8d8800ff6b60d8666a734e345f",
+  "all": {
+    "n": 540,
+    "approx_median_duration_s": 635.5,
+    "sum_approx_duration_s": 383446,
+    "approx_median_views": 5700.0,
+    "question_mark": 97,
+    "first_person_title": 75,
+    "literal_number": 287,
+    "quoted": 3,
+    "all_caps_heuristic": 82
+  },
+  "eras": {
+    "modern_1_24": {
+      "n": 24,
+      "approx_median_duration_s": 1860.0,
+      "sum_approx_duration_s": 59760,
+      "approx_median_views": 5050000.0,
+      "question_mark": 7,
+      "first_person_title": 4,
+      "literal_number": 7,
+      "quoted": 3,
+      "all_caps_heuristic": 0
+    },
+    "bridge_25_60": {
+      "n": 36,
+      "approx_median_duration_s": 856.5,
+      "sum_approx_duration_s": 32902,
+      "approx_median_views": 2350000.0,
+      "question_mark": 15,
+      "first_person_title": 1,
+      "literal_number": 15,
+      "quoted": 0,
+      "all_caps_heuristic": 0
+    },
+    "vsauce_61_100": {
+      "n": 40,
+      "approx_median_duration_s": 792.0,
+      "sum_approx_duration_s": 31408,
+      "approx_median_views": 1000000.0,
+      "question_mark": 19,
+      "first_person_title": 2,
+      "literal_number": 5,
+      "quoted": 0,
+      "all_caps_heuristic": 0
+    },
+    "challenge_101_180": {
+      "n": 80,
+      "approx_median_duration_s": 727.0,
+      "sum_approx_duration_s": 61375,
+      "approx_median_views": 25000.0,
+      "question_mark": 7,
+      "first_person_title": 4,
+      "literal_number": 51,
+      "quoted": 0,
+      "all_caps_heuristic": 6
+    },
+    "early_181_300": {
+      "n": 120,
+      "approx_median_duration_s": 593.0,
+      "sum_approx_duration_s": 70452,
+      "approx_median_views": 3900.0,
+      "question_mark": 8,
+      "first_person_title": 24,
+      "literal_number": 61,
+      "quoted": 0,
+      "all_caps_heuristic": 13
+    },
+    "foundations_301_539": {
+      "n": 239,
+      "approx_median_duration_s": 490,
+      "sum_approx_duration_s": 117109,
+      "approx_median_views": 1600,
+      "question_mark": 41,
+      "first_person_title": 39,
+      "literal_number": 147,
+      "quoted": 0,
+      "all_caps_heuristic": 63
+    },
+    "live": {
+      "n": 1,
+      "approx_median_duration_s": 10440,
+      "sum_approx_duration_s": 10440,
+      "approx_median_views": 68000,
+      "question_mark": 0,
+      "first_person_title": 1,
+      "literal_number": 1,
+      "quoted": 0,
+      "all_caps_heuristic": 0
+    }
+  },
+  "labels": {
+    "mystery_horror": {
+      "n": 32,
+      "approx_median_duration_s": 1140.0,
+      "sum_approx_duration_s": 56346,
+      "approx_median_views": 3700000.0,
+      "question_mark": 6,
+      "first_person_title": 4,
+      "literal_number": 8,
+      "quoted": 3,
+      "all_caps_heuristic": 1
+    },
+    "quantified_question": {
+      "n": 55,
+      "approx_median_duration_s": 595,
+      "sum_approx_duration_s": 31279,
+      "approx_median_views": 18000,
+      "question_mark": 49,
+      "first_person_title": 0,
+      "literal_number": 29,
+      "quoted": 0,
+      "all_caps_heuristic": 13
+    },
+    "challenge_test": {
+      "n": 43,
+      "approx_median_duration_s": 863,
+      "sum_approx_duration_s": 45747,
+      "approx_median_views": 159000,
+      "question_mark": 14,
+      "first_person_title": 7,
+      "literal_number": 13,
+      "quoted": 0,
+      "all_caps_heuristic": 1
+    },
+    "hermitcraft": {
+      "n": 129,
+      "approx_median_duration_s": 377,
+      "sum_approx_duration_s": 60855,
+      "approx_median_views": 10000,
+      "question_mark": 32,
+      "first_person_title": 7,
+      "literal_number": 95,
+      "quoted": 0,
+      "all_caps_heuristic": 25
+    },
+    "series_logcraft": {
+      "n": 56,
+      "approx_median_duration_s": 740.0,
+      "sum_approx_duration_s": 40774,
+      "approx_median_views": 745.5,
+      "question_mark": 1,
+      "first_person_title": 10,
+      "literal_number": 53,
+      "quoted": 0,
+      "all_caps_heuristic": 19
+    },
+    "tutorial_technical": {
+      "n": 68,
+      "approx_median_duration_s": 594.0,
+      "sum_approx_duration_s": 37582,
+      "approx_median_views": 2000.0,
+      "question_mark": 2,
+      "first_person_title": 3,
+      "literal_number": 39,
+      "quoted": 0,
+      "all_caps_heuristic": 12
+    },
+    "pvp_minigames": {
+      "n": 79,
+      "approx_median_duration_s": 525,
+      "sum_approx_duration_s": 51498,
+      "approx_median_views": 1500,
+      "question_mark": 6,
+      "first_person_title": 17,
+      "literal_number": 24,
+      "quoted": 0,
+      "all_caps_heuristic": 8
+    },
+    "creator_self_reflection": {
+      "n": 29,
+      "approx_median_duration_s": 483,
+      "sum_approx_duration_s": 15011,
+      "approx_median_views": 1700,
+      "question_mark": 1,
+      "first_person_title": 15,
+      "literal_number": 11,
+      "quoted": 0,
+      "all_caps_heuristic": 5
+    },
+    "curated_list": {
+      "n": 72,
+      "approx_median_duration_s": 665.5,
+      "sum_approx_duration_s": 48085,
+      "approx_median_views": 25000.0,
+      "question_mark": 1,
+      "first_person_title": 0,
+      "literal_number": 66,
+      "quoted": 0,
+      "all_caps_heuristic": 6
+    },
+    "music_related_title_only": {
+      "n": 3,
+      "approx_median_duration_s": 101,
+      "sum_approx_duration_s": 286,
+      "approx_median_views": 4900,
+      "question_mark": 0,
+      "first_person_title": 1,
+      "literal_number": 1,
+      "quoted": 0,
+      "all_caps_heuristic": 0
+    }
+  }
+}

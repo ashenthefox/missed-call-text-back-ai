@@ -1,0 +1,32 @@
+{
+  "video_id": "izNezNuv9sU",
+  "status": "full_available_ui_panel_read",
+  "timestamped_controls": 1283,
+  "chapters": 13,
+  "first_s": 0,
+  "last_s": 5269,
+  "quarter_span_s": 1320,
+  "quarters": [
+    {
+      "all": 446,
+      "explicit_speaker_label": 180
+    },
+    {
+      "all": 289,
+      "explicit_speaker_label": 288
+    },
+    {
+      "all": 319,
+      "explicit_speaker_label": 309
+    },
+    {
+      "all": 229,
+      "explicit_speaker_label": 194
+    }
+  ],
+  "explicit_standard_music_marker_count": 0,
+  "nonincreasing_starts": 11,
+  "duplicate_overlapping_text_in_UI": true,
+  "av_verified": false,
+  "warning": "Cue controls, not unique sentences. No AV verification. Absence of explicit music tag does not establish audio."
+}

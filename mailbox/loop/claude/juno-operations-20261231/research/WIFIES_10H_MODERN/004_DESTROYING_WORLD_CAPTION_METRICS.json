@@ -1,0 +1,30 @@
+{
+  "video_id": "NnTycJg1MIo",
+  "status": "full_available_ui_panel_read",
+  "timestamped_controls": 513,
+  "chapters": 16,
+  "first_s": 0,
+  "last_s": 7349,
+  "quarter_span_s": 1837.5,
+  "all": [
+    106,
+    116,
+    162,
+    129
+  ],
+  "explicit_speaker_label": [
+    20,
+    59,
+    67,
+    111
+  ],
+  "explicit_music_marker": [
+    0,
+    0,
+    0,
+    4
+  ],
+  "nonincreasing_starts": 0,
+  "av_verified": false,
+  "warning": "Caption starts only; no audio/shot inference, exact recording duration unverified."
+}

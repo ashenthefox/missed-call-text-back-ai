@@ -1,0 +1,270 @@
+{
+  "source_title_metadata_sha256": "593368a117748a2366cb75231692375015d74c8d1156d7b3510d60162067fa51",
+  "source_coverage_sha256": "e4741f9390b0aa6d7d9411a64fa16e181281e241d2a0e0b55265f1f1d62ece50",
+  "title_family_overlap_allowed": true,
+  "families": {
+    "challenge_test": {
+      "all_titles": 43,
+      "full_sources": 18,
+      "access_bounded": 1,
+      "unreacquired": 24,
+      "coverage_percent": 41.86,
+      "first_unreviewed_exact_ids": [
+        "9sMV5edAZPs",
+        "BUPd3Qqfc1A",
+        "1Sf437NKUPs",
+        "xORJ6sQsMbE",
+        "oOqDCfPZhIc",
+        "q4kF83sWp0I"
+      ]
+    },
+    "creator_self_reflection": {
+      "all_titles": 29,
+      "full_sources": 21,
+      "access_bounded": 1,
+      "unreacquired": 7,
+      "coverage_percent": 72.41,
+      "first_unreviewed_exact_ids": [
+        "JrjRWZasxUk",
+        "11zNjxKw2VU",
+        "d8tm86FtzSo",
+        "WDWQsQHKjqM",
+        "l8zEl13TT94",
+        "mjZjaqmTKnI"
+      ]
+    },
+    "curated_list": {
+      "all_titles": 72,
+      "full_sources": 15,
+      "access_bounded": 4,
+      "unreacquired": 53,
+      "coverage_percent": 20.83,
+      "first_unreviewed_exact_ids": [
+        "IlOAhDY97Ac",
+        "Cm9yAkPqqig",
+        "GMr5Id1IxBw",
+        "5mnbYTb49_8",
+        "SxgXWiqdE7g",
+        "zDRjXA8Oqvk"
+      ]
+    },
+    "hermitcraft": {
+      "all_titles": 129,
+      "full_sources": 26,
+      "access_bounded": 3,
+      "unreacquired": 100,
+      "coverage_percent": 20.16,
+      "first_unreviewed_exact_ids": [
+        "EYTfSCT4NaY",
+        "UO1sL66fqoM",
+        "z3Dv3Q2BrO4",
+        "NEBxbkFGDIs",
+        "xqnqppo-nkg",
+        "zlotc9vOLTU"
+      ]
+    },
+    "music_related_title_only": {
+      "all_titles": 3,
+      "full_sources": 0,
+      "access_bounded": 0,
+      "unreacquired": 3,
+      "coverage_percent": 0.0,
+      "first_unreviewed_exact_ids": [
+        "OK39MYt9IN8",
+        "7KnyaHpZCm8",
+        "JUaiaki7IF8"
+      ]
+    },
+    "mystery_horror": {
+      "all_titles": 32,
+      "full_sources": 25,
+      "access_bounded": 0,
+      "unreacquired": 7,
+      "coverage_percent": 78.12,
+      "first_unreviewed_exact_ids": [
+        "FaUewQqahA4",
+        "JEYNkKeS9dc",
+        "Zr-9J5ZS7xA",
+        "LHcATLp480s",
+        "4gi_9AWAOpQ",
+        "UKhOOUt3k7s"
+      ]
+    },
+    "pvp_minigames": {
+      "all_titles": 79,
+      "full_sources": 23,
+      "access_bounded": 2,
+      "unreacquired": 54,
+      "coverage_percent": 29.11,
+      "first_unreviewed_exact_ids": [
+        "EYTfSCT4NaY",
+        "4gi_9AWAOpQ",
+        "ZLiMU3_egBY",
+        "EzTzOGd4CPo",
+        "JmmmKzZtUDM",
+        "07uC5G9XSsw"
+      ]
+    },
+    "quantified_question": {
+      "all_titles": 55,
+      "full_sources": 16,
+      "access_bounded": 0,
+      "unreacquired": 39,
+      "coverage_percent": 29.09,
+      "first_unreviewed_exact_ids": [
+        "p32SFEmQ6eU",
+        "AbfVDcZwNnU",
+        "HYx8lQofTIM",
+        "gHmWp1efepg",
+        "1C8PKsAZ4Bw",
+        "a0lVCqAVrGw"
+      ]
+    },
+    "series_logcraft": {
+      "all_titles": 56,
+      "full_sources": 26,
+      "access_bounded": 0,
+      "unreacquired": 30,
+      "coverage_percent": 46.43,
+      "first_unreviewed_exact_ids": [
+        "6nEJmc3Hf8g",
+        "AtMXkAKnOcU",
+        "TEJqk5dove0",
+        "jKY3UpkQEI8",
+        "0CHWVSUtMTQ",
+        "4mfHHbz-VYs"
+      ]
+    },
+    "tutorial_technical": {
+      "all_titles": 68,
+      "full_sources": 51,
+      "access_bounded": 1,
+      "unreacquired": 16,
+      "coverage_percent": 75.0,
+      "first_unreviewed_exact_ids": [
+        "7b-7uiBZ6AM",
+        "UKhOOUt3k7s",
+        "v4NavezXT4E",
+        "jiZ9hFUtoAs",
+        "aihYOMgyLtI",
+        "eC9ZV_dug28"
+      ]
+    },
+    "unlabelled_by_title_heuristic": {
+      "all_titles": 107,
+      "full_sources": 35,
+      "access_bounded": 3,
+      "unreacquired": 69,
+      "coverage_percent": 32.71,
+      "first_unreviewed_exact_ids": [
+        "OSGSROIs8cI",
+        "BfjcjSh-u2A",
+        "V0xVDGaML-E",
+        "84N55jsSBWg",
+        "Dfbsk60KGb0",
+        "_fqjDAR6MNI"
+      ]
+    }
+  },
+  "era": {
+    "bridge_25_60": {
+      "all_titles": 36,
+      "full_sources": 18,
+      "access_bounded": 0,
+      "unreacquired": 18,
+      "coverage_percent": 50.0,
+      "first_unreviewed_exact_ids": [
+        "BfjcjSh-u2A",
+        "JEYNkKeS9dc",
+        "Zr-9J5ZS7xA",
+        "TDoQUC-iA8M",
+        "1Ws4Qtu4TVY",
+        "iSrVBF5X74I"
+      ]
+    },
+    "challenge_101_180": {
+      "all_titles": 80,
+      "full_sources": 18,
+      "access_bounded": 3,
+      "unreacquired": 59,
+      "coverage_percent": 22.5,
+      "first_unreviewed_exact_ids": [
+        "kLoqsYSQYw0",
+        "dADRa4H1g5Y",
+        "NpVBeG2fv8Y",
+        "c5-HjAIzGBU",
+        "EYTfSCT4NaY",
+        "4gi_9AWAOpQ"
+      ]
+    },
+    "early_181_300": {
+      "all_titles": 120,
+      "full_sources": 41,
+      "access_bounded": 2,
+      "unreacquired": 77,
+      "coverage_percent": 34.17,
+      "first_unreviewed_exact_ids": [
+        "Tddf1WUaAEA",
+        "E5j-6qAVSrY",
+        "qQgIt6ap89U",
+        "1MTH_Ei3xmw",
+        "bFYiJY8QCNk",
+        "pW1kd8exTx4"
+      ]
+    },
+    "foundations_301_539": {
+      "all_titles": 239,
+      "full_sources": 99,
+      "access_bounded": 7,
+      "unreacquired": 133,
+      "coverage_percent": 41.42,
+      "first_unreviewed_exact_ids": [
+        "0RBPI0T1ToQ",
+        "N2tgS2GqGY0",
+        "AtMXkAKnOcU",
+        "yXFGdKvhfn8",
+        "lunYv9uGDY0",
+        "UurOvvkfMfw"
+      ]
+    },
+    "live": {
+      "all_titles": 1,
+      "full_sources": 0,
+      "access_bounded": 1,
+      "unreacquired": 0,
+      "coverage_percent": 0.0,
+      "first_unreviewed_exact_ids": []
+    },
+    "modern_1_24": {
+      "all_titles": 24,
+      "full_sources": 16,
+      "access_bounded": 0,
+      "unreacquired": 8,
+      "coverage_percent": 66.67,
+      "first_unreviewed_exact_ids": [
+        "9sMV5edAZPs",
+        "BUPd3Qqfc1A",
+        "FaUewQqahA4",
+        "1Sf437NKUPs",
+        "OSGSROIs8cI",
+        "xORJ6sQsMbE"
+      ]
+    },
+    "vsauce_61_100": {
+      "all_titles": 40,
+      "full_sources": 21,
+      "access_bounded": 0,
+      "unreacquired": 19,
+      "coverage_percent": 52.5,
+      "first_unreviewed_exact_ids": [
+        "V0xVDGaML-E",
+        "HYx8lQofTIM",
+        "mnZB_ozHwpg",
+        "84N55jsSBWg",
+        "gHmWp1efepg",
+        "1C8PKsAZ4Bw"
+      ]
+    }
+  },
+  "scope": "The label groups are heuristic title features, not verified narrative genres or exclusive classifications. A full dialogue panel is not actual authored speech, moving AV, quality/causal/viewer evidence. Unreviewed list is scheduling only; not unavailable."
+}

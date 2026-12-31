@@ -1,0 +1,30 @@
+{
+  "video_id": "0cq6v-GxwlA",
+  "status": "full_available_ui_panel_read",
+  "timestamped_controls": 640,
+  "chapters": 12,
+  "start_s": 18,
+  "last_s": 5335,
+  "quarter_span_s": 1339.25,
+  "all": [
+    169,
+    149,
+    166,
+    156
+  ],
+  "explicit_music_or_singing": [
+    21,
+    21,
+    17,
+    7
+  ],
+  "non_explicit_music_whitespace_tokens": [
+    3534,
+    2534,
+    2925,
+    2605
+  ],
+  "nonincreasing_starts": 0,
+  "av_verified": false,
+  "warning": "Mixed-speaker public caption starts only; no clean speaker timing, music identification or AV playback."
+}

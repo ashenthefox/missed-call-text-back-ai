@@ -1,0 +1,64 @@
+{
+  "video_id": "BUPd3Qqfc1A",
+  "native_date": "2025-02-12",
+  "listing_seconds": 1832,
+  "cue_controls": 230,
+  "chapter_labels": 9,
+  "first_seconds": 0,
+  "last_seconds": 1824,
+  "scope": "mixed retrospective host and live multi-player speech; three marker-only; no AV",
+  "quarters": [
+    {
+      "all": 60,
+      "eligible_text_cues": 58,
+      "explicit_music": 2,
+      "question_mark": 0,
+      "negation": 28,
+      "uncertainty": 8,
+      "first_person": 50,
+      "verification": 1,
+      "causal": 3,
+      "temporal": 23,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 57,
+      "eligible_text_cues": 57,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 23,
+      "uncertainty": 15,
+      "first_person": 47,
+      "verification": 0,
+      "causal": 2,
+      "temporal": 23,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 57,
+      "eligible_text_cues": 56,
+      "explicit_music": 1,
+      "question_mark": 0,
+      "negation": 22,
+      "uncertainty": 18,
+      "first_person": 47,
+      "verification": 1,
+      "causal": 3,
+      "temporal": 15,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 56,
+      "eligible_text_cues": 56,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 19,
+      "uncertainty": 12,
+      "first_person": 45,
+      "verification": 2,
+      "causal": 2,
+      "temporal": 18,
+      "explicit_speaker": 0
+    }
+  ]
+}

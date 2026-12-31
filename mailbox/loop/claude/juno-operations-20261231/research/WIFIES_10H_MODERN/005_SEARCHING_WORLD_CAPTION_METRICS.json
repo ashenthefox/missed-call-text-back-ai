@@ -1,0 +1,34 @@
+{
+  "video_id": "3V7Rvo4Gvic",
+  "status": "full_available_ui_panel_read",
+  "timestamped_controls": 285,
+  "chapters": 13,
+  "start": "0:00",
+  "last": "41:26",
+  "quarter_span_s": 627,
+  "quarters": [
+    {
+      "all": 71,
+      "explicit_music_or_singing": 15,
+      "non_explicit_music_whitespace_tokens": 1193
+    },
+    {
+      "all": 81,
+      "explicit_music_or_singing": 30,
+      "non_explicit_music_whitespace_tokens": 912
+    },
+    {
+      "all": 95,
+      "explicit_music_or_singing": 57,
+      "non_explicit_music_whitespace_tokens": 508
+    },
+    {
+      "all": 38,
+      "explicit_music_or_singing": 18,
+      "non_explicit_music_whitespace_tokens": 371
+    }
+  ],
+  "nonincreasing_starts": 2,
+  "av_verified": false,
+  "warning": "Caption starts and crude non-music-marked token counts, not actual AV silence or clean narrator words."
+}

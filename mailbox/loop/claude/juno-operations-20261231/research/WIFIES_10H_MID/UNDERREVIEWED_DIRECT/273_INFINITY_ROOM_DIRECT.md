@@ -1,0 +1,20 @@
+# Functional Infinity Room — complete native caption panel; critical FAR counterexample
+Source https://www.youtube.com/watch?v=_u1manAEmZo; native listing 4:15. Entire 33 timestamp controls and three chapter labels, 0:01–4:11. Caption-only; actual geometry, coordinates and command blocks not independently viewed; original review not a reconstruction of source build.
+
+## Mechanism versus claimed infinity
+- 0:06–0:29: creator attributes inspiration to earlier creator investigating apparent endless room that actually hits wall. Positioning is deliberate concept adaptation, not a naturally occurring world anomaly.
+- 0:29–1:28: claims movement can continue indefinitely in three cardinal directions, but entrance excludes fourth. Anticipates skeptical objection: no visible point of reference, how establish motion? Offers fist-bob animation as local movement indicator. **Animation is not proof net physical displacement.** The deliberate removal of landmarks makes observed motion compatible with a bounded room, not evidence of infinite geometry.
+- 1:35–1:59: explicitly identifies F3 world coordinates as clue exposing mechanism; when approach a barrier, player is relocated to center. This is a finite reset loop allowing repeated input, not unbounded world size. Creator explicitly says design not vanilla. Caption does not independently establish exact room dimensions, actual coordinates or configuration; do not claim true spatial infinity.
+- 2:06–2:47: introduces visible reference point in ceiling and says recurring return beneath it makes loop visible. Orthogonal observation distinguishes displacement from continuous apparent movement. Restores reference cue then explains function. This is unusually strong early Wifies evidence demonstration: initial misleading representation, skeptical counterargument, positive hidden-state evidence, then control with external reference. No copied mechanism or design necessary for FAR.
+- 2:55–3:29: creator attributes implementation to command-based relocation triggered near boundary, explicitly staged. No corresponding natural generation issue verified. Fourth edge exception is deliberate entrance, so even operational claim is direction-limited. No command recipe reproduced in this ledger.
+- 3:38–4:11: closes as concept demonstration with practical potential; says not sure which future uses. Disclosed fabricated environment and explanation resolve title in operational sense but not an empirical infinite-world claim.
+
+## Original FAR mandatory negative controls
+1. Distinguish input, motion animation, net global position, cumulative travelled path and generated terrain extent. Record native coordinates before and after controlled movement, preserving sign and frame of reference.
+2. Use persistent externally identifiable landmarks and independent read-only world state where permitted; if observer seems to move but reported location repeats, classify loop/reset or measurement artifact before supernatural explanation.
+3. Check directional asymmetry: identical conditions along ±X and ±Z, define cross-axis invariants. Finite evidence must establish actual boundary in tested native version; never assert universal finite geometry from manipulated set or animation.
+4. Include environment provenance/version, game mode and disclosed modifications. A staged illusion cannot prove native engine behavior. The user's FAR first film must not secretly implement a command loop or copy the white-room sequence; use original actual technical result and truthful visual evidence.
+5. Give viewer one observer-independent measurement before final conclusion and one falsifier, ideally both coordinate and independently recognizable physical reference.
+
+## Language metrics
+255s, quarter controls9/8/7/9; eligible8/8/7/5; music1/0/0/2. Negation5/2/4/1; uncertainty1/3/1/1; first-person5/8/6/5; verification0/1/2/1; causal1/0/2/1; temporal4/3/0/2. Question marks and explicit speaker labels0 throughout. Verification appears after skeptical local-animation claim and peaks during explicit reference/control explanation. This is a source-specific linguistic transition, no retention or shot-time claim.

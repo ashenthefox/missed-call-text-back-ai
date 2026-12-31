@@ -1,0 +1,74 @@
+{
+  "video_id": "II5h5V1Cov0",
+  "scope": "full native public caption UI, no AV",
+  "listing_seconds": 2161,
+  "cue_controls": 306,
+  "chapter_labels": 10,
+  "first_seconds": 0,
+  "last_seconds": 2160,
+  "quarter_cues": [
+    77,
+    83,
+    76,
+    70
+  ],
+  "quarter_explicit_music_markers": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "nonincreasing_starts": 2,
+  "largest_start_gaps_seconds": [
+    [
+      1905,
+      1942,
+      37
+    ],
+    [
+      1529,
+      1556,
+      27
+    ],
+    [
+      1872,
+      1897,
+      25
+    ],
+    [
+      1632,
+      1653,
+      21
+    ],
+    [
+      1682,
+      1701,
+      19
+    ],
+    [
+      2146,
+      2160,
+      14
+    ],
+    [
+      1468,
+      1481,
+      13
+    ],
+    [
+      96,
+      108,
+      12
+    ],
+    [
+      235,
+      246,
+      11
+    ],
+    [
+      1264,
+      1275,
+      11
+    ]
+  ]
+}

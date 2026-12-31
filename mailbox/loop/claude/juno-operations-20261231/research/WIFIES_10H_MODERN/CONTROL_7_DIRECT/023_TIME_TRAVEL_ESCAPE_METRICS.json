@@ -1,0 +1,64 @@
+{
+  "video_id": "oOqDCfPZhIc",
+  "native_date": "2024-01-24",
+  "listing_seconds": 1224,
+  "cue_controls": 153,
+  "chapter_labels": 8,
+  "first_seconds": 0,
+  "last_seconds": 1219,
+  "scope": "mainly Wifies retrospective and live first person; no AV",
+  "quarters": [
+    {
+      "all": 39,
+      "eligible_text_cues": 39,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 14,
+      "uncertainty": 7,
+      "first_person": 33,
+      "verification": 3,
+      "causal": 5,
+      "temporal": 14,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 38,
+      "eligible_text_cues": 38,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 16,
+      "uncertainty": 8,
+      "first_person": 34,
+      "verification": 0,
+      "causal": 2,
+      "temporal": 19,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 38,
+      "eligible_text_cues": 38,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 21,
+      "uncertainty": 18,
+      "first_person": 37,
+      "verification": 3,
+      "causal": 1,
+      "temporal": 15,
+      "explicit_speaker": 0
+    },
+    {
+      "all": 38,
+      "eligible_text_cues": 38,
+      "explicit_music": 0,
+      "question_mark": 0,
+      "negation": 16,
+      "uncertainty": 11,
+      "first_person": 38,
+      "verification": 4,
+      "causal": 1,
+      "temporal": 17,
+      "explicit_speaker": 0
+    }
+  ]
+}
