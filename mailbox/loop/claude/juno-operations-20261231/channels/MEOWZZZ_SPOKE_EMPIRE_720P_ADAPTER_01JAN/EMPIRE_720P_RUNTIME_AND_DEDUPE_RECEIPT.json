@@ -1,0 +1,1153 @@
+{
+  "status": "PRIVATE_FAST_MASTER_DISK_HASH_VERIFIED_NOT_NATIVE_E7",
+  "nativeE7": false,
+  "publicationByWorker": false,
+  "source": {
+    "creator": "Spoke",
+    "videoId": "IOS7FKtiyxE",
+    "officialTitle": "I Created Minecraft's Greatest Empire",
+    "url": "https://www.youtube.com/watch?v=IOS7FKtiyxE",
+    "scope": "Creator declares staged Unstable Universe story; actual owner-local source only; no raw media fetched",
+    "bytes": 2567683897,
+    "sourceDisplayFrames": 514411,
+    "sourceOverlapFrames": 0,
+    "sourceDimensions": "1280x720",
+    "outputDimensions": "1080x1920 (upscaled source)",
+    "scoutBroad42": 42,
+    "phoneCropSamples": 12,
+    "denseAdditional": 42
+  },
+  "audioSha256": "80c90483b337b8d17be84660a80b44c8d4fcdaf7f0ffffa0ae81adb17e481451",
+  "audio": {
+    "name": "X-COOL.mp3",
+    "origin": "Owner-supplied local audio",
+    "bpm": 129.19921875,
+    "excerptStart": 5.178049886621323,
+    "excerptEnd": 25.178049886621324,
+    "dropSource": 14.46603174603182,
+    "dropOutputFrame": 557
+  },
+  "sourcePredecode": [
+    {
+      "delivered": 56,
+      "hi": 524,
+      "i": 0,
+      "last": 507,
+      "lo": 330
+    },
+    {
+      "delivered": 55,
+      "hi": 644,
+      "i": 1,
+      "last": 627,
+      "lo": 330
+    },
+    {
+      "delivered": 56,
+      "hi": 1543,
+      "i": 2,
+      "last": 1527,
+      "lo": 1320
+    },
+    {
+      "delivered": 56,
+      "hi": 15344,
+      "i": 3,
+      "last": 15327,
+      "lo": 15180
+    },
+    {
+      "delivered": 56,
+      "hi": 21944,
+      "i": 4,
+      "last": 21927,
+      "lo": 21780
+    },
+    {
+      "delivered": 55,
+      "hi": 30044,
+      "i": 5,
+      "last": 30027,
+      "lo": 29700
+    },
+    {
+      "delivered": 56,
+      "hi": 37244,
+      "i": 6,
+      "last": 37227,
+      "lo": 36960
+    },
+    {
+      "delivered": 56,
+      "hi": 38204,
+      "i": 7,
+      "last": 38187,
+      "lo": 37950
+    },
+    {
+      "delivered": 56,
+      "hi": 45343,
+      "i": 8,
+      "last": 45327,
+      "lo": 45210
+    },
+    {
+      "delivered": 55,
+      "hi": 52544,
+      "i": 9,
+      "last": 52527,
+      "lo": 52470
+    },
+    {
+      "delivered": 56,
+      "hi": 71443,
+      "i": 10,
+      "last": 71427,
+      "lo": 71280
+    },
+    {
+      "delivered": 56,
+      "hi": 73243,
+      "i": 11,
+      "last": 73227,
+      "lo": 72930
+    },
+    {
+      "delivered": 55,
+      "hi": 79243,
+      "i": 12,
+      "last": 79227,
+      "lo": 78870
+    },
+    {
+      "delivered": 28,
+      "hi": 82829,
+      "i": 13,
+      "last": 82813,
+      "lo": 82500
+    },
+    {
+      "delivered": 28,
+      "hi": 100770,
+      "i": 14,
+      "last": 100753,
+      "lo": 100650
+    },
+    {
+      "delivered": 56,
+      "hi": 104443,
+      "i": 15,
+      "last": 104427,
+      "lo": 104280
+    },
+    {
+      "delivered": 56,
+      "hi": 113323,
+      "i": 16,
+      "last": 113307,
+      "lo": 113190
+    },
+    {
+      "delivered": 28,
+      "hi": 115230,
+      "i": 17,
+      "last": 115213,
+      "lo": 115170
+    },
+    {
+      "delivered": 55,
+      "hi": 288524,
+      "i": 18,
+      "last": 288507,
+      "lo": 288420
+    },
+    {
+      "delivered": 56,
+      "hi": 326083,
+      "i": 19,
+      "last": 326067,
+      "lo": 325710
+    },
+    {
+      "delivered": 56,
+      "hi": 376183,
+      "i": 20,
+      "last": 376167,
+      "lo": 375870
+    },
+    {
+      "delivered": 28,
+      "hi": 438750,
+      "i": 21,
+      "last": 438733,
+      "lo": 438570
+    },
+    {
+      "delivered": 27,
+      "hi": 463769,
+      "i": 22,
+      "last": 463753,
+      "lo": 463650
+    },
+    {
+      "delivered": 58,
+      "hi": 200924,
+      "i": 23,
+      "last": 200908,
+      "lo": 200640
+    }
+  ],
+  "sourceVisualReview": [
+    {
+      "i": 0,
+      "reviewed": true,
+      "note": "Named SpokeIsHere purple armor above city, tag readable and not hidden by hook"
+    },
+    {
+      "i": 1,
+      "reviewed": true,
+      "note": "Actual cathedral and dense street layout, wide architectural angle"
+    },
+    {
+      "i": 2,
+      "reviewed": true,
+      "note": "Purple character on luminous platform; source name visible wide, tag clipped in crop so no individual name asserted"
+    },
+    {
+      "i": 3,
+      "reviewed": true,
+      "note": "Dark throne room with patterned stone floor and centered figure"
+    },
+    {
+      "i": 4,
+      "reviewed": true,
+      "note": "Wemmbu and eggchan tags fully visible together"
+    },
+    {
+      "i": 5,
+      "reviewed": true,
+      "note": "Purple fortress summit with textured luminous surface"
+    },
+    {
+      "i": 6,
+      "reviewed": true,
+      "note": "Palace overhead vaulted architecture and centered figure"
+    },
+    {
+      "i": 7,
+      "reviewed": true,
+      "note": "White tower and purple night skyline with bridge silhouette"
+    },
+    {
+      "i": 8,
+      "reviewed": true,
+      "note": "Open plaza and white architectural facade, avatar in foreground"
+    },
+    {
+      "i": 9,
+      "reviewed": true,
+      "note": "Actual garden hall from above with purple armored figures"
+    },
+    {
+      "i": 10,
+      "reviewed": true,
+      "note": "Garden-lined symmetrical corridor and arch"
+    },
+    {
+      "i": 11,
+      "reviewed": true,
+      "note": "Gold-floored hall with actual eggchan tag in distance"
+    },
+    {
+      "i": 12,
+      "reviewed": true,
+      "note": "Purple flag and gold floor civic hall"
+    },
+    {
+      "i": 13,
+      "reviewed": true,
+      "note": "Named Wemmbu close on city ledge"
+    },
+    {
+      "i": 14,
+      "reviewed": true,
+      "note": "Purple skyline and elevated illuminated bridges"
+    },
+    {
+      "i": 15,
+      "reviewed": true,
+      "note": "Gold path between palace columns, actual guard context"
+    },
+    {
+      "i": 16,
+      "reviewed": true,
+      "note": "Framed tower view through gold columns"
+    },
+    {
+      "i": 17,
+      "reviewed": true,
+      "note": "Tall pale patterned city facade and distant figure"
+    },
+    {
+      "i": 18,
+      "reviewed": true,
+      "note": "Blue-lit island monument and giant winged sculpture"
+    },
+    {
+      "i": 19,
+      "reviewed": true,
+      "note": "Crowned block head display in stone room"
+    },
+    {
+      "i": 20,
+      "reviewed": true,
+      "note": "Underground illuminated rail and vaulted cavern"
+    },
+    {
+      "i": 21,
+      "reviewed": true,
+      "note": "Red landscape with grid and figures, no claim of actual construction mechanism"
+    },
+    {
+      "i": 22,
+      "reviewed": true,
+      "note": "Golden End portal chamber as displayed"
+    },
+    {
+      "i": 23,
+      "reviewed": true,
+      "note": "Wide symmetrical city panorama, final wordmark readable"
+    }
+  ],
+  "finalVisualReview": [
+    {
+      "i": 0,
+      "reviewed": true,
+      "note": "Named SpokeIsHere purple armor above city, tag readable and not hidden by hook; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 1,
+      "reviewed": true,
+      "note": "Actual cathedral and dense street layout, wide architectural angle; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 2,
+      "reviewed": true,
+      "note": "Purple character on luminous platform; source name visible wide, tag clipped in crop so no individual name asserted; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 3,
+      "reviewed": true,
+      "note": "Dark throne room with patterned stone floor and centered figure; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 4,
+      "reviewed": true,
+      "note": "Wemmbu and eggchan tags fully visible together; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 5,
+      "reviewed": true,
+      "note": "Purple fortress summit with textured luminous surface; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 6,
+      "reviewed": true,
+      "note": "Palace overhead vaulted architecture and centered figure; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 7,
+      "reviewed": true,
+      "note": "White tower and purple night skyline with bridge silhouette; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 8,
+      "reviewed": true,
+      "note": "Open plaza and white architectural facade, avatar in foreground; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 9,
+      "reviewed": true,
+      "note": "Actual garden hall from above with purple armored figures; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 10,
+      "reviewed": true,
+      "note": "Garden-lined symmetrical corridor and arch; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 11,
+      "reviewed": true,
+      "note": "Gold-floored hall with actual eggchan tag in distance; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 12,
+      "reviewed": true,
+      "note": "Purple flag and gold floor civic hall; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 13,
+      "reviewed": true,
+      "note": "Named Wemmbu close on city ledge; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 14,
+      "reviewed": true,
+      "note": "Purple skyline and elevated illuminated bridges; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 15,
+      "reviewed": true,
+      "note": "Gold path between palace columns, actual guard context; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 16,
+      "reviewed": true,
+      "note": "Framed tower view through gold columns; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 17,
+      "reviewed": true,
+      "note": "Tall pale patterned city facade and distant figure; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 18,
+      "reviewed": true,
+      "note": "Blue-lit island monument and giant winged sculpture; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 19,
+      "reviewed": true,
+      "note": "Crowned block head display in stone room; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 20,
+      "reviewed": true,
+      "note": "Underground illuminated rail and vaulted cavern; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 21,
+      "reviewed": true,
+      "note": "Red landscape with grid and figures, no claim of actual construction mechanism; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 22,
+      "reviewed": true,
+      "note": "Golden End portal chamber as displayed; actual encoded midpoint physically inspected"
+    },
+    {
+      "i": 23,
+      "reviewed": true,
+      "note": "Wide symmetrical city panorama, final wordmark readable; actual encoded midpoint physically inspected"
+    }
+  ],
+  "disk": {
+    "bytes": 38997349,
+    "matches": true,
+    "name": "SPOKE-BUILT-AN-EMPIRE-XCOOL-FAST-PRIVATE.mp4",
+    "qa": {
+      "audio": {
+        "aacPackets": 937,
+        "channels": 2,
+        "containerSec": 19.98260416666667,
+        "decodedSamples": 959472,
+        "duration": 19.989,
+        "peakDB": -4.833595662805948,
+        "rmsDB": -10.997359142799802,
+        "sampleRate": 48000
+      },
+      "barMeanMax": 0.7200520833333331,
+      "black": 0,
+      "bytes": 38997349,
+      "cutFramesObserved": [
+        0,
+        56,
+        111,
+        167,
+        223,
+        279,
+        334,
+        390,
+        446,
+        502,
+        557,
+        613,
+        669,
+        724,
+        752,
+        780,
+        836,
+        892,
+        920,
+        975,
+        1031,
+        1087,
+        1115,
+        1142
+      ],
+      "error": null,
+      "exactGridDuplicate": 0,
+      "frames": 1200,
+      "longestDuplicateRun": 0,
+      "longestNearFreezeRun": 0,
+      "maxLuma": 162.218994140625,
+      "minDiff": 0.4462890625,
+      "minLuma": 33.447998046875,
+      "nearFreezeFrames": 0,
+      "phase": "decoded",
+      "sampleRows": 201,
+      "sha": "cff135cc4805f4457a8375f2183bd203cd0314aef6dfae0985972cca6621edbb",
+      "video": {
+        "codec": "avc1.64002a",
+        "frameCount": 1200,
+        "height": 1920,
+        "keyframes": 24,
+        "seconds": 20,
+        "width": 1080
+      }
+    },
+    "renderShots": [
+      {
+        "bright": 1.18,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 56,
+        "decoderEnd": 524,
+        "decoderStart": 330,
+        "firstSourceFrame": 452,
+        "frames": 56,
+        "i": 0,
+        "label": "Named Spoke overlooking city",
+        "lastDisplay": 507,
+        "outFrame": 0,
+        "source": 7.533333333333333,
+        "speed": 1,
+        "zoomOverride": 1
+      },
+      {
+        "bright": 1.25,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 55,
+        "decoderEnd": 644,
+        "decoderStart": 330,
+        "firstSourceFrame": 573,
+        "frames": 55,
+        "i": 1,
+        "label": "Cathedral and planned city wide",
+        "lastDisplay": 627,
+        "outFrame": 56,
+        "source": 9.55,
+        "speed": 1
+      },
+      {
+        "bright": 1.1,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 56,
+        "decoderEnd": 1543,
+        "decoderStart": 1320,
+        "firstSourceFrame": 1472,
+        "frames": 56,
+        "i": 2,
+        "label": "Named Ashswagg on luminous platform",
+        "lastDisplay": 1527,
+        "outFrame": 111,
+        "source": 24.533333333333335,
+        "speed": 1,
+        "zoomOverride": 1.15
+      },
+      {
+        "bright": 1.2,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 56,
+        "decoderEnd": 15344,
+        "decoderStart": 15180,
+        "firstSourceFrame": 15272,
+        "frames": 56,
+        "i": 3,
+        "label": "Interior throne and patterned stone hall",
+        "lastDisplay": 15327,
+        "outFrame": 167,
+        "source": 254.53333333333333,
+        "speed": 1
+      },
+      {
+        "bright": 1.18,
+        "cx": 0.55,
+        "cy": 0.5,
+        "decoded": 56,
+        "decoderEnd": 21944,
+        "decoderStart": 21780,
+        "firstSourceFrame": 21872,
+        "frames": 56,
+        "i": 4,
+        "label": "Named Wemmbu and Eggchan together",
+        "lastDisplay": 21927,
+        "outFrame": 223,
+        "source": 364.53333333333336,
+        "speed": 1,
+        "zoomOverride": 1
+      },
+      {
+        "bright": 1.17,
+        "cx": 0.52,
+        "cy": 0.5,
+        "decoded": 55,
+        "decoderEnd": 30044,
+        "decoderStart": 29700,
+        "firstSourceFrame": 29973,
+        "frames": 55,
+        "i": 5,
+        "label": "Purple-lit fortress summit",
+        "lastDisplay": 30027,
+        "outFrame": 279,
+        "source": 499.55,
+        "speed": 1
+      },
+      {
+        "bright": 1.14,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 56,
+        "decoderEnd": 37244,
+        "decoderStart": 36960,
+        "firstSourceFrame": 37172,
+        "frames": 56,
+        "i": 6,
+        "label": "Vaulted palace ceiling and central plaza",
+        "lastDisplay": 37227,
+        "outFrame": 334,
+        "source": 619.5333333333333,
+        "speed": 1
+      },
+      {
+        "bright": 1.12,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 56,
+        "decoderEnd": 38204,
+        "decoderStart": 37950,
+        "firstSourceFrame": 38132,
+        "frames": 56,
+        "i": 7,
+        "label": "Towered skyline under purple sky",
+        "lastDisplay": 38187,
+        "outFrame": 390,
+        "source": 635.5333333333333,
+        "speed": 1
+      },
+      {
+        "bright": 1.11,
+        "cx": 0.52,
+        "cy": 0.5,
+        "decoded": 56,
+        "decoderEnd": 45343,
+        "decoderStart": 45210,
+        "firstSourceFrame": 45272,
+        "frames": 56,
+        "i": 8,
+        "label": "Open plaza and tall city arch",
+        "lastDisplay": 45327,
+        "outFrame": 446,
+        "source": 754.5333333333333,
+        "speed": 1
+      },
+      {
+        "bright": 1.09,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 55,
+        "decoderEnd": 52544,
+        "decoderStart": 52470,
+        "firstSourceFrame": 52473,
+        "frames": 55,
+        "i": 9,
+        "label": "Central hall from above",
+        "lastDisplay": 52527,
+        "outFrame": 502,
+        "source": 874.55,
+        "speed": 1
+      },
+      {
+        "bright": 1.06,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 56,
+        "decoderEnd": 71443,
+        "decoderStart": 71280,
+        "firstSourceFrame": 71372,
+        "frames": 56,
+        "i": 10,
+        "label": "Garden-lined palace passage",
+        "lastDisplay": 71427,
+        "outFrame": 557,
+        "source": 1189.5333333333333,
+        "speed": 1
+      },
+      {
+        "bright": 1.08,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 56,
+        "decoderEnd": 73243,
+        "decoderStart": 72930,
+        "firstSourceFrame": 73172,
+        "frames": 56,
+        "i": 11,
+        "label": "Gold-floored vaulted gathering hall",
+        "lastDisplay": 73227,
+        "outFrame": 613,
+        "source": 1219.5333333333333,
+        "speed": 1
+      },
+      {
+        "bright": 1.07,
+        "cx": 0.53,
+        "cy": 0.5,
+        "decoded": 55,
+        "decoderEnd": 79243,
+        "decoderStart": 78870,
+        "firstSourceFrame": 79173,
+        "frames": 55,
+        "i": 12,
+        "label": "Purple standard in city hall",
+        "lastDisplay": 79227,
+        "outFrame": 669,
+        "source": 1319.55,
+        "speed": 1
+      },
+      {
+        "bright": 1.06,
+        "cx": 0.52,
+        "cy": 0.5,
+        "decoded": 28,
+        "decoderEnd": 82829,
+        "decoderStart": 82500,
+        "firstSourceFrame": 82786,
+        "frames": 28,
+        "i": 13,
+        "label": "Named Wemmbu on city ledge",
+        "lastDisplay": 82813,
+        "outFrame": 724,
+        "source": 1379.7666666666667,
+        "speed": 1,
+        "zoomOverride": 1
+      },
+      {
+        "bright": 1.07,
+        "cx": 0.47,
+        "cy": 0.5,
+        "decoded": 28,
+        "decoderEnd": 100770,
+        "decoderStart": 100650,
+        "firstSourceFrame": 100726,
+        "frames": 28,
+        "i": 14,
+        "label": "Purple skyline and elevated bridges",
+        "lastDisplay": 100753,
+        "outFrame": 752,
+        "source": 1678.7666666666667,
+        "speed": 1
+      },
+      {
+        "bright": 1.06,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 56,
+        "decoderEnd": 104443,
+        "decoderStart": 104280,
+        "firstSourceFrame": 104372,
+        "frames": 56,
+        "i": 15,
+        "label": "Gold path and palace columns",
+        "lastDisplay": 104427,
+        "outFrame": 780,
+        "source": 1739.5333333333333,
+        "speed": 1
+      },
+      {
+        "bright": 1.08,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 56,
+        "decoderEnd": 113323,
+        "decoderStart": 113190,
+        "firstSourceFrame": 113252,
+        "frames": 56,
+        "i": 16,
+        "label": "Framed view toward distant tower",
+        "lastDisplay": 113307,
+        "outFrame": 836,
+        "source": 1887.5333333333333,
+        "speed": 1
+      },
+      {
+        "bright": 1.1,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 28,
+        "decoderEnd": 115230,
+        "decoderStart": 115170,
+        "firstSourceFrame": 115186,
+        "frames": 28,
+        "i": 17,
+        "label": "Purple city tower and patterned facade",
+        "lastDisplay": 115213,
+        "outFrame": 892,
+        "source": 1919.7666666666667,
+        "speed": 1
+      },
+      {
+        "bright": 1.18,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 55,
+        "decoderEnd": 288524,
+        "decoderStart": 288420,
+        "firstSourceFrame": 288453,
+        "frames": 55,
+        "i": 18,
+        "label": "Island citadel with blue lighting",
+        "lastDisplay": 288507,
+        "outFrame": 920,
+        "source": 4807.55,
+        "speed": 1
+      },
+      {
+        "bright": 1.12,
+        "cx": 0.52,
+        "cy": 0.5,
+        "decoded": 56,
+        "decoderEnd": 326083,
+        "decoderStart": 325710,
+        "firstSourceFrame": 326012,
+        "frames": 56,
+        "i": 19,
+        "label": "Crowned block display in hall",
+        "lastDisplay": 326067,
+        "outFrame": 975,
+        "source": 5433.533333333334,
+        "speed": 1
+      },
+      {
+        "bright": 1.18,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 56,
+        "decoderEnd": 376183,
+        "decoderStart": 375870,
+        "firstSourceFrame": 376112,
+        "frames": 56,
+        "i": 20,
+        "label": "Underground structured railway",
+        "lastDisplay": 376167,
+        "outFrame": 1031,
+        "source": 6268.533333333334,
+        "speed": 1
+      },
+      {
+        "bright": 1.12,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 28,
+        "decoderEnd": 438750,
+        "decoderStart": 438570,
+        "firstSourceFrame": 438706,
+        "frames": 28,
+        "i": 21,
+        "label": "Red landscape with dense grid",
+        "lastDisplay": 438733,
+        "outFrame": 1087,
+        "source": 7311.766666666666,
+        "speed": 1
+      },
+      {
+        "bright": 1.06,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 27,
+        "decoderEnd": 463769,
+        "decoderStart": 463650,
+        "firstSourceFrame": 463727,
+        "frames": 27,
+        "i": 22,
+        "label": "Golden End portal architecture",
+        "lastDisplay": 463753,
+        "outFrame": 1115,
+        "source": 7728.783333333334,
+        "speed": 1
+      },
+      {
+        "bright": 1.25,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 58,
+        "decoderEnd": 200924,
+        "decoderStart": 200640,
+        "firstSourceFrame": 200851,
+        "frames": 58,
+        "i": 23,
+        "label": "Wide overview of symmetrical city",
+        "lastDisplay": 200908,
+        "outFrame": 1142,
+        "source": 3347.516666666667,
+        "speed": 1
+      }
+    ],
+    "sha": "cff135cc4805f4457a8375f2183bd203cd0314aef6dfae0985972cca6621edbb"
+  },
+  "adapter": {
+    "scope": "One exact 720p AVC source and sample count only; original 1080 path and protected native E7 untouched",
+    "actualMoovBytes": 11377852,
+    "sourceTable": {
+      "bytes": 2567683897,
+      "chunkCount": 369231,
+      "chunkTable": "stco",
+      "codec": "avc1.640020",
+      "compositionTable": true,
+      "displayFrames": 514411,
+      "editEntries": 1,
+      "firstDisplay": 0,
+      "frameTicks": 256,
+      "height": 720,
+      "keyCount": 1559,
+      "lastDisplay": 514410,
+      "mediaStart": 256,
+      "name": "I Created Minecraft's Greatest Empire (720p60).mp4",
+      "samples": 514411,
+      "scale": 15360,
+      "width": 1280
+    },
+    "requiredMoovBytes": 11377852,
+    "sourceSampleExact": 514411,
+    "sampleCap": 520000,
+    "estimatedTableBudgetBytes": 50331648,
+    "packetReadCapBytes": 33554432,
+    "packetCountCap": 1800,
+    "hardwareMemoryReportedGiB": 8,
+    "heapLimitReported": 3760000000,
+    "requiredHeapAvailable": 201326592,
+    "notes": "Browser heap/deviceMemory are not physical currently free RAM. Actual preflight/packet decode safely completed one bounded file. No universal long source support. No blanket lower-res acceptance.",
+    "staticTests": [
+      {
+        "name": "wrong filename",
+        "rejected": true,
+        "reason": "Error: This opt-in adapter is bound to one exact known source"
+      },
+      {
+        "name": "wrong size",
+        "rejected": true,
+        "reason": "Error: This opt-in adapter is bound to one exact known source"
+      },
+      {
+        "name": "wrong BPM",
+        "rejected": true,
+        "reason": "Error: cut grid not on measured half-beat clock"
+      },
+      {
+        "name": "wrong source start",
+        "rejected": true,
+        "reason": "Error: invalid shot 0"
+      },
+      {
+        "name": "current plan duplicate interval",
+        "rejected": true,
+        "reason": "Error: source overlap"
+      },
+      {
+        "name": "tampered base anchor",
+        "rejected": true,
+        "reason": "Error: Unexpected base anchor"
+      },
+      {
+        "name": "prior actual Null interval",
+        "rejected": true,
+        "reason": "Error: Selected source intersects prior Null packet range or five-second guard"
+      }
+    ]
+  },
+  "distinctFromPriorNull": {
+    "oldProofSha256": "7de52ce0e5c61b0e4eb8dc9d56aed97b1acf876879b1928a978ca4834305f510",
+    "oldProofBytes": 9031,
+    "oldMasterSha256": "eb59141592cde67628051fe1fb0c376a126400b41585de73e6200f0499757119",
+    "prior23": [
+      {
+        "i": 0,
+        "source": 2769,
+        "decoderStart": 165990,
+        "decoderEnd": 166261,
+        "label": "Formation"
+      },
+      {
+        "i": 1,
+        "source": 3208.95,
+        "decoderStart": 192390,
+        "decoderEnd": 192657,
+        "label": "Scale"
+      },
+      {
+        "i": 2,
+        "source": 3328.95,
+        "decoderStart": 199650,
+        "decoderEnd": 199858,
+        "label": "Spoke identity"
+      },
+      {
+        "i": 3,
+        "source": 2299,
+        "decoderStart": 137940,
+        "decoderEnd": 138061,
+        "label": "Palace ranks"
+      },
+      {
+        "i": 4,
+        "source": 128.9,
+        "decoderStart": 7590,
+        "decoderEnd": 7839,
+        "label": "Overhead army"
+      },
+      {
+        "i": 5,
+        "source": 2809,
+        "decoderStart": 168300,
+        "decoderEnd": 168661,
+        "label": "Advance"
+      },
+      {
+        "i": 6,
+        "source": 1119.2,
+        "decoderStart": 66990,
+        "decoderEnd": 67222,
+        "label": "Null portrait"
+      },
+      {
+        "i": 7,
+        "source": 40.55,
+        "decoderStart": 2310,
+        "decoderEnd": 2475,
+        "label": "Spoke front"
+      },
+      {
+        "i": 8,
+        "source": 39.05,
+        "decoderStart": 2310,
+        "decoderEnd": 2385,
+        "label": "Mass army"
+      },
+      {
+        "i": 9,
+        "source": 2069.8,
+        "decoderStart": 124080,
+        "decoderEnd": 124230,
+        "label": "Rush"
+      },
+      {
+        "i": 10,
+        "source": 1059.2,
+        "decoderStart": 63360,
+        "decoderEnd": 63594,
+        "label": "Mask"
+      },
+      {
+        "i": 11,
+        "source": 2640.5,
+        "decoderStart": 158400,
+        "decoderEnd": 158472,
+        "label": "Shield ranks"
+      },
+      {
+        "i": 12,
+        "source": 2799.05,
+        "decoderStart": 167640,
+        "decoderEnd": 167985,
+        "label": "Charge"
+      },
+      {
+        "i": 13,
+        "source": 660.1,
+        "decoderStart": 39600,
+        "decoderEnd": 39648,
+        "label": "Null close"
+      },
+      {
+        "i": 14,
+        "source": 2079.95,
+        "decoderStart": 124740,
+        "decoderEnd": 124839,
+        "label": "Army movement"
+      },
+      {
+        "i": 15,
+        "source": 3509,
+        "decoderStart": 210540,
+        "decoderEnd": 210582,
+        "label": "Snow army"
+      },
+      {
+        "i": 16,
+        "source": 3510.7,
+        "decoderStart": 210540,
+        "decoderEnd": 210684,
+        "label": "TNT consequence"
+      },
+      {
+        "i": 17,
+        "source": 3840,
+        "decoderStart": 230340,
+        "decoderEnd": 230442,
+        "label": "Soldiers on obsidian"
+      },
+      {
+        "i": 18,
+        "source": 4559.2,
+        "decoderStart": 273240,
+        "decoderEnd": 273594,
+        "label": "Null army in field"
+      },
+      {
+        "i": 19,
+        "source": 6559.3,
+        "decoderStart": 393360,
+        "decoderEnd": 393600,
+        "label": "Masked soldier front"
+      },
+      {
+        "i": 20,
+        "source": 6670.2,
+        "decoderStart": 399960,
+        "decoderEnd": 400254,
+        "label": "Battlefield spectacle"
+      },
+      {
+        "i": 21,
+        "source": 7689.7,
+        "decoderStart": 461340,
+        "decoderEnd": 461424,
+        "label": "Gathered army wide"
+      },
+      {
+        "i": 22,
+        "source": 169.25,
+        "decoderStart": 9900,
+        "decoderEnd": 10216,
+        "label": "Final Null portrait"
+      }
+    ],
+    "newVsPriorSourcePacketPairs": 552,
+    "newSelectedVsPriorPacketOverlaps": 0,
+    "minSelectedVsPriorGapSeconds": 13.033333333333333,
+    "actualNewPacketVsPriorPacketPairs": 552,
+    "actualPacketOverlaps": 0,
+    "minActualPacketGapSeconds": 12.766666666666667,
+    "visualReview": "New story emphasizes city, architecture, named alliance and location progression. Old 23-shot proof predominantly formation/army/portrait; no exact packet reuse or visual same-shot repeated."
+  },
+  "structuralReceipt": {
+    "status": "PRIVATE_FAST_RECEIPT_STRUCTURAL_PASS",
+    "nativeE7": false,
+    "publishAuthorized": false,
+    "frames": 1200,
+    "sha256": "cff135cc4805f4457a8375f2183bd203cd0314aef6dfae0985972cca6621edbb"
+  }
+}
