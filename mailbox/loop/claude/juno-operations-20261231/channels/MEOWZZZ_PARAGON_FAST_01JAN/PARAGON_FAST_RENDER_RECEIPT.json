@@ -1,0 +1,650 @@
+{
+  "schema": "FAST_PRIVATE_RENDER_PROOF_V1",
+  "status": "FINISHED_TECHNICAL_AND_24_MIDFRAME_VISUAL_QA_PASS; NOT E7",
+  "source": {
+    "filename": "Parrot-Paragon-CNzhqZu3DIs.mp4",
+    "creatorVideo": "https://www.youtube.com/watch?v=CNzhqZu3DIs",
+    "creatorTitle": "Escaping Paragon: The Perfect Minecraft Prison",
+    "creatorDate": "2025-06-28",
+    "creatorDisclosedStaged": true,
+    "bytes": 1410004381,
+    "exactPacketFrames": 166138,
+    "dimensions": "1920x1080",
+    "fps": 60
+  },
+  "music": {
+    "bytes": 3292056,
+    "name": "YARA YARA FUNK.mp3",
+    "sha": "2e7b439fed1238f7aa33df5362d41c3fe73374a4e397fa4198b10c77142c4cc5",
+    "bpm": 103.359375,
+    "beatSeconds": 0.5804988662131519,
+    "start": 4.481451247165521,
+    "end": 24.48145124716552,
+    "dropAbs": 13.76943310657587,
+    "dropFrame": 557,
+    "scope": "owner-local, no external fetched media, no independent rights adjudication"
+  },
+  "sourceRejected": {
+    "actualReproducibleDecodeFailures": [
+      "1649.4s",
+      "2319.4s"
+    ],
+    "approvedReplacement": [
+      "1651.4s named MrCube6 behind bars",
+      "2320.6s named Wifies through spyglass"
+    ],
+    "sourceCropFix": "actual Wifies at1599.4/1599.983/1600.55 visually verified, custom midpoint track"
+  },
+  "predecodeOriginal": [
+    {
+      "delivered": 70,
+      "i": 0,
+      "ok": true
+    },
+    {
+      "delivered": 34,
+      "i": 1,
+      "ok": true
+    },
+    {
+      "delivered": 35,
+      "i": 2,
+      "ok": true
+    },
+    {
+      "delivered": 35,
+      "i": 3,
+      "ok": true
+    },
+    {
+      "delivered": 70,
+      "i": 4,
+      "ok": true
+    },
+    {
+      "delivered": 35,
+      "i": 5,
+      "ok": true
+    },
+    {
+      "delivered": 34,
+      "i": 6,
+      "ok": true
+    },
+    {
+      "delivered": 35,
+      "i": 7,
+      "ok": true
+    },
+    {
+      "delivered": 70,
+      "i": 8,
+      "ok": true
+    },
+    {
+      "delivered": 70,
+      "i": 9,
+      "ok": true
+    },
+    {
+      "delivered": 69,
+      "i": 10,
+      "ok": true
+    },
+    {
+      "delivered": 70,
+      "i": 11,
+      "ok": true
+    },
+    {
+      "error": "Error: EncodingError: Decoding error.",
+      "i": 12,
+      "ok": false
+    },
+    {
+      "delivered": 35,
+      "i": 13,
+      "ok": true
+    },
+    {
+      "delivered": 34,
+      "i": 14,
+      "ok": true
+    },
+    {
+      "delivered": 70,
+      "i": 15,
+      "ok": true
+    },
+    {
+      "delivered": 35,
+      "i": 16,
+      "ok": true
+    },
+    {
+      "delivered": 35,
+      "i": 17,
+      "ok": true
+    },
+    {
+      "error": "Error: EncodingError: Decoding error.",
+      "i": 18,
+      "ok": false
+    },
+    {
+      "delivered": 69,
+      "i": 19,
+      "ok": true
+    },
+    {
+      "delivered": 70,
+      "i": 20,
+      "ok": true
+    },
+    {
+      "delivered": 70,
+      "i": 21,
+      "ok": true
+    },
+    {
+      "delivered": 34,
+      "i": 22,
+      "ok": true
+    },
+    {
+      "delivered": 51,
+      "i": 23,
+      "ok": true
+    }
+  ],
+  "changedActualDecode": [
+    {
+      "delivered": 70,
+      "i": 11,
+      "ok": true
+    },
+    {
+      "delivered": 35,
+      "i": 12,
+      "ok": true
+    },
+    {
+      "delivered": 35,
+      "i": 18,
+      "ok": true
+    }
+  ],
+  "firstOutputRejectedVisual": {
+    "sha": "14c0f48857a84661e11d3aa25f1ed16b63da9fde95c7c48ba71c9b1927bec67c",
+    "reason": "title overlaps large ParrotX2 name at frame209; title now fades2.45–2.85 before start frame174 (2.9s), all source timings unchanged"
+  },
+  "disk": {
+    "name": "PARAGON-PERFECT-PRISON-YARA-FAST-PRIVATE.mp4",
+    "bytes": 37745364,
+    "sha256": "147e01801afc2269b538bfad2c6538eef9b1316f25c2204ffff608f0b0d91269",
+    "matches": true
+  },
+  "fullActualDecode": {
+    "audio": {
+      "aacPackets": 937,
+      "channels": 2,
+      "containerSec": 19.9825,
+      "decodedSamples": 959472,
+      "duration": 19.989,
+      "peakDB": -6.035852885306236,
+      "rmsDB": -13.97095764956363,
+      "sampleRate": 48000
+    },
+    "barMeanMax": 1.2721354166666656,
+    "black": 0,
+    "bytes": 37745364,
+    "cutFramesObserved": [
+      0,
+      70,
+      104,
+      139,
+      174,
+      244,
+      279,
+      313,
+      348,
+      418,
+      488,
+      557,
+      627,
+      662,
+      697,
+      731,
+      801,
+      836,
+      871,
+      906,
+      975,
+      1045,
+      1115,
+      1149
+    ],
+    "error": null,
+    "exactGridDuplicate": 0,
+    "frames": 1200,
+    "longestDuplicateRun": 0,
+    "longestNearFreezeRun": 0,
+    "maxLuma": 198.4404296875,
+    "minDiff": 0.2216796875,
+    "minLuma": 30.1376953125,
+    "nearFreezeFrames": 0,
+    "phase": "decoded",
+    "sampleRows": 201,
+    "sha": "147e01801afc2269b538bfad2c6538eef9b1316f25c2204ffff608f0b0d91269",
+    "video": {
+      "codec": "avc1.64002a",
+      "frameCount": 1200,
+      "height": 1920,
+      "keyframes": 24,
+      "seconds": 20,
+      "width": 1080
+    }
+  },
+  "actualRenderShots": [
+    {
+      "bright": 1.07,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 70,
+      "decoderEnd": 265,
+      "decoderStart": 0,
+      "firstSourceFrame": 180,
+      "frames": 70,
+      "i": 0,
+      "label": "Lava prison scale",
+      "lastDisplay": 249,
+      "outFrame": 0,
+      "source": 3,
+      "speed": 1
+    },
+    {
+      "bright": 1.17,
+      "cx": 0.55,
+      "cy": 0.63,
+      "decoded": 34,
+      "decoderEnd": 4454,
+      "decoderStart": 4389,
+      "firstSourceFrame": 4404,
+      "frames": 34,
+      "i": 1,
+      "label": "Named ParrotX2 prison platform",
+      "lastDisplay": 4437,
+      "outFrame": 70,
+      "source": 73.4,
+      "speed": 1,
+      "zoomOverride": 1.4
+    },
+    {
+      "bright": 1.08,
+      "cx": 0.61,
+      "cy": 0.5,
+      "decoded": 35,
+      "decoderEnd": 7514,
+      "decoderStart": 7414,
+      "firstSourceFrame": 7464,
+      "frames": 35,
+      "i": 2,
+      "label": "Obsidian platform edge",
+      "lastDisplay": 7498,
+      "outFrame": 104,
+      "source": 124.4,
+      "speed": 1
+    },
+    {
+      "bright": 1.15,
+      "cx": 0.65,
+      "cy": 0.5,
+      "decoded": 35,
+      "decoderEnd": 10550,
+      "decoderStart": 10288,
+      "firstSourceFrame": 10500,
+      "frames": 35,
+      "i": 3,
+      "label": "Lava-side stair navigation",
+      "lastDisplay": 10534,
+      "outFrame": 139,
+      "source": 175,
+      "speed": 1
+    },
+    {
+      "bright": 1.03,
+      "cx": 0.3,
+      "cy": 0.5,
+      "decoded": 70,
+      "decoderEnd": 13321,
+      "decoderStart": 13226,
+      "firstSourceFrame": 13236,
+      "frames": 70,
+      "i": 4,
+      "label": "Named Parrot rooftop panorama",
+      "lastDisplay": 13305,
+      "outFrame": 174,
+      "source": 220.6,
+      "speed": 1,
+      "zoomOverride": 1
+    },
+    {
+      "bright": 1.02,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 35,
+      "decoderEnd": 18027,
+      "decoderStart": 17904,
+      "firstSourceFrame": 17976,
+      "frames": 35,
+      "i": 5,
+      "label": "Winter meeting",
+      "lastDisplay": 18010,
+      "outFrame": 244,
+      "source": 299.6,
+      "speed": 1
+    },
+    {
+      "bright": 1.08,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 34,
+      "decoderEnd": 27020,
+      "decoderStart": 26776,
+      "firstSourceFrame": 26970,
+      "frames": 34,
+      "i": 6,
+      "label": "Boat moving down",
+      "lastDisplay": 27003,
+      "outFrame": 279,
+      "source": 449.5,
+      "speed": 1
+    },
+    {
+      "bright": 1.1,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 35,
+      "decoderEnd": 75021,
+      "decoderStart": 74852,
+      "firstSourceFrame": 74970,
+      "frames": 35,
+      "i": 7,
+      "label": "Enclosed cherry landscape",
+      "lastDisplay": 75004,
+      "outFrame": 313,
+      "source": 1249.5,
+      "speed": 1
+    },
+    {
+      "bright": 1.17,
+      "cx": 0.48,
+      "cy": 0.5,
+      "decoded": 70,
+      "decoderEnd": 78049,
+      "decoderStart": 77800,
+      "firstSourceFrame": 77964,
+      "frames": 70,
+      "i": 8,
+      "label": "Parrot and Wifies named together",
+      "lastDisplay": 78033,
+      "outFrame": 348,
+      "source": 1299.4,
+      "speed": 1
+    },
+    {
+      "bright": 1.05,
+      "cx": 0.55,
+      "cy": 0.5,
+      "decoded": 70,
+      "decoderEnd": 85850,
+      "decoderStart": 85690,
+      "firstSourceFrame": 85764,
+      "frames": 70,
+      "i": 9,
+      "label": "Overhead boat in ocean",
+      "lastDisplay": 85833,
+      "outFrame": 418,
+      "source": 1429.4,
+      "speed": 1
+    },
+    {
+      "bright": 1.13,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 69,
+      "decoderEnd": 88855,
+      "decoderStart": 88620,
+      "firstSourceFrame": 88770,
+      "frames": 69,
+      "i": 10,
+      "label": "Underwater passage",
+      "lastDisplay": 88838,
+      "outFrame": 488,
+      "source": 1479.5,
+      "speed": 1
+    },
+    {
+      "bright": 1.06,
+      "cx": 0.5,
+      "cxEnd": 0.5,
+      "cxMid": 0.27,
+      "cy": 0.5,
+      "decoded": 70,
+      "decoderEnd": 96049,
+      "decoderStart": 95696,
+      "firstSourceFrame": 95964,
+      "frames": 70,
+      "i": 11,
+      "label": "Named Wifies approaching",
+      "lastDisplay": 96033,
+      "outFrame": 557,
+      "source": 1599.4,
+      "speed": 1,
+      "zoomOverride": 1
+    },
+    {
+      "bright": 1.15,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 35,
+      "decoderEnd": 99135,
+      "decoderStart": 99058,
+      "firstSourceFrame": 99084,
+      "frames": 35,
+      "i": 12,
+      "label": "Named MrCube6 behind iron bars",
+      "lastDisplay": 99118,
+      "outFrame": 627,
+      "source": 1651.4,
+      "speed": 1
+    },
+    {
+      "bright": 1.13,
+      "cx": 0.49,
+      "cy": 0.5,
+      "decoded": 35,
+      "decoderEnd": 103215,
+      "decoderStart": 103040,
+      "firstSourceFrame": 103164,
+      "frames": 35,
+      "i": 13,
+      "label": "Wifies walking beside walls",
+      "lastDisplay": 103198,
+      "outFrame": 662,
+      "source": 1719.4,
+      "speed": 1
+    },
+    {
+      "bright": 1.19,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 34,
+      "decoderEnd": 114020,
+      "decoderStart": 113710,
+      "firstSourceFrame": 113970,
+      "frames": 34,
+      "i": 14,
+      "label": "Named JumperWho underground",
+      "lastDisplay": 114003,
+      "outFrame": 697,
+      "source": 1899.5,
+      "speed": 1
+    },
+    {
+      "bright": 1.16,
+      "cx": 0.54,
+      "cy": 0.5,
+      "decoded": 70,
+      "decoderEnd": 127249,
+      "decoderStart": 126884,
+      "firstSourceFrame": 127164,
+      "frames": 70,
+      "i": 15,
+      "label": "Corridor approach and Wifies",
+      "lastDisplay": 127233,
+      "outFrame": 731,
+      "source": 2119.4,
+      "speed": 1
+    },
+    {
+      "bright": 1.02,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 35,
+      "decoderEnd": 133215,
+      "decoderStart": 133118,
+      "firstSourceFrame": 133164,
+      "frames": 35,
+      "i": 16,
+      "label": "Bright hall reveal",
+      "lastDisplay": 133198,
+      "outFrame": 801,
+      "source": 2219.4,
+      "speed": 1
+    },
+    {
+      "bright": 1.04,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 35,
+      "decoderEnd": 138014,
+      "decoderStart": 137644,
+      "firstSourceFrame": 137964,
+      "frames": 35,
+      "i": 17,
+      "label": "Named Wifies standing outside",
+      "lastDisplay": 137998,
+      "outFrame": 836,
+      "source": 2299.4,
+      "speed": 1
+    },
+    {
+      "bright": 1.13,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 35,
+      "decoderEnd": 139287,
+      "decoderStart": 139218,
+      "firstSourceFrame": 139236,
+      "frames": 35,
+      "i": 18,
+      "label": "Named Wifies seen through spyglass",
+      "lastDisplay": 139270,
+      "outFrame": 871,
+      "source": 2320.6,
+      "speed": 1,
+      "zoomOverride": 1
+    },
+    {
+      "bright": 1.04,
+      "cx": 0.52,
+      "cy": 0.5,
+      "decoded": 69,
+      "decoderEnd": 152449,
+      "decoderStart": 152310,
+      "firstSourceFrame": 152364,
+      "frames": 69,
+      "i": 19,
+      "label": "Floating spyglass symbol",
+      "lastDisplay": 152432,
+      "outFrame": 906,
+      "source": 2539.4,
+      "speed": 1
+    },
+    {
+      "bright": 1.03,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 70,
+      "decoderEnd": 153649,
+      "decoderStart": 153456,
+      "firstSourceFrame": 153564,
+      "frames": 70,
+      "i": 20,
+      "label": "Named Wifies close",
+      "lastDisplay": 153633,
+      "outFrame": 975,
+      "source": 2559.4,
+      "speed": 1,
+      "zoomOverride": 1
+    },
+    {
+      "bright": 1.04,
+      "cx": 0.49,
+      "cy": 0.5,
+      "decoded": 70,
+      "decoderEnd": 154849,
+      "decoderStart": 154740,
+      "firstSourceFrame": 154764,
+      "frames": 70,
+      "i": 21,
+      "label": "Parrot and Wifies avatars from behind",
+      "lastDisplay": 154833,
+      "outFrame": 1045,
+      "source": 2579.4,
+      "speed": 1,
+      "zoomOverride": 1
+    },
+    {
+      "bright": 1.04,
+      "cx": 0.54,
+      "cy": 0.5,
+      "decoded": 34,
+      "decoderEnd": 157214,
+      "decoderStart": 157010,
+      "firstSourceFrame": 157164,
+      "frames": 34,
+      "i": 22,
+      "label": "Wifies on pressure plate",
+      "lastDisplay": 157197,
+      "outFrame": 1115,
+      "source": 2619.4,
+      "speed": 1
+    },
+    {
+      "bright": 1.14,
+      "cx": 0.52,
+      "cy": 0.5,
+      "decoded": 51,
+      "decoderEnd": 163230,
+      "decoderStart": 162924,
+      "firstSourceFrame": 163164,
+      "frames": 51,
+      "i": 23,
+      "label": "Prison vista and MEOWZZZ ending",
+      "lastDisplay": 163214,
+      "outFrame": 1149,
+      "source": 2719.4,
+      "speed": 1
+    }
+  ],
+  "visual": {
+    "midframes": 24,
+    "exactPacketDecoded": true,
+    "hook": "THE PERFECT PRISON",
+    "ending": "MEOWZZZ",
+    "scope": "prison narrative montage, authentic in-game source; no independent escape mechanism or casualty claim; title cleared on frame209, named Parrot and Wifies, actual architecture, traversal and symbolic spyglass, sampled HUD visible in POV context; not E7"
+  },
+  "noPublicationByWorker": true
+}
