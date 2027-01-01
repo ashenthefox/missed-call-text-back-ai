@@ -1,0 +1,46 @@
+{
+  "date": "2027-01-01",
+  "channel": "ShoeBilly",
+  "title": "My Seatbelt Just JAMMED! 🚗",
+  "schedule": "2027-01-07T00:30:00+07:00",
+  "master": {
+    "name": "SHOEBILLY_SEATBELT_INERTIA_FINAL.mp4",
+    "bytes": 10040641,
+    "sha256": "28c671437984ae6bd12d0f9d0113cea18fd42f68fd024ee99692d7fd02fa7b4a",
+    "duration_s": 12.8,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "decoded": 768,
+    "native_images": 762,
+    "native_all_unique": true,
+    "technical": "9/9",
+    "black": 0,
+    "freeze": 0,
+    "luma": 104.7089,
+    "lufs": -16,
+    "true_peak": -1.9,
+    "ASR": "40/40 compound-equivalent in both independent beams; seatbelt/seat belt orthography raw preserved",
+    "visual_anchors": 18,
+    "cut_anchors": 5,
+    "actual_pc_disk_sha_verified": true
+  },
+  "private_proof": {
+    "name": "SHOEBILLY_SEATBELT_INERTIA_FINAL_PRIVATE_QA_PROOF.zip",
+    "bytes": 5173231,
+    "sha256": "9edfbe56809cdac18972b17834270cfbbea6220c08d1adafde444a2a2715a563",
+    "members": 67,
+    "actual_pc_disk_sha_verified": true
+  },
+  "safe_proof_commit": "5bf16c31263216713609a3734a015362401836c0",
+  "studio": {
+    "upload_complete": true,
+    "processing_complete": true,
+    "copyright": "No issues found",
+    "confirmation": "Video scheduled 7 January 2027 00:30 GMT+0700",
+    "row": "Scheduled Jan7 no notices"
+  },
+  "queue": "Six daily slots Jan2–7",
+  "next": "Seventh original nozzle shutdown educational animation, primary sources and dimensionless causal controls verified. No real fuel handling or repair advice.",
+  "privacy": "Unreleased video ID and originals excluded."
+}

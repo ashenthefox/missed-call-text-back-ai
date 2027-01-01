@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T13:47:00Z",
+  "as_of": "2027-01-01T13:57:00Z",
   "status": "live_production_and_scheduled_queue",
   "publication": {
     "ashen": "Claude assigned; Juno does not act on Ashen",
@@ -16,16 +16,19 @@
       "assignment": "Claude; stale Dec31 production details historical only, read Claude's current handoff rather than treating as live"
     },
     "ShoeBilly": {
-      "last_known": "Five original completed Shorts with actual Studio confirmations, Jan2–6 00:30 ICT",
-      "current_upload_status": "Airplane Jan2; tape hook Jan3; stapler Jan4; click pen Jan5; prism mirror Jan6; all no issues found",
-      "next": "Seatbelt 762 native frames, genuine intermediates rendering; source PC archive verified. Next seventh distinct fuel nozzle concept (f901bd50ccee97e79605300184974ce9b51348ea), not duplicate microwave mesh.",
+      "last_known": "Six actual verified scheduled originals Jan2–7 at 00:30 ICT",
+      "current_upload_status": "All six Studio processed with no notices; Jan7 seatbelt added, all prior slots unchanged",
+      "next": "Seventh automatic nozzle shutoff original source and matched causal controls, speech underway; one native animation at a time.",
       "receipt_paths": [
         "../channels/SHOEBILLY_PRISM_MIRROR_NEXT_01JAN/RELEASE_AND_PRIVATE_BACKUP_RECEIPT.json",
-        "../channels/SHOEBILLY_SEATBELT_INERTIA_NEXT_01JAN/SOURCE_DURABILITY_RECEIPT.json"
+        "../channels/SHOEBILLY_SEATBELT_INERTIA_NEXT_01JAN/SOURCE_DURABILITY_RECEIPT.json",
+        "../channels/SHOEBILLY_SEATBELT_INERTIA_NEXT_01JAN/RELEASE_AND_PRIVATE_BACKUP_RECEIPT.json"
       ],
       "safe_commits": [
         "9b4067251eb7a22e17b428eebadcfdeb776cae34",
-        "aeeaac28aef139c70e87999f28b147faf1774b66"
+        "aeeaac28aef139c70e87999f28b147faf1774b66",
+        "5bf16c31263216713609a3734a015362401836c0",
+        "f901bd50ccee97e79605300184974ce9b51348ea"
       ]
     },
     "meowzzz": {
