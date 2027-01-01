@@ -1,0 +1,169 @@
+{
+  "stage": "actual native review_shots",
+  "job": "meowzzz-flame-war-xcool-01jan",
+  "sheets": [
+    "shots_004.jpg",
+    "shots_005.jpg",
+    "shots_006.jpg"
+  ],
+  "reviewed": 17,
+  "accept": 11,
+  "reject": 6,
+  "named_hero_confident": 5,
+  "notes": "Actual local rendered strip screenshots and raw source thumbnails inspected, literal header codes read and sent for internal native validation; no raw media, code literals, or private paths published. Automatic plan pass alone does not certify visual quality. Proposed drop only for observed defects, not artificial threshold manipulation.",
+  "rows": [
+    {
+      "id": "67953752",
+      "moment": "K00_23494",
+      "edit_s": 14.86,
+      "ok": true,
+      "hero": true,
+      "subject": "Named armored Wemmbu exterior swing",
+      "reason": "Three clear samples, entry edge clipped"
+    },
+    {
+      "id": "140d2bab",
+      "moment": "K00_22314",
+      "edit_s": 15.21,
+      "ok": true,
+      "hero": true,
+      "subject": "Named Wemmbu close armor and helmet",
+      "reason": "Subject readable majority; end edge clip"
+    },
+    {
+      "id": "8f56a9df",
+      "moment": "K00_24593",
+      "edit_s": 16.02,
+      "ok": true,
+      "hero": false,
+      "subject": "Crowded cobweb battlefield POV shield",
+      "reason": "Three readable context samples; whip blur exit"
+    },
+    {
+      "id": "08cb28fe",
+      "moment": "K00_04405",
+      "edit_s": 16.49,
+      "ok": false,
+      "hero": false,
+      "subject": "Aerial arena blast context",
+      "reason": "Three of five heavily blurred; only two readable"
+    },
+    {
+      "id": "9c888b60",
+      "moment": "K00_22140",
+      "edit_s": 16.95,
+      "ok": true,
+      "hero": true,
+      "subject": "Isolated named purple armored Wemmbu",
+      "reason": "Three clearly defined mid samples after blur entry"
+    },
+    {
+      "id": "7c823836",
+      "moment": "K00_00380",
+      "edit_s": 17.5,
+      "ok": true,
+      "hero": false,
+      "subject": "Imposing armored or statue-like courtyard figure",
+      "reason": "Identity ambiguous; readable central context only"
+    },
+    {
+      "id": "113755ca",
+      "moment": "K00_04350",
+      "edit_s": 18.22,
+      "ok": true,
+      "hero": false,
+      "subject": "Airborne formation",
+      "reason": "Three central recognizable context samples"
+    },
+    {
+      "id": "10c69bd0",
+      "moment": "K00_22234",
+      "edit_s": 18.7,
+      "ok": false,
+      "hero": false,
+      "subject": "Named Wemmbu in extreme spin blur",
+      "reason": "One readable sample of five; tiny subject"
+    },
+    {
+      "id": "e594fb06",
+      "moment": "K00_09480",
+      "edit_s": 19.14,
+      "ok": true,
+      "hero": false,
+      "subject": "Crowded close melee",
+      "reason": "Actual distinct action frames; no named hero credit"
+    },
+    {
+      "id": "089c5d58",
+      "moment": "K00_22432",
+      "edit_s": 19.5,
+      "ok": false,
+      "hero": false,
+      "subject": "Empty rubble then named silhouette",
+      "reason": "Four of five focus empty rubble"
+    },
+    {
+      "id": "98a392fa",
+      "moment": "K00_22140",
+      "edit_s": 19.97,
+      "ok": true,
+      "hero": true,
+      "subject": "Named Wemmbu front armor",
+      "reason": "Readable majority; overlay and blur exit; second source use"
+    },
+    {
+      "id": "531be401",
+      "moment": "K00_13340",
+      "edit_s": 20.8,
+      "ok": true,
+      "hero": false,
+      "subject": "Broad battlefield explosive particles",
+      "reason": "Readable central motion; context only"
+    },
+    {
+      "id": "721068c8",
+      "moment": "K00_24731",
+      "edit_s": 21.36,
+      "ok": false,
+      "hero": false,
+      "subject": "Dark silhouette and floating rings",
+      "reason": "Three of five severe whip blur, two named but too dark"
+    },
+    {
+      "id": "45ab1475",
+      "moment": "K00_22234",
+      "edit_s": 21.83,
+      "ok": false,
+      "hero": false,
+      "subject": "Rendered helmet and torso in green spill",
+      "reason": "Lower body clipped, color artifact, only two readable samples"
+    },
+    {
+      "id": "d20047ae",
+      "moment": "K00_00530",
+      "edit_s": 22.29,
+      "ok": false,
+      "hero": false,
+      "subject": "Huge cropped torso texture",
+      "reason": "Name only in raw; helmet and face out of frame"
+    },
+    {
+      "id": "0b229140",
+      "moment": "K00_24050",
+      "edit_s": 22.76,
+      "ok": true,
+      "hero": false,
+      "subject": "Battlefield spectacle and MEOWZZZ wordmark",
+      "reason": "Readable mid/end context"
+    },
+    {
+      "id": "db982ade",
+      "moment": "K00_01280",
+      "edit_s": 23.22,
+      "ok": true,
+      "hero": true,
+      "subject": "Named front minecart hero",
+      "reason": "Face and armor visible majority; ending wordmark overlay"
+    }
+  ]
+}
