@@ -1,0 +1,796 @@
+{
+  "schema": "juno_xcool_three_new_native_source_and_second_visual_review_receipt_v1",
+  "date": "2027-01-01",
+  "scope": "Actual source expansion conversion and current native plan/closeup visual QA; not E7 or final film.",
+  "actual_review_full": {
+    "passed": true,
+    "ranges": 184,
+    "seconds": 288.25,
+    "intro": 82,
+    "third": 38,
+    "fight": 64
+  },
+  "actual_native_conversion": {
+    "action": 64,
+    "hero": 101,
+    "near": [
+      {
+        "box": 16,
+        "id": "K00_24768",
+        "iso": 1,
+        "role": "third",
+        "score": 4,
+        "t0": 2476.77,
+        "t1": 2477.39,
+        "who": "Wemmbu"
+      },
+      {
+        "box": 17,
+        "id": "K00_25554",
+        "iso": 0.8083209294363192,
+        "role": "third",
+        "score": 4,
+        "t0": 2555.35,
+        "t1": 2556.02,
+        "who": "Wemmbu"
+      },
+      {
+        "box": 17,
+        "id": "K00_25593",
+        "iso": 1,
+        "role": "third",
+        "score": 4,
+        "t0": 2559.3,
+        "t1": 2559.98,
+        "who": "Wemmbu"
+      }
+    ],
+    "new": [
+      {
+        "box": 16,
+        "id": "K00_24768",
+        "iso": 1,
+        "role": "third",
+        "score": 4,
+        "t0": 2476.77,
+        "t1": 2477.39,
+        "who": "Wemmbu"
+      },
+      {
+        "box": 17,
+        "id": "K00_25554",
+        "iso": 0.8083209294363192,
+        "role": "third",
+        "score": 4,
+        "t0": 2555.35,
+        "t1": 2556.02,
+        "who": "Wemmbu"
+      },
+      {
+        "box": 17,
+        "id": "K00_25593",
+        "iso": 1,
+        "role": "third",
+        "score": 4,
+        "t0": 2559.3,
+        "t1": 2559.98,
+        "who": "Wemmbu"
+      }
+    ]
+  },
+  "actual_plan": {
+    "D": 13.003,
+    "T": 24,
+    "floors": [
+      "STILL TRASH (only the floor) shots per second of the edit: 1.25  (at least 1.2, expected 1.8)",
+      "STILL TRASH (only the floor) cuts per second after the chorus hits: 1.86  (at least 1.3, expected 1.9)",
+      "STILL TRASH (only the floor) different footage moments in one edit: 28  (at least 20, expected 30)",
+      "STILL TRASH (only the floor) times one moment is used: 2  (at most 2, expected 1)",
+      "STILL TRASH (only the floor) seconds of source footage shown twice: 0.01  (at most 0.1, expected 0.0)",
+      "OK                           back-to-back shots of the same moment: 0  (at most 0, expected 0)",
+      "STILL TRASH (only the floor) longest shot before the chorus, s: 2.32  (at most 2.6, expected 2.0)",
+      "STILL TRASH (only the floor) longest shot after the chorus, s: 0.86  (at most 1.1, expected 0.8)",
+      "OK                           shots containing menu / blank / near-black frames: 0  (at most 0, expected 0)",
+      "OK                           shots without a hand-made box on the subject: 0  (at most 0, expected 0)",
+      "OK                           shots that run outside the ranges you marked: 0  (at most 0, expected 0)",
+      "STILL TRASH (only the floor) % of chorus shots that show a character big in frame: 57.89  (at least 55, expected 80)",
+      "STILL TRASH (only the floor) % of chorus shots where the character is cleanly cut out from the background: 52.63  (at least 50, expected 80)",
+      "STILL TRASH (only the floor) different solid background colours in the chorus: 4  (at least 3, expected 5)",
+      "OK                           complete edit plans built and scored before one is chosen: 1000  (at least 200, expected 1000)",
+      "OK                           title / hook concepts written: 100  (at least 30, expected 100)"
+    ],
+    "main": "wemmbu",
+    "shots": [
+      {
+        "hasbox": false,
+        "hue": "purple",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_00425",
+        "phase": "A",
+        "speed": 0.85,
+        "ss": 42.8,
+        "t0": 0,
+        "t1": 0.929
+      },
+      {
+        "hasbox": false,
+        "hue": "magenta",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_00380",
+        "phase": "A",
+        "speed": 0.7,
+        "ss": 38.6,
+        "t0": 0.929,
+        "t1": 2.322
+      },
+      {
+        "hasbox": false,
+        "hue": "red",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_03350",
+        "phase": "A",
+        "speed": 0.7,
+        "ss": 335.3,
+        "t0": 2.322,
+        "t1": 3.715
+      },
+      {
+        "hasbox": false,
+        "hue": "purple",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_05740",
+        "phase": "A",
+        "speed": 0.85,
+        "ss": 574.1,
+        "t0": 3.715,
+        "t1": 4.644
+      },
+      {
+        "hasbox": false,
+        "hue": "magenta",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_24610",
+        "phase": "A",
+        "speed": 0.7,
+        "ss": 2461.2,
+        "t0": 4.644,
+        "t1": 5.573
+      },
+      {
+        "hasbox": false,
+        "hue": "purple",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_07170",
+        "phase": "A",
+        "speed": 1,
+        "ss": 717.8,
+        "t0": 5.573,
+        "t1": 6.966
+      },
+      {
+        "hasbox": true,
+        "hue": "magenta",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_00530",
+        "phase": "A",
+        "speed": 0.65,
+        "ss": 53.25,
+        "t0": 6.966,
+        "t1": 8.359
+      },
+      {
+        "hasbox": true,
+        "hue": "red",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_24768",
+        "phase": "A",
+        "speed": 0.45,
+        "ss": 2476.77,
+        "t0": 8.359,
+        "t1": 9.752
+      },
+      {
+        "hasbox": true,
+        "hue": "purple",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_22644",
+        "phase": "A",
+        "speed": 0.55,
+        "ss": 2264.45,
+        "t0": 9.752,
+        "t1": 10.681
+      },
+      {
+        "hasbox": true,
+        "hue": "blue",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_22494",
+        "phase": "A",
+        "speed": 0.45,
+        "ss": 2249.45,
+        "t0": 10.681,
+        "t1": 13.003
+      },
+      {
+        "hasbox": true,
+        "hue": "purple",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_01280",
+        "phase": "B",
+        "speed": 0.5,
+        "ss": 128.35,
+        "t0": 13.003,
+        "t1": 13.834
+      },
+      {
+        "hasbox": false,
+        "hue": "magenta",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_09480",
+        "phase": "B",
+        "speed": 0.55,
+        "ss": 948,
+        "t0": 13.834,
+        "t1": 14.396
+      },
+      {
+        "hasbox": true,
+        "hue": "purple",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_23494",
+        "phase": "B",
+        "speed": 0.4,
+        "ss": 2349.75,
+        "t0": 14.396,
+        "t1": 14.734
+      },
+      {
+        "hasbox": false,
+        "hue": "blue",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_22432",
+        "phase": "B",
+        "speed": 0.65,
+        "ss": 2243.25,
+        "t0": 14.734,
+        "t1": 15.325
+      },
+      {
+        "hasbox": true,
+        "hue": "purple",
+        "kind": "action",
+        "mode": "haze",
+        "moment": "K00_22140",
+        "phase": "B",
+        "speed": 0.8,
+        "ss": 2213.95,
+        "t0": 15.325,
+        "t1": 15.877
+      },
+      {
+        "hasbox": true,
+        "hue": "blue",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_25593",
+        "phase": "B",
+        "speed": 0.4,
+        "ss": 2559.3,
+        "t0": 15.877,
+        "t1": 16.378
+      },
+      {
+        "hasbox": false,
+        "hue": "red",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_04350",
+        "phase": "B",
+        "speed": 0.55,
+        "ss": 434.967,
+        "t0": 16.378,
+        "t1": 17.183
+      },
+      {
+        "hasbox": false,
+        "hue": "purple",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_24593",
+        "phase": "B",
+        "speed": 0.55,
+        "ss": 2459.48,
+        "t0": 17.183,
+        "t1": 17.647
+      },
+      {
+        "hasbox": true,
+        "hue": "blue",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_22314",
+        "phase": "B",
+        "speed": 0.5,
+        "ss": 2231.65,
+        "t0": 17.647,
+        "t1": 18.112
+      },
+      {
+        "hasbox": true,
+        "hue": "purple",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_11525",
+        "phase": "B",
+        "speed": 0.55,
+        "ss": 1153.3,
+        "t0": 18.112,
+        "t1": 18.344
+      },
+      {
+        "hasbox": true,
+        "hue": "magenta",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_24100",
+        "phase": "B",
+        "speed": 0.65,
+        "ss": 2410.25,
+        "t0": 18.344,
+        "t1": 18.808
+      },
+      {
+        "hasbox": true,
+        "hue": "purple",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_00605",
+        "phase": "B",
+        "speed": 0.4,
+        "ss": 60.5,
+        "t0": 18.808,
+        "t1": 19.664
+      },
+      {
+        "hasbox": false,
+        "hue": "magenta",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_13340",
+        "phase": "B",
+        "speed": 0.8,
+        "ss": 1334,
+        "t0": 19.664,
+        "t1": 20.107
+      },
+      {
+        "hasbox": false,
+        "hue": "purple",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_24731",
+        "phase": "B",
+        "speed": 0.55,
+        "ss": 2473.08,
+        "t0": 20.107,
+        "t1": 20.553
+      },
+      {
+        "hasbox": true,
+        "hue": "magenta",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_25554",
+        "phase": "B",
+        "speed": 0.4,
+        "ss": 2555.35,
+        "t0": 20.553,
+        "t1": 21.13
+      },
+      {
+        "hasbox": false,
+        "hue": "purple",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_21692",
+        "phase": "B",
+        "speed": 0.65,
+        "ss": 2169.72,
+        "t0": 21.13,
+        "t1": 21.595
+      },
+      {
+        "hasbox": false,
+        "hue": "blue",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_04405",
+        "phase": "B",
+        "speed": 0.55,
+        "ss": 440.5,
+        "t0": 21.595,
+        "t1": 22.184
+      },
+      {
+        "hasbox": true,
+        "hue": "magenta",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_22234",
+        "phase": "B",
+        "speed": 0.5,
+        "ss": 2223.85,
+        "t0": 22.184,
+        "t1": 22.756
+      },
+      {
+        "hasbox": true,
+        "hue": "blue",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_00530",
+        "phase": "B",
+        "speed": 0.8,
+        "ss": 54.15,
+        "t0": 22.756,
+        "t1": 23.22
+      },
+      {
+        "hasbox": true,
+        "hue": "purple",
+        "kind": "end",
+        "mode": "solid",
+        "moment": "K00_01280",
+        "phase": "C",
+        "speed": 0.5,
+        "ss": 127.95,
+        "t0": 23.22,
+        "t1": 24
+      }
+    ],
+    "theme": "purple"
+  },
+  "native_auto_replan_scope": "Actual two selfcheck replan passes; third candidate failed character50% and native self_check restored previous actual numeric PASS. Restored plan30 shots,28 distinct checked and fresh actual strips emitted. No claim selfcheck third passed.",
+  "actual_fresh_shot_sheet_files": 7,
+  "actual_fresh_shot_count": 29,
+  "actual_index_total": 58,
+  "fresh_literal_code_hashes_exact": 29,
+  "old_exact_approved_reuse": {
+    "moment": "K00_01280",
+    "kind": "end",
+    "source_start": 127.95,
+    "speed": 0.5,
+    "edit_start": 23.22,
+    "edit_end": 24,
+    "old_actual_key": "db982ade",
+    "scope": "Same actual native key+approved code, unchanged plan signature fields."
+  },
+  "actual_fresh_visual_rows": [
+    {
+      "key": "0ee7b907",
+      "moment": "K00_00425",
+      "ok": true,
+      "subject": "FlameFrags and armored army assemble with airborne purple figure",
+      "hero": "no",
+      "note": "Opening group context; tiny airborne identity not confirmed.",
+      "code_hash_verified": true
+    },
+    {
+      "key": "4be8631b",
+      "moment": "K00_00380",
+      "ok": true,
+      "subject": "Imposing stone armored monument and assembly courtyard",
+      "hero": "no",
+      "note": "Purposeful establishing wide, not real hero.",
+      "code_hash_verified": true
+    },
+    {
+      "key": "ff7d4bfa",
+      "moment": "K00_03350",
+      "ok": true,
+      "subject": "Stone armored monument helmet detail and sword",
+      "hero": "no",
+      "note": "Wide-to-detail same monument, not separate encounter; central read.",
+      "code_hash_verified": true
+    },
+    {
+      "key": "f62da8ac",
+      "moment": "K00_05740",
+      "ok": true,
+      "subject": "Dense cyan armored fighters in enclosed courtyard",
+      "hero": "no",
+      "note": "Readable central moving crowd, other named players.",
+      "code_hash_verified": true
+    },
+    {
+      "key": "c5f18830",
+      "moment": "K00_24610",
+      "ok": true,
+      "subject": "Large animal and explosive battlefield crowd spectacle",
+      "hero": "no",
+      "note": "Strong red treatment but actual distinctly active wide field.",
+      "code_hash_verified": true
+    },
+    {
+      "key": "793ae11f",
+      "moment": "K00_07170",
+      "ok": true,
+      "subject": "Cyan armored crowd clashes around nighttime rubble",
+      "hero": "no",
+      "note": "Actual central distinct movement; other tags, no hero credit.",
+      "code_hash_verified": true
+    },
+    {
+      "key": "af2520de",
+      "moment": "K00_00530",
+      "ok": true,
+      "subject": "Named Wemmbu close purple armored portrait above lava",
+      "hero": "yes",
+      "note": "Clear name/face after entry and before exit blur; earlier source same moment, not new fight.",
+      "code_hash_verified": true
+    },
+    {
+      "key": "cec621e9",
+      "moment": "K00_24768",
+      "ok": true,
+      "subject": "Named winged Wemmbu armor airborne against bright sky",
+      "hero": "yes",
+      "note": "NEW actual K24768 full body and name clear across majority; pig edge late, distinct movement, no fake kill.",
+      "code_hash_verified": true
+    },
+    {
+      "key": "e3384247",
+      "moment": "K00_22644",
+      "ok": true,
+      "subject": "Named purple armored Wemmbu running across grass",
+      "hero": "yes",
+      "note": "Clear full body/name most frames, intro blur.",
+      "code_hash_verified": true
+    },
+    {
+      "key": "c9960437",
+      "moment": "K00_22494",
+      "ok": true,
+      "subject": "Named Wemmbu leaps and fights beside cobblestone",
+      "hero": "yes",
+      "note": "Long build2.32s with readable named body central majority; tail dark static transition, native measured split needed, no clean cutout credit.",
+      "code_hash_verified": true
+    },
+    {
+      "key": "7488576b",
+      "moment": "K00_01280",
+      "ok": true,
+      "subject": "Named Wemmbu front purple face minecart view",
+      "hero": "yes",
+      "note": "Main drop face clear middle, deliberate flash/exit blur.",
+      "code_hash_verified": true
+    },
+    {
+      "key": "6ed3c17d",
+      "moment": "K00_09480",
+      "ok": false,
+      "subject": "Crowded trench with severe blur on four samples",
+      "hero": "no",
+      "note": "Only 2/6 readable",
+      "code_hash_verified": true
+    },
+    {
+      "key": "8083b99b",
+      "moment": "K00_23494",
+      "ok": true,
+      "subject": "Named Wemmbu armored outward swing",
+      "hero": "yes",
+      "note": "Two central readable plus transition, raw identity grounded",
+      "code_hash_verified": true
+    },
+    {
+      "key": "3ccf731e",
+      "moment": "K00_22432",
+      "ok": false,
+      "subject": "Empty dark rubble dominates with late partial silhouette",
+      "hero": "no",
+      "note": "No clear hero",
+      "code_hash_verified": true
+    },
+    {
+      "key": "5b32221b",
+      "moment": "K00_22140",
+      "ok": false,
+      "subject": "Small cutout with attached cobblestone floor and cyan square",
+      "hero": "no",
+      "note": "Only two clean samples, attached background",
+      "code_hash_verified": true
+    },
+    {
+      "key": "111e1609",
+      "moment": "K00_25593",
+      "ok": true,
+      "subject": "New named purple armor shield and fire action",
+      "hero": "yes",
+      "note": "NEW K25593 actual identity and 2 clear bracketing blur",
+      "code_hash_verified": true
+    },
+    {
+      "key": "bd1b2661",
+      "moment": "K00_04350",
+      "ok": true,
+      "subject": "Purposeful aerial army formation red wide context",
+      "hero": "no",
+      "note": "6+ readable context",
+      "code_hash_verified": true
+    },
+    {
+      "key": "68764a3c",
+      "moment": "K00_24593",
+      "ok": false,
+      "subject": "Dark cobweb POV and heavy blur obscure named figures",
+      "hero": "no",
+      "note": "Only two minimally recognizable frames",
+      "code_hash_verified": true
+    },
+    {
+      "key": "c898d9bd",
+      "moment": "K00_22314",
+      "ok": false,
+      "subject": "Large side back torso partial head severe edge blur",
+      "hero": "no",
+      "note": "2/5 sharp, name absent",
+      "code_hash_verified": true
+    },
+    {
+      "key": "ced18c69",
+      "moment": "K00_11525",
+      "ok": false,
+      "subject": "Huge back torso with helmet and legs cropped",
+      "hero": "no",
+      "note": "Unusable framing",
+      "code_hash_verified": true
+    },
+    {
+      "key": "fdb371f2",
+      "moment": "K00_24100",
+      "ok": false,
+      "subject": "Oversized black back torso without head cyan clutter",
+      "hero": "no",
+      "note": "Foreground intrudes",
+      "code_hash_verified": true
+    },
+    {
+      "key": "83c9b4d0",
+      "moment": "K00_00605",
+      "ok": false,
+      "subject": "Tiny lava subject with attached overexposed floor fragments",
+      "hero": "no",
+      "note": "No hero clarity",
+      "code_hash_verified": true
+    },
+    {
+      "key": "3be53dcf",
+      "moment": "K00_13340",
+      "ok": false,
+      "subject": "Mostly empty wide landscape tiny silhouette blur",
+      "hero": "no",
+      "note": "No purposeful clarity",
+      "code_hash_verified": true
+    },
+    {
+      "key": "c7777c1d",
+      "moment": "K00_24731",
+      "ok": false,
+      "subject": "Dark airborne silhouette only one sharp sample",
+      "hero": "no",
+      "note": "No readable hero",
+      "code_hash_verified": true
+    },
+    {
+      "key": "4b6c3c72",
+      "moment": "K00_25554",
+      "ok": true,
+      "subject": "New named Wemmbu helmet and shield action visible",
+      "hero": "yes",
+      "note": "NEW K25554 four central clear; shield obscures torso",
+      "code_hash_verified": true
+    },
+    {
+      "key": "d06d1705",
+      "moment": "K00_21692",
+      "ok": false,
+      "subject": "Left cropped dark body helmet and incomplete tags",
+      "hero": "no",
+      "note": "Four incomplete samples",
+      "code_hash_verified": true
+    },
+    {
+      "key": "216e57ee",
+      "moment": "K00_04405",
+      "ok": true,
+      "subject": "Wide blue blast context recognizable centrally",
+      "hero": "no",
+      "note": "Three central readable samples",
+      "code_hash_verified": true
+    },
+    {
+      "key": "f1f442a1",
+      "moment": "K00_22234",
+      "ok": false,
+      "subject": "Explicit green spill masking body and arm",
+      "hero": "no",
+      "note": "Sharp middle still corrupt; raw identity only",
+      "code_hash_verified": true
+    },
+    {
+      "key": "035b21df",
+      "moment": "K00_00530",
+      "ok": false,
+      "subject": "Gigantic clipped torso without face under overlay",
+      "hero": "no",
+      "note": "No visual hero identity",
+      "code_hash_verified": true
+    }
+  ],
+  "actual_fresh_visual_result": {
+    "accepted": 16,
+    "rejected": 13,
+    "actual_readable_named_hero": 8,
+    "old_reused_named_hero": 1,
+    "total_readable_hero_count_current_30": 9,
+    "desired_visible_hero_gate": "not met",
+    "all_three_new_source_named_hero_actual_rendered_accepted": true
+  },
+  "root_independent_fresh_strip_receipt_commit": "da17f474b10a28fa78895e50f6149213ff5dca35",
+  "actual_disk_versioned_backups": [
+    {
+      "bytes": 70123,
+      "name": "plan.before_second_shot_review_1923.json",
+      "sha256": "57df69d914e4e0c853f99bc30ae49bd2cb129bf77638075a68acfaf4e3c061ab"
+    },
+    {
+      "bytes": 34143,
+      "name": "good_shots.before_second_shot_review_1923.json",
+      "sha256": "f6cc207ddddeab582ee04ac45c20f892dc0f2826529a97e750e2497d549f4e2c"
+    },
+    {
+      "bytes": 3672,
+      "name": "shots.before_second_shot_review_1923.json",
+      "sha256": "09e0c7b1fc003f817cd439519e1585f192583e8f8b42d412387f8dac9ae107b8"
+    }
+  ],
+  "actual_disk_after_append": [
+    {
+      "bytes": 7358,
+      "keys": 58,
+      "name": "shots.json",
+      "sha256": "3b7f2611187f7fb7705625e6e0faa4852dcf252adb665a801c7ddd3e71156e80"
+    },
+    {
+      "bytes": 70123,
+      "keys": 22,
+      "name": "plan.json",
+      "sha256": "57df69d914e4e0c853f99bc30ae49bd2cb129bf77638075a68acfaf4e3c061ab"
+    },
+    {
+      "bytes": 34143,
+      "keys": 5,
+      "name": "good_shots.json",
+      "sha256": "f6cc207ddddeab582ee04ac45c20f892dc0f2826529a97e750e2497d549f4e2c"
+    }
+  ],
+  "protected_edit_fix_started": "19:27:51",
+  "actual_repair_pending": true,
+  "e7": "NOT_CERTIFIED",
+  "publication": "NONE"
+}
