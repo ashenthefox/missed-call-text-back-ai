@@ -1,0 +1,10 @@
+{
+  "status": "ACTUAL_NATIVE_SCHEMATIC_CLEARANCE_PASS",
+  "actual_native_states": 1202,
+  "actual_surface_pair_checks": 2404,
+  "unwanted_overlap_states": 0,
+  "max_closed_valve_face_gap": 0,
+  "actual_no_reservoir_overflow": true,
+  "failures": [],
+  "scope": "Original conceptual native diagram only, normal automatic sequence; no real nozzle design, operational pressure, physical test, CFD, repair, modification or bypass instructions."
+}

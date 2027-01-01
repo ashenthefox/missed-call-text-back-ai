@@ -1,0 +1,24 @@
+{
+  "status": "ACTUAL_REPEATED_FULL_QA_PASS",
+  "prior_bytes": 10310076,
+  "prior_mean_luma": 129.01177112676055,
+  "full_frame_gamma_trials": [
+    {
+      "gamma": 0.8,
+      "mean_luma": 110.00979
+    },
+    {
+      "gamma": 0.83,
+      "mean_luma": 113.13116
+    },
+    {
+      "gamma": 0.86,
+      "mean_luma": 116.3444
+    }
+  ],
+  "final_filter": "eq=gamma=0.8:gamma_weight=1",
+  "final_mean_luma": 110.01422769953052,
+  "audio_payload_bit_exact": true,
+  "actual_four_before_after_images_reviewed": true,
+  "all_native_motion_retained": true
+}

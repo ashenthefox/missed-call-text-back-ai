@@ -1,0 +1,86 @@
+{
+  "status": "ACTUAL_FULL_FINAL_TECHNICAL_AUDIO_AND_VISUAL_PASS",
+  "bytes": 9548498,
+  "actual_native_base": 426,
+  "actual_native_half": 419,
+  "actual_native_globally_unique": 845,
+  "seven_cut_end_clones_only": 7,
+  "native_size": [
+    540,
+    960
+  ],
+  "native_cycles_samples": 6,
+  "output_size": [
+    1080,
+    1920
+  ],
+  "output_fps": 60,
+  "duration": 14.2,
+  "actual_decoded_frames": 852,
+  "technical_gates": {
+    "video_h264_1080x1920_60fps": true,
+    "duration_14_2": true,
+    "full_decode_zero_errors": true,
+    "exact_852_frames": true,
+    "monotonic_constant_pts": true,
+    "no_black_over_120ms": true,
+    "no_freezes_over_350ms": true,
+    "measured_lufs_peak": true,
+    "audio_present": true
+  },
+  "mean_luma": 110.01422769953052,
+  "lufs": -16,
+  "true_peak_dbtp": -1.9,
+  "encoded_quiet_gaps_ge_0_25s_at_minus35dB": 0,
+  "encoded_blind_asr_strict_word_counts": [
+    44,
+    44
+  ],
+  "manual_decoded_visual_anchor_count": 21,
+  "actual_final_cut_frame_review_count": 6,
+  "actual_final_cut_frames": [
+    {
+      "zero_based_frame": 150,
+      "time_s": 2.5,
+      "actual_new_card_manually_seen": "NO",
+      "old_card_visible": false
+    },
+    {
+      "zero_based_frame": 240,
+      "time_s": 4,
+      "actual_new_card_manually_seen": "THE FLOW",
+      "old_card_visible": false
+    },
+    {
+      "zero_based_frame": 420,
+      "time_s": 7,
+      "actual_new_card_manually_seen": "WHEN",
+      "old_card_visible": false
+    },
+    {
+      "zero_based_frame": 516,
+      "time_s": 8.6,
+      "actual_new_card_manually_seen": "THE",
+      "old_card_visible": false
+    },
+    {
+      "zero_based_frame": 666,
+      "time_s": 11.1,
+      "actual_new_card_manually_seen": "THAT",
+      "old_card_visible": false
+    },
+    {
+      "zero_based_frame": 756,
+      "time_s": 12.6,
+      "actual_new_card_manually_seen": "THEN THE",
+      "old_card_visible": false
+    }
+  ],
+  "actual_native_geom_states": 1202,
+  "actual_native_checks_per_state": 8,
+  "actual_native_swept_pair_checks": 2404,
+  "actual_native_unwanted_overlap_states": 0,
+  "actual_black_or_freeze_count": 0,
+  "rolling_checkpoint_archives": 32,
+  "limits": "Original conceptual diagram of common mechanical automatic nozzle shutoff; no real fuel, actual device parameters, safety certification, operational test, modification, repair or bypass. No music; original synthetic speech and nonmusical Foley."
+}
