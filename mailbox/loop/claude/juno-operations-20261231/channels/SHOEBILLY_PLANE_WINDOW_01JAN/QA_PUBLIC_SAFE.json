@@ -1,0 +1,58 @@
+{
+  "status": "VERIFIED_COMPLETED_EDUCATIONAL_3D_OUTPUT_NO_PUBLICATION",
+  "duration_s": 13.7,
+  "output": {
+    "codec": "H264",
+    "audio_codec": "AAC",
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "decoded_frames": 822
+  },
+  "native": {
+    "resolution": [
+      540,
+      960
+    ],
+    "base_frames": 411,
+    "true_half_frames": 73,
+    "missing": 0,
+    "corrupt": 0,
+    "all_decoded": true,
+    "unique_within_set": true,
+    "output_intermediate_not_native": 338
+  },
+  "technical": {
+    "gates_passed": 9,
+    "gates_total": 9,
+    "full_decode_errors": 0,
+    "black_intervals_over_120ms": 0,
+    "freeze_intervals_over_350ms": 0,
+    "monotonic_cfr_pts": true,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -1.9,
+    "mean_luma_yavg": 100.10845474452555,
+    "decoded_luma_frames": 822
+  },
+  "actual_final_aac_blind_asr": {
+    "intended_words": 45,
+    "stronger_model_runs_exact": [
+      45,
+      45
+    ],
+    "weaker_model_discrepancies_retained": true
+  },
+  "caption": {
+    "canonical_face_overlap_gate": "PASS",
+    "manual_anchor_count": 21,
+    "shots": 7
+  },
+  "limitations": [
+    "three deliberate sub-1.5s beats (0.933,1.2,1.433s)",
+    "short adjacent cut caption carryover matches audio",
+    "narrow dark stage edge last anchor shot4; subject visible",
+    "manual review anchors only; full automated actual decoding completed",
+    "not actual fluid pressure simulation",
+    "native vs interpolated output explicitly distinguished"
+  ]
+}
