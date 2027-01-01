@@ -1,0 +1,93 @@
+{
+  "status": "ACTUAL_CORRECTED_FINAL_FULL_TECHNICAL_AUDIO_AND_19_VISUAL_ANCHORS_PASS",
+  "master": "SHOEBILLY_PRISM_MIRROR_FINAL_REFRAMED.mp4",
+  "bytes": 10012658,
+  "sha256": "59381ed89650f3a1cb83c2d2e4624b627d311d533f91a19da29e70b3010d8abc",
+  "actual_native_base": 405,
+  "actual_native_half": 400,
+  "actual_native_globally_unique": 805,
+  "five_cut_end_clones_only": 5,
+  "native_size": [
+    540,
+    960
+  ],
+  "native_cycles_samples": 8,
+  "output_size": [
+    1080,
+    1920
+  ],
+  "output_fps": 60,
+  "duration": 13.5,
+  "actual_decoded_frames": 810,
+  "technical_gates": {
+    "video_h264_1080x1920_60fps": true,
+    "duration_13_5": true,
+    "full_decode_zero_errors": true,
+    "exact_810_frames": true,
+    "monotonic_constant_pts": true,
+    "no_black_over_120ms": true,
+    "no_freezes_over_350ms": true,
+    "measured_lufs_peak": true,
+    "audio_present": true
+  },
+  "mean_luma": 102.11969592592592,
+  "lufs": -16.0,
+  "true_peak_dbtp": -1.9,
+  "encoded_aac_sha256": "e6744358ffb1f73effe0b7b647950526ac75232cc44d42914308a7e5fc8c2b3b",
+  "encoded_aac_unchanged_from_candidate": true,
+  "encoded_quiet_gaps_ge_0_25s_at_minus35dB": 0,
+  "encoded_blind_asr_exact_words": [
+    42,
+    42
+  ],
+  "manual_decoded_visual_anchor_count": 15,
+  "actual_final_cut_frame_review_count": 4,
+  "visual_shots": [
+    "Normal parked view: same car and bright lights, readable labels and lens push.",
+    "Silver backing: editorial 2.7% punch+25.24 native-pixel track; all three anchors preserve wedge, eye, strong and faint arrows, no caption collision or cut.",
+    "Front glass: macro clear; long outgoing rays intentionally leave crop.",
+    "Actual linkage moves against grounded mount, gold return redirects away while cyan aligns with eye; no physical misrepresentation detected.",
+    "Anti-glare: same fixed rear lights dim and remain visible, label and on-screen words readable."
+  ],
+  "failed_initial_freezes_s": [
+    [
+      2.666667,
+      3.016667
+    ],
+    [
+      4.666667,
+      5.1
+    ]
+  ],
+  "actual_corrected_freeze_count": 0,
+  "all_original_native_frames_unaltered": true,
+  "rolling_checkpoint_archives": 29,
+  "limits": "Illustrative physics demonstration, not model-specific automotive brightness or dimensions; no song, only original synthetic narration and nonmusical Foley.",
+  "actual_final_cut_frames": [
+    {
+      "zero_based_frame": 138,
+      "time_s": 2.3,
+      "actual_card_manually_seen": "ONE",
+      "old_card_visible": false
+    },
+    {
+      "zero_based_frame": 306,
+      "time_s": 5.1,
+      "actual_card_manually_seen": "THE OTHER",
+      "old_card_visible": false
+    },
+    {
+      "zero_based_frame": 462,
+      "time_s": 7.7,
+      "actual_card_manually_seen": "FLIP THE",
+      "old_card_visible": false
+    },
+    {
+      "zero_based_frame": 642,
+      "time_s": 10.7,
+      "actual_card_manually_seen": "THE FAINT",
+      "old_card_visible": false
+    }
+  ],
+  "publication": "No publication claimed by production receipt."
+}

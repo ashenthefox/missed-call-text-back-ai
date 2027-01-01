@@ -1,0 +1,75 @@
+{
+  "status": "ACTUAL_NATIVE_ORIGINAL_OPTICS_AND_CORRECTED_EDITORIAL_MOTION_PASS",
+  "native_base": 405,
+  "native_half": 400,
+  "native_globally_unique": 805,
+  "native_quality": [
+    540,
+    960,
+    8
+  ],
+  "final_size": [
+    1080,
+    1920
+  ],
+  "final_fps": 60,
+  "source_native_chunks_verified": 29,
+  "actual_initial_low_motion_failures": [
+    [
+      2.666667,
+      3.016667
+    ],
+    [
+      4.666667,
+      5.1
+    ]
+  ],
+  "corrected_shot_seconds": [
+    2.3,
+    5.1
+  ],
+  "corrected_native_sources": 167,
+  "original_source_images_untouched": 805,
+  "unmodified_editorial_images": 638,
+  "uniform_scale": 1.027,
+  "linear_vertical_crop_native_pixels": 25.23855890944492,
+  "actual_168_frame_trial_pass": true,
+  "final_810_frame_freeze_gate_pass": true,
+  "freeze_threshold_db": -58,
+  "freeze_threshold_seconds": 0.35,
+  "no_threshold_change": true,
+  "physical_optics": {
+    "native_ray_states": 401,
+    "native_ray_plane_hits": 1203,
+    "native_link_clear_checks": 1203,
+    "actual_cabin_eye_controls": [
+      {
+        "mode": "day",
+        "sampled_eye_rays": 5151,
+        "native_valid_optical_paths": {
+          "weak": 4986,
+          "strong": 4787
+        },
+        "actual_native_emissive_lamp_bvh_hits": {
+          "weak": 0,
+          "strong": 42
+        }
+      },
+      {
+        "mode": "night",
+        "sampled_eye_rays": 5151,
+        "native_valid_optical_paths": {
+          "weak": 4994,
+          "strong": 4690
+        },
+        "actual_native_emissive_lamp_bvh_hits": {
+          "weak": 48,
+          "strong": 0
+        }
+      }
+    ],
+    "fixed_lamp_top1pct_linear_ratio": 17.459833952451216,
+    "fixed_lamp_p99_linear_ratio": 15.041062357736116,
+    "limits": "Illustrative ray plane; native intersections and linkage geometry, no commercial product or force simulation. Actual optical render brightness separately measured."
+  }
+}

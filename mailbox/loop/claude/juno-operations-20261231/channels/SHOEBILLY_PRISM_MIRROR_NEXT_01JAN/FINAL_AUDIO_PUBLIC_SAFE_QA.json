@@ -1,0 +1,14 @@
+{
+  "status": "ACTUAL_FINAL_ENCODED_AUDIO_PASS",
+  "duration_s": 13.5,
+  "blind_asr_exact_words_each_beam": [
+    42,
+    42
+  ],
+  "encoded_quiet_gaps_at_minus35dB_ge_0_25s": 0,
+  "audio_payload_same_after_reframe": true,
+  "lufs": -16.0,
+  "peak_dbtp": -1.9,
+  "all_four_actual_final_first_cut_frames_reviewed": true,
+  "music": "None. Original synthetic narration and nonmusical Foley."
+}
