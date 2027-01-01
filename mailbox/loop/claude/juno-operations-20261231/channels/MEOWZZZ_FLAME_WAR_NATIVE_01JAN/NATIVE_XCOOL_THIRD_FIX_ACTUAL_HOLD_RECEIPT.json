@@ -1,0 +1,94 @@
+{
+  "schema": "juno_xcool_third_keep_good_actual_hold_v1",
+  "date": "2027-01-01",
+  "timezone": "UTC+07:00",
+  "scope": "Actual native repair failure after 76 source-bound shot decisions. No rendered master or publication.",
+  "actual_native_status": "FAIL",
+  "native_fix_started": "19:53:17",
+  "native_result_written": "19:59:19",
+  "actual_preserved_shots": 23,
+  "missing_replacements": 1,
+  "missing_edit_seconds": 21.59,
+  "known_good_distinct_moments": 21,
+  "required_distinct_moments": 20,
+  "native_plan_unchanged": true,
+  "current_named_hero_visible_chorus": "10/19 prior current shot review, NOT 100% despite numeric plan metric",
+  "native_failure_rejected_moment": "K00_22234 (actual green spill and body corruption)",
+  "native_learned_store": {
+    "good_shots": 36,
+    "bad_shots": 49
+  },
+  "actual_current_local_hashes": [
+    {
+      "bad": null,
+      "bytes": 89654,
+      "good": null,
+      "keys": 22,
+      "name": "plan.json",
+      "sha256": "b71a07f5db0aadb3532ce3f8ef916d3ecfe85b699d064dc8cf92d6e90bd2d237"
+    },
+    {
+      "bad": 49,
+      "bytes": 106231,
+      "good": 36,
+      "keys": 5,
+      "name": "good_shots.json",
+      "sha256": "1a9f60168c9ee757ded068a09a07cb42285844efaf8a659abab4f743aea0ebbe"
+    },
+    {
+      "bad": null,
+      "bytes": 9734,
+      "good": null,
+      "keys": 76,
+      "name": "shots.json",
+      "sha256": "66cfb6418bb76bfcd611a40b2fba1a293973308263875b3189ead6baf93c5632"
+    },
+    {
+      "bad": null,
+      "bytes": 48836,
+      "good": null,
+      "keys": 87,
+      "name": "review.json",
+      "sha256": "d3cbff06fd6b57ccec3e05033310abe2473f74b0457facd56b4ec4c2f7486fed"
+    },
+    {
+      "bad": null,
+      "bytes": 805,
+      "good": null,
+      "keys": null,
+      "name": "RESULT.md",
+      "sha256": "321e6b1c2c4f32341dc1ede12b2f7b43b8c9d9611dbb07011af9f65547f6376d"
+    }
+  ],
+  "actual_versioned_backups": [
+    {
+      "bytes": 89654,
+      "name": "plan.third_fix_hold_2000.json",
+      "sha256": "b71a07f5db0aadb3532ce3f8ef916d3ecfe85b699d064dc8cf92d6e90bd2d237"
+    },
+    {
+      "bytes": 106231,
+      "name": "good_shots.third_fix_hold_2000.json",
+      "sha256": "1a9f60168c9ee757ded068a09a07cb42285844efaf8a659abab4f743aea0ebbe"
+    },
+    {
+      "bytes": 9734,
+      "name": "shots.third_fix_hold_2000.json",
+      "sha256": "66cfb6418bb76bfcd611a40b2fba1a293973308263875b3189ead6baf93c5632"
+    },
+    {
+      "bytes": 48836,
+      "name": "review.third_fix_hold_2000.json",
+      "sha256": "d3cbff06fd6b57ccec3e05033310abe2473f74b0457facd56b4ec4c2f7486fed"
+    },
+    {
+      "bytes": 805,
+      "name": "RESULT.third_fix_hold_2000.md",
+      "sha256": "321e6b1c2c4f32341dc1ede12b2f7b43b8c9d9611dbb07011af9f65547f6376d"
+    }
+  ],
+  "actual_next_native_requirement": "Two genuinely new source ranges each at least 0.6s with visible named hero face/hit, native conversion and fresh actual shot proof. No unchanged re-run; alternate episode scout if no strong source.",
+  "e7": "NOT_CERTIFIED",
+  "render": "NONE",
+  "publication": "NONE"
+}
