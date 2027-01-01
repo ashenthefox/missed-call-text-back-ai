@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "channel": "Meowzzz",
+  "title": "Parrot vs. the PERFECT Minecraft Prison 💀",
+  "video_id": "P53zTbxW-Z4",
+  "url": "https://youtube.com/shorts/P53zTbxW-Z4",
+  "owner_timing": "U may post whenever",
+  "primary_source": "https://www.youtube.com/watch?v=CNzhqZu3DIs",
+  "track": "YARA YARA FUNK owner-local",
+  "master": {
+    "name": "PARAGON-PERFECT-PRISON-YARA-FAST-PRIVATE.mp4",
+    "bytes": 37745364,
+    "sha256": "147e01801afc2269b538bfad2c6538eef9b1316f25c2204ffff608f0b0d91269",
+    "duration_s": 20,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "cuts": 24,
+    "decoded": 1200,
+    "black": 0,
+    "duplicate": 0,
+    "near_freeze": 0,
+    "AAC_packets": 937,
+    "visual_contact": "All24 independent exact packet-decoded contacts inspected; hook cleared before frame209 to expose Parrot name; repeat QA passed",
+    "pc_disk_sha_verified": true,
+    "native_E7_certified": false
+  },
+  "safe_proof_commit": "eba39cbf1fb1a63050f247dbd59a9872c055a1fe",
+  "studio": {
+    "complete": true,
+    "copyright": "No issues found",
+    "actual_confirmation": "Video published; Published Jan 1, 2027; 0:20",
+    "row": "Public; Jan1; no notices"
+  },
+  "strategy": "Second distinct topic posted same evening under flexible timing; prior Spoke view count628 at check; existing Jan2–3 scheduled slots untouched. No duplicate."
+}
