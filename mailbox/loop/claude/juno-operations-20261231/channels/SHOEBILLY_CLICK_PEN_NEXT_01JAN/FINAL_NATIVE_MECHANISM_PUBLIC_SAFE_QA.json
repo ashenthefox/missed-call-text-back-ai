@@ -1,0 +1,99 @@
+{
+  "status": "ACTUAL_NATIVE_GEOMETRY_NO_FULL_RENDER",
+  "blender": "5.3.0",
+  "objects": 182,
+  "fixed_stator_mesh_extrema": {
+    "zmin": 1.350000023841858,
+    "zmax": 2.549999952316284,
+    "rmin": 0.7799999806689015,
+    "rmax": 1.1800000456373594,
+    "vertices": 736
+  },
+  "slot_cap_mesh_extrema": {
+    "zmin": 2.190000057220459,
+    "zmax": 2.3399999141693115,
+    "rmin": 0.7799999706862958,
+    "rmax": 1.1800000470601877,
+    "vertices": 272
+  },
+  "native_slot_and_stop_controls": [
+    {
+      "slot": 0,
+      "actual_open_to_cap_z": 2.190000057220459
+    },
+    {
+      "stop": 0,
+      "actual_solid_bottom_z": 1.350000023841858
+    },
+    {
+      "slot": 1,
+      "actual_open_to_cap_z": 2.190000057220459
+    },
+    {
+      "stop": 1,
+      "actual_solid_bottom_z": 1.350000023841858
+    },
+    {
+      "slot": 2,
+      "actual_open_to_cap_z": 2.190000057220459
+    },
+    {
+      "stop": 2,
+      "actual_solid_bottom_z": 1.350000023841858
+    },
+    {
+      "slot": 3,
+      "actual_open_to_cap_z": 2.190000057220459
+    },
+    {
+      "stop": 3,
+      "actual_solid_bottom_z": 1.350000023841858
+    }
+  ],
+  "full_sweep_pose_count": 402,
+  "actual_tooth_rays": 804,
+  "minimum_native_rotation_stator_clearance": 0.15999996662139893,
+  "maximum_native_tooth_gap_error": 0.00010035214151393745,
+  "minimum_native_tooth_gap": 6.854534149169922e-05,
+  "explicit_mesh_ramp_clearance_allowance": 0.0001,
+  "actual_nontangent_surface_pair_checks": 5444,
+  "min_native_button_cap_stator_top_gap": 0.1099998950958252,
+  "min_native_nose_internal_radius_clearance": 0.019999999266249457,
+  "min_native_coil_turn_axial_gap_minus_wire_diameter": 0.0037499809265136713,
+  "actual_hero_nose_clear_axis": true,
+  "actual_hero_nose_solid_control_z": -4.119999885559082,
+  "analytic_model": {
+    "status": "ANALYTIC_MODEL_ONLY_NOT_NATIVE_PROOF",
+    "sample_count": 2002,
+    "two_cycles": true,
+    "minimum_cam_gap": -4.440892098500626e-16,
+    "minimum_rotation_stator_clearance": 0.15999999999999992,
+    "minimum_spring_length": 1.0199999999999996,
+    "equal_button_travel": 2.12,
+    "states": {
+      "0": {
+        "z": 2.1,
+        "angle": 0.0,
+        "tip_z": -3.9599999999999995
+      },
+      "1": {
+        "z": 1.26,
+        "angle": 0.7853981633974483,
+        "tip_z": -4.8
+      },
+      "2": {
+        "z": 2.1,
+        "angle": 1.5707963267948966,
+        "tip_z": -3.9599999999999995
+      }
+    },
+    "assumptions": [
+      "illustrative two-lug and four-slot stator geometry, same button stroke, not an exact commercial design",
+      "cam ramp mathematical contact point and axial spring bias; no friction, force, or fatigue simulation"
+    ]
+  },
+  "limitations": "Schematic geometry and contact checks, no real material, friction or force simulation. Full moving footage not yet rendered.",
+  "release_status": "ACTUAL_NATIVE_RENDER_COMPLETE_MASTER_QA_PASS",
+  "source_contract": "74ed782f79fb777bafee9f80b2531a7b2f6e3739",
+  "original_mechanism": "Two opposed lugs, four open guide slots, alternating stop vs open, positive rearward coil bias; one macro removes front stator sector and shell explicitly as camera cutaway only; all structure included in native collision checks."
+}

@@ -1,0 +1,20 @@
+{
+  "status": "ACTUAL_FINAL_ENCODED_AAC_QA_PASS",
+  "actual_audio_duration_seconds": 14.2,
+  "quiet_threshold_dbfs": -35,
+  "max_shift_seconds": 0.08,
+  "actual_removed_quiet_samples_max_abs": [
+    204,
+    203
+  ],
+  "unchanged_phonetic_sample_content": true,
+  "actual_detected_quiet_gaps_ge_0_25_seconds": [],
+  "nominal_target_pass": true,
+  "original_nonmusical_foley": "Synthesized contact clicks and gentle transitions, no third-party music. Source original WAVs kept private.",
+  "linguistic_qa": "Selected and corrected voice/mix, then actual encoded AAC, independently normalized exact48/48 twice. Prior near-homophone variants preserved privately and not marketed as exact.",
+  "encoded_aac_normalized_words_by_independent_beam": {
+    "1": 48,
+    "3": 48
+  },
+  "encoded_mixed_audio_quiet_gaps_ge_0_25": []
+}

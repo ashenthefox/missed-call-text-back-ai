@@ -1,0 +1,56 @@
+{
+  "status": "ACTUAL_VERIFIED_ORIGINAL_MASTER_PRIVATE_NO_PUBLIC_ACTION_BY_PRODUCTION",
+  "title": "Why Does a Pen Click In AND Out? \ud83d\udd8a\ufe0f",
+  "master_sha256": "45fea1ef50bbf68a280d1abac34cc9b7af8867853ca1d59f48a3a9865604e0a5",
+  "master_bytes": 10428952,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "duration_seconds": 14.2,
+    "frames": 852,
+    "video_codec": "H264",
+    "audio_codec": "AAC"
+  },
+  "technical_gates": {
+    "video_h264_1080x1920_60fps": true,
+    "duration_14_2": true,
+    "full_decode_zero_errors": true,
+    "exact_852_frames": true,
+    "monotonic_constant_pts": true,
+    "no_black_over_120ms": true,
+    "no_freezes_over_350ms": true,
+    "measured_lufs_peak": true,
+    "audio_present": true
+  },
+  "native_unique_images": 845,
+  "base_frames": 426,
+  "actual_native_moving_interiors": 419,
+  "cut_endpoint_clones": 7,
+  "actual_luma": {
+    "decoded_luma_frames": 852,
+    "mean_yavg_video_range": 110.94462910798121,
+    "min_yavg": 103.301,
+    "max_yavg": 118.871,
+    "planned_beat_seconds": [
+      1.5,
+      2.0,
+      2.4,
+      2.0,
+      1.5,
+      2.2,
+      2.6
+    ],
+    "sub_1_5s_planned_beats": []
+  },
+  "actual_lufs": -16.1,
+  "actual_peak_dbtp": -1.9,
+  "actual_final_aac_words": {
+    "1": 48,
+    "3": 48
+  },
+  "actual_cut_cards_verified": 6,
+  "actual_final_visual_anchor_count": 21,
+  "actual_quiet_intervals_ge_0_25": [],
+  "limits": "Native source resolution540x960 upscaled to1080x1920. 21 actual decoded anchor visual review, full media numerical decode and actual native sweep; not claim independently watched complete moving playback or actual physical commercial product forces/friction. No third-party audio, footage or approved external publication by production lane."
+}

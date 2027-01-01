@@ -1,0 +1,30 @@
+{
+  "status": "ANALYTIC_MODEL_ONLY_NOT_NATIVE_PROOF",
+  "sample_count": 2002,
+  "two_cycles": true,
+  "minimum_cam_gap": -4.440892098500626e-16,
+  "minimum_rotation_stator_clearance": 0.15999999999999992,
+  "minimum_spring_length": 1.0199999999999996,
+  "equal_button_travel": 2.12,
+  "states": {
+    "0": {
+      "z": 2.1,
+      "angle": 0.0,
+      "tip_z": -3.9599999999999995
+    },
+    "1": {
+      "z": 1.26,
+      "angle": 0.7853981633974483,
+      "tip_z": -4.8
+    },
+    "2": {
+      "z": 2.1,
+      "angle": 1.5707963267948966,
+      "tip_z": -3.9599999999999995
+    }
+  },
+  "assumptions": [
+    "illustrative two-lug and four-slot stator geometry, same button stroke, not an exact commercial design",
+    "cam ramp mathematical contact point and axial spring bias; no friction, force, or fatigue simulation"
+  ]
+}
