@@ -1,0 +1,70 @@
+{
+  "stage": "actual protected keep_good repair",
+  "sheets": [
+    "shots_003.jpg",
+    "shots_004.jpg"
+  ],
+  "reviewed": 7,
+  "approved": 5,
+  "rejected": 2,
+  "confident_named_hero": 4,
+  "rows": [
+    {
+      "id": "db6e23ec",
+      "moment": "K00_22644",
+      "edit_s": 19.66,
+      "ok": true,
+      "hero": true,
+      "reason": "Named upright purple armor and gold ring; 2–3 readable central"
+    },
+    {
+      "id": "3f916cc2",
+      "moment": "K00_00605",
+      "edit_s": 20.11,
+      "ok": false,
+      "hero": false,
+      "reason": "Tiny named figure, huge attached white/red lava floor; bad cutout"
+    },
+    {
+      "id": "cfd3c00b",
+      "moment": "K00_25554",
+      "edit_s": 20.55,
+      "ok": true,
+      "hero": true,
+      "reason": "Named purple shield fighter isolated pale field; three clear central; real shield occlusion"
+    },
+    {
+      "id": "706808bb",
+      "moment": "K00_23494",
+      "edit_s": 21.13,
+      "ok": true,
+      "hero": true,
+      "reason": "Named weapon swing exterior red; four clear central; teal edge not body-covering"
+    },
+    {
+      "id": "32a5b897",
+      "moment": "K00_22234",
+      "edit_s": 21.59,
+      "ok": false,
+      "hero": false,
+      "reason": "Bright green spill corrupts central body and clips lower limbs"
+    },
+    {
+      "id": "83a5a3da",
+      "moment": "K00_22314",
+      "edit_s": 22.18,
+      "ok": true,
+      "hero": true,
+      "reason": "Named close armored swing red; four readable clear frames"
+    },
+    {
+      "id": "53094662",
+      "moment": "K00_24100",
+      "edit_s": 22.76,
+      "ok": true,
+      "hero": false,
+      "reason": "End branding context: actual name and helmet back readable center; watermark; no hero face credit"
+    }
+  ],
+  "notes": "Physical native rendered strips inspected; all literal codes passed privately to native validator, no raw images or literals here. No overall visual E7 certification."
+}
