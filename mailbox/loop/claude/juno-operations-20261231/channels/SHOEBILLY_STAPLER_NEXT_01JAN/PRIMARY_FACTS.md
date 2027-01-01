@@ -1,0 +1,9 @@
+# Reversible stapler anvil: primary source evidence
+
+1. [Swingline Optima desk stapler](https://www.swingline.com/p/staplers/desktop-staplers/full-size-staplers/optima-desk-stapler-25-sheets-graphite-black-s7087800/) official manufacturer, observed lines 203–215. Reversing its anvil is described as a pinning setting: the staple ends face outward, enabling easier removal for temporary fastening.
+2. [Swingline 747 Business stapler](https://www.swingline.com/p/staplers/desktop-staplers/full-size-staplers/747-business-stapler-25-sheets-black-s7074732cc/) official manufacturer, observed lines 196–198. Distinguishes conventional fastening from rotating the anvil for outward-facing temporary staples.
+3. [Rapid Fashion F16](https://www.rapid.com/en-gb/products/stapling--punching/desktop-staplers/rapid-fashion-stapler-f16/) official manufacturer, observed lines 223–229 and 279–281. An adjustable anvil enables temporary stapling; product supports stapling, pinning and tacking.
+
+4. [Rapid 100E manufacturer operator manual](https://www.rapid.com/product/document/35010_mediadatei/pdf#page=37), observed lines 1226–1232: describes standard inward folding versus outward pinning and easier removal for temporary paper bundles. Its electrically powered model selects modes by sliding the anvil (lines 1274–1279), not rotating it; this is corroboration of leg direction only, not the rotating-desk-stapler design.
+
+No universal claim: not all staplers have a reversible anvil. Rotating the anvil and opening the stapler for tacking are different functions. Temporary fastening is designed to be easier to remove, not guaranteed damage-free; do not imply staple ends are safe to touch. Material bending and dimensions in the film will be illustrative, not a product-specific finite-element or springback simulation. No copies of manufacturer imagery, brand design or source script.

@@ -1,0 +1,37 @@
+{
+  "kind": "ANALYTIC_PREPRODUCTION_ONLY_NOT_NATIVE_RENDER",
+  "states": 804,
+  "gates": {
+    "fixed_analytic_leg_length_all_804_states": true,
+    "discretized_length_error_lt_0_0001": true,
+    "crown_never_below_paper_top_plus_wire_clearance": true,
+    "tip_ends_at_groove_floor_all_states": true,
+    "arc_starts_at_or_below_paper_bottom": true,
+    "inward_ends_point_in": true,
+    "outward_ends_point_out": true,
+    "inward_tips_do_not_intersect": true,
+    "mirror_symmetry": true,
+    "final_crown_height_equal_in_both_modes": true,
+    "selected_pairs_align_same_stationary_strike_line": true,
+    "groove_lateral_clearance_positive": true
+  },
+  "max_polyline_length_error": 1.5139491695070895e-05,
+  "final_inward_tip_x": [
+    -0.2556194490192346,
+    0.2556194490192346
+  ],
+  "final_outward_tip_x": [
+    -1.5443805509807653,
+    1.5443805509807653
+  ],
+  "paper_thickness": 0.22,
+  "wire_radius": 0.045,
+  "leg_length": 1.0,
+  "crown_final_z": 0.27,
+  "anvil_center_y": 0.5,
+  "active_pair_world_y": [
+    0.0,
+    0.0
+  ],
+  "source_units": "arbitrary illustrative units"
+}

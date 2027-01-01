@@ -1,0 +1,35 @@
+{
+  "schema": "JUNO_SHOEBILLY_PREPRODUCTION_V2",
+  "status": "SOURCE_AND_ANALYTIC_CONTRACT_ONLY_NATIVE_GEOMETRY_AUDIO_RENDER_QA_PENDING_NO_UPLOAD",
+  "title": "My Stapler Is Stapling Backwards! 📎",
+  "primary_claim": "On a stapler with a reversible anvil, a different active groove pair bends staple legs outward rather than the conventional inward fold, making temporary fastening easier to remove.",
+  "script_file": "SCRIPT.txt",
+  "facts_file": "PRIMARY_FACTS.md",
+  "analytic_model": "mechanism_model.py",
+  "source_scope": "Original unbranded stylized 3D demonstration. Not a product specification, material simulation, or universal claim.",
+  "nominal_duration_s": 14.6,
+  "timing_rule": "Freeze final cuts from actual independently verified speech. Nominal beats are planning only.",
+  "shots": [
+    {"beat":1,"nominal_seconds":[0,2.4],"visual":"Macro unbranded teal/charcoal desktop stapler and puzzled face; two actual metal staple forms in immediate foreground, outward one emphasized. Entire object readable in 9:16. No hands or injury."},
+    {"beat":2,"nominal_seconds":[2.4,5.0],"visual":"Anvil alone with paper and staple withdrawn, turn around vertical pivot 180 degrees through an actual recessed pocket; two offset groove pairs on one same plate. Distinct active strike line at y=0; do not confuse lid opening for tacking with anvil rotation."},
+    {"beat":3,"nominal_seconds":[5.0,8.1],"visual":"Conventional inward state, schematic underside cutaway. Drive initially straight U-staple through actual paper holes, then constant centerline-length legs descend into active inward grooves. Show both tips turn inward and remain separated."},
+    {"beat":4,"nominal_seconds":[8.1,11.9],"visual":"New staple on a new identical sheet stack, same camera and stationary strike line, anvil reversed. Drive and bend constant-length legs outward. Do not magically transform already-fastened same staple; do not rotate while staple is embedded."},
+    {"beat":5,"nominal_seconds":[11.9,14.6],"visual":"Side-by-side actual independent result meshes, NORMAL and TEMPORARY labels, inward vs outward clear. No guarantee of zero damage or dangerous hand removal. End with brief clear comparison."
+    }
+  ],
+  "geometry_contract": {
+    "coordinate_frame": "x across staple crown, y anvil selection offset, z up; paper bottom z=0, top z=0.22",
+    "plate": "Pivot center y=+0.50; local groove pair centers y=-0.50 (inward) and +0.50 (outward); locked rotations 0 and 180 select pair at stationary world strike y=0. Use a recessed pocket with visible rotating plate and actual Boolean or analytically carved groove cavities.",
+    "metal_wire": "Same fixed leg analytic length1.0 in arbitrary units per side, crossbar width1.8, radius0.045; arc bend radius0.15; groove centerline floor z=-0.15. Two-stage arc development then terminal feed. Crown center final z=0.27 above paper top. Separate U staple mesh per mode. Curves use evaluated generated centerline plus bevel radius; no scale/stretch/morph shortcuts.",
+    "native_clearance": "Use actual evaluated mesh BVH ray or solid-intersection tests at both locked anvil states, along stationary entry axes and each active inward/outward cavity; sample wire envelope, verify a neighboring solid control actually hits. Prove active groove pair aligns at y=0 and inactive pair offset. Make finite paper perforations around staple legs; show cutaway without false physical removal. Validate native staple curve length, mirrored endpoint signs and noncollision in both states.",
+    "native_proof_gate": "Actual scene object count and mesh topology receipts; exact world-coordinate endpoints, all source hashes; actual representative stills from cuts and motion extremes; independent actual face/caption checks. Analytic test file alone is not native proof. Correct visual problems before full render."
+  },
+  "production_gate": {
+    "voice": "Only new original Chatterbox built-in voice, no copied voices, use actual local WAV, 2 stronger complete blind ASR checks, preserve raw and discrepant receipts. Freeze actual word timestamps and cut boundaries without clipping active speech.",
+    "foley": "Original nonmusical office clicks and metal forming sounds, not protected recordings; exact measured LUFS, true peak and full final encoded speech.",
+    "durability": "Save source first; raw actual voice second; frozen source/voice/mix/proof third; checkpoint each <=60 actual native PNGs to private durable Library before risking long work; exact source/scene geometry hashes.",
+    "render": "Hold until current upload queue/compute slot explicitly cleared by root. When cleared, native Blender 540x960 or higher documented quality, actual moving mechanism intermediate images at 60 fps, no half-frame across cuts, output 1080x1920 H264 CFR60. Validate native geometry and actual output, not policy-only scripts.",
+    "final_qa": "Strict successful full video decode plus CFR/PTS, duration, frame count, black/freeze, loudness/peak, brightness, 2 exact final AAC blind ASR checks, cut-safe caption regression, direct actual 3-per-shot visual anchor review and disclose limits. Reject incorrect opposite-motion lingering captions; never publish if proof incomplete.",
+    "publication": "No public action by producer; root verifies current channel, duplicate state and authorized usual slot."
+  }
+}
