@@ -1,0 +1,42 @@
+{
+  "schema": "JUNO_SHOEBILLY_RELEASE_RECEIPT_V1",
+  "checked": "2027-01-01T16:09:00+07:00",
+  "title": "Why Does a Pen Click In AND Out?",
+  "sourceQACommit": "bd705c12e487f8b51a29fdc680772f3604f72c8a",
+  "master": {
+    "file": "SHOEBILLY_CLICK_PEN_FINAL.mp4",
+    "bytes": 10428952,
+    "sha256": "45fea1ef50bbf68a280d1abac34cc9b7af8867853ca1d59f48a3a9865604e0a5",
+    "durationSeconds": 14.2,
+    "frames852": 852,
+    "nativeImages": 845,
+    "technicalPassed": 9,
+    "technicalTotal": 9,
+    "verifiedSpeechTokens": 48,
+    "meanLuma": 110.9446,
+    "integratedLUFS": -16.1,
+    "truePeakDBTP": -1.9
+  },
+  "privateProof": {
+    "bytes": 821451,
+    "sha256": "ee4327b5aeaebaf955e3385aca446bd158aa68eb70194a3c7e55b9a0631dd5cd",
+    "verifiedMembers": 52
+  },
+  "nativeRelease": {
+    "actualOwnerChannelVerified": true,
+    "status": "SCHEDULED",
+    "dateTimeLocal": "2027-01-05T00:30:00+07:00",
+    "copyright": "Checks complete, no issues found.",
+    "dialogVerified": true,
+    "scheduledRowVerified": true,
+    "duplicateUpload": false
+  },
+  "transfer": {
+    "source": "generated original cloud master and evidence",
+    "ownerPC": "actual exact disk SHA verified for master and proof",
+    "library": "quota exceeded",
+    "drive": "quota exceeded",
+    "method": "private connected Chrome browser, bounded chunks independently SHA256-verified, complete blob SHA256 and final PC disk reread; no public storage, no sharing changes, no deletion, no spending"
+  },
+  "privacy": "Private channel IDs, links, account analytics and machine paths omitted. No media bytes committed."
+}
