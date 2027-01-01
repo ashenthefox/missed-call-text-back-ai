@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-01",
+  "channel": "Meowzzz",
+  "title": "Parrot’s Own Team Started Hunting Him 💀",
+  "video_id": "n1nzWXRDUMU",
+  "studio": {
+    "complete": true,
+    "checks": "Claimed content found; Other notices, no dispute/change",
+    "confirmation": "Video scheduled Jan5 2027 5:00 PM GMT+0700",
+    "row": "Scheduled Jan5"
+  },
+  "schedule": "2027-01-05T17:00:00+07:00",
+  "primary_source": "https://www.youtube.com/watch?v=4JyJCTNUEAc",
+  "track": "X-COOL! owner-local earlier excerpt",
+  "master": {
+    "name": "PARROT-BOUNTY-HUNTERS-XCOOL-FAST-PRIVATE.mp4",
+    "bytes": 38897468,
+    "sha256": "c1a22c4af181a24f5b6b46ea9e31946bad109aaf641d10bafe8dfad839e43a68",
+    "duration_s": 20,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "cuts": 24,
+    "decoded": 1200,
+    "black": 0,
+    "duplicate": 0,
+    "near_freeze": 0,
+    "visual": "All24 actual keyed midframes reviewed; named Parrot, actual Wither hazard, no false casualty",
+    "pc_disk_sha_verified": true,
+    "native_E7_certified": false
+  },
+  "proof_commit": "a82256ac4a007bb5883659a2facd6c166b32838d",
+  "latest_views": {
+    "Spoke": 645,
+    "Paragon": 272
+  },
+  "strategy": "Two public Jan1 and four scheduled Jan2–5; no duplicate. Consolidate reusable fast renderer after actual batch."
+}

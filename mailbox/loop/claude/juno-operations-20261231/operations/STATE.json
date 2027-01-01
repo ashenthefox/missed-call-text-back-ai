@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T13:57:00Z",
+  "as_of": "2027-01-01T14:03:00Z",
   "status": "live_production_and_scheduled_queue",
   "publication": {
     "ashen": "Claude assigned; Juno does not act on Ashen",
@@ -32,16 +32,17 @@
       ]
     },
     "meowzzz": {
-      "last_known": "Two Jan1 public, three Jan2–4 scheduled; flexible timing. Spoke634 and Paragon196 snapshot",
-      "current_upload_status": "Five verified separate fast releases, two Public / three Scheduled; frozen native E7 hold stays",
-      "next": "Distinct Bounty Hunters or alternate source scout, next Jan5 or timing independently chosen.",
+      "last_known": "Two Jan1 public, four Jan2–5 scheduled; flexible timing; Spoke645, Paragon272 snapshot",
+      "current_upload_status": "Six verified separate fast releases, two Public/four Scheduled; no native E7 claim",
+      "next": "Harden reusable fast renderer/QA contract from actual successes, then next distinct topic scout; Jan6 next slot or flexible timing",
       "native_E7": "Flame-2v1000 X-COOL strict numerical plan passed but actual visual/named-hero requirements and one source replacement did not. Exact learned store 36 good/49 bad,23 approved spans retained, no two clean new source ranges in bounded scout. Hold unchanged variant, no false certificate.",
       "receipt_paths": [
         "../channels/MEOWZZZ_FLAME_WAR_NATIVE_01JAN/FAST_SEPARATE_SPOKE_PUBLICATION_01JAN.json",
         "../channels/MEOWZZZ_FLAME_WAR_NATIVE_01JAN/NULL_ARMY_ELECTROSOULS_SCHEDULED_01JAN.json",
         "../channels/MEOWZZZ_FLAME_ARMY_FAST_01JAN/RELEASE_RECEIPT_01JAN.json",
         "../channels/MEOWZZZ_PARAGON_FAST_01JAN/RELEASE_RECEIPT_01JAN.json",
-        "../channels/MEOWZZZ_WEMMBU_IDENTITY_FAST_01JAN/RELEASE_RECEIPT_01JAN.json"
+        "../channels/MEOWZZZ_WEMMBU_IDENTITY_FAST_01JAN/RELEASE_RECEIPT_01JAN.json",
+        "../channels/MEOWZZZ_PARROT_BOUNTY_FAST_01JAN/RELEASE_RECEIPT_01JAN.json"
       ],
       "safe_commits": [
         "8185402e06b40a8e72c03a297aa18fea5bcd7019",
@@ -49,7 +50,8 @@
         "1a8aadb6d1d82ca1072f9d30809faa754f4bf870",
         "36b4f5574392596384e05b6ca5b15d12acef2a00",
         "eba39cbf1fb1a63050f247dbd59a9872c055a1fe",
-        "1d028599b308268820ddda4460bbf8ccf2407dce"
+        "1d028599b308268820ddda4460bbf8ccf2407dce",
+        "a82256ac4a007bb5883659a2facd6c166b32838d"
       ]
     },
     "Instagram": {
