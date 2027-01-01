@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-01",
+  "channel": "Meowzzz",
+  "owner_request": "Now a null edit",
+  "title": "The NULL Army Is TERRIFYING 💀",
+  "video_id": "rappPdWigjw",
+  "studio_url": "https://studio.youtube.com/video/rappPdWigjw/edit",
+  "public_url": "https://youtube.com/shorts/rappPdWigjw",
+  "scheduled_local": "2027-01-02T17:00:00+07:00",
+  "source_master": "NULL-ARMY-ELECTROSOULS-FULL-FINAL.mp4",
+  "source_proof": "NULL-ARMY-ELECTROSOULS-PROOF.json",
+  "existing_proof": {
+    "duration_s": 20,
+    "dimensions": "1080x1920",
+    "fps": 60,
+    "frames": 1200,
+    "shots": 23,
+    "decoded": 1200,
+    "black": 0,
+    "max_identical_run": 0,
+    "visual_samples": 200,
+    "bytes": 38188704,
+    "sha256": "eb59141592cde67628051fe1fb0c376a126400b41585de73e6200f0499757119",
+    "source": "I Created Minecraft's Greatest Empire (720p60).mp4",
+    "source_public_id": "IOS7FKtiyxE",
+    "track": "ELECTROSOULS-full.opus",
+    "native_E7_certified": false
+  },
+  "studio": {
+    "upload_complete": true,
+    "checks": "Claimed content found; Other notices; not altered or disputed",
+    "confirmation": "Video scheduled; Your video will be set to public on January 2, 2027 at 5:00 PM",
+    "verified_row": "Scheduled Jan 2, 2027 0:20",
+    "timezone": "GMT+0700 Local Time"
+  },
+  "preceding_spoke_views_at_check": 275,
+  "next": "Native Flame E7 continues; next open 17:00 ICT Jan3 or later; do not duplicate the Null master."
+}
