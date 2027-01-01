@@ -1,0 +1,31 @@
+{
+  "status": "ACTUAL_ALL_864_DOWNSAMPLED_DECODED_LUMA_AND_AUDIO_PACKET_COMPARISON",
+  "old_sha256": "dbfc5bc45dcd6515b2a1535630f153aaa4bc443a410b79a9cf01d1f54c41713f",
+  "graded_sha256": "64d8150466671bdc9f016879fa1bf92005221a634ace6979b445c773a5fdd5da",
+  "matched_luma_pixels": 199065600,
+  "comparison_resolution": [
+    360,
+    640
+  ],
+  "mean_luma_old": 84.20948705351402,
+  "mean_luma_corrected": 97.43610416867605,
+  "high_luma_old_ge_235_share": 0.0026386075745884773,
+  "high_luma_graded_ge_235_share": 0.0026095116383744858,
+  "black_old_le_16_share": 0.02065451288419496,
+  "black_graded_le_16_share": 0.020210006148726853,
+  "saturated_255_old": 0,
+  "saturated_255_corrected": 0,
+  "lut_monotonic_exact_endpoints": true,
+  "lut_min_step": 0.8325827710661713,
+  "old_black_mask_mean_luma_delta": 0.03370339986618358,
+  "old_high_mask_mean_luma_delta": 0.06556689731176919,
+  "old_midtone_mask_mean_luma_delta": 14.479368919950712,
+  "mean_absolute_luma_error_vs_lut": 0.5500972274890162,
+  "audio_packet_count": 676,
+  "audio_packets_exact_hash_pts_dts_duration_size": true,
+  "audio_packet_manifest_sha256": "c0563b504ba88a5e7c8059dd85eb1fe63101e7a364385ff9a04e5dba1fcd39e7",
+  "master_video_mean_luma": 97.39330405092593,
+  "master_min_frame_average_luma": 90.6789,
+  "master_max_frame_average_luma": 103.738,
+  "correction_method": "Monotonic Y-only luminance curve preserves black/white points; grade only after preserved original source and SHA were frozen. Re-encoded video CRF14, original encoded AAC packets exact."
+}

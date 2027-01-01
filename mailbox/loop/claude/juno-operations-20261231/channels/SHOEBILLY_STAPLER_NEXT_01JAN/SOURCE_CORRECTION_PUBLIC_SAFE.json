@@ -1,0 +1,67 @@
+{
+  "status": "ACTUAL_NATIVE_SELECTOR_SWEEP_AND_CORRECTED_FRAME_LINEAGE",
+  "source_sweep": {
+    "native_plate_vertices": 357,
+    "angles_checked": 721,
+    "minimum_side_clearance": 0.14383875405291846,
+    "minimum_support_footprint_edge_clearance": 0.273838868493836,
+    "actual_native_pose_checks": [
+      {
+        "angle_deg": 0.0,
+        "actual_native_side_clearance": 0.44999992847442627
+      },
+      {
+        "angle_deg": 45.0,
+        "actual_native_side_clearance": 0.2059323787689209
+      },
+      {
+        "angle_deg": 90.0,
+        "actual_native_side_clearance": 1.1599998474121094
+      },
+      {
+        "angle_deg": 135.0,
+        "actual_native_side_clearance": 0.2059323787689209
+      },
+      {
+        "angle_deg": 180.0,
+        "actual_native_side_clearance": 0.4499998092651367
+      }
+    ],
+    "support_top_z": -0.28999999165534973,
+    "plate_bottom_z": -0.28999999165534973,
+    "no_side_intersection": true,
+    "only_selector_shot_2_geometry_changed": true
+  },
+  "corrected_frame_range_1_based": [
+    79,
+    168
+  ],
+  "corrected_native_frame_count": 90,
+  "unchanged_native_frame_count": 342,
+  "both_outside_shot_boundaries_pixel_identical": true,
+  "actual_native_groove_floor_ray_count": 84,
+  "native_paper_entry_clearance_ray_count": 12,
+  "native_wire_mesh_checks": [
+    {
+      "mode": "inward",
+      "actual_evaluated_wire_vertices": 1056,
+      "actual_world_x_bounds": [
+        -0.9449977874755859,
+        0.9449977874755859
+      ],
+      "actual_native_spline_length": 3.799969694617916,
+      "analytic_full_wire_length": 3.8
+    },
+    {
+      "mode": "outward",
+      "actual_evaluated_wire_vertices": 1056,
+      "actual_world_x_bounds": [
+        -1.54438054561615,
+        1.54438054561615
+      ],
+      "actual_native_spline_length": 3.799969650543142,
+      "analytic_full_wire_length": 3.8
+    }
+  ],
+  "engineering_rule": "If a moving native selector clips even during a transient sweep, preserve original candidate and rerender only affected shot after exact geometry fixes; verify outside boundary images and subsequent native in-betweens before finishing. Do not call a visibly attractive impossible mechanism correct."
+}

@@ -1,0 +1,37 @@
+{
+  "status": "ACTUAL_ORIGINAL_RENDER_QA_PASS",
+  "master_sha256": "64d8150466671bdc9f016879fa1bf92005221a634ace6979b445c773a5fdd5da",
+  "master_size_bytes": 14369304,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "duration_seconds": 14.4,
+    "decoded_frames": 864,
+    "codec": "H264/AAC"
+  },
+  "technical_gates": {
+    "video_h264_1080x1920_60fps": true,
+    "duration_14_4": true,
+    "full_decode_zero_errors": true,
+    "exact_864_frames": true,
+    "monotonic_constant_pts": true,
+    "no_black_over_120ms": true,
+    "no_freezes_over_350ms": true,
+    "measured_lufs_peak": true,
+    "audio_present": true
+  },
+  "audio_lufs": -16.0,
+  "audio_dbtp": -1.9,
+  "independent_encoded_word_matches": {
+    "1": 39,
+    "3": 39
+  },
+  "actual_decoded_contact_sheet_anchors_reviewed": 15,
+  "caption_transition_alpha_blank_at_all_cut_count": 4,
+  "native_base_frames": 432,
+  "actual_native_half_frames": 338,
+  "interpolated_comparison_half_frames": 89,
+  "endpoint_clones": 5,
+  "limits": "Native source is 540x960 upscale, sampled visual anchor review, schematic geometry not force/material test. No copyrighted source media or music."
+}
