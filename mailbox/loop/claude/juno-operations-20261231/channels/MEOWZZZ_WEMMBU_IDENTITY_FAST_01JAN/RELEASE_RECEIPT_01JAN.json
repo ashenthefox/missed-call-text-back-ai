@@ -1,0 +1,39 @@
+{
+  "date": "2027-01-01",
+  "channel": "Meowzzz",
+  "title": "Someone Stole Wemmbu’s Identity 💀",
+  "video_id": "UDZfQpkY9L8",
+  "studio": {
+    "complete": true,
+    "checks": "Claimed content found; Other notices; no dispute/change",
+    "confirmation": "Video scheduled Jan4 2027 5:00 PM GMT+0700",
+    "row": "Scheduled Jan4"
+  },
+  "schedule": "2027-01-04T17:00:00+07:00",
+  "primary_source": "https://www.youtube.com/watch?v=8cUugaivbew",
+  "track": "NO BATIDAO (owner-local alternate excerpt)",
+  "master": {
+    "name": "WEMMBU-STOLEN-IDENTITY-NOBATIDAO-FAST-PRIVATE.mp4",
+    "bytes": 39105474,
+    "sha256": "1b24a90f67d9c6c99bcbda1325ae8ff2731b4a1ee6b6cba6d54e86a27ca98db5",
+    "duration_s": 20,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "cuts": 24,
+    "decoded": 1200,
+    "black": 0,
+    "duplicate": 0,
+    "near_freeze": 0,
+    "AAC_packets": 937,
+    "visual": "All24 actual independent contacts read; genuine two-purple-avatar opening, named characters and actual single palace duel; no false encounter count",
+    "pc_disk_sha_verified": true,
+    "native_E7_certified": false
+  },
+  "proof_commit": "1d028599b308268820ddda4460bbf8ccf2407dce",
+  "latest_views": {
+    "Spoke": 634,
+    "Paragon": 196
+  },
+  "strategy": "Maintain Jan2–4 daily queue while two distinct Shorts already live Jan1; user timing flexible. No duplicates."
+}
