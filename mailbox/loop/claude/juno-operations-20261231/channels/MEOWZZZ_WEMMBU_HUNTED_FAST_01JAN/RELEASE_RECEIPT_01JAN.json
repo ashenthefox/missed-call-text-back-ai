@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-01",
+  "channel": "Meowzzz",
+  "title": "Wemmbu Fought Back Against Unstable SMP 💀",
+  "video_id": "8x9HcWM05Yc",
+  "studio": {
+    "upload_complete": true,
+    "checks": "No issues found",
+    "confirmation": "Video scheduled Jan6 2027 5:00 PM GMT+0700",
+    "row": "Scheduled Jan6 no notices"
+  },
+  "schedule": "2027-01-06T17:00:00+07:00",
+  "primary_source": "https://www.youtube.com/watch?v=u2CxccaHBhM",
+  "track": "YARA YARA FUNK, owner-local measured103.359375 BPM",
+  "master": {
+    "name": "WEMMBU-FOUGHT-BACK-YARA-FAST-PRIVATE.mp4",
+    "bytes": 39258164,
+    "sha256": "30b02ce7a7d50bafd2d4d459bfb13edf226669dac0c8b7cac5d722101b67f564",
+    "duration_s": 20,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "cuts": 24,
+    "decoded": 1200,
+    "black": 0,
+    "duplicate": 0,
+    "near_freeze": 0,
+    "actual_24_visual_contacts": "PASS",
+    "pc_disk_sha_verified": true,
+    "native_E7_certified": false
+  },
+  "proof_commit": "5f196a2cf6b447fa8f0368f6d1246f312d241d96",
+  "generic_template_static_commit": "0509e138d4481b8b4eeab4cd25d5587da6f52cee",
+  "timing": "Strict one public Meowzzz Short per local day after owner clarified. Jan2–6 verified distinct dates. No additional Jan1 public."
+}

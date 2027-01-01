@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T14:06:30Z",
+  "as_of": "2027-01-01T14:15:00Z",
   "status": "live_production_and_scheduled_queue",
   "publication": {
     "ashen": "Claude assigned; Juno does not act on Ashen",
@@ -32,9 +32,9 @@
       ]
     },
     "meowzzz": {
-      "last_known": "Two public Jan1 were released under misunderstood timing; no further same-day public posts. Jan2–5 confirmed one per day.",
-      "current_upload_status": "Six verified separate fast releases, two Public/four Scheduled; no native E7 claim",
-      "next": "Wemmbu HUNTED distinct counterattack edit in production; schedule next free Jan6 17:00 ICT. Template consolidation after explicit next deliverable.",
+      "last_known": "Two existing Jan1 public, five Jan2–6 verified scheduled one per day; strict one local public/day after owner correction",
+      "current_upload_status": "Seven separate fast releases, two Public/five Scheduled; no native E7 claim",
+      "next": "Test generic template actual private browser runtime on new distinct owner-local source, no duplicate, next Jan7 17:00 ICT or later one per day",
       "native_E7": "Flame-2v1000 X-COOL strict numerical plan passed but actual visual/named-hero requirements and one source replacement did not. Exact learned store 36 good/49 bad,23 approved spans retained, no two clean new source ranges in bounded scout. Hold unchanged variant, no false certificate.",
       "receipt_paths": [
         "../channels/MEOWZZZ_FLAME_WAR_NATIVE_01JAN/FAST_SEPARATE_SPOKE_PUBLICATION_01JAN.json",
@@ -42,7 +42,8 @@
         "../channels/MEOWZZZ_FLAME_ARMY_FAST_01JAN/RELEASE_RECEIPT_01JAN.json",
         "../channels/MEOWZZZ_PARAGON_FAST_01JAN/RELEASE_RECEIPT_01JAN.json",
         "../channels/MEOWZZZ_WEMMBU_IDENTITY_FAST_01JAN/RELEASE_RECEIPT_01JAN.json",
-        "../channels/MEOWZZZ_PARROT_BOUNTY_FAST_01JAN/RELEASE_RECEIPT_01JAN.json"
+        "../channels/MEOWZZZ_PARROT_BOUNTY_FAST_01JAN/RELEASE_RECEIPT_01JAN.json",
+        "../channels/MEOWZZZ_WEMMBU_HUNTED_FAST_01JAN/RELEASE_RECEIPT_01JAN.json"
       ],
       "safe_commits": [
         "8185402e06b40a8e72c03a297aa18fea5bcd7019",
@@ -51,7 +52,9 @@
         "36b4f5574392596384e05b6ca5b15d12acef2a00",
         "eba39cbf1fb1a63050f247dbd59a9872c055a1fe",
         "1d028599b308268820ddda4460bbf8ccf2407dce",
-        "a82256ac4a007bb5883659a2facd6c166b32838d"
+        "a82256ac4a007bb5883659a2facd6c166b32838d",
+        "5f196a2cf6b447fa8f0368f6d1246f312d241d96",
+        "0509e138d4481b8b4eeab4cd25d5587da6f52cee"
       ]
     },
     "Instagram": {
