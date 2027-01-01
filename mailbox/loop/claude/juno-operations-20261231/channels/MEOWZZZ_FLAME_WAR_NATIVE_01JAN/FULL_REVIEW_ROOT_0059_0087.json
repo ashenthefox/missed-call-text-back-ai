@@ -1,0 +1,458 @@
+{
+  "full_0059": {
+    "code": "4YJM6W",
+    "notes": "A daytime ruined-stone roof fight alternates with cobweb-obscured sky, several inventory interruptions, golden apple eating, and a descent into crowded rubble. Early sky drafts lack readable hero identity.",
+    "draft": {
+      "D260": 0,
+      "D261": 0,
+      "D262": 0,
+      "D263": 2
+    },
+    "keep": []
+  },
+  "full_0060": {
+    "code": "VPKJKK",
+    "notes": "The floor fight moves from close cyan-armored players and readable Nox444 into aerial rubble views, golden apples and shield-obstructed melee, then a wall and grassy exit.",
+    "draft": {},
+    "keep": []
+  },
+  "full_0061": {
+    "code": "UNPTLY",
+    "notes": "Daytime grassy battlefield beneath the enormous stone building has scattered rubble, airborne shots, several inventory interruptions, and explosions. The late close red draft contains players but not a confidently identified hero.",
+    "draft": {
+      "D264": 3,
+      "D265": 0,
+      "D266": 0
+    },
+    "keep": []
+  },
+  "full_0062": {
+    "code": "LKY9WX",
+    "notes": "The fight continues through open terrain and craters with daytime to dusk change, first-person held items, close armored bodies, inventory screens, cobwebs and a distant overhead green-box draft.",
+    "draft": {
+      "D267": 0
+    },
+    "keep": []
+  },
+  "full_0063": {
+    "code": "99HNYH",
+    "notes": "Night combat across green rubble has multiple web overlays, apples, particle bursts, shield-bearing players and top-down movement. Late blue draft is dark crowd context, not a readable Wemmbu hero.",
+    "draft": {
+      "D268": 2
+    },
+    "keep": []
+  },
+  "full_0064": {
+    "code": "WHHP93",
+    "notes": "Nighttime crater combat progresses through repeated explosion rings, webs and inventory interrupts. D269 points down at dirt; D270's green rectangle follows grass and a web rather than readable anatomy.",
+    "draft": {
+      "D269": 0,
+      "D270": 0
+    },
+    "keep": []
+  },
+  "full_0065": {
+    "code": "A7A64P",
+    "notes": "The night fight continues with crater explosions, wall travel, numerous inventory panels and web obstruction. The blue D272 interval gives nearby rubble and action but no unambiguous named protagonist.",
+    "draft": {
+      "D271": 0,
+      "D272": 2
+    },
+    "keep": []
+  },
+  "full_0066": {
+    "code": "6ELV4A",
+    "notes": "A dark resource and chest sequence gives way to a nighttime wide fortress shot, then a daylight red-stone canyon gateway. The blue wide drafts are visually strong but nearly repeated.",
+    "draft": {
+      "D273": 0,
+      "D274": 4,
+      "D275": 2,
+      "D276": 0
+    },
+    "keep": []
+  },
+  "full_0067": {
+    "code": "4EJ7E9",
+    "notes": "A canyon drop and orange cave action cuts to clearly labeled FlameFrags on a stone backdrop and again on a rubble overlook with wolves. The named portrait drafts are not Wemmbu.",
+    "draft": {
+      "D277": 0,
+      "D278": 2,
+      "D279": 2,
+      "D280": 2,
+      "D281": 2
+    },
+    "keep": []
+  },
+  "full_0068": {
+    "code": "YKTYU9",
+    "notes": "FlameFrags stands behind a bright flame before a green tunnel turns into ruined arena traversals and web obstruction. At 2169–2170 the purple-armored player is explicitly labeled Wemmbu in close fight motion.",
+    "draft": {
+      "D282": 2,
+      "D283": 3,
+      "D284": 0,
+      "D285": {
+        "rating": 4,
+        "who": "Wemmbu",
+        "what": "Visible Wemmbu tag during armored fight approach and movement in grassy rubble",
+        "role": "fight"
+      },
+      "D286": 0
+    },
+    "keep": []
+  },
+  "full_0069": {
+    "code": "YUMREE",
+    "notes": "The ongoing Wemmbu duel contains visible purple armor and readable tag around 2187.5 and 2191.5, but red drafts point through heavy cobweb or water obstruction. Late wide scene shows airborne movement with no clean hero closeup.",
+    "draft": {
+      "D287": 0,
+      "D288": 0,
+      "D289": 0,
+      "D290": 3
+    },
+    "keep": []
+  },
+  "full_0070": {
+    "code": "444LYL",
+    "notes": "Directly named Wemmbu repeatedly approaches and retreats over stone blocks, jumps airborne, and exchanges blows. Green boxes at 2214 and 2231.5 follow the identifiable purple-armored figure; several red or blue drafts include obstruction or wide generic terrain.",
+    "draft": {
+      "D291": 0,
+      "D292": {
+        "rating": 4,
+        "who": "Wemmbu",
+        "what": "Visible named purple-armored Wemmbu near broken stone and cobweb, figure tracked by green box",
+        "role": "third"
+      },
+      "D293": 2,
+      "D294": {
+        "rating": 3,
+        "who": "Wemmbu",
+        "what": "Wemmbu retreats across open grassy rubble after exchange",
+        "role": "fight"
+      },
+      "D295": {
+        "rating": 4,
+        "who": "Wemmbu",
+        "what": "Readable Wemmbu tag beneath aerial camera while landing beside stone and grass",
+        "role": "fight"
+      },
+      "D296": 2,
+      "D297": {
+        "rating": 4,
+        "who": "Wemmbu",
+        "what": "Wemmbu visible in green tracked rectangle on grassy rubble during active duel",
+        "role": "third"
+      },
+      "D298": 2
+    },
+    "keep": []
+  },
+  "full_0071": {
+    "code": "D7AMML",
+    "notes": "The named duel continues into closer purple-armored attacks, abrupt aerial camera lifts, multiple white blast particles, apple use in dirt trenches and return to open grass. Green tracked figures around 2250 and 2264.5 are visibly Wemmbu.",
+    "draft": {
+      "D299": {
+        "rating": 4,
+        "who": "Wemmbu",
+        "what": "The identifiable purple-armored opponent visibly turns close to the camera then moves over grass",
+        "role": "fight"
+      },
+      "D300": 2,
+      "D301": 0,
+      "D302": {
+        "rating": 4,
+        "who": "Wemmbu",
+        "what": "Visible named Wemmbu in tracked green rectangles as he lands and faces the POV near stone blocks",
+        "role": "third"
+      },
+      "D303": 0,
+      "D304": {
+        "rating": 4,
+        "who": "Wemmbu",
+        "what": "Named Wemmbu advances across grassy rubble, with green character tracking through impact particles",
+        "role": "third"
+      },
+      "D305": 2
+    },
+    "keep": []
+  },
+  "full_0072": {
+    "code": "VWM4LN",
+    "notes": "Wemmbu's readable name and purple armor are consistently visible as the fight moves between grassy rubble and a brown dirt crater before sunset. Close D306 and D309 contain occlusion, whereas the middle D307 sequence briefly has a clearer full figure.",
+    "draft": {
+      "D306": {
+        "rating": 3,
+        "who": "Wemmbu",
+        "what": "Named close encounter in dirt crater with shield and particles, partly obscured",
+        "role": "fight"
+      },
+      "D307": {
+        "rating": 3,
+        "who": "Wemmbu",
+        "what": "Named Wemmbu faces POV in dirt crater before retreat along rubble",
+        "role": "fight"
+      },
+      "D308": 2,
+      "D309": {
+        "rating": 3,
+        "who": "Wemmbu",
+        "what": "Visible Wemmbu name atop purple armor in crater during close hit exchange",
+        "role": "fight"
+      },
+      "D310": 0
+    },
+    "keep": []
+  },
+  "full_0073": {
+    "code": "HFNM99",
+    "notes": "The duel turns from dusk to night, with apples, dense white webs, a readable close Wemmbu name at 2312.5 and 2317.5, aerial jumps and eventually flatter open terrain. No assigned draft in this sheet.",
+    "draft": {},
+    "keep": []
+  },
+  "full_0074": {
+    "code": "T4HXLU",
+    "notes": "The day duel moves to a flat green field, with aerial jumps, web obstruction, a clearly labeled green-tracked Wemmbu around 2349.5–2350, and a dramatic cluster of animals with explosion particles near the end.",
+    "draft": {
+      "D311": 0,
+      "D312": 3,
+      "D313": 2,
+      "D314": {
+        "rating": 4,
+        "who": "Wemmbu",
+        "what": "Readable name and purple armored figure approaching with equipment, green tracks around body in grass",
+        "role": "third"
+      },
+      "D315": 0,
+      "D316": 4
+    },
+    "keep": []
+  },
+  "full_0075": {
+    "code": "XA6TUC",
+    "notes": "A very distinctive wide pig and TNT spectacle erupts across a flat grass field. Red and blue drafts alternate dense explosions, crater views, flight and obstructed closeups; Wemmbu is briefly named but most drafted shots are context.",
+    "draft": {
+      "D317": 4,
+      "D318": 4,
+      "D319": 2,
+      "D320": 0,
+      "D321": 2,
+      "D322": 0,
+      "D323": 2
+    },
+    "keep": []
+  },
+  "full_0076": {
+    "code": "7XPKX6",
+    "notes": "A day-to-night animal crowd and explosive aerial spectacle covers grass and crater, followed by quieter dark rubble. Green D325 tracks a small distant labeled Wemmbu surrounded by particles and pigs, not a clean close portrait.",
+    "draft": {
+      "D324": 4,
+      "D325": {
+        "rating": 3,
+        "who": "Wemmbu",
+        "what": "Named Wemmbu tracked during nighttime animal crowd combat, distant and partly obscured",
+        "role": "fight"
+      }
+    },
+    "keep": []
+  },
+  "full_0077": {
+    "code": "WNNT7V",
+    "notes": "Nighttime ruins and densely packed animals transition rapidly into daylight, repeated menu interruptions, then spectacular pig crowd and explosions. Near 2459 the purple player is amidst flame and crowds; the red draft is busy but evidence of a fight.",
+    "draft": {
+      "D326": 3,
+      "D327": 2,
+      "D328": 3,
+      "D329": 4,
+      "D330": {
+        "rating": 4,
+        "who": "Wemmbu",
+        "what": "Purple-armored opponent moves near burning pigs and cobblestone rubble, corroborated by named same moment in native preliminary sheet A039",
+        "role": "fight"
+      },
+      "D331": 2,
+      "D332": 4,
+      "D333": 2
+    },
+    "keep": []
+  },
+  "full_0078": {
+    "code": "EALPYW",
+    "notes": "Daylight pig battle and rubble alternates flight, close purple armor, fire and explosions over a grass field. The readable Wemmbu name at 2473.5 accompanies the burning crowd; there is another named midair hero near 2477.",
+    "draft": {
+      "D334": 3,
+      "D335": {
+        "rating": 4,
+        "who": "Wemmbu",
+        "what": "Readable Wemmbu tag in crowded burning field, purple figure turns and jumps away",
+        "role": "fight"
+      },
+      "D336": 3,
+      "D337": {
+        "rating": 3,
+        "who": "Wemmbu",
+        "what": "Previously continuous named purple-armored opponent beside flame and blast particles",
+        "role": "fight"
+      },
+      "D338": 2,
+      "D339": 2
+    },
+    "keep": []
+  },
+  "full_0079": {
+    "code": "39R3HC",
+    "notes": "The daylight flat-field chase has purple airborne armor with heavy explosion particles and occasional name clarity at 2504. Later the scene shows pigs, webs, apple overlays, sunset travel and a cut back into nighttime rubble.",
+    "draft": {
+      "D340": 3,
+      "D341": 3,
+      "D342": 0,
+      "D343": 2,
+      "D344": 0,
+      "D345": 2
+    },
+    "keep": []
+  },
+  "full_0080": {
+    "code": "VF96UX",
+    "notes": "Nighttime rubble travel and distant purple-armored figures fill most of this page, then close jumps and a visibly named Wemmbu holding shield near 2555.5 and 2559.5. Assigned wide blue draft is scenic rather than heroic.",
+    "draft": {
+      "D346": 2
+    },
+    "keep": []
+  },
+  "full_0081": {
+    "code": "FDKC4C",
+    "notes": "A nighttime burning armored fighter jumps across grass and water before the perspective moves down into an underground crater. FlameFrags and Wemmbu names appear in the cave edit; both green drafts follow overhead/back views, not clean faces.",
+    "draft": {
+      "D347": 2,
+      "D348": 2
+    },
+    "keep": []
+  },
+  "full_0082": {
+    "code": "LUCHYF",
+    "notes": "A long repeated cave-wall view changes to an exterior rain shot, followed by an unmistakable first clear portrait of Wemmbu from 2611.5 through 2614.5, visible purple crowned face and shield against stone. Then the cave view resumes.",
+    "draft": {},
+    "keep": [
+      {
+        "t0": 2611.5,
+        "t1": 2614.5,
+        "role": "third",
+        "rating": 5,
+        "who": "Wemmbu",
+        "what": "Visible exact name above clear purple crowned face and torso with shield against stone cave wall; stable hero portrait",
+        "box": [
+          [
+            2611.5,
+            0.27,
+            0.16,
+            0.78,
+            0.98
+          ],
+          [
+            2612,
+            0.25,
+            0.15,
+            0.82,
+            0.99
+          ],
+          [
+            2612.5,
+            0.25,
+            0.15,
+            0.82,
+            0.99
+          ],
+          [
+            2613,
+            0.25,
+            0.15,
+            0.82,
+            0.99
+          ],
+          [
+            2613.5,
+            0.25,
+            0.15,
+            0.82,
+            0.99
+          ],
+          [
+            2614,
+            0.25,
+            0.15,
+            0.82,
+            0.99
+          ],
+          [
+            2614.5,
+            0.25,
+            0.15,
+            0.82,
+            0.99
+          ]
+        ]
+      }
+    ]
+  },
+  "full_0083": {
+    "code": "H4PHMR",
+    "notes": "Almost the entire page is a stable dark cave POV with blue potion overlays, visible shield and sword, occasional inventory panes and golden apple eating. No assigned drafts or distinctive named hero shots here.",
+    "draft": {},
+    "keep": []
+  },
+  "full_0084": {
+    "code": "JLM6E6",
+    "notes": "A cave escape with dirt placement cuts to daylight third-person FlameFrags running and standing in grass, a black transition, then canyon gate and a different named armored individual in an orange interior before village context.",
+    "draft": {
+      "D349": 2,
+      "D350": 2,
+      "D351": 2,
+      "D352": 2,
+      "D353": 0,
+      "D354": 0,
+      "D355": 3
+    },
+    "keep": []
+  },
+  "full_0085": {
+    "code": "HJU9FK",
+    "notes": "This montage shows golden apples, a solid purple stylized Wemmbu silhouette by bookshelves, a lava-walled arena, another fight, and repeated FlameFrags cave images before a long black sequence and Deputy_Ace in a library.",
+    "draft": {
+      "D356": 2,
+      "D357": 3,
+      "D358": 2,
+      "D359": 2,
+      "D360": 2,
+      "D361": 2,
+      "D362": 2
+    },
+    "keep": []
+  },
+  "full_0086": {
+    "code": "V33KHH",
+    "notes": "Library dialogue portraits are clearly labeled Deputy_Ace and LettuceK; the brief giant statue and army scene contrasts with repeated face shots. None of these green boxes should be relabeled as Wemmbu, and repeated portraits are not fights.",
+    "draft": {
+      "D363": 0,
+      "D364": 0,
+      "D365": 0,
+      "D366": 0,
+      "D367": 0,
+      "D368": 0,
+      "D369": 0,
+      "D370": 0,
+      "D371": 0,
+      "D372": 0,
+      "D373": 0,
+      "D374": 0,
+      "D375": 0,
+      "D376": 0,
+      "D377": 0
+    },
+    "keep": []
+  },
+  "full_0087": {
+    "code": "M4RTXT",
+    "notes": "End of library close-up on clearly named LettuceK transitions to blank black cells, then the source video's yellow thanks-for-watching credit screen through the final 2773.5 second index endpoint. No assigned drafts.",
+    "draft": {},
+    "keep": []
+  }
+}

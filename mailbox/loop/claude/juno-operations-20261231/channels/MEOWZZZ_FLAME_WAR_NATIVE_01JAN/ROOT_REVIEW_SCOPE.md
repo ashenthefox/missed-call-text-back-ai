@@ -1,0 +1,3 @@
+# Actual native full-review tranche
+
+All 29 exact full sheets 0059–0087 (actual rendered local JPGs, printed codes and every 118 assigned draft ID) were manually inspected. Notes preserve actual visual observations. The single added hero range at 2611.5–2614.5 is a distinctive named Wemmbu face/torso portrait with shield in the cave; the selected drafted character tracks retain original observed green boxes unless explicitly replaced. Multiple visible named fight candidates are recorded; most generic wide, inventory, non-Wemmbu or obstructed portraits are rejected. These decisions must be merged with the other 58 native full-review sheets and original exact index and draft. No claim of E7 acceptance, final output, or four distinct fights from the same continuous duel.
