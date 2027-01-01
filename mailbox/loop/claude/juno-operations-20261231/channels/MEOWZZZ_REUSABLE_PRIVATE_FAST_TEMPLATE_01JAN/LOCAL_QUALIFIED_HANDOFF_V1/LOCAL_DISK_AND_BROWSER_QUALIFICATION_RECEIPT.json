@@ -1,0 +1,174 @@
+{
+  "scope": "Source-only owner-PC local helper, no media, no E7, no public action",
+  "sourceCommit": "0509e138d4481b8b4eeab4cd25d5587da6f52cee",
+  "baseCommit": "a82256ac4a007bb5883659a2facd6c166b32838d",
+  "actualQualifiedRuntimeCommit": "3f3c218e4a624e41c55b22ff551b551f9ee47858",
+  "folderRelative": "Juno/00_START_HERE/JUNO_FAST_PRIVATE_QUALIFIED_01JAN",
+  "disk": {
+    "allExact": true,
+    "files": [
+      {
+        "bytes": 90313,
+        "exact": true,
+        "name": "JUNO_FAST_BUILD_LOCAL.html",
+        "sha256": "1b441eeb05c65183efbde9c9b5284047546fe6b9d2a1585ba6a89587eb5d94d9"
+      },
+      {
+        "bytes": 4238,
+        "exact": true,
+        "name": "START_HERE.md",
+        "sha256": "3eb72414ba0324151337152a47a373e40d59d315f0c6c068718f7a2bbcf43b2f"
+      },
+      {
+        "bytes": 249924,
+        "exact": true,
+        "name": "JUNO_FAST_SOURCE_RECOVERY.zip",
+        "sha256": "c228ef8feb4187c946b8b6db152484ee8e6c2061b1be78f36bc75679dc81dca5"
+      },
+      {
+        "bytes": 3013,
+        "exact": true,
+        "name": "SOURCE_MANIFEST.json",
+        "sha256": "8d5d3fd0aa4549e2f2f84ddd178bc8dc683ca7db1df4ff7d70847694730a18dc"
+      }
+    ],
+    "zipMembers": [
+      {
+        "bytes": 9470,
+        "crc32": "43eff045",
+        "name": "core/fast_renderer_builder.mjs",
+        "sha256": "433927296ff179784a432ef54ad1e12cf319749557cf1463845402ec71e4208a"
+      },
+      {
+        "bytes": 1999,
+        "crc32": "4bdcb526",
+        "name": "core/private_receipt_verifier.mjs",
+        "sha256": "e3434233f1fe1fb6e52d1579d72e6a5fef490eedd6298e3c1d321f1741141a1d"
+      },
+      {
+        "bytes": 1078,
+        "crc32": "2d68bfec",
+        "name": "core/build_private.mjs",
+        "sha256": "f1112eac604fe7900791aa3f4a4a064da52457cca6a13b10b9d5cfc1517784bf"
+      },
+      {
+        "bytes": 4164,
+        "crc32": "a35c15b2",
+        "name": "core/README.md",
+        "sha256": "7cf64c557d77e7997d073f4e481117c8042605e854acf3c962d25ca56136eff7"
+      },
+      {
+        "bytes": 27068,
+        "crc32": "7af8ba6e",
+        "name": "core/CONFIG_FIXTURES.json",
+        "sha256": "6fe991ce731483335c5d41550571d64370cdad7c12e60b9d63af7cd81b871eb2"
+      },
+      {
+        "bytes": 5448,
+        "crc32": "11643a61",
+        "name": "core/STATIC_TEST_RECEIPT.json",
+        "sha256": "cb3887f740991b6ab21df9cf35efaf9407f6423a93e4facd1aea096449d6d101"
+      },
+      {
+        "bytes": 1436,
+        "crc32": "628b5f22",
+        "name": "core/test_static.mjs",
+        "sha256": "ea22e88572f0610f3705387b31cf9ffb62a75ef64b07f5eb6f900c79cdab3b12"
+      },
+      {
+        "bytes": 26856,
+        "crc32": "e7d5a03e",
+        "name": "core/VERIFIED_BASE_BOUNTY.html",
+        "sha256": "740c4e5e81b95d88f99700619d7d991b5f1ed30f14f05a5e2ec76632389e360f"
+      },
+      {
+        "bytes": 5998,
+        "crc32": "fecd0d58",
+        "name": "core/INDEPENDENT_FULL_DECODE_QA.js",
+        "sha256": "a8d27ac8d0d3d371009cd6fe5e3abb6a982f556fcbcd6495a70f81240737db12"
+      },
+      {
+        "bytes": 23208,
+        "crc32": "b219432b",
+        "name": "qualification/UNDERCOVER_NATIVE_BROWSER_RUNTIME_QUALIFICATION.json",
+        "sha256": "e07e04b6e4ce8cb1d67b2ad4089a4fbfe240f5a53aba6c14a0f168e674ef33ad"
+      },
+      {
+        "bytes": 6332,
+        "crc32": "285ee1ba",
+        "name": "qualification/UNDERCOVER_CONFIG.json",
+        "sha256": "6abbbb13691c3a9ee147b237f6cf292dd3d1571c7d6e302750e069ca4113e072"
+      },
+      {
+        "bytes": 36066,
+        "crc32": "70841ef6",
+        "name": "qualification/JUNO_WEMMBU_UNDERCOVER_GENERIC_PRIVATE.html",
+        "sha256": "efa4a971ddf8e96e6f6f5f66eef5bb1464b737d973c9ed69021c799a774632b5"
+      },
+      {
+        "bytes": 90313,
+        "crc32": "f7c55c51",
+        "name": "JUNO_FAST_BUILD_LOCAL.html",
+        "sha256": "1b441eeb05c65183efbde9c9b5284047546fe6b9d2a1585ba6a89587eb5d94d9"
+      },
+      {
+        "bytes": 4238,
+        "crc32": "4737d8ec",
+        "name": "START_HERE.md",
+        "sha256": "3eb72414ba0324151337152a47a373e40d59d315f0c6c068718f7a2bbcf43b2f"
+      },
+      {
+        "bytes": 1027,
+        "crc32": "932f6b64",
+        "name": "LOCAL_BUILDER_TEST_RECEIPT.json",
+        "sha256": "95a4a485f4009fd83ce4af3b84202787935ed39bea25c439bd44e2070400cc9f"
+      },
+      {
+        "bytes": 3013,
+        "crc32": "0366b3e2",
+        "name": "SOURCE_MANIFEST.json",
+        "sha256": "8d5d3fd0aa4549e2f2f84ddd178bc8dc683ca7db1df4ff7d70847694730a18dc"
+      }
+    ]
+  },
+  "coldDiskBrowserSelfTest": {
+    "parity": {
+      "actualMediaRender": false,
+      "base": "740c4e5e81b95d88f99700619d7d991b5f1ed30f14f05a5e2ec76632389e360f",
+      "exact": true,
+      "qa": "a8d27ac8d0d3d371009cd6fe5e3abb6a982f556fcbcd6495a70f81240737db12",
+      "qualifiedHTMLSha256": "efa4a971ddf8e96e6f6f5f66eef5bb1464b737d973c9ed69021c799a774632b5"
+    },
+    "saveDisabled": true,
+    "title": "Juno qualified private fast builder"
+  },
+  "browserNegativeTests": {
+    "cleared": true,
+    "historical": {
+      "saveDisabled": true,
+      "status": "Error: Historical qualified example is a test, not a new edit"
+    },
+    "parity": {
+      "actualMediaRender": false,
+      "base": "740c4e5e81b95d88f99700619d7d991b5f1ed30f14f05a5e2ec76632389e360f",
+      "exact": true,
+      "qa": "a8d27ac8d0d3d371009cd6fe5e3abb6a982f556fcbcd6495a70f81240737db12",
+      "qualifiedHTMLSha256": "efa4a971ddf8e96e6f6f5f66eef5bb1464b737d973c9ed69021c799a774632b5"
+    },
+    "unknown": {
+      "saveDisabled": true,
+      "status": "Error: Unknown local track timing: use native measurement and evidence review before extending this source-only registry"
+    },
+    "valid": {
+      "saveDisabled": false,
+      "status": "{\n  \"status\": \"NEW_PRIVATE_HTML_GENERATED_NOT_MEDIA_RENDERED\",\n  \"name\": \"SYNTHETIC-FAST-PRIVATE.html\",\n  \"sha256\": \"b9bcd6d603424f7399bcd732bf4716dc891329785c77a04ee00eb33fadd21f78\"\n}"
+    },
+    "wrong": {
+      "saveDisabled": true,
+      "status": "Error: Exact measured local track/excerpt mismatch"
+    }
+  },
+  "protectedOriginalsOverwritten": false,
+  "globalDownloadsRestored": true,
+  "mediaRenderByBuilder": false
+}
