@@ -1,0 +1,14 @@
+{
+  "status": "ACTUAL_DIMENSIONLESS_STORYBOARD_GEOMETRY_CONTROLS_PASS_NOT_PHYSICAL_TEST",
+  "slow_samples": 601,
+  "rapid_samples": 601,
+  "pre_contact_samples": 252,
+  "fixed_tooth_contact_samples": 349,
+  "fully_locked_samples": 199,
+  "all_slow_pawl_clear": true,
+  "no_radius_penetration": true,
+  "first_cam_arrest_before_reel_stop": true,
+  "belt_payout_monotonic_and_stops_at_lock": true,
+  "max_post_lock_payout_change": 0.0,
+  "scope": "Animation only; schematic normalized choreography, not a numerical activation threshold, spring force, dimensions, material specifications, design, repair or compliance model."
+}

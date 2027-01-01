@@ -1,0 +1,48 @@
+{
+  "status": "ACTUAL_NATIVE_ORIGINAL_EDUCATIONAL_GEOMETRY_STILL_GATES_PASS_FULL_RENDER_NOT_YET_RUN",
+  "actual_native_state_checks": 1202,
+  "actual_native_fixed_tooth_contacts": 349,
+  "maximum_normalized_native_tip_contact_gap": 5.960464477539063e-08,
+  "actual_swept_surface_pair_checks": 4808,
+  "unwanted_overlap_states": 0,
+  "initial_native_boolean_failure_and_actual_correction": "All1202 earlier native pin-slot poses failed due wrong subtractive cutter winding. Preserved failure, corrected actual manifold cutter normals, reran all1202 poses and4808 actual swept surface checks; zero unwanted overlaps.",
+  "analytic": {
+    "status": "ACTUAL_DIMENSIONLESS_STORYBOARD_GEOMETRY_CONTROLS_PASS_NOT_PHYSICAL_TEST",
+    "slow_samples": 601,
+    "rapid_samples": 601,
+    "pre_contact_samples": 252,
+    "fixed_tooth_contact_samples": 349,
+    "fully_locked_samples": 199,
+    "all_slow_pawl_clear": true,
+    "no_radius_penetration": true,
+    "first_cam_arrest_before_reel_stop": true,
+    "belt_payout_monotonic_and_stops_at_lock": true,
+    "max_post_lock_payout_change": 0.0,
+    "scope": "Animation only; schematic normalized choreography, not a numerical activation threshold, spring force, dimensions, material specifications, design, repair or compliance model."
+  },
+  "reviewed_actual_native_6spp_captioned_stills": 6,
+  "actual_visual_shots": [
+    "Actual parked diagonal ribbon tongue and static cabin; safety and mode labels readable, caption clear.",
+    "Slow moving spool, visible ribbon, green rear lock ring and stationary teeth, bronze inertia wheel and lever clear.",
+    "Webbing-sensitive face shows bronze wheel; actual curved slot and silver drive pin visible, pawl still moving toward tooth.",
+    "Corrected macro keeps brief closeup pawl tip and fixed tooth clear; lower mechanism above exact caption; left ring edge intentionally cut only in macro.",
+    "Axial green locking ring visible against stationary/rotating teeth, spool and belt clear; front sensor face removed by explanatory cutaway.",
+    "Matching parked cabin and stopped diagonal belt tongue; caption clear, generic illustrative car."
+  ],
+  "planned_output": {
+    "duration_s": 12.8,
+    "native_base": 384,
+    "native_interiors": 378,
+    "native_resolution": [
+      540,
+      960
+    ],
+    "native_samples": 6,
+    "export_resolution": [
+      1080,
+      1920
+    ],
+    "export_fps": 60
+  },
+  "scope": "Native animated schematic only; no validated real device, forces, dimensions, threshold, repair/installation or product testing. Full continuous swept tooth/other clearance proof and stills pending."
+}

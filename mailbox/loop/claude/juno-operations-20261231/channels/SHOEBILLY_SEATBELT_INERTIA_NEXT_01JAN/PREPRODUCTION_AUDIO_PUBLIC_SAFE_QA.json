@@ -1,0 +1,29 @@
+{
+  "status": "ACTUAL_ORIGINAL_VOICE_FOLEY_AND_SIX_CUT_CAPTION_GATE_PASS",
+  "original_five_generated_mono24k_wav_clips": 5,
+  "actual_cut_aligned_clips": 6,
+  "actual_verified_silent_interword_gap_split_s": 2.36,
+  "raw_and_retimed_two_independent_blind_ASR_exact": true,
+  "actual_combined_and_mix_exact_token_count_each_beam": [
+    40,
+    40
+  ],
+  "actual_caption_whitespace_words": 39,
+  "actual_no_voice_gaps_ge_0_25s_at_minus35dB": true,
+  "actual_voice_mix_lufs": -16.0,
+  "actual_voice_mix_peak_dbtp": -1.9,
+  "actual_mix_saturated_samples": 0,
+  "actual_all_five_cut_alpha_frames_no_old_cards": true,
+  "actual_828_caption_alpha_frames_byte_identical_with_native_face_timeline": true,
+  "actual_cut_seconds": [
+    0.0,
+    1.8,
+    4.5,
+    6.7,
+    8.4,
+    10.7,
+    12.8
+  ],
+  "music": "None; original synthetic narration and nonmusical Foley.",
+  "scope": "Preproduction only. No final render or publication claimed."
+}
