@@ -1,0 +1,164 @@
+{
+  "stage": "actual post-expansion native shot visual review",
+  "sheets": [
+    "shots_004.jpg",
+    "shots_005.jpg",
+    "shots_006.jpg",
+    "shots_007.jpg"
+  ],
+  "count": 18,
+  "ok": 5,
+  "reject": 13,
+  "readable_named_hero": 3,
+  "source_expansion_new_hero_ok": [
+    "K00_25593",
+    "K00_25554"
+  ],
+  "notes": "All actual fresh native strip screenshots physically reviewed; header code sent internally, no code literals or imagery in shared receipt. Existing prior good store preserved. Native plan numeric pass is not visual E7 certification.",
+  "rows": [
+    {
+      "id": "6ed3c17d",
+      "moment": "K00_09480",
+      "edit_s": 13.83,
+      "ok": false,
+      "hero": false,
+      "reason": "Four of six severe blur; two readable crowded trench"
+    },
+    {
+      "id": "8083b99b",
+      "moment": "K00_23494",
+      "edit_s": 14.4,
+      "ok": true,
+      "hero": true,
+      "reason": "Named armored outward swing; two central readable frames"
+    },
+    {
+      "id": "3ccf731e",
+      "moment": "K00_22432",
+      "edit_s": 14.73,
+      "ok": false,
+      "hero": false,
+      "reason": "Dark empty rubble dominates, partial silhouette late"
+    },
+    {
+      "id": "5b32221b",
+      "moment": "K00_22140",
+      "edit_s": 15.32,
+      "ok": false,
+      "hero": false,
+      "reason": "Small cutout attached cobblestone floor and cyan square"
+    },
+    {
+      "id": "111e1609",
+      "moment": "K00_25593",
+      "edit_s": 15.88,
+      "ok": true,
+      "hero": true,
+      "reason": "New named purple armor shield/fire; two clear central samples"
+    },
+    {
+      "id": "bd1b2661",
+      "moment": "K00_04350",
+      "edit_s": 16.38,
+      "ok": true,
+      "hero": false,
+      "reason": "Purposeful red aerial army formation, six-plus readable context"
+    },
+    {
+      "id": "68764a3c",
+      "moment": "K00_24593",
+      "edit_s": 17.18,
+      "ok": false,
+      "hero": false,
+      "reason": "Dark cobweb POV, two minimally recognizable named figures; severe blur"
+    },
+    {
+      "id": "c898d9bd",
+      "moment": "K00_22314",
+      "edit_s": 17.65,
+      "ok": false,
+      "hero": false,
+      "reason": "Side/back torso, partial head, only two sharp of five"
+    },
+    {
+      "id": "ced18c69",
+      "moment": "K00_11525",
+      "edit_s": 18.11,
+      "ok": false,
+      "hero": false,
+      "reason": "Huge cropped back/torso; helmet and legs clipped"
+    },
+    {
+      "id": "fdb371f2",
+      "moment": "K00_24100",
+      "edit_s": 18.34,
+      "ok": false,
+      "hero": false,
+      "reason": "Oversized black back torso, head absent, cyan clutter"
+    },
+    {
+      "id": "83c9b4d0",
+      "moment": "K00_00605",
+      "edit_s": 18.81,
+      "ok": false,
+      "hero": false,
+      "reason": "Tiny lava subject, attached overexposed floor and orange pieces"
+    },
+    {
+      "id": "3be53dcf",
+      "moment": "K00_13340",
+      "edit_s": 19.66,
+      "ok": false,
+      "hero": false,
+      "reason": "Mostly empty landscape, tiny silhouette and blur"
+    },
+    {
+      "id": "c7777c1d",
+      "moment": "K00_24731",
+      "edit_s": 20.11,
+      "ok": false,
+      "hero": false,
+      "reason": "Dark airborne silhouette, one sharp sample"
+    },
+    {
+      "id": "4b6c3c72",
+      "moment": "K00_25554",
+      "edit_s": 20.55,
+      "ok": true,
+      "hero": true,
+      "reason": "New named purple armored shield hero, four readable central frames"
+    },
+    {
+      "id": "d06d1705",
+      "moment": "K00_21692",
+      "edit_s": 21.13,
+      "ok": false,
+      "hero": false,
+      "reason": "Body/helmet cropped left, incomplete name tags"
+    },
+    {
+      "id": "216e57ee",
+      "moment": "K00_04405",
+      "edit_s": 21.59,
+      "ok": true,
+      "hero": false,
+      "reason": "Wide blue blast context, three central readable samples"
+    },
+    {
+      "id": "f1f442a1",
+      "moment": "K00_22234",
+      "edit_s": 22.18,
+      "ok": false,
+      "hero": false,
+      "reason": "Obvious green spill across arm/body, raw name not enough"
+    },
+    {
+      "id": "035b21df",
+      "moment": "K00_00530",
+      "edit_s": 22.76,
+      "ok": false,
+      "hero": false,
+      "reason": "Gigantic clipped torso; end wordmark does not rescue subject"
+    }
+  ]
+}
