@@ -1,0 +1,63 @@
+{
+  "status": "CORRECTED_ACTUAL_FINAL_QA_PASS",
+  "physical_native_geometry": {
+    "blender_objects": 151,
+    "true_slots_mesh_vertices": 160,
+    "native_clearance_rays_passed": 36,
+    "solid_control_hits_both_extremes": true,
+    "travel_equals_plate_thickness": true,
+    "pull_inner_face_zero": true,
+    "push_outer_face_zero": true,
+    "illustrative_units_not_product_specification": true
+  },
+  "native_frame_counts": {
+    "base": 399,
+    "true_moving_hook_halves": 323,
+    "total": 722,
+    "all_decoded": true,
+    "missing": 0,
+    "bad": 0,
+    "native_size": [
+      540,
+      960
+    ],
+    "comparison_interior_interpolated": 71,
+    "shot_endpoints_cloned": 5
+  },
+  "master": {
+    "duration_s": 13.3,
+    "width": 1080,
+    "height": 1920,
+    "video": "H264",
+    "audio": "AAC",
+    "fps": 60,
+    "actual_decoded_frames": 798,
+    "technical_gates_passed": 9,
+    "technical_gates_total": 9,
+    "black_intervals_over_120ms": 0,
+    "freeze_intervals_over_350ms": 0,
+    "decode_errors": 0,
+    "lufs": -16.0,
+    "true_peak_dbtp": -1.9,
+    "mean_yavg": 98.52574498746867
+  },
+  "blind_final_audio": {
+    "spoken_words": 41,
+    "two_stronger_runs_exact": [
+      41,
+      41
+    ],
+    "audio_packets_identical_before_after_caption_correction": true
+  },
+  "caption_correction": {
+    "four_actual_cut_alpha_checks_passed": 4,
+    "actual_word_timings_unchanged": true,
+    "native_source_frames_unchanged": true,
+    "no_face_overlap": true
+  },
+  "manual_final_anchor_review": {
+    "count": 15,
+    "shots": 5
+  },
+  "publication_by_producer": false
+}

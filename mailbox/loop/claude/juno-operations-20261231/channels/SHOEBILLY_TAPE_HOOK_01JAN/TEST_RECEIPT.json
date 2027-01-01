@@ -1,0 +1,9 @@
+{
+  "status": "PASSED",
+  "test_count": 8,
+  "passed": 8,
+  "failed": 0,
+  "command": "python cut_safe.py",
+  "scope": "generic post-speech caption hold; four cut holds, spoken-word crossing, boundary equality, unordered multiple cuts, invalid interval",
+  "source_sha256": "fba40edb3be065542a0c929c5754aa1a0491229666bc303518bde343f6bb5f83"
+}
