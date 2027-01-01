@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-01",
+  "source_archive": {
+    "name": "SHOEBILLY_SEATBELT_INERTIA_FROZEN_SOURCE_VOICE_MIX_01JAN.zip",
+    "bytes": 14221645,
+    "sha256": "69c695a9866dc78d06818a57b9a19cf959433003aace003b25d089ef69ba66e4",
+    "crc_and_member_sha_count": 109,
+    "pc_disk_readback_verified": true
+  },
+  "native_base": {
+    "actual": 384,
+    "planned": 384,
+    "intermediate_planned": 378,
+    "quality": "6 SPP",
+    "stage": "genuine half images in progress"
+  },
+  "safe_source_commit": "dc65ad44f61147779e5d267bad1adfc39cd16fbe",
+  "note": "Private source archive remains owner-local; no raw media or private path committed. No final video or publication yet."
+}
