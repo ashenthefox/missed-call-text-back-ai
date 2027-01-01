@@ -1,0 +1,82 @@
+{
+  "schema": "JUNO_SHOEBILLY_PLANNING_V1",
+  "topic": "Why does the tape measure hook wiggle?",
+  "checkedUTC": "2027-01-01T03:31:00.204Z",
+  "title": "My Tape Measure Is Broken! 📏",
+  "script": "MY TAPE MEASURE IS BROKEN! See how the metal tip wiggles? That's intentional. Pull it over an edge, and the hook slides out. Push it against a wall, and it slides in by its own thickness. Both measurements start at zero.",
+  "sources": [
+    {
+      "url": "https://support.stanleytools.com/hc/en-us/articles/360012682938-Why-does-the-hook-on-the-end-of-the-Stanley-tape-rule-move",
+      "claim": "Movement compensates for the hook's thickness; outside and inside contact positions differ."
+    },
+    {
+      "url": "https://www.stanleytools.com/en-us/product/stht39525/25-ft-tape-measure",
+      "claim": "The described commercial hook slides along rivets to compensate thickness."
+    }
+  ],
+  "storyboard": [
+    {
+      "beat": 1,
+      "seconds": [
+        0,
+        2.1
+      ],
+      "action": "Macro hook deliberately wiggles over two actual slotted rivets; exaggerated character reaction, product fills frame."
+    },
+    {
+      "beat": 2,
+      "seconds": [
+        2.1,
+        4.4
+      ],
+      "action": "Three-quarter camera rotates to side cutaway, show slot travel along fixed rivets."
+    },
+    {
+      "beat": 3,
+      "seconds": [
+        4.4,
+        7.5
+      ],
+      "action": "Hook catches left edge of a wood block; inner hook face touches the fixed conceptual zero plane."
+    },
+    {
+      "beat": 4,
+      "seconds": [
+        7.5,
+        10.7
+      ],
+      "action": "Push hook against interior wall; translation equals physical plate thickness; outer face moves onto same zero datum."
+    },
+    {
+      "beat": 5,
+      "seconds": [
+        10.7,
+        14.5
+      ],
+      "action": "Match cut two states, both contact planes align to luminous zero, comparison remains visible."
+    }
+  ],
+  "geometry": {
+    "units": "arbitrary demonstration millimetres",
+    "exampleThickness": 2,
+    "pullHookInterval": [
+      -2,
+      0
+    ],
+    "pushHookInterval": [
+      0,
+      2
+    ],
+    "travel": 2,
+    "conceptualZero": 0,
+    "proof": "Pull uses inner/right contact face at 0; push uses outer/left face at 0. Model actual elongated slots, fixed rivets, no flex, no false scale number. The illustrative thickness is not a product measurement."
+  },
+  "productionGate": "Distinct lane after plane-window; original native 3D geometry, voice and foley, exact source-linked claim, no copied images or music. Pending actual scene, audio, render and QA; no upload.",
+  "conceptualGeometryChecks": {
+    "pullContact": true,
+    "pushContact": true,
+    "travelEqualsThickness": true,
+    "plateFixed": true,
+    "contiguousBeats": true
+  }
+}

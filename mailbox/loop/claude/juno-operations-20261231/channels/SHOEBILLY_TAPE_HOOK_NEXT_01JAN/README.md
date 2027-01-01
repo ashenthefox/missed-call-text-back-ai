@@ -1,0 +1,3 @@
+# Tape-measure hook next distinct ShoeBilly video
+
+The current airplane window film remains in production; do not duplicate or compete for the native render. This next candidate was selected as an everyday-object mechanism whose motion is directly demonstrable. The primary manufacturer confirms the sliding hook compensates for the thickness of its own metal plate for inside and outside measurements. The original script, contiguous five-beat storyboard, conceptual coordinate checks, and two primary links are in PRODUCTION_CONTRACT.json. Numeric dimensions are illustrative, not actual product specifications. This is preproduction only, not a rendered film or publication approval.
