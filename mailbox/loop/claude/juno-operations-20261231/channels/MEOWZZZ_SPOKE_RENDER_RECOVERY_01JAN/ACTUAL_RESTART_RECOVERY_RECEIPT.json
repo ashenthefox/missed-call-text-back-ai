@@ -1,0 +1,55 @@
+{
+  "bytes": 45903430,
+  "channel": "Meowzzz",
+  "createdUTC": "2027-01-01T02:52:47.892Z",
+  "diskHashMatched": true,
+  "downloadId": 99,
+  "filename": "MEOWZZZ_SPOKE_SERVER_CHAOS_01JAN_BROWSER.mp4",
+  "outputQA": {
+    "audio": {
+      "actualDecoded": true,
+      "channels": 2,
+      "duration": 19.989,
+      "nonzeroRatio": 0.9979686744376074,
+      "peakDb": -5.337922761307691,
+      "rmsDb": -12.302461432182008,
+      "sampleRate": 48000
+    },
+    "black": [],
+    "duplicates": [],
+    "errors": [],
+    "frames": 1200,
+    "maxDuplicateRun": 0,
+    "metadata": {
+      "bytes": 45903430,
+      "chunkCount": 1,
+      "chunkTable": "stco",
+      "codec": "avc1.64002a",
+      "compositionTable": false,
+      "displayFrames": 1200,
+      "editEntries": 0,
+      "firstDisplay": 0,
+      "frameTicks": 1000,
+      "height": 1920,
+      "keyCount": 26,
+      "lastDisplay": 1199,
+      "mediaStart": 0,
+      "name": "SPOKE-SERVER-CHAOS-01JAN.mp4",
+      "samples": 1200,
+      "scale": 60000,
+      "width": 1080
+    },
+    "pixelCheck": "downscaled 96x96 center, black bars excluded",
+    "samplePages": 4,
+    "state": "complete",
+    "technicalPass": true
+  },
+  "release": "HOLD: browser fallback, not native E7-certified; no publication performed",
+  "schema": "JUNO_BROWSER_RECOVERY_ACTUAL_V1",
+  "sha256": "8f139deffe358905617429670f7b892a3cc00e227b774c4f7884a6e0f1fa5446",
+  "visualReview": {
+    "observed": "Readable opening, city scale, crowds, descent, rapid melee, destruction, closing logo; some source HUD and close player obstruction, no blank samples.",
+    "pages": 4,
+    "samples": 120
+  }
+}

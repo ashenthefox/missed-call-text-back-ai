@@ -1,0 +1,5 @@
+# 01 Jan: actual restart recovery
+
+After the owner's Windows restart, the stored source and supplied local soundtrack were revalidated and the exact 26-shot recovery sequence rendered successfully. The 45,903,430-byte file was saved into the owner-local Juno MASTER READY folder, then independently reread and SHA-256 matched to the rendered byte stream. A separate QA receipt was saved locally. Four visual contact sheets (120 samples) were manually examined; all 1,200 frames actually decoded, zero black and zero consecutive duplicate center fingerprints. Audio was decoded separately, not played through speakers. The blank foreground New Tab remained active. This is a completed private browser fallback, not native E7 certification; publication is on HOLD. No source video or protected soundtrack uploaded to this repository.
+
+Next: recover native E7 startup and verify rights, then use the native certification gate for release eligibility. Separately, continue ShoeBilly production; Claude owns Ashen.
