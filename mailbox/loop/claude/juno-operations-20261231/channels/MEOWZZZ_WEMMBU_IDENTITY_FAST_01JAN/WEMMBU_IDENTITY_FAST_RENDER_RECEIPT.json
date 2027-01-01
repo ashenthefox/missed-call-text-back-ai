@@ -1,0 +1,674 @@
+{
+  "schema": "FAST_PRIVATE_RENDER_PROOF_V1",
+  "status": "FINISHED_TECHNICAL_AND_24_MIDFRAME_VISUAL_QA_PASS; NOT E7",
+  "source": {
+    "filename": "Wemmbu-Identity-8cUugaivbew.mp4",
+    "creatorVideo": "https://www.youtube.com/watch?v=8cUugaivbew",
+    "creatorTitle": "This Player Stole My Identity",
+    "creatorDate": "2025-10-14",
+    "creatorDisclosedStaged": true,
+    "bytes": 1629277130,
+    "exactPacketFrames": 187465,
+    "dimensions": "1920x1080",
+    "fps": 60
+  },
+  "music": {
+    "bytes": 4696044,
+    "name": "NO BATIDAO.mp3",
+    "sha": "a80b0865a99582698139887f8186324e055160fea6ae0966513fcf05dc771a0b",
+    "bpm": 86.1328125,
+    "beatSeconds": 0.6965986394557823,
+    "start": 116.65705215419501,
+    "end": 136.65705215419501,
+    "dropAbs": 126.40943310657597,
+    "dropFrame": 585,
+    "scope": "owner-local supplied source; alternate native detected chorus, no external fetch or independent rights adjudication"
+  },
+  "predecodeOriginal": [
+    {
+      "error": "Error: EncodingError: Decoding error.",
+      "i": 0,
+      "ok": false
+    },
+    {
+      "delivered": 41,
+      "i": 1,
+      "ok": true
+    },
+    {
+      "delivered": 42,
+      "i": 2,
+      "ok": true
+    },
+    {
+      "delivered": 42,
+      "i": 3,
+      "ok": true
+    },
+    {
+      "delivered": 42,
+      "i": 4,
+      "ok": true
+    },
+    {
+      "delivered": 42,
+      "i": 5,
+      "ok": true
+    },
+    {
+      "delivered": 41,
+      "i": 6,
+      "ok": true
+    },
+    {
+      "error": "Error: EncodingError: Decoding error.",
+      "i": 7,
+      "ok": false
+    },
+    {
+      "delivered": 42,
+      "i": 8,
+      "ok": true
+    },
+    {
+      "delivered": 42,
+      "i": 9,
+      "ok": true
+    },
+    {
+      "delivered": 42,
+      "i": 10,
+      "ok": true
+    },
+    {
+      "delivered": 83,
+      "i": 11,
+      "ok": true
+    },
+    {
+      "delivered": 42,
+      "i": 12,
+      "ok": true
+    },
+    {
+      "delivered": 42,
+      "i": 13,
+      "ok": true
+    },
+    {
+      "delivered": 83,
+      "i": 14,
+      "ok": true
+    },
+    {
+      "delivered": 42,
+      "i": 15,
+      "ok": true
+    },
+    {
+      "delivered": 42,
+      "i": 16,
+      "ok": true
+    },
+    {
+      "delivered": 84,
+      "i": 17,
+      "ok": true
+    },
+    {
+      "delivered": 41,
+      "i": 18,
+      "ok": true
+    },
+    {
+      "delivered": 42,
+      "i": 19,
+      "ok": true
+    },
+    {
+      "delivered": 42,
+      "i": 20,
+      "ok": true
+    },
+    {
+      "delivered": 42,
+      "i": 21,
+      "ok": true
+    },
+    {
+      "delivered": 41,
+      "i": 22,
+      "ok": true
+    },
+    {
+      "delivered": 72,
+      "i": 23,
+      "ok": true
+    }
+  ],
+  "changedActualDecode": [
+    {
+      "delivered": 84,
+      "expected": 84,
+      "hi": 784,
+      "i": 0,
+      "last": 767,
+      "lo": 378,
+      "source": 11.4
+    },
+    {
+      "delivered": 42,
+      "expected": 42,
+      "hi": 16833,
+      "i": 7,
+      "last": 16817,
+      "lo": 16650,
+      "source": 279.6
+    },
+    {
+      "delivered": 42,
+      "expected": 42,
+      "hi": 94266,
+      "i": 12,
+      "last": 94249,
+      "lo": 94202,
+      "source": 1570.1333333333334
+    }
+  ],
+  "nativeDecoderCorrection": {
+    "nearestKeyFailed": [
+      11.4,
+      279.6
+    ],
+    "priorActualKeyPrerollSucceeded": [
+      {
+        "source": 11.4,
+        "requested": 84,
+        "decoded": 84
+      },
+      {
+        "source": 279.6,
+        "requested": 42,
+        "decoded": 42
+      }
+    ],
+    "independentHardwareDecoderAlsoSucceeded": true,
+    "scope": "only exact earlier source GOP decode, output original display timestamps preserved; no source frame substitution or fake identity."
+  },
+  "sourceDropCorrection": {
+    "old": 1569.6,
+    "new": 1570.1333333333334,
+    "reason": "midpoint old source torso only; new exact source airborne contact and blast, all42 decoded"
+  },
+  "disk": {
+    "name": "WEMMBU-STOLEN-IDENTITY-NOBATIDAO-FAST-PRIVATE.mp4",
+    "bytes": 39105474,
+    "sha256": "1b24a90f67d9c6c99bcbda1325ae8ff2731b4a1ee6b6cba6d54e86a27ca98db5",
+    "matches": true
+  },
+  "fullActualDecode": {
+    "audio": {
+      "aacPackets": 937,
+      "channels": 2,
+      "containerSec": 19.9825,
+      "decodedSamples": 959472,
+      "duration": 19.989,
+      "peakDB": -5.452263637546189,
+      "rmsDB": -12.131938543877334,
+      "sampleRate": 48000
+    },
+    "barMeanMax": 1.2721354166666656,
+    "black": 0,
+    "bytes": 39105474,
+    "cutFramesObserved": [
+      0,
+      84,
+      125,
+      167,
+      209,
+      251,
+      293,
+      334,
+      376,
+      418,
+      460,
+      502,
+      585,
+      627,
+      669,
+      752,
+      794,
+      836,
+      920,
+      961,
+      1003,
+      1045,
+      1087,
+      1128
+    ],
+    "error": null,
+    "exactGridDuplicate": 0,
+    "frames": 1200,
+    "longestDuplicateRun": 0,
+    "longestNearFreezeRun": 0,
+    "maxLuma": 150.239990234375,
+    "minDiff": 0.2705078125,
+    "minLuma": 24.0390625,
+    "nearFreezeFrames": 0,
+    "phase": "decoded",
+    "sampleRows": 201,
+    "sha": "1b24a90f67d9c6c99bcbda1325ae8ff2731b4a1ee6b6cba6d54e86a27ca98db5",
+    "video": {
+      "codec": "avc1.64002a",
+      "frameCount": 1200,
+      "height": 1920,
+      "keyframes": 24,
+      "seconds": 20,
+      "width": 1080
+    }
+  },
+  "actualRenderShots": [
+    {
+      "bright": 1.04,
+      "cx": 0.67,
+      "cy": 0.5,
+      "decoded": 84,
+      "decoderEnd": 784,
+      "decoderStart": 378,
+      "firstSourceFrame": 684,
+      "frames": 84,
+      "i": 0,
+      "label": "Two purple avatars and blast",
+      "lastDisplay": 767,
+      "outFrame": 0,
+      "source": 11.4,
+      "speed": 1,
+      "zoomOverride": 1
+    },
+    {
+      "bright": 1.04,
+      "cx": 0.56,
+      "cy": 0.5,
+      "decoded": 41,
+      "decoderEnd": 249,
+      "decoderStart": 0,
+      "firstSourceFrame": 192,
+      "frames": 41,
+      "i": 1,
+      "label": "Named Wemmbu opposite purple POV",
+      "lastDisplay": 232,
+      "outFrame": 84,
+      "source": 3.2,
+      "speed": 1,
+      "zoomOverride": 1.1
+    },
+    {
+      "bright": 1.04,
+      "cx": 0.72,
+      "cy": 0.5,
+      "decoded": 42,
+      "decoderEnd": 963,
+      "decoderStart": 792,
+      "firstSourceFrame": 906,
+      "frames": 42,
+      "i": 2,
+      "label": "Series cast tableau",
+      "lastDisplay": 947,
+      "outFrame": 125,
+      "source": 15.1,
+      "speed": 1,
+      "zoomOverride": 1
+    },
+    {
+      "bright": 1.04,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 42,
+      "decoderEnd": 1377,
+      "decoderStart": 1206,
+      "firstSourceFrame": 1320,
+      "frames": 42,
+      "i": 3,
+      "label": "Town tavern establishment",
+      "lastDisplay": 1361,
+      "outFrame": 167,
+      "source": 22,
+      "speed": 1,
+      "zoomOverride": 1
+    },
+    {
+      "bright": 1.04,
+      "cx": 0.53,
+      "cy": 0.5,
+      "decoded": 42,
+      "decoderEnd": 2434,
+      "decoderStart": 2276,
+      "firstSourceFrame": 2376,
+      "frames": 42,
+      "i": 4,
+      "label": "Armored group moving through town court",
+      "lastDisplay": 2417,
+      "outFrame": 209,
+      "source": 39.6,
+      "speed": 1
+    },
+    {
+      "bright": 1.13,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 42,
+      "decoderEnd": 4234,
+      "decoderStart": 4176,
+      "firstSourceFrame": 4176,
+      "frames": 42,
+      "i": 5,
+      "label": "Named LettuceK encounter",
+      "lastDisplay": 4217,
+      "outFrame": 251,
+      "source": 69.6,
+      "speed": 1,
+      "zoomOverride": 1.12
+    },
+    {
+      "bright": 1.1,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 41,
+      "decoderEnd": 12057,
+      "decoderStart": 11998,
+      "firstSourceFrame": 12000,
+      "frames": 41,
+      "i": 6,
+      "label": "Creator-source isolated cyan armor",
+      "lastDisplay": 12040,
+      "outFrame": 293,
+      "source": 200,
+      "speed": 1,
+      "zoomOverride": 1.3
+    },
+    {
+      "bright": 1.12,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 42,
+      "decoderEnd": 16833,
+      "decoderStart": 16650,
+      "firstSourceFrame": 16776,
+      "frames": 42,
+      "i": 7,
+      "label": "Third-person cyan armor on street",
+      "lastDisplay": 16817,
+      "outFrame": 334,
+      "source": 279.6,
+      "speed": 1
+    },
+    {
+      "bright": 1.13,
+      "cx": 0.71,
+      "cy": 0.5,
+      "decoded": 42,
+      "decoderEnd": 54022,
+      "decoderStart": 53720,
+      "firstSourceFrame": 53964,
+      "frames": 42,
+      "i": 8,
+      "label": "Named eggchan encounter",
+      "lastDisplay": 54005,
+      "outFrame": 376,
+      "source": 899.4,
+      "speed": 1
+    },
+    {
+      "bright": 1.1,
+      "cx": 0.32,
+      "cy": 0.5,
+      "decoded": 42,
+      "decoderEnd": 75033,
+      "decoderStart": 74936,
+      "firstSourceFrame": 74976,
+      "frames": 42,
+      "i": 9,
+      "label": "Named Boosfer industrial meeting",
+      "lastDisplay": 75017,
+      "outFrame": 418,
+      "source": 1249.6,
+      "speed": 1,
+      "zoomOverride": 1
+    },
+    {
+      "bright": 1.06,
+      "cx": 0.58,
+      "cy": 0.5,
+      "decoded": 42,
+      "decoderEnd": 87657,
+      "decoderStart": 87594,
+      "firstSourceFrame": 87600,
+      "frames": 42,
+      "i": 10,
+      "label": "Mushroom biome aerial traversal",
+      "lastDisplay": 87641,
+      "outFrame": 460,
+      "source": 1460,
+      "speed": 1
+    },
+    {
+      "bright": 1.09,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 83,
+      "decoderEnd": 89475,
+      "decoderStart": 89366,
+      "firstSourceFrame": 89376,
+      "frames": 83,
+      "i": 11,
+      "label": "Actual fire and contact mushroom fight",
+      "lastDisplay": 89458,
+      "outFrame": 502,
+      "source": 1489.6,
+      "speed": 1
+    },
+    {
+      "bright": 1.12,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 42,
+      "decoderEnd": 94266,
+      "decoderStart": 94202,
+      "firstSourceFrame": 94208,
+      "frames": 42,
+      "i": 12,
+      "label": "Airborne opponent and actual blast on chorus",
+      "lastDisplay": 94249,
+      "outFrame": 585,
+      "source": 1570.1333333333334,
+      "speed": 1
+    },
+    {
+      "bright": 1.02,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 42,
+      "decoderEnd": 101433,
+      "decoderStart": 101220,
+      "firstSourceFrame": 101376,
+      "frames": 42,
+      "i": 13,
+      "label": "High altitude cloud and terrain",
+      "lastDisplay": 101417,
+      "outFrame": 627,
+      "source": 1689.6,
+      "speed": 1
+    },
+    {
+      "bright": 1.03,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 83,
+      "decoderEnd": 105668,
+      "decoderStart": 105416,
+      "firstSourceFrame": 105570,
+      "frames": 83,
+      "i": 14,
+      "label": "Named Boosfer close",
+      "lastDisplay": 105652,
+      "outFrame": 669,
+      "source": 1759.5,
+      "speed": 1,
+      "zoomOverride": 1
+    },
+    {
+      "bright": 1.04,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 42,
+      "decoderEnd": 128433,
+      "decoderStart": 128218,
+      "firstSourceFrame": 128376,
+      "frames": 42,
+      "i": 15,
+      "label": "Palace entry and matching armor",
+      "lastDisplay": 128417,
+      "outFrame": 752,
+      "source": 2139.6,
+      "speed": 1
+    },
+    {
+      "bright": 1.04,
+      "cx": 0.55,
+      "cy": 0.5,
+      "decoded": 42,
+      "decoderEnd": 129634,
+      "decoderStart": 129362,
+      "firstSourceFrame": 129576,
+      "frames": 42,
+      "i": 16,
+      "label": "Matching armor group assembled",
+      "lastDisplay": 129617,
+      "outFrame": 794,
+      "source": 2159.6,
+      "speed": 1,
+      "zoomOverride": 1
+    },
+    {
+      "bright": 1.05,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 84,
+      "decoderEnd": 146499,
+      "decoderStart": 146238,
+      "firstSourceFrame": 146400,
+      "frames": 84,
+      "i": 17,
+      "label": "Named Theobald airborne palace duel",
+      "lastDisplay": 146483,
+      "outFrame": 836,
+      "source": 2440,
+      "speed": 1
+    },
+    {
+      "bright": 1.04,
+      "cx": 0.53,
+      "cy": 0.5,
+      "decoded": 41,
+      "decoderEnd": 148833,
+      "decoderStart": 148770,
+      "firstSourceFrame": 148776,
+      "frames": 41,
+      "i": 18,
+      "label": "Minecart explosive context",
+      "lastDisplay": 148816,
+      "outFrame": 920,
+      "source": 2479.6,
+      "speed": 1
+    },
+    {
+      "bright": 1.05,
+      "cx": 0.51,
+      "cy": 0.5,
+      "decoded": 42,
+      "decoderEnd": 153034,
+      "decoderStart": 152930,
+      "firstSourceFrame": 152976,
+      "frames": 42,
+      "i": 19,
+      "label": "Named Theobald hit/airburst",
+      "lastDisplay": 153017,
+      "outFrame": 961,
+      "source": 2549.6,
+      "speed": 1
+    },
+    {
+      "bright": 1.04,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 42,
+      "decoderEnd": 157234,
+      "decoderStart": 157046,
+      "firstSourceFrame": 157176,
+      "frames": 42,
+      "i": 20,
+      "label": "Named Theobald approach",
+      "lastDisplay": 157217,
+      "outFrame": 1003,
+      "source": 2619.6,
+      "speed": 1
+    },
+    {
+      "bright": 1.07,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 42,
+      "decoderEnd": 158433,
+      "decoderStart": 158068,
+      "firstSourceFrame": 158376,
+      "frames": 42,
+      "i": 21,
+      "label": "Palace destruction aerial",
+      "lastDisplay": 158417,
+      "outFrame": 1045,
+      "source": 2639.6,
+      "speed": 1
+    },
+    {
+      "bright": 1.04,
+      "cx": 0.51,
+      "cy": 0.5,
+      "decoded": 41,
+      "decoderEnd": 162020,
+      "decoderStart": 161926,
+      "firstSourceFrame": 161964,
+      "frames": 41,
+      "i": 22,
+      "label": "Named Theobald front with fire",
+      "lastDisplay": 162004,
+      "outFrame": 1087,
+      "source": 2699.4,
+      "speed": 1,
+      "zoomOverride": 1.08
+    },
+    {
+      "bright": 1.04,
+      "cx": 0.52,
+      "cy": 0.5,
+      "decoded": 72,
+      "decoderEnd": 171009,
+      "decoderStart": 170616,
+      "firstSourceFrame": 170922,
+      "frames": 72,
+      "i": 23,
+      "label": "Damaged hall and MEOWZZZ ending",
+      "lastDisplay": 170993,
+      "outFrame": 1128,
+      "source": 2848.7,
+      "speed": 1
+    }
+  ],
+  "visual": {
+    "midframes": 24,
+    "exactPacketDecoded": true,
+    "hook": "STOLEN IDENTITY",
+    "ending": "MEOWZZZ",
+    "scope": "creator-staged premise and actual source opening two purple avatars; named Wemmbu next, others correctly named as contextual features, distinct mushroom vs palace fight settings, later Theobald palace sequence is one specific encounter, no victory/kill or real-world identity claim; not E7"
+  },
+  "noPublicationByWorker": true
+}
