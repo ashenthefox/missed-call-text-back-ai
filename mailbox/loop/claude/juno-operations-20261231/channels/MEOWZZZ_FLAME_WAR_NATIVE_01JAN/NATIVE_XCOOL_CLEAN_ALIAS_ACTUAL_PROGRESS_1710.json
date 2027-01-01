@@ -1,0 +1,97 @@
+{
+  "schema": "juno_native_edit_clean_alias_progress_v1",
+  "date": "2027-01-01",
+  "timezone": "UTC+07:00",
+  "scope": "Original production evidence and local input hashes, not media, not publication, not certification",
+  "candidate": "Surviving Wemmbu",
+  "original_job_preserved": true,
+  "reason": "Protected parser rejects punctuation in requested song selection; existing job duplicate hashes are rejected. New clean job uses byte-identical owner-local inputs and filename-only alias.",
+  "source": {
+    "name": "Flame-2v1000-YCxuX6G7FcA.mp4",
+    "sha256": "4db501b088ab5d1f7b1980858634f4bfa3ff157de1fec349ee59862b92f62e44",
+    "bytes": 1894719942,
+    "old_manifest_exact_equal": true
+  },
+  "songs": [
+    {
+      "name": "NO BATIDAO.mp3",
+      "sha256": "a80b0865a99582698139887f8186324e055160fea6ae0966513fcf05dc771a0b",
+      "old_name": "NO BATIDAO.mp3",
+      "bytes": 4696044
+    },
+    {
+      "name": "X-COOL.mp3",
+      "sha256": "80c90483b337b8d17be84660a80b44c8d4fcdaf7f0ffffa0ae81adb17e481451",
+      "old_name": "X-COOL!.mp3",
+      "bytes": 1648990
+    },
+    {
+      "name": "YARA YARA FUNK.mp3",
+      "sha256": "2e7b439fed1238f7aa33df5362d41c3fe73374a4e397fa4198b10c77142c4cc5",
+      "old_name": "YARA YARA FUNK.mp3",
+      "bytes": 3292056
+    }
+  ],
+  "setup": {
+    "status": "PASS",
+    "bootstrap_files": 29,
+    "protected_checked": 21,
+    "protected_changed": 0,
+    "unique_video": 1,
+    "unique_songs": 3,
+    "duplicates_skipped": 0
+  },
+  "native_go_started": "15:13:51",
+  "readiness_preflight": {
+    "status": "PASS",
+    "scope": "Not production acceptance"
+  },
+  "input_preflight": {
+    "status": "PASS",
+    "footage_seconds": 2773.35,
+    "songs": 3,
+    "selected": "X-COOL.mp3"
+  },
+  "ingest": {
+    "status": "PASS",
+    "finished": "15:48:11",
+    "native_steps": 83201,
+    "elapsed_seconds": 1227,
+    "duration_minutes": 46.2,
+    "source_width": 1920,
+    "source_height": 1080,
+    "source_fps": 60
+  },
+  "songs_analysis": {
+    "status": "PASS",
+    "finished": "15:48:57",
+    "usable": 3,
+    "selected": "X-COOL.mp3",
+    "bpm_rounded": 129,
+    "prechorus_start_rounded_seconds": 42.3,
+    "chorus_rounded_seconds": 55.3,
+    "drop_seconds_rounded": 13,
+    "clip_seconds": 24,
+    "regularity": 1
+  },
+  "moments": {
+    "status": "PASS",
+    "independent_result_read": "17:10",
+    "native_result_written": "16:12:24",
+    "action_candidates": 120,
+    "hero_candidates": 120,
+    "sheets_present": 12,
+    "scope": "Preliminary candidates; not accepted named hero or separate fight proof."
+  },
+  "full_review": {
+    "status": "PENDING",
+    "review_directory_empty_at": "17:10",
+    "next": "Exact new source and draft/time/box parity, actual image-cell pixel parity and literal newly printed codes physically read. Review each affected cell on mismatch. No previous rating silently transferred."
+  },
+  "plan": "PENDING",
+  "shot_review": "PENDING",
+  "render": "PENDING",
+  "native_e7": "NOT_CERTIFIED",
+  "publication": "NONE",
+  "notes": "Sequential source decode preflight passed. Later native random-seek H264 warnings observed; no assertion of defect-free candidate images until actual visual review. No gate reduction, external media fetch, raw media upload, or protected source modification."
+}
