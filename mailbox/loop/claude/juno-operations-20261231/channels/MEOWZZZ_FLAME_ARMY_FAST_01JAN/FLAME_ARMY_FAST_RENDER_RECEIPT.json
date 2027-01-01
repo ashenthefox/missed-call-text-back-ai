@@ -1,0 +1,504 @@
+{
+  "schema": "FAST_PRIVATE_RENDER_PROOF_V1",
+  "status": "FINISHED_TECHNICAL_AND_19_MIDFRAME_VISUAL_QA_PASS; NOT E7",
+  "source": {
+    "filename": "Flame-10000Army-3Uhv1tJo7gc.mp4",
+    "creatorVideo": "https://www.youtube.com/watch?v=3Uhv1tJo7gc",
+    "bytes": 1930827217,
+    "exactPacketFrames": 199518,
+    "dimensions": "1920x1080",
+    "fps": 60
+  },
+  "music": {
+    "filename": "X-COOL.mp3",
+    "bytes": 1648990,
+    "sha256": "80c90483b337b8d17be84660a80b44c8d4fcdaf7f0ffffa0ae81adb17e481451",
+    "nativeBpm": 129.19921875,
+    "beats": 0.46439909297052157,
+    "audioStart": 46.04517006802743,
+    "drop": 557,
+    "dropAbs": 55.33315192743793,
+    "sourceEnd": 66.04517006802743,
+    "scope": "owner-local, no fetched media, source excerpt only; rights not adjudicated"
+  },
+  "firstAttempt": {
+    "status": "failed",
+    "frame": 418,
+    "reason": "reproducible exact source decoder error at20.1; replaced by fresh actual named motion1417.25, exact decoded56 frames, actual dynamic crop"
+  },
+  "predecode": [
+    {
+      "delivered": 111,
+      "i": 0,
+      "ok": true
+    },
+    {
+      "delivered": 112,
+      "i": 1,
+      "ok": true
+    },
+    {
+      "delivered": 111,
+      "i": 2,
+      "ok": true
+    },
+    {
+      "delivered": 84,
+      "i": 3,
+      "ok": true
+    },
+    {
+      "delivered": 56,
+      "i": 4,
+      "ok": true
+    },
+    {
+      "delivered": 83,
+      "i": 5,
+      "ok": true
+    },
+    {
+      "delivered": 56,
+      "i": 6,
+      "ok": true
+    },
+    {
+      "delivered": 28,
+      "i": 7,
+      "ok": true
+    },
+    {
+      "delivered": 56,
+      "i": 8,
+      "ok": true
+    },
+    {
+      "delivered": 55,
+      "i": 9,
+      "ok": true
+    },
+    {
+      "delivered": 56,
+      "i": 10,
+      "ok": true
+    },
+    {
+      "delivered": 28,
+      "i": 11,
+      "ok": true
+    },
+    {
+      "delivered": 56,
+      "i": 12,
+      "ok": true
+    },
+    {
+      "delivered": 55,
+      "i": 13,
+      "ok": true
+    },
+    {
+      "delivered": 28,
+      "i": 14,
+      "ok": true
+    },
+    {
+      "delivered": 56,
+      "i": 15,
+      "ok": true
+    },
+    {
+      "delivered": 56,
+      "i": 16,
+      "ok": true
+    },
+    {
+      "delivered": 55,
+      "i": 17,
+      "ok": true
+    },
+    {
+      "delivered": 58,
+      "i": 18,
+      "ok": true
+    }
+  ],
+  "disk": {
+    "name": "FLAME-ARMY-10000-XCOOL-FAST-PRIVATE.mp4",
+    "bytes": 38802656,
+    "sha256": "c100fa7faf0b8aec155fc90f4e1c24367767a8c13a4e1682b02720d6a5b877f0",
+    "matches": true
+  },
+  "fullActualDecode": {
+    "audio": {
+      "aacPackets": 937,
+      "channels": 2,
+      "containerSec": 19.9825,
+      "decodedSamples": 959472,
+      "duration": 19.989,
+      "peakDB": -4.559065639111947,
+      "rmsDB": -12.31840703089061,
+      "sampleRate": 48000
+    },
+    "barMeanMax": 1.2278645833333328,
+    "black": 0,
+    "bytes": 38802656,
+    "cutFramesObserved": [
+      0,
+      111,
+      223,
+      334,
+      418,
+      474,
+      557,
+      613,
+      641,
+      697,
+      752,
+      808,
+      836,
+      892,
+      947,
+      975,
+      1031,
+      1087,
+      1142
+    ],
+    "error": null,
+    "exactGridDuplicate": 0,
+    "frames": 1200,
+    "longestDuplicateRun": 0,
+    "longestNearFreezeRun": 0,
+    "maxLuma": 148.310302734375,
+    "minDiff": 0.60986328125,
+    "minLuma": 40.114013671875,
+    "nearFreezeFrames": 0,
+    "phase": "decoded",
+    "sampleRows": 201,
+    "sha": "c100fa7faf0b8aec155fc90f4e1c24367767a8c13a4e1682b02720d6a5b877f0",
+    "video": {
+      "codec": "avc1.64002a",
+      "frameCount": 1200,
+      "height": 1920,
+      "keyframes": 19,
+      "seconds": 20,
+      "width": 1080
+    }
+  },
+  "actualRenderShots": [
+    {
+      "bright": 1.07,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 111,
+      "decoderEnd": 8718,
+      "decoderStart": 8570,
+      "firstSourceFrame": 8592,
+      "frames": 111,
+      "i": 0,
+      "label": "FlameFrags full named portrait",
+      "lastDisplay": 8702,
+      "outFrame": 0,
+      "source": 143.2,
+      "speed": 1
+    },
+    {
+      "bright": 1.04,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 112,
+      "decoderEnd": 154334,
+      "decoderStart": 154196,
+      "firstSourceFrame": 154206,
+      "frames": 112,
+      "i": 1,
+      "label": "Army march",
+      "lastDisplay": 154317,
+      "outFrame": 111,
+      "source": 2570.1,
+      "speed": 1
+    },
+    {
+      "bright": 1.06,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 111,
+      "decoderEnd": 84676,
+      "decoderStart": 84420,
+      "firstSourceFrame": 84549,
+      "frames": 111,
+      "i": 2,
+      "label": "Palace volley",
+      "lastDisplay": 84659,
+      "outFrame": 223,
+      "source": 1409.15,
+      "speed": 1
+    },
+    {
+      "bright": 1.08,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 84,
+      "decoderEnd": 40504,
+      "decoderStart": 40162,
+      "firstSourceFrame": 40404,
+      "frames": 84,
+      "i": 3,
+      "label": "Wemmbu counterpart",
+      "lastDisplay": 40487,
+      "outFrame": 334,
+      "source": 673.4,
+      "speed": 1
+    },
+    {
+      "bright": 1.08,
+      "cx": 0.66,
+      "cxEnd": 0.3,
+      "cy": 0.5,
+      "decoded": 56,
+      "decoderEnd": 85107,
+      "decoderStart": 84952,
+      "firstSourceFrame": 85035,
+      "frames": 56,
+      "i": 4,
+      "label": "Named Flame moving between players",
+      "lastDisplay": 85090,
+      "outFrame": 418,
+      "source": 1417.25,
+      "speed": 1
+    },
+    {
+      "bright": 1.08,
+      "cx": 0.44,
+      "cy": 0.5,
+      "decoded": 83,
+      "decoderEnd": 84086,
+      "decoderStart": 83850,
+      "firstSourceFrame": 83988,
+      "frames": 83,
+      "i": 5,
+      "label": "Named two-character standoff",
+      "lastDisplay": 84070,
+      "outFrame": 474,
+      "source": 1399.8,
+      "speed": 1
+    },
+    {
+      "bright": 1.07,
+      "cx": 0.53,
+      "cy": 0.5,
+      "decoded": 56,
+      "decoderEnd": 30444,
+      "decoderStart": 30340,
+      "firstSourceFrame": 30372,
+      "frames": 56,
+      "i": 6,
+      "label": "FlameFrags close on chorus",
+      "lastDisplay": 30427,
+      "outFrame": 557,
+      "source": 506.2,
+      "speed": 1
+    },
+    {
+      "bright": 1.06,
+      "cx": 0.52,
+      "cy": 0.5,
+      "decoded": 28,
+      "decoderEnd": 26432,
+      "decoderStart": 26215,
+      "firstSourceFrame": 26388,
+      "frames": 28,
+      "i": 7,
+      "label": "Group contact",
+      "lastDisplay": 26415,
+      "outFrame": 613,
+      "source": 439.8,
+      "speed": 1
+    },
+    {
+      "bright": 1.08,
+      "cx": 0.43,
+      "cy": 0.5,
+      "decoded": 56,
+      "decoderEnd": 28211,
+      "decoderStart": 27966,
+      "firstSourceFrame": 28140,
+      "frames": 56,
+      "i": 8,
+      "label": "Reality8 crater pressure",
+      "lastDisplay": 28195,
+      "outFrame": 641,
+      "source": 469,
+      "speed": 1
+    },
+    {
+      "bright": 1.07,
+      "cx": 0.55,
+      "cy": 0.5,
+      "decoded": 55,
+      "decoderEnd": 53015,
+      "decoderStart": 52759,
+      "firstSourceFrame": 52944,
+      "frames": 55,
+      "i": 9,
+      "label": "Army surrounding avatar",
+      "lastDisplay": 52998,
+      "outFrame": 697,
+      "source": 882.4,
+      "speed": 1
+    },
+    {
+      "bright": 1.03,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 56,
+      "decoderEnd": 66822,
+      "decoderStart": 66494,
+      "firstSourceFrame": 66750,
+      "frames": 56,
+      "i": 10,
+      "label": "Overhead arena blast",
+      "lastDisplay": 66805,
+      "outFrame": 752,
+      "source": 1112.5,
+      "speed": 1
+    },
+    {
+      "bright": 1.1,
+      "cx": 0.59,
+      "cy": 0.5,
+      "decoded": 28,
+      "decoderEnd": 69058,
+      "decoderStart": 68910,
+      "firstSourceFrame": 69015,
+      "frames": 28,
+      "i": 11,
+      "label": "Named Wemmbu pressure",
+      "lastDisplay": 69042,
+      "outFrame": 808,
+      "source": 1150.25,
+      "speed": 1
+    },
+    {
+      "bright": 1.07,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 56,
+      "decoderEnd": 71523,
+      "decoderStart": 71212,
+      "firstSourceFrame": 71451,
+      "frames": 56,
+      "i": 12,
+      "label": "Duel contact",
+      "lastDisplay": 71506,
+      "outFrame": 836,
+      "source": 1190.85,
+      "speed": 1
+    },
+    {
+      "bright": 1.08,
+      "cx": 0.52,
+      "cy": 0.5,
+      "decoded": 55,
+      "decoderEnd": 105610,
+      "decoderStart": 105408,
+      "firstSourceFrame": 105540,
+      "frames": 55,
+      "i": 13,
+      "label": "Airborne and blast",
+      "lastDisplay": 105594,
+      "outFrame": 892,
+      "source": 1759,
+      "speed": 1
+    },
+    {
+      "bright": 1.04,
+      "cx": 0.53,
+      "cy": 0.5,
+      "decoded": 28,
+      "decoderEnd": 110443,
+      "decoderStart": 110377,
+      "firstSourceFrame": 110400,
+      "frames": 28,
+      "i": 14,
+      "label": "Daylight hit",
+      "lastDisplay": 110427,
+      "outFrame": 947,
+      "source": 1840,
+      "speed": 1
+    },
+    {
+      "bright": 1.08,
+      "cx": 0.52,
+      "cy": 0.5,
+      "decoded": 56,
+      "decoderEnd": 112809,
+      "decoderStart": 112734,
+      "firstSourceFrame": 112737,
+      "frames": 56,
+      "i": 15,
+      "label": "Flame and wolves",
+      "lastDisplay": 112792,
+      "outFrame": 975,
+      "source": 1878.95,
+      "speed": 1
+    },
+    {
+      "bright": 1.04,
+      "cx": 0.5,
+      "cy": 0.5,
+      "decoded": 56,
+      "decoderEnd": 175824,
+      "decoderStart": 175728,
+      "firstSourceFrame": 175752,
+      "frames": 56,
+      "i": 16,
+      "label": "Arena explosion",
+      "lastDisplay": 175807,
+      "outFrame": 1031,
+      "source": 2929.2,
+      "speed": 1
+    },
+    {
+      "bright": 1.06,
+      "cx": 0.49,
+      "cy": 0.5,
+      "decoded": 55,
+      "decoderEnd": 187846,
+      "decoderStart": 187646,
+      "firstSourceFrame": 187776,
+      "frames": 55,
+      "i": 17,
+      "label": "Crowd pursuit",
+      "lastDisplay": 187830,
+      "outFrame": 1087,
+      "source": 3129.6,
+      "speed": 1
+    },
+    {
+      "bright": 1.04,
+      "cx": 0.6,
+      "cy": 0.5,
+      "decoded": 58,
+      "decoderEnd": 198014,
+      "decoderStart": 197758,
+      "firstSourceFrame": 197940,
+      "frames": 58,
+      "i": 18,
+      "label": "Named Flame city vista",
+      "lastDisplay": 197997,
+      "outFrame": 1142,
+      "source": 3299,
+      "speed": 1
+    }
+  ],
+  "visual": {
+    "midframes": 19,
+    "exactPacketDecoded": true,
+    "hook": "10,000 PLAYER ARMY",
+    "ending": "MEOWZZZ",
+    "scope": "sampled visual QA including authentic contextual HUD, fire, and clipped partial standoff names; no native E7 character/isolation claim, no exact participant count independent of creator premise",
+    "staleVideoElementSeekCorrectedByPacketContact": true
+  },
+  "noPublicationByWorker": true
+}
