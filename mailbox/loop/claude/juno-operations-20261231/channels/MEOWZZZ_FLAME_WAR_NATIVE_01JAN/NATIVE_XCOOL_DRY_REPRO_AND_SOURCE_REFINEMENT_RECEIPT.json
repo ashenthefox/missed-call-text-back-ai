@@ -1,0 +1,803 @@
+{
+  "schema": "juno_xcool_actual_plan_failure_readonly_dry_reproduction_and_edit_refinement_v1",
+  "scope": "Native plan failure plus read-only exact source dry diagnostic, not native plan approval or E7 certificate. No raw footage/audio, no code stamps, no private paths.",
+  "date": "2027-01-01",
+  "timezone": "UTC+07:00",
+  "actual_native_full_review_pass": {
+    "ranges": 181,
+    "seconds": 286.28,
+    "intro": 82,
+    "third": 32,
+    "fight": 67,
+    "actual_converted_hero": 95,
+    "actual_converted_action": 67,
+    "actual_converted_unique": 162,
+    "prior19_generic_drops_present": 0,
+    "actual_named_wemmbu_third": 13
+  },
+  "actual_native_plan_failed": {
+    "density": 1.21,
+    "chorus_cut_rate": 1.76,
+    "distinct": 24,
+    "max_uses": 3,
+    "overlap": 0,
+    "character_pct": 61.11,
+    "isolated_pct": 55.56,
+    "variants": 1000,
+    "title_concepts": 100,
+    "sole_failure": "max uses3 >2",
+    "plan_json_present": false
+  },
+  "dry_input_exact_hashes": [
+    {
+      "name": "features_0.npz",
+      "sha256": "7d3200415c2505465f9d88598c597171810a44580ec84c61da8d264c27638413",
+      "size": 4922831
+    },
+    {
+      "name": "footage.json",
+      "sha256": "9102c422eeefd1a5060176e64d518bddfe4161b3d3f3e2e9a7785f3a8d1fb596",
+      "size": 405
+    },
+    {
+      "name": "moments.json",
+      "sha256": "41da4f76cba78fb30db2454e1362938a28e214d6f1597d6fc6aa5ea3831eab95",
+      "size": 159864
+    },
+    {
+      "name": "song_choice.json",
+      "sha256": "2439eb34e08fcd68ea17318110adcb000a39c82f82a62a0cc95ff1430c10ce8a",
+      "size": 1481
+    },
+    {
+      "name": "picks.json",
+      "sha256": "c2b9fb2e11304ed97e04868e989ad067cab6153760ef009ac9f86ebac9e8bef5",
+      "size": 445
+    },
+    {
+      "name": "engine.json",
+      "sha256": "5a8e618811a4c2df29095db95cb3ee0f5c00f6386a6df16736ee907dab8a40ac",
+      "size": 810
+    },
+    {
+      "name": "user.json",
+      "sha256": "85ead20fd646c7e21d41e3bde3b8fa2b80027a987a1ca4b9bb346db779d73157",
+      "size": 142
+    }
+  ],
+  "dry_bad_predicate": {
+    "native_npz_sha256": "7d3200415c2505465f9d88598c597171810a44580ec84c61da8d264c27638413",
+    "native_dimensions": 83201,
+    "step": 0.03333333333333333,
+    "t_mismatch": 0,
+    "bad_count": 27712,
+    "bitset_sha256": "33f3aad3c63a6f1ef1fcc18f250bee24f15a1b4e885621a5476956904d436bf6",
+    "exact_npy_members": {
+      "gui": {
+        "count": 83201,
+        "header": "{'descr': '<f4', 'fortran_order': False, 'shape': (83201,), }                                                        \n",
+        "sha256": "bdd00864eafdd3c8e421c5a8bb9363075f732dd92794c2a970aa526e06097487"
+      },
+      "std": {
+        "count": 83201,
+        "header": "{'descr': '<f4', 'fortran_order': False, 'shape': (83201,), }                                                        \n",
+        "sha256": "c32b6a59eb0d19f80a37fb07a749b5273c1b6bca921234883e48bec232f15225"
+      },
+      "t": {
+        "count": 83201,
+        "header": "{'descr': '<f8', 'fortran_order': False, 'shape': (83201,), }                                                        \n",
+        "sha256": "732fc8802b6471a5242b684b7d0fe16906dba525ba8758318901e0e203595540"
+      },
+      "val": {
+        "count": 83201,
+        "header": "{'descr': '<f4', 'fortran_order': False, 'shape': (83201,), }                                                        \n",
+        "sha256": "2a49b4e7df583edac474c19468683125c658b7dd6fd56745f08a737f8c216027"
+      }
+    },
+    "method": "Read actual owner-local NPZ, exact ZIP central members and NPY arrays. Float32 threshold comparisons to exact NumPy scalar cast, full bitset corresponding to protected planner bad_share predicate. Native time array every value identical index*step. Only flags transferred to in-memory planning test."
+  },
+  "dry_scope": {
+    "protected_plan_sha256": "0ad8146d4d21e2b79b032b90ecd49eeb65185e36dc6e21aa60311f882c97aa08",
+    "native_source_unchanged": true,
+    "baseline_exact_all14_floor_lines": true,
+    "baseline_best_variant": 810,
+    "baseline_repeated_source_moment": "K00_01280",
+    "actual_hero_source_range": [
+      127.95,
+      129.6
+    ],
+    "dry_cv2_scope": "Cloud lacked cv2; import-only fail-closed module with required BORDER_REFLECT constant, no image calls possible. Exact source planner numeric build/score functions run; no render, self-check, or actual native stage asserted.",
+    "dry_candidate_count": 11000
+  },
+  "cases": [
+    {
+      "case": "exact_actual_seed7",
+      "seed": 7,
+      "exclude": [],
+      "passing": 0,
+      "rank": -2075.5132306549644,
+      "pass_": false,
+      "variant": 810,
+      "lines": [
+        "STILL TRASH (only the floor) shots per second of the edit: 1.21  (at least 1.2, expected 1.8)",
+        "STILL TRASH (only the floor) cuts per second after the chorus hits: 1.76  (at least 1.3, expected 1.9)",
+        "STILL TRASH (only the floor) different footage moments in one edit: 24  (at least 20, expected 30)",
+        "FAIL - BELOW FLOOR           times one moment is used: 3  (at most 2, expected 1)",
+        "OK                           seconds of source footage shown twice: 0  (at most 0.1, expected 0.0)",
+        "OK                           back-to-back shots of the same moment: 0  (at most 0, expected 0)",
+        "STILL TRASH (only the floor) longest shot before the chorus, s: 2.32  (at most 2.6, expected 2.0)",
+        "STILL TRASH (only the floor) longest shot after the chorus, s: 0.93  (at most 1.1, expected 0.8)",
+        "OK                           shots containing menu / blank / near-black frames: 0  (at most 0, expected 0)",
+        "OK                           shots without a hand-made box on the subject: 0  (at most 0, expected 0)",
+        "OK                           shots that run outside the ranges you marked: 0  (at most 0, expected 0)",
+        "STILL TRASH (only the floor) % of chorus shots that show a character big in frame: 61.11  (at least 55, expected 80)",
+        "STILL TRASH (only the floor) % of chorus shots where the character is cleanly cut out from the background: 55.56  (at least 50, expected 80)",
+        "STILL TRASH (only the floor) different solid background colours in the chorus: 4  (at least 3, expected 5)"
+      ],
+      "repeated": [
+        [
+          "K00_01280",
+          3
+        ]
+      ],
+      "main": "wemmbu",
+      "shot_count": 29
+    },
+    {
+      "case": "exclude_repeated_star_only",
+      "seed": 7,
+      "exclude": [
+        "K00_01280"
+      ],
+      "passing": 0,
+      "rank": -2163.6254142954845,
+      "pass_": false,
+      "variant": 854,
+      "lines": [
+        "STILL TRASH (only the floor) shots per second of the edit: 1.21  (at least 1.2, expected 1.8)",
+        "STILL TRASH (only the floor) cuts per second after the chorus hits: 1.76  (at least 1.3, expected 1.9)",
+        "STILL TRASH (only the floor) different footage moments in one edit: 22  (at least 20, expected 30)",
+        "FAIL - BELOW FLOOR           times one moment is used: 4  (at most 2, expected 1)",
+        "OK                           seconds of source footage shown twice: 0  (at most 0.1, expected 0.0)",
+        "OK                           back-to-back shots of the same moment: 0  (at most 0, expected 0)",
+        "OK                           longest shot before the chorus, s: 1.86  (at most 2.6, expected 2.0)",
+        "STILL TRASH (only the floor) longest shot after the chorus, s: 0.83  (at most 1.1, expected 0.8)",
+        "OK                           shots containing menu / blank / near-black frames: 0  (at most 0, expected 0)",
+        "OK                           shots without a hand-made box on the subject: 0  (at most 0, expected 0)",
+        "OK                           shots that run outside the ranges you marked: 0  (at most 0, expected 0)",
+        "STILL TRASH (only the floor) % of chorus shots that show a character big in frame: 66.67  (at least 55, expected 80)",
+        "STILL TRASH (only the floor) % of chorus shots where the character is cleanly cut out from the background: 50  (at least 50, expected 80)",
+        "STILL TRASH (only the floor) different solid background colours in the chorus: 4  (at least 3, expected 5)"
+      ],
+      "repeated": [
+        [
+          "K00_22644",
+          3
+        ],
+        [
+          "K00_00530",
+          4
+        ]
+      ],
+      "main": "wemmbu",
+      "shot_count": 29
+    },
+    {
+      "case": "4_actual_named_visible_fight_to_hero_editorial_roles",
+      "seed": 7,
+      "exclude": [],
+      "passing": 0,
+      "rank": -2049.9033470457775,
+      "pass_": false,
+      "variant": 617,
+      "lines": [
+        "STILL TRASH (only the floor) shots per second of the edit: 1.21  (at least 1.2, expected 1.8)",
+        "OK                           cuts per second after the chorus hits: 1.96  (at least 1.3, expected 1.9)",
+        "STILL TRASH (only the floor) different footage moments in one edit: 27  (at least 20, expected 30)",
+        "STILL TRASH (only the floor) times one moment is used: 2  (at most 2, expected 1)",
+        "STILL TRASH (only the floor) seconds of source footage shown twice: 0.05  (at most 0.1, expected 0.0)",
+        "OK                           back-to-back shots of the same moment: 0  (at most 0, expected 0)",
+        "OK                           longest shot before the chorus, s: 1.86  (at most 2.6, expected 2.0)",
+        "STILL TRASH (only the floor) longest shot after the chorus, s: 0.93  (at most 1.1, expected 0.8)",
+        "OK                           shots containing menu / blank / near-black frames: 0  (at most 0, expected 0)",
+        "OK                           shots without a hand-made box on the subject: 0  (at most 0, expected 0)",
+        "OK                           shots that run outside the ranges you marked: 0  (at most 0, expected 0)",
+        "STILL TRASH (only the floor) % of chorus shots that show a character big in frame: 55  (at least 55, expected 80)",
+        "FAIL - BELOW FLOOR           % of chorus shots where the character is cleanly cut out from the background: 40  (at least 50, expected 80)",
+        "STILL TRASH (only the floor) different solid background colours in the chorus: 4  (at least 3, expected 5)"
+      ],
+      "repeated": [],
+      "main": "wemmbu",
+      "shot_count": 29
+    },
+    {
+      "case": "actual_data_seed_only",
+      "seed": 8,
+      "exclude": [],
+      "passing": 2,
+      "rank": -1072.947387964872,
+      "pass_": true,
+      "variant": 988,
+      "lines": [
+        "STILL TRASH (only the floor) shots per second of the edit: 1.21  (at least 1.2, expected 1.8)",
+        "OK                           cuts per second after the chorus hits: 1.96  (at least 1.3, expected 1.9)",
+        "STILL TRASH (only the floor) different footage moments in one edit: 24  (at least 20, expected 30)",
+        "STILL TRASH (only the floor) times one moment is used: 2  (at most 2, expected 1)",
+        "STILL TRASH (only the floor) seconds of source footage shown twice: 0.03  (at most 0.1, expected 0.0)",
+        "OK                           back-to-back shots of the same moment: 0  (at most 0, expected 0)",
+        "STILL TRASH (only the floor) longest shot before the chorus, s: 2.32  (at most 2.6, expected 2.0)",
+        "STILL TRASH (only the floor) longest shot after the chorus, s: 0.95  (at most 1.1, expected 0.8)",
+        "OK                           shots containing menu / blank / near-black frames: 0  (at most 0, expected 0)",
+        "OK                           shots without a hand-made box on the subject: 0  (at most 0, expected 0)",
+        "OK                           shots that run outside the ranges you marked: 0  (at most 0, expected 0)",
+        "STILL TRASH (only the floor) % of chorus shots that show a character big in frame: 70  (at least 55, expected 80)",
+        "STILL TRASH (only the floor) % of chorus shots where the character is cleanly cut out from the background: 50  (at least 50, expected 80)",
+        "STILL TRASH (only the floor) different solid background colours in the chorus: 4  (at least 3, expected 5)"
+      ],
+      "repeated": [],
+      "main": "wemmbu",
+      "shot_count": 29
+    },
+    {
+      "case": "actual_data_seed_only",
+      "seed": 9,
+      "exclude": [],
+      "passing": 0,
+      "rank": -2071.63163561132,
+      "pass_": false,
+      "variant": 236,
+      "lines": [
+        "STILL TRASH (only the floor) shots per second of the edit: 1.21  (at least 1.2, expected 1.8)",
+        "STILL TRASH (only the floor) cuts per second after the chorus hits: 1.76  (at least 1.3, expected 1.9)",
+        "STILL TRASH (only the floor) different footage moments in one edit: 24  (at least 20, expected 30)",
+        "FAIL - BELOW FLOOR           times one moment is used: 3  (at most 2, expected 1)",
+        "STILL TRASH (only the floor) seconds of source footage shown twice: 0.02  (at most 0.1, expected 0.0)",
+        "OK                           back-to-back shots of the same moment: 0  (at most 0, expected 0)",
+        "OK                           longest shot before the chorus, s: 1.86  (at most 2.6, expected 2.0)",
+        "STILL TRASH (only the floor) longest shot after the chorus, s: 0.93  (at most 1.1, expected 0.8)",
+        "OK                           shots containing menu / blank / near-black frames: 0  (at most 0, expected 0)",
+        "OK                           shots without a hand-made box on the subject: 0  (at most 0, expected 0)",
+        "OK                           shots that run outside the ranges you marked: 0  (at most 0, expected 0)",
+        "STILL TRASH (only the floor) % of chorus shots that show a character big in frame: 66.67  (at least 55, expected 80)",
+        "STILL TRASH (only the floor) % of chorus shots where the character is cleanly cut out from the background: 55.56  (at least 50, expected 80)",
+        "STILL TRASH (only the floor) different solid background colours in the chorus: 4  (at least 3, expected 5)"
+      ],
+      "repeated": [
+        [
+          "K00_01280",
+          3
+        ]
+      ],
+      "main": "wemmbu",
+      "shot_count": 29
+    },
+    {
+      "case": "four_recats_and_logged_weak_exclusion",
+      "seed": 7,
+      "exclude": [
+        "K00_03125",
+        "K00_26115",
+        "K00_11690",
+        "K00_22494",
+        "K00_01165",
+        "K00_10060",
+        "K00_11525"
+      ],
+      "passing": 0,
+      "rank": -3137.057918624177,
+      "pass_": false,
+      "variant": 848,
+      "lines": [
+        "STILL TRASH (only the floor) shots per second of the edit: 1.25  (at least 1.2, expected 1.8)",
+        "STILL TRASH (only the floor) cuts per second after the chorus hits: 1.76  (at least 1.3, expected 1.9)",
+        "STILL TRASH (only the floor) different footage moments in one edit: 25  (at least 20, expected 30)",
+        "STILL TRASH (only the floor) times one moment is used: 2  (at most 2, expected 1)",
+        "STILL TRASH (only the floor) seconds of source footage shown twice: 0.03  (at most 0.1, expected 0.0)",
+        "OK                           back-to-back shots of the same moment: 0  (at most 0, expected 0)",
+        "OK                           longest shot before the chorus, s: 1.86  (at most 2.6, expected 2.0)",
+        "STILL TRASH (only the floor) longest shot after the chorus, s: 0.93  (at most 1.1, expected 0.8)",
+        "OK                           shots containing menu / blank / near-black frames: 0  (at most 0, expected 0)",
+        "OK                           shots without a hand-made box on the subject: 0  (at most 0, expected 0)",
+        "OK                           shots that run outside the ranges you marked: 0  (at most 0, expected 0)",
+        "FAIL - BELOW FLOOR           % of chorus shots that show a character big in frame: 44.44  (at least 55, expected 80)",
+        "FAIL - BELOW FLOOR           % of chorus shots where the character is cleanly cut out from the background: 44.44  (at least 50, expected 80)",
+        "STILL TRASH (only the floor) different solid background colours in the chorus: 4  (at least 3, expected 5)"
+      ],
+      "repeated": [],
+      "main": "wemmbu",
+      "shot_count": 30
+    },
+    {
+      "case": "three_clear_recats_and_logged_weak_exclusion",
+      "seed": 7,
+      "exclude": [
+        "K00_03125",
+        "K00_26115",
+        "K00_11690",
+        "K00_22494",
+        "K00_01165",
+        "K00_10060",
+        "K00_11525"
+      ],
+      "passing": 0,
+      "rank": -3075.686755352584,
+      "pass_": false,
+      "variant": 171,
+      "lines": [
+        "STILL TRASH (only the floor) shots per second of the edit: 1.21  (at least 1.2, expected 1.8)",
+        "STILL TRASH (only the floor) cuts per second after the chorus hits: 1.76  (at least 1.3, expected 1.9)",
+        "STILL TRASH (only the floor) different footage moments in one edit: 24  (at least 20, expected 30)",
+        "FAIL - BELOW FLOOR           times one moment is used: 3  (at most 2, expected 1)",
+        "STILL TRASH (only the floor) seconds of source footage shown twice: 0.03  (at most 0.1, expected 0.0)",
+        "OK                           back-to-back shots of the same moment: 0  (at most 0, expected 0)",
+        "OK                           longest shot before the chorus, s: 1.86  (at most 2.6, expected 2.0)",
+        "STILL TRASH (only the floor) longest shot after the chorus, s: 0.84  (at most 1.1, expected 0.8)",
+        "OK                           shots containing menu / blank / near-black frames: 0  (at most 0, expected 0)",
+        "OK                           shots without a hand-made box on the subject: 0  (at most 0, expected 0)",
+        "OK                           shots that run outside the ranges you marked: 0  (at most 0, expected 0)",
+        "FAIL - BELOW FLOOR           % of chorus shots that show a character big in frame: 50  (at least 55, expected 80)",
+        "STILL TRASH (only the floor) % of chorus shots where the character is cleanly cut out from the background: 50  (at least 50, expected 80)",
+        "STILL TRASH (only the floor) different solid background colours in the chorus: 4  (at least 3, expected 5)"
+      ],
+      "repeated": [
+        [
+          "K00_01280",
+          3
+        ]
+      ],
+      "main": "wemmbu",
+      "shot_count": 29
+    },
+    {
+      "case": "three_clear_recats_only",
+      "seed": 7,
+      "exclude": [],
+      "passing": 0,
+      "rank": -2052.106399124315,
+      "pass_": false,
+      "variant": 617,
+      "lines": [
+        "STILL TRASH (only the floor) shots per second of the edit: 1.21  (at least 1.2, expected 1.8)",
+        "OK                           cuts per second after the chorus hits: 1.96  (at least 1.3, expected 1.9)",
+        "STILL TRASH (only the floor) different footage moments in one edit: 26  (at least 20, expected 30)",
+        "STILL TRASH (only the floor) times one moment is used: 2  (at most 2, expected 1)",
+        "OK                           seconds of source footage shown twice: 0  (at most 0.1, expected 0.0)",
+        "OK                           back-to-back shots of the same moment: 0  (at most 0, expected 0)",
+        "OK                           longest shot before the chorus, s: 1.86  (at most 2.6, expected 2.0)",
+        "STILL TRASH (only the floor) longest shot after the chorus, s: 0.93  (at most 1.1, expected 0.8)",
+        "OK                           shots containing menu / blank / near-black frames: 0  (at most 0, expected 0)",
+        "OK                           shots without a hand-made box on the subject: 0  (at most 0, expected 0)",
+        "OK                           shots that run outside the ranges you marked: 0  (at most 0, expected 0)",
+        "STILL TRASH (only the floor) % of chorus shots that show a character big in frame: 60  (at least 55, expected 80)",
+        "FAIL - BELOW FLOOR           % of chorus shots where the character is cleanly cut out from the background: 45  (at least 50, expected 80)",
+        "STILL TRASH (only the floor) different solid background colours in the chorus: 4  (at least 3, expected 5)"
+      ],
+      "repeated": [],
+      "main": "wemmbu",
+      "shot_count": 29
+    },
+    {
+      "case": "named_action_priority_5_context",
+      "seed": 7,
+      "exclude": [
+        "K00_03000",
+        "K00_05281",
+        "K00_06494",
+        "K00_08680",
+        "K00_13440",
+        "K00_13639",
+        "K00_14613",
+        "K00_16116",
+        "K00_23737",
+        "K00_00182",
+        "K00_02825",
+        "K00_03099",
+        "K00_05028",
+        "K00_05616",
+        "K00_06235",
+        "K00_06750",
+        "K00_07135",
+        "K00_08636",
+        "K00_08710",
+        "K00_09215",
+        "K00_09357",
+        "K00_09818",
+        "K00_10309",
+        "K00_10605",
+        "K00_11660",
+        "K00_11737",
+        "K00_13268",
+        "K00_13776",
+        "K00_13920",
+        "K00_13930",
+        "K00_19414",
+        "K00_24378",
+        "K00_24984",
+        "K00_05402",
+        "K00_05952",
+        "K00_09876",
+        "K00_10242",
+        "K00_15602",
+        "K00_15991",
+        "K00_16341",
+        "K00_16398",
+        "K00_16469",
+        "K00_18846",
+        "K00_22398",
+        "K00_22802",
+        "K00_23460",
+        "K00_23770"
+      ],
+      "passing": 0,
+      "rank": -2059.497973223634,
+      "pass_": false,
+      "variant": 767,
+      "lines": [
+        "STILL TRASH (only the floor) shots per second of the edit: 1.21  (at least 1.2, expected 1.8)",
+        "OK                           cuts per second after the chorus hits: 1.96  (at least 1.3, expected 1.9)",
+        "STILL TRASH (only the floor) different footage moments in one edit: 24  (at least 20, expected 30)",
+        "FAIL - BELOW FLOOR           times one moment is used: 3  (at most 2, expected 1)",
+        "STILL TRASH (only the floor) seconds of source footage shown twice: 0.02  (at most 0.1, expected 0.0)",
+        "OK                           back-to-back shots of the same moment: 0  (at most 0, expected 0)",
+        "OK                           longest shot before the chorus, s: 1.86  (at most 2.6, expected 2.0)",
+        "STILL TRASH (only the floor) longest shot after the chorus, s: 0.83  (at most 1.1, expected 0.8)",
+        "OK                           shots containing menu / blank / near-black frames: 0  (at most 0, expected 0)",
+        "OK                           shots without a hand-made box on the subject: 0  (at most 0, expected 0)",
+        "OK                           shots that run outside the ranges you marked: 0  (at most 0, expected 0)",
+        "STILL TRASH (only the floor) % of chorus shots that show a character big in frame: 70  (at least 55, expected 80)",
+        "STILL TRASH (only the floor) % of chorus shots where the character is cleanly cut out from the background: 55  (at least 50, expected 80)",
+        "STILL TRASH (only the floor) different solid background colours in the chorus: 4  (at least 3, expected 5)"
+      ],
+      "repeated": [
+        [
+          "K00_01280",
+          3
+        ]
+      ],
+      "main": "wemmbu",
+      "shot_count": 29
+    },
+    {
+      "case": "named_action_priority_5_context_with_three_portraits",
+      "seed": 7,
+      "exclude": [
+        "K00_03000",
+        "K00_05281",
+        "K00_06494",
+        "K00_08680",
+        "K00_13440",
+        "K00_13639",
+        "K00_14613",
+        "K00_16116",
+        "K00_23737",
+        "K00_00182",
+        "K00_02825",
+        "K00_03099",
+        "K00_05028",
+        "K00_05616",
+        "K00_06235",
+        "K00_06750",
+        "K00_07135",
+        "K00_08636",
+        "K00_08710",
+        "K00_09215",
+        "K00_09357",
+        "K00_09818",
+        "K00_10309",
+        "K00_10605",
+        "K00_11660",
+        "K00_11737",
+        "K00_13268",
+        "K00_13776",
+        "K00_13920",
+        "K00_13930",
+        "K00_19414",
+        "K00_24378",
+        "K00_24984",
+        "K00_05402",
+        "K00_05952",
+        "K00_09876",
+        "K00_10242",
+        "K00_15602",
+        "K00_15991",
+        "K00_16341",
+        "K00_16398",
+        "K00_16469",
+        "K00_18846",
+        "K00_22398",
+        "K00_22802",
+        "K00_23460",
+        "K00_23770"
+      ],
+      "passing": 2,
+      "rank": -1165.9780323643686,
+      "pass_": true,
+      "variant": 359,
+      "lines": [
+        "STILL TRASH (only the floor) shots per second of the edit: 1.29  (at least 1.2, expected 1.8)",
+        "STILL TRASH (only the floor) cuts per second after the chorus hits: 1.86  (at least 1.3, expected 1.9)",
+        "STILL TRASH (only the floor) different footage moments in one edit: 26  (at least 20, expected 30)",
+        "STILL TRASH (only the floor) times one moment is used: 2  (at most 2, expected 1)",
+        "OK                           seconds of source footage shown twice: 0  (at most 0.1, expected 0.0)",
+        "OK                           back-to-back shots of the same moment: 0  (at most 0, expected 0)",
+        "OK                           longest shot before the chorus, s: 1.39  (at most 2.6, expected 2.0)",
+        "STILL TRASH (only the floor) longest shot after the chorus, s: 1  (at most 1.1, expected 0.8)",
+        "OK                           shots containing menu / blank / near-black frames: 0  (at most 0, expected 0)",
+        "OK                           shots without a hand-made box on the subject: 0  (at most 0, expected 0)",
+        "OK                           shots that run outside the ranges you marked: 0  (at most 0, expected 0)",
+        "STILL TRASH (only the floor) % of chorus shots that show a character big in frame: 63.16  (at least 55, expected 80)",
+        "STILL TRASH (only the floor) % of chorus shots where the character is cleanly cut out from the background: 52.63  (at least 50, expected 80)",
+        "STILL TRASH (only the floor) different solid background colours in the chorus: 3  (at least 3, expected 5)"
+      ],
+      "repeated": [],
+      "main": "wemmbu",
+      "shot_count": 31
+    },
+    {
+      "case": "named_action_priority_5_context_weak_excluded_with_three_portraits",
+      "seed": 7,
+      "exclude": [
+        "K00_03000",
+        "K00_05281",
+        "K00_06494",
+        "K00_08680",
+        "K00_13440",
+        "K00_13639",
+        "K00_14613",
+        "K00_16116",
+        "K00_23737",
+        "K00_00182",
+        "K00_02825",
+        "K00_03099",
+        "K00_05028",
+        "K00_05616",
+        "K00_06235",
+        "K00_06750",
+        "K00_07135",
+        "K00_08636",
+        "K00_08710",
+        "K00_09215",
+        "K00_09357",
+        "K00_09818",
+        "K00_10309",
+        "K00_10605",
+        "K00_11660",
+        "K00_11737",
+        "K00_13268",
+        "K00_13776",
+        "K00_13920",
+        "K00_13930",
+        "K00_19414",
+        "K00_24378",
+        "K00_24984",
+        "K00_05402",
+        "K00_05952",
+        "K00_09876",
+        "K00_10242",
+        "K00_15602",
+        "K00_15991",
+        "K00_16341",
+        "K00_16398",
+        "K00_16469",
+        "K00_18846",
+        "K00_22398",
+        "K00_22802",
+        "K00_23460",
+        "K00_23770",
+        "K00_03125",
+        "K00_26115",
+        "K00_11690",
+        "K00_22494",
+        "K00_01165",
+        "K00_10060",
+        "K00_11525"
+      ],
+      "passing": 0,
+      "rank": -2144.5203488213333,
+      "pass_": false,
+      "variant": 591,
+      "lines": [
+        "STILL TRASH (only the floor) shots per second of the edit: 1.25  (at least 1.2, expected 1.8)",
+        "OK                           cuts per second after the chorus hits: 1.96  (at least 1.3, expected 1.9)",
+        "STILL TRASH (only the floor) different footage moments in one edit: 24  (at least 20, expected 30)",
+        "FAIL - BELOW FLOOR           times one moment is used: 3  (at most 2, expected 1)",
+        "STILL TRASH (only the floor) seconds of source footage shown twice: 0.04  (at most 0.1, expected 0.0)",
+        "OK                           back-to-back shots of the same moment: 0  (at most 0, expected 0)",
+        "STILL TRASH (only the floor) longest shot before the chorus, s: 2.32  (at most 2.6, expected 2.0)",
+        "STILL TRASH (only the floor) longest shot after the chorus, s: 0.93  (at most 1.1, expected 0.8)",
+        "OK                           shots containing menu / blank / near-black frames: 0  (at most 0, expected 0)",
+        "OK                           shots without a hand-made box on the subject: 0  (at most 0, expected 0)",
+        "OK                           shots that run outside the ranges you marked: 0  (at most 0, expected 0)",
+        "STILL TRASH (only the floor) % of chorus shots that show a character big in frame: 55  (at least 55, expected 80)",
+        "STILL TRASH (only the floor) % of chorus shots where the character is cleanly cut out from the background: 55  (at least 50, expected 80)",
+        "STILL TRASH (only the floor) different solid background colours in the chorus: 4  (at least 3, expected 5)"
+      ],
+      "repeated": [
+        [
+          "K00_01280",
+          3
+        ]
+      ],
+      "main": "wemmbu",
+      "shot_count": 30
+    }
+  ],
+  "selected": {
+    "case": "named_action_priority_5_context_with_three_portraits",
+    "seed": 7,
+    "passing_variants": 2,
+    "best_variant": 359,
+    "all_numeric_floors_pass": true,
+    "shots": 31,
+    "distinct": 26,
+    "max_uses": 2,
+    "overlap": 0,
+    "character_pct": 63.16,
+    "isolated_pct": 52.63,
+    "actual_strip_visibility_pending": true,
+    "source_review_role_changes": [
+      {
+        "sheet": "full_0002",
+        "t0": 60.5,
+        "t1": 61.5,
+        "visibility": "Named armored Wemmbu exterior in lava, midrange at61; actual blast at61.5",
+        "before": "fight",
+        "after": "third"
+      },
+      {
+        "sheet": "full_0003",
+        "t0": 67.5,
+        "t1": 68.5,
+        "visibility": "Named cyan-purple armor at67.5/68.0; explosion partly obscures68.5",
+        "before": "fight",
+        "after": "third"
+      },
+      {
+        "sheet": "full_0070",
+        "draft": "D295",
+        "t0": 2223.45,
+        "t1": 2224.6,
+        "visibility": "Actual readable Wemmbu name and purple torso at2224, adjacent frames partly obscured",
+        "before": "fight",
+        "after": "third"
+      }
+    ],
+    "context_fights": [
+      {
+        "id": "K00_00640",
+        "scope": "Lava swarm context"
+      },
+      {
+        "id": "K00_04350",
+        "scope": "Airborne explosive formation"
+      },
+      {
+        "id": "K00_04405",
+        "scope": "Circular blast, same broader encounter as prior formation"
+      },
+      {
+        "id": "K00_09480",
+        "scope": "Enclosed rubble combat blast"
+      },
+      {
+        "id": "K00_13340",
+        "scope": "Grassy rubble airborne clash"
+      }
+    ],
+    "selection_excludes": [
+      "K00_03000",
+      "K00_05281",
+      "K00_06494",
+      "K00_08680",
+      "K00_13440",
+      "K00_13639",
+      "K00_14613",
+      "K00_16116",
+      "K00_23737",
+      "K00_00182",
+      "K00_02825",
+      "K00_03099",
+      "K00_05028",
+      "K00_05616",
+      "K00_06235",
+      "K00_06750",
+      "K00_07135",
+      "K00_08636",
+      "K00_08710",
+      "K00_09215",
+      "K00_09357",
+      "K00_09818",
+      "K00_10309",
+      "K00_10605",
+      "K00_11660",
+      "K00_11737",
+      "K00_13268",
+      "K00_13776",
+      "K00_13920",
+      "K00_13930",
+      "K00_19414",
+      "K00_24378",
+      "K00_24984",
+      "K00_05402",
+      "K00_05952",
+      "K00_09876",
+      "K00_10242",
+      "K00_15602",
+      "K00_15991",
+      "K00_16341",
+      "K00_16398",
+      "K00_16469",
+      "K00_18846",
+      "K00_22398",
+      "K00_22802",
+      "K00_23460",
+      "K00_23770"
+    ],
+    "selection_exclusion_scope": "47 generic action moments, preserve all original source reviews/ratings and approved context sources; 17 eligible action candidates after recats, 12 named and five context. Actual named context not counted as hero portrait unless visible.",
+    "no_nonrole_review_fields_changed": true,
+    "actual_physical_reinspection": true,
+    "actual_native_pending": true
+  },
+  "local_versioned_replacement": {
+    "original_backup_hashes": [
+      {
+        "bytes": 46074,
+        "name": "review.pre_source_refinement_1741.json",
+        "sha256": "e8e4c66fc3138600c3ef814ac9836e2e48b2dc6ef16a1eb24e90a847bb53f08f"
+      },
+      {
+        "bytes": 445,
+        "name": "picks.pre_source_refinement_1741.json",
+        "sha256": "c2b9fb2e11304ed97e04868e989ad067cab6153760ef009ac9f86ebac9e8bef5"
+      }
+    ],
+    "new_disk_exact_hashes": [
+      {
+        "bytes": 46074,
+        "keys": 87,
+        "name": "review.json",
+        "sha256": "f232eccaadd9c814df00ec27e5ea886a52c98c5435d6601026f026c4a331cc91"
+      },
+      {
+        "bytes": 1263,
+        "keys": 7,
+        "name": "picks.json",
+        "sha256": "06969d089cde1c985421ed0e76e506985da10c848779a72dae1bd274e0db61be"
+      },
+      {
+        "bytes": 744,
+        "keys": 19,
+        "name": "box_fixes.json",
+        "sha256": "111457727352b466445d5d25539bf221791e24f711826de3be703ad8eba2270f"
+      },
+      {
+        "bytes": 46074,
+        "keys": 87,
+        "name": "review.pre_source_refinement_1741.json",
+        "sha256": "e8e4c66fc3138600c3ef814ac9836e2e48b2dc6ef16a1eb24e90a847bb53f08f"
+      },
+      {
+        "bytes": 445,
+        "keys": 6,
+        "name": "picks.pre_source_refinement_1741.json",
+        "sha256": "c2b9fb2e11304ed97e04868e989ad067cab6153760ef009ac9f86ebac9e8bef5"
+      },
+      {
+        "bytes": 142,
+        "keys": 2,
+        "name": "user.json",
+        "sha256": "85ead20fd646c7e21d41e3bde3b8fa2b80027a987a1ca4b9bb346db779d73157"
+      },
+      {
+        "bytes": 810,
+        "keys": 34,
+        "name": "engine.json",
+        "sha256": "5a8e618811a4c2df29095db95cb3ee0f5c00f6386a6df16736ee907dab8a40ac"
+      }
+    ],
+    "scope": "Only assistant-owned working review/picks were versioned and replaced after exact disk backup and explicit authorization. Original media, original old job, config and protected code untouched. Default download behavior restored."
+  },
+  "actual_native_go_started": "18:19:39",
+  "e7": "NOT_CERTIFIED",
+  "publication": "NONE"
+}
