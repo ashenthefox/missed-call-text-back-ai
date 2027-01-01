@@ -1,0 +1,939 @@
+{
+  "status": "PRIVATE_FAST_MASTER_DISK_HASH_VERIFIED_NOT_NATIVE_E7",
+  "nativeE7": false,
+  "publicationByWorker": false,
+  "source": {
+    "creator": "Wemmbu",
+    "videoId": "j1cyBXZhqTs",
+    "officialTitle": "I Faked My Death on a Hardcore Minecraft SMP",
+    "url": "https://www.youtube.com/watch?v=j1cyBXZhqTs",
+    "scope": "Creator-declared staged Minecraft story; source provided by owner; no external media fetch",
+    "bytes": 2067396348,
+    "sourceDisplayFrames": 207302,
+    "sourceOverlapFrames": 0,
+    "scoutPositions": 108
+  },
+  "audioSha256": "a80b0865a99582698139887f8186324e055160fea6ae0966513fcf05dc771a0b",
+  "audio": {
+    "name": "NO BATIDAO.mp3",
+    "origin": "Owner-supplied local track",
+    "bpm": 86.1328125,
+    "excerptStart": 116.65705215419501,
+    "excerptEnd": 136.65705215419501,
+    "dropSource": 126.40943310657597,
+    "dropOutputFrame": 585
+  },
+  "sourcePredecode": [
+    {
+      "delivered": 84,
+      "hi": 358,
+      "i": 0,
+      "last": 341,
+      "lo": 222
+    },
+    {
+      "delivered": 41,
+      "hi": 937,
+      "i": 1,
+      "last": 920,
+      "lo": 750
+    },
+    {
+      "delivered": 42,
+      "hi": 1536,
+      "i": 2,
+      "last": 1520,
+      "lo": 1414
+    },
+    {
+      "delivered": 42,
+      "hi": 2137,
+      "i": 3,
+      "last": 2120,
+      "lo": 1998
+    },
+    {
+      "delivered": 42,
+      "hi": 5136,
+      "i": 4,
+      "last": 5120,
+      "lo": 4802
+    },
+    {
+      "delivered": 42,
+      "hi": 15037,
+      "i": 5,
+      "last": 15020,
+      "lo": 14868
+    },
+    {
+      "delivered": 41,
+      "hi": 16837,
+      "i": 6,
+      "last": 16820,
+      "lo": 16634
+    },
+    {
+      "delivered": 42,
+      "hi": 18637,
+      "i": 7,
+      "last": 18620,
+      "lo": 18578
+    },
+    {
+      "delivered": 42,
+      "hi": 20437,
+      "i": 8,
+      "last": 20420,
+      "lo": 20302
+    },
+    {
+      "delivered": 42,
+      "hi": 25836,
+      "i": 9,
+      "last": 25820,
+      "lo": 25748
+    },
+    {
+      "delivered": 42,
+      "hi": 31237,
+      "i": 10,
+      "last": 31220,
+      "lo": 31018
+    },
+    {
+      "delivered": 83,
+      "hi": 36658,
+      "i": 11,
+      "last": 36641,
+      "lo": 36520
+    },
+    {
+      "delivered": 42,
+      "hi": 40237,
+      "i": 12,
+      "last": 40220,
+      "lo": 40096
+    },
+    {
+      "delivered": 42,
+      "hi": 47436,
+      "i": 13,
+      "last": 47420,
+      "lo": 47092
+    },
+    {
+      "delivered": 83,
+      "hi": 49258,
+      "i": 14,
+      "last": 49241,
+      "lo": 48974
+    },
+    {
+      "delivered": 42,
+      "hi": 69636,
+      "i": 15,
+      "last": 69620,
+      "lo": 69426
+    },
+    {
+      "delivered": 42,
+      "hi": 74436,
+      "i": 16,
+      "last": 74420,
+      "lo": 74186
+    },
+    {
+      "delivered": 84,
+      "hi": 79257,
+      "i": 17,
+      "last": 79241,
+      "lo": 79004
+    },
+    {
+      "delivered": 41,
+      "hi": 86437,
+      "i": 18,
+      "last": 86420,
+      "lo": 86194
+    },
+    {
+      "delivered": 42,
+      "hi": 110436,
+      "i": 19,
+      "last": 110420,
+      "lo": 110280
+    },
+    {
+      "delivered": 42,
+      "hi": 160236,
+      "i": 20,
+      "last": 160220,
+      "lo": 159924
+    },
+    {
+      "delivered": 42,
+      "hi": 176436,
+      "i": 21,
+      "last": 176420,
+      "lo": 176248
+    },
+    {
+      "delivered": 41,
+      "hi": 192637,
+      "i": 22,
+      "last": 192620,
+      "lo": 192448
+    },
+    {
+      "delivered": 72,
+      "hi": 205251,
+      "i": 23,
+      "last": 205235,
+      "lo": 205042
+    }
+  ],
+  "sourceVisualReview": [
+    {
+      "i": 0,
+      "reviewed": true,
+      "note": "Purple crowned avatar full body near tree, hook above"
+    },
+    {
+      "i": 1,
+      "reviewed": true,
+      "note": "Purple crowned avatar back against destroyed terrain"
+    },
+    {
+      "i": 2,
+      "reviewed": true,
+      "note": "High-angle intersecting stone bridges and large ruined terrain"
+    },
+    {
+      "i": 3,
+      "reviewed": true,
+      "note": "Purple head and dark armored shoulders at night"
+    },
+    {
+      "i": 4,
+      "reviewed": true,
+      "note": "Eggchan tag visible behind base furnishings"
+    },
+    {
+      "i": 5,
+      "reviewed": true,
+      "note": "Stone fortress corridor, no identity asserted"
+    },
+    {
+      "i": 6,
+      "reviewed": true,
+      "note": "MinuteTech tag and shield on End platform"
+    },
+    {
+      "i": 7,
+      "reviewed": true,
+      "note": "MinuteTech same encounter medium shot"
+    },
+    {
+      "i": 8,
+      "reviewed": true,
+      "note": "MinuteTech same encounter close portrait, not separate fight"
+    },
+    {
+      "i": 9,
+      "reviewed": true,
+      "note": "Diamond-armored fighter under Wither boss bar"
+    },
+    {
+      "i": 10,
+      "reviewed": true,
+      "note": "Keycapper and Aryx visible among diamond-clad city group"
+    },
+    {
+      "i": 11,
+      "reviewed": true,
+      "note": "Source-authored black armor portrait with pale trim and snow particles, no actual player claim"
+    },
+    {
+      "i": 12,
+      "reviewed": true,
+      "note": "Named white-armored figure with sword at city interior"
+    },
+    {
+      "i": 13,
+      "reviewed": true,
+      "note": "Salvationism tag diamond guard in courtyard"
+    },
+    {
+      "i": 14,
+      "reviewed": true,
+      "note": "Named city group and classical facade"
+    },
+    {
+      "i": 15,
+      "reviewed": true,
+      "note": "Actual white blast with Boosfer name partly visible, no death assertion"
+    },
+    {
+      "i": 16,
+      "reviewed": true,
+      "note": "Boosfer tag visible in cobweb confrontation"
+    },
+    {
+      "i": 17,
+      "reviewed": true,
+      "note": "Boomie tag visible near lava, no kill assertion"
+    },
+    {
+      "i": 18,
+      "reviewed": true,
+      "note": "ParrotX2 close portrait, tag partly clipped at top but previously broad source verified"
+    },
+    {
+      "i": 19,
+      "reviewed": true,
+      "note": "Multiple named diamond-armored players on elevated stone route"
+    },
+    {
+      "i": 20,
+      "reviewed": true,
+      "note": "FlameFrags name partially clipped but visible in broad source, crowd confrontation no asserted kill"
+    },
+    {
+      "i": 21,
+      "reviewed": true,
+      "note": "Salvationism and group on wooden bridge"
+    },
+    {
+      "i": 22,
+      "reviewed": true,
+      "note": "Boomie name visible in rock ravine fight"
+    },
+    {
+      "i": 23,
+      "reviewed": true,
+      "note": "Source-authored Boosfer and boomie_ portraits on black, distinct from gameplay or live client capture; MEOWZZZ clean title"
+    }
+  ],
+  "finalVisualReview": [
+    {
+      "i": 0,
+      "reviewed": true,
+      "note": "Purple crowned avatar full body near tree, hook above; rendered hook clear"
+    },
+    {
+      "i": 1,
+      "reviewed": true,
+      "note": "Purple crowned avatar back against destroyed terrain; rendered hook clear"
+    },
+    {
+      "i": 2,
+      "reviewed": true,
+      "note": "High-angle intersecting stone bridges and large ruined terrain; actual encoded midpoint inspected"
+    },
+    {
+      "i": 3,
+      "reviewed": true,
+      "note": "Purple head and dark armored shoulders at night; actual encoded midpoint inspected"
+    },
+    {
+      "i": 4,
+      "reviewed": true,
+      "note": "Eggchan tag visible behind base furnishings; actual encoded midpoint inspected"
+    },
+    {
+      "i": 5,
+      "reviewed": true,
+      "note": "Stone fortress corridor, no identity asserted; actual encoded midpoint inspected"
+    },
+    {
+      "i": 6,
+      "reviewed": true,
+      "note": "MinuteTech tag and shield on End platform; actual encoded midpoint inspected"
+    },
+    {
+      "i": 7,
+      "reviewed": true,
+      "note": "MinuteTech same encounter medium shot; actual encoded midpoint inspected"
+    },
+    {
+      "i": 8,
+      "reviewed": true,
+      "note": "MinuteTech same encounter close portrait, not separate fight; actual encoded midpoint inspected"
+    },
+    {
+      "i": 9,
+      "reviewed": true,
+      "note": "Diamond-armored fighter under Wither boss bar; actual encoded midpoint inspected"
+    },
+    {
+      "i": 10,
+      "reviewed": true,
+      "note": "Keycapper and Aryx visible among diamond-clad city group; actual encoded midpoint inspected"
+    },
+    {
+      "i": 11,
+      "reviewed": true,
+      "note": "Source-authored black armor portrait with pale trim and snow particles, no actual player claim; actual encoded midpoint inspected"
+    },
+    {
+      "i": 12,
+      "reviewed": true,
+      "note": "Named white-armored figure with sword at city interior; actual encoded midpoint inspected"
+    },
+    {
+      "i": 13,
+      "reviewed": true,
+      "note": "Salvationism tag diamond guard in courtyard; actual encoded midpoint inspected"
+    },
+    {
+      "i": 14,
+      "reviewed": true,
+      "note": "Named city group and classical facade; actual encoded midpoint inspected"
+    },
+    {
+      "i": 15,
+      "reviewed": true,
+      "note": "Actual white blast with Boosfer name partly visible, no death assertion; actual encoded midpoint inspected"
+    },
+    {
+      "i": 16,
+      "reviewed": true,
+      "note": "Boosfer tag visible in cobweb confrontation; actual encoded midpoint inspected"
+    },
+    {
+      "i": 17,
+      "reviewed": true,
+      "note": "Boomie tag visible near lava, no kill assertion; actual encoded midpoint inspected"
+    },
+    {
+      "i": 18,
+      "reviewed": true,
+      "note": "ParrotX2 close portrait, tag partly clipped at top but previously broad source verified; actual encoded midpoint inspected"
+    },
+    {
+      "i": 19,
+      "reviewed": true,
+      "note": "Multiple named diamond-armored players on elevated stone route; actual encoded midpoint inspected"
+    },
+    {
+      "i": 20,
+      "reviewed": true,
+      "note": "FlameFrags name partially clipped but visible in broad source, crowd confrontation no asserted kill; actual encoded midpoint inspected"
+    },
+    {
+      "i": 21,
+      "reviewed": true,
+      "note": "Salvationism and group on wooden bridge; actual encoded midpoint inspected"
+    },
+    {
+      "i": 22,
+      "reviewed": true,
+      "note": "Boomie name visible in rock ravine fight; actual encoded midpoint inspected"
+    },
+    {
+      "i": 23,
+      "reviewed": true,
+      "note": "Source-authored Boosfer and boomie_ portraits on black, distinct from gameplay or live client capture; MEOWZZZ clean title; actual encoded midpoint inspected"
+    }
+  ],
+  "disk": {
+    "bytes": 38100695,
+    "matches": true,
+    "name": "WEMMBU-WENT-UNDERCOVER-NOBATIDAO-FAST-PRIVATE.mp4",
+    "qa": {
+      "audio": {
+        "aacPackets": 937,
+        "channels": 2,
+        "containerSec": 19.9825,
+        "decodedSamples": 959472,
+        "duration": 19.989,
+        "peakDB": -5.452263637546189,
+        "rmsDB": -12.131938543877334,
+        "sampleRate": 48000
+      },
+      "barMeanMax": 1.2460937499999993,
+      "black": 0,
+      "bytes": 38100695,
+      "cutFramesObserved": [
+        0,
+        84,
+        125,
+        167,
+        209,
+        251,
+        293,
+        334,
+        376,
+        418,
+        460,
+        502,
+        585,
+        627,
+        669,
+        752,
+        794,
+        836,
+        920,
+        961,
+        1003,
+        1045,
+        1087,
+        1128
+      ],
+      "error": null,
+      "exactGridDuplicate": 0,
+      "frames": 1200,
+      "longestDuplicateRun": 0,
+      "longestNearFreezeRun": 0,
+      "maxLuma": 191.30419921875,
+      "minDiff": 0.2578125,
+      "minLuma": 21.818603515625,
+      "nearFreezeFrames": 0,
+      "phase": "decoded",
+      "sampleRows": 201,
+      "sha": "df229ca2128e45f54c9f42c9b86f15d0442041d41e268d4a83e57656c6531205",
+      "video": {
+        "codec": "avc1.64002a",
+        "frameCount": 1200,
+        "height": 1920,
+        "keyframes": 24,
+        "seconds": 20,
+        "width": 1080
+      }
+    },
+    "renderShots": [
+      {
+        "bright": 1.04,
+        "cx": 0.64,
+        "cy": 0.5,
+        "decoded": 84,
+        "decoderEnd": 358,
+        "decoderStart": 222,
+        "firstSourceFrame": 258,
+        "frames": 84,
+        "i": 0,
+        "label": "Purple protagonist near tree",
+        "lastDisplay": 341,
+        "outFrame": 0,
+        "source": 4.3,
+        "speed": 1,
+        "zoomOverride": 1.05
+      },
+      {
+        "bright": 1.06,
+        "cx": 0.36,
+        "cy": 0.5,
+        "decoded": 41,
+        "decoderEnd": 937,
+        "decoderStart": 750,
+        "firstSourceFrame": 880,
+        "frames": 41,
+        "i": 1,
+        "label": "Purple avatar on ruined terrain",
+        "lastDisplay": 920,
+        "outFrame": 84,
+        "source": 14.666666666666666,
+        "speed": 1
+      },
+      {
+        "bright": 1.06,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 42,
+        "decoderEnd": 1536,
+        "decoderStart": 1414,
+        "firstSourceFrame": 1479,
+        "frames": 42,
+        "i": 2,
+        "label": "Aerial destroyed terrain with totem",
+        "lastDisplay": 1520,
+        "outFrame": 125,
+        "source": 24.65,
+        "speed": 1
+      },
+      {
+        "bright": 1.18,
+        "cx": 0.52,
+        "cy": 0.5,
+        "decoded": 42,
+        "decoderEnd": 2137,
+        "decoderStart": 1998,
+        "firstSourceFrame": 2079,
+        "frames": 42,
+        "i": 3,
+        "label": "Purple-backed avatar at night",
+        "lastDisplay": 2120,
+        "outFrame": 167,
+        "source": 34.65,
+        "speed": 1
+      },
+      {
+        "bright": 1.15,
+        "cx": 0.52,
+        "cy": 0.5,
+        "decoded": 42,
+        "decoderEnd": 5136,
+        "decoderStart": 4802,
+        "firstSourceFrame": 5079,
+        "frames": 42,
+        "i": 4,
+        "label": "Armored named group in base",
+        "lastDisplay": 5120,
+        "outFrame": 209,
+        "source": 84.65,
+        "speed": 1
+      },
+      {
+        "bright": 1.12,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 42,
+        "decoderEnd": 15037,
+        "decoderStart": 14868,
+        "firstSourceFrame": 14979,
+        "frames": 42,
+        "i": 5,
+        "label": "Fortress corridor architecture",
+        "lastDisplay": 15020,
+        "outFrame": 251,
+        "source": 249.65,
+        "speed": 1
+      },
+      {
+        "bright": 1.14,
+        "cx": 0.51,
+        "cy": 0.5,
+        "decoded": 41,
+        "decoderEnd": 16837,
+        "decoderStart": 16634,
+        "firstSourceFrame": 16780,
+        "frames": 41,
+        "i": 6,
+        "label": "Purple-cloaked End ally",
+        "lastDisplay": 16820,
+        "outFrame": 293,
+        "source": 279.6666666666667,
+        "speed": 1
+      },
+      {
+        "bright": 1.15,
+        "cx": 0.53,
+        "cy": 0.5,
+        "decoded": 42,
+        "decoderEnd": 18637,
+        "decoderStart": 18578,
+        "firstSourceFrame": 18579,
+        "frames": 42,
+        "i": 7,
+        "label": "Named MinuteTech in End",
+        "lastDisplay": 18620,
+        "outFrame": 334,
+        "source": 309.65,
+        "speed": 1
+      },
+      {
+        "bright": 1.12,
+        "cx": 0.55,
+        "cy": 0.5,
+        "decoded": 42,
+        "decoderEnd": 20437,
+        "decoderStart": 20302,
+        "firstSourceFrame": 20379,
+        "frames": 42,
+        "i": 8,
+        "label": "MinuteTech shield close",
+        "lastDisplay": 20420,
+        "outFrame": 376,
+        "source": 339.65,
+        "speed": 1,
+        "zoomOverride": 1
+      },
+      {
+        "bright": 1.08,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 42,
+        "decoderEnd": 25836,
+        "decoderStart": 25748,
+        "firstSourceFrame": 25779,
+        "frames": 42,
+        "i": 9,
+        "label": "Diamond fighter under Wither health bar",
+        "lastDisplay": 25820,
+        "outFrame": 418,
+        "source": 429.65,
+        "speed": 1
+      },
+      {
+        "bright": 1.15,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 42,
+        "decoderEnd": 31237,
+        "decoderStart": 31018,
+        "firstSourceFrame": 31179,
+        "frames": 42,
+        "i": 10,
+        "label": "Named diamond players in city",
+        "lastDisplay": 31220,
+        "outFrame": 460,
+        "source": 519.65,
+        "speed": 1
+      },
+      {
+        "bright": 1.1,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 83,
+        "decoderEnd": 36658,
+        "decoderStart": 36520,
+        "firstSourceFrame": 36559,
+        "frames": 83,
+        "i": 11,
+        "label": "Disguise armor portrait",
+        "lastDisplay": 36641,
+        "outFrame": 502,
+        "source": 609.3166666666667,
+        "speed": 1,
+        "zoomOverride": 1.2
+      },
+      {
+        "bright": 1.1,
+        "cx": 0.51,
+        "cy": 0.5,
+        "decoded": 42,
+        "decoderEnd": 40237,
+        "decoderStart": 40096,
+        "firstSourceFrame": 40179,
+        "frames": 42,
+        "i": 12,
+        "label": "Named white-armored guard close",
+        "lastDisplay": 40220,
+        "outFrame": 585,
+        "source": 669.65,
+        "speed": 1,
+        "zoomOverride": 1
+      },
+      {
+        "bright": 1.1,
+        "cx": 0.51,
+        "cy": 0.5,
+        "decoded": 42,
+        "decoderEnd": 47436,
+        "decoderStart": 47092,
+        "firstSourceFrame": 47379,
+        "frames": 42,
+        "i": 13,
+        "label": "Named diamond guard in courtyard",
+        "lastDisplay": 47420,
+        "outFrame": 627,
+        "source": 789.65,
+        "speed": 1
+      },
+      {
+        "bright": 1.06,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 83,
+        "decoderEnd": 49258,
+        "decoderStart": 48974,
+        "firstSourceFrame": 49159,
+        "frames": 83,
+        "i": 14,
+        "label": "City guards and architecture",
+        "lastDisplay": 49241,
+        "outFrame": 669,
+        "source": 819.3166666666667,
+        "speed": 1
+      },
+      {
+        "bright": 1.15,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 42,
+        "decoderEnd": 69636,
+        "decoderStart": 69426,
+        "firstSourceFrame": 69579,
+        "frames": 42,
+        "i": 15,
+        "label": "Actual blast within forest encounter",
+        "lastDisplay": 69620,
+        "outFrame": 752,
+        "source": 1159.65,
+        "speed": 1
+      },
+      {
+        "bright": 1.1,
+        "cx": 0.55,
+        "cy": 0.5,
+        "decoded": 42,
+        "decoderEnd": 74436,
+        "decoderStart": 74186,
+        "firstSourceFrame": 74379,
+        "frames": 42,
+        "i": 16,
+        "label": "Cobweb fight with diamond player",
+        "lastDisplay": 74420,
+        "outFrame": 794,
+        "source": 1239.65,
+        "speed": 1
+      },
+      {
+        "bright": 1.12,
+        "cx": 0.56,
+        "cy": 0.5,
+        "decoded": 84,
+        "decoderEnd": 79257,
+        "decoderStart": 79004,
+        "firstSourceFrame": 79158,
+        "frames": 84,
+        "i": 17,
+        "label": "Lava confrontation with diamond opponent",
+        "lastDisplay": 79241,
+        "outFrame": 836,
+        "source": 1319.3,
+        "speed": 1
+      },
+      {
+        "bright": 1.1,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 41,
+        "decoderEnd": 86437,
+        "decoderStart": 86194,
+        "firstSourceFrame": 86380,
+        "frames": 41,
+        "i": 18,
+        "label": "Named ParrotX2 close",
+        "lastDisplay": 86420,
+        "outFrame": 920,
+        "source": 1439.6666666666667,
+        "speed": 1,
+        "zoomOverride": 1
+      },
+      {
+        "bright": 1.08,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 42,
+        "decoderEnd": 110436,
+        "decoderStart": 110280,
+        "firstSourceFrame": 110379,
+        "frames": 42,
+        "i": 19,
+        "label": "Named diamond group on wall",
+        "lastDisplay": 110420,
+        "outFrame": 961,
+        "source": 1839.65,
+        "speed": 1
+      },
+      {
+        "bright": 1.12,
+        "cx": 0.64,
+        "cy": 0.5,
+        "decoded": 42,
+        "decoderEnd": 160236,
+        "decoderStart": 159924,
+        "firstSourceFrame": 160179,
+        "frames": 42,
+        "i": 20,
+        "label": "Actual named FlameFrags close amid fight",
+        "lastDisplay": 160220,
+        "outFrame": 1003,
+        "source": 2669.65,
+        "speed": 1,
+        "zoomOverride": 1
+      },
+      {
+        "bright": 1.14,
+        "cx": 0.53,
+        "cy": 0.5,
+        "decoded": 42,
+        "decoderEnd": 176436,
+        "decoderStart": 176248,
+        "firstSourceFrame": 176379,
+        "frames": 42,
+        "i": 21,
+        "label": "Named diamond group on wooden bridge",
+        "lastDisplay": 176420,
+        "outFrame": 1045,
+        "source": 2939.65,
+        "speed": 1,
+        "zoomOverride": 1
+      },
+      {
+        "bright": 1.15,
+        "cx": 0.52,
+        "cy": 0.5,
+        "decoded": 41,
+        "decoderEnd": 192637,
+        "decoderStart": 192448,
+        "firstSourceFrame": 192580,
+        "frames": 41,
+        "i": 22,
+        "label": "Actual diamond fighter in rocky ravine",
+        "lastDisplay": 192620,
+        "outFrame": 1087,
+        "source": 3209.6666666666665,
+        "speed": 1,
+        "zoomOverride": 1
+      },
+      {
+        "bright": 1.05,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 72,
+        "decoderEnd": 205251,
+        "decoderStart": 205042,
+        "firstSourceFrame": 205164,
+        "frames": 72,
+        "i": 23,
+        "label": "Source-authored named Boosfer and Boomie portraits",
+        "lastDisplay": 205235,
+        "outFrame": 1128,
+        "source": 3419.4,
+        "speed": 1,
+        "zoomOverride": 1
+      }
+    ],
+    "sha": "df229ca2128e45f54c9f42c9b86f15d0442041d41e268d4a83e57656c6531205"
+  },
+  "templateRuntime": {
+    "builderCommit": "0509e138d4481b8b4eeab4cd25d5587da6f52cee",
+    "baseCommit": "a82256ac4a007bb5883659a2facd6c166b32838d",
+    "baseAndQaHashes": [
+      "740c4e5e81b95d88f99700619d7d991b5f1ed30f14f05a5e2ec76632389e360f",
+      "a8d27ac8d0d3d371009cd6fe5e3abb6a982f556fcbcd6495a70f81240737db12"
+    ],
+    "pinnedRemoteBuilderExact": true,
+    "pinnedRemoteBaseExact": true,
+    "sourceGate": {
+      "preflightActual": true,
+      "all24SourceWindowsActual": true,
+      "renderDisabledUntilSourceApproval": true,
+      "firstPreviewCorrection": "Two opening crop centers/zoom and Flame contextual crop adjusted; repeated full source predecode and physical24-cell review before approval."
+    },
+    "renderGate": {
+      "actual1200Encoded": true,
+      "outputPlayerMuted": true,
+      "qaLockedUntilRenderComplete": true,
+      "saveLockedDuringRender": true
+    },
+    "outputGate": {
+      "actualIndependentFullDecode": true,
+      "saveLockedAfterNumericalQA": true,
+      "actual24EncodedMidpointsReviewed": true,
+      "explicitVisualApprovalUnlock": true,
+      "diskRereadExact": true
+    },
+    "limits": "One real browser qualifying edit from pinned generic source, not native E7, no creator rights determination, no claim of universal formats or all possible failures; static negative tests remain separate.",
+    "structuralReceipt": {
+      "status": "PRIVATE_FAST_RECEIPT_STRUCTURAL_PASS",
+      "nativeE7": false,
+      "publishAuthorized": false,
+      "frames": 1200,
+      "sha256": "df229ca2128e45f54c9f42c9b86f15d0442041d41e268d4a83e57656c6531205"
+    }
+  }
+}
