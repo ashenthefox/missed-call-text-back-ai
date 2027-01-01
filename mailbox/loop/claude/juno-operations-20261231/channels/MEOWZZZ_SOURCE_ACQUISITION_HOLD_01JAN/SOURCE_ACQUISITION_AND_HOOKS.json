@@ -1,0 +1,310 @@
+{
+  "checkedAt": "2027-01-01 ICT evening",
+  "scope": "Local Juno project and public metadata only. No raw media/song fetch, upload, purchase, user request, or new Ashen production.",
+  "result": "HOLD_NO_NEW_DISTINCT_AUTHORIZED_LOCAL_FULL_SOURCE",
+  "local": {
+    "rootFullSources": 11,
+    "scout25": "One 25-second clip from held Flame Exposing Fake Death source, not new",
+    "endShowdown": "Exact staged Spoke-Manipulated1000 already published",
+    "order65": [
+      {
+        "name": "W01_lava",
+        "sourceFile": "Flame-ExposingFakeDeath-rDMwg4wtbjs.mp4",
+        "source": [
+          428.3333333333333,
+          472.6333333333333
+        ],
+        "originalSize": 1882685014
+      },
+      {
+        "name": "W02_rocky",
+        "sourceFile": "Flame-ExposingFakeDeath-rDMwg4wtbjs.mp4",
+        "source": [
+          848.6,
+          891.3666666666667
+        ],
+        "originalSize": 1882685014
+      },
+      {
+        "name": "W03_birch",
+        "sourceFile": "Flame-ExposingFakeDeath-rDMwg4wtbjs.mp4",
+        "source": [
+          1188.3666666666666,
+          1224.1666666666667
+        ],
+        "originalSize": 1882685014
+      },
+      {
+        "name": "W04_crown",
+        "sourceFile": "Flame-ExposingFakeDeath-rDMwg4wtbjs.mp4",
+        "source": [
+          1271.4333333333334,
+          1314.5
+        ],
+        "originalSize": 1882685014
+      },
+      {
+        "name": "W05_mesa",
+        "sourceFile": "Flame-ExposingFakeDeath-rDMwg4wtbjs.mp4",
+        "source": [
+          1944.5,
+          1976.5333333333333
+        ],
+        "originalSize": 1882685014
+      },
+      {
+        "name": "W06_arena",
+        "sourceFile": "Flame-10000Army-3Uhv1tJo7gc.mp4",
+        "source": [
+          1116.5,
+          1160.4666666666667
+        ],
+        "originalSize": 1930827217
+      },
+      {
+        "name": "W07_obsidian",
+        "sourceFile": "Flame-10000Army-3Uhv1tJo7gc.mp4",
+        "source": [
+          1234.4666666666667,
+          1278
+        ],
+        "originalSize": 1930827217
+      },
+      {
+        "name": "W08_outdoors",
+        "sourceFile": "Flame-2v1000-YCxuX6G7FcA.mp4",
+        "source": [
+          2233.233333333333,
+          2275.766666666667
+        ],
+        "originalSize": 1894719942
+      }
+    ],
+    "identityExcerpts": "same already-used episode",
+    "nativeSpokeClips": "same known Spoke episode",
+    "otherHeld": "Flame Exposing Fake Death same private held source; Flame2v1000 native repair remains held; do not restart unchanged; old reference/edit outputs not fresh episode",
+    "Tuffest": "owner's separate Minecraft asset/derivative (Ashen Claude lane); not eligible Meowzzz source without separate source/rights and owner direction"
+  },
+  "worldWar": {
+    "bytes": 1223770468,
+    "codec": "avc1",
+    "constant60": false,
+    "height": 480,
+    "moovBytes": 14799188,
+    "name": "10,000 Players Simulate WORLD WAR in Minecraft (480p).mp4",
+    "samples": 427628,
+    "scale": 15360,
+    "stts": [
+      [
+        427628,
+        512
+      ]
+    ],
+    "sttsRows": 1,
+    "width": 854,
+    "sourceId": "qvR50Jh7OmU",
+    "actualBroadPositions": 36,
+    "quality": "854x480 square crop contains ≤480 unique source pixels per axis, 2.25× upscale to output. Many dark/low-detail or distant tags; not validated as final.",
+    "fps": 30,
+    "reason": "Current 1080p60 and exact opt-in 720p60 renderer rejects 30fps/480p. Do not fake 60fps via duplicated frames; separate actual 30fps output would need explicit permission, source-specific qualification and quality gate. HOLD before any render.",
+    "authorizedBetterSource": "Not present; await authorized owner-supplied/licensed higher-quality original asset."
+  },
+  "queue": [
+    {
+      "date": "Jan1",
+      "topic": "Spoke server chaos",
+      "id": "FBMp6rtbA3g",
+      "source": "09kYLH4QQ24"
+    },
+    {
+      "date": "Jan1",
+      "topic": "Paragon prison",
+      "id": "P53zTbxW-Z4",
+      "source": "CNzhqZu3DIs"
+    },
+    {
+      "date": "Jan2",
+      "topic": "Null army",
+      "id": "rappPdWigjw",
+      "source": "IOS7FKtiyxE"
+    },
+    {
+      "date": "Jan3",
+      "topic": "Flame joined army 10k",
+      "id": "Rj5P2k18Qdw",
+      "source": "3Uhv1tJo7gc"
+    },
+    {
+      "date": "Jan4",
+      "topic": "Wemmbu stolen identity",
+      "id": "UDZfQpkY9L8",
+      "source": "8cUugaivbew"
+    },
+    {
+      "date": "Jan5",
+      "topic": "Parrot bounty hunters",
+      "id": "n1nzWXRDUMU",
+      "source": "4JyJCTNUEAc"
+    },
+    {
+      "date": "Jan6",
+      "topic": "Wemmbu fought back",
+      "id": "8x9HcWM05Yc",
+      "source": "u2CxccaHBhM"
+    },
+    {
+      "date": "Jan7",
+      "topic": "Wemmbu undercover",
+      "id": "v6SFpe5ytU0",
+      "source": "j1cyBXZhqTs"
+    },
+    {
+      "date": "Jan8",
+      "topic": "Spoke empire architecture",
+      "id": "6oRMQoCh1F4",
+      "source": "IOS7FKtiyxE"
+    }
+  ],
+  "standing": "One public Meowzzz Short per local day. Earliest Jan9 only after live queue refresh, rights + genuinely new source + actual QC. Jan1 two public precede correction.",
+  "candidates": [
+    {
+      "priority": 1,
+      "creator": "Parrot",
+      "title": "Finding the Tomb of the Minecraft Mafia",
+      "id": "irwCY0qNEHg",
+      "date": "2025-11-15",
+      "evidence": "Official YouTube result; creator premise hidden fortune left by Invisible Mafia",
+      "hook": "PARROT FOUND THE MAFIA'S TOMB",
+      "verifyBeforeRender": "Actual named Parrot and relevant map/tomb entry/treasure payoff; no invented discovery or death.",
+      "distinct": "Treasure archaeology/mystery; not prison or bounty pursuit",
+      "source": "https://www.youtube.com/watch?v=irwCY0qNEHg"
+    },
+    {
+      "priority": 2,
+      "creator": "FlameFrags",
+      "title": "I Got Trained By a Minecraft Spear Master",
+      "id": "Wcgk8gEV334",
+      "duration": "1:33:49 (independent episode index)",
+      "evidence": "Official YouTube title and creator staged-series description; creator links Accurate Spears mod in description corroborated by index",
+      "hook": "FLAME LEARNED THE SPEAR",
+      "verifyBeforeRender": "Actual teacher identity, training demonstration, distinct actions and precise visual spear; no vanilla mechanics claim, no real weapon advice.",
+      "distinct": "Mentorship/skill journey rather than army confrontation",
+      "source": "https://www.youtube.com/watch?v=Wcgk8gEV334",
+      "index": "https://unstablearchive.com/watch/E102?order=arc&play=1"
+    },
+    {
+      "priority": 3,
+      "creator": "Wemmbu",
+      "title": "I Escaped Minecraft's Forgotten Dimension",
+      "id": "7As1EXxthAA",
+      "duration": "1:09:37 (independent episode index)",
+      "evidence": "Official YouTube result includes Boosfer credit and staged-story disclosure",
+      "hook": "WEMMBU ESCAPED THE UNDERWORLD",
+      "verifyBeforeRender": "Actual source must establish named dimension, capture/exit sequence and Boosfer context; if underworld not proven use exact creator title wording concept instead.",
+      "distinct": "Otherworld escape/strange environment instead of identity/faked-death fight",
+      "source": "https://www.youtube.com/watch?v=7As1EXxthAA",
+      "index": "https://unstablearchive.com/watch/E075?order=pov&play=1"
+    },
+    {
+      "priority": 4,
+      "creator": "Spoke",
+      "title": "10,000 Minecraft Player War: END vs NETHER",
+      "id": "FZcTjE_PdBU",
+      "date": "2026-12-11 (secondary metadata)",
+      "duration": "approximately 4h (secondary metadata)",
+      "evidence": "Exact video ID + title independently corroborated by two public metadata pages and prior owner Juno source index; direct YouTube page inaccessible in search fetch",
+      "hook": "END VS NETHER",
+      "verifyBeforeRender": "Actual named leaders, contrasting dimensions and broad fictional battle compositions. Avoid sole generic Null portrait/mass army overlap; no actual player counts inferred from frame.",
+      "distinct": "Contrasting dimensions, not Spoke's empire city montage or generic Null edit",
+      "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU",
+      "index": "https://playlistduration.com/video/FZcTjE_PdBU",
+      "secondary": "https://video.myvideolibrary.info/video/FZcTjE_PdBU/10-000-minecraft-player-war-end-vs-nether"
+    },
+    {
+      "priority": 5,
+      "creator": "Spoke",
+      "title": "10,000 Players Simulate COLD WAR in Minecraft",
+      "id": "y5IdSoHdkgg",
+      "date": "2026-10-23 (secondary metadata)",
+      "duration": "approximately 4h (secondary metadata)",
+      "evidence": "Exact ID/title and staged creator description mirrored by two public metadata pages; prior owner Juno index requested; direct source inaccessible via web fetch",
+      "hook": "SPOKE'S THREE-DIMENSION STANDOFF",
+      "verifyBeforeRender": "Actual scene establishes dimension-specific factions and tension; no guaranteed leader outcome, do not duplicate war title architecture",
+      "distinct": "Political standoff rather than pure army portrait; schedule spaced from End vs Nether",
+      "source": "https://www.youtube.com/watch?v=y5IdSoHdkgg",
+      "index": "https://playlistduration.com/video/y5IdSoHdkgg",
+      "secondary": "https://video.myvideolibrary.info/video/y5IdSoHdkgg/10-000-players-simulate-cold-war-in-minecraft"
+    },
+    {
+      "priority": 6,
+      "creator": "Parrot",
+      "title": "The Hunt for Minecraft's Deadliest Vault",
+      "id": "WgJtDIyF0dA",
+      "duration": "52:14 (independent episode index)",
+      "evidence": "Official YouTube title/description credits ClownPierce, Theo, FlameFrags, Ferre and others",
+      "hook": "PARROT VS THE DEADLIEST VAULT",
+      "verifyBeforeRender": "Actual vault exterior/entry and visible objective; no claim loot acquired without proof.",
+      "distinct": "Heist/fortified vault puzzle rather than Paragon escape",
+      "source": "https://www.youtube.com/watch?v=WgJtDIyF0dA",
+      "index": "https://unstablearchive.com/watch/E077"
+    },
+    {
+      "priority": 7,
+      "creator": "FlameFrags",
+      "title": "I Became a Minecraft Combat Master",
+      "id": "ZVrQRAf5dJg",
+      "date": "2026-02-27",
+      "evidence": "Official creator title, staged description and credited cast",
+      "hook": "FLAME MASTERED MINECRAFT COMBAT",
+      "verifyBeforeRender": "Distinct demonstrated in-game techniques, named Flame and actual sequence; prefer training→payoff, not generic battle. Avoid if overlaps earlier spear training concept.",
+      "distinct": "Training arc not army montage; space apart from spear episode",
+      "source": "https://www.youtube.com/watch?v=ZVrQRAf5dJg"
+    },
+    {
+      "priority": 8,
+      "creator": "Spoke",
+      "title": "I Trapped Secret Bases on the Unstable SMP...",
+      "id": "wgjRZCbGDjM",
+      "duration": "43:00 (independent episode index)",
+      "evidence": "Official creator title and premise rigging fictional witnesses' bases",
+      "hook": "SPOKE TURNED BASES INTO TRAPS",
+      "verifyBeforeRender": "Actual game-only trap construction and outcomes must be distinguishable; no real-world use or invented result.",
+      "distinct": "Redstone intrigue rather than population-scale battle",
+      "source": "https://www.youtube.com/watch?v=wgjRZCbGDjM"
+    },
+    {
+      "priority": 9,
+      "creator": "Wemmbu",
+      "title": "I Joined a PIRATE CIVILIZATION in Minecraft",
+      "id": "HNnqJmlLR_w",
+      "evidence": "Exact ID/title secondary corroboration, description alt premise Great Sea; direct source inaccessible via web fetch",
+      "hook": "WEMMBU JOINED THE PIRATES",
+      "verifyBeforeRender": "Actual ships, named protagonist, ocean faction and action; no invented allegiance or casualty.",
+      "distinct": "Sea/pirate visuals entirely different to current identity and pursuit edits",
+      "source": "https://www.youtube.com/watch?v=HNnqJmlLR_w",
+      "secondary": "https://gridvids.com/wemmbu/i-joined-a-pirate-civilization-in-minecraft"
+    },
+    {
+      "priority": 10,
+      "creator": "Parrot",
+      "title": "The Search for Minecraft's Sunken Empire",
+      "id": "DwlWTKGUBoQ",
+      "duration": "53:05 (independent episode index)",
+      "evidence": "Exact ID/title secondary corroboration; direct source inaccessible via web fetch",
+      "hook": "PARROT FOUND A SUNKEN EMPIRE",
+      "verifyBeforeRender": "Require actual underwater ruins and named Parrot/crew, no discovery claim without source proof.",
+      "distinct": "Underwater archaeology; space apart from mafia tomb and Spoke city",
+      "source": "https://www.youtube.com/watch?v=DwlWTKGUBoQ",
+      "secondary": "https://viralvidvault.com/watch/DwlWTKGUBoQ/the-search-for-minecrafts-sunken-empire"
+    }
+  ],
+  "rights": "Public titles/descriptions do not grant reuse permission. Only use owner-supplied or authorized licensed source material; no downloading copyrighted episodes or songs from external sources. No need to request owner action tonight.",
+  "workflow": {
+    "local": "Juno/00_START_HERE/JUNO_FAST_PRIVATE_QUALIFIED_01JAN/START_HERE.md",
+    "genericCommit": "0509e138d4481b8b4eeab4cd25d5587da6f52cee",
+    "localBuilderCommit": "df9d3127172eeae74d6793d31d4d693c34e9d76a",
+    "actual1080Qualification": "3f3c218e4a624e41c55b22ff551b551f9ee47858",
+    "exact720Adapter": "9f2bf3f82cd325232f782cecfb2fe54a68106029",
+    "nativeE7": false
+  }
+}
