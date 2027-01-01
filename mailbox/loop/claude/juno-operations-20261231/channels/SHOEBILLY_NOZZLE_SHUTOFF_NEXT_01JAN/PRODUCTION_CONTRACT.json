@@ -1,0 +1,49 @@
+{
+  "schema": "JUNO_SHOEBILLY_ORIGINAL_NEXT_CONTRACT",
+  "state": "Preproduction only; no render or publication",
+  "concept": "Automatic filling nozzle shutoff via Venturi and sensing port",
+  "dedupe": {
+    "baseline": "47c40944b02563c056616a6b55c3c37b30c7291d",
+    "checked_additional": [
+      "reversible stapler anvil",
+      "click pen cam latch",
+      "manual prism mirror",
+      "seatbelt inertia retractor"
+    ],
+    "result": "No equivalent; fuel gauge arrow is separate concept. Microwave door mesh rejected as existing."
+  },
+  "title": "How Does a Gas Nozzle Know When Your Tank Is Full?",
+  "hook": "THE NOZZLE KNOWS WHEN IT'S FULL!",
+  "script": "This gas nozzle knows when your tank is full. No electronics needed! Flow creates suction, drawing air through a tiny opening. When rising fuel covers it, the vacuum increases and pulls a diaphragm. That releases the latch, closing the valve. Click!",
+  "sources": [
+    {
+      "url": "https://pei.org/wiki_pei/automatic-nozzle/",
+      "scope": "Industry body explains sensing hole, venturi and diaphragm automatic shutoff."
+    },
+    {
+      "url": "https://patents.google.com/patent/US4130148A/en",
+      "scope": "Primary patent claim describes pressure-responsive diaphragm in gas passage, suction from venturi and valve closure when sensing orifice is submerged."
+    },
+    {
+      "url": "https://patents.google.com/patent/US4139031A/en",
+      "scope": "Primary patent documents venturi opening, rising liquid interrupts sensing air path and activates main valve closure."
+    },
+    {
+      "url": "https://www.opwglobal.com/docs/libraries/retail-fueling/product-catalogs/above-ground/conventional-dispensing-equipment/11a-and-11b-automatic-nozzles.pdf",
+      "scope": "Manufacturer conventional nozzle product family automatic shutoff; not proof every nozzle identical."
+    }
+  ],
+  "shots": [
+    "Generic gas nozzle in a transparent illustrative reservoir, flowing liquid, clear visual stop cue. No actual fueling experiment.",
+    "Macro tip: tiny sensing opening separate from main fuel stream; visible air bubbles described by arrows, not simulated as bubbles in fuel.",
+    "Cutaway schematic: narrowing path / suction chamber and connected sensing tube, air flow while uncovered; use not-to-scale abstract fluid arrows and labeled pressure direction.",
+    "Rising liquid covers sensing opening; airflow ceases, pressure diaphragm visibly flexes and unlatches valve. Distinct mechanical contact, no arbitrary movement.",
+    "Spring valve closes, fuel flow stops. Match external shot, audible original click optional in film only, no actual playback on user PC."
+  ],
+  "qa": [
+    "Educational illustrative geometry only; no actual fuel handling, disassembly, testing or modification instructions; don't teach defeating or blocking sensor.",
+    "Show real causal order and matched uncovered/covered states; no claim all nozzles use same design.",
+    "Native original cutaways, real motion and independently verified speech/technical gates. No competing heavy render while seatbelt active."
+  ],
+  "release": "Next distinct ShoeBilly after seatbelt, verify actual Studio queue and latest owner timing."
+}
