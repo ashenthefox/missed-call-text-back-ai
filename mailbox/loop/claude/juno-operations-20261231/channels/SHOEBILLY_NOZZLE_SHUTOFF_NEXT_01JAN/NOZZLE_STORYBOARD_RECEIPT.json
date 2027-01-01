@@ -1,0 +1,30 @@
+{
+  "status": "ACTUAL_DIMENSIONLESS_EDUCATIONAL_SEQUENCE_CONTROL_PASS_NOT_FLOW_SIMULATION",
+  "matched_uncovered_control_samples": 601,
+  "natural_liquid_rise_samples": 601,
+  "causal_order": [
+    "natural_liquid_reaches_opening",
+    "air_arrow_stops",
+    "vacuum_signal_strengthens",
+    "diaphragm_displaces",
+    "latch_releases",
+    "valve_moves_closed",
+    "flow_arrows_stop"
+  ],
+  "first_event_sample_ordinals": {
+    "natural_liquid_reaches_opening": 258,
+    "air_arrow_stops": 258,
+    "vacuum_signal_strengthens": 259,
+    "diaphragm_displaces": 289,
+    "latch_releases": 402,
+    "valve_moves_closed": 403,
+    "flow_arrows_stop": 516
+  },
+  "control_keeps_flowing": true,
+  "natural_rise_only": true,
+  "air_signal_precedes_diaphragm": true,
+  "diaphragm_precedes_latch_release": true,
+  "latch_release_precedes_flow_stop": true,
+  "closed_state_does_not_reopen_after_suction_decays": true,
+  "limits": "Schematic animation ordering only; no pressures, dimensions, timing thresholds, real fuel, mechanical operating instruction, CFD, performance or safety certification."
+}

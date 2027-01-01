@@ -1,0 +1,7 @@
+This gas nozzle knows when your tank is full.
+No electronics needed!
+The flow creates suction, drawing air through a tiny opening.
+When rising fuel covers it,
+the vacuum increases and pulls a diaphragm.
+That releases the latch,
+Then the valve clicks itself shut.

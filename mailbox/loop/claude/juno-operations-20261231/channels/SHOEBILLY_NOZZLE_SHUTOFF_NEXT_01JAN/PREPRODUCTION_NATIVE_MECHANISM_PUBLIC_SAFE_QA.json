@@ -1,0 +1,40 @@
+{
+  "status": "ACTUAL_ORIGINAL_SCHEMATIC_NATIVE_PREPRODUCTION_GATES_PASS_FULL_RENDER_NOT_YET_RUN",
+  "actual_native_visual_state_controls": 1202,
+  "actual_checks_per_state": 8,
+  "actual_surface_pair_checks": 2404,
+  "unwanted_overlap_states": 0,
+  "actual_full_natural_coverage_precedes_signal": true,
+  "actual_schematic_closed_valve_face_gap": 0.0,
+  "actual_no_reservoir_overflow": true,
+  "actual_native_6spp_captioned_stills_reviewed": 7,
+  "actual_natural_coverage_before_after_pair_reviewed": [
+    "Before full natural coverage: separate cyan air-direction arrows visible; amber stream continues.",
+    "After natural rise covers the sensing opening: cyan air arrows absent, amber path still visible before valve closure."
+  ],
+  "actual_visual_shots": [
+    "Generic nozzle and illustrated tank, liquid stream separate from cyan air direction; hook caption clear.",
+    "Mechanical-type abstract diagram with open valve, amber main liquid arrows and separate cyan sensing path; readable.",
+    "Venturi narrowing with clear distinct yellow/cyan direction, explanatory labels and caption clear.",
+    "Natural liquid rise macro, sensing marker at surface; title fully readable, source cutaway intentionally crops nozzle body.",
+    "Purple membrane bends toward symbolic vacuum chamber, connected silver rod and conceptual transfer link; main signal still flowing, air arrows absent.",
+    "Green schematic valve occupies path with spring attached and lower face seated; flow arrows absent, label and caption clear.",
+    "Matching illustrated tank now naturally above sensing marker, all flow arrows absent, final caption revised and actually reviewed."
+  ],
+  "source_scope": "Normal automatic-flow-stop schematic only; no real fuel, pressure model, functional dimensions, operational settings, CFD, repair, modification, testing or bypass instructions. The drawn transfer and fluid direction markers illustrate causal relationships and are not real component specifications.",
+  "planned_output": {
+    "duration_s": 14.2,
+    "native_base_frames": 426,
+    "native_true_half_interiors": 419,
+    "native_source_size": [
+      540,
+      960
+    ],
+    "samples": 6,
+    "output_size": [
+      1080,
+      1920
+    ],
+    "output_fps": 60
+  }
+}

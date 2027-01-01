@@ -1,0 +1,27 @@
+{
+  "status": "ACTUAL_ORIGINAL_PREPRODUCTION_VOICE_MIX_CAPTION_GATES_PASS",
+  "actual_original_local_speech_segments": 7,
+  "both_independent_blind_local_combined_mix_exact_words": [
+    44,
+    44
+  ],
+  "voice_refinement": "Initial local recognition of an article not intended in the accelerated phrase and low-confidence extra word after isolated spoken click occurred. Generated two clearer fresh original phrases, preserved prior outputs and raw failures, and repeated both blind full-voice and mix checks exact.",
+  "measured_no_quiet_gaps_ge_0_25s_minus35dB": true,
+  "actual_mix_lufs": -16.0,
+  "actual_peak_dbtp": -1.9,
+  "actual_saturated_samples": 0,
+  "actual_six_cut_alpha_first_cards_pass_no_previous_text": true,
+  "actual_caption_rasters": 912,
+  "actual_cut_seconds": [
+    0.0,
+    2.5,
+    4.0,
+    7.0,
+    8.6,
+    11.1,
+    12.6,
+    14.2
+  ],
+  "music": "None; only original synthetic narration and nonmusical Foley.",
+  "scope": "Preproduction only, no full render or publication claimed."
+}
