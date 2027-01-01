@@ -1,0 +1,878 @@
+{
+  "status": "PRIVATE_FAST_MASTER_DISK_HASH_VERIFIED_NOT_NATIVE_E7",
+  "nativeE7": false,
+  "publicationByWorker": false,
+  "source": {
+    "creator": "Wemmbu",
+    "videoId": "u2CxccaHBhM",
+    "url": "https://www.youtube.com/watch?v=u2CxccaHBhM",
+    "titleEvidence": "Exact ID title How I HUNTED the Unstable SMP corroborated by secondary indexed source; direct web retrieval unavailable. Actual owner-local file reviewed.",
+    "bytes": 1465858563,
+    "displayFrames": 125903,
+    "sourceOverlapFrames": 0
+  },
+  "audioSha256": "2e7b439fed1238f7aa33df5362d41c3fe73374a4e397fa4198b10c77142c4cc5",
+  "track": {
+    "name": "YARA YARA FUNK.mp3",
+    "origin": "Owner-supplied local track; no external fetch",
+    "bpm": 103.359375,
+    "start": 4.481451247165521,
+    "end": 24.48145124716552,
+    "dropSource": 13.76943310657587,
+    "dropFrame": 557
+  },
+  "correctedTiming": {
+    "firstAttempt": "unsaved and cancelled due intermediate beat grid copied from different BPM",
+    "finalBpm": 103.359375,
+    "actualCuts": [
+      0,
+      70,
+      104,
+      139,
+      174,
+      244,
+      279,
+      313,
+      348,
+      418,
+      488,
+      557,
+      627,
+      662,
+      697,
+      731,
+      801,
+      836,
+      871,
+      906,
+      975,
+      1045,
+      1115,
+      1149
+    ],
+    "maxBeatErrorFrames": 0.48979591836238495
+  },
+  "sourcePredecode": [
+    {
+      "delivered": 70,
+      "i": 0,
+      "ok": true
+    },
+    {
+      "delivered": 34,
+      "i": 1,
+      "ok": true
+    },
+    {
+      "delivered": 35,
+      "i": 2,
+      "ok": true
+    },
+    {
+      "delivered": 35,
+      "i": 3,
+      "ok": true
+    },
+    {
+      "delivered": 70,
+      "i": 4,
+      "ok": true
+    },
+    {
+      "delivered": 35,
+      "i": 5,
+      "ok": true
+    },
+    {
+      "delivered": 34,
+      "i": 6,
+      "ok": true
+    },
+    {
+      "delivered": 35,
+      "i": 7,
+      "ok": true
+    },
+    {
+      "delivered": 70,
+      "i": 8,
+      "ok": true
+    },
+    {
+      "delivered": 70,
+      "i": 9,
+      "ok": true
+    },
+    {
+      "delivered": 69,
+      "i": 10,
+      "ok": true
+    },
+    {
+      "delivered": 70,
+      "i": 11,
+      "ok": true
+    },
+    {
+      "delivered": 35,
+      "i": 12,
+      "ok": true
+    },
+    {
+      "delivered": 35,
+      "i": 13,
+      "ok": true
+    },
+    {
+      "delivered": 34,
+      "i": 14,
+      "ok": true
+    },
+    {
+      "delivered": 70,
+      "i": 15,
+      "ok": true
+    },
+    {
+      "delivered": 35,
+      "i": 16,
+      "ok": true
+    },
+    {
+      "delivered": 35,
+      "i": 17,
+      "ok": true
+    },
+    {
+      "delivered": 35,
+      "i": 18,
+      "ok": true
+    },
+    {
+      "delivered": 69,
+      "i": 19,
+      "ok": true
+    },
+    {
+      "delivered": 70,
+      "i": 20,
+      "ok": true
+    },
+    {
+      "delivered": 70,
+      "i": 21,
+      "ok": true
+    },
+    {
+      "delivered": 34,
+      "i": 22,
+      "ok": true
+    },
+    {
+      "delivered": 51,
+      "i": 23,
+      "ok": true
+    }
+  ],
+  "sourceVisualReview": [
+    {
+      "i": 0,
+      "reviewed": true,
+      "note": "Green-trim opponent portrait and shield, no protagonist name shown"
+    },
+    {
+      "i": 1,
+      "reviewed": true,
+      "note": "CalebM22 readable in open field"
+    },
+    {
+      "i": 2,
+      "reviewed": true,
+      "note": "Actual burning fighter and another diamond fighter"
+    },
+    {
+      "i": 3,
+      "reviewed": true,
+      "note": "Armored figures stand on dark columns"
+    },
+    {
+      "i": 4,
+      "reviewed": true,
+      "note": "Wide river and grass flight"
+    },
+    {
+      "i": 5,
+      "reviewed": true,
+      "note": "Red-roof fortress architecture wide"
+    },
+    {
+      "i": 6,
+      "reviewed": true,
+      "note": "Massed gray armored figures with purple glints"
+    },
+    {
+      "i": 7,
+      "reviewed": true,
+      "note": "Close armored formation with drawn weapons"
+    },
+    {
+      "i": 8,
+      "reviewed": true,
+      "note": "Wolf beside lava; name not readable in crop"
+    },
+    {
+      "i": 9,
+      "reviewed": true,
+      "note": "Burning avatar across lava chamber"
+    },
+    {
+      "i": 10,
+      "reviewed": true,
+      "note": "Overhead lava moat and wolf"
+    },
+    {
+      "i": 11,
+      "reviewed": true,
+      "note": "Diamond fighter in lava chamber, name small"
+    },
+    {
+      "i": 12,
+      "reviewed": true,
+      "note": "Close burning green-trim fighter in corridor"
+    },
+    {
+      "i": 13,
+      "reviewed": true,
+      "note": "Water and orange floor escape context"
+    },
+    {
+      "i": 14,
+      "reviewed": true,
+      "note": "Burning armored fighter on obsidian arena"
+    },
+    {
+      "i": 15,
+      "reviewed": true,
+      "note": "Different actual source window of burning armored fighter; same encounter possible"
+    },
+    {
+      "i": 16,
+      "reviewed": true,
+      "note": "Third-person armored avatar standing on rubble; no tag"
+    },
+    {
+      "i": 17,
+      "reviewed": true,
+      "note": "White blast over city structures"
+    },
+    {
+      "i": 18,
+      "reviewed": true,
+      "note": "Fortress interior overhead and white particles"
+    },
+    {
+      "i": 19,
+      "reviewed": true,
+      "note": "Burning purple-clad fighter in night scene"
+    },
+    {
+      "i": 20,
+      "reviewed": true,
+      "note": "Close fighter, cropped name not asserted"
+    },
+    {
+      "i": 21,
+      "reviewed": true,
+      "note": "Green particle action over battlefield; no kill assertion"
+    },
+    {
+      "i": 22,
+      "reviewed": true,
+      "note": "Purple elytra third-person dark flight"
+    },
+    {
+      "i": 23,
+      "reviewed": true,
+      "note": "Overhead city/battlefield, final logo"
+    }
+  ],
+  "finalVisualReview": [
+    {
+      "i": 0,
+      "reviewed": true,
+      "note": "Green-trim opponent portrait and shield, no protagonist name shown; title does not obscure subject"
+    },
+    {
+      "i": 1,
+      "reviewed": true,
+      "note": "CalebM22 readable in open field; title does not obscure subject"
+    },
+    {
+      "i": 2,
+      "reviewed": true,
+      "note": "Actual burning fighter and another diamond fighter; title does not obscure subject"
+    },
+    {
+      "i": 3,
+      "reviewed": true,
+      "note": "Armored figures stand on dark columns; title does not obscure subject"
+    },
+    {
+      "i": 4,
+      "reviewed": true,
+      "note": "Wide river and grass flight; rendered midpoint verified"
+    },
+    {
+      "i": 5,
+      "reviewed": true,
+      "note": "Red-roof fortress architecture wide; rendered midpoint verified"
+    },
+    {
+      "i": 6,
+      "reviewed": true,
+      "note": "Massed gray armored figures with purple glints; rendered midpoint verified"
+    },
+    {
+      "i": 7,
+      "reviewed": true,
+      "note": "Close armored formation with drawn weapons; rendered midpoint verified"
+    },
+    {
+      "i": 8,
+      "reviewed": true,
+      "note": "Wolf beside lava; name not readable in crop; rendered midpoint verified"
+    },
+    {
+      "i": 9,
+      "reviewed": true,
+      "note": "Burning avatar across lava chamber; rendered midpoint verified"
+    },
+    {
+      "i": 10,
+      "reviewed": true,
+      "note": "Overhead lava moat and wolf; rendered midpoint verified"
+    },
+    {
+      "i": 11,
+      "reviewed": true,
+      "note": "Diamond fighter in lava chamber, name small; rendered midpoint verified"
+    },
+    {
+      "i": 12,
+      "reviewed": true,
+      "note": "Close burning green-trim fighter in corridor; rendered midpoint verified"
+    },
+    {
+      "i": 13,
+      "reviewed": true,
+      "note": "Water and orange floor escape context; rendered midpoint verified"
+    },
+    {
+      "i": 14,
+      "reviewed": true,
+      "note": "Burning armored fighter on obsidian arena; rendered midpoint verified"
+    },
+    {
+      "i": 15,
+      "reviewed": true,
+      "note": "Different actual source window of burning armored fighter; same encounter possible; rendered midpoint verified"
+    },
+    {
+      "i": 16,
+      "reviewed": true,
+      "note": "Third-person armored avatar standing on rubble; no tag; rendered midpoint verified"
+    },
+    {
+      "i": 17,
+      "reviewed": true,
+      "note": "White blast over city structures; rendered midpoint verified"
+    },
+    {
+      "i": 18,
+      "reviewed": true,
+      "note": "Fortress interior overhead and white particles; rendered midpoint verified"
+    },
+    {
+      "i": 19,
+      "reviewed": true,
+      "note": "Burning purple-clad fighter in night scene; rendered midpoint verified"
+    },
+    {
+      "i": 20,
+      "reviewed": true,
+      "note": "Close fighter, cropped name not asserted; rendered midpoint verified"
+    },
+    {
+      "i": 21,
+      "reviewed": true,
+      "note": "Green particle action over battlefield; no kill assertion; rendered midpoint verified"
+    },
+    {
+      "i": 22,
+      "reviewed": true,
+      "note": "Purple elytra third-person dark flight; rendered midpoint verified"
+    },
+    {
+      "i": 23,
+      "reviewed": true,
+      "note": "Overhead city/battlefield, final logo; MEOWZZZ readable at actual midpoint"
+    }
+  ],
+  "disk": {
+    "bytes": 39258164,
+    "matches": true,
+    "name": "WEMMBU-FOUGHT-BACK-YARA-FAST-PRIVATE.mp4",
+    "qa": {
+      "audio": {
+        "aacPackets": 937,
+        "channels": 2,
+        "containerSec": 19.9825,
+        "decodedSamples": 959472,
+        "duration": 19.989,
+        "peakDB": -5.9936220786949,
+        "rmsDB": -13.970874529331914,
+        "sampleRate": 48000
+      },
+      "barMeanMax": 1.265624999999999,
+      "black": 0,
+      "bytes": 39258164,
+      "cutFramesObserved": [
+        0,
+        70,
+        104,
+        139,
+        174,
+        244,
+        279,
+        313,
+        348,
+        418,
+        488,
+        557,
+        627,
+        662,
+        697,
+        731,
+        801,
+        836,
+        871,
+        906,
+        975,
+        1045,
+        1115,
+        1149
+      ],
+      "error": null,
+      "exactGridDuplicate": 0,
+      "frames": 1200,
+      "longestDuplicateRun": 0,
+      "longestNearFreezeRun": 0,
+      "maxLuma": 177.2080078125,
+      "minDiff": 0.482666015625,
+      "minLuma": 7.126708984375,
+      "nearFreezeFrames": 0,
+      "phase": "decoded",
+      "sampleRows": 201,
+      "sha": "30b02ce7a7d50bafd2d4d459bfb13edf226669dac0c8b7cac5d722101b67f564",
+      "video": {
+        "codec": "avc1.64002a",
+        "frameCount": 1200,
+        "height": 1920,
+        "keyframes": 24,
+        "seconds": 20,
+        "width": 1080
+      }
+    },
+    "renderShots": [
+      {
+        "bright": 1.1,
+        "cx": 0.52,
+        "cy": 0.5,
+        "decoded": 70,
+        "decoderEnd": 5811,
+        "decoderStart": 5610,
+        "firstSourceFrame": 5726,
+        "frames": 70,
+        "i": 0,
+        "label": "Armored fighter front and shield",
+        "lastDisplay": 5795,
+        "outFrame": 0,
+        "source": 95.43333333333334,
+        "speed": 1,
+        "zoomOverride": 1.17
+      },
+      {
+        "bright": 1.08,
+        "cx": 0.52,
+        "cy": 0.5,
+        "decoded": 34,
+        "decoderEnd": 933,
+        "decoderStart": 762,
+        "firstSourceFrame": 884,
+        "frames": 34,
+        "i": 1,
+        "label": "Diamond fighters on path",
+        "lastDisplay": 917,
+        "outFrame": 70,
+        "source": 14.733333333333333,
+        "speed": 1
+      },
+      {
+        "bright": 1.12,
+        "cx": 0.51,
+        "cy": 0.5,
+        "decoded": 35,
+        "decoderEnd": 1534,
+        "decoderStart": 1391,
+        "firstSourceFrame": 1484,
+        "frames": 35,
+        "i": 2,
+        "label": "Burning opponent and close combat",
+        "lastDisplay": 1518,
+        "outFrame": 104,
+        "source": 24.733333333333334,
+        "speed": 1
+      },
+      {
+        "bright": 1.2,
+        "cx": 0.54,
+        "cy": 0.5,
+        "decoded": 35,
+        "decoderEnd": 3933,
+        "decoderStart": 3690,
+        "firstSourceFrame": 3883,
+        "frames": 35,
+        "i": 3,
+        "label": "Dark armored group by base",
+        "lastDisplay": 3917,
+        "outFrame": 139,
+        "source": 64.71666666666667,
+        "speed": 1
+      },
+      {
+        "bright": 1.1,
+        "cx": 0.53,
+        "cy": 0.5,
+        "decoded": 70,
+        "decoderEnd": 5332,
+        "decoderStart": 5162,
+        "firstSourceFrame": 5246,
+        "frames": 70,
+        "i": 4,
+        "label": "Elytra escape wide",
+        "lastDisplay": 5315,
+        "outFrame": 174,
+        "source": 87.43333333333334,
+        "speed": 1
+      },
+      {
+        "bright": 1.05,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 35,
+        "decoderEnd": 6813,
+        "decoderStart": 6614,
+        "firstSourceFrame": 6763,
+        "frames": 35,
+        "i": 5,
+        "label": "Wide fortified complex",
+        "lastDisplay": 6797,
+        "outFrame": 244,
+        "source": 112.71666666666667,
+        "speed": 1
+      },
+      {
+        "bright": 1.1,
+        "cx": 0.52,
+        "cy": 0.5,
+        "decoded": 34,
+        "decoderEnd": 7113,
+        "decoderStart": 6988,
+        "firstSourceFrame": 7064,
+        "frames": 34,
+        "i": 6,
+        "label": "Massed armored figures",
+        "lastDisplay": 7097,
+        "outFrame": 279,
+        "source": 117.73333333333333,
+        "speed": 1
+      },
+      {
+        "bright": 1.12,
+        "cx": 0.51,
+        "cy": 0.5,
+        "decoded": 35,
+        "decoderEnd": 7354,
+        "decoderStart": 7228,
+        "firstSourceFrame": 7304,
+        "frames": 35,
+        "i": 7,
+        "label": "Armored formation close",
+        "lastDisplay": 7338,
+        "outFrame": 313,
+        "source": 121.73333333333333,
+        "speed": 1
+      },
+      {
+        "bright": 1.08,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 70,
+        "decoderEnd": 14572,
+        "decoderStart": 14200,
+        "firstSourceFrame": 14486,
+        "frames": 70,
+        "i": 8,
+        "label": "Named freddy fazington lava chamber",
+        "lastDisplay": 14555,
+        "outFrame": 348,
+        "source": 241.43333333333334,
+        "speed": 1,
+        "zoomOverride": 1
+      },
+      {
+        "bright": 1.08,
+        "cx": 0.55,
+        "cy": 0.5,
+        "decoded": 70,
+        "decoderEnd": 14872,
+        "decoderStart": 14520,
+        "firstSourceFrame": 14786,
+        "frames": 70,
+        "i": 9,
+        "label": "Actual lava encounter",
+        "lastDisplay": 14855,
+        "outFrame": 418,
+        "source": 246.43333333333334,
+        "speed": 1
+      },
+      {
+        "bright": 1.12,
+        "cx": 0.52,
+        "cy": 0.5,
+        "decoded": 69,
+        "decoderEnd": 19791,
+        "decoderStart": 19396,
+        "firstSourceFrame": 19707,
+        "frames": 69,
+        "i": 10,
+        "label": "Overhead lava pit",
+        "lastDisplay": 19775,
+        "outFrame": 488,
+        "source": 328.45,
+        "speed": 1
+      },
+      {
+        "bright": 1.1,
+        "cx": 0.51,
+        "cy": 0.5,
+        "decoded": 70,
+        "decoderEnd": 21231,
+        "decoderStart": 20740,
+        "firstSourceFrame": 21146,
+        "frames": 70,
+        "i": 11,
+        "label": "Diamond fighter at corridor",
+        "lastDisplay": 21215,
+        "outFrame": 557,
+        "source": 352.43333333333334,
+        "speed": 1
+      },
+      {
+        "bright": 1.15,
+        "cx": 0.53,
+        "cy": 0.5,
+        "decoded": 35,
+        "decoderEnd": 25354,
+        "decoderStart": 24900,
+        "firstSourceFrame": 25303,
+        "frames": 35,
+        "i": 12,
+        "label": "Burning close attacker",
+        "lastDisplay": 25337,
+        "outFrame": 627,
+        "source": 421.71666666666664,
+        "speed": 1
+      },
+      {
+        "bright": 1.1,
+        "cx": 0.55,
+        "cy": 0.5,
+        "decoded": 35,
+        "decoderEnd": 25653,
+        "decoderStart": 25518,
+        "firstSourceFrame": 25602,
+        "frames": 35,
+        "i": 13,
+        "label": "Fiery escape room",
+        "lastDisplay": 25636,
+        "outFrame": 662,
+        "source": 426.7,
+        "speed": 1
+      },
+      {
+        "bright": 1.28,
+        "cx": 0.51,
+        "cy": 0.5,
+        "decoded": 34,
+        "decoderEnd": 43232,
+        "decoderStart": 43118,
+        "firstSourceFrame": 43182,
+        "frames": 34,
+        "i": 14,
+        "label": "Burning armored fighter in End",
+        "lastDisplay": 43215,
+        "outFrame": 697,
+        "source": 719.7,
+        "speed": 1
+      },
+      {
+        "bright": 1.23,
+        "cx": 0.53,
+        "cy": 0.5,
+        "decoded": 70,
+        "decoderEnd": 48051,
+        "decoderStart": 47910,
+        "firstSourceFrame": 47966,
+        "frames": 70,
+        "i": 15,
+        "label": "End fight close burning opponent",
+        "lastDisplay": 48035,
+        "outFrame": 731,
+        "source": 799.4333333333333,
+        "speed": 1
+      },
+      {
+        "bright": 1.12,
+        "cx": 0.52,
+        "cy": 0.5,
+        "decoded": 35,
+        "decoderEnd": 84634,
+        "decoderStart": 84557,
+        "firstSourceFrame": 84584,
+        "frames": 35,
+        "i": 16,
+        "label": "Third-person armored fighter on rubble",
+        "lastDisplay": 84618,
+        "outFrame": 801,
+        "source": 1409.7333333333333,
+        "speed": 1,
+        "zoomOverride": 1.25
+      },
+      {
+        "bright": 1.16,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 35,
+        "decoderEnd": 84932,
+        "decoderStart": 84878,
+        "firstSourceFrame": 84882,
+        "frames": 35,
+        "i": 17,
+        "label": "Aerial blast in fortified city",
+        "lastDisplay": 84916,
+        "outFrame": 836,
+        "source": 1414.7,
+        "speed": 1
+      },
+      {
+        "bright": 1.18,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 35,
+        "decoderEnd": 93634,
+        "decoderStart": 93576,
+        "firstSourceFrame": 93583,
+        "frames": 35,
+        "i": 18,
+        "label": "Wide fortress interior from above",
+        "lastDisplay": 93617,
+        "outFrame": 871,
+        "source": 1559.7166666666667,
+        "speed": 1
+      },
+      {
+        "bright": 1.22,
+        "cx": 0.51,
+        "cy": 0.5,
+        "decoded": 69,
+        "decoderEnd": 100851,
+        "decoderStart": 100628,
+        "firstSourceFrame": 100767,
+        "frames": 69,
+        "i": 19,
+        "label": "Night close counterattack",
+        "lastDisplay": 100835,
+        "outFrame": 906,
+        "source": 1679.45,
+        "speed": 1
+      },
+      {
+        "bright": 1.22,
+        "cx": 0.52,
+        "cy": 0.5,
+        "decoded": 70,
+        "decoderEnd": 102652,
+        "decoderStart": 102374,
+        "firstSourceFrame": 102566,
+        "frames": 70,
+        "i": 20,
+        "label": "Close named opponent in night fight",
+        "lastDisplay": 102635,
+        "outFrame": 975,
+        "source": 1709.4333333333334,
+        "speed": 1
+      },
+      {
+        "bright": 1.2,
+        "cx": 0.53,
+        "cy": 0.5,
+        "decoded": 70,
+        "decoderEnd": 103250,
+        "decoderStart": 102990,
+        "firstSourceFrame": 103164,
+        "frames": 70,
+        "i": 21,
+        "label": "Green experience effects on battlefield",
+        "lastDisplay": 103233,
+        "outFrame": 1045,
+        "source": 1719.4,
+        "speed": 1
+      },
+      {
+        "bright": 1.25,
+        "cx": 0.51,
+        "cy": 0.5,
+        "decoded": 34,
+        "decoderEnd": 109832,
+        "decoderStart": 109678,
+        "firstSourceFrame": 109782,
+        "frames": 34,
+        "i": 22,
+        "label": "Third-person purple elytra flight",
+        "lastDisplay": 109815,
+        "outFrame": 1115,
+        "source": 1829.7,
+        "speed": 1
+      },
+      {
+        "bright": 1.05,
+        "cx": 0.5,
+        "cy": 0.5,
+        "decoded": 51,
+        "decoderEnd": 125141,
+        "decoderStart": 125000,
+        "firstSourceFrame": 125074,
+        "frames": 51,
+        "i": 23,
+        "label": "Aerial overview of battlefield",
+        "lastDisplay": 125124,
+        "outFrame": 1149,
+        "source": 2084.5666666666666,
+        "speed": 1
+      }
+    ],
+    "sha": "30b02ce7a7d50bafd2d4d459bfb13edf226669dac0c8b7cac5d722101b67f564"
+  },
+  "scope": "Original quick montage cut from authorized existing episode and owner-supplied song. Source title describes staged fictional gameplay; no outcome, kill, identity solely from armor, or multiple fight count claimed."
+}
