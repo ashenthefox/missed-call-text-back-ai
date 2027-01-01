@@ -1,0 +1,3 @@
+# Meowzzz timing correction — 2027-01-01, 21:06 ICT
+
+The owner's latest direction supersedes the earlier flexible timing interpretation. **One public Meowzzz Short per local day.** Queue additional finished work for later dates, normally 17:00 ICT (UTC+7), without asking routine permission. Never post another Short on the same local day just because it is complete. Keep existing Jan2–5 confirmed scheduled releases unchanged; next open date is Jan6. Two earlier public Jan1 releases were an acknowledged timing mistake, not precedent. Do not remove or alter already-public videos without explicit direction. Separate fast edits are not native E7 certification. Preserve Claude's Ashen assignment.
