@@ -1,0 +1,35 @@
+{
+  "schema": "MEOWZZZ_NATIVE_YARA_EARLIER_RESULT_V1",
+  "native_review_full": "PASS",
+  "actual_plan": "FAIL",
+  "actual_song": "YARA YARA FUNK.mp3",
+  "actual_bpm": 103.359375,
+  "drop_relative_s": 11.609977324262957,
+  "duration_s": 24,
+  "failed": [
+    {
+      "metric": "shots_per_second",
+      "actual": 1.08,
+      "min": 1.2
+    }
+  ],
+  "other_native_checks": {
+    "chorus_cuts_per_s": 1.55,
+    "distinct_moments": 22,
+    "max_uses": 2,
+    "overlap_seconds": 0.06,
+    "adjacent_same": 0,
+    "longest_build_s": 2.32,
+    "longest_chorus_s": 1.08,
+    "junk": 0,
+    "unframed": 0,
+    "outside": 0,
+    "large_character_chorus_pct": 72.22,
+    "clean_cutout_chorus_pct": 50,
+    "hues": 4,
+    "variants": 1000,
+    "concepts": 100
+  },
+  "next": "Separate native job with same source, exact three distinct owner-local songs, X-COOL punctuation-free local filename. Current job and evidence retained intact. New native source hash and full index/codes must be independently checked; no reuse based on filename alone.",
+  "release": "HOLD"
+}
