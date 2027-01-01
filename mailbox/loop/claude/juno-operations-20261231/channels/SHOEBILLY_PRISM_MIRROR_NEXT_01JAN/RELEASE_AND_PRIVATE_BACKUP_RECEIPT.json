@@ -1,0 +1,43 @@
+{
+  "date": "2027-01-01",
+  "channel": "ShoeBilly",
+  "title": "Your Rearview Mirror Has TWO Reflections! 🚗",
+  "schedule": "2027-01-06T00:30:00+07:00",
+  "master": {
+    "name": "SHOEBILLY_PRISM_MIRROR_FINAL_REFRAMED.mp4",
+    "bytes": 10012658,
+    "sha256": "59381ed89650f3a1cb83c2d2e4624b627d311d533f91a19da29e70b3010d8abc",
+    "duration_s": 13.5,
+    "dimensions": "1080x1920",
+    "fps": 60,
+    "frames": 810,
+    "native_images": 805,
+    "technical_gates": "9/9",
+    "black": 0,
+    "freeze": 0,
+    "mean_luma": 102.1197,
+    "lufs": -16,
+    "true_peak_db": -1.9,
+    "blind_asr": "42/42 both",
+    "manual_anchors": 15
+  },
+  "safe_reference_commit": "425aab4ceb30aae5732266d5812cf96642c8bf75",
+  "private_proof": {
+    "filename": "SHOEBILLY_PRISM_MIRROR_FINAL_PRIVATE_QA_PROOF.zip",
+    "bytes": 3718455,
+    "sha256": "9dc059686cb1d142b4b79e34150657fb25651b90dc8e1a2a5cbe6560ac720613",
+    "members": 70,
+    "pc_disk_reread_verified": true
+  },
+  "pc_master_disk_reread_verified": true,
+  "studio": {
+    "upload_complete": true,
+    "copyright": "No issues found",
+    "processing": "finished",
+    "confirmation": "Video scheduled; 6 January 2027 at 00:30; exact local timezone confirmed",
+    "row": "Scheduled 6 Jan 2027 no notices"
+  },
+  "queue": "Five consecutive days Jan2–6 00:30 ICT.",
+  "next": "Seatbelt inertia original animation; no duplicate or premature release.",
+  "privacy": "Unreleased video ID and raw media excluded."
+}
