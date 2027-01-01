@@ -1,0 +1,49 @@
+{
+  "schema": "JUNO_SHOEBILLY_NEXT_CONCEPT_V1",
+  "topic": "click pen push-turn-latch mechanism (not pen-cap safety vent)",
+  "dedupe": {
+    "source": "complete 45-Short semantic inventory plus new tape/stapler",
+    "existingRelated": "pen-cap vent unrelated mechanism; no click pen latch topic in known inventory",
+    "releaseGate": "repeat live full title/current queue check before publishing; do not reuse old footage"
+  },
+  "title": "Why Does a Pen Click In AND Out? 🖊️",
+  "script": "MY PEN WON'T STAY OUT! Every click pushes the same button. Inside, angled teeth turn a tiny cam. On the first click, it catches a stop and holds the tip out. Click again, it turns into an open groove, and the spring pulls the tip back.",
+  "sources": [
+    {
+      "url": "https://patents.google.com/patent/US3288115A/en",
+      "claim": "Push plunger rotates a ratchet that engages and disengages internal teeth in a retractable design."
+    },
+    {
+      "url": "https://patents.google.com/patent/US5997204A/en",
+      "claim": "Successive axial button presses rotate ring and alternate engagement with groove; spring returns reservoir when released."
+    },
+    {
+      "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4205992NWA1/document.pdf#page=4",
+      "claim": "Retractable writing unit actuated by click member through rotation cam and coil spring."
+    }
+  ],
+  "storyboard": [
+    {
+      "beat": 1,
+      "action": "Unbranded upright pen tip pops out and snaps back in; character alarm, macro tip in first two seconds."
+    },
+    {
+      "beat": 2,
+      "action": "Transparent barrel cutaway, pushbutton axial travel is different from tiny ribbed cam rotation; visible coil spring."
+    },
+    {
+      "beat": 3,
+      "action": "First push lifts latch past guide; angled tooth contact rotates rotor, release seats lugs onto stops, tip remains extended."
+    },
+    {
+      "beat": 4,
+      "action": "Second equal push clears stops; rotor indexes to open slots; released spring returns cartridge while cam stays guided."
+    },
+    {
+      "beat": 5,
+      "action": "Side-by-side final indexed states, same button stroke, alternate OUT/IN. Original unbranded schematic; not exact patented product geometry."
+    }
+  ],
+  "mechanicalGate": "Make original abstract geometry with fingers/tabs, stops and full clear slots. Model lugs never interpenetrate stator; lock contact and open-slot travel verified at both phases, springs compress/extend visibly. Exact step angle illustrative or omitted, never claim universal every pen design; independent native sweep, physical clearance, final speech/caption QC required.",
+  "status": "source-linked next candidate, not rendered; no spending or publication."
+}
