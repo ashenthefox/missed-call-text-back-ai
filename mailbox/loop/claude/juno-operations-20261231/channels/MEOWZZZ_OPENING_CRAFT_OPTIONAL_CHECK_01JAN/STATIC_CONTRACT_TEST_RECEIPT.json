@@ -1,0 +1,13 @@
+{
+  "scope": "FUTURE_CRAFT_CONTRACT_STATIC_TEST_ONLY",
+  "actualPythonRuntime": "3.12.16",
+  "actualRun": "in-memory exact module + test body via Python -B; no protected writes",
+  "tests": 24,
+  "exitCode": 0,
+  "output": "test_30fps_source_held (__main__.HookContractTests.test_30fps_source_held) ... ok\ntest_armor_not_identity (__main__.HookContractTests.test_armor_not_identity) ... ok\ntest_clipped_subject (__main__.HookContractTests.test_clipped_subject) ... ok\ntest_context_only_at_one_second (__main__.HookContractTests.test_context_only_at_one_second) ... ok\ntest_delayed_named_hero (__main__.HookContractTests.test_delayed_named_hero) ... ok\ntest_delayed_subject (__main__.HookContractTests.test_delayed_subject) ... ok\ntest_delayed_title_promise (__main__.HookContractTests.test_delayed_title_promise) ... ok\ntest_duplicate_cell (__main__.HookContractTests.test_duplicate_cell) ... ok\ntest_environment_first_positive (__main__.HookContractTests.test_environment_first_positive) ... ok\ntest_environment_first_rationale_required (__main__.HookContractTests.test_environment_first_rationale_required) ... ok\ntest_existing_schedule_not_requalified (__main__.HookContractTests.test_existing_schedule_not_requalified) ... ok\ntest_hash_mismatch (__main__.HookContractTests.test_hash_mismatch) ... ok\ntest_human_observation_missing (__main__.HookContractTests.test_human_observation_missing) ... ok\ntest_malformed_no_crash (__main__.HookContractTests.test_malformed_no_crash) ... ok\ntest_missing_core_cell (__main__.HookContractTests.test_missing_core_cell) ... ok\ntest_named_tag_unreadable (__main__.HookContractTests.test_named_tag_unreadable) ... ok\ntest_no_fake_exemption (__main__.HookContractTests.test_no_fake_exemption) ... ok\ntest_no_human_pass (__main__.HookContractTests.test_no_human_pass) ... ok\ntest_obscured_name (__main__.HookContractTests.test_obscured_name) ... ok\ntest_short_decode_held (__main__.HookContractTests.test_short_decode_held) ... ok\ntest_source_identity_no_evidence (__main__.HookContractTests.test_source_identity_no_evidence) ... ok\ntest_stale_overlay (__main__.HookContractTests.test_stale_overlay) ... ok\ntest_synthetic_positive_no_release (__main__.HookContractTests.test_synthetic_positive_no_release) ... ok\ntest_wrong_pts (__main__.HookContractTests.test_wrong_pts) ... ok\n\n----------------------------------------------------------------------\nRan 24 tests in 0.005s\n\nOK\n",
+  "boundedGenericJSCompiled": true,
+  "actualNineFileAudit": 9,
+  "actualNewSourceHookRuntime": false,
+  "nativeE7": false,
+  "publication": false
+}

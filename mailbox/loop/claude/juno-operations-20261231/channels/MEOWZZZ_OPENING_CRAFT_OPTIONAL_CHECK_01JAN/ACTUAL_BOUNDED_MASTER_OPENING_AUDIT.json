@@ -1,0 +1,605 @@
+{
+  "scope": "SOURCE_SAFE_LOCAL_MASTER_OPENING_CRAFT_AUDIT_ONLY",
+  "actualExactMasters": 9,
+  "actualFirstFramesDecoded": 1089,
+  "actualPNTS": "Contiguous actual 60fps AVC output PTS verified for frame0–120 per master, exact local SHA matched prior production receipt",
+  "physicalContactSamplesPerMaster": [
+    0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1,
+    1.5,
+    2
+  ],
+  "actualPhysicalContactCellsReviewed": 72,
+  "audioPlayed": false,
+  "rerender": false,
+  "uploadOrScheduleModification": false,
+  "retentionAnalysisOrPrivateAnalyticsIncluded": false,
+  "metricsScope": "32x32 active-square mean luma frame difference is a technical scalar, not motion semantic recognition, retention, causality or success metric. Earliest observed sample is a bound, not exact continuous onset.",
+  "observations": [
+    {
+      "tag": "Spoke chaos",
+      "date": "Jan1 public",
+      "file": "MEOWZZZ_SPOKE_SERVER_CHAOS_01JAN_BROWSER.mp4",
+      "sha": "8f139deffe358905617429670f7b892a3cc00e227b774c4f7884a6e0f1fa5446",
+      "id": "FBMp6rtbA3g",
+      "source": "09kYLH4QQ24",
+      "title": "Spoke Turned Unstable SMP Into Chaos 💀",
+      "header": "SPOKE'S SERVER CHAOS",
+      "firstRecognizableSubjectSample": 0,
+      "subject": "Burning settlement/chaos, not confirmed Spoke",
+      "firstNamedHeroSample": null,
+      "firstPromiseCueSample": 0,
+      "firstActionContextSample": 0,
+      "readability": "Legible white title; small moving figures, flames and large camera movement compete. No named Spoke visible in reviewed 0–2s.",
+      "action": "Immediate fast camera shift/flame combat; audience cannot necessarily parse cause or named hero.",
+      "future": "Open on actual named Spoke with chaos behind him, or single unmistakable action that visibly changes scene; cut to town scale on first measured beat. Avoid claiming he caused all onscreen chaos unless episode evidence establishes it.",
+      "technical": {
+        "bytes": 45903430,
+        "exact": true,
+        "file": "MEOWZZZ_SPOKE_SERVER_CHAOS_01JAN_BROWSER.mp4",
+        "firstFrameLuma": 97.3037109375,
+        "firstHalfSecondMeanLumaDelta": 16.382747395833334,
+        "firstTwoSecondsMeanLumaDelta": 12.555550130208333,
+        "frames": 121,
+        "keyframeIndices": [
+          0,
+          60,
+          120
+        ],
+        "nearStaticTransitionsFirstHalf": 0,
+        "sampled": [
+          0,
+          6,
+          15,
+          30,
+          45,
+          60,
+          90,
+          120
+        ],
+        "scope": "grid delta only, not semantic motion or retention",
+        "sha": "8f139deffe358905617429670f7b892a3cc00e227b774c4f7884a6e0f1fa5446"
+      },
+      "sourceOpeningWindows": [
+        {
+          "source": 825.5,
+          "frames": 60,
+          "speed": 1,
+          "outFrame": 0,
+          "label": "Town on fire"
+        },
+        {
+          "source": 1775.15,
+          "frames": 60,
+          "speed": 1,
+          "outFrame": 60,
+          "label": "City scale"
+        },
+        {
+          "source": 1623.5,
+          "frames": 72,
+          "speed": 1,
+          "outFrame": 120,
+          "label": "Gathering"
+        }
+      ]
+    },
+    {
+      "tag": "Paragon",
+      "date": "Jan1 public",
+      "file": "PARAGON-PERFECT-PRISON-YARA-FAST-PRIVATE.mp4",
+      "id": "P53zTbxW-Z4",
+      "source": "CNzhqZu3DIs",
+      "title": "Parrot vs. the PERFECT Minecraft Prison 💀",
+      "sha": "147e01801afc2269b538bfad2c6538eef9b1316f25c2204ffff608f0b0d91269",
+      "header": "THE PERFECT PRISON",
+      "firstRecognizableSubjectSample": 0,
+      "subject": "Lava prison architecture; intentional environment-first",
+      "firstNamedHeroSample": 1.5,
+      "firstPromiseCueSample": 0,
+      "firstActionContextSample": 0,
+      "readability": "Title clean, high orange/black contrast, tower isolated; same composition first 1s. Parrot name appears at sampled1.5s.",
+      "action": "Environment conveys peril, but no visible player escape attempt or active conflict in first1s.",
+      "future": "For a protagonist-vs-place title, name/subject plus prison hazard in opening0–.5; use actual Parrot on platform/lava peril before wide establishing reveal, or explicitly make environment-first hook and show geometry changing with scale/route. Do not invent escape outcome.",
+      "technical": {
+        "bytes": 37745364,
+        "exact": true,
+        "file": "PARAGON-PERFECT-PRISON-YARA-FAST-PRIVATE.mp4",
+        "firstFrameLuma": 73.1455078125,
+        "firstHalfSecondMeanLumaDelta": 2.2911783854166665,
+        "firstTwoSecondsMeanLumaDelta": 4.044889322916666,
+        "frames": 121,
+        "keyframeIndices": [
+          0,
+          70,
+          104
+        ],
+        "nearStaticTransitionsFirstHalf": 0,
+        "sampled": [
+          0,
+          6,
+          15,
+          30,
+          45,
+          60,
+          90,
+          120
+        ],
+        "scope": "grid delta only, not semantic motion or retention",
+        "sha": "147e01801afc2269b538bfad2c6538eef9b1316f25c2204ffff608f0b0d91269"
+      },
+      "sourceOpeningWindows": [
+        {
+          "source": 3,
+          "frames": 70,
+          "speed": 1,
+          "outFrame": 0,
+          "label": "Lava prison scale"
+        },
+        {
+          "source": 73.4,
+          "frames": 34,
+          "speed": 1,
+          "outFrame": 70,
+          "label": "Named ParrotX2 prison platform"
+        },
+        {
+          "source": 124.4,
+          "frames": 35,
+          "speed": 1,
+          "outFrame": 104,
+          "label": "Obsidian platform edge"
+        }
+      ]
+    },
+    {
+      "tag": "Null army",
+      "date": "Jan2",
+      "file": "NULL-ARMY-ELECTROSOULS-FULL-FINAL.mp4",
+      "sha": "eb59141592cde67628051fe1fb0c376a126400b41585de73e6200f0499757119",
+      "id": "rappPdWigjw",
+      "source": "IOS7FKtiyxE",
+      "title": "The NULL Army Is TERRIFYING 💀",
+      "header": "THE NULL ARMY",
+      "firstRecognizableSubjectSample": 0,
+      "subject": "Mass purple armor formation",
+      "firstNamedHeroSample": null,
+      "firstPromiseCueSample": 0,
+      "firstActionContextSample": 0,
+      "readability": "Header readable; group occupies active square. Individual tags small, not needed for group title.",
+      "action": "Mostly formation hold through1.5; next wide scale at sampled2.0; first source shot1.883s. Threat/terrifying is title tone, not shown outcome.",
+      "future": "Lead with unmistakable army scale or real advance/formation change before first0.5, then closer mask or named leader on first measured cut. Keep group focus, no arbitrary kill count.",
+      "technical": {
+        "bytes": 38188704,
+        "exact": true,
+        "file": "NULL-ARMY-ELECTROSOULS-FULL-FINAL.mp4",
+        "firstFrameLuma": 122.43359375,
+        "firstHalfSecondMeanLumaDelta": 3.3448893229166665,
+        "firstTwoSecondsMeanLumaDelta": 3.379256184895833,
+        "frames": 121,
+        "keyframeIndices": [
+          0,
+          113
+        ],
+        "nearStaticTransitionsFirstHalf": 0,
+        "sampled": [
+          0,
+          6,
+          15,
+          30,
+          45,
+          60,
+          90,
+          120
+        ],
+        "scope": "grid delta only, not semantic motion or retention",
+        "sha": "eb59141592cde67628051fe1fb0c376a126400b41585de73e6200f0499757119"
+      },
+      "sourceOpeningWindows": [
+        {
+          "source": 2769,
+          "frames": 113,
+          "speed": 0.94,
+          "outFrame": 0,
+          "label": "Formation"
+        },
+        {
+          "source": 3208.95,
+          "frames": 112,
+          "speed": 0.94,
+          "outFrame": 113,
+          "label": "Scale"
+        }
+      ]
+    },
+    {
+      "tag": "Flame army",
+      "date": "Jan3",
+      "file": "FLAME-ARMY-10000-XCOOL-FAST-PRIVATE.mp4",
+      "id": "Rj5P2k18Qdw",
+      "source": "3Uhv1tJo7gc",
+      "title": "FlameFrags Joined a 10,000-Player Army 💀",
+      "sha": "c100fa7faf0b8aec155fc90f4e1c24367767a8c13a4e1682b02720d6a5b877f0",
+      "header": "10,000 PLAYER ARMY",
+      "firstRecognizableSubjectSample": 0,
+      "subject": "Named FlameFrags full armor portrait",
+      "firstNamedHeroSample": 0,
+      "firstPromiseCueSample": 2,
+      "firstActionContextSample": 2,
+      "readability": "Flame tag and title readable. Standing portrait same scene first1.5; distinct army wide at2 (cut1.85).",
+      "action": "Very little narrative action before army appears; number from creator premise not independently countable on screen.",
+      "future": "Open with actual named Flame advancing among the army or split heroic named foreground plus army in same shot; if not possible, wide army then rapid named close before1s. No textual number count claim beyond creator premise.",
+      "technical": {
+        "bytes": 38802656,
+        "exact": true,
+        "file": "FLAME-ARMY-10000-XCOOL-FAST-PRIVATE.mp4",
+        "firstFrameLuma": 148.6611328125,
+        "firstHalfSecondMeanLumaDelta": 1.72646484375,
+        "firstTwoSecondsMeanLumaDelta": 2.952530924479167,
+        "frames": 121,
+        "keyframeIndices": [
+          0,
+          111
+        ],
+        "nearStaticTransitionsFirstHalf": 0,
+        "sampled": [
+          0,
+          6,
+          15,
+          30,
+          45,
+          60,
+          90,
+          120
+        ],
+        "scope": "grid delta only, not semantic motion or retention",
+        "sha": "c100fa7faf0b8aec155fc90f4e1c24367767a8c13a4e1682b02720d6a5b877f0"
+      },
+      "sourceOpeningWindows": [
+        {
+          "source": 143.2,
+          "frames": 111,
+          "speed": 1,
+          "outFrame": 0,
+          "label": "FlameFrags full named portrait"
+        },
+        {
+          "source": 2570.1,
+          "frames": 112,
+          "speed": 1,
+          "outFrame": 111,
+          "label": "Army march"
+        }
+      ]
+    },
+    {
+      "tag": "Wemmbu identity",
+      "date": "Jan4",
+      "file": "WEMMBU-STOLEN-IDENTITY-NOBATIDAO-FAST-PRIVATE.mp4",
+      "id": "UDZfQpkY9L8",
+      "source": "8cUugaivbew",
+      "title": "Someone Stole Wemmbu’s Identity 💀",
+      "sha": "1b24a90f67d9c6c99bcbda1325ae8ff2731b4a1ee6b6cba6d54e86a27ca98db5",
+      "header": "STOLEN IDENTITY",
+      "firstRecognizableSubjectSample": 0,
+      "subject": "Two visually similar purple avatars, source premise",
+      "firstNamedHeroSample": null,
+      "firstPromiseCueSample": 0,
+      "firstActionContextSample": 0.1,
+      "readability": "Title legible, duplicate avatar silhouette clear at0; white blast increasingly occludes characters .1–.75. Tags not legible at phone scale.",
+      "action": "Immediate visual contradiction and blast, then purple POV/other avatar after1.4s; actual identity premise suggested, not individual verification from armor.",
+      "future": "Keep two purple silhouettes simultaneously recognizable; place largest blast after first clear contrast or cut before it obscures both. Show a real readable name/identity clue soon, use source-specific proof not skin inference.",
+      "technical": {
+        "bytes": 39105474,
+        "exact": true,
+        "file": "WEMMBU-STOLEN-IDENTITY-NOBATIDAO-FAST-PRIVATE.mp4",
+        "firstFrameLuma": 100.2470703125,
+        "firstHalfSecondMeanLumaDelta": 12.50673828125,
+        "firstTwoSecondsMeanLumaDelta": 8.705428059895834,
+        "frames": 121,
+        "keyframeIndices": [
+          0,
+          84
+        ],
+        "nearStaticTransitionsFirstHalf": 0,
+        "sampled": [
+          0,
+          6,
+          15,
+          30,
+          45,
+          60,
+          90,
+          120
+        ],
+        "scope": "grid delta only, not semantic motion or retention",
+        "sha": "1b24a90f67d9c6c99bcbda1325ae8ff2731b4a1ee6b6cba6d54e86a27ca98db5"
+      },
+      "sourceOpeningWindows": [
+        {
+          "source": 11.4,
+          "frames": 84,
+          "speed": 1,
+          "outFrame": 0,
+          "label": "Two purple avatars and blast"
+        },
+        {
+          "source": 3.2,
+          "frames": 41,
+          "speed": 1,
+          "outFrame": 84,
+          "label": "Named Wemmbu opposite purple POV"
+        }
+      ]
+    },
+    {
+      "tag": "Parrot bounty",
+      "date": "Jan5",
+      "file": "PARROT-BOUNTY-HUNTERS-XCOOL-FAST-PRIVATE.mp4",
+      "sha": "c1a22c4af181a24f5b6b46ea9e31946bad109aaf641d10bafe8dfad839e43a68",
+      "id": "n1nzWXRDUMU",
+      "source": "4JyJCTNUEAc",
+      "title": "Parrot’s Own Team Started Hunting Him 💀",
+      "header": "HUNTED BY HIS TEAM",
+      "firstRecognizableSubjectSample": 0,
+      "subject": "Named ParrotX2 standing in base",
+      "firstNamedHeroSample": 0,
+      "firstPromiseCueSample": 2,
+      "firstActionContextSample": 1,
+      "readability": "Title and Parrot tag legible, static pose through .75; armored visitors at1, glass group at2. Actual hostility not established solely by those two samples.",
+      "action": "Team/context arrives after opening portrait, so meaningful pursuit promise delayed.",
+      "future": "Lead with actual Parrot under pursuit, named attackers and a readable moving confrontation or glass setup with clear threat. Use early named portrait as second beat (not entire opening), correct title to actual relationship evidence if uncertain.",
+      "technical": {
+        "bytes": 38897468,
+        "exact": true,
+        "file": "PARROT-BOUNTY-HUNTERS-XCOOL-FAST-PRIVATE.mp4",
+        "firstFrameLuma": 135.185546875,
+        "firstHalfSecondMeanLumaDelta": 0.9391276041666666,
+        "firstTwoSecondsMeanLumaDelta": 3.3366292317708335,
+        "frames": 121,
+        "keyframeIndices": [
+          0,
+          56,
+          111
+        ],
+        "nearStaticTransitionsFirstHalf": 0,
+        "sampled": [
+          0,
+          6,
+          15,
+          30,
+          45,
+          60,
+          90,
+          120
+        ],
+        "scope": "grid delta only, not semantic motion or retention",
+        "sha": "c1a22c4af181a24f5b6b46ea9e31946bad109aaf641d10bafe8dfad839e43a68"
+      },
+      "sourceOpeningWindows": [
+        {
+          "source": 12.05,
+          "frames": 56,
+          "speed": 1,
+          "outFrame": 0,
+          "label": "Named ParrotX2 in base"
+        },
+        {
+          "source": 29.5,
+          "frames": 55,
+          "speed": 1,
+          "outFrame": 56,
+          "label": "Named armored visitors"
+        },
+        {
+          "source": 49.5,
+          "frames": 56,
+          "speed": 1,
+          "outFrame": 111,
+          "label": "Hunters outside glass"
+        }
+      ]
+    },
+    {
+      "tag": "Wemmbu fought back",
+      "date": "Jan6",
+      "file": "WEMMBU-FOUGHT-BACK-YARA-FAST-PRIVATE.mp4",
+      "sha": "30b02ce7a7d50bafd2d4d459bfb13edf226669dac0c8b7cac5d722101b67f564",
+      "id": "8x9HcWM05Yc",
+      "source": "u2CxccaHBhM",
+      "title": "Wemmbu Fought Back Against Unstable SMP 💀",
+      "header": "WEMMBU FOUGHT BACK",
+      "firstRecognizableSubjectSample": 0,
+      "subject": "Green-trim armored fighter shield, identity unverified in shot",
+      "firstNamedHeroSample": null,
+      "firstPromiseCueSample": 2,
+      "firstActionContextSample": 2,
+      "readability": "Header legible but dark black-background fighter is not confirmed Wemmbu and name absent. Fighter turns; diamond avatar at1.5; battle flame at2.",
+      "action": "Counterattack promise not clear in the initial unidentified pose.",
+      "future": "Begin actual source-confirmed Wemmbu POV/named hero facing opponent with visible attack motion by0.5; cut to response. Do not title an unrelated enemy portrait as protagonist recognition.",
+      "technical": {
+        "bytes": 39258164,
+        "exact": true,
+        "file": "WEMMBU-FOUGHT-BACK-YARA-FAST-PRIVATE.mp4",
+        "firstFrameLuma": 30.9970703125,
+        "firstHalfSecondMeanLumaDelta": 2.1398111979166665,
+        "firstTwoSecondsMeanLumaDelta": 7.022705078125,
+        "frames": 121,
+        "keyframeIndices": [
+          0,
+          70,
+          104
+        ],
+        "nearStaticTransitionsFirstHalf": 0,
+        "sampled": [
+          0,
+          6,
+          15,
+          30,
+          45,
+          60,
+          90,
+          120
+        ],
+        "scope": "grid delta only, not semantic motion or retention",
+        "sha": "30b02ce7a7d50bafd2d4d459bfb13edf226669dac0c8b7cac5d722101b67f564"
+      },
+      "sourceOpeningWindows": [
+        {
+          "source": 95.43333333333334,
+          "frames": 70,
+          "speed": 1,
+          "outFrame": 0,
+          "label": "Armored fighter front and shield"
+        },
+        {
+          "source": 14.733333333333333,
+          "frames": 34,
+          "speed": 1,
+          "outFrame": 70,
+          "label": "Diamond fighters on path"
+        },
+        {
+          "source": 24.733333333333334,
+          "frames": 35,
+          "speed": 1,
+          "outFrame": 104,
+          "label": "Burning opponent and close combat"
+        }
+      ]
+    },
+    {
+      "tag": "Wemmbu undercover",
+      "date": "Jan7",
+      "file": "WEMMBU-WENT-UNDERCOVER-NOBATIDAO-FAST-PRIVATE.mp4",
+      "sha": "df229ca2128e45f54c9f42c9b86f15d0442041d41e268d4a83e57656c6531205",
+      "id": "v6SFpe5ytU0",
+      "source": "j1cyBXZhqTs",
+      "title": "Wemmbu Went Undercover 💀",
+      "header": "WEMMBU WENT UNDERCOVER",
+      "firstRecognizableSubjectSample": 0.5,
+      "subject": "Purple crowned character fully visible by.5; partial at.25",
+      "firstNamedHeroSample": null,
+      "firstPromiseCueSample": null,
+      "firstActionContextSample": 0.5,
+      "readability": "Title legible, first0/.1 largely landscape/tree, character enters from right at.25; clear by.5. Second purple back on rubble at1.5. No disguise evidence in reviewed 0–2.",
+      "action": "Entry character motion meaningful but actual undercover contrast appears later in full edit.",
+      "future": "Trim into actual clear protagonist pose or show source-proven disguise immediately alongside prior purple identity. Keep both identity states in first two beat cuts; never infer disguise solely from armor unless creator scene establishes.",
+      "technical": {
+        "bytes": 38100695,
+        "exact": true,
+        "file": "WEMMBU-WENT-UNDERCOVER-NOBATIDAO-FAST-PRIVATE.mp4",
+        "firstFrameLuma": 122.1279296875,
+        "firstHalfSecondMeanLumaDelta": 2.9357421875,
+        "firstTwoSecondsMeanLumaDelta": 2.959375,
+        "frames": 121,
+        "keyframeIndices": [
+          0,
+          84
+        ],
+        "nearStaticTransitionsFirstHalf": 0,
+        "sampled": [
+          0,
+          6,
+          15,
+          30,
+          45,
+          60,
+          90,
+          120
+        ],
+        "scope": "grid delta only, not semantic motion or retention",
+        "sha": "df229ca2128e45f54c9f42c9b86f15d0442041d41e268d4a83e57656c6531205"
+      },
+      "sourceOpeningWindows": [
+        {
+          "source": 4.3,
+          "frames": 84,
+          "speed": 1,
+          "outFrame": 0,
+          "label": "Purple protagonist near tree"
+        },
+        {
+          "source": 14.666666666666666,
+          "frames": 41,
+          "speed": 1,
+          "outFrame": 84,
+          "label": "Purple avatar on ruined terrain"
+        }
+      ]
+    },
+    {
+      "tag": "Spoke empire",
+      "date": "Jan8",
+      "file": "SPOKE-BUILT-AN-EMPIRE-XCOOL-FAST-PRIVATE.mp4",
+      "sha": "cff135cc4805f4457a8375f2183bd203cd0314aef6dfae0985972cca6621edbb",
+      "id": "6oRMQoCh1F4",
+      "source": "IOS7FKtiyxE",
+      "title": "Spoke Built an Entire Empire 💀",
+      "header": "SPOKE BUILT AN EMPIRE",
+      "firstRecognizableSubjectSample": 0,
+      "subject": "Named SpokeIsHere against directly visible city",
+      "firstNamedHeroSample": 0,
+      "firstPromiseCueSample": 0,
+      "firstActionContextSample": 0,
+      "readability": "Name and title readable simultaneously, city directly visible, dark purple/gold detail; 1s architectural wide. At2 header fading over new tag.",
+      "action": "Purposeful city-scale context, not fighting; title promise instantly pictured. First shot0.93s then cathedral scale.",
+      "future": "Preserve hero+environment composition, brighten only enough for phone detail and end/fade header before next relevant name. Use distinct actual architecture reveal, not generic army shot.",
+      "technical": {
+        "bytes": 38997349,
+        "exact": true,
+        "file": "SPOKE-BUILT-AN-EMPIRE-XCOOL-FAST-PRIVATE.mp4",
+        "firstFrameLuma": 71.2744140625,
+        "firstHalfSecondMeanLumaDelta": 2.2072265625,
+        "firstTwoSecondsMeanLumaDelta": 4.597835286458333,
+        "frames": 121,
+        "keyframeIndices": [
+          0,
+          56,
+          111
+        ],
+        "nearStaticTransitionsFirstHalf": 0,
+        "sampled": [
+          0,
+          6,
+          15,
+          30,
+          45,
+          60,
+          90,
+          120
+        ],
+        "scope": "grid delta only, not semantic motion or retention",
+        "sha": "cff135cc4805f4457a8375f2183bd203cd0314aef6dfae0985972cca6621edbb"
+      },
+      "sourceOpeningWindows": [
+        {
+          "source": 7.533333333333333,
+          "frames": 56,
+          "speed": 1,
+          "outFrame": 0,
+          "label": "Named Spoke overlooking city"
+        },
+        {
+          "source": 9.55,
+          "frames": 55,
+          "speed": 1,
+          "outFrame": 56,
+          "label": "Cathedral and planned city wide"
+        },
+        {
+          "source": 24.533333333333335,
+          "frames": 56,
+          "speed": 1,
+          "outFrame": 111,
+          "label": "Named Ashswagg on luminous platform"
+        }
+      ]
+    }
+  ],
+  "prospectiveGate": "Only future new private edit; current nine outputs observed not retroactively failed, changed or republished. Actual human review plus source truth required."
+}
