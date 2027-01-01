@@ -1,0 +1,46 @@
+{
+  "status": "encoded_and_technically_verified_but_not_saved_before_owner_restart",
+  "source": {
+    "name": "Spoke-Manipulated1000-09kYLH4QQ24.mp4",
+    "bytes": 1880545019,
+    "width": 1920,
+    "height": 1080,
+    "displayFrames": 169443,
+    "sourceFps": 60
+  },
+  "localAudio": {
+    "name": "NO BATIDAO.mp3",
+    "bytes": 4696044,
+    "sourceDuration": 268.60841666666664,
+    "start": 36.6,
+    "end": 56.6,
+    "dropOutput": 9,
+    "capturedAacBytes": 488385
+  },
+  "edit": {
+    "frames": 1200,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "shots": 26,
+    "sourceOverlapFrames": 0,
+    "dropFrame": 540
+  },
+  "output": {
+    "bytes": 45903327,
+    "sha256": "aa3755d72e09d273f5cf7dc00e7f925a80410b23af8c75847fd8641e09a126a1",
+    "decoded": 1200,
+    "black": 0,
+    "longestDownscaleDuplicateRun": 0,
+    "audio": {
+      "channels": 2,
+      "duration": 19.989,
+      "sampleRate": 48000,
+      "rmsDb": -12.304237059268477,
+      "peakDb": -5.415673441686517,
+      "nonzeroRatio": 0.9976372421498491
+    }
+  },
+  "visualReview": "actual rendered 6fps page 0 (frames 0-290) visually inspected; other pages not visually inspected due Chrome disconnect. Not E7 certified. No publication and no durable MP4 save verified.",
+  "ownerRestart": "user explicitly said wait while restarting computer; leave PC alone until connection returns"
+}
