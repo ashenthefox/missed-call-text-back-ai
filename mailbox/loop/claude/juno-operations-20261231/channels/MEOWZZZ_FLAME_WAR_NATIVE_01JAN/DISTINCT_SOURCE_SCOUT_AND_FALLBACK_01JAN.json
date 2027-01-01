@@ -1,0 +1,174 @@
+{
+  "schema": "independent-local-source-scout-v1",
+  "status": "HOLD_NATIVE_E7; fallback research only",
+  "prior_native_hold_commit": "36b4f5574392596384e05b6ca5b15d12acef2a00",
+  "same_source": {
+    "sheets": [
+      "0072",
+      "0074",
+      "0078"
+    ],
+    "paused_decoded_samples": 27,
+    "unique": 26,
+    "actual_new_clean_hero_ranges": 0,
+    "reason": [
+      "2276.45–2277.25 head clipped in airborne middle",
+      "2340–2340.60 head clipped; initially tiny",
+      "2293.65–2295.25 shield, particle and edge occlusion",
+      "2300–2300.60 subject exits frame",
+      "2482.55–2483.15 clipped then tiny pig/fire clutter"
+    ],
+    "unchanged_plan": true
+  },
+  "distinct_sources": [
+    {
+      "id": "8cUugaivbew",
+      "bytes": 1629277130,
+      "duration": 3124.477098,
+      "positions": 24,
+      "readout": "Theobald named at 2400/2550/2700 but one arena encounter; predominantly POV."
+    },
+    {
+      "id": "u2CxccaHBhM",
+      "bytes": 1465858563,
+      "duration": 2098.433741,
+      "positions": 24,
+      "readout": "No clear named protagonist across sparse samples; POV/dark/inventory."
+    },
+    {
+      "id": "4JyJCTNUEAc",
+      "bytes": 1444986722,
+      "duration": 2570.750839,
+      "positions": 27,
+      "readout": "Parrot named at 12 and 400 but mostly POV, no strong multiple hero fights."
+    },
+    {
+      "id": "3Uhv1tJo7gc",
+      "bytes": 1930827217,
+      "duration": 3325.352925,
+      "positions": 60,
+      "readout": "Named clean front at143–145.7, close shield portrait at506–508.3; multiple actual fight settings and army scale. Sparse verification plus prior owner-local dense timing notes; not full native E7."
+    }
+  ],
+  "candidate": {
+    "id": "3Uhv1tJo7gc",
+    "working_title": "FlameFrags Against the Army",
+    "nominal_fps": 60,
+    "nominal_frames": 1180,
+    "duration_sec": 19.666666666666668,
+    "unique_nominal_moments": 15,
+    "shots_per_sec": 0.7627118644067796,
+    "scope": "montage rather than contiguous chronology; no actual outcome or player count claim, duplicate against prior public edit unresolved; no render, beat verification, rights clearance or publication",
+    "edl": [
+      {
+        "out_frame_start": 0,
+        "out_frame_end": 162,
+        "source_in": 143,
+        "source_out": 145.7,
+        "description": "named full hero forward, no HUD"
+      },
+      {
+        "out_frame_start": 162,
+        "out_frame_end": 300,
+        "source_in": 2570,
+        "source_out": 2572.3,
+        "description": "army marching front"
+      },
+      {
+        "out_frame_start": 300,
+        "out_frame_end": 432,
+        "source_in": 1409,
+        "source_out": 1411.2,
+        "description": "daylight palace volleys"
+      },
+      {
+        "out_frame_start": 432,
+        "out_frame_end": 515,
+        "source_in": 1399.8,
+        "source_out": 1401.1833333333334,
+        "description": "named standoff, rear/side hero"
+      },
+      {
+        "out_frame_start": 515,
+        "out_frame_end": 653,
+        "source_in": 506,
+        "source_out": 508.3,
+        "description": "close named Flame shield portrait"
+      },
+      {
+        "out_frame_start": 653,
+        "out_frame_end": 709,
+        "source_in": 469,
+        "source_out": 469.93333333333334,
+        "description": "reality8 crater contact"
+      },
+      {
+        "out_frame_start": 709,
+        "out_frame_end": 736,
+        "source_in": 439.8,
+        "source_out": 440.25,
+        "description": "group strike"
+      },
+      {
+        "out_frame_start": 736,
+        "out_frame_end": 791,
+        "source_in": 1149.8,
+        "source_out": 1150.7166666666667,
+        "description": "Wemmbu shield/cobweb encounter"
+      },
+      {
+        "out_frame_start": 791,
+        "out_frame_end": 847,
+        "source_in": 1759,
+        "source_out": 1759.9333333333334,
+        "description": "roof airborne/blast"
+      },
+      {
+        "out_frame_start": 847,
+        "out_frame_end": 876,
+        "source_in": 1840,
+        "source_out": 1840.4833333333333,
+        "description": "yungyx daylight hit"
+      },
+      {
+        "out_frame_start": 876,
+        "out_frame_end": 931,
+        "source_in": 1879,
+        "source_out": 1879.9166666666667,
+        "description": "Flame wolves/cobweb"
+      },
+      {
+        "out_frame_start": 931,
+        "out_frame_end": 986,
+        "source_in": 2929.2,
+        "source_out": 2930.1166666666663,
+        "description": "arena blast"
+      },
+      {
+        "out_frame_start": 986,
+        "out_frame_end": 1069,
+        "source_in": 3129.6,
+        "source_out": 3130.983333333333,
+        "description": "army pursuit retreat"
+      },
+      {
+        "out_frame_start": 1069,
+        "out_frame_end": 1124,
+        "source_in": 3109.2,
+        "source_out": 3110.1166666666663,
+        "description": "cyan melee actual fire"
+      },
+      {
+        "out_frame_start": 1124,
+        "out_frame_end": 1180,
+        "source_in": 3299,
+        "source_out": 3299.9333333333334,
+        "description": "Flame back named city roof close"
+      }
+    ],
+    "music": "owner-local authorized source only; choose and verify actual beat/drop before any render; NO BATIDAO historic prior analysis and X-COOL 129bpm native analysis available, no new music fetched or produced."
+  },
+  "no_raw_media": true,
+  "no_music": true,
+  "no_upload": true
+}
