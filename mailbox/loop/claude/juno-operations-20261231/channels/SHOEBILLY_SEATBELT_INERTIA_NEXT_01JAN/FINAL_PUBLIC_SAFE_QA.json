@@ -1,0 +1,97 @@
+{
+  "status": "ACTUAL_FINAL_FULL_TECHNICAL_AND_AUDIO_AND_23_VISUAL_ANCHORS_PASS",
+  "master": "SHOEBILLY_SEATBELT_INERTIA_FINAL.mp4",
+  "bytes": 10040641,
+  "sha256": "28c671437984ae6bd12d0f9d0113cea18fd42f68fd024ee99692d7fd02fa7b4a",
+  "actual_native_base": 384,
+  "actual_native_half": 378,
+  "actual_native_globally_unique": 762,
+  "six_cut_end_clones_only": 6,
+  "native_size": [
+    540,
+    960
+  ],
+  "native_cycles_samples": 6,
+  "output_size": [
+    1080,
+    1920
+  ],
+  "output_fps": 60,
+  "duration": 12.8,
+  "actual_decoded_frames": 768,
+  "technical_gates": {
+    "video_h264_1080x1920_60fps": true,
+    "duration_12_8": true,
+    "full_decode_zero_errors": true,
+    "exact_768_frames": true,
+    "monotonic_constant_pts": true,
+    "no_black_over_120ms": true,
+    "no_freezes_over_350ms": true,
+    "measured_lufs_peak": true,
+    "audio_present": true
+  },
+  "mean_luma": 104.70889700520833,
+  "lufs": -16.0,
+  "true_peak_dbtp": -1.9,
+  "encoded_aac_sha256": "56e742dcd45e91992258877773d774946f2cc6d7b1abfd93538898095a3e8a4c",
+  "encoded_quiet_gaps_ge_0_25s_at_minus35dB": 0,
+  "encoded_blind_asr_strict_raw_counts": [
+    40,
+    41
+  ],
+  "encoded_blind_asr_compound_equivalent_tokens": [
+    40,
+    40
+  ],
+  "encoded_blind_asr_orthography_only": "Second beam transcribed seat belt rather than seatbelt; no spoken-word difference; raw results unchanged.",
+  "manual_decoded_visual_anchor_count": 18,
+  "actual_final_cut_frame_review_count": 5,
+  "actual_native_geom_state_checks": 1202,
+  "actual_native_swept_pair_checks": 4808,
+  "native_fixed_tooth_contacts": 349,
+  "actual_native_unwanted_overlap_states": 0,
+  "visual_shots": [
+    "Parked opening shows real moving diagonal ribbon and exact stop, no human/road motion.",
+    "Slow cutaway visibly rotates reel and belt while sensor remains clear.",
+    "Brass inertia wheel lags, teal cam rotates and tiny coupling pin moves through actual curved opening.",
+    "Pawl close-up shows designated tooth contact; essential geometry and captions remain clear.",
+    "Cam arrested and separate green lock ring visibly advances into rotary/fixed schematic teeth; reel stops.",
+    "Matching parked cabin, stopped belt tongue, label and final captions clear."
+  ],
+  "actual_black_or_freeze_count": 0,
+  "rolling_checkpoint_archives": 29,
+  "limits": "One illustrative webbing-sensitive architecture, not all seat belt types, not product-specific safety dimensions, thresholds, vehicle tests, installation or repair. No music, original synthetic speech and nonmusical Foley.",
+  "actual_final_cut_frames": [
+    {
+      "zero_based_frame": 108,
+      "time_s": 1.8,
+      "actual_new_card_manually_seen": "PULL",
+      "old_card_visible": false
+    },
+    {
+      "zero_based_frame": 270,
+      "time_s": 4.5,
+      "actual_new_card_manually_seen": "YANK IT",
+      "old_card_visible": false
+    },
+    {
+      "zero_based_frame": 402,
+      "time_s": 6.7,
+      "actual_new_card_manually_seen": "FLIPPING A",
+      "old_card_visible": false
+    },
+    {
+      "zero_based_frame": 504,
+      "time_s": 8.4,
+      "actual_new_card_manually_seen": "THAT",
+      "old_card_visible": false
+    },
+    {
+      "zero_based_frame": 642,
+      "time_s": 10.7,
+      "actual_new_card_manually_seen": "IT\u2019S DOING",
+      "old_card_visible": false
+    }
+  ],
+  "publication": "No publication claimed by production receipt."
+}

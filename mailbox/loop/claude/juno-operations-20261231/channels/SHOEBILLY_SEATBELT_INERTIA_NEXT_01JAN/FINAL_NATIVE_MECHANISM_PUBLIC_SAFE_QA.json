@@ -1,0 +1,19 @@
+{
+  "status": "ACTUAL_FINAL_NATIVE_ORIGINAL_SEATBELT_SCHEMATIC_PASS",
+  "native_base": 384,
+  "native_half": 378,
+  "native_globally_unique": 762,
+  "native_size": [
+    540,
+    960
+  ],
+  "native_samples": 6,
+  "actual_output_frames": 768,
+  "actual_native_state_checks": 1202,
+  "actual_native_fixed_tooth_contacts": 349,
+  "actual_swept_surface_pair_checks": 4808,
+  "actual_unwanted_overlap_states": 0,
+  "actual_initial_clearance_failure_corrected": "Earlier boolean cutter winding yielded unwanted coupling-pin mesh intersections across all1202 states. Actual correction to cutter topology passed all4808 checks. Camera-only micro reframe preserved geometry and exact caption timing.",
+  "actual_final_black_or_freeze_intervals": 0,
+  "source_scope": "Native animated schematic only; no validated real device, forces, dimensions, threshold, repair/installation or product testing. Full continuous swept tooth/other clearance proof and stills pending."
+}

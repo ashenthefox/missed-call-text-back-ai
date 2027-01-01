@@ -1,0 +1,18 @@
+{
+  "status": "ACTUAL_FINAL_ENCODED_AUDIO_COMPOUND_EQUIVALENCE_PASS",
+  "duration_s": 12.8,
+  "raw_strict_encoded_counts": [
+    40,
+    41
+  ],
+  "compound_equivalent_exact_tokens_each_beam": [
+    40,
+    40
+  ],
+  "difference": "Second independent encoded ASR writes seat belt instead of seatbelt; compound-whitespace spelling only, not a changed or missing spoken word. Raw strict result retained.",
+  "encoded_quiet_gaps_ge_0_25s_minus35dB": 0,
+  "lufs": -16.0,
+  "true_peak_dbtp": -1.9,
+  "five_exact_first_cut_frames_manually_reviewed": true,
+  "music": "None; original synthetic narration plus nonmusical Foley."
+}
