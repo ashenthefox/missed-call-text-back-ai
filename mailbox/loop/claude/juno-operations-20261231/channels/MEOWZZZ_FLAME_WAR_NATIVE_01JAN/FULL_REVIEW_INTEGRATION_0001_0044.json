@@ -1,0 +1,997 @@
+{
+  "full_0001": {
+    "code": "P3CENE",
+    "notes": "Opening white frame gives way to aerial monument and army; named FlameFrags briefly stands near statue. Nighttime crowd attacks follow with wolves, particles, explosions and a crater, not a clear Wemmbu portrait.",
+    "draft": {
+      "D001": 3,
+      "D002": 0,
+      "D003": 3,
+      "D004": 4
+    },
+    "keep": []
+  },
+  "full_0002": {
+    "code": "PWYDHU",
+    "notes": "Night combat and explosions lead into a huge stone statue with an army. The lava arena section shows a clearly labelled Wemmbu on the rocky ledge, then active arena combat.",
+    "draft": {
+      "D005": 4,
+      "D006": 5,
+      "D007": 0,
+      "D008": 4,
+      "D009": 0,
+      "D010": {
+        "rating": 4,
+        "who": "Wemmbu",
+        "what": "named Wemmbu on rocky ledge"
+      },
+      "D011": 0,
+      "D012": 4
+    },
+    "keep": [
+      {
+        "t0": 60.5,
+        "t1": 61.5,
+        "role": "fight",
+        "rating": 4,
+        "who": "Wemmbu",
+        "what": "named Wemmbu approaches in lava arena",
+        "box": [
+          [
+            60.5,
+            0.43,
+            0.25,
+            0.72,
+            0.93
+          ],
+          [
+            61,
+            0.5,
+            0.34,
+            0.66,
+            0.82
+          ],
+          [
+            61.5,
+            0.48,
+            0.24,
+            0.71,
+            0.96
+          ]
+        ]
+      }
+    ]
+  },
+  "full_0003": {
+    "code": "DXF77L",
+    "notes": "Lava arena crowded by burning diamond fighters transitions to snow and birch forest, then orange crater combat and a high aerial army overview. Wemmbu is briefly labelled in the snowy exchange.",
+    "draft": {
+      "D013": 0,
+      "D014": 0,
+      "D015": 0,
+      "D016": 0
+    },
+    "keep": [
+      {
+        "t0": 67.5,
+        "t1": 68.5,
+        "role": "fight",
+        "rating": 4,
+        "who": "Wemmbu",
+        "what": "named Wemmbu wearing bright armor amid attack",
+        "box": [
+          [
+            67.5,
+            0.57,
+            0.12,
+            0.95,
+            0.95
+          ],
+          [
+            68,
+            0.4,
+            0.27,
+            0.62,
+            0.77
+          ],
+          [
+            68.5,
+            0.44,
+            0.34,
+            0.63,
+            0.8
+          ]
+        ]
+      },
+      {
+        "t0": 88,
+        "t1": 90,
+        "role": "intro",
+        "rating": 4,
+        "who": "group",
+        "what": "army packed beneath stone monument",
+        "scene": true,
+        "box": [
+          [
+            88,
+            0.12,
+            0.02,
+            0.88,
+            0.94
+          ]
+        ]
+      }
+    ]
+  },
+  "full_0004": {
+    "code": "YER3ML",
+    "notes": "Arena fades into an orange badlands vista and small wooden room. Wemmbu is named by a doorway and outside alongside the camera, then rides a track over water in several compositions.",
+    "draft": {
+      "D017": 0,
+      "D018": 0,
+      "D019": 0,
+      "D020": {
+        "rating": 5,
+        "who": "Wemmbu",
+        "what": "named Wemmbu face on minecart"
+      }
+    },
+    "keep": [
+      {
+        "t0": 100.5,
+        "t1": 101,
+        "role": "third",
+        "rating": 3,
+        "who": "Wemmbu",
+        "what": "named Wemmbu at doorway",
+        "box": [
+          [
+            100.5,
+            0.45,
+            0.18,
+            0.59,
+            0.7
+          ],
+          [
+            101,
+            0.42,
+            0.06,
+            0.59,
+            0.7
+          ]
+        ]
+      },
+      {
+        "t0": 116.5,
+        "t1": 117,
+        "role": "third",
+        "rating": 3,
+        "who": "Wemmbu",
+        "what": "named Wemmbu beside rocky path",
+        "box": [
+          [
+            116.5,
+            0.8,
+            0.15,
+            1.15,
+            0.92
+          ],
+          [
+            117,
+            0.65,
+            0.4,
+            0.85,
+            0.9
+          ]
+        ]
+      }
+    ]
+  },
+  "full_0005": {
+    "code": "DHFWJL",
+    "notes": "Close readable Wemmbu minecart portrait continues across the leading frames, then cuts to a more distant track view, bends across a lake and travels through dense green bamboo forest.",
+    "draft": {
+      "D021": 0,
+      "D022": 0
+    },
+    "keep": [
+      {
+        "t0": 135,
+        "t1": 137.5,
+        "role": "intro",
+        "rating": 3,
+        "who": "group",
+        "what": "minecart track crossing open water",
+        "scene": true,
+        "box": [
+          [
+            135,
+            0.12,
+            0.05,
+            0.88,
+            0.94
+          ]
+        ]
+      }
+    ]
+  },
+  "full_0006": {
+    "code": "NFLRCL",
+    "notes": "Rainy jungle track continues, alternating distant chase camera with close minecart views. Named Wemmbu remains in same travel sequence; several small back views are repetitive and no independent fight occurs.",
+    "draft": {
+      "D023": 0,
+      "D024": {
+        "rating": 3,
+        "who": "Wemmbu",
+        "what": "named Wemmbu riding jungle cart"
+      }
+    },
+    "keep": []
+  },
+  "full_0007": {
+    "code": "MN9DFM",
+    "notes": "Minecart track exits jungle and repeatedly cuts between exterior views and tight helmet shots inside a stone tunnel, then village and birch trees. Named Wemmbu stays in the same travel scene.",
+    "draft": {
+      "D025": 0,
+      "D026": 0
+    },
+    "keep": []
+  },
+  "full_0008": {
+    "code": "XXPK7M",
+    "notes": "Track footage stays in a dim stone tunnel with the same named rider viewed from behind. It exits into very dark nighttime flight and spear camera movement; no unique fight appears.",
+    "draft": {
+      "D027": 0,
+      "D028": 0
+    },
+    "keep": []
+  },
+  "full_0009": {
+    "code": "TFYHKR",
+    "notes": "Nighttime flight passes the large monument, then an overhead stone ledge and a clearly labelled FlameFrags holding a shield. Daylight crater fight and a separate falling camera follow; not Wemmbu.",
+    "draft": {
+      "D029": 0,
+      "D030": 0,
+      "D031": {
+        "rating": 3,
+        "role": "fight",
+        "what": "multiple fighters collide in orange crater"
+      },
+      "D032": 0,
+      "D033": 0
+    },
+    "keep": [
+      {
+        "t0": 273,
+        "t1": 275,
+        "role": "intro",
+        "rating": 3,
+        "who": "group",
+        "what": "night aerial view around stone monument",
+        "scene": true,
+        "box": [
+          [
+            273,
+            0.1,
+            0.02,
+            0.9,
+            0.94
+          ]
+        ]
+      }
+    ]
+  },
+  "full_0010": {
+    "code": "KKE7PW",
+    "notes": "Several named diamond opponents and indoor crowd fights appear, including pigs and explosions. At 312.5 seconds Wemmbu stands visibly facing camera in a dark stone chamber before the image flashes away.",
+    "draft": {
+      "D034": 0,
+      "D035": 0,
+      "D036": 0,
+      "D037": 4,
+      "D038": 0,
+      "D039": 3,
+      "D040": {
+        "rating": 5,
+        "who": "Wemmbu",
+        "what": "named Wemmbu faces camera in dark chamber"
+      }
+    },
+    "keep": []
+  },
+  "full_0011": {
+    "code": "7UY6X4",
+    "notes": "Aerial town and patterned particles cut into an underground fight with FlameFrags and arena footage, then dramatic night to day statue reveal. The later detector box is on empty landscape, not character.",
+    "draft": {
+      "D041": 0,
+      "D042": 0
+    },
+    "keep": [
+      {
+        "t0": 335,
+        "t1": 337,
+        "role": "intro",
+        "rating": 4,
+        "who": "group",
+        "what": "monument revealed at dawn",
+        "scene": true,
+        "box": [
+          [
+            335,
+            0.12,
+            0.03,
+            0.88,
+            0.94
+          ]
+        ]
+      }
+    ]
+  },
+  "full_0012": {
+    "code": "LTHMPD",
+    "notes": "Camera repeatedly hovers over a broad green field from the monument ledge, occasionally revealing a tiny dark armored figure below. These almost identical landscapes do not establish an identifiable close hero.",
+    "draft": {
+      "D043": 0,
+      "D044": 0,
+      "D045": 0
+    },
+    "keep": []
+  },
+  "full_0013": {
+    "code": "797WMD",
+    "notes": "Same monument perch dominates the first twenty seconds with distant dark player glimpses, before a wide statue frontal shot and a packed army. Earlier near-identical statue views already cover this geography.",
+    "draft": {
+      "D046": 0,
+      "D047": 0,
+      "D048": 0,
+      "D049": 0
+    },
+    "keep": [
+      {
+        "t0": 411,
+        "t1": 413.5,
+        "role": "intro",
+        "rating": 4,
+        "who": "group",
+        "what": "huge army assembled at monument base",
+        "scene": true,
+        "box": [
+          [
+            411,
+            0.05,
+            0.02,
+            0.95,
+            0.95
+          ]
+        ]
+      }
+    ]
+  },
+  "full_0014": {
+    "code": "VLCLFK",
+    "notes": "Alternating rooftop overview and tight army gathering shows multiple named unrelated players. Later horizontal airborne objects and circular explosion patterns spread across the grass, a distinct wide action beat.",
+    "draft": {
+      "D050": 4,
+      "D051": {
+        "rating": 4,
+        "role": "fight",
+        "what": "airborne explosive formation above battlefield"
+      }
+    },
+    "keep": [
+      {
+        "t0": 440.5,
+        "t1": 442.5,
+        "role": "fight",
+        "rating": 4,
+        "who": "group",
+        "what": "circular blast patterns spread across field",
+        "scene": true,
+        "box": [
+          [
+            440.5,
+            0.02,
+            0.02,
+            0.94,
+            0.96
+          ]
+        ]
+      }
+    ]
+  },
+  "full_0015": {
+    "code": "WDXVVA",
+    "notes": "The rooftop perspective repeatedly shows a small dark player and a newly scarred circular crater below. The camera returns near the same perch throughout; no reliable hero close view.",
+    "draft": {
+      "D052": 4,
+      "D053": 0,
+      "D054": 0,
+      "D055": 0
+    },
+    "keep": []
+  },
+  "full_0016": {
+    "code": "4HNMYU",
+    "notes": "Rooftop crater gives way to first-person fighting on broad gray stairs. Numerous diamond opponents are visible, but several boxes track other named players and close armor blocks the view.",
+    "draft": {
+      "D056": 0,
+      "D057": 0,
+      "D058": 0,
+      "D059": 3,
+      "D060": 0
+    },
+    "keep": []
+  },
+  "full_0017": {
+    "code": "KPFW93",
+    "notes": "Inside the large colonnaded stone courtyard, diamond crowds rush the camera between inventory flashes and visible combat. Some near frames are entirely filled by armor and unnamed subject overlap.",
+    "draft": {
+      "D061": 0,
+      "D062": 0,
+      "D063": 3,
+      "D064": 0,
+      "D065": 4,
+      "D066": 0,
+      "D067": 3,
+      "D068": 0,
+      "D069": 2,
+      "D070": 0,
+      "D071": 3
+    },
+    "keep": []
+  },
+  "full_0018": {
+    "code": "PWPLUJ",
+    "notes": "Dense crowd and oversized armor overlap dominate the opening seconds, with webs, shields and unreadable names. Around 556 seconds camera clears to reveal crowded courtyard; later combat alternates obstruction.",
+    "draft": {
+      "D072": 0,
+      "D073": 0,
+      "D074": 0,
+      "D075": 0,
+      "D076": 0,
+      "D077": 0,
+      "D078": 3,
+      "D079": 3,
+      "D080": 0,
+      "D081": 4,
+      "D082": 0
+    },
+    "keep": [
+      {
+        "t0": 557.5,
+        "t1": 560,
+        "role": "intro",
+        "rating": 4,
+        "who": "group",
+        "what": "crowd fills courtyard around water",
+        "scene": true,
+        "box": [
+          [
+            557.5,
+            0.05,
+            0.02,
+            0.95,
+            0.95
+          ]
+        ]
+      }
+    ]
+  },
+  "full_0019": {
+    "code": "4UEW77",
+    "notes": "First-person camera is trapped among diamond fighters and animals, producing multiple almost solid armor screens. At the end it opens onto a broad gray courtyard with moving crowds and debris.",
+    "draft": {
+      "D083": 0,
+      "D084": 0,
+      "D085": 0,
+      "D086": 0,
+      "D087": 0,
+      "D088": 0,
+      "D089": 0,
+      "D090": 0,
+      "D091": 2,
+      "D092": 2,
+      "D093": 0,
+      "D094": 0,
+      "D095": 4
+    },
+    "keep": []
+  },
+  "full_0020": {
+    "code": "TTURDC",
+    "notes": "Crowd close-ups gradually open to an aerial crater and gray monument stairs. Camera then follows a dark gold armored enemy before heavy blue particles and repeated inventory screens, obscuring identity.",
+    "draft": {
+      "D096": 0,
+      "D097": 0,
+      "D098": 4,
+      "D099": 0,
+      "D100": 0,
+      "D101": 0,
+      "D102": 0,
+      "D103": 0
+    },
+    "keep": [
+      {
+        "t0": 623.5,
+        "t1": 625,
+        "role": "fight",
+        "rating": 3,
+        "who": "group",
+        "what": "armored opponent jumps across rubble",
+        "scene": true,
+        "box": [
+          [
+            623.5,
+            0.05,
+            0.02,
+            0.95,
+            0.94
+          ]
+        ]
+      }
+    ]
+  },
+  "full_0021": {
+    "code": "PKJCNF",
+    "notes": "Sunset combat continues beside monument walls with wolves and diamond fighters. LettuceK is labelled in the middle of the action; the close blocks and later crowded nighttime names are not Wemmbu.",
+    "draft": {
+      "D104": 3,
+      "D105": 0,
+      "D106": 0,
+      "D107": 4,
+      "D108": 2,
+      "D109": 0,
+      "D110": 0
+    },
+    "keep": [
+      {
+        "t0": 646,
+        "t1": 648,
+        "role": "intro",
+        "rating": 3,
+        "who": "group",
+        "what": "wolves and armored crowd converge at sunset",
+        "scene": true,
+        "box": [
+          [
+            646,
+            0.03,
+            0.03,
+            0.97,
+            0.95
+          ]
+        ]
+      }
+    ]
+  },
+  "full_0022": {
+    "code": "MVVMFW",
+    "notes": "Nighttime fight passes gray stairs, a grass crater and wolf-packed flanks; a large cobweb blocks center and several inventory screens interrupt. Wider bow and group scenes are usable, no clear named hero.",
+    "draft": {
+      "D111": {
+        "rating": 3,
+        "role": "fight",
+        "what": "night crowd attacks at crater edge"
+      },
+      "D112": 0,
+      "D113": 0,
+      "D114": 0,
+      "D115": 0,
+      "D116": 4,
+      "D117": 0,
+      "D118": 3,
+      "D119": 0
+    },
+    "keep": []
+  },
+  "full_0023": {
+    "code": "UW3U4A",
+    "notes": "Uneven crater terrain and distant diamond crowd are clear early, with a large white explosion near the center. The second half is largely close occluding armor, animals and menu flashes.",
+    "draft": {
+      "D120": 0,
+      "D121": 4,
+      "D122": 0,
+      "D123": 0,
+      "D124": 0,
+      "D125": 0,
+      "D126": 0
+    },
+    "keep": [
+      {
+        "t0": 713.5,
+        "t1": 715,
+        "role": "fight",
+        "rating": 3,
+        "who": "group",
+        "what": "white blast among crater combatants",
+        "scene": true,
+        "box": [
+          [
+            713.5,
+            0.05,
+            0.02,
+            0.95,
+            0.95
+          ]
+        ]
+      }
+    ]
+  },
+  "full_0024": {
+    "code": "XHN9T7",
+    "notes": "Almost the entire underground sequence is obstructed by nearby geometry, armor and wolves. A brief clearer view down a stone shaft contains diamond opponents, but no visible Wemmbu identity.",
+    "draft": {
+      "D127": 0,
+      "D128": 0,
+      "D129": 0
+    },
+    "keep": []
+  },
+  "full_0025": {
+    "code": "9DKJ6M",
+    "notes": "Cobweb and close armor obstruction continues into a dim underground ravine with small combatants and water below. Inventory flashes and darkness make the latter section unsuitable for usable hero shots.",
+    "draft": {
+      "D130": 0,
+      "D131": 2,
+      "D132": 0
+    },
+    "keep": []
+  },
+  "full_0026": {
+    "code": "FVPFAR",
+    "notes": "Nearly black mining tunnel occupies most of the sheet; occasional name text is too dim to establish a subject. Both green detector boxes point to inventory interface screens, not players.",
+    "draft": {
+      "D133": 0,
+      "D134": 0
+    },
+    "keep": []
+  },
+  "full_0027": {
+    "code": "LRPU4M",
+    "notes": "Dark potion and combat particles continue underground, followed by inventory windows and digging out toward daylight. A different named diamond fighter attacks near the monument in the final frames.",
+    "draft": {
+      "D135": 0,
+      "D136": 0,
+      "D137": 3
+    },
+    "keep": []
+  },
+  "full_0028": {
+    "code": "CL9D66",
+    "notes": "Daylight crater melee shows several distinct opponents with readable unrelated tags, including GrubyEZx. The camera jumps above ground and back into a partly obstructed underground fight with inventory interruptions.",
+    "draft": {
+      "D138": 0,
+      "D139": 4,
+      "D140": 3,
+      "D141": 3,
+      "D142": 0,
+      "D143": 0,
+      "D144": 0,
+      "D145": 0
+    },
+    "keep": []
+  },
+  "full_0029": {
+    "code": "YX97KJ",
+    "notes": "Underground combat with webs and menu flashes opens to grassland fights against Cole_WINS, PrinceOctopus and xAstra. These names and colored diamond armor are not evidence of the intended hero.",
+    "draft": {
+      "D146": 0,
+      "D147": 0,
+      "D148": 0,
+      "D149": 0,
+      "D150": 2,
+      "D151": 0,
+      "D152": 0,
+      "D153": 0,
+      "D154": 0,
+      "D155": 0,
+      "D156": 0
+    },
+    "keep": [
+      {
+        "t0": 921.5,
+        "t1": 923,
+        "role": "fight",
+        "rating": 3,
+        "who": "group",
+        "what": "multiple attackers converge across grassy field",
+        "scene": true,
+        "box": [
+          [
+            921.5,
+            0.05,
+            0.04,
+            0.95,
+            0.95
+          ]
+        ]
+      }
+    ]
+  },
+  "full_0030": {
+    "code": "WLLKJC",
+    "notes": "Grassland battle against PrinceOctopus transitions to rubble and close dark armored opponents, but visible tags do not identify Wemmbu reliably. Web obstruction and inventory screens interrupt later movement.",
+    "draft": {
+      "D157": 0,
+      "D158": 3,
+      "D159": 3,
+      "D160": 0,
+      "D161": 0,
+      "D162": 0
+    },
+    "keep": [
+      {
+        "t0": 948,
+        "t1": 949.5,
+        "role": "fight",
+        "rating": 4,
+        "who": "group",
+        "what": "explosion between rubble combatants",
+        "scene": true,
+        "box": [
+          [
+            948,
+            0.05,
+            0.03,
+            0.95,
+            0.95
+          ]
+        ]
+      }
+    ]
+  },
+  "full_0031": {
+    "code": "6KYLFU",
+    "notes": "Water-covered crater and stone battle corridors alternate with close diamond enemies. One purple figure passes near the camera but its tag is unreadable, so only clear group action qualifies.",
+    "draft": {
+      "D163": 4,
+      "D164": 0,
+      "D165": 0,
+      "D166": 3,
+      "D167": 2,
+      "D168": 0
+    },
+    "keep": []
+  },
+  "full_0032": {
+    "code": "MYYLPR",
+    "notes": "Rubble aerial view includes a clean explosion and scattered armored fighters. At 1006 seconds Wemmbu is distinctly named near a gray wall, facing the camera amid ongoing combat; other players follow.",
+    "draft": {
+      "D169": 0,
+      "D170": 4,
+      "D171": 0
+    },
+    "keep": [
+      {
+        "t0": 1006,
+        "t1": 1006.5,
+        "role": "fight",
+        "rating": 4,
+        "who": "Wemmbu",
+        "what": "named Wemmbu moves beside stone wall in combat",
+        "box": [
+          [
+            1006,
+            0.43,
+            0.24,
+            0.68,
+            0.86
+          ],
+          [
+            1006.5,
+            0.3,
+            0.23,
+            0.58,
+            0.87
+          ]
+        ]
+      }
+    ]
+  },
+  "full_0033": {
+    "code": "3CKMHE",
+    "notes": "Ruined courtyard fight continues with burning diamond opponents, then red and green block corridors, inventory interruptions and dark crater fighting. No readable Wemmbu appears within the selected draft windows.",
+    "draft": {
+      "D172": 2,
+      "D173": 3,
+      "D174": 0
+    },
+    "keep": []
+  },
+  "full_0034": {
+    "code": "AVPCXT",
+    "notes": "Night combat on broad gray rubble includes many labelled diamond players and then a purple armored opponent distant on a grassy slope. Tags in green boxes belong to other characters.",
+    "draft": {
+      "D175": 0,
+      "D176": 0
+    },
+    "keep": [
+      {
+        "t0": 1060.5,
+        "t1": 1062,
+        "role": "fight",
+        "rating": 3,
+        "who": "group",
+        "what": "night rubble opponents exchange strikes",
+        "scene": true,
+        "box": [
+          [
+            1060.5,
+            0.05,
+            0.02,
+            0.95,
+            0.95
+          ]
+        ]
+      }
+    ]
+  },
+  "full_0035": {
+    "code": "PLU77W",
+    "notes": "Camera circles the monument at night, descends into extensive devastated terrain and occasionally opens inventory. A distant diamond player crosses cobwebs, but there are no assigned native drafts or reliable named hero close-ups.",
+    "draft": {},
+    "keep": [
+      {
+        "t0": 1102,
+        "t1": 1103.5,
+        "role": "intro",
+        "rating": 3,
+        "who": "group",
+        "what": "devastated stone ruins viewed at night",
+        "scene": true,
+        "box": [
+          [
+            1102,
+            0.03,
+            0.03,
+            0.97,
+            0.95
+          ]
+        ]
+      }
+    ]
+  },
+  "full_0036": {
+    "code": "AFDN7D",
+    "notes": "Dark stone fighting with cramped close diamond armor and menus transitions into crater traversal. A purple armored figure is visible near the end but without reliable readable identity until the next sheet.",
+    "draft": {
+      "D177": 0,
+      "D178": 0
+    },
+    "keep": []
+  },
+  "full_0037": {
+    "code": "AEVNN6",
+    "notes": "Named Wemmbu appears immediately after inventory at 1152.5 seconds, facing close during a grassy night fight. Repeated inventory screens interrupt, then a distinct clearer named crouched Wemmbu appears beside attacking diamond players.",
+    "draft": {
+      "D179": {
+        "rating": 3,
+        "role": "fight",
+        "what": "bow aims at nighttime opponent across rubble"
+      },
+      "D180": {
+        "rating": 4,
+        "who": "Wemmbu",
+        "what": "named Wemmbu near attacking diamond fighters"
+      },
+      "D181": 3,
+      "D182": 0
+    },
+    "keep": [
+      {
+        "t0": 1152.5,
+        "t1": 1153.5,
+        "role": "fight",
+        "rating": 4,
+        "who": "Wemmbu",
+        "what": "named Wemmbu approaches in nighttime grass fight",
+        "box": [
+          [
+            1152.5,
+            0.49,
+            0.2,
+            0.76,
+            0.78
+          ],
+          [
+            1153,
+            0.39,
+            0.15,
+            0.95,
+            0.98
+          ],
+          [
+            1153.5,
+            0.34,
+            0.44,
+            0.72,
+            0.96
+          ]
+        ]
+      }
+    ]
+  },
+  "full_0038": {
+    "code": "TNDXNP",
+    "notes": "After retreating through dirt and shallow water the camera enters a dark underground passage where several other named opponents appear. Final inventory screens are the sole drafted range, so reject it.",
+    "draft": {
+      "D183": 0
+    },
+    "keep": []
+  },
+  "full_0039": {
+    "code": "LREXLL",
+    "notes": "Dark underwater and stone passage continues into crowded underground combat with repetitive clipped armor and cobwebs. Visible names include PinkTalks and others, but nothing here identifies Wemmbu clearly.",
+    "draft": {},
+    "keep": []
+  },
+  "full_0040": {
+    "code": "V4ANVK",
+    "notes": "Cave melee with white webs and visible names such as EMedusaee leads into daylight grassy pursuit. Several dark silhouettes pass at distance, but no clear name tag or front portrait establishes Wemmbu.",
+    "draft": {
+      "D184": 0,
+      "D185": 0,
+      "D186": 2,
+      "D187": 0,
+      "D188": 0
+    },
+    "keep": []
+  },
+  "full_0041": {
+    "code": "NTMMP3",
+    "notes": "Grassland chase, distant unreadable dark figure, repeated inventory and aerial movement lead back to the destroyed monument grounds. The final broad view reveals many scattered fighters among debris.",
+    "draft": {
+      "D189": 3,
+      "D190": 0,
+      "D191": 4
+    },
+    "keep": []
+  },
+  "full_0042": {
+    "code": "JKUHAL",
+    "notes": "Aerial ruin and inventory sequence precede closer burning opponents near the monument. Camera then follows airborne armored players over a wide green field with blast particles; their visible names are unrelated.",
+    "draft": {
+      "D192": 3,
+      "D193": {
+        "rating": 4,
+        "role": "fight",
+        "what": "airborne battle crosses grassy rubble field"
+      },
+      "D194": 3,
+      "D195": 4
+    },
+    "keep": []
+  },
+  "full_0043": {
+    "code": "WKU4UR",
+    "notes": "Wide aerial movement over grass, bamboo and densely scattered diamond opponents shows repeated explosions. The camera returns above a giant crater and descends toward close combatants with unrelated readable tags.",
+    "draft": {
+      "D196": 4,
+      "D197": 4
+    },
+    "keep": []
+  },
+  "full_0044": {
+    "code": "99MCLA",
+    "notes": "Aerial crater blasts give way to close fights with diamond opponents on grass slopes. Readable names include Bence22 and HavocKnight around bamboo, not Wemmbu; some green boxes miss the subject.",
+    "draft": {
+      "D198": 3,
+      "D199": 0,
+      "D200": 0,
+      "D201": 0,
+      "D202": 0,
+      "D203": 0,
+      "D204": 3,
+      "D205": {
+        "rating": 3,
+        "role": "fight",
+        "what": "burning armored opponent leaps above hillside"
+      },
+      "D206": 0,
+      "D207": 3,
+      "D208": 0,
+      "D209": 0,
+      "D210": 0
+    },
+    "keep": []
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "MEOWZZZ_FLAME_WAR_NATIVE_FULL_REVIEW_STRUCTURAL_RECEIPT_V1",
+  "scope": "Actual native 87 contact sheets visually inspected by two reviewers; structural merge only, not native gate acceptance, not render, not release, not rights verification.",
+  "source_filename": "Flame-2v1000-YCxuX6G7FcA.mp4",
+  "source_duration_seconds": 2773.414603,
+  "native_ingest_steps": 83201,
+  "native_ingest_fps": 30,
+  "review_fps": 2,
+  "actual_full_contact_sheet_count": 87,
+  "actual_sample_cells": 5547,
+  "index_signature_sha256": "d3b29b811377ac46d44c086b81eee2d3fd54d098b4c4b14c13aba6ea4812ba14",
+  "exact_printed_code_hash_checks": {
+    "passed": 87,
+    "failed": 0
+  },
+  "review_parts": [
+    {
+      "first": 1,
+      "last": 44,
+      "ratings": 210,
+      "file": "FULL_REVIEW_INTEGRATION_0001_0044.json"
+    },
+    {
+      "first": 45,
+      "last": 58,
+      "ratings": 49,
+      "file": "FULL_REVIEW_ROOT_0045_0058.json",
+      "commit": "e62c59d522ea6da142bf329987580c73450fa5e0"
+    },
+    {
+      "first": 59,
+      "last": 87,
+      "ratings": 118,
+      "file": "FULL_REVIEW_ROOT_0059_0087.json",
+      "commit": "cf6eecf3b84f2c90848fb0a93df026029d7559f7"
+    }
+  ],
+  "merged_native_review": {
+    "bytes": 46074,
+    "sha256": "e0bee7e7c986b929c04b64cc0e5e287887bbd88f7515b3b37e5e86512d177a2c",
+    "actual_file_readback_exact": true,
+    "sheets": 87,
+    "ratings": 377,
+    "structural_errors": [],
+    "keeps_before_native_conversion": 181,
+    "strictly_disjoint_ranges": 179,
+    "raw_seconds": 286.28,
+    "unique_union_seconds": 286.06,
+    "roles": {
+      "intro": 82,
+      "fight": 67,
+      "third": 32
+    },
+    "named_context": 28,
+    "non_scene_named": 19
+  },
+  "scope_caution": "Named context and non-scene boxes do not by themselves prove visible hero in all ranges, distinct fights, post-trim material or final release. Travel and static portraits excluded from fight evidence; 2169–2320s long duel treated as one encounter. Actual selected shot strips, target identity, timing, clean render, final visual/audio/rights gate remain outstanding.",
+  "native_review_gate": "RUNNING_NOT_YET_VERIFIED",
+  "e7": "HOLD",
+  "publication": false
+}
