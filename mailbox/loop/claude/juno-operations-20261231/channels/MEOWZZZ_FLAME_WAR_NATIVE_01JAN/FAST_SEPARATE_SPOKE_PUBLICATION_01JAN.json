@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-01",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "channel": "Meowzzz",
+  "separate_fast_edit": true,
+  "owner_override": "One-time fast separate edit; no additional confirmation or E7 review. The independently running Flame native edit retains E7 gates.",
+  "title": "Spoke Turned Unstable SMP Into Chaos 💀",
+  "public_url": "https://youtube.com/shorts/FBMp6rtbA3g",
+  "video_id": "FBMp6rtbA3g",
+  "source_master": {
+    "name": "MEOWZZZ_SPOKE_SERVER_CHAOS_01JAN_BROWSER.mp4",
+    "bytes": 45903430,
+    "sha256": "8f139deffe358905617429670f7b892a3cc00e227b774c4f7884a6e0f1fa5446",
+    "duration_s": 20,
+    "resolution": "1080x1920",
+    "fps": 60,
+    "frames": 1200,
+    "cuts": 26,
+    "existing_technical_QA": "PASS; no black/frozen frames; 120 visual samples",
+    "native_E7_certified": false
+  },
+  "studio_receipt": {
+    "upload_complete": true,
+    "dialog": "Video published",
+    "row": "Public; Jan 1, 2027 Published; 0:20",
+    "processing": "HD still processing; other notices shown at release; no claim dispute or change",
+    "source_attribution": "SpokeIsHere"
+  },
+  "next": "Continue original Flame X-COOL native job without restart; next release slot Jan2 17:00 ICT or later after independent gate."
+}
