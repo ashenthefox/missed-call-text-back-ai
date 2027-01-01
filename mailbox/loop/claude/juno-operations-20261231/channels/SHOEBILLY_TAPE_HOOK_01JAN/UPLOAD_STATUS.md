@@ -1,0 +1,5 @@
+# Release status (verified Jan 1)
+
+Corrected original tape-hook master transferred to the owner's local workstation; independent disk SHA-256 exactly matched the finished file. Native Studio showed upload complete, processing finished, no copyright issue, and scheduled next unoccupied daily slot. Existing airplane schedule preserved. Title emphasizes inside vs outside contact, an independently rendered shorter remake of a historical topic, not a copied media file. No other channel changes. Private video identifiers and links intentionally excluded.
+
+Full two-page title inventory revealed earlier airplane vent and tape hook topic versions. Do not treat the old page-one-only check as sufficient. Future topic selection must compare all channel pages (public and private), normalized mechanism synonyms, and current producer queue before committing a native render. The next stapler anvil concept was absent from all 45 pre-upload entries. The generic exclusion inventory below has no private video titles, IDs or channel analytics.
