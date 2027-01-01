@@ -1,0 +1,160 @@
+{
+  "schema": "MEOWZZZ_NATIVE_YARA_FIRST_WINDOW_AND_EARLIER_CHORUS_CORRECTION_V1",
+  "source": "owner local staged tracks; metadata only, no audio reproduced",
+  "previous_native_result": {
+    "review_full": "PASS",
+    "plan": "FAIL",
+    "failed": [
+      {
+        "metric": "shots_per_second",
+        "actual": 1,
+        "min": 1.2
+      }
+    ],
+    "other_floors": {
+      "chorus_cuts_per_second": 1.72,
+      "distinct_moments": 21,
+      "large_character_chorus_pct": 68.75,
+      "clean_cutout_chorus_pct": 50,
+      "overlap_seconds": 0.04,
+      "adjacent_same": 0,
+      "longest_build_s": 2.32,
+      "longest_chorus_s": 1,
+      "junk": 0,
+      "unframed": 0,
+      "outside": 0,
+      "hues": 4,
+      "variants": 1000,
+      "concepts": 100
+    },
+    "selected": "YARA YARA FUNK.mp3",
+    "bpm": 103.359375,
+    "drop_rel": 13.931972789115562,
+    "duration_s": 24
+  },
+  "actual_native_song_windows": [
+    {
+      "bpm": 86.1328125,
+      "duration": 268.6084353741497,
+      "name": "NO BATIDAO.mp3",
+      "windows": [
+        {
+          "T": 24,
+          "drop_abs": 45.603990929705226,
+          "drop_frac": 0.5804988662131523,
+          "drop_rel": 13.931972789115655,
+          "nDown": 9,
+          "nbeats": 35,
+          "score": 4.366683394143878,
+          "section": "pre-chorus 31.7-45.6 s -> chorus at 45.6 s",
+          "ws": 31.67201814058957
+        },
+        {
+          "T": 24,
+          "drop_abs": 126.40943310657597,
+          "drop_frac": 0.5804988662131519,
+          "drop_rel": 13.931972789115648,
+          "nDown": 9,
+          "nbeats": 35,
+          "score": 4.279446353466597,
+          "section": "pre-chorus 112.5-126.4 s -> chorus at 126.4 s",
+          "ws": 112.47746031746033
+        },
+        {
+          "T": 24,
+          "drop_abs": 67.89514739229026,
+          "drop_frac": 0.5804988662131517,
+          "drop_rel": 13.93197278911564,
+          "nDown": 9,
+          "nbeats": 35,
+          "score": 4.267071534796027,
+          "section": "pre-chorus 54.0-67.9 s -> chorus at 67.9 s",
+          "ws": 53.963174603174615
+        }
+      ]
+    },
+    {
+      "bpm": 129.19921875,
+      "duration": 103.32879818594104,
+      "name": "X-COOL!.mp3",
+      "windows": [
+        {
+          "T": 24,
+          "drop_abs": 55.33315192743793,
+          "drop_frac": 0.5417989417989446,
+          "drop_rel": 13.00317460317467,
+          "nDown": 13,
+          "nbeats": 52,
+          "score": 4.359032001728178,
+          "section": "pre-chorus 42.3-55.3 s -> chorus at 55.3 s",
+          "ws": 42.32997732426326
+        },
+        {
+          "T": 24,
+          "drop_abs": 14.46603174603182,
+          "drop_frac": 0.5417989417989446,
+          "drop_rel": 13.00317460317467,
+          "nDown": 13,
+          "nbeats": 52,
+          "score": 3.985412412550196,
+          "section": "pre-chorus 1.5-14.5 s -> chorus at 14.5 s",
+          "ws": 1.4628571428571502
+        }
+      ]
+    },
+    {
+      "bpm": 103.359375,
+      "duration": 208.0972335600907,
+      "name": "YARA YARA FUNK.mp3",
+      "windows": [
+        {
+          "T": 24,
+          "drop_abs": 141.4791836734684,
+          "drop_frac": 0.5804988662131484,
+          "drop_rel": 13.931972789115562,
+          "nDown": 11,
+          "nbeats": 42,
+          "score": 4.217250975350105,
+          "section": "pre-chorus 127.5-141.5 s -> chorus at 141.5 s",
+          "ws": 127.54721088435285
+        },
+        {
+          "T": 24,
+          "drop_abs": 13.76943310657587,
+          "drop_frac": 0.4837490551776232,
+          "drop_rel": 11.609977324262957,
+          "nDown": 11,
+          "nbeats": 42,
+          "score": 4.209349057992188,
+          "section": "pre-chorus 2.2-13.8 s -> chorus at 13.8 s",
+          "ws": 2.159455782312913
+        },
+        {
+          "T": 24,
+          "drop_abs": 18.413424036281054,
+          "drop_frac": 0.580498866213148,
+          "drop_rel": 13.93197278911555,
+          "nDown": 11,
+          "nbeats": 42,
+          "score": 4.166795083368777,
+          "section": "pre-chorus 4.5-18.4 s -> chorus at 18.4 s",
+          "ws": 4.481451247165504
+        }
+      ]
+    }
+  ],
+  "next_supported_selection": {
+    "song": "YARA YARA FUNK.mp3",
+    "chorus_seconds_argument": 13.769433,
+    "original_detected_absolute": 13.76943310657587,
+    "original_detected_drop_relative": 11.609977324262957,
+    "native_original_score": 4.209349057992188,
+    "why": "Uses actual second-ranked chorus entry, fewer available whole bars in beginning; not arbitrary timing or density threshold change.",
+    "state": "ACTIVE_NOT_VERIFIED"
+  },
+  "original_review_sha256": "e0bee7e7c986b929c04b64cc0e5e287887bbd88f7515b3b37e5e86512d177a2c",
+  "box_fixes_sha256": "111457727352b466445d5d25539bf221791e24f711826de3be703ad8eba2270f",
+  "picks_sha256": "c2b9fb2e11304ed97e04868e989ad067cab6153760ef009ac9f86ebac9e8bef5",
+  "native_thresholds_unchanged": true,
+  "release": "HOLD"
+}
