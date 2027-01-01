@@ -1,0 +1,567 @@
+{
+  "schema": "JUNO_MEOW_SOURCE_SCOUT_V1",
+  "checkedUTC": "2027-01-01T02:59:52.054Z",
+  "source": {
+    "name": "Parrot-BountyHunters-4JyJCTNUEAc.mp4",
+    "bytes": 1444986722,
+    "duration": 2570.750839,
+    "width": 1920,
+    "height": 1080
+  },
+  "scout": [
+    {
+      "i": 0,
+      "requested": 5,
+      "time": 5
+    },
+    {
+      "i": 1,
+      "requested": 65,
+      "time": 65
+    },
+    {
+      "i": 2,
+      "requested": 125,
+      "time": 125
+    },
+    {
+      "i": 3,
+      "requested": 185,
+      "time": 185
+    },
+    {
+      "i": 4,
+      "requested": 245,
+      "time": 245
+    },
+    {
+      "i": 5,
+      "requested": 305,
+      "time": 305
+    },
+    {
+      "i": 6,
+      "requested": 365,
+      "time": 365
+    },
+    {
+      "i": 7,
+      "requested": 425,
+      "time": 425
+    },
+    {
+      "i": 8,
+      "requested": 485,
+      "time": 485
+    },
+    {
+      "i": 9,
+      "requested": 545,
+      "time": 545
+    },
+    {
+      "i": 10,
+      "requested": 605,
+      "time": 605
+    },
+    {
+      "i": 11,
+      "requested": 665,
+      "time": 665
+    },
+    {
+      "i": 12,
+      "requested": 725,
+      "time": 725
+    },
+    {
+      "i": 13,
+      "requested": 785,
+      "time": 785
+    },
+    {
+      "i": 14,
+      "requested": 845,
+      "time": 845
+    },
+    {
+      "i": 15,
+      "requested": 905,
+      "time": 905
+    },
+    {
+      "i": 16,
+      "requested": 965,
+      "time": 965
+    },
+    {
+      "i": 17,
+      "requested": 1025,
+      "time": 1025
+    },
+    {
+      "i": 18,
+      "requested": 1085,
+      "time": 1085
+    },
+    {
+      "i": 19,
+      "requested": 1145,
+      "time": 1145
+    },
+    {
+      "i": 20,
+      "requested": 1205,
+      "time": 1205
+    },
+    {
+      "i": 21,
+      "requested": 1265,
+      "time": 1265
+    },
+    {
+      "i": 22,
+      "requested": 1325,
+      "time": 1325
+    },
+    {
+      "i": 23,
+      "requested": 1385,
+      "time": 1385
+    },
+    {
+      "i": 24,
+      "requested": 1445,
+      "time": 1445
+    },
+    {
+      "i": 25,
+      "requested": 1505,
+      "time": 1505
+    },
+    {
+      "i": 26,
+      "requested": 1565,
+      "time": 1565
+    },
+    {
+      "i": 27,
+      "requested": 1625,
+      "time": 1625
+    },
+    {
+      "i": 28,
+      "requested": 1685,
+      "time": 1685
+    },
+    {
+      "i": 29,
+      "requested": 1745,
+      "time": 1745
+    },
+    {
+      "i": 30,
+      "requested": 1805,
+      "time": 1805
+    },
+    {
+      "i": 31,
+      "requested": 1865,
+      "time": 1865
+    },
+    {
+      "i": 32,
+      "requested": 1925,
+      "time": 1925
+    },
+    {
+      "i": 33,
+      "requested": 1985,
+      "time": 1985
+    },
+    {
+      "i": 34,
+      "requested": 2045,
+      "time": 2045
+    },
+    {
+      "i": 35,
+      "requested": 2105,
+      "time": 2105
+    },
+    {
+      "i": 36,
+      "requested": 2165,
+      "time": 2165
+    },
+    {
+      "i": 37,
+      "requested": 2225,
+      "time": 2225
+    },
+    {
+      "i": 38,
+      "requested": 2285,
+      "time": 2285
+    },
+    {
+      "i": 39,
+      "requested": 2345,
+      "time": 2345
+    },
+    {
+      "i": 40,
+      "requested": 2405,
+      "time": 2405
+    },
+    {
+      "i": 41,
+      "requested": 2465,
+      "time": 2465
+    },
+    {
+      "i": 42,
+      "requested": 2525,
+      "time": 2525
+    }
+  ],
+  "focus": [
+    {
+      "i": 0,
+      "requested": 64,
+      "time": 64
+    },
+    {
+      "i": 1,
+      "requested": 65,
+      "time": 65
+    },
+    {
+      "i": 2,
+      "requested": 66,
+      "time": 66
+    },
+    {
+      "i": 3,
+      "requested": 544,
+      "time": 544
+    },
+    {
+      "i": 4,
+      "requested": 545,
+      "time": 545
+    },
+    {
+      "i": 5,
+      "requested": 546,
+      "time": 546
+    },
+    {
+      "i": 6,
+      "requested": 724,
+      "time": 724
+    },
+    {
+      "i": 7,
+      "requested": 725,
+      "time": 725
+    },
+    {
+      "i": 8,
+      "requested": 726,
+      "time": 726
+    },
+    {
+      "i": 9,
+      "requested": 964,
+      "time": 964
+    },
+    {
+      "i": 10,
+      "requested": 965,
+      "time": 965
+    },
+    {
+      "i": 11,
+      "requested": 966,
+      "time": 966
+    },
+    {
+      "i": 12,
+      "requested": 1144,
+      "time": 1144
+    },
+    {
+      "i": 13,
+      "requested": 1145,
+      "time": 1145
+    },
+    {
+      "i": 14,
+      "requested": 1146,
+      "time": 1146
+    },
+    {
+      "i": 15,
+      "requested": 1264,
+      "time": 1264
+    },
+    {
+      "i": 16,
+      "requested": 1265,
+      "time": 1265
+    },
+    {
+      "i": 17,
+      "requested": 1266,
+      "time": 1266
+    },
+    {
+      "i": 18,
+      "requested": 1384,
+      "time": 1384
+    },
+    {
+      "i": 19,
+      "requested": 1385,
+      "time": 1385
+    },
+    {
+      "i": 20,
+      "requested": 1386,
+      "time": 1386
+    },
+    {
+      "i": 21,
+      "requested": 1504,
+      "time": 1504
+    },
+    {
+      "i": 22,
+      "requested": 1505,
+      "time": 1505
+    },
+    {
+      "i": 23,
+      "requested": 1506,
+      "time": 1506
+    },
+    {
+      "i": 24,
+      "requested": 1624,
+      "time": 1624
+    },
+    {
+      "i": 25,
+      "requested": 1625,
+      "time": 1625
+    },
+    {
+      "i": 26,
+      "requested": 1626,
+      "time": 1626
+    },
+    {
+      "i": 27,
+      "requested": 1924,
+      "time": 1924
+    },
+    {
+      "i": 28,
+      "requested": 1925,
+      "time": 1925
+    },
+    {
+      "i": 29,
+      "requested": 1926,
+      "time": 1926
+    },
+    {
+      "i": 30,
+      "requested": 1984,
+      "time": 1984
+    },
+    {
+      "i": 31,
+      "requested": 1985,
+      "time": 1985
+    },
+    {
+      "i": 32,
+      "requested": 1986,
+      "time": 1986
+    },
+    {
+      "i": 33,
+      "requested": 2104,
+      "time": 2104
+    },
+    {
+      "i": 34,
+      "requested": 2105,
+      "time": 2105
+    },
+    {
+      "i": 35,
+      "requested": 2106,
+      "time": 2106
+    },
+    {
+      "i": 36,
+      "requested": 2344,
+      "time": 2344
+    },
+    {
+      "i": 37,
+      "requested": 2345,
+      "time": 2345
+    },
+    {
+      "i": 38,
+      "requested": 2346,
+      "time": 2346
+    },
+    {
+      "i": 39,
+      "requested": 2464,
+      "time": 2464
+    },
+    {
+      "i": 40,
+      "requested": 2465,
+      "time": 2465
+    },
+    {
+      "i": 41,
+      "requested": 2466,
+      "time": 2466
+    },
+    {
+      "i": 42,
+      "requested": 2524,
+      "time": 2524
+    },
+    {
+      "i": 43,
+      "requested": 2525,
+      "time": 2525
+    },
+    {
+      "i": 44,
+      "requested": 2526,
+      "time": 2526
+    }
+  ],
+  "errors": [],
+  "reviewedPages": 8,
+  "observations": [
+    {
+      "time": [
+        64,
+        66
+      ],
+      "note": "White elevated corridor over damaged interior, visible lava."
+    },
+    {
+      "time": [
+        544,
+        546
+      ],
+      "note": "JumperWho and other armored players in a broad glass/walled courtyard."
+    },
+    {
+      "time": [
+        725,
+        726
+      ],
+      "note": "Derapchu adjacent to iron bars in dark room; player identity visible."
+    },
+    {
+      "time": [
+        964,
+        966
+      ],
+      "note": "Armored players, shields and Derapchu in a complex interior."
+    },
+    {
+      "time": [
+        1144,
+        1146
+      ],
+      "note": "Abandoned-looking brick chamber with visible webs and lava/water."
+    },
+    {
+      "time": [
+        1264,
+        1266
+      ],
+      "note": "Spyglass view and exterior-wide square black arena; scene changes within interval."
+    },
+    {
+      "time": [
+        1385,
+        1386
+      ],
+      "note": "Armored figures on edge of dark arena; prior frame is UI, exclude 1384."
+    },
+    {
+      "time": [
+        1504,
+        1506
+      ],
+      "note": "Luminous floor with holes, multiple Wither boss bars, brief fiery player overlay."
+    },
+    {
+      "time": [
+        1624,
+        1625
+      ],
+      "note": "Players near brick building in rain; 1626 hard cut, exclude."
+    },
+    {
+      "time": [
+        1924,
+        1926
+      ],
+      "note": "JumperWho near log structure under rain with sword POV."
+    },
+    {
+      "time": [
+        1984,
+        1986
+      ],
+      "note": "Obsidan sign close view with flower; no story text transcription claimed."
+    },
+    {
+      "time": [
+        2104,
+        2106
+      ],
+      "note": "Armored group by brick, water, lava."
+    },
+    {
+      "time": [
+        2344,
+        2346
+      ],
+      "note": "Multiple armored players near sign and flower in rainy forest."
+    },
+    {
+      "time": [
+        2464,
+        2466
+      ],
+      "note": "Group near ocean; Nufuli name visible."
+    },
+    {
+      "time": [
+        2524,
+        2526
+      ],
+      "note": "Multiple armored players remain in view on rainy beach."
+    }
+  ],
+  "candidate": "Parrot BountyHunters source, architecturally distinctive arena sequence; develop evidence-linked dungeon/arena escalation, no invented narrative or exact title yet.",
+  "limitations": "88 actual paused seek samples; sparse scout only, NOT full-motion review, E7 coverage, rights clearance, or complete render. Source episode identifier comes from filename; exact title must be verified.",
+  "release": "HOLD; no production release or channel change."
+}
