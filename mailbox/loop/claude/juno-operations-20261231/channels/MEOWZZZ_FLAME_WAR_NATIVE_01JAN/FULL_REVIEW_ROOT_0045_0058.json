@@ -1,0 +1,148 @@
+{
+  "full_0045": {
+    "code": "LKD6F3",
+    "notes": "Daytime crater combat with a named cyan-armored Havoc player shifts to night grass pursuit and a large cyan-armored group. D211 shows empty terrain and D212 is heavily occluded by bodies.",
+    "draft": {
+      "D211": 2,
+      "D212": 0
+    },
+    "keep": []
+  },
+  "full_0046": {
+    "code": "ACN9U6",
+    "notes": "Night aerial crowd fights near grass and wooden stairs, wide white explosion rings and many distinguishable cyan-armored names. D213 captures dramatic group particles, while D214 tracks another named fighter rather than Wemmbu.",
+    "draft": {
+      "D213": 4,
+      "D214": 0
+    },
+    "keep": []
+  },
+  "full_0047": {
+    "code": "UVTRPX",
+    "notes": "The night field crowd combat is visible from above and in close shield exchanges, recognizable other names including FairyGavex and Recharged. Later the viewpoint retreats to a ruined elevated structure and opens inventory.",
+    "draft": {},
+    "keep": []
+  },
+  "full_0048": {
+    "code": "4WPHJT",
+    "notes": "Inventory and chest menus dominate the opening and middle, followed by a roof fight against the clearly labeled LettuceK and later aerial rubble crowd. D215–217 are menu errors; D218 is not the target.",
+    "draft": {
+      "D215": 0,
+      "D216": 0,
+      "D217": 0,
+      "D218": 2
+    },
+    "keep": []
+  },
+  "full_0049": {
+    "code": "V6HHAW",
+    "notes": "The night aerial battle includes many cyan armored figures, white explosions and a close burning fighter. The blue D220 captures a readable crowd context; the red D221 is a near body overlap.",
+    "draft": {
+      "D219": 0,
+      "D220": 4,
+      "D221": 2
+    },
+    "keep": []
+  },
+  "full_0050": {
+    "code": "E9UPNL",
+    "notes": "The sheet shows nighttime mass cyan-armored combat, repeated aerial explosion views, close shields and named other fighters, then a daylight shift. D222 works as battle-scale context; the tracked green figures are different players.",
+    "draft": {
+      "D222": 3,
+      "D223": 0,
+      "D224": 0,
+      "D225": 2,
+      "D226": 2
+    },
+    "keep": []
+  },
+  "full_0051": {
+    "code": "CEN7PJ",
+    "notes": "Daylight ruins and wide crater-scale action are intercut with aerial cyan groups, dense collisions, menus and a burning dark-armored fighter in a tunnel. The green tracks do not establish target identity.",
+    "draft": {
+      "D227": 4,
+      "D228": 4,
+      "D229": 0,
+      "D230": 0,
+      "D231": 2,
+      "D232": 2,
+      "D233": 3
+    },
+    "keep": []
+  },
+  "full_0052": {
+    "code": "PRCRCK",
+    "notes": "The fight moves from daylight grass to a huge gray ruin interior, showing cyan armor, xMuffellow and other legible names, close crowd impacts and many menu interruptions. Red tracked rectangles are largely crowded.",
+    "draft": {
+      "D234": 2,
+      "D235": 0,
+      "D236": 2,
+      "D237": 2
+    },
+    "keep": []
+  },
+  "full_0053": {
+    "code": "KCL3XA",
+    "notes": "Inside the massive gray ruin, the scene alternates an apple, webs, cyan fighters and aerial near-vertical camera views. D238 is a readable other named cyan-armored fighter, not the selected Wemmbu hero.",
+    "draft": {
+      "D238": 0
+    },
+    "keep": []
+  },
+  "full_0054": {
+    "code": "VW93WM",
+    "notes": "Many interior strikes are obscured by armor, apple and broad white webs, including D239 and D240. The green portrait tracks a different cyan-armored named player around 1715.5 before the fight continues.",
+    "draft": {
+      "D239": 0,
+      "D240": 0,
+      "D241": 0,
+      "D242": 0
+    },
+    "keep": []
+  },
+  "full_0055": {
+    "code": "DAY79K",
+    "notes": "Inside the gray ruin, the POV falls from a high wall past many cyan fighters, shield and white explosion rings, then swings into close tunnels. D243 is web-obscured, D244 is inventory and later drafts are cluttered.",
+    "draft": {
+      "D243": 0,
+      "D244": 0,
+      "D245": 2,
+      "D246": 0
+    },
+    "keep": []
+  },
+  "full_0056": {
+    "code": "WRW39K",
+    "notes": "Crowded dark stone hall combat transitions to chest-height tunnels, with dense armor, golden apples and repeated webs. D248 provides broad fight context but has several obstructed frames; later red and blue boxes are clutter.",
+    "draft": {
+      "D247": 0,
+      "D248": 3,
+      "D249": 0,
+      "D250": 0
+    },
+    "keep": []
+  },
+  "full_0057": {
+    "code": "FE9FN4",
+    "notes": "A dark narrow stone fight with other named cyan fighters and explosions leads into a lengthy chest/inventory management sequence. Every assigned green draft is a UI detection rather than a real visible hero.",
+    "draft": {
+      "D251": 0,
+      "D252": 0,
+      "D253": 0,
+      "D254": 0
+    },
+    "keep": []
+  },
+  "full_0058": {
+    "code": "TK4UHH",
+    "notes": "Inventory sorting gives way to a sunset gray rooftop with apple eating, an airborne dark figure, web formation and return to inventory windows. D256 is wide scenic battle context only, other green and blue drafts inventory.",
+    "draft": {
+      "D255": 0,
+      "D256": 3,
+      "D257": 0,
+      "D258": 0,
+      "D259": 0
+    },
+    "keep": []
+  }
+}
