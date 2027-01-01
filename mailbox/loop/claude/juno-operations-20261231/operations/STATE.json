@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T14:41:00Z",
+  "as_of": "2027-01-01T14:51:00Z",
   "status": "live_production_and_scheduled_queue",
   "publication": {
     "ashen": "Claude assigned; Juno does not act on Ashen",
@@ -18,7 +18,7 @@
     "ShoeBilly": {
       "last_known": "Six actual verified scheduled originals Jan2–7 at 00:30 ICT",
       "current_upload_status": "All six Studio processed with no notices; Jan7 seatbelt added, all prior slots unchanged",
-      "next": "Seventh automatic nozzle shutoff original source and matched causal controls, speech underway; one native animation at a time.",
+      "next": "Seventh automatic nozzle shutoff sole native835+ images planned, all source and voice gates actual; private frozen source exact PC backup, current render in progress. Next Jan8 onward after full QA.",
       "receipt_paths": [
         "../channels/SHOEBILLY_PRISM_MIRROR_NEXT_01JAN/RELEASE_AND_PRIVATE_BACKUP_RECEIPT.json",
         "../channels/SHOEBILLY_SEATBELT_INERTIA_NEXT_01JAN/SOURCE_DURABILITY_RECEIPT.json",
@@ -34,7 +34,7 @@
     "meowzzz": {
       "last_known": "Two existing Jan1 public, seven Jan2–8 verified daily scheduled; no back-to-back. Spoke774 Paragon320 snapshot.",
       "current_upload_status": "Nine verified fast separate releases (two Public/seven Scheduled); native E7 frozen not certified.",
-      "next": "Inventory remaining Juno authorized footage and evidence-led next source/shot candidate; don't force duplicate or low-quality 480p. Jan9 next free daily slot. Qualified template PC installed exact; separate bounded 720p adapter live proven.",
+      "next": "Nine distinct fast edits delivered; seven daily future slots Jan2–8. Eligible local sources exhausted; ten prospective episodes metadata-only reserve commit647c75372e1a416664132dd5fb1e011e1b674929; next production when authorized new source is available, no 480p30 forced conversion. Isolated planner proposal ab60922433eb05563cf6ac0bfe90ed3c98d0b6a0 (31 tests, not deployed or E7).",
       "native_E7": "Flame-2v1000 X-COOL strict numerical plan passed but actual visual/named-hero requirements and one source replacement did not. Exact learned store 36 good/49 bad,23 approved spans retained, no two clean new source ranges in bounded scout. Hold unchanged variant, no false certificate.",
       "receipt_paths": [
         "../channels/MEOWZZZ_FLAME_WAR_NATIVE_01JAN/FAST_SEPARATE_SPOKE_PUBLICATION_01JAN.json",
@@ -59,7 +59,9 @@
         "0509e138d4481b8b4eeab4cd25d5587da6f52cee",
         "3f3c218e4a624e41c55b22ff551b551f9ee47858",
         "9f2bf3f82cd325232f782cecfb2fe54a68106029",
-        "df9d3127172eeae74d6793d31d4d693c34e9d76a"
+        "df9d3127172eeae74d6793d31d4d693c34e9d76a",
+        "647c75372e1a416664132dd5fb1e011e1b674929",
+        "ab60922433eb05563cf6ac0bfe90ed3c98d0b6a0"
       ]
     },
     "Instagram": {
