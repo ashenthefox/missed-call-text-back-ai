@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T14:51:00Z",
+  "as_of": "2027-01-01T15:09:00Z",
   "status": "live_production_and_scheduled_queue",
   "publication": {
     "ashen": "Claude assigned; Juno does not act on Ashen",
@@ -34,7 +34,7 @@
     "meowzzz": {
       "last_known": "Two existing Jan1 public, seven Jan2–8 verified daily scheduled; no back-to-back. Spoke774 Paragon320 snapshot.",
       "current_upload_status": "Nine verified fast separate releases (two Public/seven Scheduled); native E7 frozen not certified.",
-      "next": "Nine distinct fast edits delivered; seven daily future slots Jan2–8. Eligible local sources exhausted; ten prospective episodes metadata-only reserve commit647c75372e1a416664132dd5fb1e011e1b674929; next production when authorized new source is available, no 480p30 forced conversion. Isolated planner proposal ab60922433eb05563cf6ac0bfe90ed3c98d0b6a0 (31 tests, not deployed or E7).",
+      "next": "Daily queue verified Jan2–8; metadata-only future source reserve, no suitable unspent local episode. Native proposal remains isolated. Actual opening audit 9 source/master hashes, 1089 opening frames and 72 visual samples, prospective hook contract 24 tests passed in 652040448643d919520f24d74367bf7414c0ce39. Improve visual promise/subject by first 0.5s when applicable, action/context by 1s, intentional environment-first rationale; do not alter existing queued videos. Private analytics not published.",
       "native_E7": "Flame-2v1000 X-COOL strict numerical plan passed but actual visual/named-hero requirements and one source replacement did not. Exact learned store 36 good/49 bad,23 approved spans retained, no two clean new source ranges in bounded scout. Hold unchanged variant, no false certificate.",
       "receipt_paths": [
         "../channels/MEOWZZZ_FLAME_WAR_NATIVE_01JAN/FAST_SEPARATE_SPOKE_PUBLICATION_01JAN.json",
@@ -61,7 +61,8 @@
         "9f2bf3f82cd325232f782cecfb2fe54a68106029",
         "df9d3127172eeae74d6793d31d4d693c34e9d76a",
         "647c75372e1a416664132dd5fb1e011e1b674929",
-        "ab60922433eb05563cf6ac0bfe90ed3c98d0b6a0"
+        "ab60922433eb05563cf6ac0bfe90ed3c98d0b6a0",
+        "652040448643d919520f24d74367bf7414c0ce39"
       ]
     },
     "Instagram": {
