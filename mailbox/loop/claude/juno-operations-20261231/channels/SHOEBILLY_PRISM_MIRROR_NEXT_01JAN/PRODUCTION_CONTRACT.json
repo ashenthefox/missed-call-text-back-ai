@@ -1,0 +1,87 @@
+{
+  "schema": "JUNO_SHOEBILLY_PRODUCTION_CONTRACT_V2",
+  "status": "FUTURE_READY_AFTER_CLICK_PEN_NOT_RENDERED_OR_UPLOADED",
+  "date": "2027-01-01",
+  "lane": "ShoeBilly",
+  "topic": "Manual interior day/night prismatic rearview mirror",
+  "dedupe": {
+    "complete_prior_inventory_46_entries": "SHOEBILLY_TAPE_HOOK_01JAN/TOPIC_DEDUPE_CONCEPT_INVENTORY.json",
+    "also_exclude": [
+      "reversible stapler anvil",
+      "click-pen latch"
+    ],
+    "result": "distinct from fuel arrow and all recorded concepts; recheck current Studio all pages prior to production/upload"
+  },
+  "hook": "THIS MIRROR HAS TWO REFLECTIONS!",
+  "voiceScript": "Your car mirror has two reflections! One bounces off the shiny back. The other comes from the front glass. Flip the tab, and the bright reflection misses your eyes. The faint one stays, cutting headlight glare.",
+  "durationTargetSeconds": [
+    13.4,
+    15
+  ],
+  "primarySources": [
+    {
+      "url": "https://patents.google.com/patent/US5327288",
+      "anchor": "Prismatic mirror element 14, surfaces 92/94; rear metallic reflective coating; pivot lever 82."
+    },
+    {
+      "url": "https://patents.google.com/patent/US3542455A/en",
+      "anchor": "Prior-art conventional interior prism orientation and roughly 4% plain front glass reflectance, lines 156-160."
+    },
+    {
+      "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06325U/pdf/OM06325U.pdf#page=144",
+      "anchor": "Manual anti-glare lever changes reflected headlight intensity; separate auto anti-glare design; operation/setup parked per manufacturer safety caveat."
+    }
+  ],
+  "rayProof": {
+    "n": 1.52,
+    "illustrativeWedgeDegrees": 3,
+    "dayTiltDegrees": -4.562737759835989,
+    "nightTiltDegrees": 0,
+    "day": {
+      "frontDegrees": -9.125475519671978,
+      "rearDegrees": 0,
+      "frontReflectance": 0.04258067351510293,
+      "insideDegrees": -1.562737759835989,
+      "backInsideDegrees": -1.562737759835989
+    },
+    "night": {
+      "frontDegrees": 0,
+      "rearDegrees": 9.142082833066064,
+      "frontReflectance": 0.042579994960947345,
+      "insideDegrees": 0,
+      "backInsideDegrees": 6
+    },
+    "nightVsDayRearDeflection": 9.142082833066064,
+    "notes": "Illustrative parallel incident ray; actual adjustment to driver's eyes differs, geometry and index are example values, no universal exact model claims."
+  },
+  "shotPlan": [
+    {
+      "beat": "hook",
+      "visual": "Original generic parked vehicle interior, punch close to physical mirror and manual tab; show main reflection and offset ghost briefly, no rapid flash."
+    },
+    {
+      "beat": "back",
+      "visual": "Cut to enlarged 3D transparent wedge cross-section, rear silver reflector; draw bright ray refracting twice and reflecting off the rear. Driver retina/eye icon at ray destination; thin faint front ray goes away."
+    },
+    {
+      "beat": "front",
+      "visual": "Camera rotates on a stable axis; label the nonparallel front surface, visibly separate weak ray from strong ray. Not a pair of parallel panes."
+    },
+    {
+      "beat": "tab",
+      "visual": "Actual hinged tab rotates the whole wedge to night position, with ray directions continuously tracking Snell's law; strong rear beam goes elsewhere, faint front beam meets eye."
+    },
+    {
+      "beat": "payoff",
+      "visual": "Return to original parked cabin view with same following lamps; brighter glare reduced but rear scene still visible; never imply automatic dimming or perfectly dark mirror."
+    }
+  ],
+  "hardGates": [
+    "native 1080x1920 H264 60fps export, genuine rendered frames; no generated soundtrack unless original",
+    "wedge front/back geometry and ray/refraction units independently verified",
+    "visual contrast between actual day/night reflection, no black/frozen frames, no abrupt excessive flash",
+    "usual caption timing and word audit, all words verified, -16 LUFS target, maximum -1.9dBTP, no clipping",
+    "no overlap with click pen or previously published topics; actual Studio rights checks, no premature upload"
+  ],
+  "disclosure": "The animated geometry is illustrative, not a universal wedge angle or automotive model. Manual prismatic mirror only; don't adjust angle while driving."
+}
