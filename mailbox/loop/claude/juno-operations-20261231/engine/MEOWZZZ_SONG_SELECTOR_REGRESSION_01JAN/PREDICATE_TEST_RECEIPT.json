@@ -1,0 +1,149 @@
+{
+  "scope": "V8 JavaScript independent predicate test only; actual Python Windows integration NOT tested",
+  "cases": [
+    {
+      "flag": "--song",
+      "value": "X-COOL!.mp3",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "flag": "--song",
+      "value": "X-COOL!",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "flag": "--song",
+      "value": "YARA YARA FUNK.mp3",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "flag": "--song",
+      "value": "NO BATIDAO.mp3",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "flag": "--song",
+      "value": "-X-COOL!.mp3",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "flag": "--song",
+      "value": "../X-COOL!.mp3",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "flag": "--song",
+      "value": "C:\\X-COOL!.mp3",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "flag": "--song",
+      "value": "X-COOL!.mp3 && cmd",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "flag": "--song",
+      "value": "X-COOL!.mp3;cmd",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "flag": "--song",
+      "value": "X-COOL!.mp3|cmd",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "flag": "--song",
+      "value": "X%PATH%.mp3",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "flag": "--song",
+      "value": "X$HOME.mp3",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "flag": "--song",
+      "value": "X`cmd`.mp3",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "flag": "--song",
+      "value": "X\u0000.mp3",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "flag": "--song",
+      "value": "X\n.mp3",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "flag": "--song",
+      "value": "",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "flag": "--song",
+      "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "flag": "--watermark",
+      "value": "meowzzz!",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "flag": "--watermark",
+      "value": "meowzzz",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "flag": "--chorus",
+      "value": "13.769433",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "flag": "--chorus",
+      "value": "13!",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "flag": "--chorus",
+      "value": "-1",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "flag": "--chorus",
+      "value": "13a",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "flag": "--unknown",
+      "value": "X!",
+      "expected": false,
+      "actual": false
+    }
+  ]
+}
