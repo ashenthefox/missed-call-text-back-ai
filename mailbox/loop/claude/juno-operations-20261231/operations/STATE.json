@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-31T14:35:00Z",
-  "status": "planning_and_source_handoff",
+  "as_of": "2027-01-01T13:28:00Z",
+  "status": "live_production_and_scheduled_queue",
   "publication": {
-    "ashen": "quiet_hold_no_new_public_action",
-    "other_lanes": "verify_current_account_and_specific_authorization",
+    "ashen": "Claude assigned; Juno does not act on Ashen",
+    "other_lanes": "owner standing upload permission for finished work; Meowzzz explicit flexible release timing Jan1 20:25 ICT; confirm actual account, completed appropriate QA and rights; no false E7",
     "delete": false
   },
   "channels": {
@@ -12,17 +12,38 @@
       "shorts": "pivot alignment; Tooth rejected",
       "last_known_old_catalogue": "private; reread Studio",
       "first_film_missing_native_shots": 12,
-      "recorded_complete_narration": false
+      "recorded_complete_narration": false,
+      "assignment": "Claude; stale Dec31 production details historical only, read Claude's current handoff rather than treating as live"
     },
     "ShoeBilly": {
-      "last_known": "healthy growth reported by owner; finger trap verified private master",
-      "next": "verify queue and phone haptics source",
-      "current_upload_status": "unverified"
+      "last_known": "Five original completed Shorts with actual Studio confirmations, Jan2–6 00:30 ICT",
+      "current_upload_status": "Airplane Jan2; tape hook Jan3; stapler Jan4; click pen Jan5; prism mirror Jan6; all no issues found",
+      "next": "Seatbelt inertia original, all384 base frames plus true mid-intermediates rendering; source privately backed up and exact hash verified",
+      "receipt_paths": [
+        "../channels/SHOEBILLY_PRISM_MIRROR_NEXT_01JAN/RELEASE_AND_PRIVATE_BACKUP_RECEIPT.json",
+        "../channels/SHOEBILLY_SEATBELT_INERTIA_NEXT_01JAN/SOURCE_DURABILITY_RECEIPT.json"
+      ],
+      "safe_commits": [
+        "9b4067251eb7a22e17b428eebadcfdeb776cae34",
+        "aeeaac28aef139c70e87999f28b147faf1774b66"
+      ]
     },
     "meowzzz": {
-      "last_known": "healthy growth reported by owner; edits separate",
-      "next": "verify actual source media and E7 gate",
-      "current_upload_status": "unverified"
+      "last_known": "Spoke published Jan1; Null scheduled Jan2 17:00, FlameFrags 10k Army scheduled Jan3 17:00 ICT; user granted flexible posting at20:25 ICT",
+      "current_upload_status": "3 actual finished separate fast releases verified; not E7",
+      "next": "Paragon prison escape 24-shot private fast edit correcting title overlay, then repeat finish QA and choose release timing independently; no duplicate native job.",
+      "native_E7": "Flame-2v1000 X-COOL strict numerical plan passed but actual visual/named-hero requirements and one source replacement did not. Exact learned store 36 good/49 bad,23 approved spans retained, no two clean new source ranges in bounded scout. Hold unchanged variant, no false certificate.",
+      "receipt_paths": [
+        "../channels/MEOWZZZ_FLAME_WAR_NATIVE_01JAN/FAST_SEPARATE_SPOKE_PUBLICATION_01JAN.json",
+        "../channels/MEOWZZZ_FLAME_WAR_NATIVE_01JAN/NULL_ARMY_ELECTROSOULS_SCHEDULED_01JAN.json",
+        "../channels/MEOWZZZ_FLAME_ARMY_FAST_01JAN/RELEASE_RECEIPT_01JAN.json"
+      ],
+      "safe_commits": [
+        "8185402e06b40a8e72c03a297aa18fea5bcd7019",
+        "58b1035793b64583f499b53088bcc1eea9ef88ca",
+        "1a8aadb6d1d82ca1072f9d30809faa754f4bf870",
+        "36b4f5574392596384e05b6ca5b15d12acef2a00"
+      ]
     },
     "Instagram": {
       "last_known": "disconnected",
@@ -45,5 +66,6 @@
     "source": "Windows Chrome original source + recovered cloud workspace + pinned Github handoff",
     "public_safe_only": true,
     "private_originals_retained": true
-  }
+  },
+  "historical_previous_state": "operations/STATE_20261231_HISTORICAL.json"
 }
