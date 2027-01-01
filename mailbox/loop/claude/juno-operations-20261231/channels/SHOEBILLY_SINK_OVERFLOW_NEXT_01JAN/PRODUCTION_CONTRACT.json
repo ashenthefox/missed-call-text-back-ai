@@ -1,0 +1,58 @@
+{
+  "status": "SOURCE_VALIDATED_PREPRODUCTION_ONLY",
+  "date": "2027-01-01",
+  "channel": "ShoeBilly",
+  "target_slot_if_free": "2027-01-09 00:30 Asia/Ho_Chi_Minh",
+  "title": "My Sink Has a SECRET Drain! 🚰",
+  "script": "My sink has a secret drain! When the plug closes, rising water reaches this tiny hole. It enters a hidden channel in the basin, bypasses the plug, and flows down the pipe. It helps prevent spills, but can still overflow.",
+  "dedupe": {
+    "status": "New semantic mechanism against complete 45-entry older-topic inventory and January 1 seven current concepts",
+    "inventory_commit": "47c40944b02563c056616a6b55c3c37b30c7291d",
+    "distinguish": "Not the storm drain, bottle vent, airplane window, or water bottle glugging. No reuse of previously produced media."
+  },
+  "sources": [
+    {
+      "url": "https://techcomm.kohler.com/techcomm/pdf/K-11160-1_spec_US-CA_Kohler_en.pdf#page=1",
+      "supports": "Real bathroom basin example with upper overflow opening and central main drain."
+    },
+    {
+      "url": "https://patents.google.com/patent/US4937899A/en",
+      "supports": "A conventional overflow duct links upper port with lower drain assembly; ports in its standpipe permit diverted water out."
+    },
+    {
+      "url": "https://patents.google.com/patent/EP3461959A1/en",
+      "supports": "Integrated and external overflow designs; entry above and exit downstream of stopper. Capacity must match inflow to prevent overfilling."
+    }
+  ],
+  "visual_beats": [
+    {
+      "t": "0–1.4",
+      "visual": "Immediately show recognizable sink, macro hole on wall, moving cyan droplets disappearing into it. Hook and visible premise in first half-second."
+    },
+    {
+      "t": "1.4–4.2",
+      "visual": "Wide three-quarter sink, stopper seated; relative water level rises toward hole, flow from upper tap clearly distinguished."
+    },
+    {
+      "t": "4.2–7.1",
+      "visual": "Cutaway of ceramic reveals one continuous enclosed path from upper port to lower pipe while water continues moving."
+    },
+    {
+      "t": "7.1–10.8",
+      "visual": "Macro lower drain: seated plug still shut; blue flow runs past plug through side port into common pipe. Match the channel and body in prior shot."
+    },
+    {
+      "t": "10.8–14.1",
+      "visual": "Contrast modest inflow and larger inflow via clearly schematic water levels; overflow can still be exceeded. Resolve without flood stunt or claims of guaranteed safety."
+    }
+  ],
+  "controls": [
+    "Stopper sealed and upper entry dry: no flow through overflow channel.",
+    "As water reaches entry opening, connected path descends to lower port below plug.",
+    "No flow through closed main drain disc; downstream pipe receives overflow.",
+    "Unblocked schematic flow capacity is finite; avoid quantified claims or real plumbing test instructions.",
+    "Inspect true 3D geometry, channel continuity, distinct flow paths, water plane and droplets for clipping, real visible motion and cut-caption sync."
+  ],
+  "production": "Native Blender original method; original Chatterbox voice, independently verify exact words and timing. No fabricated CFD results; animated illustrative flow only. Real 1080x1920 H264 CFR60 decoded QA, nine established gates, no black/freeze, −16 LUFS target, visual anchors, private receipt. Do not start competing heavy render or upload before verified complete. No private IDs/analytics/media in shared repository.",
+  "description": "That little hole near the top of some bathroom sinks connects to a hidden overflow passage. Water can bypass a closed stopper and reach the drain pipe, but the overflow has limited capacity. Original 3D schematic. Sources: https://patents.google.com/patent/US4937899A/en and https://patents.google.com/patent/EP3461959A1/en #Shorts #Science #HowItWorks"
+}
