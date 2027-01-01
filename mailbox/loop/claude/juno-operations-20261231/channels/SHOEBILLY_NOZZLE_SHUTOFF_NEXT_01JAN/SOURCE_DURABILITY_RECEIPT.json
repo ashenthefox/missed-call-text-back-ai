@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-01",
+  "archive": {
+    "name": "SHOEBILLY_NOZZLE_SHUTOFF_FROZEN_SOURCE_VOICE_MIX_01JAN.zip",
+    "bytes": 16506597,
+    "sha256": "83b93a56ec98fcbe275e9ec2d4b3a4b670232a5ef95d08713c8a2a7a0603b762",
+    "member_count": 152,
+    "actual_pc_disk_sha_verified": true
+  },
+  "source_qa_commit": "a07067d4e012e1afe94a2e25a2f3bb0cf39997e6",
+  "native": {
+    "planned_base": 426,
+    "planned_true_half": 419,
+    "render_quality": "6 SPP",
+    "actual_stage": "render launched"
+  },
+  "note": "Private original archive excluded from shared repository. Educational schematic only; no real fueling, repair, test or bypass. No final film or publication yet."
+}
