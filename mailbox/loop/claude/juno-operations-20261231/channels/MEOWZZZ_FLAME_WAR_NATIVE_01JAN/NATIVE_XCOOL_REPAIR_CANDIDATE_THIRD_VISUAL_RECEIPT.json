@@ -1,0 +1,960 @@
+{
+  "schema": "juno_xcool_protected_repair_candidate_actual_third_visual_review_v1",
+  "date": "2027-01-01",
+  "scope": "Actual protected keep_good replacement plan and 18 physically reviewed fresh close-up strips. Not final film, not E7.",
+  "actual_repair": {
+    "status": "Candidate found; visual gate still pending",
+    "kept": 13,
+    "new_or_replaced": 18,
+    "current_shots": 31,
+    "plan_sha256": "b71a07f5db0aadb3532ce3f8ef916d3ecfe85b699d064dc8cf92d6e90bd2d237",
+    "native_learned_store_before_next": {
+      "good": 26,
+      "bad": 41
+    },
+    "numeric_floor_character_100_and_isolation_100": "Actual protected computed planning metrics only, contradicted by several actual masks; not actual visual acceptance."
+  },
+  "actual_plan": {
+    "D": 13.003,
+    "T": 24,
+    "floors": [
+      "STILL TRASH (only the floor) shots per second of the edit: 1.29  (at least 1.2, expected 1.8)",
+      "STILL TRASH (only the floor) cuts per second after the chorus hits: 1.86  (at least 1.3, expected 1.9)",
+      "STILL TRASH (only the floor) different footage moments in one edit: 21  (at least 20, expected 30)",
+      "STILL TRASH (only the floor) times one moment is used: 2  (at most 2, expected 1)",
+      "STILL TRASH (only the floor) seconds of source footage shown twice: 0.01  (at most 0.1, expected 0.0)",
+      "OK                           back-to-back shots of the same moment: 0  (at most 0, expected 0)",
+      "OK                           longest shot before the chorus, s: 1.39  (at most 2.6, expected 2.0)",
+      "STILL TRASH (only the floor) longest shot after the chorus, s: 0.86  (at most 1.1, expected 0.8)",
+      "OK                           shots containing menu / blank / near-black frames: 0  (at most 0, expected 0)",
+      "OK                           shots without a hand-made box on the subject: 0  (at most 0, expected 0)",
+      "OK                           shots that run outside the ranges you marked: 0  (at most 0, expected 0)",
+      "OK                           % of chorus shots that show a character big in frame: 100  (at least 55, expected 80)",
+      "OK                           % of chorus shots where the character is cleanly cut out from the background: 100  (at least 50, expected 80)",
+      "STILL TRASH (only the floor) different solid background colours in the chorus: 4  (at least 3, expected 5)"
+    ],
+    "main": "wemmbu",
+    "shots": [
+      {
+        "hasbox": false,
+        "hue": "purple",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_00425",
+        "phase": "A",
+        "speed": 0.85,
+        "ss": 42.8,
+        "t0": 0,
+        "t1": 0.929
+      },
+      {
+        "hasbox": false,
+        "hue": "magenta",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_00380",
+        "phase": "A",
+        "speed": 0.7,
+        "ss": 38.6,
+        "t0": 0.929,
+        "t1": 2.322
+      },
+      {
+        "hasbox": false,
+        "hue": "red",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_03350",
+        "phase": "A",
+        "speed": 0.7,
+        "ss": 335.3,
+        "t0": 2.322,
+        "t1": 3.715
+      },
+      {
+        "hasbox": false,
+        "hue": "purple",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_05740",
+        "phase": "A",
+        "speed": 0.85,
+        "ss": 574.1,
+        "t0": 3.715,
+        "t1": 4.644
+      },
+      {
+        "hasbox": false,
+        "hue": "magenta",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_24610",
+        "phase": "A",
+        "speed": 0.7,
+        "ss": 2461.2,
+        "t0": 4.644,
+        "t1": 5.573
+      },
+      {
+        "hasbox": false,
+        "hue": "purple",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_07170",
+        "phase": "A",
+        "speed": 1,
+        "ss": 717.8,
+        "t0": 5.573,
+        "t1": 6.966
+      },
+      {
+        "hasbox": true,
+        "hue": "magenta",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_00530",
+        "phase": "A",
+        "speed": 0.65,
+        "ss": 53.25,
+        "t0": 6.966,
+        "t1": 8.359
+      },
+      {
+        "hasbox": true,
+        "hue": "red",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_24768",
+        "phase": "A",
+        "speed": 0.45,
+        "ss": 2476.77,
+        "t0": 8.359,
+        "t1": 9.752
+      },
+      {
+        "hasbox": true,
+        "hue": "purple",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_22644",
+        "phase": "A",
+        "speed": 0.55,
+        "ss": 2264.45,
+        "t0": 9.752,
+        "t1": 10.681
+      },
+      {
+        "hasbox": true,
+        "hue": "blue",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_22494",
+        "phase": "A",
+        "speed": 0.45,
+        "ss": 2249.45,
+        "t0": 10.681,
+        "t1": 11.61
+      },
+      {
+        "hasbox": true,
+        "hue": "blue",
+        "kind": "hero",
+        "mode": "cine",
+        "moment": "K00_03125",
+        "phase": "A",
+        "speed": 0.5,
+        "ss": 312.47,
+        "t0": 11.61,
+        "t1": 13.003
+      },
+      {
+        "hasbox": true,
+        "hue": "purple",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_01280",
+        "phase": "B",
+        "speed": 0.5,
+        "ss": 128.35,
+        "t0": 13.003,
+        "t1": 13.834
+      },
+      {
+        "hasbox": true,
+        "hue": "purple",
+        "kind": "action",
+        "mode": "haze",
+        "moment": "K00_22140",
+        "phase": "B",
+        "speed": 0.4866548042700797,
+        "ss": 2214.25,
+        "t0": 13.834,
+        "t1": 14.396
+      },
+      {
+        "hasbox": true,
+        "hue": "purple",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_23494",
+        "phase": "B",
+        "speed": 0.4,
+        "ss": 2349.75,
+        "t0": 14.396,
+        "t1": 14.734
+      },
+      {
+        "hasbox": true,
+        "hue": "magenta",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_00605",
+        "phase": "B",
+        "speed": 0.65,
+        "ss": 60.74,
+        "t0": 14.734,
+        "t1": 15.325
+      },
+      {
+        "hasbox": true,
+        "hue": "magenta",
+        "kind": "action",
+        "mode": "haze",
+        "moment": "K00_25554",
+        "phase": "B",
+        "speed": 0.65,
+        "ss": 2555.47,
+        "t0": 15.325,
+        "t1": 15.877
+      },
+      {
+        "hasbox": true,
+        "hue": "blue",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_25593",
+        "phase": "B",
+        "speed": 0.4,
+        "ss": 2559.3,
+        "t0": 15.877,
+        "t1": 16.378
+      },
+      {
+        "hasbox": true,
+        "hue": "red",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_00675",
+        "phase": "B",
+        "speed": 0.55,
+        "ss": 67.62,
+        "t0": 16.378,
+        "t1": 17.183
+      },
+      {
+        "hasbox": true,
+        "hue": "blue",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_22314",
+        "phase": "B",
+        "speed": 0.55,
+        "ss": 2231.81,
+        "t0": 17.183,
+        "t1": 17.647
+      },
+      {
+        "hasbox": true,
+        "hue": "magenta",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_22234",
+        "phase": "B",
+        "speed": 0.5,
+        "ss": 2223.45,
+        "t0": 17.647,
+        "t1": 18.112
+      },
+      {
+        "hasbox": true,
+        "hue": "red",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_24100",
+        "phase": "B",
+        "speed": 0.55,
+        "ss": 2410.31,
+        "t0": 18.112,
+        "t1": 18.344
+      },
+      {
+        "hasbox": true,
+        "hue": "magenta",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_00530",
+        "phase": "B",
+        "speed": 0.65,
+        "ss": 52.95,
+        "t0": 18.344,
+        "t1": 18.808
+      },
+      {
+        "hasbox": true,
+        "hue": "purple",
+        "kind": "action",
+        "mode": "haze",
+        "moment": "K00_25593",
+        "phase": "B",
+        "speed": 0.5,
+        "ss": 2559.54,
+        "t0": 18.808,
+        "t1": 19.664
+      },
+      {
+        "hasbox": true,
+        "hue": "blue",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_22644",
+        "phase": "B",
+        "speed": 0.65,
+        "ss": 2265.05,
+        "t0": 19.664,
+        "t1": 20.107
+      },
+      {
+        "hasbox": true,
+        "hue": "purple",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_00605",
+        "phase": "B",
+        "speed": 0.55,
+        "ss": 61.22,
+        "t0": 20.107,
+        "t1": 20.553
+      },
+      {
+        "hasbox": true,
+        "hue": "purple",
+        "kind": "action",
+        "mode": "haze",
+        "moment": "K00_25554",
+        "phase": "B",
+        "speed": 0.36,
+        "ss": 2555.83,
+        "t0": 20.553,
+        "t1": 21.13
+      },
+      {
+        "hasbox": true,
+        "hue": "red",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_23494",
+        "phase": "B",
+        "speed": 0.36,
+        "ss": 2349.93,
+        "t0": 21.13,
+        "t1": 21.595
+      },
+      {
+        "hasbox": true,
+        "hue": "magenta",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_22234",
+        "phase": "B",
+        "speed": 0.36,
+        "ss": 2224.17,
+        "t0": 21.595,
+        "t1": 22.184
+      },
+      {
+        "hasbox": true,
+        "hue": "red",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_22314",
+        "phase": "B",
+        "speed": 0.5,
+        "ss": 2231.45,
+        "t0": 22.184,
+        "t1": 22.756
+      },
+      {
+        "hasbox": true,
+        "hue": "magenta",
+        "kind": "action",
+        "mode": "solid",
+        "moment": "K00_24100",
+        "phase": "B",
+        "speed": 0.36,
+        "ss": 2410.43,
+        "t0": 22.756,
+        "t1": 23.22
+      },
+      {
+        "hasbox": true,
+        "hue": "purple",
+        "kind": "end",
+        "mode": "solid",
+        "moment": "K00_01280",
+        "phase": "C",
+        "speed": 0.5,
+        "ss": 127.95,
+        "t0": 23.22,
+        "t1": 24
+      }
+    ],
+    "theme": "purple"
+  },
+  "fresh_strips": 4,
+  "fresh_ids": 18,
+  "fresh_literal_code_hash_verified": 18,
+  "ambiguous_code_correction": "One literal header at 32a5b897 physically reread and hash exact; no guessed code saved.",
+  "fresh_rows": [
+    {
+      "id": "53094662",
+      "moment": "K00_24100",
+      "ok": true,
+      "subject": "Named dark armored back and rising readable MEOWZZZ wordmark",
+      "hero": "no",
+      "note": "Two mid frames readable, end context only, no hero face credit",
+      "code_hash_verified": true
+    },
+    {
+      "id": "8df9a41c",
+      "moment": "K00_22494",
+      "ok": true,
+      "subject": "Named Wemmbu airborne then fights beside cobblestone",
+      "hero": "yes",
+      "note": "Split build, actual central named body and jump more readable before previous noisy tail.",
+      "code_hash_verified": true
+    },
+    {
+      "id": "ca40ddbe",
+      "moment": "K00_03125",
+      "ok": true,
+      "subject": "Named Wemmbu frontal purple armor in dark chamber",
+      "hero": "yes",
+      "note": "Readable face/body majority; final short static transition, no clean-cutout credit.",
+      "code_hash_verified": true
+    },
+    {
+      "id": "21baa4a2",
+      "moment": "K00_22140",
+      "ok": false,
+      "subject": "Tiny floating armored cutout amid vast purple fog",
+      "hero": "no",
+      "note": "Only two small centrally readable samples; most blur and hero occupies far too little frame.",
+      "code_hash_verified": true
+    },
+    {
+      "id": "6d9771de",
+      "moment": "K00_00605",
+      "ok": false,
+      "subject": "Tiny lava figure with giant attached floor polygon",
+      "hero": "no",
+      "note": "White floor and orange objects remain stuck to subject; central body tiny.",
+      "code_hash_verified": true
+    },
+    {
+      "id": "600dc039",
+      "moment": "K00_25554",
+      "ok": true,
+      "subject": "New named purple shield fighter isolated against pale fog",
+      "hero": "yes",
+      "note": "K25554 actual central 3 named full body samples; shield context, first/exit transition.",
+      "code_hash_verified": true
+    },
+    {
+      "id": "f848a5ed",
+      "moment": "K00_00675",
+      "ok": false,
+      "subject": "Foreground totem and unrelated armor obscure named fighter",
+      "hero": "no",
+      "note": "Large POV totem and mesh obscure subject through first half; only late 2–3 clean named body frames, red treatment does not rescue.",
+      "code_hash_verified": true
+    },
+    {
+      "id": "08721d6e",
+      "moment": "K00_22314",
+      "ok": false,
+      "subject": "Named armor distorted with large attached cobblestone fragment",
+      "hero": "no",
+      "note": "Attached stone and heavy entry/exit blur, body partly chopped.",
+      "code_hash_verified": true
+    },
+    {
+      "id": "e252f6bf",
+      "moment": "K00_22234",
+      "ok": false,
+      "subject": "Bright green spill and cropped armor obscure central body",
+      "hero": "no",
+      "note": "Actual name visible but only two central samples with obvious green mask artifact and partial body.",
+      "code_hash_verified": true
+    },
+    {
+      "id": "97a7cc40",
+      "moment": "K00_24100",
+      "ok": false,
+      "subject": "Floating oversized torso with missing head and other cyan armor",
+      "hero": "no",
+      "note": "Actual 3 frames omit head; unrelated cyan figure intrudes, name at edge.",
+      "code_hash_verified": true
+    },
+    {
+      "id": "a1f04ecf",
+      "moment": "K00_00530",
+      "ok": true,
+      "subject": "Clearly readable named Wemmbu close armored portrait",
+      "hero": "yes",
+      "note": "Name and head/torso visible throughout 5 clear frames, unlike earlier massive torso crop; tinted background remains.",
+      "code_hash_verified": true
+    },
+    {
+      "id": "4f9a4cd9",
+      "moment": "K00_25593",
+      "ok": true,
+      "subject": "New named purple shield fighter full body in pale fog",
+      "hero": "yes",
+      "note": "K25593 clean visible whole body growing toward camera, name legible across majority; hit particles only at exit.",
+      "code_hash_verified": true
+    },
+    {
+      "id": "db6e23ec",
+      "moment": "K00_22644",
+      "ok": true,
+      "subject": "Named Wemmbu upright purple armor and gold ring particles",
+      "hero": "yes",
+      "note": "2–3 central clear; first/exit blur",
+      "code_hash_verified": true
+    },
+    {
+      "id": "3f916cc2",
+      "moment": "K00_00605",
+      "ok": false,
+      "subject": "Tiny named figure with huge attached white red lava polygon",
+      "hero": "no",
+      "note": "2 readable centers, bad cutout",
+      "code_hash_verified": true
+    },
+    {
+      "id": "cfd3c00b",
+      "moment": "K00_25554",
+      "ok": true,
+      "subject": "New named purple shield fighter isolated on pale background",
+      "hero": "yes",
+      "note": "K25554 3 central clear, actual shield occlusion; same encounter",
+      "code_hash_verified": true
+    },
+    {
+      "id": "706808bb",
+      "moment": "K00_23494",
+      "ok": true,
+      "subject": "Named Wemmbu dynamic weapon swing in red exterior",
+      "hero": "yes",
+      "note": "4 central clear, slight teal edge",
+      "code_hash_verified": true
+    },
+    {
+      "id": "32a5b897",
+      "moment": "K00_22234",
+      "ok": false,
+      "subject": "Bright green spill and particles corrupt central body",
+      "hero": "no",
+      "note": "Tiny/clipped legs, actual mask corruption",
+      "code_hash_verified": true
+    },
+    {
+      "id": "83a5a3da",
+      "moment": "K00_22314",
+      "ok": true,
+      "subject": "Red close named armored Wemmbu weapon swing",
+      "hero": "yes",
+      "note": "4 central readable, fills frame",
+      "code_hash_verified": true
+    }
+  ],
+  "fresh_actual_result": {
+    "ok": 10,
+    "rejected": 8,
+    "actual_readable_named_hero": 9
+  },
+  "current_31_exact_shot_keys": [
+    {
+      "id": "0ee7b907",
+      "moment": "K00_00425",
+      "t0": 0,
+      "t1": 0.929,
+      "phase": "A",
+      "actual_ok": true,
+      "actual_hero": "no",
+      "prior_exact_approved_reuse": true
+    },
+    {
+      "id": "4be8631b",
+      "moment": "K00_00380",
+      "t0": 0.929,
+      "t1": 2.322,
+      "phase": "A",
+      "actual_ok": true,
+      "actual_hero": "no",
+      "prior_exact_approved_reuse": true
+    },
+    {
+      "id": "ff7d4bfa",
+      "moment": "K00_03350",
+      "t0": 2.322,
+      "t1": 3.715,
+      "phase": "A",
+      "actual_ok": true,
+      "actual_hero": "no",
+      "prior_exact_approved_reuse": true
+    },
+    {
+      "id": "f62da8ac",
+      "moment": "K00_05740",
+      "t0": 3.715,
+      "t1": 4.644,
+      "phase": "A",
+      "actual_ok": true,
+      "actual_hero": "no",
+      "prior_exact_approved_reuse": true
+    },
+    {
+      "id": "c5f18830",
+      "moment": "K00_24610",
+      "t0": 4.644,
+      "t1": 5.573,
+      "phase": "A",
+      "actual_ok": true,
+      "actual_hero": "no",
+      "prior_exact_approved_reuse": true
+    },
+    {
+      "id": "793ae11f",
+      "moment": "K00_07170",
+      "t0": 5.573,
+      "t1": 6.966,
+      "phase": "A",
+      "actual_ok": true,
+      "actual_hero": "no",
+      "prior_exact_approved_reuse": true
+    },
+    {
+      "id": "af2520de",
+      "moment": "K00_00530",
+      "t0": 6.966,
+      "t1": 8.359,
+      "phase": "A",
+      "actual_ok": true,
+      "actual_hero": "yes",
+      "prior_exact_approved_reuse": true
+    },
+    {
+      "id": "cec621e9",
+      "moment": "K00_24768",
+      "t0": 8.359,
+      "t1": 9.752,
+      "phase": "A",
+      "actual_ok": true,
+      "actual_hero": "yes",
+      "prior_exact_approved_reuse": true
+    },
+    {
+      "id": "e3384247",
+      "moment": "K00_22644",
+      "t0": 9.752,
+      "t1": 10.681,
+      "phase": "A",
+      "actual_ok": true,
+      "actual_hero": "yes",
+      "prior_exact_approved_reuse": true
+    },
+    {
+      "id": "8df9a41c",
+      "moment": "K00_22494",
+      "t0": 10.681,
+      "t1": 11.61,
+      "phase": "A",
+      "actual_ok": true,
+      "actual_hero": "yes",
+      "prior_exact_approved_reuse": false
+    },
+    {
+      "id": "ca40ddbe",
+      "moment": "K00_03125",
+      "t0": 11.61,
+      "t1": 13.003,
+      "phase": "A",
+      "actual_ok": true,
+      "actual_hero": "yes",
+      "prior_exact_approved_reuse": false
+    },
+    {
+      "id": "7488576b",
+      "moment": "K00_01280",
+      "t0": 13.003,
+      "t1": 13.834,
+      "phase": "B",
+      "actual_ok": true,
+      "actual_hero": "yes",
+      "prior_exact_approved_reuse": true
+    },
+    {
+      "id": "21baa4a2",
+      "moment": "K00_22140",
+      "t0": 13.834,
+      "t1": 14.396,
+      "phase": "B",
+      "actual_ok": false,
+      "actual_hero": "no",
+      "prior_exact_approved_reuse": false
+    },
+    {
+      "id": "8083b99b",
+      "moment": "K00_23494",
+      "t0": 14.396,
+      "t1": 14.734,
+      "phase": "B",
+      "actual_ok": true,
+      "actual_hero": "yes",
+      "prior_exact_approved_reuse": true
+    },
+    {
+      "id": "6d9771de",
+      "moment": "K00_00605",
+      "t0": 14.734,
+      "t1": 15.325,
+      "phase": "B",
+      "actual_ok": false,
+      "actual_hero": "no",
+      "prior_exact_approved_reuse": false
+    },
+    {
+      "id": "600dc039",
+      "moment": "K00_25554",
+      "t0": 15.325,
+      "t1": 15.877,
+      "phase": "B",
+      "actual_ok": true,
+      "actual_hero": "yes",
+      "prior_exact_approved_reuse": false
+    },
+    {
+      "id": "111e1609",
+      "moment": "K00_25593",
+      "t0": 15.877,
+      "t1": 16.378,
+      "phase": "B",
+      "actual_ok": true,
+      "actual_hero": "yes",
+      "prior_exact_approved_reuse": true
+    },
+    {
+      "id": "f848a5ed",
+      "moment": "K00_00675",
+      "t0": 16.378,
+      "t1": 17.183,
+      "phase": "B",
+      "actual_ok": false,
+      "actual_hero": "no",
+      "prior_exact_approved_reuse": false
+    },
+    {
+      "id": "08721d6e",
+      "moment": "K00_22314",
+      "t0": 17.183,
+      "t1": 17.647,
+      "phase": "B",
+      "actual_ok": false,
+      "actual_hero": "no",
+      "prior_exact_approved_reuse": false
+    },
+    {
+      "id": "e252f6bf",
+      "moment": "K00_22234",
+      "t0": 17.647,
+      "t1": 18.112,
+      "phase": "B",
+      "actual_ok": false,
+      "actual_hero": "no",
+      "prior_exact_approved_reuse": false
+    },
+    {
+      "id": "97a7cc40",
+      "moment": "K00_24100",
+      "t0": 18.112,
+      "t1": 18.344,
+      "phase": "B",
+      "actual_ok": false,
+      "actual_hero": "no",
+      "prior_exact_approved_reuse": false
+    },
+    {
+      "id": "a1f04ecf",
+      "moment": "K00_00530",
+      "t0": 18.344,
+      "t1": 18.808,
+      "phase": "B",
+      "actual_ok": true,
+      "actual_hero": "yes",
+      "prior_exact_approved_reuse": false
+    },
+    {
+      "id": "4f9a4cd9",
+      "moment": "K00_25593",
+      "t0": 18.808,
+      "t1": 19.664,
+      "phase": "B",
+      "actual_ok": true,
+      "actual_hero": "yes",
+      "prior_exact_approved_reuse": false
+    },
+    {
+      "id": "db6e23ec",
+      "moment": "K00_22644",
+      "t0": 19.664,
+      "t1": 20.107,
+      "phase": "B",
+      "actual_ok": true,
+      "actual_hero": "yes",
+      "prior_exact_approved_reuse": false
+    },
+    {
+      "id": "3f916cc2",
+      "moment": "K00_00605",
+      "t0": 20.107,
+      "t1": 20.553,
+      "phase": "B",
+      "actual_ok": false,
+      "actual_hero": "no",
+      "prior_exact_approved_reuse": false
+    },
+    {
+      "id": "cfd3c00b",
+      "moment": "K00_25554",
+      "t0": 20.553,
+      "t1": 21.13,
+      "phase": "B",
+      "actual_ok": true,
+      "actual_hero": "yes",
+      "prior_exact_approved_reuse": false
+    },
+    {
+      "id": "706808bb",
+      "moment": "K00_23494",
+      "t0": 21.13,
+      "t1": 21.595,
+      "phase": "B",
+      "actual_ok": true,
+      "actual_hero": "yes",
+      "prior_exact_approved_reuse": false
+    },
+    {
+      "id": "32a5b897",
+      "moment": "K00_22234",
+      "t0": 21.595,
+      "t1": 22.184,
+      "phase": "B",
+      "actual_ok": false,
+      "actual_hero": "no",
+      "prior_exact_approved_reuse": false
+    },
+    {
+      "id": "83a5a3da",
+      "moment": "K00_22314",
+      "t0": 22.184,
+      "t1": 22.756,
+      "phase": "B",
+      "actual_ok": true,
+      "actual_hero": "yes",
+      "prior_exact_approved_reuse": false
+    },
+    {
+      "id": "53094662",
+      "moment": "K00_24100",
+      "t0": 22.756,
+      "t1": 23.22,
+      "phase": "B",
+      "actual_ok": true,
+      "actual_hero": "no",
+      "prior_exact_approved_reuse": false
+    },
+    {
+      "id": "db982ade",
+      "moment": "K00_01280",
+      "t0": 23.22,
+      "t1": 24,
+      "phase": "C",
+      "actual_ok": true,
+      "actual_hero": "yes",
+      "prior_exact_approved_reuse": true
+    }
+  ],
+  "actual_current_phase_results": {
+    "build": {
+      "shots": 11,
+      "readable_named": 5,
+      "all_ok": 11
+    },
+    "chorus": {
+      "shots": 19,
+      "readable_named": 10,
+      "visual_ok": 11,
+      "visual_reject": 8,
+      "actual_readable_fraction": 0.5263157894736842,
+      "desired_70pct_not_met": true
+    },
+    "end": {
+      "shots": 1,
+      "readable_named": 1,
+      "visual_ok": 1
+    }
+  },
+  "root_independent_visual_receipt_commit": "3806368341470b31aaa03278a5d137f284addf1a",
+  "actual_plan_and_good_and_previous_shots_versioned_backups": [
+    {
+      "bytes": 89654,
+      "name": "plan.before_repair_review_1948.json",
+      "sha256": "b71a07f5db0aadb3532ce3f8ef916d3ecfe85b699d064dc8cf92d6e90bd2d237"
+    },
+    {
+      "bytes": 72313,
+      "name": "good_shots.before_repair_review_1948.json",
+      "sha256": "cddc68b30529dfa2b29b3fb691a0402b386e27de3fb90ac83b58fb686cba03d3"
+    },
+    {
+      "bytes": 7358,
+      "name": "shots.before_repair_review_1948.json",
+      "sha256": "3b7f2611187f7fb7705625e6e0faa4852dcf252adb665a801c7ddd3e71156e80"
+    }
+  ],
+  "actual_disk_after_append": [
+    {
+      "bytes": 9734,
+      "keys": 76,
+      "name": "shots.json",
+      "sha256": "66cfb6418bb76bfcd611a40b2fba1a293973308263875b3189ead6baf93c5632"
+    },
+    {
+      "bytes": 89654,
+      "keys": 22,
+      "name": "plan.json",
+      "sha256": "b71a07f5db0aadb3532ce3f8ef916d3ecfe85b699d064dc8cf92d6e90bd2d237"
+    },
+    {
+      "bytes": 72313,
+      "keys": 5,
+      "name": "good_shots.json",
+      "sha256": "cddc68b30529dfa2b29b3fb691a0402b386e27de3fb90ac83b58fb686cba03d3"
+    }
+  ],
+  "actual_next_edit_fix_started": "19:53:17",
+  "scope_next": "Keep all original shot decisions and existing good store, repair actual poor spans only, no native config/protected change, no unchanged replan",
+  "e7": "NOT_CERTIFIED",
+  "publication": "NONE"
+}
