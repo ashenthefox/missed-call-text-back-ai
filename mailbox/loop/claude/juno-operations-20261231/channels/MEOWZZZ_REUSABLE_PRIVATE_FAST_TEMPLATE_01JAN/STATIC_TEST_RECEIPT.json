@@ -1,0 +1,207 @@
+{
+  "baseSha256": [
+    "740c4e5e81b95d88f99700619d7d991b5f1ed30f14f05a5e2ec76632389e360f",
+    "a8d27ac8d0d3d371009cd6fe5e3abb6a982f556fcbcd6495a70f81240737db12"
+  ],
+  "positive": [
+    {
+      "file": "PARROT-BOUNTY-HUNTERS-XCOOL-FAST-PRIVATE.mp4",
+      "syntax": true,
+      "planExact": true,
+      "muxExact": true,
+      "qaEmbedded": true,
+      "sourceParserExactApartFromErrorText": true
+    },
+    {
+      "file": "WEMMBU-STOLEN-IDENTITY-NOBATIDAO-FAST-PRIVATE.mp4",
+      "syntax": true,
+      "planExact": true,
+      "muxExact": true,
+      "qaEmbedded": true,
+      "sourceParserExactApartFromErrorText": true
+    },
+    {
+      "file": "PARAGON-PERFECT-PRISON-YARA-FAST-PRIVATE.mp4",
+      "syntax": true,
+      "planExact": true,
+      "muxExact": true,
+      "qaEmbedded": true,
+      "sourceParserExactApartFromErrorText": true
+    },
+    {
+      "file": "WEMMBU-FOUGHT-BACK-YARA-FAST-PRIVATE.mp4",
+      "syntax": true,
+      "planExact": true,
+      "muxExact": true,
+      "qaEmbedded": true,
+      "sourceParserExactApartFromErrorText": true
+    }
+  ],
+  "negative": [
+    {
+      "name": "path traversal",
+      "rejected": true,
+      "reason": "Error: local filenames only"
+    },
+    {
+      "name": "missing local audio hash",
+      "rejected": true,
+      "reason": "Error: exact local input sizes and track hash required"
+    },
+    {
+      "name": "wrong BPM",
+      "rejected": true,
+      "reason": "Error: cut grid not on measured half-beat clock"
+    },
+    {
+      "name": "drop not boundary",
+      "rejected": true,
+      "reason": "Error: explicit measured beat grid"
+    },
+    {
+      "name": "fake arbitrary listed cut",
+      "rejected": true,
+      "reason": "Error: cut grid not on measured half-beat clock"
+    },
+    {
+      "name": "unsafe hook",
+      "rejected": true,
+      "reason": "Error: safe hook"
+    },
+    {
+      "name": "overlap",
+      "rejected": true,
+      "reason": "Error: source overlap"
+    },
+    {
+      "name": "bad PTS",
+      "rejected": true,
+      "reason": "Error: invalid shot 0"
+    },
+    {
+      "name": "negative crop",
+      "rejected": true,
+      "reason": "Error: invalid shot 0"
+    },
+    {
+      "name": "source frame outside preroll",
+      "rejected": true,
+      "reason": "Error: preroll must bind actual selected source frame"
+    },
+    {
+      "name": "one missing shot",
+      "rejected": true,
+      "reason": "Error: 1200 frames and chorus boundary"
+    },
+    {
+      "name": "wrong total duration",
+      "rejected": true,
+      "reason": "Error: 1200 frames and chorus boundary"
+    },
+    {
+      "name": "blank proof evidence",
+      "rejected": true,
+      "reason": "Error: measured local beat evidence required"
+    },
+    {
+      "name": "injection file name",
+      "rejected": true,
+      "reason": "Error: local filenames only"
+    },
+    {
+      "name": "bad fade",
+      "rejected": true,
+      "reason": "Error: hook fade"
+    },
+    {
+      "name": "too short cut",
+      "rejected": true,
+      "reason": "Error: invalid shot 0"
+    },
+    {
+      "name": "unknown speed",
+      "rejected": true,
+      "reason": "Error: invalid shot 0"
+    },
+    {
+      "name": "partial crop key",
+      "rejected": true,
+      "reason": "Error: crop endpoint"
+    },
+    {
+      "name": "tampered anchor",
+      "rejected": true,
+      "reason": "Error: base anchor must be unique: Math.round(start*60)===9570"
+    }
+  ],
+  "receiptTests": {
+    "positive": {
+      "status": "PRIVATE_FAST_RECEIPT_STRUCTURAL_PASS",
+      "nativeE7": false,
+      "publishAuthorized": false,
+      "frames": 1200,
+      "sha256": "c1a22c4af181a24f5b6b46ea9e31946bad109aaf641d10bafe8dfad839e43a68"
+    },
+    "bad": [
+      {
+        "name": "false E7",
+        "rejected": true,
+        "reason": "Error: scope must stay private/non-E7"
+      },
+      {
+        "name": "false publish",
+        "rejected": true,
+        "reason": "Error: scope must stay private/non-E7"
+      },
+      {
+        "name": "missing source review",
+        "rejected": true,
+        "reason": "Error: actual source visual review required"
+      },
+      {
+        "name": "missing final review",
+        "rejected": true,
+        "reason": "Error: actual final visual review required"
+      },
+      {
+        "name": "wrong disk hash",
+        "rejected": true,
+        "reason": "Error: exact disk vs final output"
+      },
+      {
+        "name": "nearfreeze",
+        "rejected": true,
+        "reason": "Error: actual independent video QA"
+      },
+      {
+        "name": "wrong PTS",
+        "rejected": true,
+        "reason": "Error: source frame and output continuity"
+      },
+      {
+        "name": "wrong cut",
+        "rejected": true,
+        "reason": "Error: actual encoded cutting"
+      },
+      {
+        "name": "audio wrong",
+        "rejected": true,
+        "reason": "Error: actual local AAC QA"
+      },
+      {
+        "name": "source hash wrong",
+        "rejected": true,
+        "reason": "Error: local measured audio identity"
+      },
+      {
+        "name": "source predecode incomplete",
+        "rejected": true,
+        "reason": "Error: exact source predecode"
+      }
+    ],
+    "note": "Actual historical Bounty disk media metadata; synthetic review placeholders only to test structural validator; not proof of new review or runtime execution."
+  },
+  "browserRuntimeTested": false,
+  "actualNewTemplateRender": false,
+  "nativeE7": false
+}
