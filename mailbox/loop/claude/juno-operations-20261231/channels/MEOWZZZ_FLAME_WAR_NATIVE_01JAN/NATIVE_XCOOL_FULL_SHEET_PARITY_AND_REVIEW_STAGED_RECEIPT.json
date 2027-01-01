@@ -1,0 +1,946 @@
+{
+  "schema": "juno_native_clean_alias_full_review_equivalence_v1",
+  "scope": "Actual native local source/draft/sheet identity and reviewed decision continuity. Source-only no media, no printed codes, no private paths; current native gate still pending.",
+  "date": "2027-01-01",
+  "timezone": "UTC+07:00",
+  "review_stop": "87/87 requested by protected native engine at 17:37, no review present at that point",
+  "input_hash_parity": true,
+  "source_sha256": "4db501b088ab5d1f7b1980858634f4bfa3ff157de1fec349ee59862b92f62e44",
+  "index": {
+    "fps": 2,
+    "sheets": 87,
+    "old_sig": "d3b29b811377ac46d44c086b81eee2d3fd54d098b4c4b14c13aba6ea4812ba14",
+    "new_sig": "bb059658cea1d28591406f2a84b80b4a76b6e9059abf510772dade669cad65a0",
+    "source_range_mismatches": 0,
+    "printed_code_hashes_changed": 87,
+    "physical_literal_printed_code_hash_matches": 87,
+    "actual_frame_cells": 5547
+  },
+  "draft": {
+    "rows": 377,
+    "exact_semantic_fields_after_default_scene_normalization": true,
+    "only_serialization_change": "125 previous explicit false scene values are omitted by new source; exact protected check_full uses bool of get(scene).",
+    "native_new_protected_files_changed": 0
+  },
+  "image_pair_method": "Chromium actual paired files individually assigned to two local file inputs, createImageBitmap decode, draw identical natural-size images to canvas, compare every RGBA decoded pixel position, record difference bounding box and count. Literal printed new headers independently physically inspected from native crops; every SHA-256 matched new index. No rendering or media fetch from outside user files.",
+  "first44": {
+    "rows": [
+      {
+        "dp": 1768,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 903,
+        "maxy": 31,
+        "minx": 808,
+        "miny": 8,
+        "name": "full_0001.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1853,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 919,
+        "maxy": 31,
+        "minx": 816,
+        "miny": 8,
+        "name": "full_0002.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1733,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 911,
+        "maxy": 31,
+        "minx": 816,
+        "miny": 8,
+        "name": "full_0003.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1952,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 935,
+        "maxy": 31,
+        "minx": 832,
+        "miny": 8,
+        "name": "full_0004.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1820,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 951,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0005.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1802,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 943,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0006.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1986,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 951,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0007.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1546,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 943,
+        "maxy": 31,
+        "minx": 864,
+        "miny": 8,
+        "name": "full_0008.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1933,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 951,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0009.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1827,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 951,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0010.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1839,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 943,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0011.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1622,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 943,
+        "maxy": 31,
+        "minx": 856,
+        "miny": 8,
+        "name": "full_0012.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1947,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 951,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0013.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1804,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 943,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0014.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1923,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 951,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0015.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1996,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 951,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0016.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1911,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 951,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0017.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1723,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 943,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0018.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1817,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 943,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0019.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1807,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 943,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0020.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1829,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 943,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0021.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1925,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 951,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0022.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1866,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 951,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0023.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1878,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 943,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0024.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1840,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 943,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0025.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1857,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 943,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0026.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1884,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 943,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0027.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1863,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 943,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0028.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1843,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 943,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0029.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1795,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 943,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0030.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1827,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 943,
+        "maxy": 31,
+        "minx": 848,
+        "miny": 8,
+        "name": "full_0031.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1844,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 959,
+        "maxy": 31,
+        "minx": 864,
+        "miny": 8,
+        "name": "full_0032.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1934,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 977,
+        "maxy": 31,
+        "minx": 880,
+        "miny": 8,
+        "name": "full_0033.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1871,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 975,
+        "maxy": 31,
+        "minx": 880,
+        "miny": 8,
+        "name": "full_0034.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1835,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 975,
+        "maxy": 31,
+        "minx": 880,
+        "miny": 8,
+        "name": "full_0035.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1560,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 975,
+        "maxy": 31,
+        "minx": 880,
+        "miny": 8,
+        "name": "full_0036.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1812,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 975,
+        "maxy": 31,
+        "minx": 880,
+        "miny": 8,
+        "name": "full_0037.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1903,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 975,
+        "maxy": 31,
+        "minx": 880,
+        "miny": 8,
+        "name": "full_0038.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1718,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 975,
+        "maxy": 31,
+        "minx": 880,
+        "miny": 8,
+        "name": "full_0039.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1900,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 975,
+        "maxy": 31,
+        "minx": 880,
+        "miny": 8,
+        "name": "full_0040.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1972,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 983,
+        "maxy": 31,
+        "minx": 880,
+        "miny": 8,
+        "name": "full_0041.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1718,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 975,
+        "maxy": 31,
+        "minx": 880,
+        "miny": 8,
+        "name": "full_0042.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1898,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 975,
+        "maxy": 31,
+        "minx": 880,
+        "miny": 8,
+        "name": "full_0043.jpg",
+        "w": 1920
+      },
+      {
+        "dp": 1860,
+        "dp40": 0,
+        "dp44": 0,
+        "dp48": 0,
+        "dp64": 0,
+        "h": 1124,
+        "maxx": 975,
+        "maxy": 31,
+        "minx": 880,
+        "miny": 8,
+        "name": "full_0044.jpg",
+        "w": 1920
+      }
+    ],
+    "decoded_pixel_positions": 94955520,
+    "differing_pixel_positions": 80841,
+    "all_diff_y_lt_40": true,
+    "all_content_y44_onward_equal": true
+  },
+  "second43": {
+    "independent_root_commit": "eda34d7355e7a481f623f01f2592e2b4b27891f7",
+    "decoded_pixel_positions": 92279040,
+    "differing_pixel_positions": 79870,
+    "all_diff_y_lt_40": true,
+    "all_content_y44_onward_equal": true
+  },
+  "union": {
+    "pairs": 87,
+    "decoded_pixel_positions": 187234560,
+    "differing_pixels_all_header_only": 160711,
+    "actual_footage_and_annotations_pixel_parity": true
+  },
+  "review": {
+    "prior_original_decisions_preserved": true,
+    "ratings": 377,
+    "manual_keeps": 21,
+    "only_printed_codes_changed": true,
+    "bytes": 46074,
+    "sha256": "e8e4c66fc3138600c3ef814ac9836e2e48b2dc6ef16a1eb24e90a847bb53f08f",
+    "disk_readback": true
+  },
+  "drop_fixes": {
+    "protected_review_source_sha256": "a3ca58e41b8409f4aef2c5917a037b1442861f4f9c14433ee3b00bcf681ce658",
+    "protected_conversion_lines": "219–228, stable K(source, round(t0*10)), drop before trim.",
+    "reconstructed_review_keeps": 181,
+    "mapped_exactly": 19,
+    "mappings": [
+      {
+        "id": "K00_15170",
+        "matches": [
+          {
+            "id": "D218",
+            "role": "third",
+            "who": "group",
+            "rating": 2,
+            "t0": 1516.95,
+            "t1": 1517.6
+          }
+        ]
+      },
+      {
+        "id": "K00_15984",
+        "matches": [
+          {
+            "id": "D225",
+            "role": "third",
+            "who": "group",
+            "rating": 2,
+            "t0": 1598.45,
+            "t1": 1599.1
+          }
+        ]
+      },
+      {
+        "id": "K00_16184",
+        "matches": [
+          {
+            "id": "D231",
+            "role": "third",
+            "who": "group",
+            "rating": 2,
+            "t0": 1618.45,
+            "t1": 1619.1
+          }
+        ]
+      },
+      {
+        "id": "K00_16260",
+        "matches": [
+          {
+            "id": "D232",
+            "role": "third",
+            "who": "group",
+            "rating": 2,
+            "t0": 1625.95,
+            "t1": 1626.6
+          }
+        ]
+      },
+      {
+        "id": "K00_21284",
+        "matches": [
+          {
+            "id": "D278",
+            "role": "third",
+            "who": "group",
+            "rating": 2,
+            "t0": 2128.45,
+            "t1": 2129.95
+          }
+        ]
+      },
+      {
+        "id": "K00_21300",
+        "matches": [
+          {
+            "id": "D279",
+            "role": "third",
+            "who": "group",
+            "rating": 2,
+            "t0": 2129.95,
+            "t1": 2131.1
+          }
+        ]
+      },
+      {
+        "id": "K00_21360",
+        "matches": [
+          {
+            "id": "D280",
+            "role": "third",
+            "who": "group",
+            "rating": 2,
+            "t0": 2135.95,
+            "t1": 2137.45
+          }
+        ]
+      },
+      {
+        "id": "K00_21374",
+        "matches": [
+          {
+            "id": "D281",
+            "role": "third",
+            "who": "group",
+            "rating": 2,
+            "t0": 2137.45,
+            "t1": 2139.1
+          }
+        ]
+      },
+      {
+        "id": "K00_21474",
+        "matches": [
+          {
+            "id": "D282",
+            "role": "third",
+            "who": "group",
+            "rating": 2,
+            "t0": 2147.45,
+            "t1": 2149.1
+          }
+        ]
+      },
+      {
+        "id": "K00_25824",
+        "matches": [
+          {
+            "id": "D347",
+            "role": "third",
+            "who": "group",
+            "rating": 2,
+            "t0": 2582.45,
+            "t1": 2583.95
+          }
+        ]
+      },
+      {
+        "id": "K00_25840",
+        "matches": [
+          {
+            "id": "D348",
+            "role": "third",
+            "who": "group",
+            "rating": 2,
+            "t0": 2583.95,
+            "t1": 2585.6
+          }
+        ]
+      },
+      {
+        "id": "K00_26684",
+        "matches": [
+          {
+            "id": "D349",
+            "role": "third",
+            "who": "group",
+            "rating": 2,
+            "t0": 2668.45,
+            "t1": 2670.1
+          }
+        ]
+      },
+      {
+        "id": "K00_26701",
+        "matches": [
+          {
+            "id": "D350",
+            "role": "third",
+            "who": "group",
+            "rating": 2,
+            "t0": 2670.1,
+            "t1": 2671.1
+          }
+        ]
+      },
+      {
+        "id": "K00_26720",
+        "matches": [
+          {
+            "id": "D352",
+            "role": "third",
+            "who": "group",
+            "rating": 2,
+            "t0": 2671.95,
+            "t1": 2673.1
+          }
+        ]
+      },
+      {
+        "id": "K00_26904",
+        "matches": [
+          {
+            "id": "D356",
+            "role": "third",
+            "who": "group",
+            "rating": 2,
+            "t0": 2690.45,
+            "t1": 2692.1
+          }
+        ]
+      },
+      {
+        "id": "K00_26984",
+        "matches": [
+          {
+            "id": "D358",
+            "role": "third",
+            "who": "group",
+            "rating": 2,
+            "t0": 2698.45,
+            "t1": 2700.1
+          }
+        ]
+      },
+      {
+        "id": "K00_27154",
+        "matches": [
+          {
+            "id": "D359",
+            "role": "third",
+            "who": "group",
+            "rating": 2,
+            "t0": 2715.45,
+            "t1": 2716.1
+          }
+        ]
+      },
+      {
+        "id": "K00_27170",
+        "matches": [
+          {
+            "id": "D361",
+            "role": "third",
+            "who": "group",
+            "rating": 2,
+            "t0": 2716.95,
+            "t1": 2718.6
+          }
+        ]
+      },
+      {
+        "id": "K00_27200",
+        "matches": [
+          {
+            "id": "D362",
+            "role": "third",
+            "who": "group",
+            "rating": 2,
+            "t0": 2719.95,
+            "t1": 2721.6
+          }
+        ]
+      }
+    ],
+    "scope": "Only previously rejected as actual non-Wemmbu generic third moments, group rating2. All same exact reviewed times and source. New actual postconversion check pending.",
+    "bytes": 744,
+    "sha256": "111457727352b466445d5d25539bf221791e24f711826de3be703ad8eba2270f",
+    "disk_readback": true
+  },
+  "picks": {
+    "hook": "MISSION: SURVIVE WEMMBU",
+    "working_title": "Surviving Wemmbu | Unstable SMP Edit",
+    "scope": "Grounded challenge not an asserted kill or outcome. Original approved metadata unchanged.",
+    "bytes": 445,
+    "sha256": "c2b9fb2e11304ed97e04868e989ad067cab6153760ef009ac9f86ebac9e8bef5",
+    "disk_readback": true
+  },
+  "actual_native_go_started": "17:41:25",
+  "actual_native_new_review_pass": "PENDING",
+  "actual_plan_pass": "PENDING",
+  "actual_shot_visual_pass": "PENDING",
+  "actual_render_and_final_visual_pass": "PENDING",
+  "e7": "NOT_CERTIFIED",
+  "publication": "NONE"
+}
