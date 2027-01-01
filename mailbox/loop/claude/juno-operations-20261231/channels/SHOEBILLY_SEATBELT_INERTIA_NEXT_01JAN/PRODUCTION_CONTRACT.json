@@ -1,0 +1,42 @@
+{
+  "schema": "JUNO_SHOEBILLY_ORIGINAL_NEXT_CONTRACT",
+  "state": "Preproduction only, not a rendered or published film",
+  "date": "2027-01-01",
+  "concept": "Webbing-sensitive seat belt emergency locking retractor",
+  "dedupe": {
+    "prior_inventory": "47c40944b02563c056616a6b55c3c37b30c7291d",
+    "also_checked_new": [
+      "reversible stapler anvil",
+      "click pen latch",
+      "manual prismatic mirror"
+    ],
+    "result": "Distinct from all recorded concepts; repeat live full queue check before release."
+  },
+  "title": "Why Does Your Seatbelt Suddenly Lock?",
+  "hook": "MY SEATBELT JUST JAMMED!",
+  "script": "My seatbelt just jammed! Pull slowly, and the reel turns freely. Yank it, and a heavy wheel lags behind, flipping a tiny lever into teeth. That triggers the lock and stops the belt. It's doing exactly what it should.",
+  "source_evidence": [
+    {
+      "url": "https://patents.google.com/patent/US4485986A/en",
+      "scope": "Original 1984 patent, Description/Summary and Fig. 1–11: webbing-sensitive inertia wheel lags rotating disc, drives sensor arm pawl into fixed internal ratchet teeth, arrests cam disc; resulting axial locking ring couples reel cogwheel to fixed housing."
+    },
+    {
+      "url": "https://www.nhtsa.gov/interpretations/nht81-114",
+      "scope": "Official historic interpretation differentiates webbing-sensitive and vehicle-sensitive emergency-locking retractors. Do not present 1981 numerical thresholds as current or universal."
+    }
+  ],
+  "visual_contract": [
+    "Opening: stylized car interior, identical belt drawn gently versus abrupt tug; no dangerous demonstration by real person.",
+    "Cutaway: woven belt on reel with visibly separate cam disc, heavier inertial wheel, spring-biased pivot lever and fixed ring of teeth. Slow condition shown all drive components co-rotate with lever clear.",
+    "Rapid payout cut: reel and cam accelerate; heavy wheel lags relative motion; actual pivot linkage drives lever outward; show visible tooth contact, no clipping.",
+    "Macro second stage: fixed ratchet arrests cam; axial locking ring engages reel cogwheel and frame, spool stops; belt tension maintained, no unphysical stretching.",
+    "Final matching original shot, slow movement and stopped contrast, factual caption 'INERTIA LOCK'. Educational illustrative mechanism, not vehicle modification/test instructions."
+  ],
+  "qa": [
+    "Source-specific mechanical architecture, no blanket claim that every belt uses same mechanism.",
+    "Motion/path validation on scripted rigid joints, no overlap except intended contact; matched normal and abrupt payout with synchronized geometry, proof actual frames.",
+    "No numerical lock threshold, no safety certification or repair advice.",
+    "Original native Blender, real moving intermediate frames, verified narration, full final technical/visual/audio gates. Do not invoke heavy render until currently active mirror is complete and resources recover."
+  ],
+  "status": "Queued as sixth distinct candidate after mirror; title/script may refine based on real asset timing."
+}
