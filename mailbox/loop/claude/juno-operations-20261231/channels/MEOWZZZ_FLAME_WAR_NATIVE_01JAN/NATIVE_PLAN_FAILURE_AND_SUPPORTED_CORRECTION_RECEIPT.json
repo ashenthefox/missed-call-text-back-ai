@@ -1,0 +1,249 @@
+{
+  "schema": "MEOWZZZ_NATIVE_PLAN_FAILURE_AND_SUPPORTED_CORRECTION_V1",
+  "native_review_full": "PASS",
+  "native_material": {
+    "keep": 181,
+    "seconds": 286.28,
+    "intro": 82,
+    "third": 32,
+    "fight": 67,
+    "coverage_pct": 100
+  },
+  "native_plan": "FAIL",
+  "native_plan_checked": {
+    "variants": 1000,
+    "concepts": 100,
+    "failed": [
+      {
+        "metric": "shots_per_second",
+        "actual": 0.96,
+        "min": 1.2
+      },
+      {
+        "metric": "large_character_chorus_pct",
+        "actual": 42.86,
+        "min": 55
+      },
+      {
+        "metric": "clean_cutout_chorus_pct",
+        "actual": 28.57,
+        "min": 50
+      }
+    ],
+    "passed_or_floor_met": {
+      "chorus_cuts_s": 1.49,
+      "distinct_moments": 20,
+      "max_uses": 2,
+      "overlap_seconds": 0.03,
+      "adjacent_same": 0,
+      "longest_build_s": 2.09,
+      "longest_chorus_s": 1.04,
+      "junk": 0,
+      "unframed": 0,
+      "outside": 0,
+      "hues": 4
+    }
+  },
+  "original_song": "NO BATIDAO.mp3",
+  "original_song_bpm": 86,
+  "correction": {
+    "reason": "Postconversion thirds 19 generic group (all rating 2) vs 13 visible-name Wemmbu. Exact original plan.py chooses most frequent third who before strong filter. Group thirds were genuinely reviewed as non-target or obscured context; never relabeled as named.",
+    "native_supported_drop_records": [
+      {
+        "id": "K00_15170",
+        "iso": 1,
+        "score": 2,
+        "t0": 1516.95,
+        "t1": 1517.6,
+        "what": "player visible with name tag, body 33% of the frame",
+        "who": "group"
+      },
+      {
+        "id": "K00_15984",
+        "iso": 1,
+        "score": 2,
+        "t0": 1598.45,
+        "t1": 1599.1,
+        "what": "player visible with name tag, body 37% of the frame",
+        "who": "group"
+      },
+      {
+        "id": "K00_16184",
+        "iso": 1,
+        "score": 2,
+        "t0": 1618.45,
+        "t1": 1619.1,
+        "what": "player visible with name tag, body 37% of the frame",
+        "who": "group"
+      },
+      {
+        "id": "K00_16260",
+        "iso": 0.2985773839574436,
+        "score": 2,
+        "t0": 1625.95,
+        "t1": 1626.6,
+        "what": "player visible with name tag, body 33% of the frame",
+        "who": "group"
+      },
+      {
+        "id": "K00_21284",
+        "iso": 0.26485619363769514,
+        "score": 2,
+        "t0": 2128.45,
+        "t1": 2129.95,
+        "what": "player visible with name tag, body 59% of the frame",
+        "who": "group"
+      },
+      {
+        "id": "K00_21300",
+        "iso": 0.28074365612932634,
+        "score": 2,
+        "t0": 2129.95,
+        "t1": 2131.097,
+        "what": "player visible with name tag, body 63% of the frame",
+        "who": "group"
+      },
+      {
+        "id": "K00_21360",
+        "iso": 1,
+        "score": 2,
+        "t0": 2135.95,
+        "t1": 2137.45,
+        "what": "player visible with name tag, body 51% of the frame",
+        "who": "group"
+      },
+      {
+        "id": "K00_21374",
+        "iso": 1,
+        "score": 2,
+        "t0": 2137.45,
+        "t1": 2139.1,
+        "what": "player visible with name tag, body 52% of the frame",
+        "who": "group"
+      },
+      {
+        "id": "K00_21474",
+        "iso": 0.3239327968239223,
+        "score": 2,
+        "t0": 2147.45,
+        "t1": 2149.1,
+        "what": "player visible with name tag, body 56% of the frame",
+        "who": "group"
+      },
+      {
+        "id": "K00_25824",
+        "iso": 0.9362250469713469,
+        "score": 2,
+        "t0": 2582.45,
+        "t1": 2583.95,
+        "what": "player visible with name tag, body 71% of the frame",
+        "who": "group"
+      },
+      {
+        "id": "K00_25840",
+        "iso": 0.9262830840030447,
+        "score": 2,
+        "t0": 2583.95,
+        "t1": 2585.6,
+        "what": "player visible with name tag, body 71% of the frame",
+        "who": "group"
+      },
+      {
+        "id": "K00_26684",
+        "iso": 1,
+        "score": 2,
+        "t0": 2668.45,
+        "t1": 2670.1,
+        "what": "player visible with name tag, body 53% of the frame",
+        "who": "group"
+      },
+      {
+        "id": "K00_26701",
+        "iso": 0.8815916993102668,
+        "score": 2,
+        "t0": 2670.1,
+        "t1": 2671.1,
+        "what": "player visible with name tag, body 48% of the frame",
+        "who": "group"
+      },
+      {
+        "id": "K00_26720",
+        "iso": 0.4058887665890713,
+        "score": 2,
+        "t0": 2671.95,
+        "t1": 2673.1,
+        "what": "player visible with name tag, body 35% of the frame",
+        "who": "group"
+      },
+      {
+        "id": "K00_26904",
+        "iso": 1,
+        "score": 2,
+        "t0": 2690.45,
+        "t1": 2692.1,
+        "what": "player visible with name tag, body 64% of the frame",
+        "who": "group"
+      },
+      {
+        "id": "K00_26984",
+        "iso": 0.46788902493863044,
+        "score": 2,
+        "t0": 2698.45,
+        "t1": 2700.1,
+        "what": "player visible with name tag, body 61% of the frame",
+        "who": "group"
+      },
+      {
+        "id": "K00_27154",
+        "iso": 0.6486951368249549,
+        "score": 2,
+        "t0": 2715.45,
+        "t1": 2716.1,
+        "what": "player visible with name tag, body 68% of the frame",
+        "who": "group"
+      },
+      {
+        "id": "K00_27170",
+        "iso": 0.5272040651255515,
+        "score": 2,
+        "t0": 2716.95,
+        "t1": 2718.6,
+        "what": "player visible with name tag, body 73% of the frame",
+        "who": "group"
+      },
+      {
+        "id": "K00_27200",
+        "iso": 0.04383054490120873,
+        "score": 2,
+        "t0": 2719.95,
+        "t1": 2721.6,
+        "what": "player visible with name tag, body 82% of the frame",
+        "who": "group"
+      }
+    ],
+    "selection": "YARA YARA FUNK.mp3",
+    "selection_bpm": 103,
+    "x_cool_bpm": 129,
+    "x_cool_selection_blocker": "Controller accepts only safe option punctuation; actual existing owner-local track contains ! and exact matching requires literal. No unsupported workaround, no duplicate bytes or source rename performed.",
+    "actual_files_byte_readback": [
+      {
+        "file": "box_fixes.json",
+        "bytes": 744,
+        "equal": true,
+        "sha256": "111457727352b466445d5d25539bf221791e24f711826de3be703ad8eba2270f"
+      },
+      {
+        "file": "picks.json",
+        "bytes": 445,
+        "equal": true,
+        "sha256": "c2b9fb2e11304ed97e04868e989ad067cab6153760ef009ac9f86ebac9e8bef5"
+      }
+    ],
+    "original_review_sha256": "e0bee7e7c986b929c04b64cc0e5e287887bbd88f7515b3b37e5e86512d177a2c",
+    "original_review_modified": false,
+    "protected_engine_modified": false,
+    "thresholds_lowered": false,
+    "actual_native_retry": "ACTIVE_NOT_VERIFIED"
+  },
+  "release": "HOLD"
+}
