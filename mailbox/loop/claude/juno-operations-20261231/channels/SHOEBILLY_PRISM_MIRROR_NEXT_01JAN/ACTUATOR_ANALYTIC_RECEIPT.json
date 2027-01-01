@@ -1,0 +1,115 @@
+{
+  "status": "ANALYTIC_ORIGINAL_FOUR_BAR_LINKAGE_401_STATES",
+  "states": 401,
+  "max_link_length_error": 1.3877787807814457e-16,
+  "min_sampled_link_outer_clearance_from_prism": 0.044753998462699465,
+  "relative_lever_sweep_deg": 28.902266128725252,
+  "rows": [
+    {
+      "state": 0,
+      "mirror_tilt_deg": -4.562737759835989,
+      "lever_relative_deg": 23.208798781935542,
+      "lever_pivot": [
+        0.07029829382817782,
+        -0.6275811898749413
+      ],
+      "fixed_rod_pivot": [
+        0.42,
+        -0.46
+      ],
+      "crank_pin": [
+        0.2313752806394869,
+        -0.5732285972984196
+      ],
+      "handle_end": [
+        -0.20448009543817292,
+        -0.7203003183878313
+      ]
+    },
+    {
+      "state": 100,
+      "mirror_tilt_deg": -3.4220533198769916,
+      "lever_relative_deg": 11.999468379173022,
+      "lever_pivot": [
+        0.08277786248633134,
+        -0.6260573659675238
+      ],
+      "fixed_rod_pivot": [
+        0.42,
+        -0.46
+      ],
+      "crank_pin": [
+        0.2508764546985007,
+        -0.6007026169786892
+      ],
+      "handle_end": [
+        -0.20397855952266336,
+        -0.6693095848308299
+      ]
+    },
+    {
+      "state": 200,
+      "mirror_tilt_deg": -2.2813688799179945,
+      "lever_relative_deg": 5.022703616323641,
+      "lever_pivot": [
+        0.09522462270053293,
+        -0.6242854084723919
+      ],
+      "fixed_rod_pivot": [
+        0.42,
+        -0.46
+      ],
+      "crank_pin": [
+        0.26503007999572503,
+        -0.6161548074631986
+      ],
+      "handle_end": [
+        -0.19444351033244178,
+        -0.6381552572527804
+      ]
+    },
+    {
+      "state": 300,
+      "mirror_tilt_deg": -1.1406844399589973,
+      "lever_relative_deg": -0.6751912576491574,
+      "lever_pivot": [
+        0.10763364128185247,
+        -0.6222660196928718
+      ],
+      "fixed_rod_pivot": [
+        0.42,
+        -0.46
+      ],
+      "crank_pin": [
+        0.2775482704444943,
+        -0.6276529294305503
+      ],
+      "handle_end": [
+        -0.18222072611324241,
+        -0.6130765854344788
+      ]
+    },
+    {
+      "state": 400,
+      "mirror_tilt_deg": -0.0,
+      "lever_relative_deg": -5.693467346789712,
+      "lever_pivot": [
+        0.12,
+        -0.62
+      ],
+      "fixed_rod_pivot": [
+        0.42,
+        -0.46
+      ],
+      "crank_pin": [
+        0.2891613708859819,
+        -0.6368650704112161
+      ],
+      "handle_end": [
+        -0.16856939739373378,
+        -0.5912301740043961
+      ]
+    }
+  ],
+  "limits": "Generic illustrative linkage, not exact patented actuator or force simulation."
+}

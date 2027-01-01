@@ -1,0 +1,130 @@
+{
+  "status": "ACTUAL_NATIVE_PREPRODUCTION_GATES_PASS_FULL_RENDER_NOT_YET_RUN",
+  "geometry": {
+    "blender": "5.3.0",
+    "actual_native_prism_vertices": 8,
+    "actual_native_prism_faces": 6,
+    "native_wedge_deg": 3.0000267639090508,
+    "native_min_wedge_thickness": 0.0711757242679596,
+    "native_ray_state_count": 401,
+    "native_ray_plane_hits": 1203,
+    "native_link_surface_pairs_clear": 1203,
+    "max_ray_position_direction_error": 2.384185795456517e-07,
+    "min_eye_plane_gap": 0.4818225277547933,
+    "actual_cabin_glass_IOR": 1.5199999809265137,
+    "actual_cabin_finite_eye_ray_controls": [
+      {
+        "mode": "day",
+        "sampled_eye_rays": 5151,
+        "native_valid_optical_paths": {
+          "weak": 4986,
+          "strong": 4787
+        },
+        "actual_native_emissive_lamp_bvh_hits": {
+          "weak": 0,
+          "strong": 42
+        }
+      },
+      {
+        "mode": "night",
+        "sampled_eye_rays": 5151,
+        "native_valid_optical_paths": {
+          "weak": 4994,
+          "strong": 4690
+        },
+        "actual_native_emissive_lamp_bvh_hits": {
+          "weak": 48,
+          "strong": 0
+        }
+      }
+    ],
+    "actual_case_support_connection": "Lower bezel support contacts wedge lower boundary with 0.002-unit gap, actual rod starts from that support and attaches to moving lever pivot; fixed pivot grounded on a stationary mount. Both support pieces are visible only in explanatory tab shot.",
+    "limits": "Illustrative ray plane; native intersections and linkage geometry, no commercial product or force simulation. Actual optical render brightness separately measured."
+  },
+  "actual_support": {
+    "status": "ACTUAL_NATIVE_VISIBLE_CASE_SUPPORTS_NONINTERSECTION_401_POSES",
+    "actual_support_vs_prism_surface_pair_checks": 1203,
+    "native_case_lower_support_assembly_clearance": 0.002000005915760994,
+    "native_prism_lower_bound": -0.550000011920929,
+    "native_support_upper_bound": -0.55200001783669,
+    "limits": "Visible schematic support connects the moving case lever pivot and grounds the stationary link; tiny assembly clearance does not claim force or material contact simulation."
+  },
+  "actual_native_optical_control": {
+    "status": "ACTUAL_CYCLES_FIXED_CAMERA_FIXED_LAMP_LINEAR_OPTICS_CONTROL",
+    "samples_per_render": 32,
+    "rows": [
+      {
+        "mode": "day",
+        "theta_deg": -4.562737759835989,
+        "actual_exr_size": [
+          270,
+          480
+        ],
+        "mirror_interior_box": [
+          30,
+          192,
+          239,
+          286
+        ],
+        "mean_linear_luma": 0.11902765835078483,
+        "p95_linear_luma": 0.12195425756163894,
+        "p99_linear_luma": 1.918726347347495,
+        "max_linear_luma": 3.7669035975456238,
+        "top1pct_mean_linear_luma": 3.3091877103207064
+      },
+      {
+        "mode": "night",
+        "theta_deg": 0.0,
+        "actual_exr_size": [
+          270,
+          480
+        ],
+        "mirror_interior_box": [
+          31,
+          193,
+          238,
+          286
+        ],
+        "mean_linear_luma": 0.06149082568118304,
+        "p95_linear_luma": 0.07842739040479063,
+        "p99_linear_luma": 0.12756587943807243,
+        "max_linear_luma": 0.2403763876646757,
+        "top1pct_mean_linear_luma": 0.18953145369725144
+      }
+    ],
+    "day_over_night_top1pct_linear_ratio": 17.459833952451216,
+    "day_over_night_p99_linear_ratio": 15.041062357736116,
+    "same_source_intensity": 4.5,
+    "same_camera_pose": true,
+    "not_exact_universal_vehicle_brightness": true
+  },
+  "failed_control_and_correction": "Initial wider aperture/fixed closer emitter had bright secondary ray still in finite viewing aperture; measured top1% ratio 1.04. Corrected physical aperture/source geometry at identical day-night emitter intensity. No artificial reflection overlay. Native camera-only typography fixed separately, preventing reflection of explanatory letters.",
+  "actual_stills": {
+    "count": 6,
+    "native_samples": 8,
+    "size": [
+      540,
+      960
+    ],
+    "all_captioned_anchors_reviewed": true,
+    "observations": [
+      "Opening: parked demo and normal mode fully legible, bright fixed following headlights and mirror tab visible; caption clear.",
+      "Metal coating: actual diagonal cutaway, gold strong ray hits eye, faint cyan misses, full label readability.",
+      "Front glass: close crop intentionally follows front ray origin; wedge and ray separation visible, extended beams leave shot, captions clear.",
+      "Tab: actual supporting stationary mount and moving lever assembly visible; rods clear, captions clear.",
+      "Redirect: cyan reaches eye, gold misses; complete diagram and moving tab in view.",
+      "Ending: same fixed following rear lights now faint in mirror, bright second reflection redirected out of alignment; labels fully legible and no lettering reflected."
+    ]
+  },
+  "planned_render": {
+    "base_frames": 405,
+    "true_intermediate_frames": 400,
+    "export_frames": 810,
+    "output_size": [
+      1080,
+      1920
+    ],
+    "fps": 60,
+    "duration_s": 13.5
+  }
+}

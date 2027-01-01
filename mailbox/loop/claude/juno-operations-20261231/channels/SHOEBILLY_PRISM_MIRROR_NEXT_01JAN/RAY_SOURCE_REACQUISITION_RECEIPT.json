@@ -1,0 +1,119 @@
+{
+  "status": "PINNED_GIT_SOURCE_EXACT_BYTES_LOCAL_JS_401_STATES_PASS",
+  "pinned_commit": "c11562058cc6f02ca7833d420c42b3e1a9efac98",
+  "files": {
+    "PRODUCTION_CONTRACT.json": {
+      "git_blob_sha1": "d7ecade86ce4e8bec1bcc1dc8528380886e887d1",
+      "sha256": "f3f365712f1230a5f8d46b6695b9cafc54a8295a01f9a3ada143c67281f477db"
+    },
+    "RAY_GEOMETRY_TEST.json": {
+      "git_blob_sha1": "91cd05b9556b20849f15b8c3743ee1dcfff1ce36",
+      "sha256": "a027f27571e9d422a48d2b4b1fe8967022c84db71acf93d8c24bd1553811ace7"
+    },
+    "README.md": {
+      "git_blob_sha1": "93f2525aaee68b72876a583cdc5ab1e9afc4ef81",
+      "sha256": "dcd4ae2dc596e8167b1f3e10d9c15be1fa7c523ba86c984763a87f81fe3daf91"
+    },
+    "trace_prism.js": {
+      "git_blob_sha1": "0b7b7d20fc7a8c4ab81053237caadc57ff96000e",
+      "sha256": "5e5c1099a5cd88d2f5bd2758546a90fa7041a90d492de32651939013a87c62f3"
+    }
+  },
+  "actual_local_result": {
+    "day": {
+      "thetaDeg": -4.562737759835987,
+      "frontPoint": [
+        4.440892098500626e-16,
+        0
+      ],
+      "backPoint": [
+        0.09982581069304396,
+        -0.0027234162953757466
+      ],
+      "exitPoint": [
+        1.3877787807814457e-17,
+        9.540979117872439e-18
+      ],
+      "weakDirection": [
+        -0.9873433870588588,
+        0.158597087082773
+      ],
+      "strongDirection": [
+        -0.9999999999999999,
+        -2.7755575615628914e-17
+      ],
+      "weakAngleDeg": -9.125475519671975,
+      "strongAngleDeg": 1.5902773407317586e-15,
+      "weakEyeY": 0.4818903610279162,
+      "strongEyeY": -7.372574772901431e-17,
+      "apertureMax": 0.005233595624294394,
+      "aperturePass": true,
+      "forwardPaths": true,
+      "unitErrors": [
+        0,
+        2.220446049250313e-16,
+        1.1102230246251565e-16,
+        5.551115123125783e-16,
+        2.220446049250313e-16
+      ]
+    },
+    "night": {
+      "thetaDeg": 0,
+      "frontPoint": [
+        0,
+        0
+      ],
+      "backPoint": [
+        0.1,
+        0
+      ],
+      "exitPoint": [
+        0,
+        -0.010510423526567649
+      ],
+      "weakDirection": [
+        -1,
+        0
+      ],
+      "strongDirection": [
+        -0.9872973758537457,
+        -0.15888326416683327
+      ],
+      "weakAngleDeg": 0,
+      "strongAngleDeg": 9.142082833066066,
+      "weakEyeY": 0,
+      "strongEyeY": -0.4932928193455846,
+      "apertureMax": 0.010510423526567649,
+      "aperturePass": true,
+      "forwardPaths": true,
+      "unitErrors": [
+        0,
+        0,
+        0,
+        5.551115123125783e-16,
+        0
+      ]
+    },
+    "verifiedStates": 401,
+    "totalStates": 401,
+    "minimumEyePlaneBeamGap": 0.481822685301506,
+    "maxNormError": 9.992007221626409e-16,
+    "units": "normalized model distance, angles degrees; not specific car geometry"
+  },
+  "floating_output_differences": [
+    {
+      "field": "/day/strongAngleDeg",
+      "old": 1.5902773407317584e-15,
+      "new": 1.5902773407317586e-15,
+      "abs_delta": 1.9721522630525295e-31
+    },
+    {
+      "field": "/night/strongAngleDeg",
+      "old": 9.142082833066064,
+      "new": 9.142082833066066,
+      "abs_delta": 1.7763568394002505e-15
+    }
+  ],
+  "exact_source_bytes": true,
+  "numerical_equivalence_tolerance": 1e-12
+}

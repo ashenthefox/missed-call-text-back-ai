@@ -1,0 +1,54 @@
+{
+  "status": "ACTUAL_ORIGINAL_VOICE_MIX_AND_FOUR_CAPTION_CUTS_PASS",
+  "independent_blind_asr_words_exact_each_beam": [
+    42,
+    42
+  ],
+  "voice_quiet_gap_seconds_threshold": 0.25,
+  "actual_quiet_gaps_at_or_above_threshold": 0,
+  "actual_mix_lufs": -16.0,
+  "actual_mix_true_peak_dbtp": -1.9,
+  "actual_mix_saturated_samples": 0,
+  "duration_s": 13.5,
+  "original_nonmusical_foley_events": [
+    [
+      2.3,
+      "gentle camera transition air",
+      -40
+    ],
+    [
+      5.1,
+      "gentle camera transition air",
+      -40
+    ],
+    [
+      7.7,
+      "gentle camera transition air",
+      -40
+    ],
+    [
+      10.7,
+      "gentle camera transition air",
+      -40
+    ],
+    [
+      8.4,
+      "original manual mirror tab click",
+      -30
+    ],
+    [
+      9.1,
+      "schematic hinge contact",
+      -38
+    ]
+  ],
+  "cut_seconds": [
+    2.3,
+    5.1,
+    7.7,
+    10.7
+  ],
+  "all_four_actual_cut_alpha_images_exact_next_card_no_old": true,
+  "face_overlap_pass": true,
+  "scope": "Preproduction proof only; full export not yet generated; narration synthetic original speech; no music."
+}

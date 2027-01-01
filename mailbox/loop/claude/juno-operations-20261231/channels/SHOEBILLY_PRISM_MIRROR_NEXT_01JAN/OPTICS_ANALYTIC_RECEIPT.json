@@ -1,0 +1,137 @@
+{
+  "status": "INDEPENDENT_PYTHON_401_STATE_ANALYTIC_OPTICS_PLUS_10_APERTURE_CONTROLS",
+  "states": 401,
+  "min_eye_plane_gap": 0.481822685301506,
+  "max_unit_vector_error": 5.551115123125783e-16,
+  "min_local_wedge_thickness": 0.07117572139432735,
+  "selected": [
+    {
+      "state": 0,
+      "theta_deg": -4.562737759835989,
+      "weak_eye_y": 0.4818903610279164,
+      "rear_eye_y": 9.671083378570701e-17,
+      "front_fresnel": 0.04258067351510293,
+      "exit_fresnel": 0.042580673515102925,
+      "weak_angle_deg": -9.125475519671978,
+      "strong_angle_deg": -1.5902773407317586e-15,
+      "aperture_max": 0.005233595624294396
+    },
+    {
+      "state": 100,
+      "theta_deg": -3.4220533198769916,
+      "weak_eye_y": 0.3600708130362348,
+      "rear_eye_y": -0.12217645449593176,
+      "front_fresnel": 0.04258020920349011,
+      "exit_fresnel": 0.04258165733361233,
+      "weak_angle_deg": -6.844106639753984,
+      "strong_angle_deg": 2.282400743688688,
+      "aperture_max": 0.0039273487457298995
+    },
+    {
+      "state": 200,
+      "theta_deg": -2.2813688799179945,
+      "weak_eye_y": 0.2394106948736523,
+      "rear_eye_y": -0.24484971247667545,
+      "front_fresnel": 0.042580037216230174,
+      "exit_fresnel": 0.04258345950339002,
+      "weak_angle_deg": -4.562737759835989,
+      "strong_angle_deg": 4.566871560821446,
+      "aperture_max": 0.005242015063527325
+    },
+    {
+      "state": 300,
+      "theta_deg": -1.1406844399589973,
+      "weak_eye_y": 0.11951536278806273,
+      "rear_eye_y": -0.3684181666687267,
+      "front_fresnel": 0.04257999759949731,
+      "exit_fresnel": 0.04258645356356057,
+      "weak_angle_deg": -2.281368879917995,
+      "strong_angle_deg": 6.853425954064988,
+      "aperture_max": 0.007872753272396076
+    },
+    {
+      "state": 400,
+      "theta_deg": -0.0,
+      "weak_eye_y": 0.0,
+      "rear_eye_y": -0.4932928193455846,
+      "front_fresnel": 0.042579994960947345,
+      "exit_fresnel": 0.04259109281707181,
+      "weak_angle_deg": -0.0,
+      "strong_angle_deg": 9.142082833066064,
+      "aperture_max": 0.010510423526567649
+    }
+  ],
+  "off_axis_aperture_controls": [
+    {
+      "theta_deg": -4.562737759835989,
+      "incident_y": -0.2,
+      "aperture": 0.2006358501345148,
+      "weak_eye_y": 0.279326589779325,
+      "rear_eye_y": -0.19999999999999993
+    },
+    {
+      "theta_deg": -4.562737759835989,
+      "incident_y": -0.1,
+      "aperture": 0.1003179250672574,
+      "weak_eye_y": 0.38060847540362064,
+      "rear_eye_y": -0.09999999999999992
+    },
+    {
+      "theta_deg": -4.562737759835989,
+      "incident_y": 0,
+      "aperture": 0.005233595624294396,
+      "weak_eye_y": 0.4818903610279164,
+      "rear_eye_y": 9.671083378570701e-17
+    },
+    {
+      "theta_deg": -4.562737759835989,
+      "incident_y": 0.1,
+      "aperture": 0.10541403846175387,
+      "weak_eye_y": 0.583172246652212,
+      "rear_eye_y": 0.1000000000000001
+    },
+    {
+      "theta_deg": -4.562737759835989,
+      "incident_y": 0.2,
+      "aperture": 0.20559448129921332,
+      "weak_eye_y": 0.6844541322765076,
+      "rear_eye_y": 0.2000000000000001
+    },
+    {
+      "theta_deg": 0.0,
+      "incident_y": -0.2,
+      "aperture": 0.21161207943927093,
+      "weak_eye_y": -0.2,
+      "rear_eye_y": -0.6943944752582879
+    },
+    {
+      "theta_deg": 0.0,
+      "incident_y": -0.1,
+      "aperture": 0.11106125148291929,
+      "weak_eye_y": -0.1,
+      "rear_eye_y": -0.5938436473019362
+    },
+    {
+      "theta_deg": 0.0,
+      "incident_y": 0,
+      "aperture": 0.010510423526567649,
+      "weak_eye_y": 0.0,
+      "rear_eye_y": -0.4932928193455846
+    },
+    {
+      "theta_deg": 0.0,
+      "incident_y": 0.1,
+      "aperture": 0.1001372345997921,
+      "weak_eye_y": 0.1,
+      "rear_eye_y": -0.39274199138923294
+    },
+    {
+      "theta_deg": 0.0,
+      "incident_y": 0.2,
+      "aperture": 0.2002744691995842,
+      "weak_eye_y": 0.2,
+      "rear_eye_y": -0.2921911634328813
+    }
+  ],
+  "limitations": "First-order rays; illustrative index/wedge, not exact automotive viewing geometry or universal brightness."
+}

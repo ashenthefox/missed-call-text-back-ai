@@ -1,0 +1,60 @@
+{
+  "status": "INDEPENDENT_FINITE_EYE_RECIPROCAL_RAY_APERTURE_TEST",
+  "actual_illustrative_scene_parameters": {
+    "eye": [
+      0.0,
+      -5.8,
+      0.0
+    ],
+    "mirror_width": 2.3,
+    "front_half_height": 0.55,
+    "rear_lamp_front_plane": -15.665,
+    "lamp_centers": [
+      [
+        -1.22,
+        0.0
+      ],
+      [
+        1.22,
+        0.0
+      ]
+    ],
+    "lamp_width": 0.64,
+    "lamp_height": 0.27
+  },
+  "rows": [
+    {
+      "mode": "day",
+      "rays_sampled": 5151,
+      "valid": {
+        "weak": 5151,
+        "strong": 4787
+      },
+      "lamp_rectangle_hits": {
+        "weak": 0,
+        "strong": 42
+      },
+      "minimum_miss_distance": {
+        "weak": 0.3227404395306498,
+        "strong": 0.0
+      }
+    },
+    {
+      "mode": "night",
+      "rays_sampled": 5151,
+      "valid": {
+        "weak": 5151,
+        "strong": 4690
+      },
+      "lamp_rectangle_hits": {
+        "weak": 48,
+        "strong": 0
+      },
+      "minimum_miss_distance": {
+        "weak": 0.0,
+        "strong": 0.411881632044247
+      }
+    }
+  ],
+  "limits": "Finite grid not continuous mathematical guarantee; primary first-order paths only. Native actual lighting control separately measured."
+}
