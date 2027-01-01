@@ -1,0 +1,272 @@
+{
+  "schema": "juno_actual_keep_good_failure_and_three_new_grounded_source_ranges_v1",
+  "date": "2027-01-01",
+  "timezone": "UTC+07:00",
+  "scope": "Actual native repair failure and three manually traced unused source ranges in owner-local video. No raw media, no new native pass, no player identity fabricated, no publication.",
+  "actual_native_repair": {
+    "tool": "edit fix",
+    "started": "18:41:47",
+    "status": "FAIL",
+    "stayed_as_is": 8,
+    "missing_replacement_edit_seconds": 20.8,
+    "known_good_moments": 23,
+    "needed": 20,
+    "source_requested_minimum_new_ranges": 2,
+    "original_plan_unchanged": true,
+    "native_store_actual_good": 13,
+    "native_store_actual_bad": 16
+  },
+  "source_video": {
+    "sha256": "4db501b088ab5d1f7b1980858634f4bfa3ff157de1fec349ee59862b92f62e44",
+    "bytes": 1894719942,
+    "actual_browser_metadata": {
+      "duration_seconds": 2773.414603,
+      "width": 1920,
+      "height": 1080
+    },
+    "source_native_fps": 60,
+    "method": "Physical inspection of exact native 2fps reviewed sheet cells, then actual owner-local source paused/muted exact seek positions and decoded source frame draw. No playback or external media fetch. Grid overlay solely for manual normalized source boxes."
+  },
+  "new_ranges": [
+    {
+      "sheet": "full_0078",
+      "t0": 2476.77,
+      "t1": 2477.39,
+      "role": "third",
+      "rating": 4,
+      "who": "Wemmbu",
+      "what": "Readable Wemmbu name on winged purple armor during airborne pass against bright sky",
+      "box": [
+        [
+          2476.77,
+          0.33,
+          0.03,
+          0.54,
+          0.46
+        ],
+        [
+          2476.8,
+          0.33,
+          0.055,
+          0.53,
+          0.5
+        ],
+        [
+          2476.95,
+          0.39,
+          0.2,
+          0.64,
+          0.77
+        ],
+        [
+          2477.1,
+          0.28,
+          0.23,
+          0.51,
+          0.71
+        ],
+        [
+          2477.25,
+          0.31,
+          0.17,
+          0.51,
+          0.58
+        ],
+        [
+          2477.39,
+          0.32,
+          0.22,
+          0.5,
+          0.58
+        ]
+      ]
+    },
+    {
+      "sheet": "full_0080",
+      "t0": 2555.35,
+      "t1": 2556.02,
+      "role": "third",
+      "rating": 4,
+      "who": "Wemmbu",
+      "what": "Named purple shield wearer in night grass visibly recedes amid hit particles",
+      "box": [
+        [
+          2555.35,
+          0.31,
+          0.16,
+          0.56,
+          0.64
+        ],
+        [
+          2555.4,
+          0.3,
+          0.24,
+          0.55,
+          0.67
+        ],
+        [
+          2555.55,
+          0.38,
+          0.35,
+          0.55,
+          0.7
+        ],
+        [
+          2555.7,
+          0.38,
+          0.21,
+          0.54,
+          0.54
+        ],
+        [
+          2555.85,
+          0.43,
+          0.16,
+          0.61,
+          0.5
+        ],
+        [
+          2556.02,
+          0.47,
+          0.19,
+          0.61,
+          0.4
+        ]
+      ]
+    },
+    {
+      "sheet": "full_0080",
+      "t0": 2559.3,
+      "t1": 2559.98,
+      "role": "third",
+      "rating": 4,
+      "who": "Wemmbu",
+      "what": "Named purple armored figure visibly approaches then hit fire particles appear",
+      "box": [
+        [
+          2559.3,
+          0.41,
+          0.32,
+          0.55,
+          0.64
+        ],
+        [
+          2559.35,
+          0.415,
+          0.29,
+          0.55,
+          0.6
+        ],
+        [
+          2559.55,
+          0.42,
+          0.32,
+          0.58,
+          0.71
+        ],
+        [
+          2559.75,
+          0.36,
+          0.22,
+          0.61,
+          0.74
+        ],
+        [
+          2559.98,
+          0.28,
+          -0.02,
+          0.57,
+          0.72
+        ]
+      ]
+    }
+  ],
+  "role_scope": "Third-person visible named exterior character, not necessarily clean isolation. Three real new source ranges >=0.6s, no overlaps with other retained ranges. 2555 and2559 belong same nighttime encounter; no count inflation. Other candidates at2187,2191,2312,2317 not chosen due extreme clipping, shield, darkness; user actual strip QA still required.",
+  "actual_review_change": {
+    "original_sheets": 87,
+    "original_draft_377_unchanged": true,
+    "original_code_87_unchanged": true,
+    "manual_keeps_before": 21,
+    "manual_keeps_after": 24,
+    "only_changed_sheets": [
+      "full_0078",
+      "full_0080"
+    ],
+    "sha256": "d3cbff06fd6b57ccec3e05033310abe2473f74b0457facd56b4ec4c2f7486fed",
+    "bytes": 48836,
+    "disk_rechecked": true
+  },
+  "actual_versioned_backup": [
+    {
+      "bytes": 67831,
+      "name": "plan.before_hero_source_1854.json",
+      "sha256": "e03f1a7543cc38c05887c4680e652e84f9c27ee8464998508ec4497b6828ab38"
+    },
+    {
+      "bytes": 34143,
+      "name": "good_shots.before_hero_source_1854.json",
+      "sha256": "f6cc207ddddeab582ee04ac45c20f892dc0f2826529a97e750e2497d549f4e2c"
+    },
+    {
+      "bytes": 3672,
+      "name": "shots.before_hero_source_1854.json",
+      "sha256": "09e0c7b1fc003f817cd439519e1585f192583e8f8b42d412387f8dac9ae107b8"
+    },
+    {
+      "bytes": 46074,
+      "name": "review.before_hero_source_1854.json",
+      "sha256": "f232eccaadd9c814df00ec27e5ea886a52c98c5435d6601026f026c4a331cc91"
+    }
+  ],
+  "actual_new_disk_check": [
+    {
+      "bytes": 48836,
+      "keys": 87,
+      "manualKeeps": 24,
+      "name": "review.json",
+      "sha256": "d3cbff06fd6b57ccec3e05033310abe2473f74b0457facd56b4ec4c2f7486fed"
+    },
+    {
+      "bytes": 67831,
+      "keys": 22,
+      "manualKeeps": null,
+      "name": "plan.json",
+      "sha256": "e03f1a7543cc38c05887c4680e652e84f9c27ee8464998508ec4497b6828ab38"
+    },
+    {
+      "bytes": 34143,
+      "keys": 5,
+      "manualKeeps": null,
+      "name": "good_shots.json",
+      "sha256": "f6cc207ddddeab582ee04ac45c20f892dc0f2826529a97e750e2497d549f4e2c"
+    },
+    {
+      "bytes": 3672,
+      "keys": 29,
+      "manualKeeps": null,
+      "name": "shots.json",
+      "sha256": "09e0c7b1fc003f817cd439519e1585f192583e8f8b42d412387f8dac9ae107b8"
+    },
+    {
+      "bytes": 1263,
+      "keys": 7,
+      "manualKeeps": null,
+      "name": "picks.json",
+      "sha256": "06969d089cde1c985421ed0e76e506985da10c848779a72dae1bd274e0db61be"
+    },
+    {
+      "bytes": 744,
+      "keys": 19,
+      "manualKeeps": null,
+      "name": "box_fixes.json",
+      "sha256": "111457727352b466445d5d25539bf221791e24f711826de3be703ad8eba2270f"
+    }
+  ],
+  "native_documented_replan": "keep_good next step explicitly requires new-source auto conversion through `edit go --new-plan`, preserve pre-new plan and keep_good store. Actual dashboard guard accepts only explicit --new-plan after prior good_shots exists; no protected source/threshold change.",
+  "actual_native_controlled_new_plan_started": "18:58:58",
+  "new_native_conversion": "PENDING",
+  "new_native_plan": "PENDING",
+  "new_visual_strips": "PENDING",
+  "e7": "NOT_CERTIFIED",
+  "publication": "NONE"
+}
