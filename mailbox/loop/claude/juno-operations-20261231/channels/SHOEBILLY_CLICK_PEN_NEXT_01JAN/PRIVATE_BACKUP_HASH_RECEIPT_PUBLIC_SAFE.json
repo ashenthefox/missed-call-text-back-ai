@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-01",
+  "scope": "private authorized user PC copies only; no media committed",
+  "method": "bounded direct transfer to owner's connected browser from original local cloud files; per-chunk SHA256, complete blob SHA256 and actual Windows disk reread",
+  "limits": "ChatGPT Library and user's private Drive reported storage quota exceeded. No deletion, spending, or public sharing. Browser original download setting restored.",
+  "clickPen": {
+    "priorNativeStore": "All earlier base and intermediate native groups are privately backed in Library; six later native half groups verified on owner's PC.",
+    "exactPCArchives": [
+      [
+        "0283–0312",
+        17831176,
+        "7711ba2838de5918e979d80de8309471cbf3ac37571a7f32225bd2c8fd1b68ff"
+      ],
+      [
+        "0313–0342",
+        17875670,
+        "581782d319688114249cbd79ea2ffdc99457fe08a6505fb9406ee4a88588b481"
+      ],
+      [
+        "0343–0347",
+        2976936,
+        "ee26bdbfd69997efb4a8224935727d84fcf02a480bd59539809437a848e0b26a"
+      ],
+      [
+        "0349–0378",
+        18678079,
+        "509c980ac37d484167ac52acb4eb1e2167458f3f9613b9774aef12b1e2d6c177"
+      ],
+      [
+        "0379–0408",
+        18843586,
+        "0ed3a4faf8fd69e50c6a3a9c4e9f7ad16f469f3228ea7139c58a474311106c9c"
+      ],
+      [
+        "0409–0425",
+        10756008,
+        "5eb27f780020471fad59b23f32c650c83702da982837a670bd821b8e1300aacf"
+      ]
+    ],
+    "master": [
+      10428952,
+      "45fea1ef50bbf68a280d1abac34cc9b7af8867853ca1d59f48a3a9865604e0a5"
+    ],
+    "proof": [
+      821451,
+      "ee4327b5aeaebaf955e3385aca446bd158aa68eb70194a3c7e55b9a0631dd5cd"
+    ]
+  },
+  "mirror": {
+    "frozenSource": [
+      17781012,
+      "4e2c59cb760e6c0d6734fd14ab715ad0197ac038fb63ae47c351c4c660411217"
+    ],
+    "opticalHistory": [
+      20209173,
+      "43abb3f37fa7063c0aa64a31efb81371bb75bff04ed630987a31dcb828096464"
+    ],
+    "renderStatus": "actual native render underway, no completed film asserted"
+  }
+}
