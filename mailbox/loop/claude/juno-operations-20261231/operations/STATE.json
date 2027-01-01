@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T14:27:00Z",
+  "as_of": "2027-01-01T14:41:00Z",
   "status": "live_production_and_scheduled_queue",
   "publication": {
     "ashen": "Claude assigned; Juno does not act on Ashen",
@@ -32,9 +32,9 @@
       ]
     },
     "meowzzz": {
-      "last_known": "Two existing Jan1 public, six Jan2–7 verified scheduled daily; strict one local day",
-      "current_upload_status": "Eight verified fast separate edits: two public, six scheduled. One-day rule supersedes flexible timing. Native E7 remains held.",
-      "next": "Preserve generic live-qualified template on PC and shared repo; scout remaining distinct source, next open Jan8 17:00 ICT or later.",
+      "last_known": "Two existing Jan1 public, seven Jan2–8 verified daily scheduled; no back-to-back. Spoke774 Paragon320 snapshot.",
+      "current_upload_status": "Nine verified fast separate releases (two Public/seven Scheduled); native E7 frozen not certified.",
+      "next": "Inventory remaining Juno authorized footage and evidence-led next source/shot candidate; don't force duplicate or low-quality 480p. Jan9 next free daily slot. Qualified template PC installed exact; separate bounded 720p adapter live proven.",
       "native_E7": "Flame-2v1000 X-COOL strict numerical plan passed but actual visual/named-hero requirements and one source replacement did not. Exact learned store 36 good/49 bad,23 approved spans retained, no two clean new source ranges in bounded scout. Hold unchanged variant, no false certificate.",
       "receipt_paths": [
         "../channels/MEOWZZZ_FLAME_WAR_NATIVE_01JAN/FAST_SEPARATE_SPOKE_PUBLICATION_01JAN.json",
@@ -44,7 +44,8 @@
         "../channels/MEOWZZZ_WEMMBU_IDENTITY_FAST_01JAN/RELEASE_RECEIPT_01JAN.json",
         "../channels/MEOWZZZ_PARROT_BOUNTY_FAST_01JAN/RELEASE_RECEIPT_01JAN.json",
         "../channels/MEOWZZZ_WEMMBU_HUNTED_FAST_01JAN/RELEASE_RECEIPT_01JAN.json",
-        "../channels/MEOWZZZ_WEMMBU_UNDERCOVER_FAST_01JAN/RELEASE_RECEIPT_01JAN.json"
+        "../channels/MEOWZZZ_WEMMBU_UNDERCOVER_FAST_01JAN/RELEASE_RECEIPT_01JAN.json",
+        "../channels/MEOWZZZ_SPOKE_EMPIRE_FAST_01JAN/RELEASE_RECEIPT_01JAN.json"
       ],
       "safe_commits": [
         "8185402e06b40a8e72c03a297aa18fea5bcd7019",
@@ -56,7 +57,9 @@
         "a82256ac4a007bb5883659a2facd6c166b32838d",
         "5f196a2cf6b447fa8f0368f6d1246f312d241d96",
         "0509e138d4481b8b4eeab4cd25d5587da6f52cee",
-        "3f3c218e4a624e41c55b22ff551b551f9ee47858"
+        "3f3c218e4a624e41c55b22ff551b551f9ee47858",
+        "9f2bf3f82cd325232f782cecfb2fe54a68106029",
+        "df9d3127172eeae74d6793d31d4d693c34e9d76a"
       ]
     },
     "Instagram": {

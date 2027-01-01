@@ -1,0 +1,42 @@
+{
+  "date": "2027-01-01",
+  "channel": "Meowzzz",
+  "title": "Spoke Built an Entire Empire 💀",
+  "video_id": "6oRMQoCh1F4",
+  "studio": {
+    "complete": true,
+    "checks": "Claimed content found; Other notices unchanged",
+    "confirmation": "Video scheduled Jan8 2027 5:00 PM GMT+0700",
+    "row": "Scheduled Jan8"
+  },
+  "schedule": "2027-01-08T17:00:00+07:00",
+  "primary_source": "https://www.youtube.com/watch?v=IOS7FKtiyxE",
+  "track": "X-COOL! owner-local",
+  "master": {
+    "name": "SPOKE-BUILT-AN-EMPIRE-XCOOL-FAST-PRIVATE.mp4",
+    "bytes": 38997349,
+    "sha256": "cff135cc4805f4457a8375f2183bd203cd0314aef6dfae0985972cca6621edbb",
+    "duration_s": 20,
+    "output_width": 1080,
+    "output_height": 1920,
+    "source_width": 1280,
+    "source_height": 720,
+    "fps": 60,
+    "cuts": 24,
+    "decoded": 1200,
+    "black": 0,
+    "duplicate": 0,
+    "near_freeze": 0,
+    "actual_visual_contacts": 24,
+    "pc_disk_sha_verified": true,
+    "native_E7_certified": false,
+    "dedupe_prior_null": "552 actual decoder packet range comparisons, zero overlap, minimum12.77s gap"
+  },
+  "safe_adapter_and_qa_commit": "9f2bf3f82cd325232f782cecfb2fe54a68106029",
+  "generic_pc_install_commit": "df9d3127172eeae74d6793d31d4d693c34e9d76a",
+  "timing": "One local public Short per day; Jan2–8 seven distinct future dates, no further Jan1 public.",
+  "latest_views_snapshot": {
+    "Spoke": 774,
+    "Paragon": 320
+  }
+}
