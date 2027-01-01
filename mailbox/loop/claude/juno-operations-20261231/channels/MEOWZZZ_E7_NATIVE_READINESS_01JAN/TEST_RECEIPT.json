@@ -1,0 +1,22 @@
+{
+  "scope": "Public-safe exact reusable auditor, sanitized native readiness guide, synthetic structural QA. No actual source media, client, native launch, render, publication or rights acceptance.",
+  "auditor_sha256": "8a2ab1e944a86dabf2fb627bb664fb6935f576470228d7493796780bd9e294a2",
+  "guide_sha256": "a094a47e7c9b6a5e826def7df56f3048f62d02f82dfab7bcbe2cc0d186591cd9",
+  "original_engine_protected_files_verified": 21,
+  "original_engine_public_text_files_verified": 25,
+  "test_methods_executed": 3,
+  "tests_passed": 3,
+  "test_valid_synthetic_structural_case": 1,
+  "test_invalid_cases": 7,
+  "invalid_cases": [
+    "review FPS below floor",
+    "truncated coverage",
+    "noncontiguous gap",
+    "unknown source index",
+    "invalid printed-code digest",
+    "duplicate JSON key",
+    "nonfinite JSON value"
+  ],
+  "accepted_native_e7": false,
+  "release": "HOLD"
+}
