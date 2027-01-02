@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-02",
+  "title": "How Does a Gas Nozzle Know When Your Tank Is Full? ⛽",
+  "release": {
+    "status": "Studio processed, checks complete No issues found; confirmed scheduled and live row Jan8 2027 00:30 ICT GMT+0700",
+    "public_unreleased_id_omitted": true,
+    "existing_slots_untouched": true
+  },
+  "qa": {
+    "duration_seconds": 14.2,
+    "decoded_frames": 852,
+    "dimensions": "1080x1920",
+    "cfr": 60,
+    "genuine_native_images": 845,
+    "tech_passes": 9,
+    "mean_luma": 110.014,
+    "integrated_lufs": -16,
+    "true_peak_dbtp": -1.9,
+    "independent_asr": "44/44 both",
+    "visual_anchors": 27,
+    "private_master_bytes": 9548498,
+    "private_proof_bytes": 8329606,
+    "private_proof_members": 73,
+    "safe_commit": "b5610874f9de357209cb3073b8c11f4e0eef75b7"
+  },
+  "backup": {
+    "source_already_verified": true,
+    "master_physically_in_juno_master_ready": true,
+    "proof_physically_in_project_checkpoint_folder": true,
+    "cloud_to_pc_aggregate_sha_and_disk_reread_match": true,
+    "private_hashes_stored_locally_only": true
+  },
+  "queue": "Airplane public Jan2, six scheduled Jan3–8. Separately published sneaker Short Jan2 observed and untouched; no duplicate/reissue. Next slot Jan9, verify first.",
+  "safety": "Original illustrative mechanics only, no real fueling, testing, repair, modifications or sensor bypass. No private analytics or raw media in shared repo."
+}

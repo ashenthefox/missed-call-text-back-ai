@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T16:09:00Z",
+  "as_of": "2027-01-02T03:36:23.320Z",
   "status": "live_production_and_scheduled_queue",
   "publication": {
     "ashen": "Claude assigned; Juno does not act on Ashen",
@@ -16,13 +16,14 @@
       "assignment": "Claude; stale Dec31 production details historical only, read Claude's current handoff rather than treating as live"
     },
     "ShoeBilly": {
-      "last_known": "Six actual verified scheduled originals Jan2–7 at 00:30 ICT",
-      "current_upload_status": "All six Studio processed with no notices; Jan7 seatbelt added, all prior slots unchanged",
-      "next": "Seventh automatic nozzle shutoff master fully verified: 845 actual native images, 852 decoded CFR60 frames/14.2s, nine technical gates, mean luma110.014 following correction, independent voice checks and 27 visual anchors. Native source already privately backed up; finished master and private QA proof awaiting owner-PC transfer in next permitted operating window, then schedule next free Jan8 00:30 ICT. Eighth distinct sink overflow script/source walkthrough is preproduction only; no heavy render while resources below readiness threshold.",
+      "last_known": "Airplane Short verified Public Jan2; six Juno originals verified Scheduled Jan3–8 at 00:30 ICT. Separate sneakers Short also Public Jan2, not created or published by this Juno run, left untouched.",
+      "current_upload_status": "Seven original Juno completions, airplane public, six scheduled. All verified processed Studio copyright no issues; nozzle Jan8 schedule confirmation and row actual.",
+      "next": "Eighth distinct sink overflow lightweight native preproduction; no heavy render until resource readiness. Next eligible slot Jan9 00:30 ICT or next verified free date. Include separately published sneaker concept in semantic inventory.",
       "receipt_paths": [
         "../channels/SHOEBILLY_PRISM_MIRROR_NEXT_01JAN/RELEASE_AND_PRIVATE_BACKUP_RECEIPT.json",
         "../channels/SHOEBILLY_SEATBELT_INERTIA_NEXT_01JAN/SOURCE_DURABILITY_RECEIPT.json",
-        "../channels/SHOEBILLY_SEATBELT_INERTIA_NEXT_01JAN/RELEASE_AND_PRIVATE_BACKUP_RECEIPT.json"
+        "../channels/SHOEBILLY_SEATBELT_INERTIA_NEXT_01JAN/RELEASE_AND_PRIVATE_BACKUP_RECEIPT.json",
+        "../channels/SHOEBILLY_NOZZLE_SHUTOFF_NEXT_01JAN/RELEASE_AND_PRIVATE_BACKUP_RECEIPT.json"
       ],
       "safe_commits": [
         "9b4067251eb7a22e17b428eebadcfdeb776cae34",
@@ -32,7 +33,8 @@
         "a07067d4e012e1afe94a2e25a2f3bb0cf39997e6",
         "538842331377ca35f3d1bdb93fece0405cd1b3b8",
         "b5610874f9de357209cb3073b8c11f4e0eef75b7",
-        "448411d37160c3d213ff165403b4e35dd27cc115"
+        "448411d37160c3d213ff165403b4e35dd27cc115",
+        "b5610874f9de357209cb3073b8c11f4e0eef75b7"
       ]
     },
     "meowzzz": {
