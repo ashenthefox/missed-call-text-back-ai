@@ -1,0 +1,19 @@
+{
+  "checked_at_ict": "2027-01-02T17:04:00+07:00",
+  "title": "The NULL Army Is TERRIFYING",
+  "expected_date": "2027-01-02",
+  "scheduled_time_ict": "17:00",
+  "studio_state": "Public",
+  "published_date_verified": "2027-01-02",
+  "existing_notice_unchanged": true,
+  "remaining_daily_scheduled_dates": [
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08"
+  ],
+  "actions": "Read-only confirmation; no extra upload or alteration.",
+  "prior_release_receipt": "58b1035793b64583f499b53088bcc1eea9ef88ca"
+}
