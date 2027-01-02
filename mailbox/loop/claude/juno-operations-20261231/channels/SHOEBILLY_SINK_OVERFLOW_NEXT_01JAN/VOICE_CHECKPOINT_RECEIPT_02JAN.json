@@ -1,0 +1,39 @@
+{
+  "checked_at_ict": "2027-01-02T18:42:00+07:00",
+  "status": "original_narration_verified_private_checkpoint",
+  "voice": "Original English Chatterbox, cfg 0.5 temperature 0.7 seed 0 exaggeration 0.35",
+  "raw_phrases": 5,
+  "raw_checks": "10/10 exact independent blind beam transcriptions",
+  "combined": {
+    "word_count": 40,
+    "exact_beams": [
+      40,
+      40
+    ],
+    "duration_s": 11.866666666666667,
+    "frames_at30": 356,
+    "cut_frames": [
+      0,
+      45,
+      141,
+      211,
+      281,
+      356
+    ],
+    "quiet_gaps_ge_0_25s": 0,
+    "tempo_alteration": false
+  },
+  "private_archive": {
+    "name": "SHOEBILLY_SINK_OVERFLOW_PRIVATE_VOICE_CHECKPOINT.zip",
+    "members": 13,
+    "bytes": 1040981,
+    "owner_local_disk_hash_match": true
+  },
+  "production": {
+    "mix": "pending",
+    "caption_timing": "pending",
+    "full_render": "pending",
+    "storage_ready": false
+  },
+  "scope": "Only original speech and metadata; no raw audio shared. Existing queue verified unchanged."
+}

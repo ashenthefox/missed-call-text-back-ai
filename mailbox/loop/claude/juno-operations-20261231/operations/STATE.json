@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-02T11:00:00Z",
+  "as_of": "2027-01-02T11:42:00Z",
   "status": "live_production_and_scheduled_queue",
   "publication": {
     "ashen": "Claude assigned; Juno does not act on Ashen",
@@ -18,13 +18,14 @@
     "ShoeBilly": {
       "last_known": "Airplane Short verified Public Jan2; six Juno originals verified Scheduled Jan3–8 at 00:30 ICT. Separate sneakers Short also Public Jan2, not created or published by this Juno run, left untouched.",
       "current_upload_status": "Seven original Juno completions, airplane public, six scheduled. All verified processed Studio copyright no issues; nozzle Jan8 schedule confirmation and row actual.",
-      "next": "Eighth sink overflow: actual 401 native poses, 4,800 abstract capacity-control states, six reviewed native diagnostic stills; private 16-member source/proof checkpoint exact disk hash matched on owner PC. Narration/mix/full render await storage readiness, next eligible Jan9 00:30 ICT.",
+      "next": "Sink overflow preproduction: actual 401 native poses, 4,800 abstract capacity states, six diagnostic stills and 40/40 original narration in two blind beams. Geometry/source plus voice privately backed up and disk hash matched. Mix/captions and heavy render pending actual resource readiness. Next eligible Jan9 00:30 ICT.",
       "receipt_paths": [
         "../channels/SHOEBILLY_PRISM_MIRROR_NEXT_01JAN/RELEASE_AND_PRIVATE_BACKUP_RECEIPT.json",
         "../channels/SHOEBILLY_SEATBELT_INERTIA_NEXT_01JAN/SOURCE_DURABILITY_RECEIPT.json",
         "../channels/SHOEBILLY_SEATBELT_INERTIA_NEXT_01JAN/RELEASE_AND_PRIVATE_BACKUP_RECEIPT.json",
         "../channels/SHOEBILLY_NOZZLE_SHUTOFF_NEXT_01JAN/RELEASE_AND_PRIVATE_BACKUP_RECEIPT.json",
-        "../channels/SHOEBILLY_SINK_OVERFLOW_NEXT_01JAN/PRIVATE_BACKUP_RECEIPT_02JAN.json"
+        "../channels/SHOEBILLY_SINK_OVERFLOW_NEXT_01JAN/PRIVATE_BACKUP_RECEIPT_02JAN.json",
+        "../channels/SHOEBILLY_SINK_OVERFLOW_NEXT_01JAN/VOICE_CHECKPOINT_RECEIPT_02JAN.json"
       ],
       "safe_commits": [
         "9b4067251eb7a22e17b428eebadcfdeb776cae34",
