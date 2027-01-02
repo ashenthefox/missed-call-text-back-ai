@@ -1,0 +1,25 @@
+{
+  "checked_at_ict": "2027-01-02T14:35:00+07:00",
+  "status": "preproduction_checkpoint_verified",
+  "source_commit": "c29f5d11d6a91b36e9a37c95b8e596d2c4531012",
+  "archive": {
+    "name": "SHOEBILLY_SINK_OVERFLOW_LIGHTWEIGHT_PRIVATE_SOURCE_PROOF.zip",
+    "members": 16,
+    "bytes": 1565381,
+    "delivery": "owner-authorized local Juno checkpoint folder",
+    "disk_hash_match": true
+  },
+  "controls": {
+    "native_poses": 401,
+    "abstract_capacity_states": 4800,
+    "diagnostic_stills": 6
+  },
+  "production": {
+    "narration": "pending",
+    "full_render": "pending",
+    "storage_ready": false,
+    "cloud_free_gib": 9.2
+  },
+  "queue": "six scheduled daily releases verified Jan 3–8; no changes made",
+  "privacy": "Public metadata only; no raw media or Studio identifiers/analytics."
+}
