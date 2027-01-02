@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-02T03:36:23.320Z",
+  "as_of": "2027-01-02T11:00:00Z",
   "status": "live_production_and_scheduled_queue",
   "publication": {
     "ashen": "Claude assigned; Juno does not act on Ashen",
@@ -18,12 +18,13 @@
     "ShoeBilly": {
       "last_known": "Airplane Short verified Public Jan2; six Juno originals verified Scheduled Jan3–8 at 00:30 ICT. Separate sneakers Short also Public Jan2, not created or published by this Juno run, left untouched.",
       "current_upload_status": "Seven original Juno completions, airplane public, six scheduled. All verified processed Studio copyright no issues; nozzle Jan8 schedule confirmation and row actual.",
-      "next": "Eighth distinct sink overflow lightweight native preproduction; no heavy render until resource readiness. Next eligible slot Jan9 00:30 ICT or next verified free date. Include separately published sneaker concept in semantic inventory.",
+      "next": "Eighth sink overflow: actual 401 native poses, 4,800 abstract capacity-control states, six reviewed native diagnostic stills; private 16-member source/proof checkpoint exact disk hash matched on owner PC. Narration/mix/full render await storage readiness, next eligible Jan9 00:30 ICT.",
       "receipt_paths": [
         "../channels/SHOEBILLY_PRISM_MIRROR_NEXT_01JAN/RELEASE_AND_PRIVATE_BACKUP_RECEIPT.json",
         "../channels/SHOEBILLY_SEATBELT_INERTIA_NEXT_01JAN/SOURCE_DURABILITY_RECEIPT.json",
         "../channels/SHOEBILLY_SEATBELT_INERTIA_NEXT_01JAN/RELEASE_AND_PRIVATE_BACKUP_RECEIPT.json",
-        "../channels/SHOEBILLY_NOZZLE_SHUTOFF_NEXT_01JAN/RELEASE_AND_PRIVATE_BACKUP_RECEIPT.json"
+        "../channels/SHOEBILLY_NOZZLE_SHUTOFF_NEXT_01JAN/RELEASE_AND_PRIVATE_BACKUP_RECEIPT.json",
+        "../channels/SHOEBILLY_SINK_OVERFLOW_NEXT_01JAN/PRIVATE_BACKUP_RECEIPT_02JAN.json"
       ],
       "safe_commits": [
         "9b4067251eb7a22e17b428eebadcfdeb776cae34",
@@ -34,13 +35,15 @@
         "538842331377ca35f3d1bdb93fece0405cd1b3b8",
         "b5610874f9de357209cb3073b8c11f4e0eef75b7",
         "448411d37160c3d213ff165403b4e35dd27cc115",
-        "b5610874f9de357209cb3073b8c11f4e0eef75b7"
+        "b5610874f9de357209cb3073b8c11f4e0eef75b7",
+        "c29f5d11d6a91b36e9a37c95b8e596d2c4531012",
+        "696cb3babc07127b10709722a61dc380ac3b12e3"
       ]
     },
     "meowzzz": {
-      "last_known": "Two existing Jan1 public, seven Jan2–8 verified daily scheduled; no back-to-back. Spoke774 Paragon320 snapshot.",
-      "current_upload_status": "Nine verified fast separate releases (two Public/seven Scheduled); native E7 frozen not certified.",
-      "next": "Daily queue verified Jan2–8; metadata-only future source reserve, no suitable unspent local episode. Native proposal remains isolated. Actual opening audit 9 source/master hashes, 1089 opening frames and 72 visual samples, prospective hook contract 24 tests passed in 652040448643d919520f24d74367bf7414c0ce39. Improve visual promise/subject by first 0.5s when applicable, action/context by 1s, intentional environment-first rationale; do not alter existing queued videos. Private analytics not published.",
+      "last_known": "Three public: two Jan1 and one Jan2. Six distinct daily slots Jan3–8 verified from correct Studio identity. No duplicate releases.",
+      "current_upload_status": "Nine verified separate fast releases (three Public/six Scheduled), native E7 frozen not certified.",
+      "next": "Next eligible free date Jan9 17:00 ICT. Local 11-file Footage inventory unchanged, no new suitable unspent episode; maintain source hold and prospective visual hook gate from 652040448643d919520f24d74367bf7414c0ce39. No alteration of existing queue.",
       "native_E7": "Flame-2v1000 X-COOL strict numerical plan passed but actual visual/named-hero requirements and one source replacement did not. Exact learned store 36 good/49 bad,23 approved spans retained, no two clean new source ranges in bounded scout. Hold unchanged variant, no false certificate.",
       "receipt_paths": [
         "../channels/MEOWZZZ_FLAME_WAR_NATIVE_01JAN/FAST_SEPARATE_SPOKE_PUBLICATION_01JAN.json",
@@ -51,7 +54,8 @@
         "../channels/MEOWZZZ_PARROT_BOUNTY_FAST_01JAN/RELEASE_RECEIPT_01JAN.json",
         "../channels/MEOWZZZ_WEMMBU_HUNTED_FAST_01JAN/RELEASE_RECEIPT_01JAN.json",
         "../channels/MEOWZZZ_WEMMBU_UNDERCOVER_FAST_01JAN/RELEASE_RECEIPT_01JAN.json",
-        "../channels/MEOWZZZ_SPOKE_EMPIRE_FAST_01JAN/RELEASE_RECEIPT_01JAN.json"
+        "../channels/MEOWZZZ_SPOKE_EMPIRE_FAST_01JAN/RELEASE_RECEIPT_01JAN.json",
+        "MEOWZZZ_NULL_PUBLIC_VERIFICATION_02JAN.json"
       ],
       "safe_commits": [
         "8185402e06b40a8e72c03a297aa18fea5bcd7019",
@@ -68,7 +72,8 @@
         "df9d3127172eeae74d6793d31d4d693c34e9d76a",
         "647c75372e1a416664132dd5fb1e011e1b674929",
         "ab60922433eb05563cf6ac0bfe90ed3c98d0b6a0",
-        "652040448643d919520f24d74367bf7414c0ce39"
+        "652040448643d919520f24d74367bf7414c0ce39",
+        "0f485656fd0e5b0573be404d4035787f7b936d1e"
       ]
     },
     "Instagram": {
