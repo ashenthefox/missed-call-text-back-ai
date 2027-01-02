@@ -1,0 +1,23 @@
+{
+  "status": "LIGHTWEIGHT_NATIVE_PREPRODUCTION_ONLY",
+  "source_contract_commit": "448411d37160c3d213ff165403b4e35dd27cc115",
+  "source_contract_sha256": "408be89a5a2c286c3c2ab720f18d9353e7593d3c5c9b10e8ef18e3716f682a3a",
+  "actual_native_blender_version": "4.3.2",
+  "native_geometry_pose_count": 401,
+  "abstract_capacity_state_count": 4800,
+  "actual_diagnostic_images_manually_reviewed": 6,
+  "diagnostic_resolution": [
+    270,
+    480
+  ],
+  "diagnostic_samples": 16,
+  "native_render_stages": [
+    "actual full sink recognizable; upper port distinct",
+    "actual macro port with water below center and cyan entry",
+    "dry passage empty while tap and orange seated stopper visible",
+    "covered passage visibly cyan and downstream route active",
+    "high water exceeds rim with external droplets",
+    "lower receiving aperture and cyan path visibly reconnect below seated orange stopper"
+  ],
+  "known_limits": "Diagnostic Blender build lacks OIDN, hence noise; current scene is a schematic geometry and control prototype, not final publication quality. No animation render, speech, caption timing, output decode or final master yet. Next: pinned film-kit/native camera and motion, true animated water path, render-quality stills, original speech gates, and actual storage/checkpoint readiness. No heavy render while storage under 10GiB. No owner PC action or publication."
+}

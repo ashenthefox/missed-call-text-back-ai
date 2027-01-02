@@ -1,0 +1,10 @@
+{
+  "status": "ABSTRACT_CAPACITY_CONTROL_PASS",
+  "states": 4800,
+  "dry_control_zero_bypass": true,
+  "modest_inflow_reaches_stable_level_below_rim": true,
+  "excess_inflow_exceeds_finite_capacity_and_spills": true,
+  "separate_closed_passage_negative_control_spills": true,
+  "discrete_mass_balance_all_states": true,
+  "scope": "Dimensionless educational toy model only; illustrative thresholds and constants are not measured or applicable to any real basin."
+}

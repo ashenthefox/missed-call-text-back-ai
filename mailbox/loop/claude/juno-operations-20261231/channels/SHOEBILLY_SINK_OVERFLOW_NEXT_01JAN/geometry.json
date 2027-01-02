@@ -1,0 +1,15 @@
+{
+  "status": "ACTUAL_NATIVE_SCENE_STATE_CONTROLS_PASS",
+  "pose_count": 401,
+  "all_state_controls_pass": true,
+  "path_segment_count": 9,
+  "stopper_geometry_covers_central_floor_opening": true,
+  "upper_entry_to_below_stopper_geometry_connected": true,
+  "max_level_can_exceed_rim": true,
+  "actual_front_spill_mesh_only_above_rim": true,
+  "five_actual_outside_droplets_only_above_rim": true,
+  "native_rear_half_channel_and_drain_present": true,
+  "actual_boolean_receiving_port_ray_open": true,
+  "actual_opposite_pipe_wall_ray_solid": true,
+  "scope": "Dimensionless illustrative native geometry; not CFD, product design or actual flow capacity measurement. Finite-capacity ending is a qualitative contrast, not a measured plumbing test."
+}
